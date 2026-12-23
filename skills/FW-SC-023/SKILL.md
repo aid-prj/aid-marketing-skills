@@ -1,0 +1,80 @@
+# SKILL: FW-SC-023 Bowman's Strategy Clock v0.1.2
+
+## F1 Header block
+FW ID: FW-SC-023 | Framework: Bowman's Strategy Clock (the Strategy Clock of Cliff Bowman and David Faulkner) | Author credit: Faulkner and Bowman (1995) and Bowman and Faulkner (1997), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-023 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held for this framework. The basis is five secondary sources read first hand on 2026-12-20 (Wikipedia and EBSCO reference entries on Bowman's Strategy Clock; the Strategist.ie library record; Marketing Teacher; Umbrex and Rework summaries), in agreement on the authors, the two axes, the eight positions, and the failure verdict on positions 6 to 8. No element of this skill is presented as the authors' verbatim words, and no page number is claimed.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a clock placement for one named offer and one named buyer group, specified at F3. It places the current position from buyer-side evidence and relative prices, names a target position with the condition that position stands on, checks the three failure positions by name, and sets a recheck. It does not set price amounts, design the offer, plan promotion, forecast share or profit, or place an offer from the firm's internal costs or quality claims. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the buyer evidence gathering, price comparisons, and rechecks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: SECONDARY basis as recorded in source-gate-v2.md and on the Master's face: Faulkner and Bowman, The Essence of Competitive Strategy (1995), and Bowman and Faulkner, Competitive and Corporate Strategy (1997), as reported by the five secondary sources above; the books themselves are not held and were not read. Evidence labels: [A] a pinned primary (none is held for this line, and no rule is labelled [A]), [C] a documented case in a source (none supplied), [I] interpretation, [P] named practitioner or reference material, which is where every framework rule in this skill sits, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric scale, threshold, or share figure for the clock is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の品物やサービスの名前、買う人の集まり（どのお客さんか）、決める人の名前、適用を始める日。
+2. 決めること：今の位置と、目指す位置を一文で書く。やらないことも同じ行に書く。今の位置が6、7、8のどれかの場合は、そのことをこの行に明記する。
+3. お客さんが感じる価値の根拠：価値を作る要素ごとに、お客さんの言葉や行動など、買う側の根拠を、出典と日付とともに書く。根拠がない要素は「未確認」と書く。作る側の自負や特徴の列挙を、お客さんが感じる価値の代わりに置かない。
+4. 価格の根拠：自分の価格と比較する相手の価格を並べ、出典と日付を書く。価格は相手と比べた高低で書く。自分の原価はこの項目には書かず、位置の判定にも使わない。
+5. 今の位置：8つの位置のうちどれかを、項目3と項目4の根拠から決めて書く。迷った相手の位置も挙げ、なぜそちらではないかを書く。根拠が足りず位置が決められない場合は「位置は未確定」と書き、足りない根拠を挙げる。
+6. 目指す位置と成立条件：目指す位置と、その位置が成り立つ条件を書く（位置2と3なら相手に負けない原価の土台、位置4と5なら買う人が認める価値の差、位置1なら安さだけを求める買う人の集まりが十分にあること、位置5なら対象を絞る買う人の集まりの名前）。条件がまだ満たされていない場合は「成立条件は未成立」と書き、条件を確かめる手順を置く。
+7. 失敗の位置の点検：位置6（値を上げずに値段だけ上げる）、位置7（買う人に選択肢がない時だけ成り立つ高い値段）、位置8（普通の値段で低い価値）について、今の自社がどれかに当たらないかを、根拠とともに書く。当たっている場合は、その位置から出るかどうかは決める人の判断であることを明記する。
+8. やらないこと：この出力で扱わないものを名前で挙げる（例：値段の金額そのものの決定、商品の中身の設計、宣伝の計画、別の競争戦略の枠組みの持ち込み）。
+9. 確かめる日と再判定：位置を判定し直す日、その日に集める買う側の根拠、判定し直す担当を書く。価格、相手の動き、お客さんの感じ方のどれかが変わったら、その日を待たずに判定し直すと書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Faulkner and Bowman『The Essence of Competitive Strategy』（1995年）と Bowman and Faulkner『Competitive and Corporate Strategy』（1997年）による Strategy Clock。お客さんが感じる価値と価格の組み合わせで、競争の位置を8つに分ける。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象の品物やサービスと、買う人の集まりが1つずつ名指しできているか。
+2. お客さんが感じる価値の要素ごとに、買う側の根拠が出典と日付つきで書けているか。根拠がない要素は「未確認」と書けているか。作る側の自負を価値の根拠にしていないか。
+3. 自分の価格と相手の価格が、出典と日付つきで並んでいるか。原価を価格の代わりに置いていないか。
+4. 今の位置が、項目2と項目3の根拠から決まっているか。迷った相手の位置と、そちらではない理由が書けているか。決められない場合は「位置は未確定」と書けているか。
+5. 目指す位置の成立条件が書けているか。満たされていない場合は「成立条件は未成立」とし、確かめる手順が置けているか。
+6. 失敗の位置の点検（位置6、7、8）が、名前を挙げて行われているか。今の位置がどれかに当たる場合に、言い換えでごまかしていないか。
+7. 買う人に本当の選択肢があるかどうかが書けているか。選択肢がないことだけを支えにしている位置を、安定した位置として見せていないか。
+8. やらないことが名前で挙がっているか。値段の決定、商品の設計、宣伝の計画をこの出力で決めていないか。
+9. 確かめる日、その日に集める買う側の根拠、担当が書けているか。価格や相手や感じ方が変わった時に判定し直すことが書けているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Porter's generic strategies (cost leadership, differentiation, focus) as output labels (the clock's eight positions are the only position vocabulary); cost based placement (internal cost, margin, or efficiency scores never fix either axis; cost appears only as the standing condition of positions 2 and 3); pricing decisions, product and service design, and promotion planning (downstream work, never decided in an output); market share, sales, or profit forecasts; other positioning or brand frameworks and any scoring or weighting system for the axes (the basis supplies no scale); a ninth "middle" position, and any renaming of positions 6, 7 and 8 into respectable labels.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends a price amount, a product change, or an advertisement, and none promises that a move will raise share or sales by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing Porter's labels as placements, or any other framework); D10 and D11 bind on the ten F3 items in order, in particular the buyer evidence item and the failure position check; D17 binds on any target declared achieved without its standing condition tested; D18 binds on the buyer group boundary (one offer, one group per placement) and on keeping the firm's view and the buyers' view separate; D19 binds on invented buyer claims, invented rival prices, and any promised share or sales figure.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first, including a plain statement when the current position is 6, 7, or 8; what not to do stated early (do not rename a failure position; do not place the offer from the firm's own view); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 立ち位置 is used for position; お客さんが感じる価値 is the plain form for perceived value throughout; 差別化, if used, is ほかが持っていない良さを、お客さんが感じていること at first use. Where the framework output leaves a position 未確定 or a condition 未成立, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Name the offer and the buyer group; one output carries one of each, and a second group gets a second placement. Gather the price comparison (own price and rival prices for that group, sourced and dated). Gather the perceived value evidence element by element from the buyer side; each element carries its evidence or 未確認, and the firm's own claims are recorded as the firm's claims, never as value evidence. Place the current position from the two axes; consider the neighbouring positions and say why they are not the placement; if the evidence cannot place it, write 位置は未確定 and list the missing evidence as the next step. Run the failure check on positions 6, 7 and 8 by name, including whether buyers have a real alternative. Choose the target position and write its standing condition (cost base for positions 2 and 3, a perceived gap for 4 and 5, a named price-sensitive segment for 1, a named narrow group for 5); where the condition does not yet hold, write 成立条件は未成立 with the step that would check it. Set the recheck: date, the buyer evidence to gather, the named owner, and the triggers (price change, rival move, perception shift) that force an earlier recheck. Branches: the owner asks for a placement from internal quality scores, the output records the request and states that the clock places from buyer evidence only; the evidence puts the offer in a failure position, the output states it plainly and names leaving it as the owner's decision.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-023-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

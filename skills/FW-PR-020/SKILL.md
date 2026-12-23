@@ -1,0 +1,80 @@
+# SKILL: FW-PR-020 Contrast, Affinity and Visual Progression v0.1.2
+
+## F1 Header block
+FW ID: FW-PR-020 | Framework: Contrast, Affinity and Visual Progression (the Principle of Contrast and Affinity, visual progressions, and the three choices per visual component) | Author credit: Bruce Block, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-PR-020 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Bruce Block, The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media (Routledge, third edition, 2021), Chapters 1, 2, and 9 read first hand. Chapters 3 to 8 and Chapter 10 are not held and no element of this skill rests on them. No page claim is made beyond the printed pagination of the chapters actually read.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a visual structure plan for one named picture or sequence of pictures, specified at F3. It decides the story's intensity shape, the treatment of each of the seven visual components (constant, progression, or contrast and affinity), the contrast and affinity placements, the visual exposition, the visual climax, and the resolution. It does not write the story or the offer, does not prescribe a palette, a type scale, or a layout grid, does not teach shooting or editing technique, and never promises an audience reaction or a business result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the story deciding, state listing, and graph drawing steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Bruce Block, The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media, Routledge, third edition, 2021 (first edition Focal Press 2001; second edition 2008; ISBN 9781315794839 ebook); text layer read 2026-12-20 from two publisher side PDFs saved in the lane folder (the publisher preview carrying Chapters 1 and 2; Routledge's own Chapter 9 download). Confirmation [P]: Routledge's catalogue page for the third edition, read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, contrast ratio, or effect size for visual intensity is supplied by the pinned source, and no run states one; counts in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の作品または画像の並びの名前、媒体（チラシ、ページ、写真の並び、短い動画など）、作る人と決める人の名前、適用を始める日。
+2. 決めること：この作品の視覚の強さを、物語の流れに合わせてどう上げ下げするかを一文で書く。やらないことも同じ行に書く。
+3. 物語の強さの流れ：作品が伝える話を、提示（始まりに必要な事実）、葛藤（困りごとや対立が強まる部分）、山場（一番強い瞬間）、解像（収まる部分）に分け、それぞれの強さを弱い、ふつう、強いの言葉で書く。話の分け方がまだ決まっていない作品は「未定義」と書き、話を先に決める手順を置く。
+4. 成分ごとの選択：7つの視覚成分（空間、線、形、明暗、色、動き、リズム）それぞれについて、一定（変えない）、漸進（少しずつ変える）、対比と親和（強さの上げ下げで組む）のどれで扱うかを書き、始まりの状態、終わりの状態、強さが一番高くなる場所を書く。変えない成分も「一定」と明記する。
+5. 対比と親和の置き場：対比（違い）を置く場所と成分、親和（似せて落ち着かせる）を保つ場所と成分を、作品の場面や画面ごとに書く。対比は山場に集め、全面にばらまかない。
+6. 視覚的提示：作品の始まりで、見る人に覚えてもらう決まり（どの成分が何を意味するか）を書く。決まりが始まりで示されていない成分は、途中で意味を持たせない。
+7. 強さの山：物語の山場に対応する視覚の山を、どの成分のどの変化で作るか書く。山に使わない成分を名前で挙げ、一定に保つことを書く。
+8. 解像：山の後に、親和を使って強さをどう下げるかを書く。始まりの状態に戻す場合は、そのことも書く。
+9. 確かめ方：物語のグラフと成分ごとのグラフを上下に並べて描くこと、変化する成分すべてに物語側の理由があること、変えていない成分の一覧があること。この3つで確かめる、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Bruce Block『The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media』（Routledge、第3版、2021年）。コントラストは視覚の強さを高め、アフィニティは視覚の強さを弱める。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 物語のグラフが、成分の選択より先に、依頼主の事実で書けているか。書けていない場合は「未定義」とし、話を決める手順が先に置けているか。
+2. 7つの成分すべてに、一定、漸進、対比と親和のどれで扱うかが名前で書けているか。変えない成分も「一定」と明記できているか。
+3. 漸進にした成分すべてに、始まりの状態と終わりの状態が書けていて、終わりの状態が山場に届いているか。
+4. 対比は、置く場所と、対比させる2つの状態と、成分の名前が書けているか。対比が全面にばらまかれていないか。
+5. 親和を保つ場所と、似せる状態が書けているか。親和が「何も決めていない」の言い換えになっていないか。
+6. 視覚的提示で、後半に使う成分の意味が始まりで示せているか。始まりで示していない意味を途中で使っていないか。
+7. 視覚の山が物語の山場の上に置けているか。山に使わない成分が名前で挙がり、一定に保たれているか。
+8. 解像で、親和を使って強さを下げる方法が書けているか。作品が最大の強さのまま終わっていないか。
+9. 物語のグラフと成分のグラフを並べて確かめることが書けているか。数字や、見る人の反応や商売の結果を約束していないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+CRAP layout principles (contrast, repetition, alignment, proximity), a different system sharing one word, never imported; color theory systems, typography rules, and grid or layout systems (no palette, type scale, or grid is prescribed or chosen); Gestalt grouping laws and other perception taxonomies as method; story writing itself (plot, character, dialogue), which is an input, never the output; editing technique, camera technique, and software operation; audience measurement and marketing effect claims (no response rate, inquiry increase, or sales effect); guaranteed quality or guaranteed audience reaction of any kind.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output redesigns the piece's colors or layout as decoration, invents a story the client has not supplied, or promises that the plan will draw more customers.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing CRAP, a color system, or a layout grid); D11 binds on the ten F3 items in order, in particular the story flow item and the graph check item; D17 binds on any intensity claim declared settled without its story beat and component states; D19 binds on invented story beats, invented audience reactions, and any promised result; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them (the framework's own graphs are part of item 9, not a replacement field set).
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not spread contrast everywhere; do not design the visuals before the story is decided); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: コントラスト is 違い at first use, then used consistently; アフィニティ is 似せてそろえること; 視覚の強さ is 見た人が受ける強さ; 漸進 is 少しずつ変わっていくこと. Where the framework output leaves the story 未定義, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Write the story graph first from the case facts: exposition, conflict, climax, resolution, with the intensity of each part. If the story cannot be stated, the output is the story deciding step with an owner, and nothing is designed. List the seven components and each one's current state in the piece as it stands; a component that cannot be judged from the material is written as unjudged. Choose per component: constant, progression, or contrast and affinity, each tied to a story beat; a component with no story motivation stays constant and is listed. For each progression write the start state and the end state and check the end lands at the climax. For each contrast write the two states contrasted and the exact place the spike sits; contrast is gathered at the climax, never spread over the whole piece. Write the visual exposition: the rules the opening establishes; no component is given a meaning later that the opening never set up. Build the visual climax on the story climax with the fewest components that carry it, naming the components deliberately held constant at the peak. Build the resolution: which components return to affinity, and to which states. Draw the graphs, story on top, one graph per changing component below, constants as a list, and state the recheck of the finished piece against them. Branches: the client asks for maximum impact everywhere, the output records the request and states that contrast everywhere leaves no peak and contradicts the framework; the piece is a single still picture, the plan is written for one frame, with the build arranged inside the frame in the order the eye moves, and the output says so.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-PR-020-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

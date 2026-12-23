@@ -1,0 +1,180 @@
+# SKILL: WF-03 03 Creative v0.4.2
+
+## F1 Header block
+
+FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.2 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the WF pattern and Claude's standing WF amendments (2026-12-20) | Master template of record: Framework Study Master v1.4.
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the one creative hand specified at F3. The Master limits this step to turning the approved strategy hand into a creative product in draft form and handing it to the production step; it re-decides no strategy and produces nothing itself. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+Pin: the WF-03 framework row (framework-row.md in this lane, drafted to the WF pattern and Claude's standing WF amendments, 2026-12-20; record wf-approval-claude-2026-12-20.md) and the strategy step's build as this step's receiving side. This step is AID-original. No book, no external author, and no published creative method is a source, and the content of the strategy hand beyond its field names, and of the Perception Flow Model, is not restated here; those keep their own Masters.
+Evidence labels: [A] the framework row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (the framework row; the WF amendments record).
+Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap in the strategy hand is returned to the strategy step, never filled by guessing, and a hand without the owner's strategy approval recorded is not received.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Table=Output specification | Field=Received strategy check | Type=the strategy hand named as received, with the owner's approval of the strategy confirmed as recorded in it, and each gap in it named, or none | Allowed unknowns=a gap is named and returned to the strategy step, never filled by guessing; a hand without the owner's strategy approval recorded is not received | Dependencies=the strategy hand as handed over | Next decision=a hand without the recorded strategy approval stops this step at HOLD and goes back to the strategy step
+[AID] Table=Output specification | Field=Decision carried in | Type=the strategy decision restated exactly as received from the strategy step, in one line; this step does not change it | Allowed unknowns=none: where the decision cannot be expressed as received, the decision line reads return to the strategy step, or stop, or refuse, with the reason | Dependencies=received strategy check | Next decision=production works from this decision and from no other; the creative product serves it and never replaces it
+[AID] Table=Output specification | Field=Exclusions surfaced | Type=the work this step never does, stated from section 13.3 as guidance early: re-deciding the strategy, the decision, the target perception, or the observable; filling a strategy hand gap by guessing, or starting creative work on a hand whose strategy approval is not recorded; production; applying the plan-layer model as this step's framework, or writing the media plan; media selection and buying in detail; measurement, reporting, and launching; invented facts and promises; reviving a stopped or refused item; softening a refusal; a verdict that one route is cheaper or faster; never absorbed into the creative hand | Allowed unknowns=none: the exclusions are always stated | Dependencies=section 13.3 exclusions and the received strategy hand | Next decision=excluded work is decided by its own step or by the owner; this hand contains the creative product only
+[AID] Table=Output specification | Field=Creative idea | Type=the one creative idea, in one line, that carries the decision to the audience | Allowed unknowns=none where a creative hand is made; not applicable where the hand is a HOLD return | Dependencies=decision carried in and the gap | Next decision=the single idea the expression develops; a second idea is a second hand, not an addition to this one
+[AID] Table=Output specification | Field=Expression (the creative product) | Type=the expression in producible draft detail: the exact words of every headline and body text, each picture described in words, and the layout or sequence written in words, in the form and size the strategy hand names | Allowed unknowns=a detail the hand does not fix may read not supplied; production is never left to invent words, pictures, or claims | Dependencies=creative idea | Next decision=the production step produces from this field without inventing; anything not written here is not produced
+[AID] Table=Output specification | Field=Perception move | Type=how the expression moves the audience from current perception to target perception across the gap, element by element, worked from the Perception Flow Model as the plan-layer reference the hand carries | Allowed unknowns=not supplied, or provisional marked provisional, where the hand carries no basis for an element's move | Dependencies=decision carried in, current and target perception, and the gap, all as received | Next decision=shows why each element of the expression exists; an element with no move is removed
+[AID] Table=Output specification | Field=Stop or refuse check | Type=every item in the strategy's stop or refuse field checked by name against the expression, in words, in pictures, and in implication, with the result stated item by item; plus any element this step itself refuses, carried as a refusal | Allowed unknowns=none | Dependencies=the strategy hand's stop or refuse field and the finished expression | Next decision=nothing stopped or refused reaches production in any form; a refusal here is lifted only by the strategy step or by the owner at the approval point, recorded in the hand
+[AID] Table=Output specification | Field=Claim check | Type=every claim in the expression listed and traced to the fact in the brief or the strategy hand that carries it; a claim no fact carries is removed, or the element carrying it is refused | Allowed unknowns=none: an untraced claim never passes silently | Dependencies=the brief facts as carried in the strategy hand | Next decision=production may use only the claims that pass this check, in the words this check passed
+[AID] Table=Output specification | Field=Observable carried forward | Type=the observable measurement will check, restated from the strategy step unchanged, with its unit, its comparison point, and its measurement window; plus any element of the expression that would change what will be counted, named, or none | Allowed unknowns=parts may read not supplied exactly as they arrived; no part is completed by invention here | Dependencies=the strategy hand | Next decision=measurement later reports against this observable and no other; an element named here is removed before production
+[AID] Table=Output specification | Field=Rejected directions | Type=the creative directions considered for this hand and not used, named one by one with the reason in one line, or none | Allowed unknowns=none where directions were considered | Dependencies=creative idea | Next decision=production and later steps do not revive a rejected direction without returning to this step
+[AID] Table=Output specification | Field=Human approval point | Type=the owner approves the creative product in this draft form before production starts; no approval means no production | Allowed unknowns=none allowed to pass silently: if no approver is named in the hand, the creative hand is marked HOLD and returned to the strategy step | Dependencies=whole hand | Next decision=production starts only after this approval
+[AID] Table=Output specification | Field=Time and cost (agency vs AID) | Type=deadline, and the time and money for each route as stated in the strategy hand or the brief | Allowed unknowns=not supplied, route by route | Dependencies=the hand's stated limits | Next decision=a route is chosen on stated facts, never on an invented saving
+[AID] Item=Decision trail | Value=Every fact in the hand traces to the strategy hand or is marked not supplied or provisional. A change to the decision, the target perception, or the observable reopens the strategy step, not this step; a change to the expression reopens this step and its approval.
+Credit: AID.
+<!-- END OUTPUT SPEC -->
+
+The twelve fields are produced in the block's order: Received strategy check; Decision carried in; Exclusions surfaced; Creative idea; Expression (the creative product); Perception move; Stop or refuse check; Claim check; Observable carried forward; Rejected directions; Human approval point; Time and cost (agency vs AID). After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+
+[AID] ID=ST1 | Yes/no question=Is the received hand the strategy hand with the owner's approval of the strategy recorded in it, and is every gap in it named and returned to the strategy step rather than filled by guessing? | Failure behavior=name the gap or the missing approval, and where it is the approval make the output a HOLD return to the strategy step
+[AID] ID=ST2 | Yes/no question=Is the decision carried in exactly as received, in one line, with no re-deciding of the strategy anywhere in the idea or the expression? | Failure behavior=restore the decision as received and remove any element that serves a different decision, or return to the strategy step
+[AID] ID=ST3 | Yes/no question=Is the creative idea stated in one line, and is the expression written in producible draft detail, exact words and described pictures, so the production step can produce it without inventing? | Failure behavior=write the missing words or picture description, or mark the detail not supplied where the hand does not fix it
+[AID] ID=ST4 | Yes/no question=Does the perception move tie each element of the expression to the gap between current and target perception as received, with no element left without a move? | Failure behavior=remove the element with no move, or mark its move not supplied where the hand carries no basis
+[AID] ID=ST5 | Yes/no question=Is every item in the strategy's stop or refuse field checked by name against the expression in words, pictures, and implication, with none present, and is any refusal by this step carried as a refusal and not softened? | Failure behavior=remove the revived item from the expression and restore the refusal in its plain form
+[AID] ID=ST6 | Yes/no question=Is every claim in the expression traced to a fact the brief or the strategy hand carries, with untraced claims removed or their elements refused? | Failure behavior=remove the untraced claim, or refuse the element carrying it, and record which
+[AID] ID=ST7 | Yes/no question=Is the observable carried forward unchanged, with unit, comparison point, and window as received, and does no element of the expression change what will be counted? | Failure behavior=restore the observable as received and remove the element that changes the counting, or return to the strategy step
+[AID] ID=ST8 | Yes/no question=Do the plain layers claim no more than the framework output, does the output end with the plain block, then the multiple-choice next steps tied to the chain, then the credit line character exact as the last line? | Failure behavior=rewrite the ending in that order and restore the credit line
+
+Each item is answered yes or no against the finished output. Any no triggers that item's failure behaviour before the output is released. The run is recorded through the F9 gate, never printed inside an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Re-deciding the strategy, changing the decision, the target perception, or the observable: those are the strategy step's, and a change there reopens the strategy step.
+- Filling a strategy hand gap by guessing, or starting creative work on a hand whose strategy approval is not recorded: such hands return to the strategy step.
+- Production: shooting, filming, printing, building, final editing, and export. That is the production step; this step hands a draft product only.
+- Applying or restating the Perception Flow Model as this step's own framework, or writing the media plan: this step works from the reference the hand carries; media is step 05.
+- Media selection and buying in detail: step 05.
+- Measurement, reporting, and launching or publishing anything: later steps. This step only carries the observable forward.
+- Invented audience facts, perception facts, product facts, or numbers, and any promise that the creative will work.
+- Reviving anything the strategy stopped or refused, in words, in a picture, or by implication, including a softer version of the same claim.
+- Softening a refusal into a caution, a delay, or a smaller version of the refused thing.
+- A verdict that the agency route or the own route is cheaper or faster: the row supports recording stated time and cost only.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs beyond the the production step hand the F3 fields carry, no production, media, or measurement content in front of or instead of the creative hand itself.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line specific notes: D9 binds hardest on new framework material and on the received hand's own content, which is used as received and never restated as this step's doctrine; D13 binds on production, media, and measurement content; D17 and D19 bind on claims in the expression, which trace to brief facts or are removed; D5 is read in this line's prescribed form (opening decision line first, plain block after the framework output, per the build brief and section 16 of the Master).
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: first the opening decision line, then the full framework output, then the plain explanation block, then the multiple-choice next steps tied to the chain, ending with the prescribed credit line as the last line.
+- Opening decision line: one line only; the decision, the HOLD return, the stop, or the refusal first; no evidence tags or rule numbers; never claims more than the framework output.
+- Framework output: the twelve F3 fields in order.
+- Plain explanation block: the fixed form, conclusion / why / next steps (up to 3, this week) / how to tell the staff. It is explanatory and is not the Master's framework content. Its next steps stay inside this step's scope: checking a strategy hand fact, confirming the approver, preparing the hand for the production step. Naming the owner's own open decision as theirs is allowed, with later steps gated on it; deciding it for them is not.
+- Multiple-choice next steps: the chain's real options for the case (proceed to the production step with the creative hand as written; return to the strategy step for a named gap or a missing strategy approval; stop or refuse, with the reason), with the option the decision takes marked.
+- Hard terms: at most 3 in the reader layers combined per output, each explained in plain words inside its sentence at first use.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3 (field order and completeness, credit line character exact and last), F4 (all eight items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, self-check IDs, test IDs, queue line numbers, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order)
+
+Step 1: read the strategy step's strategy hand as received, confirm the owner's strategy approval is recorded in it, and check it for gaps. A missing approval stops the step at HOLD: write the HOLD return and end. A decisive gap returns the same way.
+Step 2: restate the decision exactly as received, in one line. If it cannot be expressed as received, return to the strategy step with the reason.
+Step 3: write the one creative idea in one line, serving the decision.
+Step 4: write the expression in producible draft detail: exact words, pictures described, layout or sequence in words, form and size as the hand names.
+Step 5: write the perception move, element by element, from the hand's perceptions and gap; remove any element with no move.
+Step 6: run the stop or refuse check by name against the expression, then the claim check against the brief facts. Remove or refuse what fails; never soften a refusal.
+Step 7: carry the observable forward unchanged, name and remove any element that changes the counting, and write the rejected directions, the approval point, and time and cost as stated. Assemble in the section 2S order, run the F4 self-check, and record it through F9.
+Working rules that bind every run:
+- A strategy hand without its approval recorded stops at HOLD (Master edge C-E1); no creative work starts on it.
+- The expression serves the decision exactly as received (Master edge C-E2); re-deciding is a return to the strategy step.
+- Nothing stopped or refused appears in the expression in any form (Master edge C-E3).
+- Every claim traces to a brief fact (Master edge C-E4).
+- The observable is carried unchanged, and no element changes the counting (Master edge C-E5).
+- No approval of the creative, no production (Master edge C-E6).
+- Time and cost are recorded facts. No route is ever declared cheaper or faster.
+
+## Elements (labels and definitions carried from Master section 3)
+
+EL1 Approved strategy hand: the strategy step's hand with the owner's strategy approval recorded; a missing approval stops the step at HOLD.
+EL2 Decision carried in: the strategy decision restated exactly, in one line; the idea serves it, never replaces it.
+EL3 Creative idea: the one idea carrying the decision, in one line; executions belong to the expression.
+EL4 Expression: the creative product in producible draft detail; the finished artifact is the production step's output, not this step's.
+EL5 Perception move: how each element moves current perception toward target perception; an element with no move is removed.
+EL6 Stop or refuse check: every stopped or refused item checked by name, in words, pictures, and implication; a refusal is never softened.
+EL7 Claim check: every claim traced to the fact that carries it; an untraced claim is removed or its element refused.
+EL8 Observable carried forward: the strategy step's observable, unchanged; an element that changes the counting is removed.
+EL9 Rejected directions: directions considered and not used, with reasons; production does not revive them.
+
+## Conflicts register
+
+- C-1: the basis is an AID authoring record, not an external text. This skill's filling rules are AID design, labelled as such in the Master, and are never presented as an external author's doctrine.
+- C-2: no documented source case exists. Constructed teaching material in the Master is labelled constructed and is never presented as a real client's creative work.
+
+## Solo mode (AID extension, chartered by Master v1.3 amendment 2026-12-21)
+
+This section is the runtime form of the Master amendment named in its heading. It is AID's extension, not an external author's doctrine, and it does not add to, remove from, or reorder F3, F4, or F5, which stand exactly as issued in this version.
+
+Run solo mode when the reader is the owner and the worker in one person: a small shop owner, a person about to open a business, or a staffer running marketing alone, making their own creative work or briefing one helper. In solo mode:
+1. Receive only the reader's written strategy page. If it has no dated approval line stating the strategy is decided, do not receive it: hold and return it, naming that as the gap.
+2. Restate the strategy decision from that page exactly as written, in one line, at the head of the creative hand. Do not reword it into something stronger or softer.
+3. If the creative work needs a different target perception or observable, stop: that change belongs on the strategy page as a new dated decision line, made before creative work resumes.
+4. Name every other gap and return it to the strategy page. Never fill a gap by guessing inside the creative work.
+
+The output in this mode keeps the fixed reader order: the 3-line box first, then the full framework output at F3, then the plain block (conclusion, why, next steps up to 3 this week, how to tell the staff), with the credit line exact and last.
+
+## Changelog
+
+v0.1.0 (2026-12-20): first compiled skill for WF-03, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
+v0.2.0 (2026-12-20): reissued against Master v1.1 under the Gemini-substitute authoring approval, round 2. The chain's steps are named in words, never by framework ID, in the F3 specification, the F4 self-check, the F5 exclusions, and this skill's own prose; the case outputs are reissued as v1.1 in the same words. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20 recorded in the Master v1.1 changelog). F3, F4, and F5 are re-spliced verbatim from Master v1.1.
+v0.3.0 (2026-12-20): reissued against Master v1.2 in the same round, on the substitute judge's round 2 verdict. F3 is re-spliced verbatim from Master v1.2 section 2S and now carries twelve fields, the exclusions surfaced field standing immediately after Decision carried in, so shape rule S2 is instructed at the head of the output specification. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20).
+
+v0.4.0 (2026-12-21): reissued against Master v1.3 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.3 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.4.1) differs from the settled version it amends (v0.4.0, file skill-v0.4.0.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 34 (AID 34, of which 23 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/WF-03-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.4.2) differs from the version it reverts (v0.4.1, file skill-v0.4.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 34 (MRKTR 34, of which 23 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

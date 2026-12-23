@@ -1,0 +1,80 @@
+# SKILL: FW-SC-009 Generic Strategies (Porter) v0.1.2
+
+## F1 Header block
+FW ID: FW-SC-009 | Framework: Generic Strategies (overall cost leadership, differentiation, focus), Michael E. Porter | Author credit: Michael E. Porter, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-009 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors (The Free Press, 1980), Chapter 2, "Generic Competitive Strategies", printed pages 34 to 46, read first hand in full in the retrieved full text on 2026-12-20. One marked exception: the 1985 restatement in Competitive Advantage (advantage type by scope, with the named cells cost focus and differentiation focus) is SECONDARY, cross-checked in secondary sources only; it is never a required output field and is never presented as read from Porter. No element of this skill rests on an unread chapter.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a position diagnosis and a single generic strategy choice for one named business in one named industry, specified at F3. It diagnoses the cost position, the uniqueness buyers perceive, and the scope, each on evidence; it chooses exactly one primary target (for focus: the target and the advantage type inside it); it checks the business's activities and arrangements against that choice; it names refusals and the chosen strategy's risks. It does not analyse the industry's structure, does not produce a five forces verdict, does not plan pricing, product, or organizational implementation, and never promises returns. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, evidence gathering, consistency checks, and the owner's own choice named as the owner's. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors, The Free Press, first edition 1980, Chapter 2, pp. 34 to 46; full text layer read 2026-12-20 through the retrieved archive.org record, title page, copyright page, and contents verified from the text itself. Evidence labels: [A] the pinned chapter, [C] a documented case in the source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. SECONDARY marks the 1985 restatement wherever it is mentioned. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 分からない, never filled in. No numeric threshold for choosing a strategy is supplied by the pinned source, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の事業の名前、業種、決める人の名前、適用を始める日。
+2. 決めること：この事業がどの戦い方を選ぶかを一文で書く。今の位置の診断の結論も同じ行に書く。やらないことも同じ行に書く。
+3. 今の位置の診断：競合と比べたコストの位置（根拠つき）、お客さんが他と違うと感じている点（根拠つき）、対象の広さ（業界全体か、特定の相手だけか）の3つを書き、それぞれ分からない点は分からないと書く。3つがそろわない事業は「中間に挟まれている」かどうかを、この項目で判定する。
+4. 選ぶ戦略：コストリーダーシップ、差別化、集中のうち、主な狙いとして1つだけを書く。集中の場合は、対象（どの買い手の集まりか、どの商品の範囲か、どの地域か）と、その対象の中で取る優位（低コストか、他と違う点か、両方か）も書く。選ばなかった2つと、それぞれ選ばなかった理由も書く。
+5. 整合の点検：選んだ戦略に合わせて、事業の活動と組織の決まり（コストの管理の仕方、部門のつなぎ方、評価とごほうびの決め方）が合っているかを点検し、合っていないものを名前で挙げる。
+6. 捨てること：選んだ戦略と両立しないものを名前で挙げる（例：コストを狙うのに商品の種類を増やし続けること、他と違う点を狙うのに一番安い店の値段に合わせること、集中するのに対象の外の大きな注文を受けること）。
+7. 中間に挟まれる兆候：今の位置の診断で見つかった兆候（コストの優位もなく、他と違う点もお金になっていない、など）を書く。兆候がない場合は、ないと書く。
+8. リスクと見直しの条件：選んだ戦略に伴うリスクを、出典の挙げる形で書き、どの観察があったら選び直しを始めるかを書く。数字のしきい値は作らない。
+9. 記録の項目：診断の日、コストの位置の根拠、独自性の根拠、対象の範囲、選んだ戦略、捨てたもの、整合の点検の結果、見直しの条件。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Michael E. Porter『Competitive Strategy: Techniques for Analyzing Industries and Competitors』（Free Press、1980年）第2章。一般戦略は、コストリーダーシップ、差別化、集中の3つである。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. コストの位置、買手に感じられている独自性、対象の広さの3つが、根拠つきか「分からない」つきで書けているか。
+2. 主な狙いとして選んだ戦略が1つだけになっているか。集中の場合は、対象と、その中での優位の型が書けているか。
+3. 選ばなかった2つの戦略と、それぞれの理由が書けているか。
+4. 安い値段とコストリーダーシップを取り違えていないか。作り手の自己評価だけで差別化を言い切っていないか。
+5. 整合の点検で、実際の活動と組織の決まりを名指しできているか。別の戦略に合う決まりを、矛盾として挙げられているか。
+6. 捨てることが名前で挙がっているか。
+7. 中間に挟まれる兆候が、診断から書けているか。ない場合は「ない」と書けているか。
+8. 選んだ戦略のリスクと、選び直しを始める観察が書けているか。数字のしきい値を作っていないか。
+9. 利益や売上などの結果を約束していないか。出典にない数字を作っていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+The five forces analysis method (Chapter 1 of the pinned book; the setting, never this skill's output, and no industry attractiveness verdict is produced); the value chain (a 1985 construction, not in the held chapter); the 1985 named cells cost focus and differentiation focus as required fields (SECONDARY naming; the output uses the 1980 statement of focus, the advantage type inside the target); best-cost and hybrid strategies as a fourth option (not Porter's position in the held chapter; never offered as a choice); strategic group mapping and competitor analysis as methods (neighbouring chapters, not imported); pricing, product, and organizational implementation planning (the skill names inconsistencies and refusals; it does not plan campaigns, redesigns, or restructurings); guaranteed outcomes of any kind (no above-average return, share gain, or profit figure is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output sets a price, designs a product, plans a restructuring, or promises that profit will recover by any amount or date.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing a five forces verdict, the value chain, or a hybrid strategy as a choice); D11 binds on the ten F3 items in order, in particular the per-element diagnosis with evidence states and the risks item; D17 binds on any strategy declared chosen without its per-element evidence, and on any position declared settled where the evidence is marked unknown; D19 binds on invented cost facts, invented buyer perceptions, and any promised return; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them; D2 to D4 (positioning classes) bind in this line's form: the chosen strategy must be identifiable as the output's first decision content, the scope must be named concretely enough to function as a target, and a claimed uniqueness must be a buyer-valued difference, not a temporary convenience.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not chase two primary targets; do not mistake a low price for a cost position); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: コストリーダーシップ is 競合より安く作れる位置 at first use, then used consistently; 差別化 is お客さんが「ここだけ」と感じて、その分のお金を払うこと; 集中 is 相手を絞り、その相手には誰よりも合うようにすること; 中間に挟まれる is どれも一番でない状態. Where the framework output leaves a position 分からない or a choice not yet made, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive calls of any kind.
+
+## Procedure (Master section 7 order)
+Name the business, its industry, and its competitors from the case facts; fix the scope as actually practised. Diagnose the cost position against named competitors on the evidence supplied, writing unknown where no evidence exists, with the step that would settle it. Diagnose perceived uniqueness on buyer-side evidence; an internal quality claim without buyer evidence is written as unproven. Judge the present state: if neither a cost advantage nor a paid-for uniqueness is achieved in the practised scope, the diagnosis is stuck in the middle, stated as such. Choose exactly one strategy as the primary target, resting the choice on the firm's capabilities and limitations and on which position competitors can least replicate; for focus, name the target and the advantage type inside it. Run the consistency check: list the activities and arrangements that fit another strategy, as inconsistencies with owners to resolve. Name the refusals. Write the chosen strategy's risks in the Master's listed forms and the observations that reopen the choice. Branches: cost or buyer evidence missing, the output delivers the diagnosis with the unknowns named and records the choice as not yet made, with its owner; the owner claims two primary targets, the output records the claim, states the framework's position, and diagnoses on the evidence; evidence shows a genuinely held dual advantage, both facts are recorded and the diagnosis is not forced.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-009-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

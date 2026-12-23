@@ -1,0 +1,130 @@
+# SKILL: MT-019 Behaviour-first KPI rules v0.1.2
+
+## F1 Header block
+
+FW ID: MT-019 | Framework: Behaviour-first KPI rules (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-019 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the KPI record specified at F3. It sets the final KPI as a behaviour indicator, keeps exposure counts supporting or refused, and names the counting method. It chooses no action, no channel, and no target value. The plain-explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as record keeping and checks for the counting method.
+
+## F2 Source pin and evidence discipline
+
+- Pin: custody extract TT-19 (internal/fidelity-queue/expansion-sources/custody-47/MT-RULES/TT-19.md), whose Question field carries the rule text and whose Original file field names references/originals/native/brand_holotype_perception_flow_framework.md; held primary read at line 180 (the rule), line 386 (the vanity KPI quality check), and lines 142, 166, and 188 (behaviour evidence examples and the source's worked example).
+- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule in the Master carries its locator.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, and never resolved by promoting an exposure count.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+見出しは「KPIの設定」とする。次の項目を、この順番で、すべて1回ずつ書く。
+必要なパーセプションと望ましい行動：この測定が仕える、必要なパーセプション（お客さんに生まれてほしい受け取り方）と、望ましい行動（続けてほしい行動）を、ケースにある言葉で書く。ケースにない行動を足さない。
+最終KPI：望ましい行動が起きたこと、続いたことを示す行動指標を1つ、最終KPIとして書く。何が起きたら1件と数えるかと、数える期間を書く。期間がケースにない場合は「材料なし」と書き、足りない材料を名指しする。数値目標はケースにない限り書かない。
+補助として見る数字：最終KPIの読み解きに役立つ数字がケースにある場合だけ、1つずつ「補助」と分かる形で書く。補助の数字は、最終KPIの代わりにしない。
+最終KPIにしないもの：ケースに出てくる広告表示回数、いいね、視聴回数、接触数などの数字を名指しし、最終KPIにしない理由を書く。ただし、その数字自体がこの測定の目的である場合は、その旨を書いて例外として扱う。例外に当たらない場合は、例外を使わない。
+測り方：最終KPIを、誰が、いつ、何の記録から数えるかを書く。記録がケースにない場合は「材料なし」と書き、足りない記録を名指しする。
+まだ決めないこと：この設定で決めていないことと、足りない材料を書く。
+出典行：最後に次の1行をそのまま書く。
+出典：Marketer originals（Brand Holotype / Perception Flow）「メディア／媒体・接点とKPI：行動指標を優先するKPI規則」、Methods Index TT-19。
+<!-- END OUTPUT SPEC -->
+
+The items are produced in the block's order, each exactly once, and the credit line (出典行) is the framework output's last element, character-exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
+
+SC1. Are the needed perception and the desired behaviour written in the case's words, with nothing added?
+SC2. Is the final KPI a behaviour indicator that counts the desired behaviour, or observable evidence of the needed perception?
+SC3. Does the final KPI state what counts as one occurrence, and the counting period as supplied or marked not supplied with the missing material named?
+SC4. Is every supporting number labelled supporting only, and does none of them carry the success judgment?
+SC5. Is every exposure count in the case named and refused as final KPI, with the reason, and is the exception applied only where the count itself is the objective, and recorded when applied?
+SC6. Is the counting method written (who, when, from which record), or marked not supplied with the record to start named?
+SC7. Does no invented target, threshold, benchmark, number, or result appear anywhere in the output?
+SC8. Does the output end with the prescribed credit line, character-exact, printed once?
+
+Each item is answered yes or no against the finished output. Any "no" is repaired before the output goes anywhere. The run is recorded through the F9 gate, never printed inside an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Choosing the action, the channel, or the material being measured (channel choice is MT-018).
+- Setting numeric targets, thresholds, or budgets.
+- Building dashboards, reports, or analytics setups beyond naming who counts what from which record.
+- Importing another framework's KPI taxonomy or funnel stages.
+- Treating platform-supplied metrics as final KPIs by default.
+- Measuring staff performance or anything outside the stated perception and behaviour.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no tactic or execution brief in front of or instead of the framework's own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line-specific notes: D17 binds hardest here, because a success judgment carried by a supporting number is exactly the failure this method exists to prevent. D19 binds on invented targets. D9 binds on imported KPI taxonomies.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: ① the 3-line box first; ② the full framework output, exactly in the F3 specification, ending with the prescribed credit line; ③ the plain-explanation block.
+- 3-line box: three lines only; at most 2 numbers, each a case fact also stated in ②; no evidence tags or rule numbers; never claims more than ②, and a not supplied period or record stays not supplied.
+- Plain-explanation block: the fixed form, 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方. It is explanatory and is not the Master's framework content. Its next steps stay inside the Master's scope: starting or checking the counting record, and asking the owner to decide the counting period or a target, named as the owner's decision. Deciding a target in the framework's place is not allowed.
+- Framework output: the heading KPIの設定, then the F3 items in order, each once, then the credit line character-exact as the last element.
+- Jargon: at most 3 hard terms across the reader layers per output, each explained in plain words at first use. KPI is explained as いちばん大事な測り方 at first use in reader layers.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3 (item order, one count each, credit line character-exact), F4 (all eight self-check items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7)
+
+1. Write the needed perception and the desired behaviour, in the case's words.
+2. Name the final KPI as a behaviour indicator: what counts as one occurrence, and the counting period as supplied or not supplied.
+3. List the supporting numbers the case offers, each labelled supporting only.
+4. Name every exposure count the case offers, refuse each as final KPI with the reason, and apply the exception only where the count itself is the objective.
+5. Write the counting method: who counts, when, from which record, or not supplied with the record to start named.
+6. Write what is not decided yet and what material is missing.
+7. Run the F4 self-check and record it through F9. Never print it.
+Working rules: no desired behaviour stated means no KPI is set; the output states what is needed first. An exposure count is never promoted to fill a counting gap. No target value is ever written unless the case supplies the owner's own target.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for MT-019, built against Master v1.0. F3 is the Master's section 2S block, verified by extraction comparison at Gate 1; F4 is the Master's section 13.1 list in full.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-019-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

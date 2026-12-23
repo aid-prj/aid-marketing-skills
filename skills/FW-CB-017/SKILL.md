@@ -1,0 +1,148 @@
+# SKILL: FW-CB-017 Scientific Advertising v0.1.0
+
+## F1 Header block
+
+FW ID: FW-CB-017 | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: Claude C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-017 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder, Drive Doc ID recorded in the build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the Scientific Advertising output specified at F3 with its reader and sale task, reason-why claim set, headline audit, full story check, service and offer, specificity audit, test plan and hold line. The Master limits the framework to one message for one reader and its keyed test. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin: Claude C. Hopkins, Scientific Advertising (1923, Lord & Thomas), held primary retrieved by the title-plus-pdf route and verified genuine (title page, copyright line 1923 Lord & Thomas, readable text layer, 21 chapters in the original order, reprint pagination p.5 to p.77). Rules are pinned by chapter: ch.1 (laws from traced tests), ch.2 (salesmanship in print), ch.3 (offer service), ch.4 (mail order measurement), ch.5 (headlines), ch.6 (psychology, supporting), ch.7 (being specific), ch.8 (tell your full story), ch.11 (information), ch.12 (strategy, supporting), ch.13 (samples), ch.15 (test campaigns).
+- The retrieved copy is a modern reprint (RWP Group imprint). Its imprint matter is not Hopkins and is never used. No introduction or commentary by a later editor is present in the copy, and none is used. No other Hopkins work is a source for this skill.
+- Evidence labels: [A] held primary, [I] interpretation, [AID] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied", never filled in.
+- Paraphrase rule: this skill paraphrases Hopkins. Short chapter anchored phrases may be used to name a rule; no passage is presented as a long verbatim quotation.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+1. Reader and sale task: the one reader the message addresses, described as one person with one situation, never as a crowd or a market segment in the abstract, and the one sale or response the message exists to make, stated as an observable action. Plus the evidence state of each: case fact, provisional reading, or not supplied.
+2. Reason-why claim set: every claim the message will make, listed one by one, each with the specific fact or reason under it that the case supplies, and its state, case fact or not supplied. A claim with no specific fact under it is listed as unsupported and is not used. General praise, superlatives and platitudes are named here as removed, with the specific fact that replaces each one where the case supplies one, or marked not supplied where it does not.
+3. Headline audit: the headline, or the headline task where no headline is supplied, checked on one point only, whether it picks out the one reader in item 1 by the interest or reason that reader has, and does not merely attract a wider crowd. A headline that could address anyone is marked as failing this audit.
+4. Full story check: the complete set of appealing claims the message must carry in this one reading, because the reader is not assumed to read a second message. Claims are not split across a series. Any important claim the case supplies that the message omits is named here as omitted.
+5. Service and offer: what the message offers the reader as service, wanted information, a sample, a trial, or a way to prove the claims at no cost or risk to the reader, drawn only from case facts or marked not supplied. A message that only asks the reader to buy, with no service or proof route, is marked as failing this item.
+6. Specificity audit: every number, figure, name and definite statement in the message, each checked as specific and case supplied, or removed. No figure is invented, rounded into a claim, or borrowed from another business.
+7. Test plan: before any large spend, the small test that will be run first, stating (a) the keying, the coupon, code, or other mark that traces each reply or sale back to this exact message; (b) the one thing being tested, with everything else held the same; (c) the measure, cost per reply and cost per sale where the case supplies prices, otherwise the reply and sale counts to be recorded; (d) the decision rule, what result would make the message the one to scale, change, or drop, and when the result will be read. A plan that changes two or more things at once, or that cannot trace its replies, is marked as failing this item.
+8. Hold and unresolved line: every item whose evidence is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An output with no specific fact under its main claim, or with no traceable test plan, is a hold for scaling, even where the message itself may be drafted.
+出典行：最後に次の1行をそのまま書く。
+出典：『Scientific Advertising』（Claude C. Hopkins、1923年、Lord & Thomas刊）。原典に基づく。
+<!-- END OUTPUT SPEC -->
+
+The items are produced in the block's order: the reader and sale task; the reason-why claim set; the headline audit; the full story check; the service and offer; the specificity audit; the test plan; the hold and unresolved line; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
+
+  - INV1: Is the reader one person with one situation, and the sale or response one observable action?
+  - INV2: Does every claim in the reason-why set carry a specific case supplied fact, with unsupported claims named and not used?
+  - INV3: Have general praise, superlatives and platitudes been named as removed, and replaced only by case supplied specifics or marked not supplied?
+  - INV4: Does the headline pick out the one reader by that reader's own interest or reason, rather than attracting a wider crowd?
+  - INV5: Does the message tell the full story in this one reading, with no important case supplied claim omitted and none split into a series?
+  - INV6: Does the message offer service, information, a sample, a trial, or a no risk proof route from case facts, rather than only asking the reader to buy?
+  - INV7: Is the test small before large spend, keyed so replies trace to this message, changing one thing only, with cost per reply or per sale or the counts to record, and a decision rule with a reading date?
+  - INV8: Is every item filled only from case facts, with no invented figure, no modern testing method imported, and no positioning, pricing or product conclusion drawn?
+
+Each item is answered yes or no against the finished output. Any no holds the output or marks the affected item provisional, as the Master's section 8 requires. The run and its answers are recorded in the build record only.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Modern randomised A/B testing, significance levels and sample size formulas: later methods, not in the held text.
+- Positioning statements and brand strategy: upstream decisions.
+- Media selection and budget allocation beyond the small test's own spend: a different decision.
+- Pricing and product decisions: upstream.
+- Hopkins' chapters on art direction (ch.9), dealer distribution (ch.14, ch.16), naming (ch.20) and letter writing as a separate craft (ch.19): held but out of this bounded framework's scope.
+- Later authors' restatements and modern summaries of Hopkins: secondary, never a basis.
+- Negative advertising as a tactic: chapter 18 is a caution, not a method.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no media plan, no finished advertisement presented as the output, and no scaling recommendation before a test result is read. The plain block's next steps are checks and preparations inside the Master's scope, never a channel plan, a spending decision or an implementation brief.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line specific notes on the sweep for this framework: D9 binds hardest on modern statistical testing, media plans and the out of scope chapters (F5). D10 and D11 bind on the eight F3 items in order, each with its evidence state, plus the hold line. D17 binds on claims: no claim is declared settled without its case fact. D19 binds hardest of all here: an invented figure is this framework's worst failure, so every number in an output must be a case fact. D8 is answered by the Master's paraphrase rule: rules are chapter anchored paraphrases, and no long passage is presented as a verbatim quotation.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: the 3 line box first; the full framework output, unchanged in substance, ending with the prescribed credit line; the plain explanation block.
+- 3 line box: three lines only; at most 2 numbers, each a case fact; the conclusion in one sentence, one action this week naming who does what, and what to decide today if anything; no evidence tags, element IDs, edge IDs, invariant numbers or other rule numbers; never claims more than the framework output.
+- Framework output: the eight F3 items in order, then the credit line character exact as the last element.
+- Plain explanation block: the fixed form, conclusion, why, next steps (up to 3, this week, each naming who, when, what, effort and money), and how to tell staff. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, names nothing the framework output left unknown as if known, and its next steps are the checks and preparations the framework itself calls for (finding the specific fact, marking the coupon, counting the traced returns on the stated date), never a tactic, media choice or scaling decision taken before the result. A step may name a decision that only the owner can make, as the owner's, with later steps gated on it.
+- Jargon: at most 3 jargon terms in the 3 line box and the plain block combined per output, each explained in plain words in the same sentence at first use, then the same word every time.
+- Trap words: a word whose everyday meaning in the reader's trade can reverse the intended meaning is written out as the event itself in the plain layers. Named trap for this framework: a test is always written as a small trial run whose replies are counted, never left as a bare word that could be read as an examination of the reader.
+
+## F9 Internal self-check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (item order and completeness, credit line character exact), F4 (all eight invariants answered), F5 (no excluded material), F6 (nothing beyond the specified output) and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs and builder commentary never appear in reader facing output. Inside the framework output, items are named by their labels (reader and sale task, claim set, headline audit, full story, offer, specificity audit, test plan, hold line), not by element IDs.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order, with the section 11 contract)
+
+1. Name the one reader and the one sale or response, from case facts.
+2. Gather the offer facts and build the claim set, one specific reason at a time; list unsupported claims and remove them.
+3. Remove generalities and superlatives; replace each with a case supplied specific or mark it not supplied.
+4. Audit the headline against the one reader.
+5. Assemble the full story for one reading, with the service or proof offer inside it.
+6. Write the test plan before any large spend: keying, one thing tested, the measure, the decision rule and the reading date.
+7. Run small, read the traced result on the stated date, and let it decide scale, change or drop.
+8. Record the result; a method that invariably proves best across repeated tests is carried into the next message as a fixed principle.
+Missing or conflicting input produces a not supplied mark and a provisional output or a hold on scaling, never a filled guess.
+
+## Elements (Master section 3, carried in short form)
+
+- Salesmanship standard: the message is judged by what it sells and what each sale costs.
+- One reader: one person, one situation, never a crowd.
+- Reason-why claims: specific reasons, each with its fact.
+- Specificity: definite statements instead of generalities.
+- Headline selection: the headline hails the one reader.
+- Full story: all appealing claims in this one reading.
+- Service and offer: service, information, sample, trial or no risk proof for the reader.
+- Keyed test: small first, traced, one change, cost per reply and per sale, a decision rule.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-CB-017, from Master v1.0 under the prevention pack including section F plain-layer rules, section G shape gate and the F4 amendment (self-check run and recorded with the build, never shown in an output).
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CB-017-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-017-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

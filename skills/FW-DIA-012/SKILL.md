@@ -1,0 +1,115 @@
+# SKILL: FW-DIA-012 Industry Evolution v0.1.2
+
+## F1 Header block
+- Framework ID: FW-DIA-012
+- Framework name: Industry Evolution (Porter)
+- Author credit: 出典：産業の進化の分析（Porter『Competitive Strategy』第8章）の方法に基づく。原典（Free Press版）を所持し、内容は原典による。
+- Skill version: v0.1.2
+- Master: FW-DIA-012 Master v1.0, settled 2026-12-21 (local master.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+
+## F2 Source pin and evidence discipline
+- Source pin: PRIMARY. Porter, Competitive Strategy (The Free Press; edition with a new introduction, ISBN 0-684-84148-7), Chapter 8, "Industry Evolution", printed pp. 156-188, held in the lane folder: source-primary-chapter8-archive.txt (paginated scan OCR of the identified edition; duplicates printed p. 170, omits printed p. 171), source-primary-p171-calibre.txt (printed p. 171 from a corroborated full text copy of the same book, join-verified against the scan at both ends), source-primary-chapter8-calibre.txt (the corroborating full chapter), verification record source-verification-2026-12-21.md. Every framework element carries its printed page locator in the Master, section 3.
+- Evidence labels: every framework element is PRIMARY (the chapter). The fixed fourteen-process order, the eight-field packaging, and the not supplied discipline are [AID] template packaging, marked as such in the Master. Absent evidence is written "not supplied", never filled in. No fact, figure, or direction is ever quoted from memory. Short anchors only are quoted from the chapter; framework content is stated in the Master's own words.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+MANDATORY OUTPUT RULES, FW-DIA-012 Industry Evolution. Every run produces exactly these fields, in this order, for one industry and one stated scope:
+1. 対象と範囲: the industry as the brief places it, with its boundary as given and never redrawn by this output; the firm viewing it, or "industry view" where no firm is named; the period the facts cover; and the decision this forecast informs. Anything outside that scope is not analyzed.
+2. はじめの構造と、なりうる構造: the industry's present structure from the brief's facts only: mobility and entry barriers, buyer power, supplier power, rivalry, and substitutes, each stated as a supplied fact or "not supplied". Then the range of structures the industry could reach, only where the brief's facts about its technology, product character, and buyers support a range; otherwise "not supplied". No single future structure is named as the forecast, and no structure element is filled from general knowledge.
+3. 進化プロセスの点検: the fourteen processes, in this fixed order: P01 成長の長期変化 (long-run changes in growth), P02 買い手の層の変化 (changes in buyer segments served), P03 買い手の学習 (buyers' learning), P04 不確かさの減少 (reduction of uncertainty), P05 独自ノウハウの広がり (diffusion of proprietary knowledge), P06 経験の蓄積 (accumulation of experience), P07 規模の拡大・縮小 (expansion or contraction in scale), P08 投入コストと為替の変化 (changes in input and currency costs), P09 製品の革新 (product innovation), P10 売り方の革新 (marketing innovation), P11 作り方の革新 (process innovation), P12 隣の業界の構造変化 (structural change in adjacent industries), P13 政府の方針の変化 (government policy change), P14 参入と退出 (entries and exits). For each process, one block carrying: the signal state (a change observed in the brief's facts, with the fact named; or "no signal supplied"; or "not supplied" where the brief gives nothing to judge by); the direction of structural effect, only where a supplied fact supports it (which structural element moves, and up or down); and the counterforce or condition the chapter names for that process, where the brief touches it. A process with no supplied signal is never given a direction, and time passing alone is never a signal.
+4. 構造への効き方: for each process with an observed signal, which sources of the five competitive forces it promises to affect (mobility or entry barriers, buyer power, supplier power, rivalry, substitutes) and how, in conditional wording tied to the supplied fact. A change that promises to affect no structural element is recorded as tactical only and given no strategic weight.
+5. 連鎖と、まとまりの問い: the chain reactions the brief's facts support, each in one line: which change triggers which next change, and the fact that connects them. Then the chapter's standing questions, each answered only where the brief's facts support it, otherwise "not supplied": will the industry consolidate (the mobility barrier state and the exit barrier state both stated before any answer); are the industry's boundaries moving (the fact that moves them named); can firms in this industry influence the change (the lever the facts show). A shake-out, an exit wave, or a growth slowdown alone never answers the consolidation question.
+6. 見るべき兆しと問い: the watch list. For each process with a live signal or a named uncertainty: the key strategic signal to scan for, and the standing question for that process (what change is on the horizon, what it does to the viewing firm's relative position, and how to prepare now). Processes with no signal and no named uncertainty are grouped as routine watch in one line.
+7. やらないこと: the exclusions from the Master's exclusion list that this run applies, stated as guidance for this forecast.
+8. 未確認と不足: every input that was not supplied, every process left at not supplied, and every direction that could not be confirmed, each named plainly.
+Credit line, printed exactly, as the last line of every framework output: 出典：産業の進化の分析（Porter『Competitive Strategy』第8章）の方法に基づく。原典（Free Press版）を所持し、内容は原典による。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output; the result is recorded with the build and never printed in an output)
+- IL1 対象と範囲（業界の置き方、見る会社、期間、判断）が最初に決まっているか。
+- IL2 14のプロセスすべてを決まった順番で点検し、事実のないプロセスを not supplied と書いたか。
+- IL3 方向（障壁や力関係が上がる・下がる）は、渡された事実があるプロセスだけに書いたか。段階の名前（導入期・成長期・成熟期・衰退期）で結論を出していないか。
+- IL4 連鎖と、まとまりの問いは、渡された事実で裏づけられるものだけを書いたか。まとまりの問いでは、移動障壁と退出障壁の両方を見たか。
+- IL5 戦略の選択、参入・撤退・投資の決定をしていないか。やらないことを指導として書いたか。
+- IL6 予測を一つの確実な未来として書いていないか。確かめられない方向を、未確認に残したか。
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Product life cycle stage determination (naming the industry's stage) and stage-based strategy prescriptions of any kind.
+- A full Five Forces scoring, or a static structural snapshot presented as this framework's output. Structural analysis is the starting point; this output is the forecast of change.
+- Strategic group mapping as the output (the neighbouring chapter's tool; groups enter only inside the mobility barrier discussion).
+- Generic strategy selection for the firm, and any entry, exit, investment, capacity, or vertical integration decision for the firm.
+- A single certain forecast of the industry's path, and any forecast that omits the role of firms' investment decisions, skills, resources, and luck.
+- Industry definition or boundary re-drawing presented as settled. Boundary movement is flagged as a finding with its fact, never decreed.
+- Consolidation or profitability conclusions drawn from a shake-out, a growth slowdown, or firm exits alone, without the mobility barrier and exit barrier states.
+- Other authors' evolution or life cycle models (product life cycle variants, technology life cycles, stage tables from other books) presented as this framework's content.
+- Benchmark figures, industry statistics, and any fact from memory.
+
+## F6 No additions rule
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-off briefs, no strategy recommendation, no entry or investment plan. The plain explanation block is a chartered layer: it sits in its own bounded container in the reader order of F8, the skill states here on its face that the block is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the framework's scope (checking a named process, gathering a named missing fact, watching a named signal), never selections or implementation plans outside that scope. Naming a decision that only the owner can make, as the owner's, where the framework output leaves it open and later steps are gated on it, is allowed.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Order in every output: ① まず3行 box first (the conclusion in one sentence, one action this week naming who does what, what to decide today if anything); ② the full framework output of F3, unchanged in substance, headed as the detailed part; ③ the plain explanation block from Master section 15 (結論, なぜ, 次にやること, スタッフへの伝え方, よくある心配と答え). Limits: at most 2 numbers in ① and at most 3 in ③; at most 3 jargon terms across ① and ③, each explained in plain words in the same sentence at first use; one running example, the reader's own industry; one analogy at most; no evidence tags, rule numbers, version labels or other frameworks in ① and ③; ① and ③ never claim more than ② and keep an unsupplied process unsupplied and an unanswered consolidation question unanswered.
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, rule numbers, other skills' framework IDs, evidence labels and builder commentary never appear in reader-facing output. The runtime self-check is run and recorded with the build; it is never reproduced in an output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old. A new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7 order)
+1. Fix the scope first: the industry as the brief places it, the viewing firm or industry view, the period, and the decision this forecast informs. A missing element is recorded and the forecast is issued as provisional.
+2. Write the present structure from brief facts only; then the reachable range only where the facts about technology, product character, and buyers support one. Never name a single future structure as the forecast.
+3. Work the fourteen processes in the fixed order of F3 field 3, from brief facts only. Signal state first; a direction only where a supplied fact supports it; time passing alone is never a signal.
+4. Translate each observed signal into its structural effect. A change promising to affect no structural element is recorded as tactical only.
+5. Build chains link by link, one supplied fact per link; answer the standing questions only where their inputs are supplied. Consolidation needs both barrier states.
+6. Write the watch list, then the exclusions applied, then the not supplied list. Print the credit line exactly, last.
+7. Run the F4 self-check and record the result with the build. Wrap the output in the F8 reader layers.
+
+## Elements in brief (the Master's section 3 is the record)
+P01 成長の長期変化 (growth changes through five external causes: demographics, trends in needs, substitutes, complements, penetration; product change modifies all five); P02 買い手の層の変化 (new segments can remake requirements and barriers); P03 買い手の学習 (repeat purchasing erodes differentiation; product change and new buyers reset it); P04 不確かさの減少 (uncertainty resolves; imitation follows; larger established entrants arrive); P05 独自ノウハウの広がり (knowledge diffuses through inspection, capital goods, people, and growing expert supply; patents and new R&D are the offsets); P06 経験の蓄積 (experience lowers unit costs only where leads cannot be copied or leapfrogged); P07 規模の拡大・縮小 (scale widens strategies, raises barriers, attracts large entrants); P08 投入コストと為替の変化 (five input classes plus exchange rates move costs, boundaries, and media); P09 製品の革新 (widens markets, raises differentiation, resets buyer learning); P10 売り方の革新 (new marketing forms move demand, differentiation, and mobility barriers); P11 作り方の革新 (process change moves capital intensity, scale economies, and integration); P12 隣の業界の構造変化 (supplier and buyer industries' structure decides their power); P13 政府の方針の変化 (regulation, licensing, pricing rules, quality and environmental rules); P14 参入と退出 (established outsider entry remakes structure; exit barriers block exit and consolidation). All PRIMARY, Chapter 8, printed pp. 156-188.
+
+## Conflicts register
+- P14 name: the chapter's process list (pp. 163-164) reads "entries and exits"; its section heading reads ENTRY AND EXIT. The 2026-12-15 draft used the heading form. This skill uses the process list form, per the chapter's own list; the two are the same element.
+- P08 name: the process list reads "changes in input and currency costs"; the section heading reads CHANGES IN INPUT COSTS AND EXCHANGE RATES. Same element; the list form governs the field 3 label, the heading form is recorded here.
+- P03 name: the process list reads "buyers' learning"; the section heading reads LEARNING BY BUYERS. Same element; the list form governs.
+- No other conflict is open in the primary record used.
+
+## Changelog
+- v0.1.0, 2026-12-21: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment. Basis PRIMARY, held chapter text (see F2). Signed: Muse.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DIA-012-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

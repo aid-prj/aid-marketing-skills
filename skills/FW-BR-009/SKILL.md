@@ -1,0 +1,117 @@
+# SKILL: FW-BR-009 Brand Ideals v0.1.0
+
+## F1 Header block
+- Framework ID: FW-BR-009
+- Framework name: Brand Ideals
+- Author credit: Brand Ideals（ジム・ステンゲル『Grow』、2011年）の方法に基づく。本書の本文は未所持であり、この内容は二次資料による。
+- Skill version: v0.1.3
+- Master: FW-BR-009 Master v1.0, settled 2026-12-20 (local master.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+
+## F2 Source pin and evidence discipline
+- Source pin: secondary basis only. The author's book (Grow, Crown Business, 2011) is not held and no verified genuine full PDF was retrieved on the title plus pdf route (2026-12-20). Pins: S1 Penguin Random House publisher page for Grow; S2 The Marketing Society, "Great brands and the role of ideals" (Millward Brown's account); S3 Leadership Now review and Actionable Books summary of Grow; S4 The Media Leader and Campaign criticism of the Stengel Study; S5 Advertising Age contemporary account. All retrieved 2026-12-20.
+- Evidence labels: [A] is not used in this skill, because no primary text is held. Rules carried from S1 to S5 are secondary. The category descriptor test's form is [AID]; the failure it guards against is documented in S4. The small business application is [AID] in setting; the framework's structure is secondary.
+- Absent evidence is written "not supplied", never filled in. Book level wording, page locators and each Stengel 50 brand's author stated ideal are HOLD and never reconstructed. The author's growth figures are his claims about his selected sample, always carried with their basis and the published criticism, never as a promise.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+MANDATORY OUTPUT RULES, FW-BR-009 Brand Ideals. Every run produces exactly these fields, in this order, for one business:
+1. 事業の事実: the business, what it sells, who it serves, and the facts the run rests on, each taken from the brief. A fact not in the brief is not stated here.
+2. 理想文: the brand ideal in one sentence, stating how this business improves the lives of the people it serves. One sentence only. If the evidence does not support a settled sentence, the field carries a provisional sentence and says so.
+3. 分野の判定: the one primary field of the five (eliciting joy, enabling connection, inspiring exploration, evoking pride, impacting society), with the field's gloss, the reason this field fits the ideal sentence, and the fields considered and rejected with the reason for each rejection.
+4. 共通の土台: two parts, stated separately. (a) The core beliefs of the people inside the business, with the evidence for each belief, or "not supplied". (b) The values of the people the business serves, with the evidence for each value, or "not supplied". The overlap between (a) and (b) is named; where there is no evidenced overlap, the field says so.
+5. 暮らしの改善の具体: whose life improves, what improves, and how that improvement could be observed in ordinary experience. This field also runs the category descriptor test: it states whether the ideal sentence could be said, unchanged, of any other business in the same category. If it could, the test fails and the ideal is provisional.
+6. 5つの実行の現状: the five must dos, one line each, in this order: discover the ideal, build the culture around the ideal, communicate the ideal to engage employees and customers, deliver a near ideal experience, evaluate progress and people against the ideal. Each line states what the brief shows is already happening, or "not shown in the brief".
+7. 理想と合わないこと: the actions, claims and habits this ideal rules out for this business, stated as guidance for this case, drawn from the Master's exclusion list and from the ideal itself.
+8. 評価の測り方: how progress against this ideal would be measured, with the people it serves and with the business's own people, as the framework's evaluate must do requires. A measure the brief does not supply is written as a measure to be set, never invented as already in place.
+9. 未確認と仮の点: every input that was not supplied, every provisional point, and the decision that only the owner can make, each named plainly. No growth figure is promised anywhere in the output.
+Credit line, printed exactly, as the last line of every framework output: 出典：Brand Ideals（ジム・ステンゲル『Grow』、2011年）の方法に基づく。本書の本文は未所持であり、この内容は二次資料による。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output; the result is recorded with the build and never printed in an output)
+- INV1 理想文が一文で、人々の暮らしをどう良くするかを言っているか。
+- INV2 分野が5つのうち1つに決まり、その分野の説明と理想文が合っているか。退けた分野と理由が書かれているか。
+- INV3 内側の信念と、相手の価値の両方に根拠があるか。ない場合は未確認と書かれているか。
+- INV4 理想文が、同じ種類の店ならどこにでも言える商品説明や、社会貢献の言い換えになっていないか。
+- INV5 5つの実行のすべてに、現状が書かれているか。
+- INV6 理想と合わないことが書かれ、成長や売上の数字を約束していないか。
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Social responsibility, charity and altruism programmes presented as the ideal itself.
+- A slogan, tagline or advertising line produced as the framework's output.
+- A positioning statement (target, category frame, point of difference) produced as the framework's output.
+- Simon Sinek's Golden Circle or Start With Why, and generic purpose or mission drafting methods.
+- Ogilvy's Big IdeaL (a separate framework, FW-BI-004), and any merging of its terms into this framework.
+- Brand personality, archetype and values list frameworks used as substitutes for the five fields.
+- Any growth, sales or profit figure promised to the user of the framework, including the author's 400 percent figure used as an expectation.
+- An ideal written for a business whose insiders' beliefs and served people's values are both unevidenced, presented as settled.
+
+## F6 No additions rule
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-off briefs, no slogan writing, no campaign or channel advice. The plain explanation block is a chartered layer: it sits in its own bounded container in the reader order of F8, the skill states here on its face that the block is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the framework's scope (gathering the two sides of evidence, checking the delivered experience, setting measures against the ideal), never selections or implementation plans outside that scope.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Order in every output: ① まず3行 box first (the conclusion in one sentence, one action this week naming who does what, what to decide today if anything); ② the full framework output of F3, unchanged in substance, headed as the detailed part; ③ the plain explanation block from Master section 15 (結論, なぜ, 次にやること, スタッフへの伝え方, よくある心配と答え). Limits: at most 2 numbers in ① and at most 3 in ③; at most 3 jargon terms across ① and ③, each explained in plain words in the same sentence at first use; one running example, the reader's own business; one analogy at most; no evidence tags, rule numbers, version labels or other frameworks in ① and ③; ① and ③ never claim more than ② and keep provisional points provisional.
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, rule numbers, other skills' framework IDs, evidence labels and builder commentary never appear in reader-facing output. The runtime self-check is run and recorded with the build; it is never reproduced in an output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old. A new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7 order, with the section 11 contract)
+1. Discover, side by side and separately: what the people inside the business believe, and what the people it serves value. Each side rests on brief facts only. A side the brief does not evidence is "not supplied".
+2. Write the candidate ideal sentence from the overlap of the two sides only. One sentence, stating how this business improves the lives of the people it serves.
+3. Assign exactly one primary field by reading the sentence against the five glosses: eliciting joy (activating experiences of happiness, wonder, and limitless possibility); enabling connection (enhancing the ability of people to connect with one another and the world in meaningful ways); inspiring exploration (helping people explore new horizons and new experiences); evoking pride (giving people increased confidence, strength, security, and vitality); impacting society (affecting society broadly, including by challenging the status quo and redefining categories). State the fields considered and rejected, with reasons. A second field genuinely present is recorded as secondary, never as a second assignment.
+4. Run the category descriptor test: could this sentence be said, unchanged, of any other business in the same category? If yes, the test fails, the ideal is provisional, and the run returns to step 1 for evidence, not to new wording.
+5. Audit the five must dos in order (discover, build the culture, communicate, deliver a near ideal experience, evaluate progress and people), one line each, on brief facts only. Flag every contradiction between a must do line and the ideal sentence.
+6. State what the ideal rules out for this business, then the evaluation measures that exist or are to be set, then every not supplied input, provisional point and owner's decision.
+7. Print the credit line exactly, as the last line.
+8. Run the F4 self-check and record the result with the build. Wrap the output in the F8 reader layers.
+
+## Elements in brief (the Master's section 3 is the record)
+Brand ideal statement; field assignment (the five fields, with their glosses); shared ground (insiders' core beliefs meeting served people's values); specific life improvement with the category descriptor test; the five must dos; evaluation against the ideal.
+
+## Conflicts register
+- The book is not held, so no rule in this skill rests on a page locator. The secondary pins agree on the definition, the five fields and glosses, and the five must dos; example brand lists vary slightly between summaries and are treated as illustrative only.
+- The author's growth claim and the critics' answer are both carried, in the Master's sections 0, 4 and 9. No output of this skill states either side as a promise or as settled fact about the user's business.
+
+## Changelog
+- v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-BR-009-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-BR-009-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

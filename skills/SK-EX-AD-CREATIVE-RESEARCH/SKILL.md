@@ -1,0 +1,109 @@
+# SKILL: SK-EX-AD-CREATIVE-RESEARCH Competitor Top-Ad and Customer-Quote Creative Research v0.1 (DRAFT)
+
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-06. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-CREATIVE-RESEARCH-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill is research only: it changes no ad account, collects nothing paid, and writes no ad copy; it produces the research record from which the reader approves or edits creative ideas.
+
+## F1 Header block
+
+- FW ID: SK-EX-AD-CREATIVE-RESEARCH
+- Framework name: Competitor Top-Ad and Customer-Quote Creative Research Prompt. Japanese working name: 競合の勝ち広告とお客様の声 調べプロンプト.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v0.1 DRAFT (2026-12-21).
+- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
+- Last checked against sources: 2026-12-21.
+- Job of this skill: given one brand or competitor the reader wants to learn from, run the source's research-only prompt in an AI assistant with an ad-library research tool connected (or in the manual fallback form at F2), and produce the research record of F3: five top active Meta ads with their copy, format, run time, and source links; the hooks and angles read from them; three short customer quotes with links; and three creative ideas based on those examples, which the reader then approves or edits.
+- Scope statement: pre-writing research for ad creative, for Meta ads. Not copywriting (the ideas are starting points for the reader's own writing or a writing line), not campaign operation (the Row 8 platform lines), and not analytics or positioning research: the source's prompt itself forbids analytics reports and positioning reports, and that boundary is part of the technique. The prompt's own closing conditions bind every run: research only, no account changes, no paid collections.
+- Disposition of the other Row 8 entries: Q08-06 is this skill. The queue records it as one of the row's two research prompts (with Q08-03, which is operations learning, a different job); both convert separately. Q08-01, Q08-02, Q08-04, Q08-05 (inside SK-EX-AD-META-TEST), and Q08-07 convert separately in this same batch.
+
+## F2 Source pin and evidence discipline
+
+Pinned source, held locally:
+
+1. X post by Robin Delta (@heyrobinai), 2026-12-03, https://x.com/heyrobinai/status/2128490915069145134. Popularity as read 2026-12-21: 154 saves, 4 reposts, 3 quotes, 208 likes, 22,106 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-06 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+
+The source's technique, in the source's own order (this is the whole of what this skill may teach):
+
+1. Connect an ad-library research tool (the source uses the Superscale connector inside Claude, ChatGPT, or Grok).
+2. Run this exact research-only prompt before writing ad copy, with the brand name in the slot: "research [brand name] in Superscale using its ad library / show me 5 active Meta ads with the highest Winning Ad Score, with the ad copy, format, run time and source links / read the hooks and angles from those 5 ads / pull 3 short customer quotes from reviews or Reddit, with links / give me 3 creative ideas based on these examples / keep it short. use ad-list and review/Reddit tools only, not analytics reports or positioning reports. no account changes or paid collections."
+3. Review every source link yourself.
+4. Then approve or edit the 3 creative ideas.
+Tools the source names: Claude (or ChatGPT or Grok), the Superscale connector, the Meta Ad Library, Reddit and reviews.
+
+Manual fallback, carried from the queue's caution, labelled as the fallback it is: the automated ranking relies on the third-party Superscale connector. Without Superscale, a beginner can manually paste 5 long-running ads from the free Meta Ad Library and 3 customer reviews into the same prompt structure. In fallback runs the Winning Ad Score ranking does not exist; the record says the ads were chosen by run time in the Ad Library, in those words, and never presents a hand-picked set as score-ranked.
+
+Tool dependency judgment (the wide-acceptance rule): Claude, ChatGPT, and Grok are mainstream AI assistants, and the Meta Ad Library is Meta's own free public tool; both pass the rule. The Superscale connector is a third-party, vendor-specific connector and is the one flagged dependency in this skill: the source's automated form depends on it, so the skill carries the fallback on its face, and a run records which form was used. No step silently requires Superscale.
+
+Evidence discipline: the prompt is carried character for character (D19 binds on it). Every ad and quote in the output must carry its source link, and the reader's link review (source step 3) is a recorded field, not an assumption: a link not opened is recorded as not reviewed. A quote the tool returns without a link is recorded as unverified and is never used as a customer quote. No ad, quote, score, or idea enters the record from anywhere but the run itself and the pinned source's structure.
+
+## F3 MANDATORY OUTPUT RULES
+
+<!-- BEGIN OUTPUT SPEC -->
+The output is one research record with the following fields in this order, followed by the credit line as the last line.
+
+Field 1. Research target record. The brand named in the prompt's slot, as the reader supplied it; the assistant used (Claude, ChatGPT, or Grok, as the reader has it); and the form of the run: connector form (Superscale connected) or fallback form (manual Ad Library selection), recorded in those words. No target, no run.
+
+Field 2. Prompt record. The prompt as actually sent: the source's text character for character with the brand name in its slot, the filled slot shown. In a fallback run, the prompt as adapted to the pasted material is recorded beside the source text, with the adaptation visible (the score request cannot be put to pasted material, and the record says so).
+
+Field 3. Top ads record. The 5 active Meta ads returned, each with: the ad copy as returned, the format, the run time, and the source link. In a connector run, each ad's Winning Ad Score as returned is recorded with it. In a fallback run, the record states the ads were chosen by run time from the Ad Library and carries no score. Fewer than 5 ads is recorded as fewer, with the reason as returned; the set is never padded.
+
+Field 4. Hooks and angles record. The hooks and angles read from the 5 ads, as the run returned them, each tied to the ad or ads it was read from (by their order in Field 3). A hook that cannot be tied to an ad in Field 3 is recorded as untied and is not used in Field 6.
+
+Field 5. Customer quotes record. The 3 short customer quotes, each with its source link (review or Reddit, as returned), quoted as returned. A quote without a link is marked unverified here and excluded from Field 6. Fewer than 3 linked quotes is recorded as fewer, never padded with invented or unsourced wording.
+
+Field 6. Creative ideas record. The 3 creative ideas as returned, each tied to the ads and quotes it rests on (Fields 3 to 5). Then the reader's decision on each, in the source's closing step: approved as is, edited (with the edited form recorded), or rejected (with the reason in the reader's words). An idea with no recorded decision is an undecided idea, and the record says so.
+
+Field 7. Link review record (source step 3). Every source link in Fields 3 and 5, marked reviewed (opened by the reader or the operating seat) or not reviewed. The record never marks a link reviewed that was not opened.
+
+出典行：最後に次の1行をそのまま書く。
+出典：AID「SK-EX-AD-CREATIVE-RESEARCH 競合の勝ち広告とお客様の声 調べプロンプト」v0.1、2026-12-21。土台はXの実務投稿1件（Robin Delta @heyrobinai、2026-12-03、保存154件）であり、外部の著者の理論ではない。プロンプトは投稿の文のままに記した。このスキルは調査だけを行い、アカウントの変更も有料の収集もしない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+
+- CL1. Does Field 1 name the brand, the assistant, and the run's form (connector or fallback) in those words?
+- CL2. Does Field 2 carry the prompt character for character, with any fallback adaptation shown beside the source text?
+- CL3. Does Field 3 carry copy, format, run time, and a source link for each ad, with scores present only in connector runs and short sets recorded as short?
+- CL4. Is every hook in Field 4 tied to an ad in Field 3, with untied hooks marked and unused?
+- CL5. Does Field 5 carry a source link for every quote used, with unlinked quotes marked unverified and excluded from Field 6?
+- CL6. Does Field 6 record the reader's decision (approved, edited, rejected) on each of the 3 ideas?
+- CL7. Does Field 7 mark every link reviewed or not reviewed, honestly?
+- CL8. Is the credit line exact and last?
+
+## F5 Exclusions
+
+Making any account change or paid collection during a run (the prompt's own closing conditions, binding here); drifting into analytics reports or positioning reports (the prompt forbids them); writing the ad copy itself from the ideas (the ideas are approved starting points, not copy); presenting fallback selections as Winning Ad Score ranked; using an unlinked quote as a customer's words; inventing an ad, a quote, a score, or a run time to complete a set of 5 or 3; marking a link reviewed that was not opened; and prescribing Superscale as required (the fallback stands on the skill's face).
+
+## F6 No additions rule
+
+Only the F3 output, in the F8 layers. The fallback form is admitted from the queue's caution and is labelled as the fallback wherever it appears; it adds no step to the source's sequence. No other tactic or tool enters.
+
+## F7 Deviation classes
+
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any figure (save counts, run times, scores) stated without its locator; D19 on the prompt, carried character for character.
+
+## F8 Reader layers
+
+Order: ① the governing box (the F1 header facts and the research-only conditions in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the research to the reader in plain words; it never turns an idea into finished copy.
+
+## F9 Internal self-check gate
+
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+
+No test pack exists yet for this line. The first judged run builds one from a worked run on a fictional competitor brand, and records it beside this skill before the line is offered.
+
+## F11 No leakage
+
+No queue IDs, save counts, gate language, or builder commentary in the reader-facing record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+
+## F12 Custody
+
+New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+
+## Section W: weekly update (execution layer)
+
+This skill sits on fast-moving ground: the Superscale connector's availability and scoring, the assistants' connector support, and the Meta Ad Library's presentation all change. Its last-checked date is in F1. A weekly refresh re-checks: whether Superscale still offers the ad-library ranking the prompt calls for, and under what name; whether the named assistants still take the connector; the Ad Library's fields the fallback relies on (run time visibility); and the source post for edits. Moved ground means a new version and a fresh fidelity check; if the connector disappears, the connector form is marked dated and the fallback becomes the standing form in a new version, never by silent edit. Framework skills carry no such cadence; this one does.
+
+## Procedure
+
+Order of work: fix the target and the run's form (Field 1); record the prompt as sent (Field 2); record the top ads (Field 3); record the hooks and angles (Field 4); record the customer quotes (Field 5); record the ideas and the reader's decisions (Field 6); record the link review (Field 7); then run the F4 self-check and record it with the build.

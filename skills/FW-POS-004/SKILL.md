@@ -1,0 +1,80 @@
+# SKILL: FW-POS-004 Obviously Awesome (Dunford positioning method) v0.1.2
+
+## F1 Header block
+FW ID: FW-POS-004 | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-004 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY. No primary text of Obviously Awesome (Ambient Press, 2019) is held. This skill rests on three cross-checked secondary sources read first hand on 2026-12-20 (PSI Selling book digest; Category Record explained guide; Lenny's Podcast playbook), recorded in source-gate-v2.md. No wording in this skill is presented as Dunford's verbatim words, and no page number is claimed.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a captured positioning for one named product, specified at F3. It works, in order, the true competitive alternatives, the unique attributes against them, the value themes, the best-fit customers, and the market category and style, then the trend line and the capture form. It does not write messaging or copy, does not set prices, does not decide product features or the roadmap, and never starts from the category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence and checking steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: April Dunford, Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It, Ambient Press, 2019, as reported by the secondary basis; the book itself is NOT HELD and this pin is a secondary pin, marked as such wherever it matters. Evidence labels: [A] the pinned source (here: not held, so no [A] claim is made from the book), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice; secondary material is marked SECONDARY with its source named (S1, S2, S3 as defined in source-gate-v2.md). Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No sales result, growth figure, or effect size is supplied by the basis as this skill's promise; figures inside reported cases stay reported case facts. Counts in a run come only from the case facts, except the framework's own reported theme range of one to four.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の商品またはサービスの名前、決める人の名前と立場、適用を始める日。
+2. 決めること：この商品を、どのお客さんにとって、何と比べたときに一番よいものとして置くかを一文で書く。やらないことも同じ行に書く。
+3. 本当の競合代替案：この商品がなかったら一番のお客さんが実際に使うものを、名前で挙げる。競合商品だけでなく、手作業、表計算ソフト、内製、人に頼む、何もしない、も含める。各代替案に、それが本当だと分かる根拠（お客さんの声、失注や乗り換えの記録）か、根拠がまだない場合は「要確認」と書く。
+4. 独自の属性：代替案のどれにもない、この商品だけの特徴や能力を挙げる。各属性に、代替案のどれと比べても独自と言える根拠と、確かめられる事実かどうかを書く。代替案にもある特徴は、独自として数えず、その旨を書く。
+5. 価値のテーマ：属性ごとに、お客さんにとって何ができるようになるか、何に役立つかを、お客さんの言葉で書く。似た価値はまとめて、テーマは1つから4つに絞る。各テーマに、もとになった属性を書く。
+6. 一番合うお客さん：その価値を強く気にするお客さんの特徴を書く。人口統計のような表面的な分け方だけでは書かず、なぜ強く気にするかが分かる特徴で書く。合わないお客さんも名前で挙げる。
+7. 市場のカテゴリーと置き方：そのお客さんにとって価値が一番分かりやすくなる市場のカテゴリーを書く。置き方は次の3つから選び、選んだ理由を書く（既存のカテゴリーで正面から勝つ、小さな池の大きな魚として一部分で勝つ、新しいカテゴリーを作る）。そのカテゴリーが買い手に思い浮かばせる前提（比べる相手、必要な機能、価格の目安）も書き、この商品について正しいものだけになっているか確かめる。
+8. 流行の扱い：一番合うお客さんがすでに気にしている流行が、価値と直接つながる場合だけ、その流行とつながり方を書く。つながりが弱い場合は「流行は使わない」と書く。流行そのものをカテゴリーや売り文句にしない。
+9. やらないことと、共有の形：この位置づけで扱わないものを名前で挙げる（例：広告文やキャッチコピーを書くこと、価格を決めること、商品の機能を決めること）。あわせて、位置づけを社内で共有する形（商品名と説明、カテゴリー、代替案と独自の属性と価値の対応表）がそろっているか書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：April Dunford『Obviously Awesome』（Ambient Press、2019年）に基づく二次資料による再構成。著者の原文ではなく、AIDがまとめた実行形である。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 本当の競合代替案が、一番のお客さんの視点で挙がっているか。手作業や何もしないなど、競合商品以外の代替案も入っているか。各代替案に根拠か「要確認」が書けているか。
+2. 独自の属性が、挙げた代替案すべてと比べて独自と言えるか。代替案にもある特徴を独自として数えていないか。各属性が確かめられる事実になっているか。
+3. 価値のテーマが、独自の属性からたどれるか。属性のないテーマはないか。テーマが1つから4つに絞られ、お客さんの言葉で書けているか。
+4. 一番合うお客さんが、価値を強く気にする理由が分かる特徴で書けているか。合わないお客さんも挙がっているか。
+5. 市場のカテゴリーが、代替案、属性、価値、お客さんの順序の最後に選ばれているか。置き方（3つのどれか）と選んだ理由が書けているか。
+6. そのカテゴリーが思い浮かばせる前提（比べる相手、必要な機能、価格の目安）が、この商品について正しいか確かめたか。
+7. 流行は、価値と直接つながる場合だけ使っているか。つながりが弱い場合は「流行は使わない」と書けているか。流行をカテゴリーにしていないか。
+8. やらないことが名前で挙がっているか。広告文やキャッチコピーのような売り文句を、位置づけの代わりに渡していないか。
+9. 共有の形（商品名と説明、カテゴリー、代替案と属性と価値の対応表）がそろっているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Messaging, taglines, headlines, and advertising copy (downstream of positioning, never the output); the fill in the blanks positioning statement as a method (a one line summary may be captured after the components, never instead of them); Geoffrey Moore's positioning statement template and Crossing the Chasm beachhead method (neighbouring frameworks, not imported); Play Bigger category design as a starting point (category creation appears only as the third style inside the category item, with its cost); Jobs To Be Done as a method (reported background to the working order, not this skill's method); pricing decisions, product roadmap decisions, and feature building; guaranteed outcomes of any kind (no sales, revenue, or growth figure is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes a headline, sets a price, promises a sales result, or chooses the category before the alternatives, attributes, value, and customers are worked.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D2 binds on the positioning target: the best-fit customer component (Master E4) must be identifiable and placed by the chain, after value and before the category; D3 binds on the market category: a category too generic to function as a frame of reference (for example naming only a broad product type with no narrowing the value needs) fails; D4 binds on value themes framed as temporary convenience instead of the outcome the customer cares about; D9 binds on the F5 exclusions (importing Moore's template, Play Bigger category design, or JTBD as the method); D10 and D11 bind on the ten F3 items in order, with the per-alternative and per-attribute evidence states complete; D17 binds on any component declared settled without its evidence state; D19 binds on invented alternatives, attributes, or customer facts.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not start from the category; do not list rival logos as the alternatives; do not write copy instead of positioning); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: ポジショニング is 商品の置き場所を決めること at first use, then used consistently; カテゴリー is 買い手が頭の中で分ける棚の名前; 競合代替案 is その商品がなかったらお客さんが代わりにすること; 独自の属性 is ほかの代わりの方法にはない、その商品だけの特徴. Where the framework output marks an item 要確認 or provisional, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive calls.
+
+## Procedure (Master section 7 order)
+Start from the customers who love the product: list the best customers (buy quickly, renew easily, advocate) and the pattern in why they are satisfied; with no such set, step 1 of the output is the evidence gathering that finds it, and the alternatives and best-fit items stay provisional. Form the team in the output's target line (the business leader drives; marketing, sales, customer success, and product perspectives are named as inputs). Set aside the inherited framing and record it where the case supplies one. List the true competitive alternatives from the best customers' point of view, including hand work, spreadsheets, in-house work, hiring someone, and doing nothing where real; each carries its evidence or 要確認. Isolate the unique attributes against those alternatives, provable and weighted to purchase consideration; an attribute an alternative also has is struck in the open. Map each attribute to value by the chain (what it does, what that enables, how it maps to the customer's goal) and group into one to four themes in customer wording. Determine who cares a lot, as identifiable characteristics that explain caring, with non-fit customers named. Choose the market category last, with one of the three styles and its reason, and check the assumptions the category sets off (comparison set, expected features, price expectation) as true for this product. Layer a trend only where it genuinely reinforces the value for the best-fit customers; otherwise write 流行は使わない. Capture the positioning in the shared form. Branches: the team insists on its inherited category, the output shows what each candidate category sets off and leaves the choice to the named business leader; an attribute cannot be confirmed, it is written as unverified and carries no theme.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-POS-004-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

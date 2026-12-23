@@ -1,0 +1,80 @@
+# SKILL: FW-TI-004 Category Entry Points v0.1.2
+
+## F1 Header block
+FW ID: FW-TI-004 | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-004 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Jenni Romaniuk, Category Entry Points in a B2B World (The B2B Institute at LinkedIn, 2022), full report read first hand; foundation paper Romaniuk and Sharp (2004) on brand salience held locally and read first hand. Better Brand Health (2023) and Building Distinctive Brand Assets (2018) are not held and no element of this skill rests on them.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a CEP portfolio for one named category and brand, specified at F3. It decides which buying situations the brand prioritises building memory links to, which it drops and why, through which touchpoints each priority situation is shown together with the brand, and how the links are measured. It does not design the product, the price, or distribution; it does not design the colours, shapes, or sounds that identify the brand; it does not write benefit claims as entry points. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the elicitation, record, sequencing, and survey steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Jenni Romaniuk, Category Entry Points in a B2B World: Linking Buying Situations to Brand Sales, The B2B Institute at LinkedIn, first published June 2022; the report's own PDF was downloaded on 2026-12-20 and its text layer extracted and read first hand in full. Foundation: Jenni Romaniuk and Byron Sharp, Conceptualizing and measuring brand salience, Marketing Theory 4(4), 2004, pp. 327 to 342, held locally in the expansion sources. Evidence labels: [A] the pinned report, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only prescribed numbers are the expected score formula, the plus or minus 5 percentage point deviation band, and the long-short list size of about 5 to 8; no run states a recall target or a sales effect, and counts in a run come only from the case facts or a measured survey the case supplies.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の品目（カテゴリー）とブランドの名前、決める人の名前、適用を始める日。
+2. 決めること：どの買う場面（カテゴリー・エントリー・ポイント、以下CEP）を優先してブランドと結びつけるかを一文で書く。やらないことも同じ行に書く。
+3. CEPの一覧：候補のCEPをすべて挙げ、それぞれに、買い手の言葉で書いた場面、7つのWのどれに当たるか（When、Where、While、With what、Why、How feeling、With/for whom）、そのCEPの出どころ（買い手への調査、販売の現場の記録、仮説のどれか）を書く。調査で確かめていないCEPは「未確認」と書く。ブランドの特徴や売り文句をCEPとして書かない。
+4. 現在の結びつき：CEPごとに、買い手がその場面でこのブランドを思い出すかどうかを書く。測った値がある場合は、期待値との差と、精神的な有利（メンタルアドバンテージ）、不利、期待どおりのどれに当たるか（差がプラスマイナス5ポイント以内なら期待どおり）を書く。測っていない場合は「未測定」と書き、思い込みで結びつきの強さを書かない。
+5. 優先順位：3つのC（Credibility できることか、Competitiveness 競合が混み合っていないか、Commonality その場面がよく起き、売りにつながるか）で候補を落としていき、残った優先CEPを5つから8つまでのロングショートリストとして書く。候補がもともと少ない場合は、無理に数を増やさず、残った数だけを書く。落としたCEPは、どのCで落としたかを理由とともに書く。
+6. 組み込み方：優先CEPごとに、その場面をブランドと同時に示す接点（広告、店頭、ウェブサイト、営業の会話のどれか）を書く。1つの広告や訴求では、CEPは1つだけに絞る。複数のCEPは、時期や媒体を分けて順に広げる形で書く。
+7. 測り方：買い手への調査（CEPを見せて、思い出すブランドをいくつでも選んでもらう方式）で測る3つの値（メンタルマーケットシェア、メンタルペネトレーション、ネットワークサイズ）の測り方と、次に測る時期を書く。まだ測っていない場合は「未測定」と書き、調査の手順（誰に、何を聞くか）を先に置く。アクセス数や売上だけで結びつきを測ったことにしない。
+8. やらないこと：この仕組みで扱わないものを名前で挙げる（例：商品そのものの改良、価格や置き場所の計画、ブランドを識別する色や形などの資産の設計、売り文句としての差別化の主張）。
+9. 記録の項目：候補CEPとその出どころ、落としたCEPと理由（3つのCのどれか）、優先CEPのリスト、CEPごとに使った接点と時期、次回の測定の時期と結果。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Jenni Romaniuk『Category Entry Points in a B2B World』（The B2B Institute at LinkedIn、2022年）。カテゴリー・エントリー・ポイントは、買い手が買う場面で記憶を引き出す手がかりである。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. CEPの一覧が、買い手の言葉で書いた買う場面になっていて、ブランドの特徴や売り文句がCEPとして混ざっていないか。各CEPに7つのWのどれかと、出どころが書けているか。未確認のものは「未確認」と書けているか。
+2. 現在の結びつきが、測った値のあるものは期待値との差と判定（有利、不利、期待どおり）で書け、測っていないものは「未測定」と書けているか。思い込みで強さを書いていないか。
+3. 優先順位が、3つのCで落とす手順になっていて、落としたCEPすべてに、どのCで落としたかが書けているか。
+4. 優先CEPが5つから8つの範囲に収まっているか。候補が少ない場合は、無理に増やしていないか。
+5. 組み込み方で、1つの訴求につきCEPが1つに絞れているか。複数のCEPが、時期や媒体を分けて広げる形になっているか。
+6. 測り方が、買い手への調査による3つの値（メンタルマーケットシェア、メンタルペネトレーション、ネットワークサイズ）で書けているか。未測定の場合は、調査の手順が先に置けているか。
+7. CEPとブランドを同時に示す形（同じ画面、同じ場面で一緒に示すこと）になっているか。ブランド名や目印が無いまま場面だけを示していないか。
+8. やらないことが名前で挙がっているか。商品の改良や、価格や置き場所の計画を、この出力で決めていないか。
+9. 数字は、材料にあるものか、測った値だけか。思い出す人の割合や売上の伸びを、根拠なく約束していないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Distinctive asset design and testing (which colours, shapes, sounds, or characters identify the brand; a neighbouring framework, appearing only as brand identification inside a touchpoint); product, price, and distribution decisions (physical availability, the paired concept); benefit, USP, and differentiation claim writing as the priority logic (a claim is never entered as a CEP); loyalty and retention programme design; media buying and budget setting (the skill sequences CEPs across periods, it does not buy media); guaranteed outcomes of any kind (no recall level, defection change, or sales effect is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output redesigns the product, sets a price, chooses a sales channel, or designs a logo, colour, or sound for the brand.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing distinctive asset design or benefit claim logic); D11 binds on the ten F3 items in order, in particular the elimination record and the measurement item; D17 binds on any link strength declared without a survey, and on any CEP dropped with no C named; D19 binds on invented buyer situations, invented survey figures, and any promised recall or sales effect; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not enter benefit claims as situations; do not put the whole list into one message); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: カテゴリー・エントリー・ポイント is お客さんが買うことを思い出す場面やきっかけ at first use, then used consistently; 落とす判断の3つの観点 are named in plain words where the block needs them. Where the framework output leaves a CEP 未確認 or links 未測定, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and made no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Name the category, the brand, and the decider, and fix the buyer population (category buyers, not only current customers). Generate the candidate CEP list with the seven Ws (When, Where, While, With what, Why, How feeling, With/for whom), from buyer research where it exists, otherwise from sales and service records, marking every CEP's source; in B2B run each W from the business perspective and the professional's perspective. Clean the list: merge duplicates, keep buyer wording, remove entries that are brand attributes or benefit claims. Where a pick any survey exists, compute actual and expected scores and classify each cell with the plus or minus 5 point band; where none exists, mark every cell 未測定 and design the survey as a later step. Run the 3Cs elimination in order (Credibility, Competitiveness, Commonality), recording every removal with its C and reason; the residue, trimmed to about 5 to 8, is the priority long-short list, honestly shorter where fewer survive. For each priority CEP assign co-presentation touchpoints and the sequence: one CEP per execution, in a named order across periods, the brand clearly identified in every touchpoint. Set the measurement: the pick any survey, the three metrics (Mental Market Share, Mental Penetration, Network Size), the deviation table, and the next survey date. Branches: a CEP with no buyer source stays 未確認 with the elicitation step written in its place; the owner asks for a dropped CEP back, the output records the request and the C that dropped it and does not restore it without a change in the underlying fact.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-004-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

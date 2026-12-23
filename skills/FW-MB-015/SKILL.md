@@ -1,0 +1,68 @@
+# SKILL: FW-MB-015 Disruptive Innovation (low-end and new-market footholds) v0.1.2
+
+## F1 Header block
+FW ID: FW-MB-015 | Framework: Disruptive Innovation (low-end and new-market footholds) | Author credit: Clayton M. Christensen, Michael Raynor, and Rory McDonald, in the exact credit line at F3 | Skill version: v0.1.2 | Master: FW-MB-015 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/FW-MB-015/master.md | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's eight-field disruptive innovation classification at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
+
+## F2 Source pin
+Pin: Christensen, Raynor, and McDonald, "What Is Disruptive Innovation?", Harvard Business Review, December 2015, pp. 44-53 (reprint R1512B), full text hosted by Harvard Business School, read first-hand 2026-12-20. Book wording HOLD (no lawful copy of the 1997 or 2003 books held). Labels: [A] authors' published primary, [secondary] marked summaries, [AID] local design. Absent evidence: "not supplied".
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Situation and evidence base: the incumbent or incumbents, the entrant and offering examined, the market as bounded in the brief, the facts supplied (first customers, performance, price, incumbent response, business model, trajectory), and every point the brief does not supply written as "not supplied".
+Field 2. Foothold test: whether the offering began in a low-end foothold (incumbents overshooting the performance needs of their least demanding customers, who accept a good enough offering, frequently at a lower price), or in a new-market foothold (turning nonconsumers, people who lacked the money, skill, or access to consume, into consumers, competing against nonconsumption), or in neither. The evidence state is stated. An offering that began in neither foothold is not on a disruptive path under this framework, whatever else it is.
+Field 3. Performance position at entry: whether the offering was initially considered inferior by most of the incumbent's mainstream customers on the performance they value, while offering more suitable functionality on another axis (simpler, cheaper, more convenient, or more accessible), with the evidence state. An offering mainstream customers rated better from the start fails this test.
+Field 4. Sustaining test: whether the offering instead makes a good product better in the eyes of the incumbent's existing customers, enabling the seller to sell more to its most profitable customers, incrementally or by breakthrough. If the sustaining reading fits and Fields 2 and 3 fail, the classification is sustaining and the output says so plainly.
+Field 5. Incumbent response pattern: whether incumbents are motivated to ignore or flee the foothold (chasing higher profitability in more demanding segments, margins unattractive at the foothold) or are motivated and able to fight (the offering attacks their core customers head-on), with the evidence state. A head-on attack on core customers predicts a vigorous incumbent response, not neglect.
+Field 6. Business model difference: whether the entrant's business model differs from the incumbents' in a way that lets it profit at the foothold where incumbents cannot or will not (a different cost or price structure, a different model type), with the evidence state. A copy of the incumbent's model at a lower price, with no structural difference, is recorded as no difference established.
+Field 7. Trajectory and stage: the entrant's improvement trajectory against what customers in each tier can absorb, whether quality has caught up or is catching up to mainstream standards, and the current stage of the process stated as a stage (foothold only, moving upmarket, mainstream adoption in volume, or not on a disruptive trajectory). Disruption is a process over time; no output declares disruption complete from entry facts alone, and no output uses the entrant's success or failure so far as the classification test.
+Field 8. Classification and decision: one classification (disruptive path via a named foothold, sustaining path, or not classifiable on the supplied facts with the missing evidence named); what is explicitly not concluded (no success prediction, no timing promise, no label for an offering the tests fail); one decision (act on the classification, hold for named evidence, or reject the disruptive label); and the next evidence step, inside this framework's scope, that the decision depends on.
+Credit line, written exactly as the last line of every output: 出典：Clayton M. Christensen, Michael Raynor, and Rory McDonald, "What Is Disruptive Innovation?", Harvard Business Review, December 2015, pp. 44-53.
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- DI1. Is the foothold test run first, naming low-end, new-market, or neither, with its evidence state?
+- DI2. Does the low-end reading rest on overshoot and a good enough offering, and the new-market reading on nonconsumers turned into consumers?
+- DI3. Is the entry performance position stated, inferior on mainstream-valued performance with suitability on another axis?
+- DI4. Is the sustaining test run, and does the classification follow it where the foothold tests fail?
+- DI5. Is the incumbent response pattern recorded, with a head-on attack predicting a fight rather than neglect?
+- DI6. Is the business model difference tested, with a bare price copy recorded as no difference established?
+- DI7. Are trajectory and current stage named, with disruption never declared complete from entry facts alone and success never used as the test?
+- DI8. Is the credit line exact and the last line of the framework output?
+
+## F5 Exclusions
+Jobs to be done and the milkshake method; resources, processes, and values as a standalone framework; The Innovator's Solution circumstance tests; Blue Ocean Strategy and Six Paths; Porter's Five Forces; technology forecasting; market sizing and revenue forecasts; the separate-division response prescription as an output (cross-reference only); inherent-disruption claims for a technology; success or timing guarantees.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10/D11 on the eight fields, D17 on any classification (must carry its per-field evidence states), D19 on every foothold claim (must trace to brief facts).
+
+## F8 Reader layers
+Order ①, ②, ③. ① three lines, at most 2 numbers. ② eight fields in order, credit line exact and last line of ②. ③ plain block: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. At most 3 jargon terms in ① and ③, explained at first use. Plain wording from Master section 15d.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive upload is the coordinator's batch worker.
+
+## Procedure
+Master section 7 order: fix the situation, run the foothold test first, then entry performance and the sustaining test, record response and model difference, state trajectory and stage, classify with exclusions named, one decision, next evidence step.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MB-015-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

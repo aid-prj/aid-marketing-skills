@@ -1,0 +1,114 @@
+# FW-DM-006 Skill v0.1.0: Investment Memo
+
+## F1. Header block
+
+- FW ID: FW-DM-006
+- Framework: Investment Memo. A practitioner form with no single inventor. The structure is pinned to Bessemer Venture Partners' published investment memos (bvp.com/memos); the small business field completions are AID's and are labelled as such. No person or firm is credited as the form's inventor.
+- Skill version: v0.1.3 (2026-12-20)
+- Master: FW-DM-006 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder; Master Doc ID recorded at upload in the build record.
+
+## F2. Source pin
+
+- Exact source: Bessemer Venture Partners, "The Memos", bvp.com/memos; Shopify memo dated 2010-10-12 and Twitch memo dated 2012-07-07 read in full at the source gate (2026-12-20). Evidence labels: [A] a pinned supplied document; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
+- Locators: page section headings and dates on the firm's site. No printed page numbers exist for the pin and none are claimed.
+- Absent evidence is written "not supplied" in working notes and 「現状は未確認」 inside reader outputs, never filled in.
+
+## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。日本語で書く。
+
+1. 件名行：何への投資か、金額、決める人の名前、日付を1行で書く。
+2. 勧めること：「する」「しない」「条件つきでする」「まだ決めない」のどれか一つを一文で書く。金額と、それで何を買うのかを同じ文に書く。理由の説明はここには書かない。
+3. 何を解決する投資か：事業内容（何をしている会社・店か）と困りごとを書き、誰の困りごとか、今はどうしているか、投資しないとどうなるかを書く。困りごとが書けないときは、そのことをここに明記する。
+4. 数字と出どころ：使う数字のすべてに、出どころ（本人の話／記録／見積もり／見込み）のどれかと、期間を付ける。出どころの分からない数字は使わない。ない数字は「現状は未確認」と書く。
+5. 代わりの案：「何もしない」を含めて2つ以上の案を書く。各案に金額と、その案では解決しないことを書く。
+6. 結果の見通し：「うまくいく」「ふつう」「うまくいかない」の3通りを書く。各通りで、何が見えるか（売れる数、来る人数など目で見える形）と、お金がどうなるか（戻る／戻らない／いくら残る）を書く。確率の数字は、根拠を同じ行に書けるときだけ書く。根拠が書けないときは確率を書かない。
+7. リスクと弱み：大きなものを最大5つ書く。各リスクに、早く気づけるサインと、できる対策を書く。
+8. やらないこと：この投資ではやらないことを、名前で挙げる。
+9. 決める前に確かめること：残っている確認を、担当と期限つきで書く。「決め手になる確認」が一つでも残っているとき、勧めることは「まだ決めない」にする。
+10. 決めたあとの記録：決めたあと、いつ、何の数字を、4のどの数字と比べて見るかを書く。見る日を日付か区切り（例：3か月後の月末）で書く。
+11. 出典行：最後に次の行をそのまま置く。
+出典：投資メモの進め方は、Bessemer Venture Partnersが公開した投資メモ（Shopify、2010年10月12日／Twitch、2012年7月7日。bvp.com/memos）で共通する形をもとに、AIDが小さな事業の支出の判断向けに組み立てたものです。特定の会社や人物が作った方法ではありません。
+<!-- END OUTPUT SPEC -->
+
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only the memo's own checks and scheduled review, or a decision named as the owner's own open decision with later steps gated on it.
+
+## F4. Runtime self-check
+
+The Master's runtime self-check list (Master section 13.1, items SC1 to SC7) is run at the end of every output run, item for item, in the Master's order. Its result is recorded with the build records. The self-check, its items, and its answers are never reproduced in any reader-facing output (prevention pack section G, S5, and the F4 amendment of 2026-12-20).
+
+## F5. Exclusions (named, from Master section 13.3)
+
+- Stock or securities selection, and any recommendation to buy or sell a financial product.
+- DCF and other company-valuation formulas presented as the memo's method.
+- Guaranteed returns, success promises, and probabilities with no stated basis.
+- Another company's results presented as this business's outlook.
+- A market-size figure (TAM and similar) standing alone as the reason to invest.
+- Any other firm's memo, plan, or document format imported and presented as that firm's, including the Amazon six-page narrative and PR-FAQ, and Sequoia's business plan guide (a founder plan guide, not a memo).
+- Pre-mortem (FW-DM-015) as a substitute for the memo's risk field.
+
+## F6. No additions rule
+
+The skill produces only the output in F3, in the reader-layer order F3 states. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework output. The plain-explanation block is the one chartered addition, bounded as F3 states.
+
+## F7. Deviation classes (checked on every build and every output)
+
+D1 to D21 of the prevention pack are checked on every build and every output, with care on: D7 credit line exact; D9 exclusions, none imported; D10 and D11 the 11 fields complete, in order, with per-number source labels; D17 no recommendation declared settled while a decision-critical check is open; D19 no invented facts, unknowns written 現状は未確認; D20 format even across the 3 cases; D21 no internal tags, rule numbers, or builder labels in reader-facing output; D5 layer order ① then ③ then ②; D13 no drift into a promotion or execution plan.
+
+## F8. Reader layers (fixed shape, Master sections 15 and 16)
+
+① まず3行 box first; ③ plain-explanation block from the Master's section 15; ② the full framework output, unchanged in substance. Section 16 limits bind: numbers caps, at most 3 jargon terms each explained at first use, one running example, one analogy at most, no evidence tags or rule numbers in ① and ③, ① and ③ never claim more than ②.
+
+## F9. Internal self-check gate
+
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the results are recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10. Test hooks
+
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11. No leakage
+
+Internal tags, rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output.
+
+## F12. Custody
+
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. This build is local only; upload is the coordinator's batch step.
+
+## Procedure (how a run is worked)
+
+1. Read the case facts. Name the decision: what would be bought, the price or quote, who decides, by when. A missing price becomes a field 9 check.
+2. Write the recommendation (field 2) first, in one sentence, before drafting the evidence fields. If a decision-critical check is open, the recommendation is まだ決めない.
+3. Write field 3. State what the business does, then the problem. If the problem cannot be stated from the facts, say so in field 3 and let the recommendation be しない or まだ決めない.
+4. Collect field 4: every number with a source label (strictly one of: 本人の話／記録／見積もり／見込み) and a period. Absent numbers (including market and competition) are written 現状は未確認.
+5. Write fields 5 to 8 from the collected facts only. Alternatives always include 何もしない. Scenarios use only field 4 numbers. A probability is written only with its basis in the same line.
+6. Write field 9 with an owner and a date for each check, marking decision-critical checks. Write field 10: the review date and the field 4 numbers it compares.
+7. Build ① and ③ from ② only, under the limits in F3. Run the F4 self-check and record it with the build. Run the shape check S1 to S5 and record it per case.
+
+## Elements (working summary; the Master governs)
+
+The ask first, with amount and what it buys. The problem the spend answers, and what happens without it. Market and competition named (or listed as unknown). Every number sourced and dated. Alternatives including doing nothing, each priced, each with what it does not solve. Three outcomes in observable terms, money in or money not back. Risks with an early sign and a countermeasure. What will not be done, named. Open checks with owners and dates; a decision-critical open check forces まだ決めない. A review date that compares a named number against the memo's own figure. The exact credit line last.
+
+## Conflicts register
+
+- C-1: no inventor exists for this form; the skill credits no one and presents no template as any firm's document. The Master section 0 identity finding governs.
+- C-2: the alternatives, open-checks, and post-decision record fields are [AID] completions for small business spending decisions, recorded in Master section 3; they are not Bessemer headings and are never presented as such.
+- C-3: independent extraction of the Master's relationships is NOT RUN; the Master is a single-extraction record.
+- C-4: memos in the pinned collection beyond Shopify and Twitch are indexed, not read in full (Master HOLD H1).
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-gemini-cure1.md). The previous version (skill-gemini-cure2.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DM-006-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 4, of which 2 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-006-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

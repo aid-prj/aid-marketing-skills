@@ -1,0 +1,80 @@
+# SKILL: FW-POS-015 Differentiate or Die v0.1.2
+
+## F1 Header block
+FW ID: FW-POS-015 | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-015 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: partial primary plus secondary. Held primary: Trout with Rivkin, Differentiate or Die: Survival in Our Era of Killer Competition, Second Edition, John Wiley & Sons, 2008; the front matter, the complete Preface, the full Contents with printed page numbers, and the opening of Chapter 1 were read first hand. The four steps' standard wording and the three kinds of sacrifice rest on cross-checked published summaries of the book and are marked SECONDARY wherever this skill uses them; nothing secondary is presented as the author's verbatim words, and no direct quote in a run comes from a secondary source.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a differentiation decision for one named offering, specified at F3. It states the category context, chooses ONE differentiating idea on a named route from the book's chapter map, screens out the claims the book refuses as differentiating ideas, assembles the credentials, aligns every communication on the one idea, names the sacrifice as the owner's decision, and sets the maintenance check. It does not design products, prices, advertisements, names, or logos; it does not run market research; it never promises a sales, price, or survival effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the context gathering, credential gathering, and alignment and maintenance checks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Jack Trout with Steve Rivkin, Differentiate or Die: Survival in Our Era of Killer Competition, Second Edition, John Wiley & Sons, 2008 (copyright 2000, 2008; ISBN 978-0-470-22339-0); primary text read 2026-12-20 as recorded in source-gate-v2.md. Cross-checks [P]: Summaries.com's published summary of the first edition; Soundview's summary as reproduced in Chris Murray, The Marketing Gurus; Branding Strategy Insider (2007). Evidence labels: [A] the pinned book's held text, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, including the cross-checked summaries, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No effect size, lift figure, or survival rate for differentiation is supplied by the pinned material, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の商品、サービス、または事業の名前、その種類（カテゴリ）、比べられる競合の名前、決める人の名前、適用を始める日。
+2. 決めること：この対象が自分のものにする「1つの違い」を一文で書く。使わないもの（違いにならないもの）も同じ行に名前で書く。
+3. カテゴリの文脈：買い手がそのカテゴリでふだん何を比べているか、競合がすでに言っていること、買い手の頭にすでに入っていることを書く。選んだ違いが、その文脈の中で意味を持つ理由も書く。カテゴリや競合が材料にない場合は、その旨を書き、違いは選ばず、この項目を作る手順を先に置く。
+4. 違いの候補と選んだ理由：候補ごとに、どの道に当たるか（最初であること、特性を自分のものにすること、一番であること、歴史、専門であること、好まれていること、作り方、最新であること、話題性）を書き、競合がすでに同じことを言っていないか、買い手にとっての得に言い換えられるかを書く。選ぶのは1つだけ。不採用の候補は、理由とともに残す。
+5. 使わないもの：品質、顧客志向、創造性、価格、品ぞろえの広さのうち、この対象では違いの中心にしないものを名前で挙げ、その理由を書く。どれも挙がらない場合は、その旨と確かめた内容を書く。
+6. 裏づけ：選んだ違いを本物にする証拠を書く（実績、数字、作り方の実演、第三者の評価、歴史の事実など、材料にあるものだけ）。裏づけが足りない部分は「裏づけが未確認」と書き、揃える手順と担当を置く。裏づけのない違いは、決まったこととして書かない。
+7. 伝え方：広告、店頭や売り場、Web、営業資料、接客の言葉など、買い手に触れるすべての接点で、選んだ違いを同じように映すことを書く。違いとずれる表現や、やめる表現も書く。
+8. あきらめること：集中するために絞るものを書く。商品やサービスの一部、特性の一部、対象とする買い手の一部、のどれを絞るか。絞らないと決める場合は、それでも違いが薄まらない理由を書く。決めるのは対象の責任者であり、その旨を書く。
+9. 維持の確かめ：違いが薄れていないかを確かめる日と担当、競合が同じ違いを言い始めた時にどう扱うか、品ぞろえや対象を広げる話が出た時にこの出力へ戻ることを書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Jack Trout with Steve Rivkin『Differentiate or Die: Survival in Our Era of Killer Competition』（John Wiley & Sons、第2版、2008年）。差別化は買い手の頭の中で起き、選んだ1つの違いを、裏づけとともにすべての接点で伝え続けることが本書の中心である。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. カテゴリと、比べられる競合と、競合がすでに言っていることが書けているか。材料にない場合は、その旨と、文脈を作る手順が先に置けているか。
+2. 違いの候補それぞれに、どの道に当たるかが書けているか。材料で支えられない道は「使えない」と書けているか。
+3. 候補すべてに、品質、顧客志向、創造性、価格、品ぞろえの広さの確認が名前でできているか。中心にしないものは、理由とともに残せているか。
+4. 選んだ違いは1つだけか。買い手にとっての得の形で書けているか。
+5. 選んだ違いの裏づけが書けているか。足りない裏づけは「裏づけが未確認」とし、揃える手順と担当が置けているか。裏づけのない違いを、決まったこととして書いていないか。
+6. 買い手に触れる接点すべてで、選んだ違いが同じように映ることが書けているか。違いとずれる表現や、やめる表現も書けているか。
+7. あきらめることが書けているか。絞らない場合は、違いが薄まらない理由が書けているか。決めるのが責任者であることが書けているか。
+8. 維持の確かめの日と担当が書けているか。競合が同じことを言い始めた時と、広げる話が出た時の扱いが書けているか。
+9. 競合の主張、裏づけ、市場の事実を、材料にないのに作っていないか。売上や価格や存続の約束を書いていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Positioning as taught by other authors and systems (including Ries and Trout's earlier Positioning treated as a separate framework, and any other positioning author's method); the USP as a standalone copywriting technique (Rosser Reeves' original method; this skill writes no headlines or advertisement copy from it); brand identity, naming, logo, and design work; pricing strategy and discount design (a price decision may exist, but it is never the differentiating idea and never designed here); product development and line planning (the skill names a sacrifice, it does not design replacements); market research fieldwork (the skill states what evidence is missing and who gathers it; it runs no surveys or interviews); guaranteed outcomes of any kind (no sales lift, price premium, share gain, or survival is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes an advertisement, sets a price, designs a product, or promises that sales will rise by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D2 to D4 bind here in their general form (the chosen idea must be identifiable as the first and only decision component of the output; a category too generic to function as a frame of reference fails E1; a difference framed as a temporary convenience fails E2); D9 binds on the F5 exclusions (importing another positioning system); D11 binds on the ten F3 items in order, in particular the screen item and the credentials item; D17 binds on any idea declared final without its credentials; D19 binds on invented competitor claims, invented credentials, and any promised effect.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first (the one difference chosen, or the honest statement that the context must be built first); what not to use stated early (the screened claims this case must stop leading with); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 差別化 is よそとの違いを1つ決めて覚えてもらうこと at first use; カテゴリ is お客さんが比べる種類; 裏づけ is その違いが本当だと言える証拠; 接点 is お客さんが店や商品に触れる場所. Where the framework output leaves an idea provisional (裏づけが未確認) or a decision open as the owner's, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+State the category and the competing set from the case facts; write what buyers compare and what competitors already say. If the category or the set is not supplied, stop at the context: the output is the context-building step (who gathers competitors' current claims, by when), and no idea is chosen. Generate candidates from the offering's real facts, each tagged with its route (being first, attribute ownership, leadership, heritage, market specialty, preference, how it is made, being the latest, hotness); a route the facts cannot support is recorded as unavailable. Screen every candidate against the non-differentiators by name (quality, customer orientation, creativity, price, breadth of line); a screened-out candidate stays in the output as rejected, with its reason. Choose ONE surviving candidate and state it as a customer benefit. If two survive and the facts cannot separate them, carry both as candidates and name the separating evidence as the next step; never pick by taste. Assemble the credentials from the case facts; anything missing is 裏づけが未確認 with a gathering step and an owner, and the idea is provisional until the credentials hold. Align communication: list the touchpoints from the case facts, state how each reflects the one idea, and list expressions that fight the idea as to be stopped. Name the sacrifice (product, attribute, or target; typology marked SECONDARY in the Master) as the owner's decision, or record the owner's reasoned refusal and what protects the idea instead. Set the maintenance check: date, owner, and the two reopening events (a competitor matching the claim; a proposal to widen the line or the target). Branches: the owner insists on a screened claim as the idea, the output records the request, states the framework's refusal with its reason, and offers the strongest surviving candidate; it never relabels the screened claim. A founding year, a first, or a leadership fact the case does not supply is never used; the route is recorded as unavailable.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-POS-015-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

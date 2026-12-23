@@ -1,0 +1,150 @@
+# SKILL: FW-SC-002 Playing to Win (戦略の5つの選択) v0.4.1
+
+## F1 Header block
+
+- FW ID: FW-SC-002
+- Framework name: Playing to Win (the Strategy Choice Cascade)
+- Author credit: A. G. Lafley and Roger L. Martin, Playing to Win: How Strategy Really Works (Harvard Business Review Press, 2013)
+- Skill version: 0.4.2 (first skill built against a Master of record for this line, 2026-12-20; replaces the article-based SKILL-v0.3)
+- Master: FW-SC-002 Master v1.1 (settled 2026-12-20), Doc ID 1OKMQz3_3P5nQNPUo12z529OiHbZOyT7rkk5kva5quYU
+- Job of this skill: take one scoped competitive decision and produce one strategy choice record: five integrated choices (Winning Aspiration, Where to Play, How to Win, Must-Have Capabilities, Enabling Management Systems) with their evidence trail, fact sheet and decision status, in the output specification of F3, followed by the reader layers of F8.
+
+## F2 Source pin and evidence discipline
+
+- Pinned source: the Master above. Its canonical pin is the 2013 book (ISBN 9781422187395), whose text is NOT HELD: verified canonical [A] quotes are 0, and no book page locator exists in the Master. The Master's framework elements rest on its marked layers: [secondary] cross-checked secondary reporting of the book (four independent sources, 2026-12-20), [P] later-author lineage (Roger Martin's January 5, 2026 article) and named practitioner material (Roberto Ki, Aydoo), and [AID] design (the output contract, edges E1-E8, invariants V1-V5).
+- Evidence labels: [A] the pinned primary text; [C] an author's documented case; [I] interpretation; [P] named later-author or practitioner material; [secondary] cross-checked secondary reporting; [AID] a local design choice.
+- Every sourced rule carries its locator (Master section). Evidence absent from the Master is written "not supplied", never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
+- Edition discipline: the 2025 expanded edition is excluded from the pin; Martin 2026 material is lineage [P], never backdated to 2013; secondary material is never presented as the authors' verbatim words and never carries a page cite; published Japanese equivalents of the choice names are unverified, so outputs use the English element names and plain-language Japanese explanations.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+=== OUTPUT SPECIFICATION BEGINS ===
+## Output specification (FW-SC-002 Playing to Win)
+
+A finished output is one strategy choice record for one named scope. It contains the fields below, in this order. A provisional record may contain unknowns, visibly marked; a decision-ready record may not hide a decisive unknown. All contract and scoring fields are AID design [AID]; the five choice fields are the framework's own, in the Master's order (EL1 to EL5).
+
+1. Scope/version: business, decider, geography, date, horizon. No unknown decider or unit for release.
+2. WA (Winning Aspiration): one testable ambition statement plus metric hypothesis. Horizon/metric can be provisional, visibly marked.
+3. WTP (Where to Play): included/excluded markets, customers, offering, channels and activity boundary. Unknown dimensions are recorded, never universal by default.
+4. HTW (How to Win): conditional advantage proposition, alternatives and comparative evidence. Provisional until the decisive comparison is checked.
+5. CAP (Must-Have Capabilities): named capabilities, observed current state, gaps, owner and lead time. Gap estimates are allowed with source/confidence.
+6. SYS (Enabling Management Systems): mechanisms, owners, cadence and observations linked to CAP. Proposed systems are allowed with an untested flag.
+7. Activity-boundary check (only when a boundary choice is material): activity, outside option, evidence for the three checks (strategic benefit; retained value; competitive exposure), and a status per check: supported, refuted or unknown. An unknown check means unresolved; a failed or unknown condition withholds this draft's approval of that outside option and does not by itself order integration.
+8. Evidence trail: field IDs to source IDs, dates, units, assumptions, contradictions. Absence must be explicit.
+9. Decision status: one of hold / investigate / reversible trial / commit within authority. No omitted status.
+10. Blank template, filled in or carried with unknowns marked: scope=__; decider=__; date=__; horizon=__; WA=__; WTP inclusions=__, exclusions=__, activity boundary=__; HTW=__, relative to=__; CAP current/gap/lead time=__; SYS owner/cadence/check=__; boundary-condition record=__; evidence IDs=__; unresolved facts=__; next reversible step=__; reversal observation=__; status=__.
+11. Fact sheet (claim gate): a table of Claim ID | Supporting source or case evidence | Locator | Date/scope | Last checked. "Not verified" is used when verification did not occur. Facts and proposed choices remain separate. Unsupported ideas go under "What would have to be true", naming the observable evidence required and the affected decision; this is not a disguised factual assertion. Dependent commitments are withheld when decisive evidence is missing; supported unaffected fields are retained.
+12. Decision trail (kept with the record, in separate notes): alternative configurations considered, dated observations, why evidence was accepted, confidence, dissent, edge checks E1-E8, and the reversal observation. A missing source is never replaced by eloquent reasoning.
+13. Credit line: the last line of the output is exactly this line:
+Framework: Playing to Win, A. G. Lafley and Roger L. Martin (2013). Source status: the 2013 book text is not held; this output rests on FW-SC-002 Master v1.0 and its marked [secondary] and [P] layers.
+=== OUTPUT SPECIFICATION ENDS ===
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
+
+=== SELF-CHECK BEGINS ===
+1. V1: Does every field refer to the same explicit unit, date and horizon, with subordinate scopes named?
+2. V2: Are all five fields populated or explicitly held, without treating unknown as yes?
+3. V3: Is the proposal feasible as a combined configuration within actual authority, resources and lead times?
+4. V4: Can each decisive assertion be traced to dated evidence or a visibly provisional assumption, with a reversal observation?
+5. V5: Is the output status consistent with evidence strength, with no selected retrospective illustration promoted into causal effectiveness?
+6. Do all five choice fields share a named unit, authority, date and horizon? If no or unknown: repair scope or mark affected fields held; never silently choose authority or horizon.
+7. Is the proposed scope and winning proposition supported by relevant comparative evidence? If no or unknown: label the proposition provisional and specify what would have to be true.
+8. Can capabilities deliver this combined promise with actual resources and lead times? If no or unknown: narrow or hold commitment and preserve capability gaps.
+9. Does each proposed management system support a capability with owner, signal and response? If no: repair the operating loop; a purchased tool alone earns no yes.
+10. Are facts, lineage/inference, unassessed fields and output status honest, with a reversal observation? If no: withhold unsupported scores, attribution and decision-ready status; surface unresolved source and figure-detail limits.
+=== SELF-CHECK ENDS ===
+
+## F5 Exclusions (named)
+
+- The 2013 book's verbatim definitions, wording, thresholds and page locators: not held (Master section 0); never reconstructed, quoted or cited.
+- The 2025 expanded edition of Playing to Win: excluded from the pin; its changes are unexamined (Master HOLD H8).
+- Martin's later work as 2013 doctrine: the 2026 article and any later-author material enter only as labelled [P] lineage, never as verified 2013 rules.
+- Other frameworks and taxonomies: no Five Forces or industry-attractiveness scoring as a substitute for a controlled choice, no diagnosis-first method (Rumelt or other), no JTBD job statements, no positioning statements, no KPI trees. Route those requests per the Master's section 10 instead.
+- Non-links NL1-NL5 (Master section 6): no rule that broader or narrower scope is always better; no rule that a strategically important activity must be owned; no formula from ambition to market share, revenue or causal lift; no rule that a chosen vendor or software product proves an ability exists; no fixed time lag, mandatory ROI threshold or unique winning configuration.
+- No causal effectiveness claim: the C1-C4 illustrations and any secondary-reported example (including Olay) are never promoted into proof that a configuration works.
+- No facts, numbers, cases or quotations beyond the case facts supplied for the run and the Master's own record. Constructed examples in the Master (North Quay) are calibration material, never case evidence.
+
+## F6 No additions rule
+
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework's own output. The decision trail of F3 field 12 is kept with the record as notes, in the form the specification prescribes, and is not a new output type.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+For this line the live classes are D5, D6, D7, D9, D10, D11, D12, D15, D17, D19, D20, D21; the full list is checked regardless (full sweep rule).
+
+## F8 Reader layers (fixed shape; Master template section 16)
+
+Every output is delivered in three layers, in this order for a non-marketer reader:
+① まず3行 box first: the conclusion in one sentence; one action this week (who does what); what to decide today, if anything.
+② The full framework output: exactly the F3 specification, unchanged in substance, headed as the part for those who want to check and for experts.
+③ Plain-explanation block: built from the Master's section 15 (15a-15g), plus よくある心配と答え (the reader's most likely worry, in their words, answered), and 次にやること written as who, when, what, effort and money.
+Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, only those the point needs; at most 3 jargon terms, each explained in everyday words at first use and then the same word every time; one running example from the reader's own business; one analogy at most; no evidence tags, rule numbers, version labels, other frameworks, or hand-off fields; ① and ③ never claim more than ②; the reader's own numbers are never questioned in ① or ③. Actions follow 16d: who, when, what, effort and money; the first action uses only what the reader already has; what is not in the evidence is marked.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+
+## F10 Test hooks
+
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is not copied into this skill. The pack's planted errors (Master 14.3) are the reviewer's material, never the builder's. The candidate's Part 12 stem file and keys are likewise never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, rule numbers, other skills' framework IDs, evidence labels (except the provenance wording the F3 specification itself prescribes inside ②, in the credit line and the fact sheet), and builder commentary never appear in reader-facing output. Edge IDs (E1-E8) and invariant IDs (V1-V5) belong to the Master's record and the decision trail notes, not to ① or ③.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Base for custody: SKILL-v0.3 (file [internal record]), 6,801 bytes; this version must meet or exceed it.
+
+## Procedure (how the skill runs)
+
+1. Confirm authority, unit, date and horizon; record the actual decision and excluded uses. Entry prerequisites: an accountable decider, at least two meaningful options or a reason only one exists, and identifiable evidence. Stop and ask for missing authority; do not invent user intent. Route away per the Master's section 10 when the request is industry attractiveness only, an unknown core obstacle, fixed arithmetic, a causal estimate, or a matter with no strategic control.
+2. Record current field values and evidence separately from proposed values.
+3. Draft alternative WA/WTP/HTW configurations. Discovery may begin at the most decisive unknown; the final output still uses EL1-EL5 order. Iteration between configurations is expected [P lineage: Martin 2026, "toggle back and forth"; the 2013 working sequence is unverified].
+4. For each configuration, identify CAP requirements, current demonstrations, gaps and lead time (edges E3/E4). If no feasible delivery route exists within the horizon, reopen scope/promise before completing systems.
+5. Specify SYS that can sustain and observe the required ability: owner, cadence, operational response, authority (edge E5). Do not add metrics just to fill a box.
+6. When an activity-boundary choice is material, compare alternatives using E6-E8 and record each of the three checks as supported, refuted or unknown.
+7. Branch when two materially different fact states remain plausible and lead to different choices; name the decisive observation and a reversible investigation for each branch. Never average incompatible configurations.
+8. Predict affected fields and invariants before rewriting; propagate only as far as evidence changes adequacy; preserve unaffected facts.
+9. Assemble the output in the F3 order, with the fact sheet and the "What would have to be true" list, then the reader layers of F8. Assign the decision status honestly: V1-V5 must all be yes for decision-ready release; otherwise hold or offer a bounded investigation. Run the F4 self-check in full and the F9 gate. Record the gate result with the build.
+
+## Elements (summary; the Master's section 3 is the record)
+
+EL1 Winning Aspiration: the scoped result that counts as winning, as one testable statement plus a metric hypothesis. EL2 Where to Play: the included and excluded markets, customers, offering, channels and activity boundary. EL3 How to Win: the conditional proposition for why the specified buyers would choose this configuration over the relevant alternatives. EL4 Must-Have Capabilities: what the organization must be able to do repeatedly, with current state, gaps, owner and lead time. EL5 Enabling Management Systems: the mechanisms, owners, cadence and observations that sustain and test the capabilities. The five are one configuration: changing any field reopens the fit of the others (Master section 6, edges E1-E8).
+
+## Changelog
+
+- v0.4.0 (2026-12-20): first skill built against a Master of record (FW-SC-002 Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [AID] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.4.1) differs from the settled version it amends (v0.4.0, file skill_v041_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 4 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-002-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.4.2) differs from the version it reverts (v0.4.1, file skill_v042_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 4 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

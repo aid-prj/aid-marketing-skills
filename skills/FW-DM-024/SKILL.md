@@ -1,0 +1,85 @@
+# FW-DM-024 Skill v0.1.3: Hypothesis-driven problem solving and issue trees
+
+## F1. Header block
+
+- FW ID: FW-DM-024
+- Framework: Hypothesis-driven problem solving and issue trees, a consulting practice form with no single inventor, as recorded in the Master source pin: Ethan M. Rasiel, The McKinsey Way (McGraw-Hill, 1999), Chapter 1 excerpt, and McKinsey and Company, McKinsey Podcast transcript with Charles Conn and Hugo Sarrazin (2019). Elements marked [SECONDARY] in the Master rest on secondary accounts cross-checked against those two descriptions.
+- Skill version: v0.1.3 (2026-12-20)
+- Master: FW-DM-024 Master v1.1 (settled 2026-12-20), local master.md in this line's work folder; Master Doc ID recorded at upload in the build record.
+
+## F2. Source pin
+
+- Exact sources: Rasiel (1999), Chapter 1 excerpt reprinted by permission of McGraw-Hill (coverage: Chapter 1 and the opening of Chapter 2 only); McKinsey Podcast transcript, "How to master the seven-step problem-solving process", published 2019-09-13, with Charles Conn and Hugo Sarrazin. Evidence labels: [A] a pinned published description; [C] a documented case in a pinned description; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line; [SECONDARY] an element resting on secondary accounts cross-checked against [A].
+- Locators: Rasiel excerpt section locators and podcast step locators only. No finer page claim is made for a single rule.
+- Absent evidence is written "not supplied" in working notes and as unconfirmed or untested inside reader outputs, never filled in.
+- Held and never used: consulting firms' internal training material, and any part of Rasiel, Rasiel and Friga, or Conn and McLean outside the coverage recorded in the source gate. Minto, The Pyramid Principle, is not a source for this skill.
+
+## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 問題の文：解く問題を、決める人が誰か、範囲、ものさしの数字（何を、何件・いくらで見るか）、期限、動かせない条件と一緒に、問いのかたちで1文に書く。材料にないものは「要確認」と書く。渡された問題が本当の問題かどうかを一度だけ疑い、別の言い方があれば、その言い方と、どちらを採るかと理由を書く。
+2. 決めること：いまのところの答え（最初の仮説）を1文で書く。まだ決めていないことも同じ行に書く。仮説は答えではなく、確かめるための予想として書く。
+3. 問題の木：問題の文を、重ならない・もらさない分かれ方で枝に分ける。各段で、枝どうしが重なっていないか、全体がもれていないかを点検した結果を書く。枝の末端は、1つの調べで答えられる問いにする。分かれ方が材料にない枝は「根拠は未確認」と書く。
+4. 枝ごとの仮説：優先する枝ごとに、成り立つかどうかを文で書く（問いではなく言い切る文）。その仮説が成り立つために必要なこと、合えば支えになる材料、合わなければ仮説を捨てる材料を、それぞれ書く。
+5. 優先順位：枝ごとに、全体への影響の大きさと、自分たちで動かせるかどうかを書き、調べる順番を決める。調べない枝は、調べない理由と一緒に名前で挙げる。調べる枝だけに絞ることを書き、全てを調べる進め方は採らない。
+6. 作業計画：調べる枝ごとに、行う調べ、材料の出どころ、担当、期限、出来上がるものを表で書く。重い調べの前に、簡単な計算や手元の数字で済む調べを先に置く。今日時点の最善の見立て（1日目の答え）もここに書き、どの材料が返れば見立てが変わるかを添える。
+7. 合わせた答え：返ってきた材料がある枝については、材料が仮説を支えたか、覆したかを枝ごとに書き、全体として「何をすべきか」への答えを1文で書く。材料がまだ返っていない枝は「未検証」と書き、答えは見立てのままであることを明記する。数字を出す場合は、材料にある数字だけを使い、出どころを添える。
+8. やらないこと：この問題で使わない進め方を名前で挙げ、理由を一言添える。たとえば、仮説なしに材料を集め始めること、仮説を答えとして扱うこと、全ての枝を同じ重さで調べること。
+9. 出典行：最後に次の行をそのまま置く。
+出典：Hypothesis-driven problem solving and issue trees（単一の発明者を持たないコンサルティングの実務形式）。Rasiel『The McKinsey Way』（McGraw-Hill、1999年）第1章抜粋と、McKinsey公式ポッドキャストにおけるConnらの七段階の説明（2019年）に基づく。[SECONDARY] の印のある要素は二次資料による。
+<!-- END OUTPUT SPEC -->
+
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order 1. plain conclusion box, 2. the framework output exactly as specified above, 3. plain-explanation block. The plain layers are a chartered explanatory layer of the template, not the Master's framework content, and they claim no more than layer 2. Limits: at most 2 numbers in layer 1, at most 3 in layer 3; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in layers 1 and 3; the plain block's next steps are only observations, splits, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it. A hypothesis is always written as a guess to be checked in the plain layers, never as a settled cause.
+
+## F4. Runtime self-check
+
+The Master's runtime self-check list (Master section 13.1, 8 items) is run at the end of every output run, item for item, in the Master's order. Its result is recorded with the build records. The self-check, its items, and its answers are never reproduced in any reader-facing output (prevention pack section G, S5, and the F4 amendment of 2026-12-20).
+
+## F5. Exclusions (named, from Master section 13.3)
+
+- The Pyramid Principle, SCQA, and any pyramid or answer-first writing structure: line 15 and line 16 content, never imported as this form's synthesis.
+- Design thinking, Kepner-Tregoe Rational Manager, root cause analysis as a whole method, the Five Whys, and any other problem solving framework: never imported or mixed in.
+- MECE used as a business framework or a scoring system: MECE is only the split test for a tree level in this form.
+- Exhaustive data gathering with no hypothesis in front of it: forbidden by the form itself.
+- A hypothesis stated as the answer, or defended after its branch is refuted: forbidden.
+
+## F6. No additions rule
+
+The skill produces only the output in F3, in the reader-layer order F3 states. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework output. The plain-explanation block is the one chartered addition, bounded as F3 states.
+
+## Procedure (how a run is worked)
+
+1. Read the case facts. Write the problem sentence, and check the given problem once against an alternative framing.
+2. State the initial hypothesis from the facts at hand plus structure: drivers, an actionable recommendation per driver. Label it a hypothesis.
+3. Build the issue tree by breaking the hypothesis down to issues, then to ends one analysis can answer. Run the split test at every level: no overlap, no gap. Repair failures before proceeding.
+4. Rewrite each candidate branch as a claim that could be false, with what must be true, a confirming observation, and a refuting observation.
+5. Prioritise by impact and movability. Name the pruned branches with their reasons. Write the workplan with the cheapest adequate check first per branch, and record the one-day answer.
+6. Build layers 1 and 3 from layer 2 only, under the limits in F3. Run the F4 self-check and record it with the build. Run the shape check S1 to S5 and record it per case.
+
+## Elements (working summary; the Master governs)
+
+Problem statement: one question, decision maker, scope, measure, timeframe, constraints. Initial hypothesis: a first answer from facts plus structure, a theory to be proved or disproved. Issue tree: the hypothesis broken down by issue to analysable ends. Split test: at each level, no overlap and no gap. Branch hypothesis: a claim that could be false, with its refuting observation named in advance. Prioritisation: impact and movability, pruned branches named. Workplan: analysis, source, owner, due date, output per branch, cheapest check first. One-day answer: the current best view, revised as results return. Synthesis: branch results woven into an answer to what to do, untested branches marked.
+
+## Conflicts register
+
+- C-1: Minto and the Pyramid Principle are not sources for this skill; MECE enters only as the tree split test described in the Rasiel excerpt, and the Minto credit for that test is [SECONDARY].
+- C-2: elements marked [SECONDARY] in the Master (the 80/20 naming, the exhaustive-gathering shorthand, the workplan table form) stay marked wherever the skill's working notes use them, and are never presented as a pinned author's verbatim words.
+- C-3: independent extraction of the Master's edges is NOT RUN; the Master is a single-extraction record.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
+
+Fix note, 2026-12-21 (governing reader order pass): this version follows FW-DM-024 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-024-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

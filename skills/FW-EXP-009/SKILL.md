@@ -1,0 +1,67 @@
+# SKILL: FW-EXP-009 Trimmed Match v0.1.0
+
+## F1 Header block
+FW ID: FW-EXP-009 | Framework: Trimmed Match | Author credit: Chen and Au, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-EXP-009 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/FW-EXP-009/master.md | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Trimmed Match design, estimate, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
+
+## F2 Source pin
+Pin: Chen and Au, arXiv:1908.02922 (Annals of Applied Statistics 2022), verified first-hand, pages in Master source-gate; design-stage items only from Chen, Longfils and Remy, arXiv:2105.07060. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Strategy, response, and spend: the advertising strategy as a whole, the response metric (sales, orders, or sign-ups) and ad spend, each counted per geo over the same measurement window, fixed before the run, with numerator, denominator, and window stated.
+Field 2. Pairing and random assignment: the geos matched into pairs before the run on pre-period size and response behaviour, one geo in each pair randomly assigned to the strategy and the other to control, the number of pairs, and the assignment record. Pairing or assignment changed after seeing results voids the design.
+Field 3. Pair differences and residuals: for each pair, the spend difference (treatment minus control) and the response difference (treatment minus control), and the pair residual, defined as the response difference minus the candidate iROAS times the spend difference. Trimming is judged on these residuals, never on response or spend differences alone.
+Field 4. Trimmed Match estimate: the iROAS value that sets the trimmed mean of the pair residuals to zero, equivalently the summed response differences divided by the summed spend differences over the untrimmed pairs only; the trim rate used, how it was chosen (the data-driven rule that minimises the width of the 50 percent interval, or a fixed rate fixed before the run), which pairs were trimmed and from which tail, and the untrimmed empirical ratio shown beside it for contrast. Pairs are never trimmed by eye, and response and spend are never trimmed separately.
+Field 5. Assumptions and validity, checked before any decision: Assumption 0 (each geo's uninfluenced response, its response apart from its own ad spend effect, does not depend on its own or other geos' assignment; budget interference is allowed only in the forms the design specifies, such as pre-specified control spend), Assumption 1 (one common iROAS across geos, with any sensitivity check stated), spillover between paired geos checked and treated as ignorable only with larger clustered geos, pairs remaining after trimming, and no mid-run change that touches one side of pairs only.
+Field 6. Result and decision: the Trimmed Match iROAS with its interval (built from the studentized trimmed mean, with the warning that a data-driven trim rate can make the interval too narrow), the pairs trimmed, one decision (scale, do not scale, or hold and rerun) against the needed-return threshold if supplied, and one sentence on what the result does not show, including that it is one overall iROAS and says nothing about any single geo's return.
+Credit line, written exactly as the last line of every output: 出典：Chen and Au, "Robust Causal Inference for Incremental Return on Ad Spend with Randomized Paired Geo Experiments", The Annals of Applied Statistics, 16(1), 2022, pp. 1-20. DOI: 10.1214/21-AOAS1493 (arXiv:1908.02922).
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- TM1. Were geos paired before the run, on pre-period data?
+- TM2. Was assignment random within each pair, with a record?
+- TM3. Are pair differences treatment minus control, and residuals response difference minus iROAS times spend difference?
+- TM4. Does the estimate set the trimmed mean of residuals to zero, equivalently the ratio over untrimmed pairs only?
+- TM5. Was trimming from both residual tails at a stated rate, never by eye and never on response or spend separately, with trimmed pairs named?
+- TM6. Are Assumption 0, Assumption 1, and spillover stated and checked, with the interval and its undercoverage warning where the trim rate is data-driven?
+- TM7. Is the result stated as one overall iROAS with no per-geo claim, and does the decision match the validity and threshold facts, holding where they fail?
+
+## F5 Exclusions
+Unpaired or non-randomised geo comparisons as Trimmed Match; untrimmed ratio as headline; trimming by eye, one tail only, or on response or spend separately; synthetic control and Meta GeoLift; difference-in-differences, GBR, TBR; user-level lift (FW-EXP-007); per-geo iROAS claims; invented pair counts, trim rates, or intervals.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10/D11 on the six fields, D17 on any scale decision, D19 on every number (must trace to case sheet or a shown derivation).
+
+## F8 Reader layers
+Order ①, ②, ③. ① three lines, at most 2 numbers. ③ plain block: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. ② six fields in order, credit line exact and last. At most 3 jargon terms in ① and ③, explained at first use. Plain wording: 似た地域のペア, 広告費1円あたり増えた売上, 組み合わせの悪いペアを両端から除く.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+
+## Procedure
+Master section 7 order: fix strategy and window, pair on pre-period data, assign randomly within pairs, run and count per geo, compute differences and residuals, choose trim rate, solve for the estimate, build the interval, decide.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-EXP-009-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-EXP-009-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

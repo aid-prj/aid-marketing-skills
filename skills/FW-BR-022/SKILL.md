@@ -1,0 +1,90 @@
+# SKILL: FW-BR-022 Brand-extension fit (Aaker and Keller) v0.1.0
+
+## F1 Header block
+- FW ID: FW-BR-022
+- Framework name: Brand-extension fit (consumer evaluations of brand extensions)
+- Author credit: David A. Aaker and Kevin Lane Keller, in the exact form of the credit line prescribed in F3.
+- Skill version: v0.1.3
+- Master: FW-BR-022 Master v1.0 (settled 2026-12-20), local file master.md in this lane's work folder. Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
+- Scope statement, on the skill's face: this skill produces only the Master's own output, an evaluation of one proposed brand extension (one original brand, one new product category, one consumer group), specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence gathering steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+- Pin: Aaker, David A. and Keller, Kevin Lane Keller, "Consumer Evaluations of Brand Extensions", Journal of Marketing, Vol. 54, No. 1 (January 1990), pp. 27-41, held as the JSTOR scan (stable URL https://www.jstor.org/stable/1252171), PDF 818,291 bytes, journal pages 27 to 41 in full, readable text layer read in full on 2026-12-20. Local custody: aaker-keller-1990.pdf and aaker-keller-1990.txt in this lane's work folder.
+- Evidence labels: [A] held primary, with the paper's printed page as locator; [AID] local safeguard or output apparatus. Absent evidence is written "not supplied", never filled in.
+- HOLD, binding on every run: the Table 4 regression weights are never used to score a case; the extension's effect back on the original brand is never stated as a finding (an open question in the paper); prototypicality is never used as a measure. No author verbatim wording is claimed beyond the short quotes in the Master's section 14.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+1. Extension line: the original brand and its product class, the extension product class, and the consumer group whose reception is being predicted, each copied from the case or marked not supplied. No extension line, no evaluation.
+2. Original brand association record: the associations consumers hold for the original brand that bear on this extension, stated with their evidence state (case fact, consumer record, or not supplied), covering where the case allows product attributes, use situation, user type, place, and the original product class itself. Any association that could damage the extension in the new class is named explicitly in this item, marked concrete (a physical, tangible characteristic such as a taste, a smell or a texture) or abstract (an intangible perception such as style), because the paper's findings treat the two differently.
+3. QUALITY record: consumers' perception of the overall quality of the original brand, stated with its evidence state and, where the case supplies consumer ratings, in the case's own numbers. QUALITY is recorded together with the paper's own finding: perceived quality has no direct effect on the attitude toward the extension in the study 1 model; it supports the extension only through a basis of fit (item 8, check a). A high QUALITY record is never, by itself, recorded as a reason the extension will be received well.
+4. TRANSFER record: the perceived ability of a competent maker in the original product class to make the extension product, that is, whether the people, facilities and skills used to make the original product would be helpful in designing and making the extension, stated with its evidence state. TRANSFER is read as the fit measure with a direct effect on the attitude toward the extension.
+5. COMPLEMENT record: the extent to which consumers view the two product classes as complements, products used together to satisfy a particular need, stated with its evidence state.
+6. SUBSTITUTE record: the extent to which consumers view the two product classes as substitutes, products with a common application and use context such that one can replace the other in usage, stated with its evidence state.
+7. DIFFICULT record: the perceived difficulty of designing and making the extension product, stated with its evidence state. A low DIFFICULT record, an extension class seen as trivial or very easy to make, is recorded as a penalty risk in its own right, with the paper's two stated explanations named where the case triggers them: the combination of a quality brand with a trivial class reads as incongruous or exploitative, and consumers may judge that the quality name would add a price higher than is justified.
+8. Interaction and verdict audit, five checks stated as pass or hold with a one line reason each: (a) the quality transfer check, QUALITY supports the extension only where COMPLEMENT or SUBSTITUTE fit is present; where both are weak or not supplied, quality transfer is recorded as inhibited, however high QUALITY stands; (b) the direct fit check, TRANSFER is read directly, standing or weak on its own evidence, independent of QUALITY; (c) the one basis check, a standing fit on TRANSFER or on COMPLEMENT is an adequate basis, and a fit on both is not required and adds little; (d) the triviality check, where DIFFICULT is low the penalty of item 7 is applied to the verdict, and where DIFFICULT is not supplied the check is held open and named; (e) the damaging association check, every damaging association named in item 2 is carried into the verdict, and an abstract association is recorded as able to travel more broadly than a concrete one.
+9. Verdict, blocking item and evidence line: the predicted attitude toward the extension stated as one of favourable, mixed, unfavourable, or not decidable, derived only from items 2 to 8 with the basis named in one line; the single earliest blocking item, in the order damaging association, no fit basis, triviality, where more than one applies the first in that order is named and the rest listed; what consumer evidence would settle each measure still not supplied, named as a gathering action; and, only where a damaging association is named, the study 2 finding stated as a finding for planning: elaborating the extension's own attribute that answers the damaging belief improved evaluations, and reminding consumers of the original brand's quality did not. An output that states a verdict without naming its basis, or that computes an attitude score, is a hold, not a finished output.
+出典行：最後に次の1行をそのまま書く。
+出典：David A. Aaker、Kevin Lane Keller「Consumer Evaluations of Brand Extensions」『Journal of Marketing』第54巻第1号（1990年1月）、27〜41ページ。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
+- INV1: Is the original brand and class, the extension class and the consumer group stated in item 1, and is every later record about that pair and that group and no other?
+- INV2: Does the association record name every association the case supplies that bears on the extension, with any damaging association named explicitly and marked concrete or abstract?
+- INV3: Does the QUALITY record state consumers' own perception with its evidence state, and is the no direct effect finding attached, with no owner pride recorded as QUALITY?
+- INV4: Are TRANSFER, COMPLEMENT and SUBSTITUTE recorded as three separate measures, each with its evidence state, never merged into one fit score?
+- INV5: Does the DIFFICULT record state the perceived difficulty with its evidence state, and is a low reading recorded as a penalty risk with the paper's explanations where triggered?
+- INV6: Do the five audit checks of item 8 all run, with check (a) refusing quality transfer where COMPLEMENT and SUBSTITUTE are both weak or not supplied, and check (c) accepting one standing basis of TRANSFER or COMPLEMENT as adequate?
+- INV7: Does item 9 state one verdict from the item 9 vocabulary with its basis named, one earliest blocking item in the Master's order, and the evidence that would settle each open measure, with the study 2 finding stated only where a damaging association is named?
+- INV8: Does the output state no attitude score or predicted rating, no direct QUALITY claim, no finding about the effect on the original brand, and no launch, price, packaging or campaign decision, and does it end with the prescribed credit line, character exact?
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Keller's later extension guidance and customer based brand equity (later works, not this paper).
+- Aaker's later book form extension and equity writings (later works, not held).
+- Tauber's perceptual fit as a single score (superseded inside this framework by the three measures).
+- Park, Jaworski and MacInnis brand concept image management (a different question).
+- Brand architecture and portfolio methods (a different job).
+- Attitude scores, predicted ratings and benchmark comparisons against the study's Table 2 means (HOLD 1).
+- Findings about the effect on the original brand (HOLD 2).
+- Launch, pricing, packaging and campaign decisions (downstream planning and execution).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions, above all any later Keller guidance or single fit score; D10 and D11 bind on the nine F3 items in order, the three separate fit measures and the five audit checks; D17 binds on any measure declared settled without its evidence state and on any verdict stated without its basis; D19 binds on invented consumer perceptions and computed scores; D5 and D13 bind on layer order and on keeping the output an evaluation record, not a launch plan.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+- Order in every output: first the 3 line box (①), then the full framework output of F3 (②), unchanged in substance, ending with the prescribed credit line, then the plain explanation block (③). Reader order: ① plain conclusion, then ② framework output, then ③ plain next steps.
+- The 3 line box: the conclusion in one sentence (the verdict and the one thing that decides it), one action this week naming who does what, and what not to do in this case, named early. At most 2 numbers. No evidence tags, no rule numbers, no framework authors' names.
+- The plain explanation block: the fixed form, 結論, なぜ, 次にやること (up to 3, this week, each naming who, when, what, effort and money), スタッフへの伝え方. At most 3 numbers. At most 3 jargon terms, each explained in its own sentence at first use. One running example, the case's own business. One analogy at most. The block claims no more than ②: every not supplied, held open or weak mark in ② is carried at the same strength. Its next steps are evidence gathering for the named measures only, never a launch decision, a price or a campaign. Trap words: 簡単 is never used as a safety word in a plain layer (an easy to make class is a penalty in this framework, and the event is written out); 評判がいい never stands as the answer by itself (the same sentence states that the reputation helps only where the products fit).
+
+## F9 Internal self-check gate
+Before any output from this skill goes to judging, it is checked against F3 (item order and completeness, credit line character exact), F4 (all eight invariants answered), F5 (no excluded material), F6 (nothing beyond the specified output) and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs and builder commentary never appear in reader facing output. Inside the framework output, measures are named by their measure names, not by element IDs.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order, with the section 11 contract)
+1. State the extension line. Assemble the case's consumer evidence: associations first, then QUALITY, then TRANSFER, COMPLEMENT, SUBSTITUTE, then DIFFICULT. Name what is not supplied.
+2. Write the association record, naming any damaging association and marking it concrete or abstract.
+3. Write the QUALITY record with the no direct effect finding attached, then the three fit records separately, then the DIFFICULT record with the penalty named where it triggers.
+4. Run the five audit checks of item 8 in order.
+5. Write item 9: the verdict and its basis, the earliest blocking item in the Master's order (damaging association, no fit basis, triviality), the evidence that would settle each open measure, and the study 2 finding where a damaging association is named.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-BR-022-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-BR-022-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

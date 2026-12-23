@@ -1,0 +1,88 @@
+# FW-CN-020 Skill v0.1.3: Anthropic Doc-Coauthoring Workflow (Anthropic)
+
+## F1. Header block
+
+- FW ID: FW-CN-020
+- Framework: Anthropic Doc-Coauthoring Workflow. Originator: Anthropic. A three stage guided workflow for co-authoring a document: context gathering; refinement and structure, section by section; reader testing with a fresh-context reader.
+- Skill version: v0.1.3 (2026-12-20)
+- Master: FW-CN-020 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder. Local only; no Drive call was made by this lane.
+
+## F2. Source pin
+
+- Exact source: Anthropic's doc-coauthoring skill, anthropics/skills repository, skills/doc-coauthoring/SKILL.md, pinned at commit 00756142ab04c82a447693cf373c4e0c554d1005, fetched in full first-hand on 2026-12-20 (SHA-256 2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4; identical at main and at the prior hold's pin, verified by diff). Full record: source-gate.md in this folder. Local copy: source-skill-fetched.md.
+- Evidence labels: [A] the pinned supplied document, here the fetched source; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
+- Absent evidence is written "not supplied" in working notes and 「未確認」 or 「未実施」 inside reader outputs, never filled in.
+
+## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 文書の行：文書の種類、主な読み手、読み手に起こしたい変化、決める人の名前を書く。
+2. 集めた材料：最初に聞いた5つのこと（文書の種類、主な読み手、起こしたい変化、型や決まった形、その他の条件）への答えと、利用者が出した材料の要点を書く。まだ分かっていないことを名前で挙げる。
+3. 矛盾と未確認：利用者が出した材料の中に食い違いがあれば、両方をそのまま書き、どちらかに決めずに残す。決めるのは利用者であると書く。食い違いがなければ「食い違いなし」と書く。
+4. 構成：合意した節を順番にすべて挙げ、最初に手をつける節（分からないことがいちばん多い節）と、その理由を書く。要約の節は最後に置く。
+5. 節ごとの作業記録：節ごとに、確認の質問をしたこと、案を出した数、残す・外す・合わせるの利用者の判断、足りないものの確認、草稿の状態、直しの回数を書く。終わっていない節は「未完了」と書く。
+6. やらないこと：この進め方でやらないことを名前で挙げる。少なくとも、材料を集める前に書き始めること、食い違いを黙ってどちらかに決めること、文書全体を作り直して見せること（直しは部分ごとにすること）、の3つは毎回挙げる。
+7. 読者テスト：新しい読み手（この文書作りの話を知らない読み手）による確認について、予想した読み手の質問、合っていた点と間違っていた点、曖昧な点・前提にしている知識・食い違いの確認結果、直して戻った節を書く。まだ行っていない場合は「読者テストは未実施」と書き、合格したとは書かない。
+8. 出典行：最後に次の行をそのまま置く。
+Credit: AID.
+<!-- END OUTPUT SPEC -->
+
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, checks, and evidence gathering the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
+
+## F4. Runtime self-check
+
+The Master's runtime self-check list (Master section 13.1, 8 items) is run at the end of every output run, item for item, in the Master's order. Its result is recorded with the build records. The self-check, its items, and its answers are never reproduced in any reader-facing output (prevention pack section G, S5, and the F4 amendment of 2026-12-20).
+
+## F5. Exclusions (named, from Master section 13.3)
+
+- Freeform drafting presented as this workflow's output. If the user chooses freeform, no workflow output is produced.
+- Resolving, averaging, or quietly dropping a contradiction in the user's supplied facts.
+- Drafting any section before Stage 1's exit condition is met.
+- Reprinting the whole document as a refinement step; refinement is by surgical, per section edits.
+- Claiming, implying, or recording a reader test pass when the fresh-context test was not run.
+- Presenting the method's reader testing (E8) as this project's simulated reader test, or the reverse.
+- Any other framework's method (no brainstorming taxonomy, no copy formula, no scoring rubric) imported into the workflow.
+- Deciding the document's own business question in the user's place.
+
+## F6. No additions rule
+
+The skill produces only the output in F3, in the reader-layer order F3 states. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework output. The plain-explanation block is the one chartered addition, bounded as F3 states.
+
+## Procedure (how a run is worked)
+
+1. Offer the workflow with its three stages and record the user's choice. If declined, work freeform and produce no workflow output.
+2. Ask the five meta-context questions. Invite the info dump. Track what is learned, what is unclear, and every contradiction with both sides.
+3. Ask 5 to 10 clarifying questions from the gaps. Check the Stage 1 exit condition; if it is not met, stay in Stage 1.
+4. Agree the structure, or suggest 3 to 5 sections and mark them proposed. Create the scaffold with placeholders. Start with the section with the most unknowns; summaries last.
+5. Per section, run the full cycle: clarifying questions, brainstorming, curation by the user, gap check, drafting, iterative refinement by surgical edits. Hold any section at the point an open contradiction affects it.
+6. At 80 percent or more done, run the whole document review: flow and consistency, redundancy or contradictions, slop, sentence weight.
+7. Run the method's reader testing where a fresh-context reader is available; otherwise record it as not run and hand the user the manual fresh conversation route. Loop every finding back to refinement.
+8. Assemble the output in the F3 order. Run the F4 self-check and record it with the build. Run the shape check S1 to S5 and record it per case.
+
+## Elements (working summary; the Master governs)
+
+Offer and choice (E1). Meta-context questions, five (E2). Info dumping with contradiction holding (E3). Clarifying questions and the Stage 1 exit condition (E4). Structure and scaffold, most unknowns first, summary last (E5). Per section cycle: questions, brainstorm, curation, gap check, draft, refine (E6). Whole document review at 80 percent (E7). Fresh-context reader testing with a fix loop (E8).
+
+## Conflicts register
+
+- C-1: contradictions in the user's supplied facts are held open by rule. No run resolves one; the user's decision, in the user's own terms, is the only thing that closes one.
+- C-2: the method's reader testing (E8) and this project's simulated reader test are different things and are never recorded as each other.
+- C-3: independent extraction of the Master's edges is NOT RUN; the Master is a single-extraction record from the pinned source.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
+
+Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed. Re-check verdict: work/judging/FW-CN-020-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 2, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-020-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

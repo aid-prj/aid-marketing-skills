@@ -1,0 +1,81 @@
+# SKILL: FW-SC-018 Competitive Strategy as a Story v0.1.2
+
+## F1 Header block
+FW ID: FW-SC-018 | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-018 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. The book itself is not held and was not read. The framework reaches this skill through the pinned secondary sources at F2, and no element is presented as the author's verbatim words. The book's closing ten articles (骨法10ヶ条) are not held and are never listed, quoted, or paraphrased as the author's in any output.
+Scope statement, on the skill's face: this skill produces only the Master's own output, an audited strategy story for one named business, specified at F3. It states the concept, inventories and classifies the differences, lists the components in order, draws the causal connections toward long-term profit, names the critical core or records it as not yet found, runs the 5C audit, and names the refusals and the confirming observations. It does not write execution plans, budgets, roadmaps, or channel tactics; it does not do corporate-level portfolio strategy; it does not import any other framework's tools. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, concept work, and finding steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』, Toyo Keizai Shinposha, May 2010, ISBN 978-4-492-53270-6 (bibliographic identity cross-checked against three prefectural library catalogues). Content basis, all secondary: [S1] 平本健太, book review, 日本政策金融公庫論集 第9号 (2010), pp. 97 to 98, read first hand 2026-12-20; [S2] Daruma Books, chapter-by-chapter summary and review of the book, read first hand 2026-12-20; [S3] IPLoT Inc., "WHY IPLoT", strength section stated on its face to follow Kusunoki (2010), read first hand 2026-12-20; [S4] Kusunoki Ken, published lecture 「戦略ストーリーとDX」, Hitachi Lumada Innovation Hub (2026), author first-hand corroboration of the central mechanism only. Evidence labels: [A] a pinned source (here always a secondary source, named), [C] a documented case as stated in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, profit figure, or effect size for a strategy story is supplied by the pinned sources, and no run states one; numbers in a run come only from the case facts. No book page number is claimed anywhere; the only page numbers in this line are the JFC review's own.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の事業の名前、場所、決める人の名前、適用を始める日。
+2. 決めること：この事業の戦略ストーリーを一文で書く（誰に、何を売り、どの違いがどうつながって、長期の利益に至るか）。やらないことも同じ行に書く。
+3. コンセプト：「本当のところ、誰に何を売っているのか」に一文で答える。実際に買う人と、届く価値の両方を書く。
+4. 違いの棚卸し：競合との違いをすべて挙げ、それぞれを「やることの違い（SP）」「持っているものの違い（OC）」「程度の違い（他社も追えば消えるもの）」のどれかに分ける。根拠は材料にある事実だけを使い、根拠がない違いは「根拠なし」と書く。
+5. 構成要素の一覧：戦略を形づくる打ち手と仕組みを、順番が分かる形で並べる。
+6. つながりの表：構成要素どうしと、最後の長期利益とを、因果の矢印でつなぐ。矢印ごとに「なぜそうなるか」を一文で書く。順番を入れ替えると意味が変わる矢印には、その旨を書く。因果で説明できないつながりは「つながり未確認」と書く。
+7. クリティカル・コア：ストーリーの中核にある構成要素を1つ挙げる。それだけを切り離すと非合理に見える理由と、ストーリーの中に入ると一貫性の基盤になる理由の両方を書く。見つからない場合は「未確定」と書き、見つけるために何を確かめるかを書く。無理に作らない。
+8. 5Cの点検：競争優位、コンセプト、構成要素、クリティカル・コア、一貫性の5つについて、あるか、弱いか、ないかを1つずつ書き、根拠を添える。
+9. やらないこと：このストーリーが選び取らなかったものを名前で挙げる（やることを決めることは、やらないことを決めることでもあるため）。
+10. 確かめること：ストーリーが成り立っているかを後で確かめる観察項目（どのつながりが実際に起きているか）と、まだ決まっていない点（未確定のまま残すもの）を書く。
+11. 出典行：最後に次の行をそのまま置く。
+出典：楠木建『ストーリーとしての競争戦略：優れた戦略の条件』（東洋経済新報社、2010年）。戦略とは、違いをつくり、因果の論理でつなげ、長期利益へ至るストーリーとして描くことである。
+<!-- END OUTPUT SPEC -->
+The eleven items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. コンセプトが「誰に何を売っているのか」の形で一文に書けているか。
+2. 違いがすべて棚卸しされ、SP、OC、程度の違いに分けられ、根拠の有無が書けているか。程度の違いを強さとして見せていないか。
+3. 構成要素が順番の分かる形で並び、動いているものと計画だけのものが区別できているか。
+4. つながりの矢印すべてに「なぜそうなるか」が書けているか。書けない矢印は「つながり未確認」とできているか。順番を入れ替えると意味が変わる矢印に、その旨が書けているか。
+5. クリティカル・コアに、切り離すと非合理に見える理由と、ストーリーの中で一貫性の基盤になる理由の両方が書けているか。見つからない場合は「未確定」と見つける手順が書けているか。事実のないコアを作っていないか。
+6. 5Cの5つすべてに、ある、弱い、ないの判定と根拠が書けているか。
+7. やらないことが名前で挙がっているか。ストーリーと合わない今の活動があれば、止める対象として書けているか。
+8. 決める人の指示どうしがぶつかっている場合、そのぶつかりを決める人の決断として書けているか。勝手にどちらかを選んでいないか。
+9. 事実にない違い、矢印、数字、競合の動きを作っていないか。不明な点は不明のまま書けているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Porter's Five Forces and generic strategy typologies, and any other named strategy framework (never imported; differences are classified only as SP, OC, or degree differences in this framework's own terms); StoryBrand and narrative marketing frameworks (the story here is the strategy's own causal structure, not a customer-facing message or brand script); business model canvases and business model description as the output form (the output is a temporal, causal story, not a static structure); the book's 骨法10ヶ条 as a checklist (its text is not held; the 5C audit is the held audit form, and no local list may be presented as the author's ten); execution planning, initiative roadmaps, budgets, and channel tactics (downstream work, not this skill); corporate-level strategy and portfolio decisions (outside the book's stated scope); guaranteed outcomes of any kind (no profit, advantage, or duration is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output allocates a budget, sequences a campaign, promises that profit will rise, or supplies the book's ten articles in any form.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing Five Forces, a brand script method, or a business model canvas); D11 binds on the eleven F3 items in order, in particular the connection table with a why per arrow and the 5C audit; D17 binds on any story declared settled while its core is unconfirmed or its arrows lack whys; D19 binds on invented differences, invented rival behaviour, manufactured critical cores, and any passage presented as the book's verbatim words; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not treat a list of moves as a strategy; do not spend on what the story refuses); at most 2 numbers.
+② The framework output: the eleven F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: コンセプト is 本当のところ、誰に何を売っているのか at first use, then used consistently; クリティカル・コア is それだけ見ると無駄に見えるのに、全体の話が成り立つための要になっている部分; 一貫性 is 部分と部分が「なぜそうなるか」でつながっていること. Where the framework output leaves the critical core 未確定 or an arrow つながり未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output. The basis grade (SECONDARY) is a build record fact and a skill-face fact; reader outputs carry the prescribed credit line only.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive calls of any kind.
+
+## Procedure (Master section 7 order)
+State the business and its buyer from the facts, then write the concept in one sentence: who is really being sold what. If the facts cannot support a concept, stop the story build and deliver the concept work (what to observe or ask, and who does it) as the output's core, with the inventory of what is known. Inventory the differences from the facts and classify each as SP (doing different things, protected by a refusal), OC (having different things, routines built over years), or a degree difference (better on an axis rivals can match), each with its evidence state; a bought tool, a new hire, or an intention is never OC. List the components in the order they act, each marked running or planned. Draw the connections: for each pair that must connect, and from the last components to long-term profit, write the arrow and its causal why; mark arrows whose order cannot be swapped without changing the meaning; mark an arrow with no why as つながり未確認. Hunt the critical core: the component that looks irrational alone and carries the story's consistency; argue both sides from the facts, or record 未確定 with the finding step (what to ask, observe, or check, and who does it); never manufacture a core. Run the 5C audit: competitive advantage, concept, components, critical core, consistency, each marked present, weak, or absent, with evidence. Name the refusals, including any current activity the story says to stop. Write the observations that would confirm or break each load-bearing arrow, and the open points. Branches: the decider's instructions conflict inside themselves, the output names the conflict as the decider's own decision to make and does not pick a side; the decider asks for the book's ten articles, the output states their text is not held and delivers the 5C audit instead, without presenting any substitute list as the author's; a rival's strength is asserted with no facts, it enters the inventory as 根拠なし and carries no durability claim.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-018-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

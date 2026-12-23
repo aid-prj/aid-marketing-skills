@@ -1,0 +1,80 @@
+# SKILL: FW-TI-002 Outcome-Driven Innovation (ODI) v0.1.2
+
+## F1 Header block
+FW ID: FW-TI-002 | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-002 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, read first hand in full; Strategyn's own published ODI process page used as a labelled cross-check [P] for the current five-step formalisation and the exact opportunity formula; practitioner score bands and rating conversions are SECONDARY and are not used as the author's rules. The 2005 book What Customers Want is not held and nothing in this skill rests on it.
+Scope statement, on the skill's face: this skill produces only the Master's own output, an innovation targeting decision for one named job, specified at F3. It defines the market around the job, captures and formats desired outcomes, rates them where rating material exists, computes opportunity values, segments by unmet outcomes, and judges concepts against the targeted outcomes. It does not design solutions or features, does not ask customers for solutions, does not segment by demographics, geography, price, or company size, and never promises a sales or success effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the capture, formatting, rating, and checking steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, vol. 80(1), pp. 91-97, 126 (bibliographic identity verified against PubMed PMID 12964470); full article body read 2026-12-20 in a reprint headed as originally published in Harvard Business Review. The reprint does not carry the body of the sidebar "The Opportunity Algorithm"; the formula's exact form is pinned instead to Strategyn's own ODI page [P], read 2026-12-20. Cross-check [P]: Strategyn jobs-to-be-done template page (job statement form, eight-step job map), later owner formalisation, kept separate from the 2002 article. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No rating, count, sample size, score band, or result for this method is supplied beyond what the held sources state, and no run states one; numbers in a run come only from the case facts or the user's own study material.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：市場の定義（用事を片づけようとしている人の集まりと、その用事そのもの）、用事をする人、決める人の名前、適用を始める日。市場の定義は、製品や技術の名前では書かない。
+2. 決めること：どの成果（お客さまが用事の出来を測る物差し）を狙い、どの分け方で狙うかを一文で書く。やらないことも同じ行に書く。
+3. 用事と段取り：用事を、解法の名前を含まない一文（動詞と目的語）で書き、用事の段取りを順に並べる。各段取りについて、インタビューで確かめたことと、まだ確かめていないことを分けて書く。
+4. 成果の一覧：段取りごとに成果を並べる。各成果は「減らす／増やすなどの改善の向き」と「時間、回数、割合などの物差し」を含む一文で書き、製品の形や機能の名前（解法）を含めない。あいまいな言葉（簡単、快適、信頼できるなど）のままの文は、成果として数えず、書き直すか「未確定」と書く。インタビューで出た解法の形の発言は、成果への書き直しと並べて記録する。重複を除いた後の総数も書く。
+5. 評点の方法：誰に、何人へ聞いたか（材料にある場合のみ）、各成果について重要度と今の満足度をどう聞いたか。評点の材料がない場合は「評点未実施」と書き、機会の順位は付けない。インタビューだけにもとづく並びは「仮」と明記する。
+6. 機会の計算：成果ごとに、重要度、満足度、機会の値（重要度＋max（0、重要度－満足度））を並べ、機会の大きい順に並べ直す。重要度が高く満足度が低い成果を「届いていない成果」、満足度が重要度以上の成果を「届いている成果」として分ける。数値は材料にあるものだけを使い、足りない成果は「数値なし」と書く。
+7. 成果にもとづく分け方：届いていない成果の組み合わせが違う人の集まりごとに分ける。年齢、地域、会社の大きさ、価格帯では分けない。その分け方を使わない理由も書く。
+8. 目標と案の扱い：狙う成果ごとに、競争上の目標の値を置く（材料に根拠がある場合のみ。ない場合は「目標は未設定」と書く）。案は、狙う成果をどれだけ届けるかで比べ、届いている成果にだけ応える案は落とすか作り直す。その判断を案ごとに書く。
+9. やらないこと：この方法で扱わないものを名前で挙げる（例：解法や機能そのものの決定、お客さまへの解法の質問、人口や地域による分け方、効果の約束）。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Anthony W. Ulwick「Turn Customer Input into Innovation」（Harvard Business Review、2002年1月号）。お客さまに解法ではなく成果を聞き、重要度と満足度から機会を数える。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 市場の定義が、用事とそれをする人の集まりで書けていて、製品や技術の名前で書かれていないか。
+2. 用事が解法の名前を含まない一文で書けていて、段取りが順に並び、確かめていない段取りがその旨分かるようになっているか。
+3. 成果のすべてが「改善の向き」と「物差し」を含む一文になっていて、解法の名前やあいまいな言葉が残っていないか。残っているものは「未確定」になっているか。
+4. インタビューで出た解法の形の発言が、成果への書き直しと並べて記録できているか。
+5. 評点の方法（誰に聞いたか、重要度と満足度をどう聞いたか）が書けているか。材料がない場合は「評点未実施」と書き、順位を付けていないか。
+6. 機会の値が、重要度と満足度を並べて示したうえで計算できているか。数値のない成果が「数値なし」になっているか。
+7. 届いていない成果と届いている成果の分け方が、重要度と満足度の関係から出ていて、高い重要度だけで狙いにしていないか。
+8. 分け方が、届いていない成果の違いだけにもとづいているか。年齢、地域、会社の大きさ、価格帯で分けていないか。
+9. 狙う成果ごとの目標が、材料に根拠がある場合だけ置かれ、根拠のないものは「目標は未設定」になっているか。案ごとの判断（進める、作り直す、落とす）に、成果の根拠が付いているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Solution and feature design (the method ends at outcomes, targets, and concept judgment); asking customers for solutions, feature wishlists, and voice-of-the-customer collection in that form; lead-user consultation as a substitute for diverse executor interviews; demographic, geographic, price-point, and company-size segmentation, and persona construction; Christensen's jobs-to-be-done theory and other authors' JTBD variants (never imported, never credited to Ulwick); Kano modelling, conjoint analysis, and other prioritisation or research methods blended into the output; the eight-step job map and the job statement grammar presented as 2002 article content (later owner formalisation [P], usable only as a step checklist); guaranteed outcomes of any kind, including the vendor's success-rate claim quoted as a fact.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output designs a product or a feature, ranks a sponsor's feature list as if it were outcomes, or promises that targeting an outcome will lift sales by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing feature collection, demographic segmentation, or another author's JTBD); D10 and D11 bind on the ten F3 fields exactly as specified, in particular the outcome format rule and the opportunity calculation with both ratings shown; D17 binds on any outcome declared the lead opportunity on importance alone, or any concept advanced without its outcome basis; D19 binds on invented ratings, invented respondent counts, and any promised effect; D18 binds on the boundary between outcomes (the customer's metrics) and solutions (the company's work), which no output may blur.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not ask customers for solutions; do not chase an outcome that is already delivered); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 成果 is 用事がうまくいったかどうかをお客さまが測る物差し at first use, then used consistently; 機会 is 大事なのにまだ届いていない度合いを数にしたもの; 用事 is お客さまが片づけようとしていること自体. Where the framework output leaves a statement 未確定, a rating 評点未実施, or a target 目標は未設定, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive calls.
+
+## Procedure (Master section 7 order)
+Define the market as a group of people and the job they are trying to get done, in a job statement with no solution name; deconstruct the job into its process steps. Plan and run the capture interviews with only the customer types directly involved, as diverse as possible inside each type, a moderator working step by step. Translate each raw statement, with the participants, into the prescribed outcome form (direction of improvement plus unit of measure, solution-free, free of ambiguous words such as easy, reliable, comfortable), confirm each translation with them, and record every solution-shaped statement beside its rewrite. Compile the comprehensive list, remove duplicates, and group the outcomes by process step; a statement that cannot be put in the form stays 未確定 and is not rated. Where rating material exists, state who rated, and on what scale; compute each opportunity value as importance + max(0, importance minus satisfaction), show both inputs beside it, rank, and divide underserved outcomes (important, poorly satisfied) from served outcomes (satisfaction at or above importance, or low importance). Where no rating material exists, write 評点未実施 and end the output at the organized outcome set, with any interview-based ordering marked 仮. Form segments only from differences in unmet outcomes. Set a target value on a targeted outcome only where the material gives a basis, else write 目標は未設定. Judge each concept by the degree to which it satisfies the targeted outcomes; drop or rework, on the record, any concept answering only served outcomes. Branches: a sponsor supplies a feature list, the output translates what it can into the outcomes those features are meant to serve and states that the untranslatable remainder is a solution list, not an outcome set; a step of the job is unconfirmed, capture for it is marked as such and its outcomes stay provisional until the step is confirmed.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-002-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

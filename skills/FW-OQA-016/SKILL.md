@@ -1,0 +1,80 @@
+# SKILL: FW-OQA-016 PDCA / PDSA cycle v0.1.2
+
+## F1 Header block
+FW ID: FW-OQA-016 | Framework: PDSA cycle (Plan, Do, Study, Act), Deming's Shewhart Cycle for Learning and Improvement | Author credit: W. Edwards Deming, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-OQA-016 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held for this line. The basis is the W. Edwards Deming Institute's PDSA page, Moen and Norman 2010 (Quality Progress), Langley et al., The Improvement Guide, as reproduced in NHS and IHI teaching material, and the AHRQ PSNet glossary, all read first hand on 2026-12-20 and cross-checked. Nothing in this skill is presented as Deming's verbatim words, and no page number of any Deming book is claimed.
+Scope statement, on the skill's face: this skill produces only the Master's own output, one PDSA cycle record for one named change, specified at F3. It writes the aim and question, the prediction before the test, the small test plan, the record of what actually ran, the Study comparison against the prediction, the Act decision (adopt, adapt, or abandon), and the handoff to the next cycle. It does not choose the business aim, does not implement a change at full scale, does not run significance tests or other methods, and never renames the cycle PDCA or its third step Check. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the prediction writing, small testing, recording, studying, and deciding steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: SECONDARY basis as stated at F1 and in the Master source gate record (source-gate-v2.md). Evidence labels: [A] a pinned primary (none held in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material (the Deming Institute page and the Langley et al. reproductions), [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 分からない, never filled in. No numeric threshold, sample size, or effect size for PDSA is supplied by any held source, and no run states one; every number in a run comes from the case facts, the prediction written before the test, or the Do record.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：このサイクルで試す変更の名前、試す場所、決める人の名前、サイクルの開始日と終了予定日。
+2. 決めること：このサイクルで何を学ぶために何を試すかを一文で書く。やらないことも同じ行に書く。
+3. 目的と問い：何を良くしたいのかを書き、このサイクルが答える問いを1つ書く。目的がまだ決まっていない場合は「未定」と書き、目的を決める手順を先に置く。
+4. 予測：試す前に書いた予測をそのまま置く。予測には、測るものの名前と単位（分子と分母、または単位）、比べる相手（試す前の値、または決めた基準）、測る期間、予測する値または向きとその理由（なぜそうなると思うか）を必ず含める。予測を試した後に書いたり直したりすることはしない。予測できない項目は「予測なし」と書き、その理由を書く。
+5. 計画：変更の内容、誰が・何を・どこで・いつ行うか、試す規模（最初は小さく。件数や人数や場所の範囲を書く）、観察とデータの集め方、途中で止める条件を書く。
+6. 実行の記録：実際に行ったこと、計画と違ったこと、起きた問題と驚き、集めたデータを書く。計画どおりに行かなかった部分は、そのまま書く。
+7. 学習：予測した値と実際に観測した値を並べて書き、合っていた点と違っていた点を分けて書く。違った理由として考えられること、ほかの説明（偶然や別の変化）が残る場合はその旨、このサイクルで分かったことを書く。分からなかったことは「分からない」と書く。
+8. 判断：採る（そのまま広げる準備に入る）、直して再び試す、やめる、のどれかを1つ選び、学習のどの部分がその判断の根拠かを書く。広げる場合は、広げる前に必要な次のサイクルまたは条件を書く。
+9. 次のサイクルへの受け渡し：次のサイクルで試すことと、その予測の置き場所、または広げる準備の担当と期限を書く。判断が「やめる」の場合は、代わりに次に試す問いを書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：W. Edwards Deming『The New Economics』（1993年）における学習と改善のためのShewhartサイクル（PDSAサイクル：Plan、Do、Study、Act）、およびLangleyほか『The Improvement Guide』（2009年、第2版）のPDSA運用にもとづく。PDCAはデミング自身がPDSAと区別した、日本側で再構成された別形式である。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 予測が、試す前に書かれているか。予測に、測るものの単位（分子と分母、または単位）、比べる相手、測る期間、予測する値または向きと、その理由が入っているか。
+2. 目的と、このサイクルが答える問いが1つ書けているか。目的が未定の場合は、その旨と決める手順が先に置けているか。
+3. 試す規模が最初は小さく書けているか（件数や人数や場所の範囲）。いきなり全体へ広げる形になっていないか。
+4. 計画に、誰が・何を・どこで・いつ行うか、観察とデータの集め方、途中で止める条件が書けているか。
+5. 実行の記録に、実際に行ったこと、計画と違ったこと、問題と驚き、集めたデータが書けているか。計画や予測を後から書き直していないか。
+6. 学習で、予測した値と観測した値が並べて書かれ、合っていた点と違っていた点が分かれているか。ほかの説明が残る場合は、その旨が書けているか。分からないことが「分からない」と書けているか。
+7. 判断が、採る・直して再び試す・やめるのどれか1つに決まり、学習のどの部分が根拠かが書けているか。予測が外れたのに根拠なく「採る」になっていないか。
+8. 判断が「採る」の場合、広げる前に必要な次のサイクルまたは条件が書けているか。1回のサイクルで全体への導入を決めていないか。
+9. 次のサイクルへの受け渡し（次の試行と予測の置き場所、または広げる準備の担当と期限、またはやめた場合の次の問い）が書けているか。
+10. 出典行が指定どおりに最後に置けているか。PDSAをPDCAと言い換えたり、3番目の段階を「確認（Check）」として扱ったりしていないか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+PDCA as the cycle's name or method, and Check in place of Study (a distinct Japanese recasting, never substituted); the Model for Improvement's three framing questions as the skill's output (only the aim enters as an input field); statistical significance testing, control chart design, and formal experimental design; DMAIC, Lean, Six Sigma, kaizen programmes, and A3 reporting as imported methods; full scale implementation planning and rollout management; guaranteed outcomes of any kind (no improvement size, success rate, or saving is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs beyond the F3 handoff item, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output declares a change proven, rolls a change out at full scale, or promises an improvement size.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing PDCA, Check, or significance testing); D11 binds on the ten F3 items in order, in particular the prior prediction and the Study comparison; D17 binds on any Act decision declared without its Study basis, and on any one cycle presented as proof; D19 binds on retrofitted predictions, invented measures, and any promised improvement size; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not change everything at once; do not judge by the result alone without the prior prediction); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: PDSA is 計画・実行・学習・判断の4つを回すこと at first use, with 学習 explained as 試す前に書いた予想と結果を見比べること, never as 確認; 予測 is 試す前に書く「こうなるはず」という見込み. Where the framework output leaves a point 分からない or a prediction 予測なし, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Write the aim and the one question; if the aim is not decided, write the aim deciding step first and stop there. Write the theory and the prediction before anything is tested: measure name, numerator and denominator or unit, comparator, window, predicted value or direction, and reason; in the same step write the collection plan. Write the test plan: the change, who does what, where, when, the small scale in counts, people, or places, and the stop condition. Run the test; document observations, problems, and surprises as they happen; record deviations in the Do record and never edit the plan or the prediction. Study: set time aside, place predicted and observed side by side, separate matches from misses, name rival explanations and confounds that remain, summarise what was learned about the theory and what is still unknown; if the prediction or the Do record is missing, Study is written as できない with the gap named. Act: choose adopt, adapt, or abandon, naming the Study basis; if adopt, state the widening conditions and the next wider test, and never declare full implementation from one cycle. Hand off: the next cycle with its prediction placement, or the implementation preparation with owner and deadline, or after abandon the next question. Branches: a missing prediction converts the cycle into a baseline collection cycle whose only prediction concerns the baseline, and the conversion is stated; the owner asks to roll out everywhere first, the output records the request and states the activity would be implementation, not a PDSA test.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-OQA-016-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,82 @@
+# SKILL: FW-TI-008 Personas v0.1.3
+
+## F1 Header block
+FW ID: FW-TI-008 | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-008 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Alan Cooper and Robert Reimann, About Face 2.0: The Essentials of Interaction Design (Sams Publishing, 2003), Chapter 5 read first hand (the sections "Personas", "Goals", and "Constructing Personas" in full); Pruitt and Grudin and Dubberly used as labelled cross-checks [P]. No element of this skill rests on an unread chapter, and no page number is claimed.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a designated cast of personas for one named product or service, specified at F3. It builds the cast from observed behavior (variables, mapping, patterns), synthesizes personas with goals, and designates one primary persona per interface. It does not produce feature lists, screen designs, prices, or campaigns; it does not segment a market by demographics; it never presents an average, a stereotype, or an invented cast as personas. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observation, checking, and designation steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Alan Cooper and Robert Reimann, About Face 2.0: The Essentials of Interaction Design, Sams Publishing, 2003, Chapter 5, Modeling Users: Personas and Goals; text layer read 2026-12-20 through the retrieved full text record, the three persona sections in full. Cross-checks [P]: Pruitt and Grudin, "Personas: Practice and Theory", read 2026-12-20; Dubberly, "Alan Cooper and the Goal Directed Design Process", Gain, 2001. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No effect size for personas is supplied by the pinned source, and no run states one; the counts a run may carry are the source's method counts (variables per role, cluster size, goal counts) and the case facts (subject counts, ranges), nothing else.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の製品またはサービスの名前、設計の対象となる画面または接点、決める人の名前、適用を始める日。
+2. 決めること：誰を設計の中心に置くかを一文で書く（主要ペルソナの名前を含む）。やらないことも同じ行に書く。
+3. 調査の土台：観察と聞き取りの対象（人数と役割）、使った補助資料（関係者の見方、市場調査、文献のどれか）を書く。直接の観察がない場合は、その不足を明記し、観察の手順を先に置く。仮説として置いた役割や行動が、調査で支持されたか、変わったかも書く。
+4. 行動変数の一覧：役割ごとに、観察された行動の変数（活動、態度、技能、動機、環境、つまずきの範囲）を並べる。変数は行動のものが中心で、年齢などの属性は行動に効く場合だけ添える。
+5. 行動パターン：複数の変数にわたって集まった対象者の集まりを、パターンとして書く。各パターンには、行動の間に論理的なつながりがあることを確かめた結果を添える。つながりのない偶然の一致は、パターンにしないと明記する。
+6. ペルソナの一覧：パターンごとに1人。名前（姓と名）、類型（次の項目で指定）、行動の特徴（箇条書き）、使う環境、典型的な1日の流れ、今のやり方と不満、関係する他者、目標（達成したい目標は3つから5つ、体験の目標は0から2つ、人生の目標は0か1つ）、物語の要約を書く。詳しさは調査の深さを越えない。
+7. 類型の指定：主要ペルソナは画面ごとに1人。主要ペルソナは、他の誰に向けた設計でも満足できない者として、目標の比較で確かめた結果を添える。副次ペルソナには、主要の設計に追加で必要な1つか2つの要望を書く。補完ペルソナ、顧客ペルソナ、提供先ペルソナ、否定ペルソナは、いる場合だけ理由とともに書く。
+8. 完全性と重複の確認：ペルソナ同士が少なくとも1つの重要な行動で違うことを確かめた結果を書く。属性だけで違うペルソナは、統合するか作り直す。調査の範囲に欠けがある場合は、追加の観察の手順を書く。
+9. やらないこと：この出力で扱わないものを名前で挙げる（例：属性だけの市場区分、平均的な利用者像の作成、別の製品への流用、機能や画面の設計そのもの）。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Alan Cooper、Robert Reimann『About Face 2.0: The Essentials of Interaction Design』（Sams Publishing、2003年）。ペルソナは実際の利用者の観察から作る複合的な典型像であり、各画面の設計は1つの主要ペルソナに向けて行う。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 直接の観察が土台にあるか。ない場合は、不足が明記され、観察の手順が先に置けているか。補助資料を観察の代わりにしていないか。
+2. 行動変数が役割ごとに並び、属性だけの変数に寄っていないか。観察されていない変数を挙げていないか。
+3. 各パターンが複数の変数にわたる集まりで、行動の間に論理的なつながりが確かめてあるか。偶然の一致をパターンにしていないか。
+4. 各ペルソナが、観察された行動に沿った特徴を持ち、詳しさが調査の深さを越えていないか。作り話の経歴で厚みを付けていないか。
+5. 目標が行動から導かれ、この製品に関係し、数（達成したい目標3つから5つ、体験の目標0から2つ、人生の目標0か1つ）の範囲に収まっているか。
+6. 物語が長くても2ページ相当の要約に収まり、細部の1つ1つが調査にたどれるか。
+7. 主要ペルソナが画面ごとに1人で、他の誰に向けた設計でも満足できない者として確かめてあるか。副次ペルソナの追加要望が、主要ペルソナの邪魔になっていないか。
+8. ペルソナ同士が少なくとも1つの重要な行動で違い、属性だけで違うペルソナが残っていないか。調査の欠けが、追加の観察の手順として書けているか。
+9. やらないことが名前で挙がっているか。属性だけの区分、平均像、紋切り型、別の製品への流用を持ち込んでいないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Demographic market segmentation, user profiles, and average user descriptions as the output's method (supplemental inputs at most); stereotypes and caricatures; the elastic user (designing for an undefined "user"); edge cases as the design focus; persona reuse across products without new research; Goal-Directed Design as a whole process, scenarios, and requirements definition as products of this skill (the neighbouring layers that consume personas); feature lists, screen design, pricing, and campaign design; guaranteed outcomes of any kind (no satisfaction gain, conversion gain, or design quality figure is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends a feature, draws a screen, sets a price, or promises that satisfaction or sales will rise by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing demographic segmentation or scenario writing as the method); D11 binds on the ten F3 items in order, in particular the pattern evidence trail and the type designation with its primary test; D17 binds on any persona or primary declared settled without its pattern and goal evidence; D19 binds on invented behaviors, invented goals, and biography detail beyond the research depth; D10 binds on the F3 fields exactly as specified, with no custom persona canvas replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first (who the design centres on, by name); what not to do stated early (do not design for a vague "customer" in general; do not build the cast from demographics alone); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: ペルソナ is 観察から作った、具体的な1人のお客さんの像 at first use, then used consistently; 主要ペルソナ is 設計の中心に置く1人; 行動変数 is 人によってどう違うかを見る、行動のものさし. Where the framework output leaves a pattern unconfirmed or a primary undecided, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Revisit the persona hypothesis against the data; add, subtract, or modify roles and behaviors, and list the complete set of behavioral variables observed per role, behavior first. Map each interview subject against each variable range, relative placement only. Identify significant behavior patterns: clusters across multiple variables (six to eight marks a likely pattern), each with a logical or causative connection between the behaviors; a cluster without one is rejected and recorded as rejected. Synthesize characteristics and goals per pattern: environment, typical day, current solutions and frustrations, relationships, in brief bullets stuck to observed behavior; give the persona a first and last name; infer goals from the behaviors' logical connections, inside the counts (end three to five, experience zero to two, life zero or one), each goal relating to this product. Check completeness and distinctiveness: fill gaps with directed research; mark stakeholder requested personas as political, expected supplemental; merge or rebuild any persona differing from another only in demographics. Develop narratives of one or two pages at most, detail never beyond the research depth. Designate types by comparing goals: the primary is the persona no other persona's design would satisfy, one per interface; a secondary's one or two additional needs are checked against the primary's design and must not obstruct it; supplemental, customer, served, and negative are designated where they apply, with reasons. Branches: no direct observation exists, the output states the gap and puts the observation step first, delivering the hypothesis and suggested variables only, nothing presented as a finished persona; the elimination test cannot be run, the output states the primary is undecided and why, and names the comparison as the next step.
+
+v1.1 mode, the From-record provisional mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when no interviews or observation have been done yet, so the research base the full run requires does not exist in that form. The mode is declared in the target line of the output, and the full run's order is unchanged: research base declared, behaviour variables per role, patterns clustered across several variables with their internal logic checked, one persona per pattern, type designation with one primary persona per interface; nothing is dropped, and personas differing only in attributes are still merged or rebuilt. The research base is the behaviour already recorded in the business's own material: sales and inquiry logs, support and complaint records, reviews and messages in customers' own words, and behaviour notes staff have written down; every behaviour variable carries the record it came from, and a variable no record supports is written as not observed, never filled in from imagination, a stock description, or what people like this are usually like. Every persona built in this mode is labelled provisional in the output, and the research base line states that it is record-based and names what direct observation would add; the primary persona is designated provisionally and may carry only decisions that are cheap to reverse (draft wording, layout drafts, the order things are shown in). Any decision that is costly or hard to reverse is held, named as held, until the observation and interview procedure the output names (who will be observed or interviewed, doing what, by when, with an owner) has been run and the cast rebuilt from it; the held list appears in the output where the full run places its checks. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-008-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

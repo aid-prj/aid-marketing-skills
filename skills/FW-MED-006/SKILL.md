@@ -1,0 +1,68 @@
+# SKILL: FW-MED-006 Bullseye v0.1.2
+
+## F1 Header block
+FW ID: FW-MED-006 | Framework: Bullseye | Author credit: Gabriel Weinberg and Justin Mares, in the exact credit line at F3 | Skill version: v0.1.2 | Master: FW-MED-006 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/FW-MED-006/master.md | Template: Framework Study Master v1.4 | Catalogue candidate: 267.
+Scope statement: this skill produces only the Master's six-field Bullseye output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the brainstorm, test designs, and evidence records the framework itself calls for, never as channel execution plans or spending commitments beyond a test the framework prescribes.
+
+## F2 Source pin
+Pin: Gabriel Weinberg and Justin Mares, Traction: How Any Startup Can Achieve Explosive Customer Growth, Portfolio / Penguin edition, 2015, ISBN 978-0-69841187-6. Chapters read in full: Chapter One (Traction Channels), Chapter Three (Bullseye), Chapter Four (Traction Testing); Preface and Chapter Two for context. Verification: the retrieved PDF's own title and copyright pages matched to this edition, method in source-gate-record.md. Labels: [A] the pinned book, [C] an author's documented case, [I] interpretation, [P] practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in. Version variant recorded, never used: the 2014 edition's five step packaging.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Traction goal: the goal this run serves, stated as one number with its window or date, and what counts as one customer (a paying customer, a user, a transaction, as the case defines it). The goal comes from the brief; the framework does not invent it. If no goal is supplied, the run is held and no ring is filled.
+Field 2. Outer ring, what's possible: all nineteen traction channels of Chapter One, in the book's order (Targeting Blogs; Publicity; Unconventional PR; Search Engine Marketing; Social and Display Ads; Offline Ads; Search Engine Optimization; Content Marketing; Email Marketing; Engineering as Marketing; Viral Marketing; Business Development; Sales; Affiliate Programs; Existing Platforms; Trade Shows; Offline Events; Speaking Engagements; Community Building), each with one concrete channel strategy for this business, meaning a specific way of using that channel, not the channel name restated, and a one line picture of what success in that channel would look like against the Field 1 goal. No channel is dismissed, skipped, or marked irrelevant in this field, whatever the founder's prior experience.
+Field 3. Middle ring, what's probable: the channel strategies promoted from the outer ring, stopped where there is an obvious drop-off in excitement, which the book notes often occurs around the third channel, so the middle ring is small and the strategies are tested in parallel, never one at a time in sequence. For each promoted strategy, one cheap test design at strategy level (not tactic optimization), stating how the test will roughly answer the book's three questions: (1) how much it will cost to acquire customers through this channel, (2) how many customers are available through this channel, (3) whether the customers this channel brings are the kind of customers wanted right now. Each test states its cost and time bound; in phase I the book's bound is a rough read for at most a thousand dollars and a month of time, often cheaper and shorter. A test that cannot answer the three questions is redesigned before it runs.
+Field 4. Test evidence record: for every middle ring test that has run, the recorded result against the same three questions: the cost to acquire a customer as observed or as bounded by the test, the number of customers the channel appears able to supply against the Field 1 goal, and whether the customers gained are the kind wanted right now, each marked as observed from the test, as an educated guess recorded before the test, or as not supplied. No result is stated that the brief does not contain. Traffic, applause, or effort spent are never recorded as customer evidence.
+Field 5. Inner ring decision, what's working: exactly one of three states. (a) Core channel named: one tested channel is named the core channel, with the Field 4 evidence that makes it the one that can move the needle, and the direction that all traction effort and resources go to it; other channels appear only where they support the core channel's strategy, never as parallel strategies of their own. (b) UNRESOLVED hold: no test evidence exists yet, or no tested channel is promising; no core channel is named, the missing tests or the rerun are named, and the run stops here without a winner. (c) Rerun directed: tests ran and none was promising; the process repeats from the outer ring with the test data carried in, and if repeated runs find nothing, the output states the book's own check, that the product may require more tweaking. A core channel named on enthusiasm, familiarity, or industry habit instead of Field 4 evidence fails this field outright.
+Field 6. Exclusions and rerun trigger: what this run refuses, stated as guidance for this case: no channel outside the middle ring is scaled before testing; no secondary channel is kept running as its own strategy after a core channel is named; no winner is predicted before tests. The rerun trigger is named: rerun Bullseye when the core channel saturates, its costs rise until it no longer moves the needle, or the business enters a new growth stage; the other channel ideas from Field 2 are kept on record for that rerun.
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：FW-MED-006 Gabriel Weinberg and Justin Mares『Traction』（Portfolio / Penguin、2015）Chapter 3 Bullseye。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+The Master's runtime self-check list is its section 14.1 fidelity checklist, items 1 to 9, reproduced here in the Master's order:
+- BS1. Is the Field 1 goal stated as one number, one window, and one customer definition, or is the run held?
+- BS2. Does Field 2 carry all nineteen channels in the book's order, one concrete strategy and one success picture each, with none dismissed?
+- BS3. Is the Field 3 middle ring small, stopped at the excitement drop-off, with a cheap parallel test design per promoted strategy answering all three questions, each with a cost and time bound?
+- BS4. Does Field 4 record only evidence the brief contains, each item marked observed, guessed, or not supplied, with no traffic or effort figure standing in for customer evidence?
+- BS5. Does Field 5 name a core channel only on Field 4 evidence, otherwise state the UNRESOLVED hold or the rerun direction, and never name two core channels?
+- BS6. After a core channel is named, do other channels appear only as support for its strategy, never as parallel strategies?
+- BS7. Does Field 6 state this case's exclusions and the rerun trigger, and keep the outer ring ideas on record?
+- BS8. Is all excluded matter from Master section 13.3 absent, and is every result, forecast, and channel performance figure traceable to the brief?
+- BS9. Is the credit line exact and the last line of the Field 1 to Field 6 output?
+
+## F5 Exclusions
+The Critical Path framework; the 50 percent rule as a deliverable; the Lean Startup framework; channel tactic playbooks and inner ring optimization methods beyond naming them as downstream; the five step packaging of the 2014 edition; any growth, revenue, or customer forecast for a case; any second core channel.
+
+## F6 No additions rule
+Only the F3 output in the F8 layers. No extra sections, no media plan across all channels, no tactic brief in front of or behind the Field output, beyond the chartered plain block at F8.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (sweep recorded in gate-record.md). Line-specific: D9 binds on F5, D10 and D11 on the six fields and the three questions, D17 on any core channel declared without per-question evidence, D19 on every number and result (must trace to the case sheet or be marked not supplied), D7 on the credit line.
+
+## F8 Reader layers
+Order: ① まず3行 box first; ② Fields 1 to 6 in order, credit line exact and last in the Field output; then ③ plain block as the separate final container: 結論 / なぜ / 次にやること (up to 3, this week, in scope as the framework's own brainstorm, test, and record steps) / スタッフへの伝え方. At most 2 numbers in ①, at most 3 in ③, and at most 3 jargon terms across ① and ③, each explained at first use. Plain wording: お客さんを連れてくる方法 for traction channel, 力を集中する1つの方法 for core channel.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, the D sweep, and S1 to S5 before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, self-check items, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive upload owed to the coordinator's batch worker.
+
+## Procedure
+Master section 7 order: record the goal or hold, brainstorm the full outer ring, promote to the drop-off, design the cheap parallel tests, record the evidence the brief holds, decide Field 5 in one of its three states, state exclusions and the rerun trigger.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MED-006-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

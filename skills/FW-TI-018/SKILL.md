@@ -1,0 +1,80 @@
+# SKILL: FW-TI-018 RFM Segmentation / Analysis v0.1.2
+
+## F1 Header block
+FW ID: FW-TI-018 | Framework: RFM Segmentation / Analysis (Recency, Frequency, Monetary) | Author credit: no single author; the method is direct marketing practice, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-018 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held in this line and no single inventor of RFM is documented. The basis is a scholarly paper read first hand (Simester, Sun and Tsitsiklis, "Dynamic Catalog Mailing Policies", 2002 draft) and a source-naming framework reference read in full (the Wepushers RFM reference), recorded in source-gate.md. Every framework element in this skill is SECONDARY, and no run presents any wording as Hughes's or Bult and Wansbeek's own.
+Scope statement, on the skill's face: this skill produces only the Master's own output, an RFM run for one named customer base and one fixed window, specified at F3: the fixed definitions, every customer's raw R, F and M values, the boundaries and scores, the segments as stated score conditions with working names, and a recorded contact decision per segment with its basis or its stated absence. It does not say why any customer buys, does not promise any future purchase, does not forecast lifetime value, does not import a tool's named segments as findings, and does not design the campaign the decision feeds. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the record checks, re-scoring, and response-record gathering the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the line's custody research Doc was a blank template and its Sources folder was empty). Framework lineage as reported by the basis: direct mail and catalogue practice; Connie Bauer's 1988 purchase model in print; Arthur Hughes, Strategic Database Marketing (1994), the best-known textbook form, not read in this line; Bult and Wansbeek, "Optimal Selection for Direct Mail", Marketing Science 14(4), 1995, the profit-based formalization, not read in this line. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or tool material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No response rate, threshold, or segment share from any documented cohort (including the CDNOW figures in the Master) is ever stated in a run as an expectation for the run's own base; the only numbers in a run are that base's own record.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の店舗または事業の名前、分析する顧客の範囲（誰の購買記録か、人数）、集計する期間（開始日と終了日）、決める人の名前、分析する日。
+2. 決めること：次に声をかける相手をどのグループにするか、その判断の土台としてこの分析で確定することを一文で書く。やらないことも同じ行に書く。
+3. 定義の確定：R（最後の購買からの日数）、F（期間内の購買回数）、M（期間内の合計金額か、1回あたりの平均金額か）の定義を、実際に使った形で書く。期間の途中で定義を変えていないこと、スコアの向き（Rは日数が小さいほど高スコア）も書く。
+4. 顧客ごとの実数値：顧客ごとに、R、F、Mの実数値を書く。記録に購買がない顧客、途中で記録が欠けている顧客は、その旨を書く。推測で埋めない。
+5. スコア付け：各指標を分ける境界値をすべて書き、顧客ごとのR、F、Mスコアを書く。境界は、人数が均等になる分け方（等分位）か、固定の境界値か、どちらを使ったかを書く。段階数を5から変えた場合は、その理由を書く。
+6. セグメント分け：スコアの組み合わせから作ったセグメントごとに、名前、入る条件（スコアの範囲）、人数を書く。セグメント名はこの分析で付けた呼び名であり、決まった呼び名ではないことを書く。年1回など周期のある買い方をする顧客が混ざる場合は、その確認が済んでいるかも書く。
+7. セグメントごとの対応：セグメントごとに、次に声をかける対象に入れるか、見送るかを書き、その根拠を書く。前回の反応率の記録があり、損益分岐の反応率が計算できる場合は、その数値も書く。記録がなく計算できない場合は、できないと書く。
+8. 読み取りの注意：スコアは過去の期間の要約であり、将来の購買の約束ではないこと。期間や定義を変えると結果が変わること。FとMが重なりやすいこと。まだ分からないことを名前で挙げる。
+9. 記録の項目：顧客の範囲、期間、定義、境界値、顧客ごとの実数値とスコア、セグメントの条件と人数、対応の判断。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：RFM分析はダイレクトマーケティングの実務から生まれた手法で、Bult and Wansbeek（1995年）とHughes『Strategic Database Marketing』（1994年）に整理された。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：AID。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 顧客の範囲、期間、決める人が書けていて、期間と定義が全顧客で同じになっているか。
+2. R、F、Mの定義（Mは合計か平均かを含む）が、実際に使った形で書けているか。スコアの向き（Rは日数が小さいほど高スコア）が確かめてあるか。
+3. 顧客ごとの実数値が全員分書けていて、記録のない顧客は推測で埋めず、その旨が書けているか。
+4. 境界値がすべて書けていて、等分位か固定の境界値かが書けているか。スコアが実数値と境界値から計算し直せるか。
+5. セグメントごとに入る条件（スコアの範囲）と人数が書けていて、全顧客がどれか1つに入っているか。
+6. セグメント名が、この分析で付けた呼び名だと書けているか。年1回など周期のある顧客と、新しい顧客の扱いが書けているか。
+7. 久しく買っていないのに回数の多い顧客を、回数だけで安全と読んでいないか。
+8. セグメントごとに、次に声をかけるかどうかと根拠が書けているか。損益分岐の計算ができない場合は、できないと書けているか。
+9. 将来の購買の約束、買う理由の推測、顧客生涯価値の数値を、書いていないか。期間や定義を変えると結果が変わることが書けているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Lifetime value forecasting and probabilistic activity modelling (Pareto/NBD and descendants) as a substitute method; needs-based, demographic and psychographic segmentation as ingredients; the RFV variant presented as RFM; tool-vendor segment name sets and thresholds presented as the method (they may be adopted openly as a run's definitions, never imported as findings); motive, satisfaction and churn-reason claims drawn from scores; campaign design and copywriting for the segments; individual pricing or service decisions about named customers.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output explains why a segment buys, promises that a segment will respond, or attaches a future revenue figure to any segment.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing a CLV forecast, a tool's segment verdicts, or a campaign plan); D11 binds on the ten F3 items in order, in particular the definitions item and the boundaries item, which are the items real runs most often skip; D17 binds on any segment declared safe, loyal, or lost without its score condition and the recency reading beside it; D19 binds on invented values, estimated dates, imported response rates, and any future purchase claim; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the contact decision first; what not to do stated early (do not read a score as a promise; do not judge a customer by one number alone); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element. The credit line states the practice origin and the secondary basis on its face, as prescribed.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: RFM is 最後に買った時期、買った回数、買った金額の3つでお客さんを分ける方法 at first use; スコア is 3つの数字を5段階に直したもの; セグメント is スコアの組み合わせで分けたお客さんのグループ. Where the framework output leaves a basis missing (no response record) or a customer flagged (a yearly cycle, a new customer), the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Fix the run first: the customer unit, the window, and the exact definitions of R, F and M, written down and agreed with the decider, together with the contact decision this run feeds and its date. Build one row per customer from the order record (last purchase date, order count in the window, spend in the window); record customers who cannot be scored, by name and reason, and never estimate a gap away. Check the traps before scoring: flag customers on a known long cycle (a yearly or seasonal pattern) and brand-new customers, because the window misreads both. Rank each measure, apply the stated boundaries (quintiles standardly, or stated fixed thresholds), print the boundaries, assign the scores, and verify the direction by hand on the top and bottom customer of each measure. Merge combinations into segments under a rule written before naming; name segments as working names from their score patterns; count heads; carry the flagged long-cycle and new customers as their own segment cases where the scores would mislead. Decide per segment: where a past response record by segment and the contact cost exist, compute the breakeven response rate and record the comparison; where they do not, record the decision as score-based judgement and state the missing basis. Write the cautions from what this run actually contains. Record the run and fix the re-scoring date with the identical window and definitions for the next run. Branches: the decider supplies a tool's ready-made segments, they are recorded as that tool's conventions and either adopted openly as this run's definitions or set aside, never mixed in; part of the base has no usable record, the run proceeds on the covered customers, states the coverage, and names the missing records as the next repair; the base is too small for five meaningful bands, the run uses fewer bands or fixed thresholds and prints the reduction and its reason.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-018-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

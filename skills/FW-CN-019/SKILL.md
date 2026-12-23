@@ -1,0 +1,129 @@
+# SKILL: FW-CN-019 stop-ai-slop-jp v0.1.0
+
+## F1 Header block
+
+FW ID: FW-CN-019 | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-019 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the review of one Japanese draft specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin: Daichi Nagashima, stop-ai-slop-jp, public GitHub repository iKora128/stop-ai-slop-jp, MIT licence, pinned revision e09d32796f253a62693885757cea484c275d06f2 (2026-06-11), held and read in full locally (SKILL.md, README.md, references/structures.md, references/phrases.md, references/examples.md).
+- Evidence labels: [A] verified author statement, [C] source's case, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Every sourced rule carries its file and section locator.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in. The writer's stance, experience, and facts are never invented; a gap is marked 【要確認：書き手の判断】.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Table=Output specification | Field=判定 | Type=5軸（立場、リズム、主体性、具体性、削減）の各1から10点、合計、35/50未満は書き直しの判定 | Allowed unknowns=採点できない軸は「材料なし」と書き、合計は出さない | Dependencies=下書き全文とクイックチェックの結果 | Next decision=出す、直す、書き直すのどれかを決める
+[AID] Table=Output specification | Field=指摘リスト | Type=指摘ごとに、問題箇所の引用、分類（立場、主体、構造、語彙、記号のどれか）、なぜ臭いか、直し方。並びは修正の優先順位（立場、主体、構造、語彙、記号）の順 | Allowed unknowns=書き手の立場や体験が下書きにない箇所は、直し方を「書き手が決める」とし、立場を作らない | Dependencies=コアルールAからCとクイックチェック | Next decision=直す順番を決める
+[AID] Table=Output specification | Field=クイックチェック結果 | Type=クイックチェック5群（構造レベル、文・段落レベル、記号レベル、語彙レベル、強度と立場）の群ごとの、引っかかった項目名と件数 | Allowed unknowns=なし（全群を確認する） | Dependencies=SKILL.mdクイックチェック全35項目 | Next decision=指摘リストの抜けを確認する
+[AID] Table=Output specification | Field=書き換え文 | Type=意味を変えずに直した全文。書き手の立場や体験が要るのに下書きにない箇所は、作らずに【要確認：書き手の判断】と置く | Allowed unknowns=【要確認】の箇所は未確定のまま出す | Dependencies=指摘リスト | Next decision=書き手が【要確認】を埋めるか、その文を削るか決める
+[AID] Table=Output specification | Field=主な変更点 | Type=主な変更を短く列挙（3つ程度） | Allowed unknowns=なし | Dependencies=書き換え文 | Next decision=書き手が変更を受け入れるか決める
+[AID] Item=Decision trail | Value=採点と指摘は下書きの実文に結びつける。書き手の立場、体験、事実を新たに作らない。意味を変える直しは書き換え文に入れず、指摘リストの直し方に「意味が変わる直し」として分けて書く。
+出典行：最後に次の1行をそのまま書く。
+出典：Daichi Nagashima「stop-ai-slop-jp」（GitHub公開版、MIT、2026年6月11日版）
+<!-- END OUTPUT SPEC -->
+
+The five fields are produced in the block's order: 判定； 指摘リスト; クイックチェック結果; 書き換え文; 主な変更点; and the credit line （出典行） as the output's last element, character-exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, §13.1; run at the end of every output, recorded with the build, never printed in an output)
+
+1. 立場： 下書きに、誰かが反論できる具体的な主張があるか。なければ書き手の判断を【要確認】と置いたか。
+2. 主体： モノが主語で人間の動詞を取っている文が残っていないか。
+3. 構造： 見出しが命題型になっていないか。段落の長さと文末が均一になっていないか。
+4. 語彙： phrases.mdの偏愛語、必殺技造語、横文字メタファー、翻訳調動詞が複数残っていないか。
+5. 記号： 全角ダッシュ、不要な「」、中黒並列、装飾絵文字、マークアップの残骸が残っていないか。
+6. 強度： 評価が全部最大になっていないか。中間温度の語が入っているか。
+7. 伝聞： 調べた事実に伝聞表現が入っているか。書き手が直接知っていることを弱めていないか。
+8. 採点： 5軸を採点し、合計と、35/50未満なら書き直しの判定を書いたか。作った立場、体験、事実が書き換え文に混ざっていないか。
+
+Each item is answered yes or no against the finished output. Any "no" is repaired in the same pass or the output is held. The run and its answers are recorded with the build records; per the F4 amendment and shape rule S5, the self-check, its items, and its answers never appear in a reader-facing output.
+
+## F5 Exclusions (named; from the Master, §9 and §13.2)
+
+- The English original, hardikpandya/stop-slop: a separate work, not held, not a source. Its rules, word lists, and examples are never imported or quoted.
+- The author's note article 「その文章、AIに書かせただろ」 (note.com): not held; nothing is quoted from it.
+- Any other AI-writing or humanizer framework, word list, or detection tool: not imported. Only the pinned primary's rules, lists, and examples are used.
+- Fact-checking and research verification: outside this framework. The skill checks how facts are marked （伝聞）, never whether they are true.
+- Strategy, audience selection, offer design, and publication decisions: outside this framework. The skill reviews a draft that already exists.
+- Prescribed-form texts (official notices, legal wording): out of scope; the run refuses them and says so in the 判定 field.
+- Non-Japanese drafts: out of scope.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no writing advice beyond the findings the framework itself produces, no new draft written from scratch in place of a revision (a rewrite verdict means the writer rewrites; the 書き換え文 field revises the supplied draft only).
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line-specific notes on the sweep for this framework: D9 binds hardest on stop-slop (English original) imports and on any outside word list (F5); D10 and D11 bind on the five §2S fields with the per-axis score and the five-group quick check result; D17 binds on any axis scored without its quick-check basis; D19 binds hardest of all: an invented stance, episode, or fact for the writer is this framework's fatal error; D7 binds on the credit line, character-exact, 3 of 3 outputs.
+
+## F8 Reader layers (fixed shape; Master §15 and §16)
+
+Order: ① まず3行 first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block.
+- ① まず3行： three lines only; at most 2 numbers, each a case fact or the score total from ②; no evidence tags, element IDs, edge IDs, or rule numbers; never claims more than ②.
+- ② Framework output: the five F3 fields in order, then the credit line character-exact as the last element.
+- ③ Plain-explanation block: the template's fixed form, 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方. It is explanatory and is not the Master's framework content. It adds no claim ② does not make, and its next steps are the checks the framework itself calls for (reading the draft aloud, running the quick check on the revised text, the writer deciding each 【要確認】 point), never a publication plan, a content plan, or a tactic.
+- Jargon: at most 3 jargon terms in ① and ③ combined per output, each explained in plain words at first use, using the Master's §15d replacements.
+
+## F9 Internal self-check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character-exact), F4 (all eight items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's §14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, findings are classified by the primary's own five labels （立場、主体、構造、語彙、記号）, which are the framework's reader-facing vocabulary, not internal tags.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master §7 order, with the §11 contract)
+
+1. Take one Japanese draft and, where supplied, the writer's own stance, experience, and facts. If the text is a prescribed-form document or not Japanese, refuse in the 判定 field and stop.
+2. Read the draft through once, aloud where the medium allows; note where the rhythm is uniform.
+3. Stance pass: locate the claim someone could argue against. If there is none, record the finding and mark the affected passages 【要確認：書き手の判断】; do not proceed to polish them as if a stance existed.
+4. Agency pass: list every sentence where a thing takes a human verb; rewrite with the named actor from the draft or the writer's supplied facts, or mark 【要確認】.
+5. Structure pass: propositional headings to noun phrases; binary contrasts written directly; paragraph length, tone, and endings varied; three-item lists questioned.
+6. Vocabulary pass: phrases.md lists applied (favourite words, grandeur coinages, katakana metaphors, translated-sounding verbs, adverb stacking, hedges); plain replacements from the primary's own tables.
+7. Symbol pass, last and mechanical: full-width dash, quotation marks on ordinary words, middle-dot lists, markup residue, decorative emoji; search and replace.
+8. Run the full 35-item quick check in its five groups; score the five axes （立場、リズム、主体性、具体性、削減） at 1 to 10 each; state the total and, below 35 of 50, the rewrite verdict.
+9. Assemble the output in the F8 layer order, run F4, record it through F9, and close ② with the credit line character-exact.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-settled.md). The previous version (skill_v010.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CN-019-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 8 (AID 8, of which 8 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-019-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 8 (MRKTR 8, of which 8 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,132 @@
+# SKILL: FW-BR-023 Fournier, Brand Relationship Quality (BRQ) v0.1.0
+
+## F1 Header block
+
+FW ID: FW-BR-023 | Framework: Brand Relationship Quality (BRQ) | Author credit: Susan Fournier, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BR-023 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder, Drive Doc ID recorded in the build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the BRQ facet diagnosis specified at F3. The Master limits the framework to evaluating the strength of one customer group's existing relationship with one brand, facet by facet, and naming the weakest facet. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering for the named facet. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin: Susan Fournier, "Consumers and Their Brands: Developing Relationship Theory in Consumer Research", Journal of Consumer Research, Vol. 24, No. 4 (March 1998), pp. 343-373, held in full as a verified genuine JSTOR PDF (32 pages, 1,613,561 bytes, JSTOR cover and article title page present, readable text read in full for the BRQ sections on 2026-12-20).
+- Locators: printed journal page numbers. The seven-facet scale attributed to Fournier (1994) is not held in this article and is never used or quoted.
+- Evidence labels: [A] the held article, [C] an author case inside the article, [I] interpretation, [P] named practitioner material, [AID] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+- The skill never records an owner's claim about customers' feelings as a customer record. Owner claims are labelled as owner claims.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+1. Brand and relationship line: the brand as customers name it, the customer group whose relationship is being evaluated, and the evidence base the case supplies (whose words and records, how many, when), each copied from the case or marked not supplied. No brand line, no diagnosis.
+2. Love and passion record: the affective attachment customers show toward the brand, stated from customers' own words and behaviour, including whether the brand is felt as irreplaceable or unique, whether something is felt as missing when the brand has not been used for a while, and whether separation concern on withdrawal is shown, each with its evidence state (case fact, customer record, or not supplied). Frequent purchase alone is never recorded here; it belongs to item 4.
+3. Self-connection record: the degree to which the brand delivers on important identity concerns, tasks, or themes for these customers, and thereby expresses a significant aspect of self, stated across past, current, and future or desired selves where the case supplies them, each with its evidence state or not supplied. A product benefit customers merely approve of is not a self-connection; the record requires the customer's own identity link, in the customer's words or behaviour, or it is not supplied.
+4. Interdependence record: how deeply the brand is woven into these customers' daily lives, stated on frequency of brand interactions, scope and diversity of brand related activities, intensity of individual interaction events, and the presence of consumption rituals around purchase and use, each with its evidence state or not supplied. Habit, contract, lack of alternatives, or price, where the case states them as the reason for continued use, are recorded here as the stated reason and are never upgraded into affection or commitment.
+5. Commitment record: the intention to behave in a manner supportive of relationship longevity, stated in both forms where the case supplies them, professed or emotional commitment (customers' own pledges and stated faithfulness) and investment related commitment (continuation held by structural barriers to exit rather than personal dedication), each with its evidence state or not supplied. Behaviour under a real alternative, a price rise, or a brand transgression, where the case supplies it, is recorded as the strongest commitment evidence; commitment never faced with any test is recorded as untested, not as strong.
+6. Intimacy record: the elaborated knowledge structure these customers hold around the brand, stated on the richness of their brand knowledge and personal associations, the presence of a brand relationship memory or narrative in which the brand plays a central role, personal tags, nicknames, or private meanings customers attach to the brand, and the shared relationship culture that has built up, each with its evidence state or not supplied. The owner's own knowledge of the product is never recorded as customer intimacy.
+7. Brand partner quality record: the customer's evaluation of the brand's performance in its partnership role, stated on each of the five components, (a) a positive orientation of the brand toward the customer, the customer feeling wanted, respected, listened to, and cared for, (b) dependability, reliability, and predictability in executing the partnership role, (c) adherence to the rules composing the implicit relationship contract, (d) trust or faith that the brand will deliver what is desired versus that which is feared, (e) comfort in the brand's accountability for its actions, each with its evidence state or not supplied. A single good service episode is recorded as that episode only; a component is claimed only where the record supports it beyond one episode, or the gap is named.
+8. Facet audit, five checks stated as pass or hold with a one line reason each: (a) no overall relationship strength is claimed from any single facet, or from any subset of facets, while another facet is recorded weak or not supplied; (b) every facet record carries its evidence state, and no facet is filled in from another facet's evidence; (c) frequent use, repeat purchase, contract, or lack of alternatives is recorded only under interdependence, and is never counted as love and passion or as commitment; (d) the partner quality record covers all five components or names each gap; (e) the weakest or least evidenced facet is named, and no recommendation in the output reaches above that facet.
+9. Weakest facet and evidence line: the weakest or least evidenced facet, named as the point where the relationship is thinnest; what evidence would settle that facet, named as a gathering action; and the implication stated only at that facet's level (what later planning may work on next, in the framework's own terms), with every other open facet listed. A diagnosis that names no weakest facet, or that recommends relationship building aimed at a facet above the weakest one, is a hold, not a finished output.
+出典行：最後に次の1行をそのまま書く。
+出典：Susan Fournier『Consumers and Their Brands: Developing Relationship Theory in Consumer Research』（Journal of Consumer Research、第24巻第4号、1998年、343～373ページ）。
+<!-- END OUTPUT SPEC -->
+
+The fields are produced in the block's order: brand and relationship line; love and passion record; self-connection record; interdependence record; commitment record; intimacy record; brand partner quality record; facet audit; weakest facet and evidence line; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
+
+- INV1: Is the brand, customer group, and evidence base stated in item 1, and is every later record about that brand and that group and no other?
+- INV2: Does the love and passion record rest on customers' own affective words and behaviour, with frequent purchase never recorded there?
+- INV3: Does the self-connection record require the customer's own identity link, and is a merely approved benefit never recorded as self-connection?
+- INV4: Does the interdependence record state frequency, scope, intensity, and rituals, with stated reasons for continued use (habit, contract, no alternative, price) recorded as stated and never upgraded?
+- INV5: Does the commitment record separate professed commitment from investment related commitment, and is untested commitment marked untested rather than strong?
+- INV6: Does the intimacy record rest on customers' own knowledge, stories, and private meanings, with the owner's product knowledge never counted?
+- INV7: Does the partner quality record cover all five components or name each gap, with a single episode never claimed as a component?
+- INV8: Does the facet audit run all five checks, does item 9 name the weakest facet with its gathering action and an implication only at that level, does the output claim no BRQ score, no sales or churn result, and no positioning, campaign, programme, or pricing decision, and does it end with the prescribed credit line, character exact?
+
+Each item is answered yes or no against the finished output. Any no holds the output or marks the affected facet at its true standing, as the Master's section 8 requires. The run and its answers are recorded in the build record only.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- The fifteen relationship forms and the seven-dimension property space: the same article's classification of relationship types, not the quality construct.
+- The dissolution models as an output form: used only as the deterioration mechanism in the Master.
+- The seven-facet BRQ scale and all later BRQ re-specifications: not the held source.
+- Keller's resonance categories: a different author's model.
+- Brand love and brand attachment as standalone constructs: later re-specifications.
+- A BRQ total score, facet weights, or a brand ranking: no quantitative spine in the source.
+- Positioning, campaign, loyalty programme, retention tactic, pricing, and channel decisions: downstream planning and execution.
+- Sales, churn, and stability forecasts stated as predictions: Figure 2 leaves facet to outcome linkages undefined.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no campaign, fans event, or loyalty programme plan in front of or instead of the framework's own diagnosis. The plain block's next steps are evidence gathering for the named facet, inside the Master's scope, never a launch plan, a spending decision, or an implementation brief.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line specific notes on the sweep for this framework: D9 binds hardest on the seven-facet scale, the fifteen relationship forms, and Keller resonance (F5). D10 and D11 bind on the nine F3 items in order, the six facets in the article's order, the five partner quality components, and the five check facet audit. D17 and D19 bind hardest on love and commitment: no facet is declared strong without its own customer evidence, and frequency is never upgraded.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: the 3 line box first; the full framework output, unchanged in substance, ending with the prescribed credit line; the plain explanation block. Reader order for judging: ① plain conclusion first, then ② framework output, then ③ plain next steps.
+- 3 line box: three lines only; at most 2 numbers, each a case fact; the conclusion in one sentence (the weakest facet and what it means), one action this week naming who does what, and what to decide today if anything; no evidence tags, element IDs, edge IDs, invariant numbers or other rule numbers; never claims more than the framework output.
+- Framework output: the nine F3 items in order, then the credit line character exact as the last element.
+- Plain explanation block: the fixed form, conclusion, why, next steps (up to 3, this week, each naming who, when, what, effort and money), and how to tell staff. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, names nothing the framework output left unknown as if known, and its next steps are evidence gathering for the named facet (asking customers in their own words, recording stated reasons for continued use, recording what happens under alternatives or mistakes), never a tactic, launch plan, or implementation brief. A step may name a decision that only the owner can make, as the owner's, with later steps gated on it.
+- Jargon: at most 3 jargon terms in the 3 line box and the plain block combined per output, each explained in plain words in the same sentence at first use, then the same word every time.
+- Trap words: a word whose everyday meaning in the reader's trade can reverse the intended meaning is written out as the event itself in the plain layers. Named traps for this framework: the everyday word for a regular customer already implies a loyal fan in plain speech, so it is never used as evidence language for mere repeat purchase, which is written out in full; the word for a fan is likewise never used as evidence language in a plain layer.
+
+## F9 Internal self-check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (item order and completeness, credit line character exact), F4 (all eight invariants answered), F5 (no excluded material), F6 (nothing beyond the specified output) and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs and builder commentary never appear in reader facing output. Inside the framework output, facets are named by their facet names, not by element IDs.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order, with the section 11 contract)
+
+1. State the brand, customer group, and evidence base. Assemble the case's customer evidence facet by facet. Name what is not supplied.
+2. Write the love and passion record, then the self-connection record, each on affective and identity evidence only.
+3. Write the interdependence record on frequency, scope, intensity, and rituals, recording stated reasons for continued use as stated.
+4. Write the commitment record in both forms, marking untested commitment as untested.
+5. Write the intimacy record, then the partner quality record on all five components.
+6. Run the five facet audit checks and write item 9: the weakest facet, the evidence that would settle it, and the implication at that facet's level only.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-BR-023-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-BR-023-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

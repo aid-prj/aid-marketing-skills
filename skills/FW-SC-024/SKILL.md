@@ -1,0 +1,80 @@
+# SKILL: FW-SC-024 How Brands Grow laws v0.1.2
+
+## F1 Header block
+FW ID: FW-SC-024 | Framework: How Brands Grow laws (mental and physical availability, penetration over loyalty, double jeopardy, duplication of purchase) | Author credit: Byron Sharp and the Ehrenberg-Bass Institute, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-024 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primaries, the Ehrenberg-Bass Institute's own published works read first hand locally (How B2B Brands Grow compendium; How B2B Tech Brands Grow; Romaniuk and Sharp 2004; Romaniuk, Sharp and Ehrenberg 2007; Romaniuk, Sharp, Paech and Driesener 2004). The book How Brands Grow (Oxford University Press, 2010) is NOT held and no element of this skill rests on it, on its tables, or on any secondary summary.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a growth route decision for one named brand in one defined category, specified at F3. It diagnoses penetration and loyalty in penetration order, judges Double Jeopardy and Duplication of Purchase, audits mental and physical availability separately, names exclusions, and sets evidence steps for unconfirmed values. It does not write advertising copy, set prices, design products, or forecast sales. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions, counts, and availability checks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pins: How B2B Brands Grow (Ehrenberg-Bass Institute compendium, local PDF, chapters by Sharp; Romaniuk; Romaniuk, Dawes and Faghidno); How B2B Tech Brands Grow (Yueh, foreword by Hartnett, local PDF); Romaniuk and Sharp, Marketing Theory 4(4), 2004, pp. 327 to 342; Romaniuk, Sharp and Ehrenberg, Australasian Marketing Journal 15(2), 2007; Romaniuk, Sharp, Paech and Driesener, Australasian Marketing Journal 12(3), 2004. Evidence labels: [A] a pinned held source, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material (the publisher's book record only, carrying no framework rule), [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 未確認, never filled in. No numeric threshold, growth rate, or effect size for these laws is supplied as a universal value by the pinned sources, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象のブランド名、品目の名前と買い手の範囲（誰がその品目を買う人か）、決める人の名前、対象の期間。
+2. 決めること：このブランドの成長を、買い手を増やす進め方（浸透率を上げること）で進めるかどうかを一文で書く。やらないことも同じ行に書く。
+3. 浸透率と忠誠度の現状：このブランドと主な競合について、浸透率（その品目を買う人の中で、そのブランドを買った人の割合）と、忠誠度の測り方（買い手1人あたりの購入回数、支出の割合、継続率のどれか）とその値を、浸透率の大きい順に並べて書く。材料にない値は「未確認」と書き、埋めない。
+4. 二重の不利の判定：小さいブランドほど買い手が少なく、その買い手の忠誠度も少し低いという並びに、このブランドが沿っているかどうかを書く。沿っている場合は、忠誠度の低さを失敗として扱わないことを明記する。並びから外れている場合は、外れている点を「調べる点」として書き、理由を決めつけない。
+5. 購買の重複の判定：このブランドの買い手が、どの競合も買っているかを、競合の浸透率の大きさの順と照らして書く。主な競合は、姿や位置づけではなく、浸透率の大きいブランドであることを明記する。重なりが並びより大きい競合があれば「近さの手がかり」として書き、それ以外は小さい競合に注意を寄せすぎないことを書く。
+6. 心の入手可能性：買い手がその品目を思い出す場面（買うきっかけになる場面）のうち、このブランドと結びついている場面と、結びついていない場面を分けて書く。ブランドの目印（名前、色、形、言葉などの、見分けるための印）が、買い手に見つけてもらえる状態かどうかも書く。材料にない場面は「未確認」とする。
+7. 体の入手可能性：買い手がその品目を買う場所や経路のうち、このブランドが置かれている場所と置かれていない場所、見つけやすさ、買い手の場面に合う品ぞろえの有無を書く。買いたくても買えない理由が材料にあれば、そのまま書く。
+8. やらないこと：この進め方で扱わないものを名前で挙げる（例：今の買い手の忠誠度だけを上げる計画、買う人の一部だけに絞る計画、他と違うこと自体を目的にする計画、値引きで買い手を増やす計画）。
+9. 次に確かめること：判定に必要で材料にないもの（浸透率、重複、場面との結びつき、置かれている場所）を、どうやって確かめるか、担当と期限とともに書く。確かめる前は、その点の判定を「未確認」のままにする。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Byron Sharp『How Brands Grow』（Oxford University Press、2010年）の法則群と、Ehrenberg-Bass Instituteの公表論文・報告書に基づく。ブランドの成長は、新しい買い手を増やすことから来る。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 品目と、その品目を買う人の範囲が、数字より先に書けているか。
+2. ブランドが浸透率の大きい順に並び、忠誠度はその並びの中でだけ判定できているか。材料にない値は「未確認」のままになっているか。
+3. 二重の不利の判定が書けているか。小さいブランドの忠誠度の低さを、失敗として扱っていないか。
+4. 購買の重複の判定が書けているか。主な競合を、浸透率の大きいブランドとして書けているか。小さい競合を主な競合と言う場合、重なりの証拠が材料にあるか。
+5. 心の入手可能性で、買うきっかけになる場面のうち、結びついている場面と結びついていない場面が分かれて書けているか。材料にない場面を「未確認」にできているか。
+6. ブランドの目印が、買い手に見つけてもらえる状態かどうかが書けているか。有名であることと、思い出される場面の広さを混同していないか。
+7. 体の入手可能性で、買う場所ごとに、置かれているかどうか、見つけやすさ、品ぞろえの有無が書けているか。
+8. やらないことが名前で挙がっているか。今の買い手の忠誠度だけを上げる計画や、一部だけに絞る計画を、成長の進め方として見せていないか。
+9. 判定に必要で材料にないものに、確かめる手順と担当と期限が付いているか。確かめる前の判定を「未確認」のままにできているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Loyalty programmes, points, tiers, and retention campaigns as a growth engine; segmentation and narrow targeting that excludes most category buyers, and heavy-buyer targeting; differentiation and positioning as the growth engine (distinctiveness is the supported aim); price promotions presented as a buyer recruitment route; advertising copy, media mechanics, price setting, and product design as decisions of this skill; guaranteed outcomes of any kind (no growth rate, sales figure, or loyalty target is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes an advertisement, chooses a medium, sets a price, or forecasts a sales result.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing a loyalty programme or a differentiation plan as the route); D11 binds on the ten F3 items in order, in particular the penetration order in item 3 and the two separate availability audits in items 6 and 7; D17 binds on any loyalty or deviation judgment declared without the penetration order and per brand evidence; D19 binds on invented penetration, sharing, entry points, and any promised growth rate; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not route growth through loyalty alone; do not aim only at a part of category buyers); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 浸透率 is その品目を買う人の中で、そのブランドを買った人の割合 at first use, then used consistently; 心の入手可能性 is 買う場面で思い出してもらえること; 体の入手可能性 is 買いたい場所で、見つけて買えること. Where the framework output leaves a value 未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Define the category and who counts as a category buyer; without that definition, the output stops at the definition and the measurement step. State penetration and one loyalty metric for the brand and its main competitors from the case facts, ordered by penetration; missing values are 未確認. Run the Double Jeopardy judgment across that order, marking any deviation as a point to investigate with no reason invented. Run the Duplication judgment: order sharing by competitor penetration, name the biggest brands as the main competitors, flag excess sharing only on evidence. Audit mental availability entry point by entry point from buyer situations in the case facts, and assess distinctive assets as recognisability. Audit physical availability place by place: presence, prominence, range fit, and stated barriers. Decide in one sentence: a penetration decision, the availability barriers removed first, and the exclusions named. Write an evidence step with an owner and a deadline for every 未確認 the decision depends on, and write a decision that depends on an unconfirmed value as provisional in plain words. Branches: the owner asks for a loyalty-first plan, the output records the request and states it is not a sustainable growth route under these laws, without relabelling it; a category cannot be defined from the facts, the output is the definition and counting step only.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-024-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

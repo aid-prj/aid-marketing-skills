@@ -1,0 +1,110 @@
+# SKILL: FW-AD-016 Semiotics in advertising (signifier, signified, codes) v0.1.4
+
+## F1 Header block
+
+FW ID: FW-AD-016 | Framework: Semiotics in advertising (signifier, signified, codes) | Author credit: no single author; a standard method family on a marked secondary basis (Chandler; Rose on Williamson 1978), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.4 | Master: FW-AD-016 Master v1.2 (settled 2026-12-20, amended 2026-12-21), Drive Doc ID recorded in the lane record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the seven field reading of one advertising piece specified at F3, plus the chartered plain layer at F8. The Master limits the framework to that scope. The plain explanation layer is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as sign checking and reader checking steps. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pins, all secondary and marked as such: S1 Daniel Chandler, Semiotics for Beginners (Aberystwyth, visual-memory.co.uk mirror), read 2026-12-20. S2 Gillian Rose, Visual Methodologies, semiology chapter, sections 3.2 to 3.4 and 4.1, retrieved 2026-12-20. Cross checks S3: reputable teaching summaries consistent with S1 and S2.
+- HOLD: Saussure, Barthes and Williamson primary books are NOT held and were NOT opened. No book wording, page locators or book only examples may appear in any output.
+- Evidence labels: [A] verified author statement (none claimed in this skill, the basis is secondary), [C] documented case in a pin, [P] named secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator (pin and section).
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 分からない), never filled in. Reader sharing of a code is never assumed.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Table=Output specification | Field=Piece, intended reader and intended meaning | Type=the piece (flyer, sign, post, page, package or brochure), who is meant to read it, and the one meaning the maker wants that reader to take, in one sentence | Allowed unknowns=intended meaning may be not supplied; if so the run holds at this field | Dependencies=brief and the piece itself | Next decision=fixes what every later field is checked against
+[AID] Table=Output specification | Field=Sign inventory | Type=one row per sign in the piece: the signifier (the form seen or heard: image, word, colour, typeface, layout, sound or object shown), its denotative signified (what it plainly shows), its connotative signified (the added cultural meaning), and the code that carries the connotation | Allowed unknowns=a connotation the analyst cannot support is written not supplied, never guessed | Dependencies=Piece field and the piece itself | Next decision=shows which signs carry the intended meaning and which carry another meaning
+[AID] Table=Output specification | Field=Orders and myth | Type=for each load bearing sign, whether its work is denotative (first order) or connotative (second order), and any myth: a connotation presented as if it were natural fact | Allowed unknowns=myth may be none present | Dependencies=Sign inventory | Next decision=stops a cultural association being treated as a product fact
+[AID] Table=Output specification | Field=Code and reader fit | Type=for each connotation relied on, the code the reader must share to read it that way, whether the intended reader is shown by the brief to share it (shared, not shared, or not supplied), and each polysemy risk: a reading of the same signifier that a reader could reasonably take instead | Allowed unknowns=reader sharing is not supplied unless the brief states it; it is never assumed | Dependencies=Sign inventory and brief facts about the reader | Next decision=decides keep, change or hold for a reader check
+[AID] Table=Output specification | Field=Anchorage, paradigm and syntagm | Type=the linguistic message (headline, caption or words on the piece) and what reading it anchors or, if it adds new meaning, its relay role; for each load bearing sign, the paradigm alternative that was not chosen and what swapping it would change (commutation); and how the signs combine in the layout (syntagm) to steer the reading | Allowed unknowns=no linguistic message may be present; write none present | Dependencies=Sign inventory | Next decision=names the cheapest change that fixes a wrong reading: a word, one sign, or the combination
+[AID] Table=Output specification | Field=Meaning transfer check | Type=the referent system the piece borrows meaning from (a world outside the product, such as luxury hotels, hospitals, craftsmen or nature), what signified is meant to transfer to the product, what must not transfer, and any product claim the transfer would imply but the brief does not support | Allowed unknowns=borrowed system may be none | Dependencies=Sign inventory and Orders field | Next decision=removes unsupported implied claims before the piece is used
+[AID] Table=Output specification | Field=Decision and hold | Type=one decision per load bearing sign: keep, change the signifier, change the anchorage, or hold for a reader check; plus what is not done (the exclusions applied to this piece) and what evidence would reopen the decision | Allowed unknowns=a hold is a valid decision where reader sharing is not supplied | Dependencies=all fields above | Next decision=the maker acts on this field
+[AID] Item=Decision trail | Value=Keep the inventory in signifier order as the signs appear in the piece. Every connotation names its code. Every decision traces to an inventory row. No reader reaction, sales effect or preference is stated unless the brief supplies it.
+出典行：最後に次の1行をそのまま書く。
+出典：記号論（広告の意味の読み解き）。二次資料に基づく：Daniel Chandler「Semiotics for Beginners」（Aberystwyth University）、Gillian Rose「Visual Methodologies」第3章（Judith Williamson「Decoding Advertisements」1978年の整理を含む）。原典は保持していない。
+<!-- END OUTPUT SPEC -->
+
+The fields are produced in the block's order: Piece, intended reader and intended meaning; Sign inventory; Orders and myth; Code and reader fit; Anchorage, paradigm and syntagm; Meaning transfer check; Decision and hold; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self check
+
+The Master's runtime self check list (INV1 to INV8, Master section 13.1) is run in full, in the Master's order, at the end of every output. Its result is recorded with the build records. Per the prevention pack F4 amendment (2026-12-20) and shape item S5, the self check, its items and its answers are never reproduced inside an output a reader sees.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Peirce's icon, index and symbol triad as a competing sign taxonomy: not mixed into this Master's two part sign model.
+- Barthes's five narrative codes from S/Z: a story reading tool, not used on an advertising piece.
+- Stuart Hall's encoding and decoding positions as a reception framework: no reader reaction is measured or claimed here.
+- Positioning, brand identity systems and logo design systems: separate frameworks, not imported.
+- Any semiotic square or structural diagram not in the pins.
+- Logo creation, layout craft and copywriting as deliverables: this skill judges signs in a piece; it does not create the piece. A change decision names which signifier or anchoring words to change; the replacement artwork is art direction work outside this output.
+
+## F6 No additions rule
+
+The skill produces only the F3 output and the F8 reader layers. No extra sections, no hand offs, no media plan, no positioning statement, and no tactic list in front of or instead of the framework's own output.
+
+## F7 Deviation classes (checked on every run)
+
+D1 to D21 of the prevention pack apply. The classes this framework most often suffers: D9 (importing the Peirce triad or another excluded taxonomy), D10 (a custom grid instead of the seven F3 fields), D17 (a connotation declared settled with no code or reader evidence), D19 (invented reader reactions or invented connotations), D6 (unexplained jargon in reader layers), D7 (credit line deviation).
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+
+Order in every output: first the ① まず3行 box, then ② the full framework output (the F3 fields in order, credit line last), then ③ the plain explanation block.
+① まず3行: the conclusion in one sentence (the decision or the hold), one action this week naming who does what, and what to decide today if anything. At most 2 numbers.
+③ Plain explanation block (bounded container, headed わかりやすく言うと): 結論, なぜ, 次にやること (up to 3 steps, each naming who, when, what, and the effort and money; steps stay inside the Master's scope as sign checking, sign changing for a re read, and reader checking steps), スタッフへの伝え方 (2 to 3 sentences the reader can say as is), よくある心配と答え (the reader's most likely worry in their words, answered from the framework output only). At most 3 numbers; at most 3 jargon terms across ① and ③, each explained in its sentence at first use; one running example, the reader's own piece; one analogy at most. The block claims no more than ②: where ② says not supplied or hold, the plain layers say so in plain words; no added fact, number, cause or promised outcome. Trap words: 記号 is never left bare in a reader layer; the form itself is written out (絵, 色, 言葉, 写真). 固定 is not used for anchorage; the event is written out (言葉で意味を一つに決める). No placeholder (〇〇, ××) ever survives; real names from the case sheet are used.
+② Full framework output: the F3 fields in the block's order, with evidence labels and locators where a rule is sourced, ending with the prescribed credit line character exact.
+
+## F9 Internal self check gate
+
+Before any output goes to judging, it is checked against F3 (fields, order, credit line), the F4 self check (INV1 to INV8, run and recorded in the build records, never printed), F5 (no excluded import), F6 (no additions), F8 (layer order, limits, claim containment), and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags beyond the evidence labels used inside ②, rule numbers, deviation class labels, other skills' framework IDs, gate language and builder commentary never appear in ① or ③, and gate or self check material never appears anywhere in a reader facing output.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces; the Master Index is not edited.
+
+## Working procedure (from the Master, section 7)
+
+0. Supply: the piece comes from the person asking for the run, as the piece file itself, a photograph or screenshot of it where it will be seen, or a description carrying every visible sign and the anchoring words, plus the intended reader and the intended meaning. Never fetch, photograph, or reconstruct the piece from other material. If no piece exists yet, run the pre-publication mode below instead of steps 1 to 7.
+1. Fix field 1 from the brief: piece, intended reader, intended meaning. Hold if the intended meaning is not supplied.
+2. Inventory every visible sign: signifier, denotative signified, connotative signified, code.
+3. Sort orders and name any myth.
+4. Check code and reader fit from brief evidence only; list polysemy risks.
+5. Identify anchorage or relay; run commutation on load bearing signs; read the syntagm.
+6. Run the transfer check; remove unsupported implied claims.
+7. Decide per load bearing sign and state exclusions applied and reopening evidence. Then run the F4 self check and the F9 gate and record both with the build records.
+Pre-publication mode: if no piece exists yet, the output is the preparation record: field 1 fixed as far as the facts allow, the sign inventory not supplied with the reason "no piece yet", the supply specification (every visible sign, the anchoring words, the reader evidence the code fit check needs), and the hold naming the decision that waits on the piece. No sign is read in this mode.
+Three-state supply rule (v1.2 amendment, 2026-12-21): the modes distinguish three states explicitly. State 1, no piece exists yet: the pre-publication mode above applies as written. State 2, exists-not-supplied mode: the piece exists but was not supplied in a prescribed form; the run records the piece's existence and every fact about it that is fixed on record, marks every piece-dependent judgment not supplied, and names supply in a prescribed form as the next action with the person asking for the run as the named supplier; the runner still never fetches, photographs, or reconstructs the piece. State 3, the piece is supplied in a prescribed form: the full mode applies. From-record rule: in states 1 and 2, an element or field that can be settled from facts on record is settled and marked as from record; only piece-dependent items are not supplied. A words-only supply form is added: where a piece consists only of words and its exact wording is settled on record, the recorded wording counts as supplied and the sign inventory is taken from the words themselves. Reader-sharing evidence stays a separate input, and its absence still holds the code-fit check even when the wording is supplied in this form. State 2 applies to non-word pieces that exist but were not supplied.
+
+
+## Worked example (Master section 15f, in ① ③ ② form)
+
+Case AD16-1 of this lane (the bakery flyer), reproduced in full in the case outputs file.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-AD-016, built from Master v1.0.
+- v0.1.1 (2026-12-21): follows Master v1.1 (self-application fix). The procedure gains the supply step and the pre-publication mode. F8 reader order corrected to the Master's governing order (box, framework output, plain block); v0.1.0's F8 stated the superseded order. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion.
+
+- v0.1.2 (2026-12-21): follows Master v1.2 (re-run fix). The mode rules gain the three-state supply rule (state 1 no piece exists yet; state 2 exists-not-supplied, with the from-record rule and the person asking for the run named as supplier; state 3 piece supplied, full mode), carried into the procedure's supply and mode fields. Line-specific application: A words-only supply form is added: where a piece consists only of words and its exact wording is settled on record, the recorded wording counts as supplied and the sign inventory is taken from the words themselves. Reader-sharing evidence stays a separate input, and its absence still holds the code-fit check even when the wording is supplied in this form. State 2 applies to non-word pieces that exist but were not supplied. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion. The guard is unchanged: an unsupplied piece is never judged on its merits and is never fetched, photographed, or reconstructed.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.3) differs from the settled version it amends (v0.1.2, file skill-v0.1.2.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 9 (AID 9, of which 9 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-AD-016-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.4) differs from the version it reverts (v0.1.3, file skill-v0.1.3.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 9 (MRKTR 9, of which 9 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

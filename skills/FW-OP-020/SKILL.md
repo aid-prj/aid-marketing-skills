@@ -1,0 +1,73 @@
+# SKILL: FW-OP-020 Best-Worst Scaling (MaxDiff) v0.1.2
+
+## F1 Header block
+FW ID: FW-OP-020 | Framework: Best-Worst Scaling (MaxDiff), object case | Author credit: Louviere, Flynn and Marley, "Best-Worst Scaling: Theory, Methods and Applications", Cambridge University Press, 2015, Chapter 1 held; counting and design practice from cross-checked secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-OP-020 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4
+
+Scope statement (on the skill face): this skill produces only the Master own output, the eight field object case measurement specified at F3. The Master limits the framework to that scope: a ranking of one item list on one named scale for one respondent group. The plain explanation block at F8 is a chartered explanatory layer: it sits after the full framework output in its own bounded container, it is not the Master framework content, it presents nothing as the Master content, it does not distort the framework output, and its next steps stay inside the Master scope as observations and checks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: held primary, Louviere, Flynn and Marley (2015), frontmatter and Chapter 1 (book pages 3 to 10), read 2026-12-20; Chapters 2 to 6 not held and never quoted. Secondary, cross-checked 2026-12-20 (CRAN support.BWS manual; Wikipedia best-worst scaling article; Cloud4Feed and mTab practitioner guides): the count score formula, its -1 to +1 range, the zero sum check, the balanced design routes and practice rules. Evidence labels: [A] held primary with page locator, [P] secondary, [I] interpretation, [AID] local design. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No author verbatim wording is used beyond the short quotes recorded in the Master.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1 Item list and decision: the items to be measured, each written as one single-idea statement a respondent can judge; the one scale named in the brief's own extreme words (for example most important and least important); the respondent group; and the one decision this ranking feeds. One item carrying two ideas is split or held and named. If the decision or the group is not supplied, it is recorded as not supplied and the ranking is reported as unowned.
+Field 2 Case check: object case confirmed, meaning single items judged inside each set. If the brief asks for attribute levels inside one profile, or for whole competing profiles, it is not this case: the output stops here, names the case it belongs to (profile case or multi-profile case), and routes it out. No scores are produced.
+Field 3 Design record: the sets actually used, each set holding three or more items; the design route named (balanced incomplete block design or orthogonal main-effect design, SECONDARY); and the balance check result: how many times each item was shown, and whether every pair of items appeared together about equally. Any item shown a different number of times from the rest is named here, and its Field 5 score is marked provisional wherever it appears.
+Field 4 Task wording: the exact question put to respondents, naming both extremes of the one scale (for example: which is most important to you, and which is least important). Wording that asks only for the best, or that asks for accept or reject, fails this field and the run is redone.
+Field 5 Counts and scores: one row per item: times shown, times chosen best, times chosen worst, best minus worst, and the score, which is (times best minus times worst) divided by times shown (SECONDARY). Scores run from -1 to +1. Checks stated in the field: total best equals total worst; where every item was shown equally often, the scores sum to zero. Any row whose counts are not supplied is written not supplied and carries no score.
+Field 6 Model check: whether a choice model (multinomial logit, or hierarchical Bayes for individual scores, SECONDARY) was also fitted. Result: not run, or the model ranking beside the count ranking with any disagreement named. Model utilities are relative only, with one item fixed as the reference; a single utility is never reported as an absolute value. The count result in Field 5 stands whether or not this field is run.
+Field 7 Ranking and decision: the items in score order, highest first. Ties and near ties are named as not separated by this study; no order is invented inside a tie. The decision the ranking feeds is then recorded as the owner's decision, in the owner's name: which top items are taken forward and which bottom items are dropped or left last. This field never states that a high item will be bought, chosen in the market, or accepted; it states position on the named scale only.
+Field 8 Hold and next evidence: what is unknown or unbalanced, what would change the ranking, and the one next check that resolves it (usually: rerun balanced sets for the items named in Field 3, or add the missing counts). No sales, visit, order, or market share claim is made in any field.
+Credit line: last, exactly as follows.
+出典：Best-Worst Scaling（MaxDiff）（FW-OP-020）は Louviere、Flynn、Marley『Best-Worst Scaling: Theory, Methods and Applications』（Cambridge University Press、2015年）第1章に基づきます。集計と設計の実務部分は二次資料に基づきます。
+<!-- END OUTPUT SPEC -->
+The eight fields are produced in this order, and the credit line is the output last element, character exact.
+
+## F4 Mandatory self-check list
+The Master runtime self-check list (Master section 13.1, INV1 to INV6) is run in full, in the Master's order, at the end of every output. Its result is recorded with the build records. Under the prevention pack F4 amendment and shape rule S5, the self-check, its items, and its answers are never reproduced in any output a reader sees.
+
+## F5 Exclusions (named, from the Master section 13.2)
+Rating scales as the measurement; full ranking of all items by respondents; best-only choice experiments and discrete choice experiments over whole profiles (the book's Case 3); the profile case (the book's Case 2); conjoint analysis as a separate method; price setting and willingness to pay estimation; market share, sales, or purchase prediction; segmentation of respondents; any claim that a top ranked item will be bought or accepted.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no survey fieldwork plan, no marketing tactic in front of or instead of the framework own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+D1 to D21 as listed in the prevention pack section B, checked in full on every build and every output. Line specific notes: D9 binds on importing rating scales, conjoint, or the profile and multi-profile cases (F5); D10 and D11 bind on the eight F3 fields with the balance check and the two Field 5 checks; D13 binds on drifting into a fieldwork plan or a tactic brief; D17 binds on declaring an item the winner without the counts, the checks, and the tie and provisional marks; D19 binds on invented counts, invented respondent answers, and any purchase or acceptance claim.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Order: 1) the 3-line box first (conclusion in one sentence, one action this week naming who does what, what to decide today if anything); 2) the full framework output (Fields 1 to 8, unchanged in substance, ending with the prescribed credit line exactly); 3) the plain explanation block (Master section 15 content, plus the reader's most likely worry answered, and next steps written as who, when, what, effort and money).
+Limits: at most 2 numbers in layer 1 and at most 3 in layer 3, only the numbers the point needs and only numbers layer 2 states; at most 3 jargon terms across layers 1 and 3, each explained in everyday words at first use, then the same word every time; one running example, the case own business; at most one analogy; no evidence labels, rule numbers, or framework IDs in layers 1 and 3; layers 1 and 3 claim no more than layer 2, add no fact, number, cause, or promised outcome, and their next steps are the checks and observations the framework itself calls for, with any open decision named as the owner's own decision and later steps gated on it.
+
+## F9 Internal self-check gate
+Before any output goes to judging it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other skills framework IDs, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7 order)
+1. Settle Field 1: item list (one idea per item), the scale and its extreme words, the respondent group, the decision.
+2. Run Field 2: object case confirmed, or stop and route out.
+3. Build or record the design and run the balance check (Field 3).
+4. Confirm the Field 4 wording asks both extremes.
+5. Count and score (Field 5), running both checks in the field.
+6. Record the model check as run or not run (Field 6).
+7. Rank with ties and provisional rows named, and record the owner's decision as the owner's (Field 7).
+8. Write Field 8 and run the F4 self-check. Any no returns the output to the step that item names.
+Element questions, missing data behaviour (not supplied rows carry no score; unequally shown items are provisional; an unnamed group leaves the ranking unowned), and routing (profile and multi-profile briefs route out at Field 2) are as stated in the Master, which this skill follows without paraphrasing its output specification.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-OP-020-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

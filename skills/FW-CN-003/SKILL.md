@@ -1,0 +1,142 @@
+# SKILL: FW-CN-003 Naming Process (Alexandra Watkins, Eat My Words) v0.1.1
+
+## F1 Header block
+
+- FW ID: FW-CN-003
+- Framework name: Naming Process (Copy and Naming). The process is the five-stage naming process of the Eat My Words article; the Igor Naming Guide is a separate comparator framework, never part of this skill's process (see F2, F5).
+- Author credit: Alexandra Watkins (Eat My Words), "Coming Up with a Brand Name in Five Easy Steps" (2022). Attribution per the Master's settlement record item 2 (register R10; the article's retrieved metadata names a writer field "david" and displays no personal byline; the publisher identity page verifies Watkins as Eat My Words' founder and the book's author). Igor material, where the Master records it, carries Igor International's own credit, never Watkins's.
+- Skill version: 0.3 (first compiled skill for this line, 2026-12-20)
+- Master: FW-CN-003 Master v1.1 (settled 2026-12-20), Doc ID [internal record]
+- Job of this skill: given one naming project (a brand, company, product or service) and its brief evidence, run the five stages in order and produce the output of F3: a brief, a creative territory, candidates with derivations, a twelve-criterion evaluation with honest unknowns, a scoped screening handoff (screening itself NOT RUN), and a status/fact sheet, followed by the reader layers of F8.
+
+## F2 Source pin and evidence discipline
+
+- Pinned source: the Master above. Its process layer is the Eat My Words article "Coming Up with a Brand Name in Five Easy Steps" (eatmywords.com, URL dated 2022-02-09), held in full [A]: five stages W1 Creative Brief, W2 Think Creatively, W3 Brainstorm Brand Names, W4 SMILE & SCRATCH Test, W5 Trademark Screen, and the twelve criteria as the article states them (SMILE: Suggestive, Memorable, Imagery, Legs, Emotional; SCRATCH: Spelling Challenged, Copycat, Restrictive, Annoying, Tame, Curse of Knowledge, Hard to Pronounce).
+- Separate comparator, never merged: the Igor Naming Guide 2022A (Igor International, 26 pages), held in full [A Igor]. Its four name categories, its evaluation inventory (eight visible labels: Appearance, Distinctive, Depth, Energy, Humanity, Positioning, Sound, 33; the guide's prose says nine and no ninth is invented), its ratings and its association/slogan method are Igor's own. They are never Watkins stages, never SMILE scores, and never imported into an output's evaluation. The Master records Igor material in Part A Parts 5–6 for reference; this skill's outputs evaluate with the article's twelve criteria only.
+- HOLD SOURCE: the Watkins book Hello, My Name Is Awesome (2014 first edition; extensively revised 2019 second edition; the editions are distinct and never blended) is NOT RETRIEVED. Nothing from the book is quoted, page-cited, or relied on. The book's SMILE form (Suggestive, Meaningful, Imagery, Legs, Emotional) is [secondary: publisher and NAMES journal-review reporting] and is never substituted for the article's form (settlement conflict C-1).
+- Evidence labels: [A] the pinned article; [A Igor] the Igor guide; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [secondary] secondary reporting as marked; [AID] a local design choice.
+- Legal ground STILL HOLD: neither source supplies validated legal authority. This skill performs no trademark, domain or availability searches, and no output claims clearance, eligibility, registrability or adoptability. Screening status is NOT RUN unless scoped qualified evidence is separately supplied and recorded.
+- Evidence absent from the case facts or the Master is written "未評価" (Not assessed, no score), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+=== OUTPUT SPECIFICATION BEGINS ===
+## 出力仕様（FW-CN-003 ネーミング・プロセス）
+
+出力は、1つのブランド・会社・商品・サービスについての「名前の候補と、その根拠の記録」であり、次の項目をこの順でそろえる。書かれていない事実は作らず、評価できない基準は「未評価（点数なし）」と書く。名前の良し悪しを、数字の合計点や平均で表さない。商標などの法的な確認は、この出力では行わない（「未実施」と書く）。
+
+1. ブリーフ（名前の仕事の定義）：ブランドの一文の要約、届けたい相手（主と副）、競合、買い手の行動についての気づき、市場での位置づけ、将来の広がり（対象範囲）、日付と決める人を書く。分からない項目は「未評価」と書く。持ち主の好みと、観察された行動は、分けて書く。
+2. 発想の領域：使いたい形容詞と単語（出典の準備の目安は5〜10個）、避ける単語（同5〜10個）、好きな既存の名前と嫌いな既存の名前（各5個まで）、名前を使った文の例、探ってみたい領域を書く。これは準備の記録であり、名前の質の証明ではない。持ち主の好みは好みとして書き、お客さんの反応として書かない。
+3. 候補名と生まれ方：候補ごとに、正確な文字列（表記）、読み方、意図した意味、種の言葉からどう連想がつながって生まれたか（由来）を書く。この作業の中で作った候補には「作業内で作成」と明記する。実際には行っていない調査やツールの実行を、行ったように書かない。
+4. 12の基準の評価：SMILEの5つ（Suggestive＝大事なことを思わせる、Memorable＝覚えやすい、Imagery＝映像が浮かぶ、Legs＝広げられる題材がある、Emotional＝気持ちが動く）と、SCRATCHの7つ（Spelling Challenged＝つづりが紛らわしい、Copycat＝競合の真似、Restrictive＝将来を狭める、Annoying＝わざとらしい、Tame＝平凡で埋もれる、Curse of Knowledge＝内輪にしか分からない、Hard to Pronounce＝言いにくい）を、候補ごとに1つずつ、根拠つきで「裏づけあり／心配あり／未評価」のいずれかで書く。合計点や平均は作らない。裏づけのある心配が2つ以上あれば「考え直しの合図」と書く。Copycatの心配は、他の良さを平均して消さず、別に立てて書く。また、Copycatの心配は法的な侵害の判断ではないと書く。分からない基準は「未評価（点数なし）」とし、0点にしない。
+5. 法的確認への引き継ぎ：対象の国・地域、商品・サービスの範囲、使う場面、使う言葉（言語）を書く。商標の確認はこの作業では行わないので「未実施」と書く。ドメイン（ウェブサイトの住所）の空き状況は、名前の良さでも、商標の権利でもないことを明記する。名前を正式に使えるかどうかは、資格のある専門家の、範囲を決めた確認の後でのみ決まる、と書く。
+6. 状態と事実シート：候補ごとの状態（生成のみ／暫定／却下）を書く。あわせて、主張ごとに、主張、根拠、出典と場所、日付と範囲、最後に確かめた日、分からないことを表で書く。確かめた事実と、見立てと、提案を混ぜない。
+7. 出典行：最後に次の1行をそのまま書く。
+出典：Alexandra Watkins（Eat My Words）「Coming Up with a Brand Name in Five Easy Steps」（2022年）の5段階の進め方に基づく。SMILE／SCRATCHの本での形は二次資料による報告であり、本は未読。Igorの分類は別の会社の物差しとして分けて示し、混ぜていない。商標の確認は未実施で、この候補は法的に使えることを示すものではない。
+=== OUTPUT SPECIFICATION ENDS ===
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1S; run at the end of every output)
+
+=== SELF-CHECK BEGINS ===
+1. Does brief/context distinguish facts from private tastes? Inspect W1/E1/E2; if no/unknown ask/branch.
+2. Are all twelve criteria evidenced or Not assessed/no score? Inspect W4/E5/E7; if no remove invented scores and request evidence.
+3. Is Copycat separately addressed without compensating averages or a legal ruling? Inspect E6; if no repair/withhold selection.
+4. Are sources, unread book, Igor comparator and AID rules distinct? Inspect E8/source pin; if no correct attribution/aggregate.
+5. Are actual screening actions/scope separate from domain, clearance and registration? Inspect E9–E12; if no withdraw eligibility/adoption claims and hand off required evidence.
+=== SELF-CHECK ENDS ===
+
+## F5 Exclusions (named)
+
+- No Igor framework inside the process: Igor's four name categories (Functional/Descriptive, Invented, Experiential, Evocative), its evaluation inventory, its chart ratings and its association/slogan counts are never used as stages, criteria, scores or labels in an output (Master Part A, Parts 0, 5, 6). A descriptive product label within a parent-brand architecture is not condemned by importing Igor's critique, nor approved by it; the article's own criteria decide.
+- No invented ninth Igor category: the guide says nine and lists eight; the gap is the record (Master settlement item 5).
+- No book content: nothing from Hello, My Name Is Awesome (either edition) is quoted, paraphrased as the author's words, page-cited, or used as procedure; the book's SMILE variant ("Meaningful") is never substituted for the article's ("Memorable") (settlement conflict C-1).
+- No scoring: no summed score, average, percentage, weighting, ranking contribution or calibrated cutoff for the twelve criteria; unknowns are Not assessed/no score, never zero (Master Part A, Part 3 quantitative spine; Part 8).
+- No threshold inflation: "most positives" stays the article's qualitative aim and "more than one" supported SCRATCH flag stays a reconsideration cue; neither becomes an automatic pass, fail, or safe harbour. Copycat is separately emphatic and is never a legal infringement finding (Master Part A, edges E5–E7).
+- No legal work or claims: no trademark/domain/availability searches are performed; no clearance, eligibility, registration or freedom-to-use claim; domain availability is never equated with rights; a preliminary screen is never called clearance (Master Part A, edges E9–E11).
+- No invented evidence: no audience response, pronunciation result, recall effect, competitor fact or availability is fabricated; owner taste is never presented as customer evidence (Master Part A, V1, Part 8 critical errors).
+- No other framework's terms, grids or moves: no positioning statements, no Five Forces, no KPI trees, no brand-architecture rulings beyond the brief's own recorded scope. The framework's elements stay in the Master's own terms.
+- No facts, numbers, cases or quotations beyond the case facts supplied for the run and the Master's own record.
+
+## F6 No additions rule
+
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-offs beyond the F3 screening handoff, no tactic or execution brief in front of or behind the framework's own output. The Igor comparator is reference material in the Master; it is not an output section.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+For this line the live classes are D5, D6, D7, D9, D10, D11, D12, D13, D15, D16, D19, D20, D21, plus the line's own named failures to kill: fusing the Igor taxonomy or ratings into the five stages or the twelve criteria (D9/D19 family); substituting the book's SMILE form for the article's, or presenting book content as read (D8/D19 family); any summed score or zero-filled unknown (the Master's Part 8 critical errors); and any legal-clearance or domain-equals-rights claim (Master edges E9–E11). The full list is checked regardless (full sweep rule).
+
+## F8 Reader layers (fixed shape; Master template section 16)
+
+Every output is delivered in three layers, in this order for a non-marketer reader:
+① まず3行 box first: the conclusion in one sentence; one action this week (who does what); what to decide today, if anything.
+② The full framework output: exactly the F3 specification, unchanged in substance, headed as the part for those who want to check and for experts.
+③ Plain-explanation block: built from the Master's section 15 (15a–15g), plus よくある心配と答え (the reader's most likely worry, in their words, answered), and 次にやること written as who, when, what, effort and money.
+Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, only those the point needs; at most 3 jargon terms, each explained in everyday words at first use and then the same word every time; one running example from the reader's own business; one analogy at most; no evidence tags, rule numbers, version labels, other frameworks, or hand-off fields; ① and ③ never claim more than ②; the reader's own numbers are never questioned in ① or ③. Actions follow 16d: who, when, what, effort and money; the first action uses only what the reader already has; what is not in the evidence is marked. Plain-block next steps stay inside the Master's scope: observations, checks, evidence-gathering and preparation of the scoped specialist handoff; a step may name a decision that only the owner can make, as the owner's, with later steps gated on it; the block never performs searches, never decides in the framework's place, and never states a legal conclusion.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+
+## F10 Test hooks
+
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is not copied into this skill. The pack's planted errors (Master 14.3) are the reviewer's material, never the builder's.
+
+## F11 No leakage
+
+Internal tags, rule numbers, edge IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output. Evidence labels appear inside ② only where the F3 specification's own fields call for the evidence record (items 1, 4, 6), and never in ① or ③.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs)
+
+From the Master's order (Part A, Parts 7 and 13), applied to the case facts:
+
+1. W1 Creative Brief: record what the name must communicate: one-sentence brand summary, primary and secondary audiences, competitor context, behavioural insights (observed behaviour, kept distinct from preferences), positioning, future scope, date and owner. Ask or branch on decisive gaps; label inferred positioning provisional.
+2. W2 Think Creatively: record the preparation lists (desired adjectives and words, off-limits words, liked and disliked existing names, sentence uses, exploration areas). The article's counts (5–10; five and five) are preparation prompts, not quality quotas. Keep the owner's gut reaction labelled as a creative marker, never as customer evidence.
+3. W3 Brainstorm Brand Names: generate candidates through connected associative exploration (seed word to meaning, phrase, rhyme, object, other meanings), recording each candidate's exact string, spoken form, intended meaning and derivation. Constructed candidates are labelled; no tool or research run is claimed without a record. Generation is not selection.
+4. W4 SMILE & SCRATCH Test: assess all twelve criteria per candidate with brief/audience/context evidence or Not assessed. Preserve the article's language: most positives as the aim; more than one supported SCRATCH flag as a reconsideration cue; Copycat separately emphatic, never averaged away and never a legal ruling. Unknowns are never zero-filled and never scored.
+5. W5 Trademark Screen (handoff only): record the intended jurisdiction, goods/services, use contexts, languages and date, and the actual screening status (NOT RUN in this skill's runs). Keep domain, preliminary screen, clearance and registration as four separate things. The output's adoption status stays provisional until scoped qualified evidence exists.
+Loops (Part A, Part 7): a material change of audience, positioning, scope or language reopens the brief/territory and the affected criteria (E1/E2/E8/E12); a supported Copycat or multiple supported risks send the candidate back to generation or repair (E6/E7); a domain-only change reopens online-presence strategy only (E11). Stop when a justified provisional shortlist (or a generation-only record with named evidence gaps) is written and all five F4 checks pass; a complete-looking document is not the stop rule.
+
+## Elements (summary; the Master's Part A, Part 3 is the record)
+
+W1 Creative Brief; W2 Think Creatively (creative research lists); W3 Brainstorm Brand Names (associative generation with derivation trail); W4 SMILE & SCRATCH Test (five positive qualities: Suggestive, Memorable, Imagery, Legs, Emotional; seven risks: Spelling Challenged, Copycat, Restrictive, Annoying, Tame, Curse of Knowledge, Hard to Pronounce); W5 Trademark Screen (preliminary screen and specialist handoff; NOT RUN in the skill's runs). Mechanisms M1–M4, edges E1–E12 and invariants V1–V6 are the Master's Part A, Parts 4 and 6. Confusables kept apart, per the Master: Legs (theme extensions) vs forecast business growth; preliminary screen vs clearance/registration; domain availability vs trademark rights; the article's criteria vs Igor's taxonomy and ratings; the article's SMILE form vs the book's [secondary] form.
+
+## Changelog
+
+- v0.1 (2026-12-20): first compiled skill for FW-CN-003, built fresh from Master v1.0 (Doc ID [internal record]) in the settlement run; no prior skill existed (the Working draft's Part 13 runtime was a proposal, not compiled, and is carried in Part A of the Master as record). F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.2) differs from the settled version it amends (v0.1, file skill_v011_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-003-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.3) differs from the version it reverts (v0.2, file skill_v012_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

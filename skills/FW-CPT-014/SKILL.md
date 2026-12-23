@@ -1,0 +1,118 @@
+# SKILL: FW-CPT-014 Copy-test criterion validation (ARF Copy Research Validity Project) v0.1.0
+
+## F1 Header block
+- FW ID: FW-CPT-014
+- Framework name: Copy-test criterion validation (ARF Copy Research Validity Project)
+- Author credit: Haley and Baldinger, the ARF Copy Research Validity Project, in the exact form the Master prescribes in its credit line.
+- Skill version: v0.1.3
+- Master: FW-CPT-014 Master v1.0 (settled 2026-12-20), local master.md in this lane folder; Master Doc ID recorded in gate-records.md when uploaded.
+
+## F2 Source pin and evidence discipline
+- Source pin: P1, Haley and Baldinger, "The ARF Copy Research Validity Project", Journal of Advertising Research, November-December 2000 reprint, printed pp.114-135, held as a verified PDF in this lane folder (see source-gate.md).
+- Evidence labels: [A] the pinned article; [AID] local safeguard. No secondary source supplies a rule.
+- HOLD: figure geometry and unrounded table inputs, the 1991 original text, vendor systems and raw data. Reported percentages are the authors' reported rounded values, never reconstructed.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+1. Validation target and criterion: the copy-test measure or method under judgment, stated exactly as supplied; the independent sales criterion (what sales outcome, for which products or offers, measured how, over what window), fixed before any counting. Where no criterion independent of the test itself is supplied, the output states HOLD: no validity statement can be made, and fields 2 to 5 are reported as not applicable rather than filled in.
+2. Unit and denominator: the number of distinct commercial pairs (the independent units) and the number of method or measure cells (repeated readings on those pairs), stated separately. Cells are never reported as pairs. Where either count is not supplied, it is written not supplied and every rate in field 3 is marked provisional.
+3. Two win counts, kept separate: (a) directional wins: in how many counted comparisons the measure scored the known sales winner higher, out of the stated denominator, as a count and a percentage; (b) significant wins: in how many the difference was also significant at the stated level, as a count and a percentage, plus the index against the random level for that significance level (at the 80 percent level the random level is 20 percent, index = significant-win percentage divided by 20 percent, times 100). The two counts are never merged, and a directional percentage is never used in the index.
+4. Measure types read separately: each measure in the case is assigned to its type (persuasion, salience, recall, communication, liking, diagnostics) using the project's own type definitions, and read on its own count. A liking result is never reported as a persuasion result, and a persuasion result is never reported as a liking result. Recall is read by cue level: a minimally cued recall result and a heavily probed recall result are different measures and are never averaged together.
+5. Standing against the project's published findings: which of the project's findings the case touches (every measure type in common use had at least one measure positively related to sales; liking measures were the strongest surprise; minimally cued brand recall predicted best among recall measures; persuasion by Overall Brand Rating predicted well; two-measure combinations and classification results are exploratory only), each stated with the project's own scope limits (five pairs, established packaged goods, television, split-cable sales, pairs selected for having a sales difference).
+6. Claim ceiling and decision: the strongest statement the evidence supports, one of: validated for this use (criterion independent, denominator of distinct pairs stated, both win counts reported); descriptive only (counts reported but the criterion, the denominator, or one win count is missing or the pairs were not independent); or HOLD (no independent criterion, or the only evidence is the test supplier's own report). Then the decision the owner faces, and the next evidence step that would raise the ceiling. No causal sales claim, no universal ranking of measures or vendors, and no rejection of a measure is ever stated.
+Credit line, exact, as the last line of every output:
+出典：ARFコピーリサーチ妥当性プロジェクト（Haley and Baldinger、Journal of Advertising Research、2000年再掲版）。本スキルは検証の手続きと公表された知見だけを使い、プロジェクトの未公表データや各社のテスト方式そのものは扱わない。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
+INV1. The criterion is independent of the test and was fixed before counting, or the output is HOLD.
+INV2. Distinct pairs and cells are stated separately; no rate rests on cells counted as pairs.
+INV3. Directional wins and significant wins are counted separately; the index uses the significant-win rate and the stated level's random level only.
+INV4. Every measure is read inside its own type; liking is never reported as persuasion or the reverse; recall is split by cue level.
+INV5. Combinations or classification results carry the exploratory flag and never raise the claim ceiling.
+INV6. The claim ceiling matches the fields actually supplied, the project's scope limits travel with any published finding used, and no causal claim, universal ranking, or rejection of a measure appears.
+INV7. The credit line is present, exact, as the last line of the output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Any named vendor's proprietary test system, items, norms, or scores presented as the project's content: vendor identities were protected by the project itself.
+- Day-after recall as a standalone method: a neighbouring lane's scope, named only to exclude.
+- General copy-testing procedure and the PACT principles as a checklist: a neighbouring lane's scope.
+- A causal sales-lift estimate from a test score.
+- A universal ranking of measures or methods beyond the project's stated scope.
+- Rejection of any measure or method on this study's evidence: the authors refuse it.
+- Likability used as a stand-alone measure of copy effectiveness: the authors refuse it.
+
+## F6 No additions rule
+The skill produces only the outputs in F3, in the reader order of F8. No extra sections, no hand-offs, no replacement ad, media plan, or vendor recommendation in front of or after the framework's own output, beyond the chartered plain layer of F8.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Reader order: ① plain conclusion box first (three lines: the decision, the weakest point in plain words, the one thing not to do); ② the full framework output of F3, unchanged in substance, closing with the credit line; ③ plain explanation block (結論 / なぜ / 次にやること, at most 3 steps, this week only, and only evidence gathering, observation, or checks the framework itself calls for / スタッフへの伝え方). The plain block is a chartered explanatory layer under the prevention pack section E plain-layer extension: it sits in a separate bounded container, the skill states here on its face that the plain block is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope. Limits: at most 2 numbers in ①, at most 3 in ③, at most 3 framework terms across ① and ③, each explained at first use; one running example (the case itself); one analogy at most; no evidence tags or rule numbers in ① and ③; ① and ③ never claim more than ②.
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and against shape gate S1 to S5, and the result is recorded with the build in gate-records.md. A failed or unrun gate never reaches a judge. The F4 self-check is run and recorded; it is never shown in an output (prevention pack F4 amendment and S5).
+
+## F10 Test hooks
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, rule numbers, invariant numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces; the Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order)
+1. Name the validation target exactly as supplied.
+2. Fix the criterion: sales outcome, products or offers, measurement, window. If no criterion independent of the test exists, stop at HOLD and state what criterion would be needed.
+3. Count distinct commercial pairs and method or measure cells separately.
+4. Count directional wins, then significant wins at the stated level, then the index against that level's random level.
+5. Assign each measure its type (persuasion, salience, recall, communication, liking, diagnostics) and read types separately; split recall by cue level.
+6. Set the case against the Master's section 5 published findings, with the project's scope limits attached.
+7. State the claim ceiling (validated for this use / descriptive only / HOLD), the decision the owner faces, and the next evidence step that would raise the ceiling. Run the F4 self-check and record its result with the build.
+Missing input rule: a missing field lowers the ceiling and is written not supplied; it is never filled from another field. Conflicting input rule: where two measures disagree, both are reported in their own types and the output stays descriptive. Stop rule: the run stops at the claim ceiling and the next evidence step.
+
+## Elements (labels and definitions carried from the Master, section 3)
+- Independent sales criterion: a sales outcome known apart from the copy test, fixed before counting.
+- Pair unit: one distinct same-brand commercial pair; the only independent unit.
+- Cell: one method or measure reading on a pair; repeated readings share the pair.
+- Measure type: persuasion, salience, recall, communication, liking, or diagnostics, per the project's definitions.
+- Directional win: the measure scored the known sales winner higher.
+- Significant win and index: a directional win whose difference is significant at a stated level, indexed to that level's random level.
+- Exploratory flag: combinations and classification analyses are exploration, not confirmation.
+
+## Changelog
+- v0.1.0 (2026-12-20): built from Master v1.0 under the prevention pack, including section F plain-layer rules and section G shape gate.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CPT-014-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CPT-014-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

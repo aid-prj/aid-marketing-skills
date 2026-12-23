@@ -1,0 +1,134 @@
+# SKILL: MT-018 Media choice, Reach × Efficiency × Effectiveness v0.1.2
+
+## F1 Header block
+
+FW ID: MT-018 | Framework: Media choice, Reach × Efficiency × Effectiveness (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the media and touchpoint selection record specified at F3. It chooses among candidate media or touchpoints for one stated objective, on the product of Reach, Efficiency, and Effectiveness, with Propagation where relevant. It sets no objective, no KPI, and no material. The plain-explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as factor checks and evidence gathering.
+
+## F2 Source pin and evidence discipline
+
+- Pin: custody extract TT-18 (internal/fidelity-queue/expansion-sources/custody-47/MT-RULES/TT-18.md), naming references/originals/native/brand_holotype_perception_flow_framework.md; held primary read at section 4, Channel Selection, lines 252 to 258, and the subsection メディア／媒体・接点とKPI, lines 176 to 178.
+- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule in the Master carries its locator.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, and never converted into a score.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+見出しは「媒体・接点の選定」とする。次の項目を、この順番で、すべて1回ずつ書く。
+目的：この選定が仕える目的を1文で書く。あわせて、必要なパーセプション（お客さんに生まれてほしい受け取り方）と、望ましい行動（続けてほしい行動）を、ケースにある言葉で書く。ケースにない目的を足さない。
+候補：ケースに出てくる媒体・接点だけを、ケースの名前のまま挙げる。ケースにない媒体・接点を足さない。
+要素の記録：候補ごとに、到達力（目的の相手にどれだけ届くか）、効率（お金と手間に対してどれだけ届くか）、効果（必要なパーセプションと望ましい行動にどれだけつながるか）を、それぞれケースの根拠と一緒に書く。根拠がケースにない要素は「材料なし」と書き、足りない材料を名指しする。波及効果（最初の接触が、無償の追加接触、検索、共有、会話、模倣、採用、推奨をどれだけ生むか）は、ケースに関係がある候補についてだけ評価し、関係がない候補は「評価しない」と理由を書く。要素に点数や順位を付けない。
+選定：候補ごとに「使う」「使わない」「保留」のどれか1つを書き、理由を要素の記録に結び付けて書く。3要素の積が基本なので、どれか1つの要素が弱い候補を、ほかの要素の強さだけで「使う」にしない。材料なしの要素が選定の決め手になる候補は「保留」にし、そろうべき材料を書く。存在するだけの媒体・接点を、存在を理由に選ばない。デジタルかどうかで別枠を作らない。
+役割：使う候補ごとに、この目的のための役割を1文で書く。役割は目的ごとに変わるものとして書き、別の目的での役割をそのまま持ち込まない。
+まだ決めないこと：この選定で決めていないことと、足りない材料を書く。
+出典行：最後に次の1行をそのまま書く。
+出典：Marketer originals（Brand Holotype / Perception Flow）「Channel Selection：Reach × Efficiency × Effectiveness」、Methods Index TT-18。
+<!-- END OUTPUT SPEC -->
+
+The items are produced in the block's order, each exactly once, and the credit line (出典行) is the framework output's last element, character-exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
+
+SC1. Is the objective written in one sentence, with the needed perception and the desired behaviour, in the case's words, with nothing added?
+SC2. Are the candidates exactly the ones the case names, with none added and none dropped?
+SC3. Does every candidate carry a record for Reach, Efficiency, and Effectiveness, each with its case basis or a not supplied mark naming the missing material?
+SC4. Is Propagation evaluated only where the case makes it relevant, and recorded as not evaluated, with the reason, everywhere else?
+SC5. Does every selection (use, do not use, or hold) tie its reason to the factor record, and is no candidate selected on one strong factor while another factor is weak or missing?
+SC6. Is every candidate whose decisive factor is not supplied held, with the material that would settle it named?
+SC7. Is no channel selected for the reason that it exists or is already owned, and is no separate digital frame created?
+SC8. Is each chosen channel's role written for this objective only, in one sentence?
+SC9. Does no invented score, weight, ranking, number, or result appear anywhere in the output?
+SC10. Does the output end with the prescribed credit line, character-exact, printed once?
+
+Each item is answered yes or no against the finished output. Any "no" is repaired before the output goes anywhere. The run is recorded through the F9 gate, never printed inside an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Setting the objective, the needed perception, or the desired behaviour.
+- Setting the KPI for a chosen channel (the behaviour-first KPI rules, MT-019, do that).
+- Writing the advertisement, post, flyer, or other material for a chosen channel.
+- Scheduling, buying, or negotiating media.
+- Numeric scoring, weighting, or ranking of channels.
+- A separate digital strategy.
+- Importing another framework's channel taxonomy or category list.
+- Platform-specific tactics or benchmarks not supplied by the case.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no tactic or execution brief in front of or instead of the framework's own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line-specific notes: D19 and D10 bind hardest here, because an invented factor score is both. D17 binds on any selection stated without its factor record. D9 binds on imported channel taxonomies.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: ① the 3-line box first; ② the full framework output, exactly in the F3 specification, ending with the prescribed credit line; ③ the plain-explanation block.
+- 3-line box: three lines only; at most 2 numbers, each a case fact also stated in ②; no evidence tags or rule numbers; never claims more than ②, and a held candidate stays held.
+- Plain-explanation block: the fixed form, 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方. It is explanatory and is not the Master's framework content. Its next steps stay inside the Master's scope: checking a factor against records the reader already has, asking for the missing factor material, and re-running the selection when the material arrives. Naming a selection decision only the owner can make, as the owner's, is allowed; deciding in the framework's place is not.
+- Framework output: the heading 媒体・接点の選定, then the F3 items in order, each once, then the credit line character-exact as the last element.
+- Jargon: at most 3 hard terms across the reader layers per output, each explained in plain words at first use. 到達力, 効率, 効果, and 波及効果 are explained in the plain words the Master section 15d prescribes.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3 (item order, one count each, credit line character-exact), F4 (all ten self-check items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7)
+
+1. Write the objective in one sentence, with the needed perception and the desired behaviour, in the case's words.
+2. List the candidates exactly as the case names them. Add none.
+3. For each candidate, record Reach, Efficiency, and Effectiveness with the case basis for each, or not supplied with the missing material named. Record Propagation where relevant, or not evaluated with the reason.
+4. Select per candidate: use, do not use, or hold. Tie each reason to the factor record. Hold any candidate whose decisive factor is not supplied.
+5. Write the role of each chosen channel, for this objective only.
+6. Write what is not decided yet and what material is missing.
+7. Run the F4 self-check and record it through F9. Never print it.
+Working rules: no objective stated means no selection; the output states what is needed first. No candidate is ever scored, weighted, or ranked. Existence and ownership are facts, never selection reasons.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for MT-018, built against Master v1.0. F3 is the Master's section 2S block, verified by extraction comparison at Gate 1; F4 is the Master's section 13.1 list in full.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-018-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

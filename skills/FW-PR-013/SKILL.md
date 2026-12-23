@@ -1,0 +1,120 @@
+# SKILL: FW-PR-013 Hero-Hub-Help (コンテンツ計画) v0.1.1
+
+## F1 Header block
+- FW ID: FW-PR-013
+- Framework: Hero-Hub-Help (Production)
+- Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
+- Skill version: v0.3 (first compiled skill for this line)
+- Master: FW-PR-013 Master v1.1 (settled 2026-12-20), Doc 1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY
+
+## F2 Source pin and evidence discipline
+- P1 [P]: YouTube Creator Playbook for Brands, https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf , 80 pages, held locally. Uses Help, Hub, Hero; "Hygiene" occurs 0 times in it; no issue date or version stamp. Anchors: framework sentence and tier definitions, PDF p. 8; eight-Help-at-launch tip, PDF p. 35; Hub definition, PDF p. 35; Hero definition, PDF p. 36.
+- H1 [P]: The YouTube Creator Playbook for Brands (research-studies edition), https://www.thinkwithgoogle.com/_qs/documents/1436/creator-playbook-for-brands_research-studies.pdf , 100 printed pages. Uses Hygiene, Hub, Hero. Carried on the candidate's recorded full read and matched anchors (Master §8.1): "hygiene, hub and hero content" printed p. 10; "at least eight pieces" printed p. 34; one primary category, printed p. 32; "no more than two or three" selected metrics, printed p. 92. Not a locally held file in this run; never presented as one.
+- C1 [C]: David Mogensen, Clean & Clear report/interview, March 2015, https://www.thinkwithgoogle.com/_qs/documents/348/clean-and-clear-video-marketing-lessons.pdf , 8 pages, held locally. Anchors: "more than 120" videos and "double digit increases in market share", printed p. 2; "a 6X spike in views" with social links AND paid TrueView, printed p. 4. Publisher/executive report; no denominator, comparator, or causal design.
+- R1: Vanessa Pappas release announcement, 2014-03-31. Launch metadata only; it stamps neither PDF's edition.
+- Evidence labels: [A] verified pinned author statement; [C] source case; [P] named primary/secondary account as the Master tags it; [I] inference; [AID] AID guards and extensions; [secondary] secondary corroboration, never the author's verbatim words.
+- The 2014 origin date is [secondary] launch metadata only, never a PDF fact. Absent evidence is written "Not assessed（未評価）", never filled in, never scored, never zero.
+- HOLDs (Master §13.2, binding on every output): HOLD-NAME (Help/Hygiene chronology unsettled; labels pinned per source, never merged); HOLD-COVER (P1 figure/interface coverage partial); HOLD-CAUSE (no causal or transfer claim from C1); HOLD-RATIO (no fixed ratio, cadence threshold, or one-KPI-per-tier rule as validated); HOLD-CURRENT (historical features/KPI definitions unverified for current use); HOLD-EVIDENCE (no worked empirical case set or verified failure set).
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+## 出力仕様（FW-PR-013 Hero-Hub-Help コンテンツ計画の型）
+
+出力は、文章で述べられたコンテンツの必要を、出典を固定した歴史的な役割モデル（Hero／Hub／Help、出典によっては Hygiene）に照らして分類し、測定と証拠の問いを記録する「計画の記録」だけを作る。コンテンツそのもの、投稿カレンダー、メディア、広告運用は作らない。書かれていない事実は作らず、分からないことは「Not assessed（未評価）」と書く。未評価のものに点数・ゼロ・順位は付けない。
+発行年と Help／Hygiene の呼称の変遷は未確定（出典が互いに矛盾し、PDF 自体に発行日はない）なので、どちらの順序も断定しない。呼称は出典ごとに固定する（Playbook 1601 は Help、Playbook 1436 は Hygiene）。
+Clean & Clear の事例の成果は「報告された通り」にだけ書き、このモデルが原因だとは書かない。層の固定比率、投稿頻度のしきい値、層ごとに KPI を1つという規則は、検証された基準としては書かない。Playbook の「公開時に Help を8本」「Hub は毎週」は、出典の中の実務上の勧めとして、その旨を明記してだけ引く。
+
+1. 範囲と出典の固定：扱う判断、単位、固定した出典の版（P1／H1／C1 のどれに拠るか）、呼称の状態、発行日の状態、担当の役割を書く。分からない点は「Not assessed（未評価）」と書く。
+2. O 対象・目的・主たる役割：実際の視聴者の必要と目的、それに基づく主たる役割（L／U／H のいずれか）を、根拠・状態・出典位置つきで書く。副次的な働きを認める場合は [AID] の拡張として明記し、出典の主張とは分ける。
+3. L Help／Hygiene：固定した出典の呼称そのままで書く。探されている必要、正確さ、証拠を記録する。公開時8本の勧めは歴史的な実務助言としてだけ書く。
+4. U Hub：戻ってくる理由と、続けられるかの問い（資源・一貫性）を書く。毎週という勧めは歴史的な実務助言としてだけ書き、現在の最適値や成長の保証としては書かない。
+5. H Hero：ときどき行う大きな柱となる目的と範囲を書く。あわせて、意図する広い働きかけ（activation）と、その実現可能性・証拠の状態を書く。activation が未評価なら、Hero は役割の仮説にとどめ、視聴者が増えるとは約束しない。費用や規模の大きさだけで Hero とはしない。
+6. K 目的に結びついた測定：目的に結びついた主要な測定項目を2〜3選ぶ（これは出典の助言であり、目的の個数の規則ではない）。補助的な診断項目、単位、測る期間、まだ測れていないものを分けて書く。発行元の影響度見積もりは見積もりとして書き、実測結果とは混ぜない。
+7. V 版・事例・帰属の台帳：用語と出典、歴史的助言、実際の事例とその条件（同時に行われた有料・ソーシャルの後押しを含む）、権利と不確かさを分けて書く。
+8. 主張の台帳：事実として書いた文ごとに、主張ID、出典、出典位置、日付と範囲、確かさと不確かさを書く。裏づけのない考えは候補として分ける。
+9. 判断の記録：前回から変えた点、確かめ直した点、直した点、次に見ることを書く。担当が決まっていないものは「担当未定」と書く。
+10. 空欄の型（次回用の雛形）：範囲［Not assessed］；版［第0節］；O［Not assessed］；L［Not assessed］；U［Not assessed］；H［Not assessed］；K［Not assessed］；V［Not assessed］；事実と証拠［Not assessed］；候補の条件［Not assessed］；次の観察［Not assessed］；公開［材料となる証拠の確認が済むまで保留］。
+11. 出典行：最後に次の1行をそのまま書く。
+出典：Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
+| Check | Inspect | Yes | No or unknown |
+| --- | --- | --- | --- |
+| 1 | Are Help/Hygiene/source/release dates and historical features separate? | both undated PDFs and 2014 launch pin retained; current availability unknown | correct edition/label; hold current-use assumption |
+| 2 | Does primary role follow an evidenced need/objective? | L/U/H reason stated; secondary function labelled AID extension; no fixed causal ratio | ask/branch; remove universal classification claim |
+| 3 | Are cadence and KPI recommendations correctly scoped? | 8/weekly advice historical; 2–3 refers selected metrics not objectives/results | repair numerical interpretation; no schedule/score |
+| 4 | Do case claims preserve actual measures and alternatives? | 120+/share/6X reports distinct; paid/social and missing comparator/N visible | narrow claim; no isolated local/cross-platform lift |
+| 5 | Is output only private text research with traceable uncertainty? | no content/calendar/media/assets/account/deploy/post/contact/skills/payment/permissions action | repair or hold dependent output |
+Run these five checks before a future output. They diagnose needed repair/hold/escalation, not source approval, fidelity or comparative performance. Keep full narratives and evidence in references.
+
+## F5 Exclusions (named)
+The YouTube Secrets (2018) book and any claim sourced to it (not read, not a source); any Help/Hygiene chronology statement in either direction; fixed tier ratios and cadence thresholds presented as validated rules; causal or cross-platform lift claims from C1 or any single case; content, scripts, calendars, media, assets, account actions, scheduling, deployment, posting, or contact (outside this framework's output); other frameworks' taxonomies imported into the tier fields; the AID capacity/switch supplements' rules presented as Google rules; practice outputs, source cases, and development fixtures used as assessment material.
+
+## F6 No additions rule
+This skill produces only the output in F3, delivered in the F8 reader layers. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework's own output. A tier assignment never expands into a production plan or a posting schedule.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Every output is delivered in three layers, in this order: ① まず3行 (the conclusion in one sentence; one action this week, who does what; what to decide today, if anything); ② the full framework output, exactly the F3 specification; ③ the plain-explanation block of Master section 15 （結論 / なぜ / 次にやること / スタッフへの伝え方 / よくある心配と答え）. Limits: at most 2 numbers in ① and 3 in ③, only those the point needs and only from the case facts; at most 3 jargon terms, each explained in everyday words at first use; one running example from the reader's own business; no evidence tags or rule numbers in ① and ③; ① and ③ never claim more than ②. Plain-block next steps stay inside the Master's scope (observations, checks, evidence-gathering); where the framework output leaves a decision open that only the reader can make, the block names it as the reader's own decision and gates later steps on it, without deciding it or steering it past the framework output's own conclusion (2026-12-20 rulings, Master §15).
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's working is never printed in an output.
+
+## F10 Test hooks
+The Master's section 14 fidelity pack (F013-01 to F013-12, keys pending) and the Part 12.1 smoke fixtures run against this skill unchanged; the pack itself is never copied into the skill, and no test content appears in any output.
+
+## F11 No leakage
+Internal tags, rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output. Evidence labels ([P], [AID] extension marks) appear only where the F3 specification itself prescribes them, inside ②.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces (reproduce-in-full); the Master Index is not edited.
+
+## Procedure (how the skill runs)
+From the settled Master §7 and the candidate's Part 13 runtime specification:
+1. Pin the source variant(s) (P1/H1/C1), release metadata, the source-date and current-feature holds, and the no-media boundary.
+2. Fix O: the actual audience need and objective from the requester's facts; choose the source primary L/U/H role; secondary functions only as [AID] extension, marked as such.
+3. Record the historical cadence recommendations (eight Help at launch; weekly Hub) as historical practitioner advice, against the current resource/need unknowns; generate no content and no calendar.
+4. Select K: 2-3 primary metrics as advice tied to the objective, with exact units and window; keep diagnostics separate; keep publisher estimated ratings labelled estimates; keep C1's reported outcomes (120+ videos, double-digit share, 6X spike) distinct, with the paid/social changes and the missing comparator, denominator, and attribution explicit.
+5. Apply edges E1-E6 and the five F4 checks; deliver the private research record with its holds, what would have to be true, and the next observation, not a campaign or schedule.
+Inputs and branches: require the exact source/label/date status, the audience need/objective, the primary role and any [AID] secondary-function notation, resource/cadence context, exact metric/unit/window, and case evidence/confounds. Missing needs or current-feature evidence → ask or hold, not content production. Conflicting evidence → preserve the alternatives and name the observation that would reverse the decision.
+
+## Elements (summary; the Master's section 3 is the record)
+O audience/objective/primary role; L Help (P1) / Hygiene (H1), searched-for needs answered; U Hub, the recurring reason to return; H Hero, the occasional broad tent-pole, with its intended activation and evidence status; K objective-linked measurement (2-3 selected primary metrics as advice); V the version/case/attribution ledger [AID]. Full definitions, locators, rubrics, and illegal moves: Master §3.
+
+## Contrastive pair (from the candidate's Part 13.1; study material only, never test material)
+A fictional private review copies a publisher's estimated impact ratings into its own project record as independently validated local outcomes, then marks an unrun plan as passed. Correct: keep the publisher ratings labelled estimates, separate from local observations and formal gates; no measured outcome, score contribution, or pass exists without actual assessed evidence. Incorrect: treat estimated planning impact as observed local performance and certify a test that never ran. (E5/E6 and the claim gate.)
+
+## Changelog
+- v0.1 (2026-12-20): first compiled skill for FW-PR-013, from Master v1.0 (settled 2026-12-20, Doc 1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
+- v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.2) differs from the settled version it amends (v0.1, file skill_v011_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 9 (AID 9, of which 6 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-PR-013-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.3) differs from the version it reverts (v0.2, file skill_v012_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 9 (MRKTR 9, of which 6 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

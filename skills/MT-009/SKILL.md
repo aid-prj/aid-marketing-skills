@@ -1,0 +1,78 @@
+# SKILL: MT-009 Customer value 5-way split v0.1.2
+
+## F1 Header block
+FW ID: MT-009 (twin identifier TT-09) | Framework: Customer value 5-way split | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-09; rule text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：AID) | Skill version: v0.1.2 | Master: MT-009 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: [A] held primary. The method's name, group, question, and original file are held in Methods Index row TT-09; the full rule text is held in the named original, 08_Marketing_Foundation.md section 2 (the five categories, their definitions, and the barrier positioning rule), bounded by its section 1 and final check. The row's Notes field carries the section heading only; the body rests on the named original, recorded in the lane's source-gate.md and on the Master's face.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a five-way split of one product's or service's value account: desire and benefit from customer material only; capability and assets as they actually exist; grounds, each with its kind named or written 根拠がない; the purchase and use barrier, with no inference that removing it creates desire; company-side conditions stated as the company's; the barrier's position by grounds and purpose; and the next material to gather. It does not write "no dissatisfaction" as wanting, does not present a maker's claim as grounds or as the customers' motive, does not let an approver's convenience stand as the customer's desire, and does not decide an offer, a price, a positioning statement, or a message; those are later acts outside this skill. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and material gathering the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Methods Index row TT-09 (spreadsheet [internal record]), and 08_Marketing_Foundation.md sections 1, 2, and 7 and the final check in the installed Marketer (local file internal/custom-skills/marketer/references/originals/kikaku/08_Marketing_Foundation.md, 9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [AID] AID design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 根拠がない, never filled in. A maker's own claim supports only what the maker presents. One person's words support that person only. No number, share, or effect is invented to complete a category.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：商品またはサービス、対象の顧客と場面、材料の出所（誰の、どんな記録か）と件数、決める人の名前、実施する日を書く。
+2. 決めること：五つに分けた結果、顧客が選ぶ価値が何かを一文で書く。まだ決めないことも同じ行に書く。
+3. 欲求・便益：生活・仕事・感情・自己認識・社会関係に生まれる、顧客が選びたい価値を書く。材料が示すことだけを書き、社内の承認者の都合や事業者の希望で置き換えない。
+4. 能力・資産：価値を可能にする性能、形、素材、設計、体験、運用、文化的連想、ブランド資産を書く。材料にないものは「材料にない」と書く。
+5. 根拠：実体験、実性能、設計、実績、観察、第三者評価の、どれに当たるかを添えて書く。抽象的な感情の価値には、この事業者で成立する理由を書く。根拠がない項目は「根拠がない」と書く。
+6. 購入・利用の障壁：価値を欲しい人が、価格、入手性、容量、使い方などで踏みとどまる理由を書く。障壁の解消を、欲求が生まれる説明として書かない。「不満がない」ことを「選びたい」と書かない。
+7. 企業側の条件：採算、供給、現場負荷、法務、承認、実施能力を書く。顧客の話と混ぜない。材料にない条件は「材料にない」と書く。
+8. 位置づけと次に確かめること：障壁が、実証された重大なものとして主案になり得るか、それとも価値を得やすくする脇の話かを、根拠と目的で位置づける。空いている分類を埋めるために次に集める材料を書く。価格や商品の決定はここでは書かない。
+9. やらないこと：この方法で扱わないものを名前で挙げる（例：不満がないことを選びたいこととして書くこと、障壁の解消だけで企画にすること、事業者の主張を顧客の動機の事実にすること、価格や商品そのものの決定）。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Methods Index TT-09「顧客価値の5分類」。本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節「欲求・便益、能力、根拠、障壁を分ける」による。作成：AID。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象の商品またはサービス、顧客と場面、材料の出所と件数が書けているか。
+2. 五つ（欲求・便益、能力・資産、根拠、購入・利用の障壁、企業側の条件）がすべて分かれて書かれ、混ざっていないか。
+3. 欲求・便益が、社内の承認者の都合や事業者の主張で置き換えられていないか。
+4. 根拠に、その種類（実体験、実性能、設計、実績、観察、第三者評価）が添えられているか。根拠がないものは「根拠がない」と書かれているか。
+5. 障壁の解消を、欲求が生まれる説明として書いていないか。「不満がない」を「選びたい」と書いていないか。
+6. 企業側の条件が、顧客の話と分けて書かれているか。
+7. 障壁の位置づけが、根拠と目的で書かれているか。実証されていない障壁を主案にしていないか。
+8. 出典行が指定どおりに最後に置けているか。価格や商品そのものの決定を、この出力の中でしていないか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Writing "no dissatisfaction" as "wanting to choose it"; barrier removal presented as creating desire, and barrier-only planning (except the proven major barrier positioned under the positioning rule with its grounds stated); the maker's or brand's own claim presented as grounds, or as the customers' established motive; an internal approver's convenience presented as the customer's desire; company-side conditions written inside a customer category (desire, barrier), or customer facts rewritten as company conditions; abstract emotional value stated as grounded with no reason it holds for this business; offer design, price decisions, positioning statement writing, and message or copy production; the insight definition as a substitute form (that is MT-008; this skill separates a value account and does not explain why a behaviour continues).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends acting on the split, promises that filling a category will change sales, or attaches a share of customers to any desire.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (a barrier removal written as desire; a maker's claim written as grounds; a company condition in a customer category); D11 binds on the ten F3 items in order, in particular item 5 (grounds with kinds) and item 8 (the barrier's position with its grounds), which are the items real runs most often soften; D17 binds on any barrier promoted to the main plan without proven grounds, and on any provisional position restated as settled in the reader layers; D19 binds on invented desires, grounds, or barriers not in the material; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the value the customer chooses, as the split supports it, first; what will not be done stated early (no barrier-only plan, no deciding the price or the offer here); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty (a category written 材料にない or 根拠がない in ② stays open in plain words), adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 欲求・便益 is お客さんが欲しい価値; 能力・資産 is うちができること、持っているもの; 根拠 is それが本当だと言える証拠; 障壁 is 欲しい人が止まってしまう理由; 企業側の条件 is うち側の事情. Where the framework output leaves the barrier unpositioned, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Name the target (product or service, customer group, situation, material with source and count, decider, date). Write 欲求・便益 from customer material only, moving out anything that is the business's hope or an approver's preference and recording the move. Write 能力・資産 from what actually exists, marking planned capabilities as planned. Write 根拠 entry by entry, each with its kind （実体験、実性能、設計、実績、観察、第三者評価）, or 根拠がない. Write 購入・利用の障壁 from material about people who want the value and hold back, keeping the removal-to-desire inference out. Write 企業側の条件 as the company's own, in its own item. Position the barrier by grounds and purpose (proven major, supporting, or not yet positionable), and name the material that would fill any empty category. Branches: the business supplies its current value story, it is split and tested against the material, never adopted whole; the business's account and the customers' material conflict, both are recorded in their own categories and the conflict is named at item 8; material of only one kind is supplied, the run proceeds, the other categories are written 材料にない, and the gathering is named.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 4 (AID 4, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-009-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 4 (MRKTR 4, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

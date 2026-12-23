@@ -1,0 +1,82 @@
+# SKILL: FW-SC-026 Dynamic Capabilities v0.1.3
+
+## F1 Header block
+FW ID: FW-SC-026 | Framework: Dynamic capabilities | Author credit: Teece, Pisano and Shuen (1997) and Teece (2007), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-026 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primaries, both read first hand in full text on 2026-12-20: Teece, Pisano, and Shuen, "Dynamic Capabilities and Strategic Management", Strategic Management Journal, Vol. 18, No. 7 (1997), pp. 509-533; and Teece, "Explicating Dynamic Capabilities", Strategic Management Journal, Vol. 28 (2007), pp. 1319-1350. No element of this skill rests on an unread source, and no specific printed page is claimed beyond the published page ranges.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a change response judgment for one business facing one named change, specified at F3. It examines what change has been sensed and from what sources, what the business actually holds and what its history constrains, what will be committed, and what will be reconfigured. It does not improve daily operations, does not set prices or advertising, does not produce a business plan or a forecast, and never promises a market outcome. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, decisions named as the owner's, and reconfiguration steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pins: Teece, Pisano, and Shuen (1997), Strategic Management Journal 18:7, pp. 509-533; Teece (2007), Strategic Management Journal 28, pp. 1319-1350, DOI 10.1002/smj.640. Both text layers read 2026-12-20 via the title plus pdf route, verified against their published records (title, authors, journal, volume, page range, DOI where carried). Evidence labels: [A] a pinned paper, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Neither pinned paper supplies a numeric threshold, market figure, or effect size for dynamic capabilities, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の事業の名前、向き合う環境の変化を一文で、決める人の名前、適用を始める日。
+2. 決めること：その変化に対して何を掴み、何を作り替えるかを一文で書く。やらないことも同じ行に書く。
+3. 変化の読み（感知）：変化の兆しを、根拠のある事実ごとに分けて書き、それぞれ機会か脅威か、まだ分からない点は何かを書く。兆しの出どころ（客、取引先、技術、決まりのどれか）も書く。根拠のない兆しは「根拠なし」と書き、判断には使わない。
+4. 今の土台（位置と経路）：今持っている資産と立場（技術、補完する資産、客の基盤、評判、契約関係）を書き、これまでの歩みが縛っていること（過去の投資や約束で変えにくいこと）と、まだ開いている選択肢を分けて書く。
+5. 掴む決め方（捕捉）：変化に対して出す商品やサービスの形と、客に何を約束するか、お金と人をどれだけ出すか、いつまでに出すか、自前でやるか外と組むかを書く。まだ決めていない項目は「未決定」と書き、決める人と期限を置く。決めないと決めた場合は、その理由を書く。
+6. 作り替え（変革）：掴むために変える工程、資産、役割分担を、変えるものと変えないものに分けて書く。変える順序と、それぞれの担当と期限を書く。現場に近いところへ判断を渡す場合は、その範囲を書く。
+7. 働きの点検（プロセス）：合わせる働き（調整と統合）、学ぶ働き、作り替える働きの3つについて、今の事業でそれぞれがどう動いているかを、事実に基づいて書く。動いていない働きは「動いていない」と書き、理由を書く。
+8. やらないこと：この枠組みで扱わないものを名前で挙げる（例：日々の作業の改善、目の前の値引きや広告の判断、変化と関係のない新規事業の思いつき）。
+9. 確かめる項目：作り替えの後、何を、いつ、どの物差しで確かめるか。予想と結果を分けて書ける形にし、比べる相手（作り替え前の状態、または別の時期）と、まだ分からない点を書く。数字は材料にあるものだけを使い、ない数字は作らない。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Teece, Pisano and Shuen『Dynamic Capabilities and Strategic Management』（Strategic Management Journal、1997年）とTeece『Explicating Dynamic Capabilities』（Strategic Management Journal、2007年）。動的ケイパビリティは、変化する環境に合わせて、内外の力量を統合し、築き、作り替える力である。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象の変化が、一つの具体的な変化として名前で書けているか。「市場が変わっている」のような書き方になっていないか。
+2. 変化の兆しすべてに、出どころが書けているか。出どころのない兆しは「根拠なし」とし、判断から外せているか。まだ分からない点も書けているか。
+3. 今の土台として、持っている資産と立場が、あるがままに書けているか。経路の縛りと、まだ開いている選択肢が分けて書けているか。
+4. 合わせる働き、学ぶ働き、作り替える働きの3つが、実際に起きた出来事に基づいて書けているか。起きていない働きは「動いていない」または「まだ確かめられていない」と書けているか。
+5. 掴む決め方として、出すものの形、客への約束、お金と人の出し方、いつまでか、自前か外と組むかが書けているか。決まっていない項目は「未決定」とし、決める人と期限が置けているか。
+6. 決めないと決めた項目がある場合、その理由が書けているか。決まっていないものを、決まったように見せていないか。
+7. 作り替えとして、変えるものと変えないものが分けて書け、順序と担当と期限が付いているか。掴む決め方とつながっていない作り替えが混ざっていないか。
+8. やらないことが名前で挙がっているか。日々の作業の改善を、この枠組みの答えとして見せていないか。
+9. 確かめる項目として、何を、いつ、どの物差しで確かめるかが書け、比べる相手と分からない点が書けているか。材料にない数字を作っていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Porter's Five Forces and industry structure positioning as the decision basis; the resource-based view used alone (positions without processes and paths); SWOT and generic trend scanning; operational excellence programmes (daily process improvement, cost cutting, quality routines) presented as dynamic capability; organisational restructuring as an end in itself; business planning and financial forecasting documents; guaranteed outcomes of any kind (no growth rate, market share, or survival claim is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends a price, an advertisement, a daily operations fix, or a market figure.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing Five Forces positioning or a SWOT grid as the decision); D11 binds on the ten F3 items in order, in particular the seizing item's open marks and the verification item; D17 binds on any capability declared present without an episode or evidence behind it; D19 binds on invented signals, invented market numbers, and any promised outcome; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not respond to every change at once; do not present daily fixes as the answer); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 動的ケイパビリティ is 変化に合わせて自分を作り替える力 at first use, then used consistently; 感知 is 変化の兆しを読み取ること; 捕捉 is やると決めてお金と人を出すこと; 変革 is 今の資産や段取りを組み替えること. Where the framework output leaves an item 未決定 or a process 動いていない, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Name the change first; if no specific change can be named, return the naming request and stop. Sensing: collect signals for that change, each with its source (customer, supplier, complementor, technology, rule), searching beyond the current customer and technology base before concluding a signal is absent; mark each signal opportunity, threat, or undecided, write what is unknown, and mark unsourced signals 根拠なし and exclude them. Positions and paths: write the actual endowments (technology, complementary assets, customer base, reputation, contracts), then the path constraints and the options still open, separately. Process check: for coordination and integration, learning, and reconfiguration, name one recent episode each or record the process as unproven. Seizing: design the offer and its business model (what is promised to the customer, the organisational and financial architecture in outline), the money and people committed, the timing, and the boundary choices (make, buy, partner); anything undecided is marked 未決定 with a decider and a deadline, and a decision not to commit is written with its reason. Transforming: from the commitment only, list what changes and what deliberately stays, in order, each change with an owner and a deadline, including any decision rights moved closer to the work and their range. Verification: state in advance what will be checked, when, with what measure, against what comparator, and which unknown could reverse the judgment. Branches: the owner asks to respond to every sensed change at once, the output records the request and states the framework commits to one change at a time with its reconfiguration; the case's real problem is daily operations, the output names it in item 8 as out of scope and does not dress it as dynamic capability.
+
+v1.1 mode, the Small-operation mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when the business is run by its owner at one site (or a handful of people at a few sites) and the named change is one it can actually observe and answer at that scale. The mode is declared in the target line of the output, and every part of the full run is still produced: the current base, the lock-in inventory, sensing, seizing, and transforming, in the Master's order; nothing is dropped, and the three acts keep their names in the framework output with their plain meanings given in the plain block at first use (sensing: what signs of change are visible; seizing: what will be committed, in what shape; transforming: what will actually change and what will deliberately not). The lock-in inventory is written before any new initiative is considered, from the firm's own facts: contracts and their remaining terms, promises made to customers, equipment and premises held, skills the people actually have, and money already committed; an initiative that ignores a named lock-in is returned to it and rewritten or refused. Sensing is limited to signs the reader can see from where they stand: their own sales, inquiry, and supplier records, notices from suppliers and authorities, and changes customers ask for directly; each sign keeps its factual basis and its opportunity, threat, or unknown mark, exactly as the full run requires. Seizing is written as a staged commitment: a first stage the firm can reverse, with the money and people it takes named, the point at which the next stage is decided, and the condition that stops it; transforming then names the order of changes and what stays as it is, with judgment pushed to the person closest to the customer, exactly as the full run requires. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-026-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

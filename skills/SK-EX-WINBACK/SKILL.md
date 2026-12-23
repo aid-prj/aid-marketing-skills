@@ -1,0 +1,111 @@
+# SKILL: SK-EX-WINBACK 4-Email Win-Back Sequence and Lapsed-Customer Angles v0.1 (DRAFT)
+
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-WINBACK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends no email itself; it produces the run record of F3, and the reader writes and sends the emails in their own email tool by their own hand.
+
+## F1 Header block
+
+- FW ID: SK-EX-WINBACK
+- Framework name: 4-Email Win-Back Re-Engagement Sequence and Lapsed-Customer Angles (Day 0 / Day 3 / Day 8 / Day 13). Japanese working name: 眠ったお客様を戻す4通のメール.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v0.1 DRAFT (2026-12-21).
+- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
+- Last checked against sources: 2026-12-21.
+- Job of this skill: given one list of silent subscribers who stopped opening emails, run the source's four-email win-back sequence on its stated days and produce the run record of F3: the segment addressed, the four emails as sent or not sent, the angles used from the source's held list, and the result and list record.
+- Scope statement: one win-back run against a lapsed segment, in email (the source's tools also name LINE Official Account). The source also serves Row 6 (writing that sells) per the discovery record; it is built once, here, under its Row 11 filing. Not the standing retention loop for current customers (that is SK-EX-RETENTION-LOOP, built from Q11-02), not list hygiene beyond this sequence's own removal step, and not the writing of email copy beyond the source's stated content for each email.
+- Disposition of the other Row 11 entries: the build queue names no survivor or fold ruling for Row 11 (its sections 2C and 2D name no Row 11 pair); the seven entries are distinct sub-jobs and each converts separately. Q11-01 (newsletter growth), Q11-02 (retention loop), Q11-03 (referral ladder), Q11-04 (scroll-depth pop-up trigger), Q11-05 (pause option), and Q11-06 (LINE broadcast calendar) each build as their own line in this folder, and none is merged into this skill.
+
+## F2 Source pin and evidence discipline
+
+Pinned source, held locally:
+
+1. X post by Jimmy Kim (@jimmykim), 2025-04-24, https://x.com/jimmykim/status/1915383498078380214. Popularity as read 2026-12-21: 131 saves, 5 reposts, 0 quotes, 76 likes, 10,894 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 1440 to 1448. Queue entry: Q11-07 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+
+The source's technique, in the source's own order (this is the whole of what this skill may teach):
+
+The sequence: four emails to silent subscribers who stopped opening emails.
+- Email 1 (Day 0): "We Miss You!" plus an exclusive personalized offer.
+- Email 2 (wait 3 days, Day 3): highlight product benefits plus social proof.
+- Email 3 (wait 5 days, Day 8): reminder of the offer.
+- Email 4 (wait 5 days, Day 13): last chance before list removal.
+
+The angles: the source offers 10 tested re-engagement angles with ready-to-adapt subject lines. The held text enumerates these: urgency or limited offer; personalized code; heartfelt "We Miss You"; a short interactive survey or quiz asking what they need; playful humor; VIP early access; tailored past-purchase recommendations; birthday or anniversary occasion check-in; loyalty reward. (That is nine enumerated in the held text; see the disagreement recorded below.)
+
+Tools the source names: any email marketing tool (the source's examples: Klaviyo, Mailchimp, LINE Official Account).
+
+Tool dependency judgment (the wide-acceptance rule): email is universal; Klaviyo and Mailchimp are widely used email platforms named as examples, and LINE Official Account is the standard Japanese channel. No step requires any one of them; any email tool the reader already uses that can send a timed sequence runs this skill completely. No obscure or vendor-locked tool appears in the source's steps.
+
+Disagreement inside the source record, carried openly: the source and its candidate name say 10 angles; the held technique text enumerates 9. Governing ruling for this build: the skill teaches the 9 held angles and records the tenth as not held in the source text as held (F3 Field 3). It never invents a tenth angle in the source's name. If the post's full text is later held and enumerates the tenth, a new version absorbs it under a fresh check.
+
+Recorded caution from the discovery record, carried as the record's note and never presented as the source's own words: the examples cite large DTC brands offering 20 to 50% discounts; small margin shops should favor non-discount angles (personal check-in, survey, birthday perk, or a small free add-on) over steep price cuts. Where a run sets a discount, Field 3 records the depth as the reader set it, with this caution standing beside it.
+
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. A segment size, an open count, a reply count, a purchase, or a removal enters the record only as the reader's real number from their own tool. Email wording beyond the source's stated content for each email is the reader's own and is recorded as the reader's. No step, day, angle, or figure enters this skill from anywhere but the pinned source, the labelled caution, and the reader's own recorded choices.
+
+Drops, with reasons: the source states the angles come "with ready-to-adapt subject lines"; the held text names the angles and one subject line ("We Miss You!", Email 1's) but does not enumerate subject lines per angle. No subject line is invented for any angle; Field 3 records the angles as held and the per-angle subject lines as not held. Nothing else in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
+
+## F3 MANDATORY OUTPUT RULES
+
+<!-- BEGIN OUTPUT SPEC -->
+The output is one run record with the following fields in this order, followed by the credit line as the last line. The record states where the sequence stands; an email not sent is recorded as not sent, never skipped silently.
+
+Field 1. Segment record. The lapsed subscribers this run addresses: how the reader defined the segment (silent, stopped opening, over the reader's own period) and its size, each as the reader states it or as not supplied. A segment the reader has not defined is recorded as not defined, and the sequence does not start.
+
+Field 2. Sequence record (the source's four emails, in order). Email 1 (Day 0): "We Miss You!" plus an exclusive personalized offer (sent, with the send date, or not sent). Email 2 (Day 3, after a 3-day wait): product benefits plus social proof (sent, or not sent). Email 3 (Day 8, after a 5-day wait): reminder of the offer (sent, or not sent). Email 4 (Day 13, after a 5-day wait): last chance before list removal (sent, or not sent). The angle used in each email is recorded from Field 3's list. An email sent off its day is recorded with the day it actually went, in those words.
+
+Field 3. Angles record (the source's angles, as held). The nine held angles, listed: urgency or limited offer; personalized code; heartfelt "We Miss You"; short interactive survey or quiz asking what they need; playful humor; VIP early access; tailored past-purchase recommendations; birthday or anniversary occasion check-in; loyalty reward. The tenth angle is recorded as not held in the source text as held, in those words, and no angle stands in its place. The angles chosen for this run are marked, one per email where used. Any discount depth is recorded as the reader set it, with the record's caution standing beside it (small margin shops favor non-discount angles over steep price cuts). Per-angle subject lines are recorded as not held; the one held subject line is "We Miss You!" at Email 1.
+
+Field 4. Result and list record. Responses, replies, and purchases from the sequence, only as the reader's real numbers or as not supplied. The list outcome of Email 4: who was removed after the last-chance email, as the reader carried it out (removed, with the count as the reader's number, or not yet carried out). No reactivation rate is stated unless the reader's own numbers state it, and no rate is promised.
+
+Field 5. Hold and open line. Every email not sent, every element not performed, and the run's furthest completed email (for example: run stands at Email 2, Day 3 sent, Email 3 not yet due). No result is promised anywhere in the record.
+
+出典行：最後に次の1行をそのまま書く。
+出典：AID「SK-EX-WINBACK 眠ったお客様を戻す4通のメール」v0.1、2026-12-21。土台はXの実務投稿1件（Jimmy Kim @jimmykim、2025-04-24、保存131件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+
+- CL1. Does Field 1 record the segment's definition and size as the reader states them (or not supplied, or not defined), with the sequence not started on an undefined segment?
+- CL2. Does Field 2 record all four emails in order with their days (Day 0, Day 3, Day 8, Day 13) and their stated content, each sent with its date or not sent, and any off-day send recorded with its actual day?
+- CL3. Does Field 3 list exactly the nine held angles, record the tenth as not held in those words, mark the angles used, record any discount depth as the reader's with the caution beside it, and carry no invented subject line beyond "We Miss You!"?
+- CL4. Does Field 4 record responses and removals only as the reader's real numbers, with no reactivation rate stated from anything but those numbers?
+- CL5. Does Field 5 name every open item and the furthest completed email, with no result promised?
+- CL6. Is the credit line exact and last?
+
+## F5 Exclusions
+
+Inventing a segment size, an open or reply count, a purchase, a removal count, the tenth angle, or any per-angle subject line; promising that the sequence will reactivate any share of the segment; sending to anyone outside the reader's defined lapsed segment, or keeping addresses the reader removed after Email 4 on any list this sequence touches; steep discounting presented as the source's advice (the source's examples are large-brand examples, and the record's caution governs small margins); adding emails, days, or angles the source does not name; and sending any email by the skill itself.
+
+## F6 No additions rule
+
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no invented tenth angle. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+
+## F7 Deviation classes
+
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number or popularity figure stated without its F2 locator; D19 on the source's own enumerations (the four emails and their days, the angles list), which are carried in the source's order and wording, with the count disagreement recorded at F2 rather than silently resolved.
+
+## F8 Reader layers
+
+Order: ① the governing box (the F1 header facts and the F2 tool note in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the run to the reader in plain words; it never adds an email or an angle the source does not have, and it never turns the sequence into a promise.
+
+## F9 Internal self-check gate
+
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+
+No test pack exists yet for this line. The first judged run builds one from a worked run on a fictional small shop, and records it beside this skill before the line is offered.
+
+## F11 No leakage
+
+No queue IDs, save counts, gate language, or builder commentary in the reader-facing record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+
+## F12 Custody
+
+New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+
+## Section W: weekly update (execution layer)
+
+This skill sits on email marketing tools and list platforms, whose sequence features, sending rules, and list-removal mechanics change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the timed-sequence features of the tools the source names (Klaviyo, Mailchimp, LINE Official Account), against their current help; the source post itself, for edits or a fuller text that would hold the tenth angle and the per-angle subject lines; and the platforms' current rules on mailing inactive subscribers. Moved ground means a new version of this skill and a fresh fidelity check; a feature a tool has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
+
+## Procedure
+
+Order of work: define and record the lapsed segment (Field 1); send Email 1 on Day 0 and Email 2 on Day 3, recording each (Field 2); choose each email's angle from the held list as the run proceeds (Field 3); send Email 3 on Day 8 and Email 4 on Day 13 (Field 2); record the responses and carry out the list outcome Email 4 announced (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.

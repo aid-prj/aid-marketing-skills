@@ -1,0 +1,82 @@
+# SKILL: FW-TI-006 Benefit Segmentation v0.1.3
+
+## F1 Header block
+FW ID: FW-TI-006 | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-006 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Russell I. Haley, "Benefit Segmentation: A Decision-Oriented Research Tool", Journal of Marketing, Vol. 32, No. 3 (July 1968), pp. 30 to 35, read first hand in full on 2026-12-20 through the article's JSTOR scan text layer; a MarketingProfs reproduction of the article's Table 1 used as a labelled cross-check [P]. No element of this skill rests on an unread source, and no segment, size, or score is supplied by the skill itself.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a benefit segment map for one named product category, specified at F3. It lists the benefits buyers seek with their evidence, measures relative importance, groups buyers by the configuration of benefits sought, profiles each segment with descriptors afterwards, states fit per segment, names the decider's target choice, and gives per target directions for copy, media, packaging and product change. It does not segment by age, income, geography, or purchase volume; it does not write the advertisement, design the package, set the price, or develop the product; it never promises a sales effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the benefit evidence gathering, re-measurement, descriptor and fit checks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Russell I. Haley, "Benefit Segmentation: A Decision-Oriented Research Tool", Journal of Marketing, Vol. 32, No. 3 (July 1968), pp. 30 to 35, American Marketing Association; full text layer read 2026-12-20. Cross-check [P]: MarketingProfs, "How to Segment Markets", Table 1 reproduction, read 2026-12-20. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The pinned source supplies one range only, that an analysis is likely to end with between three and seven segments; that is a likelihood, never a quota, and no run states a segment size, share, or importance score the case facts do not supply.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の商品分野（カテゴリ）の名前、調べた市場の範囲、決める人の名前、適用を始める日。
+2. 決めること：この市場に、求める便益の組み合わせが違うまとまり（セグメント）がいくつあり、そのうちどれを相手にするかを一文で書く。相手にしないまとまりも同じ行に書く。
+3. 求める便益の一覧：この商品分野で人が求める便益をすべて挙げ、それぞれについて、根拠（聞き取り、販売記録、既存の調査のどれか）と、便益ごとの大切さの測り方を書く。根拠のない便益は一覧に入れない。
+4. セグメントの一覧：まとまりごとに、便益の組み合わせ（どの便益をどれだけ大切にするかの型）、一番の便益、名前、大きさの根拠を書く。大切さの型が似た人同士を分けた結果であることを明記する。大きさが確かめられていないまとまりは「大きさ未確認」と書く。まとまりの数は、根拠なしに決めない。
+5. 記述情報の対比表：セグメントが決まった後に調べた記述情報（年齢や家族構成などの属性、買う量や使い方、ブランドの見方、触れる媒体、性格や暮らしぶり）を、セグメントごとに並べて書く。この表はセグメントを説明するためのもので、セグメントを分けた基準ではない、と明記する。
+6. 自社との適合：セグメントごとに、そのまとまりが求める便益の組み合わせを自社の商品が出せるか、出せる根拠と、出せない部分を書く。根拠のない適合は「適合未確認」と書く。
+7. 対象の選択とやらないこと：相手にするセグメントは決める人が選ぶこととして名前を挙げ、相手にしないセグメントと、やらないこと（複数のセグメントへ同時に訴えること、属性だけでまとまりを決めること）を書く。
+8. セグメント別の方向：相手にするセグメントごとに、訴え方の方向（何を一番に伝えるか、言葉の調子）、媒体の方向、包装や見た目の方向、商品の変更や新商品の方向を書く。ここは方向までで、広告や包装そのものの制作はこの出力ではしない。
+9. 食い合いと競合の確認：自社の別の商品が同じセグメントを相手にしていないか、競合の新商品がどのセグメントの便益に合う形で出てきたかを書く。確かめていない場合は、その旨を書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Russell I. Haley「Benefit Segmentation: A Decision-Oriented Research Tool」（Journal of Marketing、第32巻、1968年7月、30～35ページ）。人が商品に求める便益こそが、市場のまとまりが存在する基本的な理由である。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. セグメントを分けた基準が、属性や買う量ではなく、人が求める便益の組み合わせになっているか。
+2. 便益の一覧のすべての便益に、買い手側の根拠が付いているか。根拠のない便益が混ざっていないか。
+3. 便益ごとの大切さが、買い手ごとに測られているか。測り方と、その限界が書けているか。
+4. セグメントごとに、便益の組み合わせ（型）、一番の便益、名前、大きさの根拠または「大きさ未確認」が書けているか。
+5. 記述情報が、セグメントが決まった後に調べたものとして対比表に置かれ、基準ではないと明記できているか。記述情報で人をセグメント間へ動かしていないか。
+6. セグメントごとに、自社の商品が出せる便益と出せない便益が、根拠付きで書けているか。根拠のない適合を「適合未確認」と書けているか。
+7. 対象の選択が決める人の選択として書かれ、相手にしないセグメントと、やらないことが名前で挙がっているか。1つの商品を全セグメントへ同時に訴える形になっていないか。
+8. 対象セグメントごとに、訴え方、媒体、包装、商品の変更や新商品の方向が分かれて書けているか。方向が1つに平均化されていないか。
+9. 自社の別の商品との食い合いと、競合の新商品の確認が書けているか。確かめていない場合は、その旨が書けているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Demographic, geographic, and volume segmentation as a basis (those data appear only as post-classification descriptors and media buying information); later needs based or jobs based frameworks and their vocabularies, as separate frameworks by other authors; positioning statement construction, advertising copywriting, package design, pricing, and product development execution (this skill gives per segment directions only); psychographic or lifestyle segmentation as a basis (lifestyle appears only inside the descriptor table, after classification); guaranteed outcomes of any kind (no sales, share, or response effect is promised for any segment choice).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes an advertisement, designs a package, sets a price, or promises that a segment choice will raise sales by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing demographic segmentation as a basis, or a later author's needs taxonomy); D10 and D11 bind on the ten F3 items in order, in particular the descriptor table's place and the fit item; D17 binds on any segment declared promising without size and fit evidence; D18 binds on the boundary between descriptors (who buyers are) and benefits (what they seek); D19 binds on invented benefits, invented segment sizes, and invented importance scores.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not divide buyers by age or purchase volume; do not aim one product at every segment at once); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: セグメント is 求めるものの型が似たお客さんのまとまり at first use, then used consistently; 便益 is その商品に求めていること; 記述情報 is 年齢や家族構成など、まとまりの人たちを後から説明する情報. Where the framework output leaves a size 大きさ未確認 or a fit 適合未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Name the category and the market scope. List the benefits buyers seek in it, each with its buyer evidence; a benefit with no evidence is left out and the gap recorded. Measure the relative importance of each benefit per buyer, together with what buyers think about the brands in the category; where a formal survey is beyond the business, use the Master's small scale equivalent (the same benefit list, the same ranking task, a stated number of buyers) and name the method and its limits in the output. Cluster buyers by similarity of their importance patterns and read the segments off the clusters; the article's likely range of three to seven segments is a likelihood, never a quota. Name each segment by its principal benefit and record its configuration and its size from the clustering counts, or 大きさ未確認. Profile each segment with descriptors, contrasted segment against segment, in the descriptor table, marked as description, never as basis. For each segment state the fit: which sought benefits this product can deliver, with evidence, and which it cannot, or 適合未確認. The decider chooses the target; the output names the choice as the decider's, names the non-targets, and states the exclusion of aiming at all segments at once. Write the directions per chosen target (copy and tone, media, packaging, product change or new product), then run the cannibalization check on the firm's own brands and the competitor entry assessment. Branches: benefit evidence missing, the output becomes the evidence gathering step with its owner and method, and no segments are drawn; the owner asks for segments by age, income, or volume, the output records the request, places those groupings in the descriptor table only, and states they are not benefit segments.
+
+v1.1 mode, the Counter-record mode (no survey yet) (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when no survey with benefit importance ratings exists, so the full run's measuring step cannot be run on survey data. The mode is declared in the target line of the output, and the full run's order is unchanged: the benefit list first with its evidence, grouping by similarity of importance patterns, descriptors only afterwards, fit per segment, cannibalisation and competitor-aim checks, and the target choice; nothing is dropped, and no segment is ever formed from demographics, usage, or attitudes. Importance is read from what the reader already holds: order and receipt records, inquiry and complaint logs, and a short counter tally the reader runs over a named period, asking buyers at the point of purchase to name or rank the benefit that decided them; every importance reading carries its source and the count it rests on, and a reading with no record behind it is written as unmeasured, never estimated. Groups formed on counter-record importance are labelled provisional in the output, with the label carried into the fit judgments and the target choice; decisions that provisional groups can carry (what to ask, display, test, and say first) are made, and decisions that rest on segment size or share (price changes, product changes, dropping a line) are held, named as held, until a survey confirms or replaces the groups. The output names the confirming survey step as a dated next check with an owner: the benefit list and the ranking task the counter tally used, put to a stated set of buyers, so the provisional map is replaced by a measured one rather than hardening into fact. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-006-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

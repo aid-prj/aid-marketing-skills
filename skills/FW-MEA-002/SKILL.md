@@ -1,0 +1,66 @@
+# SKILL: FW-MEA-002 Incrementality v0.1.2
+
+## F1 Header block
+FW ID: FW-MEA-002 | Framework: Incrementality | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky (primary) and Johnson, Lewis and Nubbemeyer plus cross-checked practitioner guides (marked secondary), in the exact credit line at F3 | Skill version: v0.1.2 | Master: FW-MEA-002 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/FW-MEA-002/master.md | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Incrementality measurement at F3. The plain block at F8 is a chartered explanatory layer: separate container, stated on its face as explanatory and not the Master's content, nothing in it presented as the Master's content, no distortion of the framework output, and its next steps are the measurement and checking steps the framework itself calls for.
+
+## F2 Source pin
+Pin: Gordon, Zettelmeyer, Bhargava and Chapsky, "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook", Marketing Science, 2019, DOI 10.1287/mksc.2018.1135 (primary: design, counterfactual control, endogeneity, ITT, ATT, lift), held as the full published PDF read first-hand, locators in source-gate-record.md; Johnson, Lewis and Nubbemeyer, "Ghost Ads", Journal of Marketing Research, 2017 (marked secondary, abstract held); practitioner guides GrowthTrait and MetricRaven (marked secondary, cross-checked formulas and designs). Labels: [A] Gordon et al. primary, [P] secondary, [AID] local design. Absent evidence: "not supplied".
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Test definition: the marketing activity tested (channel, campaign or action, stated exactly as run), the unit of random assignment (individual users or geographic areas), the one outcome metric with its numerator, denominator and unit, the test window, and the spend on the tested activity during the window. Any second outcome is reported as a separate line, never merged into the main metric.
+Field 2. Design and assignment: how units were randomly assigned to test and control before any exposure, the number of units in each group, the split, what the test group received, and what the control group received instead, stated as the counterfactual condition (what would have happened without the tested activity, for example the next ad in the auction, a different message, or no campaign in control areas). Assignment decided after exposure, or by the platform's delivery choices, is not random assignment and is stated as such, with the run held.
+Field 3. Results and lift: the outcome count and rate in the test group and in the control group, each with its numerator and denominator; the incremental outcome count, computed as (test rate minus control rate) multiplied by the number of units in the test group (SECONDARY formula, cross-checked practitioner guides, consistent with the primary's intent to treat lift); the lift, computed as (test rate minus control rate) divided by the control rate, stated as a percentage; where only part of the test group was actually exposed, the intent to treat result is stated first and, if the exposed share is supplied, the effect on the exposed is stated beside it as the intent to treat effect divided by the exposed share (primary, Gordon et al. 2019, section 3), never replacing the intent to treat result; and the uncertainty of the lift, as a confidence interval where supplied, or "not supplied". If the interval includes zero, no effect is claimed.
+Field 4. Validity checks, completed before any decision: random assignment actually applied as stated in Field 2; control group exposure to the tested activity is zero, or any contamination is named and the affected claim held; no exposed versus unexposed comparison inside the test group is used as the result (primary: that comparison is biased by activity, targeting and competition endogeneity, Gordon et al. 2019, sections 2.3 and 7.1); other marketing by the same business and competitor activity during the window are named where the case facts supply them, because the estimate is conditional on the market conditions of the window (primary, section 2.2); and the group sizes are stated against the smallest difference the run needed to detect, or "not supplied".
+Field 5. Incremental economics: the incremental revenue, computed as the incremental outcome count from Field 3 multiplied by the value per outcome, where a value per outcome is supplied, otherwise "not supplied"; the incremental return on ad spend, computed as incremental revenue divided by the spend in Field 1 (SECONDARY formula, cross-checked practitioner guides); the incremental cost per outcome, computed as spend divided by the incremental outcome count, stated as "not computable" when the incremental count is zero or negative; and the platform attributed outcome count for the same window, stated separately and labelled as attributed, never as incremental.
+Field 6. Decision and limits: one decision for the tested activity (continue at the tested level, scale, reduce, stop, or hold and retest), tied to the Field 3 lift and uncertainty and the Field 4 validity result; the next evidence step the framework calls for (for example a repeat test in a new window, a larger test where the interval included zero, or a test of the next activity); and one sentence on what the result does not show, covering at least the untested channels, periods and spend levels.
+Credit line, written exactly as the last line of every output: Source: Gordon, Zettelmeyer, Bhargava and Chapsky, "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook", Marketing Science, 2019 (primary: randomized test and control design, intent to treat and effect on the exposed); marked secondary: Johnson, Lewis and Nubbemeyer, "Ghost Ads", Journal of Marketing Research, 2017, and cross-checked practitioner guides on the lift formulas and geo and on/off designs.
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- IN1. Are the activity, assignment unit, outcome metric with numerator, denominator and unit, window and spend all stated in Field 1?
+- IN2. Is random assignment before exposure stated with group sizes and split, and is the control condition named as the counterfactual in Field 2?
+- IN3. Are both group rates shown with counts, and are the incremental count and lift computed by the Field 3 formulas, intent to treat first?
+- IN4. Is any effect on the exposed beside the intent to treat result and derived by dividing by the exposed share?
+- IN5. Is the uncertainty stated or marked "not supplied", and is no effect claimed where the interval includes zero?
+- IN6. Does Field 4 explicitly check control contamination and refuse any exposed versus unexposed substitution?
+- IN7. Are Field 5 economics computed from the incremental count only, with the attributed count separate and labelled?
+- IN8. Does the Field 6 decision match the lift, uncertainty and validity, with the not-shown sentence present?
+
+## F5 Exclusions
+Attribution and platform reported conversions as the incremental result; exposed versus unexposed comparisons as the result; marketing mix modelling output presented as this experiment; last click or any touch based credit rule; a lift read across a different outcome, activity, period or spend level than the one tested; any universal lift benchmark or threshold; ghost ads presented as Gordon et al.'s content.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the six fields, D17 on any continue or scale decision, D19 on every percentage and count (must trace to case counts or a shown computation).
+
+## F8 Reader layers
+Order ① 3-line box, ② full framework output, ③ plain block. ① three lines, at most 2 numbers. ② six fields in order, credit line exact and last. ③ plain block: 結論 / なぜ / 次にやること (up to 3, this week, in scope as measurement and checking steps) / スタッフへの伝え方. At most 3 jargon terms in ① and ③, explained at first use. Plain wording: その活動が本当に生んだ分, 出さなかったグループ, 差の割合.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, the D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive upload owed to the coordinator's batch worker.
+
+## Procedure
+Master section 7 order: fix the test definition, assign at random before exposure, protect the control condition, compute rates, incremental count and lift, run validity checks, compute economics from the incremental count only, decide.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MEA-002-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

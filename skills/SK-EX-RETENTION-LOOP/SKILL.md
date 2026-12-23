@@ -1,0 +1,104 @@
+# SKILL: SK-EX-RETENTION-LOOP 3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift v0.1 (DRAFT)
+
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-RETENTION-LOOP-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the run record of F3, and the reader sets the flows and sends the messages by their own hand in their own accounts.
+
+## F1 Header block
+
+- FW ID: SK-EX-RETENTION-LOOP
+- Framework name: 3-Part Retention Loop (Post-Purchase Education Flow, Pre-Cancel Overstock Pause Email, Surprise Mystery Gift). Japanese working name: 解約を減らす3つの仕掛け.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v0.1 DRAFT (2026-12-21).
+- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
+- Last checked against sources: 2026-12-21.
+- Job of this skill: given one shop or service with repeat or subscription customers, run the source's three retention steps in order and produce the run record of F3: the post-purchase education flow as set, the pre-cancel survey and pause email as set, and the mystery gift as included, with its cost checked against margin.
+- Scope statement: the three steps the source names, for businesses whose customers buy again or subscribe. The pre-cancel step applies to recurring or subscription orders (the queue's caution, carried at F2). Not a full CRM programme, not a win-back campaign for customers already gone (that is SK-EX-WINBACK, built from Q11-07), and not the standing pause option inside the cancel flow (that is SK-EX-PAUSE-OPTION, built from Q11-05; see the overlap note at F2).
+- Disposition of the other Row 11 entries: the build queue names no survivor or fold ruling for Row 11 (its sections 2C and 2D name no Row 11 pair); the seven entries are distinct sub-jobs and each converts separately. Q11-01 (newsletter growth), Q11-03 (referral ladder), Q11-04 (scroll-depth pop-up trigger), Q11-05 (pause option), Q11-06 (LINE broadcast calendar), and Q11-07 (win-back sequence) each build as their own line in this folder, and none is merged into this skill. One overlap is carried openly at F2: this skill's step 2 and Q11-05 both use a pause to stop a cancellation, at different points.
+
+## F2 Source pin and evidence discipline
+
+Pinned source, held locally:
+
+1. X post by DTC Midas (@DTCMidas), 2025-07-13, https://x.com/DTCMidas/status/1944318443437601005. Popularity as read 2026-12-21: 217 saves, 3 reposts, 0 quotes, 135 likes, 15,812 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 1169 to 1177. Queue entry: Q11-02 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+
+The source's technique, in the source's own order (this is the whole of what this skill may teach). The source frames the three steps as reducing customer churn:
+
+1. Post-purchase education flow. Set up a post-purchase email or message flow that teaches buyers how to get the best results from what they bought. The source's stated mechanism: higher usage means lower churn.
+2. Pre-cancel survey and pause email. Run a short pre-cancel survey to learn why people leave. When overstock is a top reason, send an email 3 to 5 days before the next order asking if they prefer to pause for a month instead of cancelling.
+3. Surprise mystery gift. Include a small free mystery gift in orders, to create curiosity and turn routine deliveries into a pleasant surprise.
+
+Tools the source names: email or LINE automation (the source's examples: Klaviyo or LINE Official Account).
+
+Tool dependency judgment (the wide-acceptance rule): email is universal, and LINE Official Account is the standard messaging channel for Japanese small shops; depending on either is the job, not a dependency risk. Klaviyo is a widely used email platform named by the source as an example; no step in this skill requires Klaviyo specifically, and a run on any email or LINE automation the reader already uses is complete. No obscure or vendor-locked tool appears in the source's steps.
+
+Overlap carried openly: step 2's pause email and Q11-05 (adding a pause or skip option instead of cancel-only, SK-EX-PAUSE-OPTION) both answer a cancellation with a pause. Governing note: this skill's pause is a timed email inside the retention loop, sent 3 to 5 days before the next order when the survey names overstock; Q11-05's pause is a standing option placed beside cancel in the cancel flow itself. Each skill names the other; neither is merged into the other, and a reader may run either or both.
+
+Recorded cautions from the discovery record, carried as the record's notes and never presented as the source's own words: check the unit cost of mystery gifts against margin; the pre-cancel pause workflow applies to recurring or subscription orders.
+
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. A churn figure, a survey answer, a pause count, or a gift cost enters the record only as the reader measured or supplied it. The source's mechanism (higher usage means lower churn) is carried as the source's stated reasoning, never as a measured result for the reader. No step, number, or setting enters this skill from anywhere but the pinned source.
+
+Drops, with reasons: none. Nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
+
+## F3 MANDATORY OUTPUT RULES
+
+<!-- BEGIN OUTPUT SPEC -->
+The output is one run record with the following fields in this order, followed by the credit line as the last line. The record states which steps stand in this run; a step not set is recorded as not set, never skipped silently.
+
+Field 1. Education flow record (source step 1). The post-purchase flow as set (the messages, in order, each teaching how to get the best results from what was bought, identified), the channel it runs on (email or LINE automation, as the reader runs it), or the flow not set. A message that sells instead of teaches is recorded as found, not passed over silently.
+
+Field 2. Pre-cancel record (source step 2). The short pre-cancel survey as run (in place, or not in place) and the reasons it returned, as they came back, or not supplied. Whether overstock stands as a top reason, as the survey showed it. The pause email as set: sent 3 to 5 days before the next order, asking whether the customer prefers to pause for a month instead of cancelling (set, or not set, with the reason as it stands, including: this business has no recurring or subscription orders, so the step does not apply). Pause and cancellation counts appear only as the reader's real numbers.
+
+Field 3. Mystery gift record (source step 3). The gift as included in orders (identified), or not included. Its unit cost as the reader states it, and the margin check the record's caution requires, recorded in the reader's own figures or as not supplied. A gift whose cost the reader has not checked against margin is recorded as unchecked, in those words.
+
+Field 4. Hold and open line. Every step not set, every element not performed, and the run's furthest completed step (for example: run stands at step 1, education flow set, survey not yet run). Churn and retention figures appear only as the reader's real numbers or as not supplied; no reduction in churn is promised anywhere in the record.
+
+出典行：最後に次の1行をそのまま書く。
+出典：AID「SK-EX-RETENTION-LOOP 解約を減らす3つの仕掛け」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-07-13、保存217件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+
+- CL1. Does Field 1 record the education flow's messages in order and its channel, or the flow as not set, with no selling message passed over as teaching?
+- CL2. Does Field 2 record the survey and its returned reasons (or not supplied), the overstock finding as the survey showed it, and the pause email with its 3 to 5 day timing and one-month pause offer, or the step as not applicable with its reason?
+- CL3. Does Field 3 record the gift as included or not, its unit cost as the reader states it, and the margin check as done in the reader's figures or recorded as unchecked?
+- CL4. Does Field 4 name every open item and the furthest completed step, with no churn, pause, or cancellation number the reader did not measure or supply and no retention result promised?
+- CL5. Is the credit line exact and last?
+
+## F5 Exclusions
+
+Inventing a churn rate, a survey result, a pause count, or a gift cost the reader did not supply; promising that any step will reduce churn by any amount; presenting the source's mechanism (higher usage means lower churn) as a measured result for the reader's business; writing survey or email wording the source does not give and presenting it as the source's (the reader's own wording is recorded as the reader's); adding retention steps the source does not name, including discount offers, loyalty points, or win-back messages (win-back is SK-EX-WINBACK's line); merging the standing pause option of SK-EX-PAUSE-OPTION into step 2; and sending any message or changing any flow in the reader's accounts by the skill itself.
+
+## F6 No additions rule
+
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+
+## F7 Deviation classes
+
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number or popularity figure stated without its F2 locator; D19 on the source's own enumerations (the three steps, the 3 to 5 day timing), which are carried in the source's order and wording.
+
+## F8 Reader layers
+
+Order: ① the governing box (the F1 header facts and the F2 tool note in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the run to the reader in plain words; it never adds a step the source does not have, and it never turns the loop into a promise.
+
+## F9 Internal self-check gate
+
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+
+No test pack exists yet for this line. The first judged run builds one from a worked run on a fictional small shop, and records it beside this skill before the line is offered.
+
+## F11 No leakage
+
+No queue IDs, save counts, gate language, or builder commentary in the reader-facing record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+
+## F12 Custody
+
+New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+
+## Section W: weekly update (execution layer)
+
+This skill sits on email and LINE automation tools and on subscription and order flows, whose survey, flow, and pause features change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the flow and survey features the steps use, against the current help of the tools the source names (Klaviyo as the named example, LINE Official Account); the pre-cancel and pause mechanics, against what the reader's own platform currently allows; and the source post itself, for edits or follow-up posts by the author. Moved ground means a new version of this skill and a fresh fidelity check; a feature a tool has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
+
+## Procedure
+
+Order of work: set the post-purchase education flow and record its messages (Field 1); run the pre-cancel survey, read its reasons, and set the pause email if overstock stands as a top reason (Field 2); include the mystery gift and record its cost against margin (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build. Later runs keep the three steps standing as the practice and record new counts only as the reader's real numbers.

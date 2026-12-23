@@ -1,0 +1,149 @@
+# SKILL: FW-DM-005 The Pyramid Principle (ピラミッド原則) v0.1.1
+
+## F1 Header block
+
+- FW ID: FW-DM-005
+- Framework name: The Pyramid Principle
+- Author credit: Barbara Minto, The Pyramid Principle: Logic in Writing and Thinking (1987 text)
+- Skill version: 0.1.2 (first compiled skill for this line, 2026-12-20)
+- Master: FW-DM-005 Master v1.1 (settled 2026-12-20), Doc ID 1mT4RtFxw8_VWjuMbNrQLlEmXoP1aR8GYSgVJQaL9stA
+- Job of this skill: take one document a reader must decide on (a plan, a proposal, a report) and produce its pyramid plan: the answer first, then the Key Line, then grouped support, in the output specification of F3, followed by the reader layers of F8.
+
+## F2 Source pin and evidence discipline
+
+- Pinned source: the Master above. Its primary layer is Minto's 1987 text, chapters 1-4 (book pp. vii-67), held as a scanned PDF; its secondary layers are validated secondary reporting of the 2009 edition and, for the screen chapter only, of the expanded edition, each element marked inline where it appears.
+- Evidence labels: [A] the pinned primary text; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
+- Every sourced rule carries its locator (book page for primary; the mark for secondary). Evidence absent from the Master is written "not supplied", never filled in. No rule, quote, number, or case may be used that is not in the Master.
+- Edition discipline: never present a secondary element as Minto's verbatim words, never give it a page cite, and never equate the 2009 edition with the expanded edition or with the 1987 text.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+## 出力仕様（FW-DM-005 ピラミッド原則）
+
+出力は、1つの文書（計画・企画・提案）の組み立て図であり、次の項目をこの順でそろえる。書かれていない事実は作らず、「要確認」と書く。
+
+1. 件名と読み手：文書の件名、読み手が誰か、その読み手がその件名について頭に持っている問いを1文で書く。
+2. 答え：問いに答える結論を1文で書く。これがピラミッドの一番上に来る。
+3. 導入：次の4つを書く。(a) 状況：読み手がすでに知っていて認めている、安定した状態。(b) 変化：その安定した状態に起きた変化（何か起きた／何か起きそう／何か変わった／何か変わりそう／見つけると期待していたもの／別の見方を持つ人／選択肢が複数ある、のいずれか）。(c) 問い：変化から自然に生まれる問い。(d) 答え：項目2の答えをそのまま書く。
+4. キーライン：答えが新たに生む問いに答える大きな理由を、要点ごとに1文で書く。
+5. 支えのグループ：キーラインの各点の下に、その点を支える項目のグループを置く。各グループの一番上に、そのグループ全体を要約する一文を書く。下の項目は、上の文が生む問いに答える形にする。項目がおおよそ7つを超えるグループは、小さなグループに分けて要約し直す。
+6. グループの点検：各グループについて、(a) 下の項目同士の関係が演繹（順につながる理由）か帰納（同じ種類の仲間）かを書き、1つのグループの中で混ぜない。帰納のグループには、その仲間全体を呼べる複数名詞を書く。(b) 構造で分けたグループは、もれなく・だぶりなく分かれているかを確認する [secondary: 2009 edition reporting]。(c) 要約文が、分類の名前ではなく「だから何が言えるか」を述べているかを確認する [secondary: 2009 edition reporting]。
+7. つなぎ：グループとグループの間に、前の内容を指して受ける・要約する・締める、のいずれかのつなぎを書く。締めは、すでに述べたことの単なる言い換えにしない。
+8. 見せ方：文書の長さに合う一番軽い見せ方を1つ選び、理由を書く（見出し／下線つき要点／十進番号／字下げ表示）[secondary: 2009 edition reporting]。ドットダッシュ式アウトラインは、[secondary: (b)-attested] と記した場合にのみ使う。
+9. 発表（発表用スライドを作る場合にのみ置く）：完成したピラミッドからストーリーボードを作る。展示スライドを約9割、文字スライドを約1割とする。文字スライドは1枚に1つの考えを文の形で、約6行・30語までとする。展示スライドの題名は、その展示が答える問いへの答えを述べる [secondary: expanded edition reporting]。
+10. 次の一手（置く場合のみ）：読み手が疑問を持たない、当然の行動だけを書く。当然でない行動はここに置かない。
+11. 要確認リスト：与えられた事実から分からないことを項目ごとに挙げ、「要確認」と書き、誰が決めるか・確かめるかを添える。数字と事例は、与えられた事実にあるものだけを使う。
+12. 出典行：最後に次の1行をそのまま書く。
+出典：Barbara Minto『The Pyramid Principle』（1987年テキスト、第1〜4章）。[secondary] の印のある要素は、2009年版および拡張版に関する二次資料による。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
+
+1. 答え（結論）が一番上に1文で書かれているか。
+2. 導入が、状況・変化・問い・答えの4要素をそろえているか。
+3. 状況が、読み手がすでに知っていて認めている安定した状態になっているか。
+4. 変化が、安定した状態への変化として書かれているか（何か起きた／起きそう／変わった／変わりそう／見つけると期待していたもの／別の見方／複数の選択肢、のいずれか）。
+5. 変化が、そのまま問いを生んでいるか。
+6. すべてのグループの一番上に、そのグループ全体を要約する一文があるか。
+7. 下の項目が、上の文が生む問いに答えているか。
+8. 各グループが、演繹か帰納のどちらか一方だけでできていて、混ざっていないか。
+9. 帰納のグループに、その仲間全体を呼べる複数名詞があるか。
+10. 項目がおおよそ7つを超えるグループを、小さなグループに分けて要約し直したか。
+11. グループとグループの間に、つなぎ（後ろを指して受ける・要約する・締める）があるか。
+12. 与えられた事実にない数字や事例を作っていないか。分からないことは「要確認」と書いたか。
+13. 構造で分けたグループが、もれなく・だぶりなく分かれているか [secondary: 2009 edition reporting]。
+14. 要約文が、分類の名前ではなく「だから何が言えるか」を述べているか [secondary: 2009 edition reporting]。
+
+## F5 Exclusions (named)
+
+- The opening-only SCQA treatment is line 16's lane (FW-DM-013). This skill covers the full Part 1 structure; it does not shrink itself into an opening tool and does not import line 16's scope.
+- No other framework's terms, grids, or moves: no JTBD job statements, no positioning statements, no Five Forces, no KPI trees. The framework's elements stay in Minto's own terms and order (pyramid, grouping, vertical and horizontal relationships, Situation, Complication, Question, Answer).
+- No problem-solving facilitation beyond the Master: the problem-definition frame [secondary: 2009 edition reporting] is used only to find a Complication; full issue-tree workshops are out of scope.
+- No procedure from the appendix on structureless situations: it is name-only in the Master and is never built into an output.
+- Dot-dash outlines only with the mark [secondary: (b)-attested].
+- No effectiveness claim, metric, or result for the framework: the Master records none (not supplied).
+- No facts, numbers, cases, or quotations beyond the case facts supplied for the run and the Master's own record.
+
+## F6 No additions rule
+
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework's own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+For this line the live classes are D5, D6, D7, D9, D10, D11, D12, D15, D19, D20, D21; the full list is checked regardless (full sweep rule).
+
+## F8 Reader layers (fixed shape; Master template section 16)
+
+Every output is delivered in three layers, in this order for a non-marketer reader:
+① まず3行 box first: the conclusion in one sentence; one action this week (who does what); what to decide today, if anything.
+② The full framework output: exactly the F3 specification, unchanged in substance, headed as the part for those who want to check and for experts.
+③ Plain-explanation block: built from the Master's section 15 (15a-15g), plus よくある心配と答え (the reader's most likely worry, in their words, answered), and 次にやること written as who, when, what, effort and money.
+Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, only those the point needs; at most 3 jargon terms, each explained in everyday words at first use and then the same word every time; one running example from the reader's own business; one analogy at most; no evidence tags, rule numbers, version labels, other frameworks, or hand-off fields; ① and ③ never claim more than ②; the reader's own numbers are never questioned in ① or ③. Actions follow 16d: who, when, what, effort and money; the first action uses only what the reader already has; what is not in the evidence is marked.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+
+## F10 Test hooks
+
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is not copied into this skill. The pack's planted errors (Master 14.3) are the reviewer's material, never the builder's.
+
+## F11 No leakage
+
+Internal tags, rule numbers, other skills' framework IDs, evidence labels (except the provenance marks the F3 specification itself prescribes inside ②), and builder commentary never appear in reader-facing output. The provenance marks [secondary: 2009 edition reporting], [secondary: expanded edition reporting] and [secondary: (b)-attested] appear only where the F3 specification or this skill's rules place them, inside ② or in builder-facing fields.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs)
+
+1. Fix the top box: subject; the reader; the reader's question about the subject; the Answer if known (Master section 7, top-down steps 1-4, book pp. 28-29).
+2. Build the introduction: Situation (a stable state the reader already accepts), Complication (an alteration to it, of one of the Exhibit 12 kinds, book p. 46), the Question the Complication raises, the Answer. Recheck: the Complication must immediately raise the Question (book p. 30); if it does not, change the Question to the one it does raise, or rethink the Complication.
+3. Find the Key Line: the points that answer the new question the Answer raises (Exhibit 4, book p. 29). For each grouping, declare its form: deductive or inductive, never mixed (book p. 23); for an inductive grouping, name its plural noun (book p. 24).
+4. Build the support groups under each Key Line point; state each group's summarizing idea above it; subgroup any group of more than about seven items (book p. 8).
+5. If the top-down build stalls (no Answer, no Key Line points), switch to bottom-up: list all the points, work out the relationships between them, draw conclusions (book p. 34), then rebuild the top box from the conclusions.
+6. Run the group checks of F3 item 6, including the MECE check on structural divisions and the blank-assertion check on summary lines [secondary: 2009 edition reporting].
+7. Write the transitions between groups (referencing backward, summarizing, concluding; book pp. 62-67). Choose the highlighting device for the document's length (F3 item 8) [secondary: 2009 edition reporting].
+8. If the reader's problem is not yet defined, the problem-definition frame (Opening Scene, Disturbing Event, R1, R2) may be used to find the Complication before step 2 [secondary: 2009 edition reporting]. If the deliverable is a presentation, build it from the completed pyramid by storyboard (F3 item 9) [secondary: expanded edition reporting].
+9. Assemble the output in the F3 order, then the reader layers of F8, then run the F4 self-check in full and the F9 gate. Record the gate result with the build.
+
+## Elements (summary; the Master's section 3 is the record)
+
+Governing thought (Answer) at the top; grouping; the summarizing idea above each group; the magical number seven; the vertical relationship (question/answer dialogue); the horizontal relationship (one logical form per grouping); the Key Line; the introduction as Situation, Complication, Question, Answer; transitions. Secondary elements, marked where used: MECE [secondary: 2009 edition reporting]; logical order, time/structural/degree [secondary: 2009 edition reporting]; deduction and induction in full [secondary: 2009 edition reporting]; the summary statement (effect and inference, not blank assertions) [secondary: 2009 edition reporting]; highlighting devices [secondary: 2009 edition reporting], dot-dash [secondary: (b)-attested]; the problem-definition frame and logic trees [secondary: 2009 edition reporting]; readable words (picture the nouns, copy the image into words) [secondary: 2009 edition reporting]; reflecting the pyramid on a screen [secondary: expanded edition reporting].
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-DM-005, built from Master v1.0 (Doc 1mT4RtFxw8_VWjuMbNrQLlEmXoP1aR8GYSgVJQaL9stA) in the settlement run. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill_v011_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-005-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill_v012_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

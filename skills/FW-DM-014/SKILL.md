@@ -1,0 +1,77 @@
+# SKILL: FW-DM-014 RAPID / DACI decision roles v0.1.0
+
+## F1 Header block
+FW ID: FW-DM-014 | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-DM-014 Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a role assignment for one decision under one of the two frameworks, specified at F3. The Master limits the frameworks to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the role checks and role filling steps the frameworks themselves call for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pins: (1) Paul Rogers and Marcia Blenko, "Who Has the D? How Clear Decision Roles Enhance Organizational Performance", Harvard Business Review, January 2006, Reprint R0601D, full text verified held 2026-12-20. (2) Bain & Company, "RAPID Decision Making", bain.com, 2023-10-13. (3) Atlassian Team Playbook, "DACI: A Decision-Making Framework", atlassian.com, read 2026-12-20.
+Evidence labels: [A] author statement in the pinned HBR article, [C] author's documented case, [I] interpretation, [P] named publisher material (Bain, Atlassian), [AID] local completion. Every sourced rule carries its locator. Absent evidence is written "not supplied", never filled in. DACI's origin is not supplied: attribute its invention to no one. Secondary paraphrase is never quoted as an author's words. The untraced survey success figure on the Atlassian page is excluded and never used.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1 Decision: one decision only, stated as a question or a verb phrase, with its deadline or date if the brief gives one, and its status (open, or decided and by whom).
+Field 2 Framework used: RAPID or DACI, one only, with the one line reason it fits this decision. The framework not used is named as not used for this decision.
+Field 3 Role table: only the chosen framework's own roles, in its own order. RAPID: Recommend, Agree, Perform, Input, Decide. DACI: Driver, Approver, Contributors, Informed. Each role carries the named person or post from the brief, the duty in this decision, and the evidence state (brief fact, or not supplied). Exactly one person is named Decide (RAPID) or Approver (DACI). A role with nobody named in the brief is written as not supplied, with the action that would fill it.
+Field 4 Consent, veto, and escalation: for RAPID, each Agree holder's grounds (the mandatory requirement or significantly affected operation they guard), whether they agree, and, if recommender and Agree cannot resolve a difference, the escalation to the Decide holder, who makes the final call. Input holders are recorded here as holding no veto. For DACI, this field records that Contributors hold a voice and no vote, that no veto role exists in DACI, and that unresolved disagreement goes to the Approver.
+Field 5 Input record: who was consulted, the fact or view each gave, and whether the recommendation reflects it or not, with the reason where the brief gives one. For DACI this field covers Contributors. Consultation is not a vote, and no input is binding.
+Field 6 Execution and notice: for RAPID, the Perform holder and what they carry out once the decision is made. For DACI, the Informed list, who tells them, and when (once the decision is made), plus the person the brief names to carry out the decided action, marked as a brief fact and not as a DACI role.
+Field 7 Unresolved and excluded: roles still not supplied, disagreements still open, what this assignment does not decide, and the frameworks and moves excluded for this decision.
+Credit line: the last element of every output is the exact credit line below.
+出典：RAPID は Paul Rogers and Marcia Blenko「Who Has the D?」Harvard Business Review, January 2006, Reprint R0601D（Bain & Company）。DACI は Atlassian Team Playbook「DACI: A Decision-Making Framework」（出典は発行元ページのみ、考案者は特定されていません）。
+<!-- END OUTPUT SPEC -->
+The seven fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+INV1 Is exactly one decision assigned, stated once, with no second decision smuggled in?
+INV2 Is exactly one person named Decide (RAPID) or Approver (DACI), with no committee decider and no unstated closing rule?
+INV3 Are only the chosen framework's own roles used, in its own order, with the other framework named as not used?
+INV4 Are the letters treated as roles, never as a sequence of steps?
+INV5 For RAPID: is every Agree holder's ground named, is the Agree count small, and does unresolved A and R disagreement escalate to the Decide holder? For DACI: do Contributors hold a voice and no vote, with disagreement going to the Approver?
+INV6 Does no Input or Contributor hold a veto, and is every input recorded as reflected or not?
+INV7 Is Perform named (RAPID) or the Informed list and teller named (DACI)?
+INV8 Is every unfilled role written not supplied with its filling action, is no person or fact invented, and is the credit line the last element, character exact?
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+RACI and any responsibility matrix presented as this framework; consensus decision making presented as RAPID or DACI; RAPID and DACI merged into one role table; the letters read as a workflow sequence; a group decider with no stated closing rule; any success rate, performance figure, or outcome promise; DACI attributed to Intuit or to any named inventor.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. The skill never decides the underlying question itself; it assigns who decides.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions, above all a merged RAPID and DACI table and any RACI import; D10 and D11 bind on the seven F3 fields in order; D17 binds on any decider declared without a brief name behind it; D18 binds on the Agree versus Approver and Recommend versus Driver boundaries; D19 binds on invented people and on the Intuit origin claim stated as fact; D5 and D13 bind on layer order and on keeping the output a role assignment, not advice on the decision itself.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: the 3 line box first, then the full framework output, unchanged in substance, ending with the prescribed credit line, then the plain explanation block. Comprehension rules pointer: comprehension-rules-text_v1.1.md, as carried in Master section 16.
+The 3 line box: three lines only, the decision or conclusion first, what not to do stated early, at most 2 numbers.
+The plain explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's most likely worry answered in their words. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear. Next steps stay inside the Master's scope: naming or filling a role, recording input, setting the escalation, telling the Informed. Naming the decider's own open decision as the decider's is allowed, with later steps gated on it.
+The framework output: the seven F3 fields in order, then the credit line character exact as the last element.
+Exclusions are surfaced early: what the framework says not to do for this case appears in the reader layers or in the opening of the framework output, as guidance for this case.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, invariant numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. This lane is local only: files wait locally for the coordinator's batch upload.
+
+## Procedure (Master section 7 order)
+State the one decision and its deadline from the brief. Choose RAPID or DACI, one line reason. Name the decider first, exactly one; a brief naming two deciders is recorded as a conflict with the filling action, never silently resolved. Fill the remaining roles from brief names only. For RAPID, test each Agree for named grounds and move anyone without mandatory grounds to Input. Record input and whether it is reflected. Name Perform, or the Informed list and teller. Write unfilled roles as not supplied with the filling action. No decision statement in the brief means no run.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DM-014-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-014-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

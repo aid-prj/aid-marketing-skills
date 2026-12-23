@@ -1,0 +1,150 @@
+# SKILL: FW-CN-027 Triggers and the Slippery Slide v0.1.0
+
+## F1 Header block
+
+FW ID: FW-CN-027 | Framework: Triggers and the Slippery Slide | Author credit: Joseph Sugarman, The Adweek Copywriting Handbook, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-027 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the slide-and-trigger audit of one piece of sales copy specified at F3. The Master limits the framework to the Adweek Handbook pair: Chapter 8's slide and Chapter 19's 31 triggers. The 30-trigger list of the separate book Triggers (1999) is not this framework and is never used. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin: Joseph Sugarman, The Adweek Copywriting Handbook (Wiley, 2007), archive.org item the-adweek-copywriting-handbook, PDF and DjVu text retrieved 2026-12-20 and verified (title page present, readable text layer, printed page numbers). Coverage: Chapters 4, 5, 6, 7, 8, 10 and 19, plus Appendix C (printed pages 321 to 324). The rest of the book is HOLD and never used.
+- Evidence labels: [A] verified author statement, [C] source's case, [P] named later or secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator (chapter and printed page).
+- The Triggers book (1999) was retrieved only to establish that its 30 list differs; it supplies no rule here.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in. A repair is built only from facts supplied for this run.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Table=Output specification | Field=対象の文章 | Type=監査する文章1点（媒体、読み手、最後に取ってほしい行動）、文章の出所（下書きか、公開済みか） | Allowed unknowns=読み手や行動が材料にない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=監査の範囲が決まる
+[AID] Table=Output specification | Field=入口の確認 | Type=見出し、サブ見出し、写真とその説明文など、本文の前に置かれた要素を順に挙げ、それぞれが「最初の一文を読みたくさせるか」を判定する。要素がない場合は「なし」と書く | Allowed unknowns=レイアウトが材料にない要素は「材料にない」と書く | Dependencies=対象の文章 | Next decision=入口で直す場所が決まる
+[AID] Table=Output specification | Field=最初の一文 | Type=実際の一文をそのまま引用し、短さと読みやすさを判定する。直しが必要な場合は、材料の事実だけで作った直し案を書く | Allowed unknowns=なし（本文がある限り必ず書く） | Dependencies=対象の文章 | Next decision=文章の出発点が決まる
+[AID] Table=Output specification | Field=滑りの穴 | Type=読者が無理なく止まれる場所を、文章の順にすべて挙げる。各場所について、止まれる理由と、材料の事実だけで作った直しを書く。穴がない場合は「穴なし」と、その根拠を書く | Allowed unknowns=なし（必ず書く） | Dependencies=対象の文章 | Next decision=本文で直す場所と順番が決まる
+[AID] Table=Output specification | Field=段落のつなぎ | Type=段落の終わりごとに、次の段落を読みたくさせる短い一文（好奇心の種）があるかを確認する。ない場所には、材料の事実だけで作った種の案を書く | Allowed unknowns=段落が1つしかない場合はその旨を書く | Dependencies=滑りの穴 | Next decision=つなぎの直しが決まる
+[AID] Table=Output specification | Field=働いている引き金 | Type=31の引き金のうち、この文章で実際に働いているもの、または材料の事実から働かせられるものを挙げる。各引き金について、根拠になる文章の箇所か材料の事実を書く。3つまでを主として挙げ、それ以外は名前だけの列挙にしない | Allowed unknowns=事実が足りず判定できない引き金は「材料不足」と書く | Dependencies=対象の文章、依頼者の事実 | Next decision=文章の強みと、足す引き金が決まる
+[AID] Table=Output specification | Field=使わない引き金 | Type=検討したがこの案件では使わない引き金を、少なくとも近いもの2つ挙げ、使わない理由を書く | Allowed unknowns=なし（必ず書く） | Dependencies=働いている引き金 | Next decision=事実に合わない演出を先に消す
+[AID] Table=Output specification | Field=この案件でやらないこと | Type=この枠組みの除外のうち、この案件に触れるものを具体的に書く | Allowed unknowns=なし（必ず書く） | Dependencies=セクション13.3の除外一覧 | Next decision=やってはいけない直しを先に消す
+出典行：最後に次の1行をそのまま書く。
+出典：Joseph Sugarman『The Adweek Copywriting Handbook』（Wiley、2007年）第8章「The Slippery Slide」と第19章「The Psychological Triggers」。
+<!-- END OUTPUT SPEC -->
+
+The eight fields are produced in the block's order: 対象の文章; 入口の確認; 最初の一文; 滑りの穴; 段落のつなぎ; 働いている引き金; 使わない引き金; この案件でやらないこと; and the credit line (出典行) as the output's last element, character-exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
+
+- SC1 入口の要素はすべて、順番に判定したか。ない要素は「なし」や「材料にない」と書いたか。
+- SC2 最初の一文をそのまま引用し、短さと読みやすさで判定したか。直し案は材料の事実だけで作ったか。
+- SC3 読者が止まれる場所を、文章の順にすべて挙げたか。飛ばした場所はないか。
+- SC4 段落のつなぎをすべて確認し、種の案には、その答えが同じ文章の中にあるか。
+- SC5 挙げた引き金はすべて、材料の事実か文章の箇所に根拠があるか。事実のない引き金を挙げていないか。
+- SC6 使わない引き金を少なくとも2つ、理由とともに書いたか。『Triggers』の30のリストからの引き金を混ぜていないか。
+- SC7 この案件でやらないことを、具体的に書いたか。
+- SC8 出典行を、最後にそのまま書いたか。
+- SC9 平らな説明が、枠組みの出力以上のことを言っていないか。
+
+Each item is answered yes or no against the finished output. Any "no" means the output is repaired before it goes anywhere. The run and its result are recorded with the build, never printed inside an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- The 30-trigger list of the book Triggers (1999), and any trigger name or meaning that appears only there: not imported. Where a name appears in both books, only the Handbook's Chapter 19 meaning is used.
+- Other persuasion taxonomies of any author, including Cialdini's principles: none is imported, merged, or compared.
+- Sales, response, or revenue guarantees for a passed audit: the source claims none and the skill promises none.
+- Invented facts in a repair: deadlines, scarcity, testimonials, stories, or numbers the case does not supply are prohibited; this is the framework's most consequential error.
+- Fear, guilt, or urgency used to state something untrue.
+- Headline or layout redesign as the deliverable: this skill audits and repairs copy flow; it does not design the page.
+- Writing new copy from nothing: with no draft there is nothing to audit; the run routes back to drafting and says so.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no full rewrite of the copy, no posting or printing schedule, no tactic or execution brief in front of or instead of the framework's own output. Repairs are given field by field for the holes and the first sentence; assembling the repaired full copy is the owner's step, not an added deliverable.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: ① まず3行 first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block.
+- ① まず3行: three lines only; at most 2 numbers, each a case fact carried by ②; no evidence tags, trigger IDs, edge IDs, self-check items, or other rule numbers; never claims more than ②.
+- ② Framework output: the eight F3 fields in order, then the credit line character-exact as the last element.
+- ③ Plain-explanation block: the template's fixed form, 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方. It is explanatory and is not the Master's framework content. It adds no claim ② does not make, and its next steps are the checks and preparations the framework itself calls for (rereading the copy in reader order, confirming a fact before a repair uses it, checking that a seed's answer exists in the copy), never a tactic, media choice, or implementation plan.
+- Jargon: at most 3 jargon terms in ① and ③ combined per output, each explained in plain words in its sentence at first use. Trigger names keep the book's English names in ②, with a plain Japanese explanation at first use in ③; no Japanese rendering is presented as an official translation.
+- Placeholders: no 〇〇, ××, or unfilled blank survives into any reader layer.
+
+## F9 Internal self-check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character-exact), F4 (all nine self-check items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate (prevention pack section G, S1 to S5). The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill. Its answer key is NONE SUPPLIED on the Master's record, because the book contains no author audit of a third party's copy.
+
+## F11 No leakage
+
+Internal tags ([A]/[C]/[I]/[P]/[AID]), trigger IDs, edge IDs, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, triggers are named by their book names, not their IDs.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order)
+
+1. Identify the copy: medium, reader, the action it asks for, draft or already public.
+2. Judge the entry chain in reader order: each entry element present gets one verdict, does it pull the reader to the first sentence. Absent elements are written as absent.
+3. Quote the first sentence exactly. Judge it against the first-sentence rule (short, easy, almost incomplete). If it fails, write the repair from the case facts only.
+4. Walk the whole copy in order and list every stopping point, each with its reason and its fact-only repair.
+5. Check every paragraph join for a seed of curiosity; where a slow join has none, propose a seed whose answer exists later in the same copy.
+6. Select the triggers: from the 31, name those genuinely at work, each with its carrier fact or scene, at most 3 as the main ones; then name at least 2 near triggers rejected, with reasons.
+7. Write the case exclusions and close ② with the credit line, character-exact.
+Working rules that bind every run:
+- Facts govern over claims in the copy. A claim that conflicts with the supplied facts is named as a hole and an honesty failure.
+- A repair that needs a missing fact is written as needing that fact, never invented.
+- No outcome claim anywhere: nothing in any layer says an audited copy will sell or be read to the end.
+- One copy per run. Two copies in one output is a critical error.
+
+## Elements (the Master's section 3 is the record; names carried from the source)
+
+The slide chain: entry elements in reader order (headline, subheadline, photo or drawing, caption, paragraph headings, logo, price, response device, overall layout, the copy itself), then the first sentence, then each sentence and paragraph join, where a seed of curiosity may sit.
+The 31 triggers, in the book's order: Feeling of Involvement or Ownership; Honesty; Integrity; Credibility; Value and Proof of Value; Justify the Purchase; Greed; Establish Authority; Satisfaction Conviction; Nature of Product; Nature of Prospect; Current Fads; Timing; Linking; Consistency; Harmonize; Desire to Belong; Desire to Collect; Curiosity; Sense of Urgency; Fear; Instant Gratification; Exclusivity, Rarity or Uniqueness; Simplicity; Human Relationships; Storytelling; Mental Engagement; Guilt; Specificity; Familiarity; Hope.
+
+## Conflicts register (carried from the settled Master; none silently resolved)
+
+- C-1: two Sugarman trigger lists exist (the Handbook's 31 and the Triggers book's 30). This skill is pinned to the Handbook's 31 only; the identification evidence is in the Master's settlement record.
+- C-2: the book contains no author audit of a third party's copy and no effectiveness evidence for a passed audit; the Master's answer key is NONE SUPPLIED and every effectiveness claim is HOLD.
+- C-3: the credit line and the section 13.1 self-check list are settlement acts (prescribed and derived at settlement), recorded in the Master's settlement record; neither is presented as the author's wording.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-CN-027, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re-verified by extraction comparison; F4 is the Master's section 13.1 list in full.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-settled.md). The previous version (skill_v010.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CN-027-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 10 (AID 10, of which 10 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-027-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 10 (MRKTR 10, of which 10 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,117 @@
+# SKILL: FW-MED-005 Objective-and-Task Budgeting v0.1.2
+
+## F1 Header block
+FW ID: FW-MED-005 | Framework: Objective-and-Task Budgeting | Author credit: no single author; a standard textbook budgeting method, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.2 | Master: FW-MED-005 Master v1.0 (settled 2026-12-20), local master.md in the lane folder, Drive Doc ID recorded by the coordinator's batch upload worker after upload (this lane is local only; upload owed) | Master template of record: Framework Study Master v1.4.
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the objective and task budget specified at F3. The Master limits the framework to deciding a promotion budget for a stated period from a measurable objective, the tasks that objective requires, and the costed sum of those tasks, with the affordability gap named where one exists. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: SECONDARY. No primary is held; nothing in this skill is any author's verbatim text, and no page, edition, or originator is claimed.
+
+## F2 Source pin and evidence discipline
+- Pin: cross-checked secondary source set S1 to S4 in the lane source gate record (S1 Principles of Marketing chapter 11.6, open textbook; S2 WizePrep IMC textbook budgeting section; S3 textbook teaching material reporting the Belch and Belch form, secondary reporting only; S4 corroborating secondary summaries). All paraphrase level.
+- Evidence labels: [A] verified author statement, [C] source case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator in the Master.
+- Absent evidence is written "not supplied", never filled in. A cost with no evidence is a provisional estimate marked provisional. No sales, revenue, or result figure for a case is ever promised.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Table=Output specification | Field=Objective statement | Type=the communications objective the budget serves, stated measurably: who it addresses, what change is sought, how much, and by when, exactly as supplied or marked provisional where a part is not supplied | Allowed unknowns=HOLD when no measurable objective is supplied; a part not supplied is written not supplied, never filled in | Dependencies=whole brief | Next decision=fixes every later field; tasks are derived from this field only
+[AID] Table=Output specification | Field=Task list | Type=each specific task needed to achieve the objective, each one traced to the objective it serves, with its quantity, frequency, or duration where the brief supplies one | Allowed unknowns=a task whose need rests on an assumption is marked provisional with the assumption named | Dependencies=objective statement | Next decision=fixes what gets costed; no task with no objective trace is admitted
+[AID] Table=Output specification | Field=Cost table | Type=one line per task: the estimated cost, its basis (a supplied quote, a rate, a past actual, or a provisional estimate marked provisional), quantity times unit cost where the task is bought in units, production and measurement costs included as their own lines, and no cost counted twice | Allowed unknowns=a cost with no evidence is a provisional estimate marked provisional, never a firm figure | Dependencies=task list | Next decision=fixes the total
+[AID] Table=Output specification | Field=Budget total | Type=the arithmetic sum of the cost table, shown as the sum of its lines, stated as the proposed budget for the stated period; the total is a cost estimate for the proposed approach, never a promise that the objective will be achieved | Allowed unknowns=none; if any line is provisional the total is marked provisional | Dependencies=cost table | Next decision=this is the budget decision the output exists to make
+[AID] Table=Output specification | Field=Affordability reconciliation | Type=the available funds as supplied, the gap between the budget total and those funds where one exists, and the options the method allows where a gap exists: seek additional funding, find less costly tasks, or revise the objective, with any choice among them named as the budget owner's own decision where the brief leaves it open; where funds are not supplied this field states not supplied and the reconciliation is open | Allowed unknowns=not supplied when funds are not supplied, never estimated | Dependencies=budget total and brief | Next decision=stops a silent trim: no task is cut and no total is lowered inside this output without the objective being revised in the objective statement
+[AID] Table=Output specification | Field=Exclusions | Type=what this budget will not do, named from section 9, stated as guidance for this case, including never deriving the total from a percentage of sales, from competitor spend, or from leftover funds, and never promising the objective will be achieved | Allowed unknowns=none | Dependencies=whole output | Next decision=stops the known failures of this method
+[AID] Table=Output specification | Field=Evidence ledger | Type=each input used, its source in the brief, observation separated from inference, every provisional estimate and every not supplied point listed | Allowed unknowns=not supplied is written, never filled in | Dependencies=brief | Next decision=makes the budget auditable line by line
+[AID] Table=Output specification | Field=Review trigger | Type=when performance against the objective is monitored and the objective and tasks are reevaluated, tied to the objective's own period, and the next evidence to gather | Allowed unknowns=none | Dependencies=whole output | Next decision=sets when this budget is reopened
+[AID] Example=Blank template | Objective=supply | Tasks=supply | Costs=supply | Total=supply | Reconciliation=supply | Exclusions=supply | Ledger=supply | ReviewTrigger=supply
+[AID] Item=Decision trail | Value=Keep the budget total first in substance: objective, then tasks, then costs, then the sum. Every provisional point stays marked provisional in every layer. A gap is named, never absorbed silently.
+出典行：最後に次の1行をそのまま書く。
+出典：FW-MED-005 Objective-and-Task Budgeting（目標と課題による予算編成）。本スキルは二次資料に基づく（SECONDARY）。原典の逐語引用ではない。
+<!-- END OUTPUT SPEC -->
+The eight fields are produced in the block's order: Objective statement; Task list; Cost table; Budget total; Affordability reconciliation; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
+[AID] ID=INV1 | Yes/no question=Is the objective stated measurably (who, what change, how much, by when), or is the run HOLD where no measurable objective is supplied? | Failure behavior=restate the objective from the brief or mark the run HOLD before release
+[AID] ID=INV2 | Yes/no question=Does every task in the list trace to the stated objective, with no task admitted on any other basis? | Failure behavior=remove the untraced task or restate the objective before release
+[AID] ID=INV3 | Yes/no question=Does every task carry a cost with its basis named, quantity times unit cost on unit bought lines, production and measurement costs included, no cost counted twice, and provisional estimates marked provisional? | Failure behavior=complete or mark the cost line before release
+[AID] ID=INV4 | Yes/no question=Does the budget total equal the arithmetic sum of the cost table, and is it stated as a cost estimate for the proposed approach, never as a promise that the objective will be achieved? | Failure behavior=recompute the sum and restate the total's status before release
+[AID] ID=INV5 | Yes/no question=Is the affordability reconciliation stated, with any gap and its options named, funds written not supplied where absent, and no task cut or total lowered while the objective stands unchanged? | Failure behavior=write the reconciliation openly before release
+[AID] ID=INV6 | Yes/no question=Does the output derive nothing from a percentage of sales, competitor spend, or leftover funds, promise no sales or result figure for the case, and import no creative, placement, or execution decision? | Failure behavior=remove the unsupported content before release
+Each item is answered yes or no against the finished output. Any no triggers that item's failure behavior before release. The check runs at runtime and its result is recorded in the gate records only; it is never printed in an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Deriving the total from a percentage of sales.
+- Deriving the total from competitor spend (competitive parity).
+- Deriving the total from leftover funds (the affordable method).
+- Payout planning as a separate appropriation method; it is not a step of this method in the claimable record.
+- Creative making and copy decisions.
+- Media placement and buying execution.
+- Sales or revenue forecasting for the case.
+- Promising that the costed tasks will achieve the objective.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no channel plan, no creative brief, no tactic list in front of or instead of the framework's own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+Line notes: D8 binds in its adapted form for a secondary Master: no verbatim author wording is claimed anywhere, and no locator beyond the claimable set is invented. D9 binds on the rival budgeting methods and on creative, placement, and forecasting imports (F5). D10 and D11 bind on the eight F3 fields. D17 and D19 bind on cost estimates, which stay marked with their basis, and on task need assumptions, which stay marked provisional.
+
+## F8 Reader layers (fixed shape; Master section 16)
+Order: 1 the 3 line box first; 2 the full framework output, unchanged in substance, ending with the prescribed credit line; 3 the plain-explanation block.
+- Layer 1: three lines only; at most 2 numbers, each a case fact or a budget figure itself; the decision first; no tags, IDs, or rule numbers; never claims more than layer 2.
+- Layer 2: the eight F3 fields in order, then the credit line character exact as the last element.
+- Layer 3: the fixed form, conclusion, why, next steps (up to 3, this week), how to tell staff. It is explanatory and is not the Master's framework content. Its next steps are only checks this framework calls for: confirm the cost quotes in writing, record the actual spend task by task, measure the result against the objective at the review point, reevaluate the objective and tasks. Never a creative choice, a placement choice, or a spending change beyond the budget decision. Exclusions are stated early, in layer 1 or layer 3 or the opening of layer 2. Provisional and not supplied points stay open in the plain layers exactly as in layer 2: a provisional cost stays provisional in plain words, and a funds figure that is not supplied is never given a number in a plain layer.
+- Jargon: at most 3 terms across layers 1 and 3, each explained in the same sentence at first use. Trap words are written out as the event: a cost estimate is written as the priced cost of the work, never left as a bare technical word where a plain word exists.
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, F8 and the deviation sweep F7, plus the shape gate S1 to S5. The result is recorded with the build, never printed inside an output. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other framework IDs, and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7)
+1. Pin the objective in measurable form, the period, the available funds, and every cost quote, rate, or past actual supplied. No measurable objective means HOLD.
+2. Derive the task list from the objective only; trace each task to it; mark a task provisional where its need rests on a named assumption.
+3. Cost each task: quantity times unit cost where bought in units, production and measurement costs as their own lines, no cost counted twice, the basis named on each line, provisional estimates marked provisional.
+4. Add the lines; the sum is the proposed budget, marked provisional if any line is provisional.
+5. Reconcile against the available funds: name any gap and the three allowed options; where funds are not supplied, record the reconciliation as open.
+6. Write the exclusions and the evidence ledger; set the review trigger at the objective's own period end, with monitoring against the objective and reevaluation of the objective and tasks.
+
+## Elements (labels and definitions from the Master, section 3)
+Communications objective: the specific measurable result the communication is to achieve (SECONDARY). Task: a specific activity determined as needed to achieve the objective, traced to it (SECONDARY). Task cost estimate: the researched cost of one task, quantity times unit cost where bought in units, production and measurement included, no double counting, basis named (SECONDARY). Budget total: the accumulation of the task costs, a cost estimate for the proposed approach, not proof of achievement (SECONDARY). Affordability reconciliation: the comparison of the total with available funds, with the gap and its three options named, never a silent trim (SECONDARY). Monitor and reevaluate: performance checked against the objective, and the objective and tasks reevaluated, at the review point (SECONDARY).
+
+## Changelog
+- v0.1.0 (2026-12-20): first compiled skill for FW-MED-005, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 17 (AID 17, of which 17 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MED-005-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 17 (MRKTR 17, of which 17 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

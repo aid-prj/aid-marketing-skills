@@ -1,0 +1,98 @@
+# SKILL: SK-EX-AD-SCRIPT-18 18-Beat Problem-to-Offer Ad Script v0.1 (DRAFT)
+
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-SCRIPT-18-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and films nothing; it produces one ad or sales-post script in the source's eighteen beats and its run record.
+
+## F1 Header block
+
+- FW ID: SK-EX-AD-SCRIPT-18
+- Framework name: 18-Beat Problem-to-Offer Short-Form Ad Script. Japanese working name: 問題からオファーへの18ビート広告台本.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v0.1 DRAFT (2026-12-21).
+- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every beat below carries that pin.
+- Last checked against sources: 2026-12-21.
+- Job of this skill: given one offer and the reader's real facts about it and its customers, write a conversion-focused video script or long sales post in the source's eighteen ordered beats, and produce the run record of F3.
+- Scope statement: the script for one offer, in the source's beat order. Not filming or editing (Row 4 lines own production), not ad operation or budget (Row 8 lines), and not the landing page the script points to (SK-EX-LP-BLUEPRINT owns page sections). The script is delivered as text; what the reader does with it is outside this skill.
+- Disposition of the other Row 6 entries (recorded here per the build queue and gap inventory A9): Q06-02 is the cold email survivor, SK-EX-COLD-EMAIL, already built, with Q06-05 inside it as its template appendix; neither is rebuilt here. Q06-01 is this skill. Q06-03, Q06-04, Q06-06, Q06-07, and Q06-08 convert separately as their own lines in this batch.
+
+## F2 Source pin and evidence discipline
+
+Pinned source, held locally:
+
+1. X post by DTC Midas (@DTCMidas), 2026-11-09, https://x.com/DTCMidas/status/2119807201862697200. Popularity as read 2026-12-21: 629 saves, 14 reposts, 1 quote, 347 likes, 15,180 views (the held block carries the quote count; the queue entry omits it, and the block governs). Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters). Queue entry: Q06-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+
+The source's technique, in the source's own order (this is the whole of what the skill may teach). Script the piece in eighteen ordered beats:
+
+(1) Hook: "Do you have {problem}?" + "keep watching"; (2) Symptoms; (3) Impact on daily life; (4) Current belief callout ("that's just normal because..."); (5) Failed alternatives; (6) Emotional low point; (7) Authority intro; (8) Problem mechanism; (9) Cost of inaction; (10) Solution mechanism; (11) Product reveal; (12) Results timeline; (13) Objection handling; (14) Social proof; (15) Main desired outcome; (16) Urgency; (17) Risk reversal; (18) Soft call to action.
+
+- Tools named: none (the author's example was a 4:05 AI animated story; the example's form is the author's, not a step).
+
+The queue's Caution, carried as a governing adaptation rule of this skill (labelled here as the discovery record's caution, not as a source beat): the formula is designed for a 4-minute direct-response DTC ad; small local shops compress it into 30 to 60 seconds and avoid exaggerated medical or urgency claims. In this skill that means: the run records its target length before drafting, and a local-shop run is drafted at 30 to 60 seconds with the beats compressed, never padded; beats (12) and (16) carry only the reader's real timeline and a real limit, and no medical or urgency claim is written beyond what the reader's offer can truthfully state.
+
+Evidence discipline: the symptoms, failed alternatives, mechanisms, timeline, and proof are the reader's real ones, in the customers' real situation. Social proof that does not exist is recorded as not supplied and beat (14) is recorded as unfilled, never written. A fact the reader does not supply is recorded as not supplied and never filled.
+
+## F3 MANDATORY OUTPUT RULES
+
+<!-- BEGIN OUTPUT SPEC -->
+The output is one run record with the following fields in this order, followed by the credit line as the last line. The script itself accompanies the record; the record is what is checked.
+
+Field 1. Offer and length record. The offer as supplied (what is sold, to whom, the problem it answers, the price and the action wanted), each as supplied or recorded as not supplied; and the target length recorded before drafting (the source's 4-minute form, or the caution's 30 to 60 second compression for a local shop). No offer record, no run.
+
+Field 2. Beat record. All eighteen beats in the source's order, each with the script lines as written, or the beat recorded as unfilled with the reason. Beat (1) follows the source's hook form. Beats (8) and (10) state the problem mechanism and the solution mechanism as the reader's real ones. Beat (12) states only a real timeline. Beat (14) carries only real social proof. Beat (16) states only a real limit, under the F2 caution rule. Beat (17) states only a risk reversal the reader actually offers.
+
+Field 3. Compression record. Where the caution's compression was applied: which beats were shortened or merged to reach the recorded length, named one by one. A beat merged away silently is a failed run; a beat that could not be compressed truthfully is recorded here, not forced.
+
+Field 4. Hold and open line. Every beat unfilled, every fact not supplied, and every caution-rule adaptation made, listed plainly.
+
+出典行：最後に次の1行をそのまま書く。
+出典：AID「SK-EX-AD-SCRIPT-18 問題からオファーへの18ビート広告台本」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-09、保存629件）であり、外部の著者の理論ではない。18ビートの順序は投稿のままに記し、発見記録の注意（短縮と誇張表現の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+
+- CL1. Does Field 1 record the offer's facts as supplied or as not supplied, and the target length before drafting?
+- CL2. Do all eighteen beats stand in the source's order, each written or recorded as unfilled with its reason?
+- CL3. Does beat (1) follow the source's hook form?
+- CL4. Are beats (12), (14), (16), and (17) free of any invented timeline, proof, limit, or guarantee?
+- CL5. Does Field 3 name every compression or merge, with none made silently?
+- CL6. Does Field 4 name every unfilled beat and unsupplied fact?
+- CL7. Is the credit line exact and last?
+
+## F5 Exclusions
+
+Inventing symptoms, proof, timelines, urgency, or a risk reversal the reader does not offer; exaggerated medical or urgency claims (the caution rule); reordering or dropping beats silently; filming, editing, or placing the ad; writing the landing page; presenting the caution rule as a source beat.
+
+## F6 No additions rule
+
+Only the F3 output, in the F8 layers. The one adaptation admitted is the queue's Caution, carried at F2 as a governing rule and labelled as the discovery record's caution. No other beat, tactic, or step enters.
+
+## F7 Deviation classes
+
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number stated without its F2 locator; D19 on the source's hook form and beat names, carried in the source's own terms.
+
+## F8 Reader layers
+
+Order: ① the governing box (the F1 header facts and the F2 caution note in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the run to the reader in plain words; it never adds a beat the source does not have.
+
+## F9 Internal self-check gate
+
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+
+No test pack exists yet for this line. The first judged run builds one from a worked run on a fictional small-shop offer, and records it beside this skill before the line is offered.
+
+## F11 No leakage
+
+No queue IDs, save counts, gate language, or builder commentary in the reader-facing script or record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+
+## F12 Custody
+
+New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+
+## Section W: weekly update (execution layer)
+
+This skill sits on advertising practice and claim rules that move. Its last-checked date is in F1. A weekly refresh re-checks: the source post itself for edits; the claim rules a Japanese ad must meet （景品表示法， medical and urgency claim rules) as they stand that week; and whether the platforms the script is made for still take the recorded lengths. Moved ground means a new version of this skill and a fresh fidelity check; a beat the rules no longer allow is marked dated and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
+
+## Procedure
+
+Order of work: record the offer and the target length (Field 1); write the eighteen beats in the source's order from the reader's real facts (Field 2), applying the F2 caution rule as each beat is reached; record every compression (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build.

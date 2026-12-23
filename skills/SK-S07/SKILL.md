@@ -1,0 +1,67 @@
+# SKILL: SK-S07 Hook Testing on Social v0.1.2
+
+## F1 Header block
+FW ID: SK-S07 | Framework: Hook testing on social (experiments) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S07 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-S07/master.md | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's seven-field hook test output at F3, for one test, plus the plain block at F8. It is the small, honest social hook test: same piece, same platform, one changed element, a measure written down before the run, counts reported at their own size with window and source, and a verdict that never exceeds what the counts support. It is not formal experiment design: the FW-EXP family owns powered designs, allocation rules, and statistical stopping rules, and this skill imports none of them. The measure is written before the run under the WF-07 pre-launch observables rule; a measure chosen afterwards is not a measure and the test does not run. Any lesson drawn from a verdict passes through the SK-S06 comparability gate; this skill hands verdicts to that loop and records no lessons itself. Completion and comprehension, where both exist, are separate counts and are never merged. No winner is declared from a difference inside the counting step, and a single run supports at most a provisional winner. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the entrant texts the entry names, which are not held.
+
+## F2 Source pin
+Pin: AID Skills Map v0.3, Part C entry S-07, with Part A skill 18 as its parent, held locally and read first-hand. Labels: [A] Map-held, [AID] local design. Absent evidence: "not in inputs" for input gaps, "not supplied" for source gaps. Credit AID only; no external author. Not held: A/B testing (FW-EXP-001), Multi-Armed Bandits (FW-EXP-004), Sequential testing (FW-EXP-015), any published method for platform reach variation.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Test card, written before the run: the piece identified with its body held identical across variants, the one platform, each hook variant as its exact text, the one changed element named, everything else held the same named item by item, and the measure written down before the run (the primary figure and its exact definition, its denominator or unit, the window, the source the counts will be read from, the counting step, the minimum run size set before the run, and the decision rule set before the run); a card with no pre-written measure, no counting step, or no decision rule is marked not runnable, and the test does not run.
+Field 2. Run record: what actually ran, variant by variant, with every count copied exactly as the named source states it, at its own size, with its window and source; completion counts and comprehension counts, where both exist, stated as two separate counts and never merged; any way the run differed from the card (a changed element beyond the one named, a different window, a missing variant) named here, and no count supplied, recounted, or re-measured here.
+Field 3. Comparability check: whether the comparison is like with like, stated item by item (same piece, same platform, one changed element, same window or a stated window difference, same figure definition and source); a comparison across different pieces or different platforms, a run with more than one changed element, or a measure that was not written before the run is marked not comparable, and no verdict may rest on it.
+Field 4. Reading against the pre-written measure: the difference between variants on the primary figure, stated with its denominator or unit, set against the counting step and the decision rule from Field 1; a difference inside the counting step is stated as inside the counting step; completion and comprehension readings stated separately where both exist, with no combined reading formed from them; no cause for a difference is stated unless an input states it.
+Field 5. Verdict: one verdict, provisional winner (naming the variant, the piece, and the platform, at provisional strength only, because a single run proves nothing), no winner (the counts do not separate the variants under the pre-written rule), or invalid and refused (the test cannot support any verdict), with the reason tied to Fields 1 to 4; a verdict may never exceed what the run size and the counting step support.
+Field 6. Refused claims and next evidence: each claim that was made or suggested but is refused (a winner from an unlike comparison, a winner from a difference inside the counting step, a settled rule from a single run, a merged completion and comprehension figure, a cause no input states), quoted or summarised as claimed, with its reason and the evidence that would be needed before it could be considered again, stated as evidence-gathering steps only (what to run again, hold the same, or count separately next time); no content, calendar, or strategy decision is made here, and whether a provisional winner is used again is its owner's decision, named as the owner's and not made here.
+Field 7. Handoff to the learning loop: the verdict, its strength, its scope (this piece, this platform, this window only, unless Field 3 supports wider, which a single test never does), and its limits, stated as a handoff to SK-S06 for any lesson decision; this skill records no lesson itself, and a verdict with no comparable base is handed over as no lesson material, with its refusal reason attached.
+Credit line, written exactly as the last line of every output: Source: AID, Hook Testing on Social, 2026. Credit AID only.
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- HT1. Was the test card written before the run, with the piece, the one platform, each hook variant as its exact text, the one changed element, and everything held the same, all named?
+- HT2. Does the card carry the full pre-written measure: the primary figure and its definition, denominator or unit, window, source, counting step, minimum run size, and decision rule, none of it written or rewritten after the counts were seen?
+- HT3. Are all counts in Field 2 copied exactly as the named source states them, at their own size, with window and source, and is no count supplied, recounted, or re-measured?
+- HT4. Are completion and comprehension, where both exist, stated and read as two separate counts everywhere, with no merged figure formed or relied on in any field?
+- HT5. Was the comparison tested in Field 3 item by item before any verdict, with unlike pieces, unlike platforms, extra changed elements, and after-written measures marked not comparable?
+- HT6. Is the difference in Field 4 read against the counting step and the pre-written decision rule, with a difference inside the counting step stated as separating nothing, and no cause stated that no input states?
+- HT7. Does the verdict in Field 5 stay at or below what the run size supports (a single run at most a provisional winner, scoped to this piece, platform, and window), and does Field 6 refuse every stronger claim with its reason and the evidence that would reopen it, as evidence-gathering steps only?
+- HT8. Is there no formal experiment design rule, no recorded lesson, no whole-round report, and no decision made in an owner's place anywhere in the output; and is the verdict handed to SK-S06 in Field 7 with its strength, scope, limits, and any refusal reason attached?
+
+## F5 Exclusions
+Formal experiment design of any kind (powered designs, allocation rules, significance thresholds, sample size formulas, bandit or sequential stopping rules, all FW-EXP family territory and none of it held); winners from unlike pieces, unlike platforms, or more than one changed element; measures, minimum run sizes, or decision rules written or rewritten after the counts are seen; winners from differences inside the counting step; settled hook rules from a single run; merged completion and comprehension figures; causes no input states; lessons recorded inside this skill; whole-round reporting; content, calendar, and strategy decisions made inside the test; a weaker winner substituted for a refused claim.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A provisional winner, a no winner verdict, and a refusal are complete outputs.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the seven fields, D17 on any verdict stated without its Field 1 card and Field 3 comparability finding behind it, D19 on every count (must trace to the named source, never to the test), D20 on uniform care across cases, including the refusal case, where the disciplined output is the one that names no winner.
+
+## F8 Reader layers
+Order: first three lines, then the full output (Fields 1 to 7), then the plain block at the end, then the credit line last. First three lines in plain words, at most 2 numbers. Plain block in its standard shape: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. At most 3 jargon terms in the reader layers, explained at first use; a counting step is explained as the smallest difference counting itself can produce, and a provisional winner as the variant ahead in this one test only.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+
+## Procedure
+Master section 7 order: write the card in full before the run or stop, run only what the card states, copy the counts exactly with window and source and the capture kinds separate, test comparability item by item, read the difference against the counting step and the pre-written rule, give the verdict at no greater strength than the base supports, refuse failing claims with the evidence needed named, hand the verdict to the learning loop.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-S07-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,79 @@
+# SKILL: FW-TI-009 Value Proposition Canvas v0.1.2
+
+## F1 Header block
+FW ID: FW-TI-009 | Framework: Value Proposition Canvas | Author credit: Alexander Osterwalder, Yves Pigneur, Greg Bernarda, and Alan Smith, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-009 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Osterwalder et al., Value Proposition Design: How to Create Products and Services Customers Want (Wiley, 2014), Introduction and Canvas part (printed pp. 6 to 51) read first hand; Strategyzer AG, The Value Proposition Canvas Instruction Manual, used as a labelled cross-check [P]. No element of this skill rests on the book's Design, Test, or Evolve parts, which were not read in this lane.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a focused Value Proposition Canvas for one named customer segment and one offer, specified at F3. It ranks the segment's jobs, pains, and gains, maps the offer's products and services, pain relievers, and gain creators against them item by item, states which top items are addressed and which are forgone, states the fit stage at the level its evidence supports, and names the customer tests still owed. It does not design a whole business model, write a slogan or positioning statement, set a price, or promise sales, revenue, or adoption. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the profile writing, ranking checks, fit checks, and customer tests the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Osterwalder, Pigneur, Bernarda, and Smith, Value Proposition Design, Wiley, 2014, ISBN 978-1-118-96805-5 (paper); text layer read 2026-12-20 through the retrieved book record, Introduction and sections 1.0 to 1.3 (printed pp. 6 to 51) in full. Cross-check [P]: Strategyzer AG, The Value Proposition Canvas Instruction Manual (assets.strategyzer.com), read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric fit threshold, conversion rate, or effect size is supplied by the pinned source, and no run states one; ranks are ordinal only, and counts in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の顧客層を1つだけ名前で書く（混ぜている場合は分割した層の名前）、対象の商品やサービスの名前、決める人の名前、適用を始める日。企業向けで関係者が複数いる場合は、主に対象とする関係者を書き、別の関係者は別のキャンバスが要る旨を書く。
+2. 決めること：順位の高い用事、最も強い困りごと、欠かせない望みの中から、どれに応え、どれに応えないかを一文で書く。やらないことも同じ行に書く。売れる見込みを結論にしない。
+3. 顧客プロファイル：用事、困りごと、望みを分けて書く。用事は、実用の用事、人からどう見られたいかという用事、気持ちの用事に分け、買う人・一緒に作る人・手放す人の補助的な用事があれば添える。用事には状況と重要度（高い順）を書く。困りごとは、用事の前・途中・後のどこで起きるかと、強さ（最も強い順）を書き、抽象語ではなく測れる形で具体的に書く。望みは、必須・期待・希望・予想外の4種類に分け、欠かせなさ（欠かせない順）を書く。各項目に、根拠の状態（お客さんから聞いた・観察した事実か、まだ確かめていない想定か）を付ける。想定の項目は「未確認」と書く。
+4. バリューマップ：この顧客層向けの商品やサービスだけを挙げ、欠かせなさの順を付ける。困りごとを和らげる働きは、和らげる先の困りごとを名前で指して書く。望みを生む働きは、生む先の望みを名前で指して書く。和らげる働きと生む働きの欄に、商品やサービスそのものを書かない。
+5. 適合の判定：和らげる働きと生む働きの1つずつについて、指した先の用事・困りごと・望みと合っているかを確かめ、合っているものに印を付ける。順位の高い困りごとと望みで、応えられていないものを名前で挙げる。応えないと決めたものは、その旨を書く。適合の段階は、正直に書く：紙の上での適合（課題と解決の適合）までしか言えない場合はその旨を書き、市場での反応の証拠がない段階を「市場適合は未確認」、収益の証拠がない段階を「事業モデル適合は未確認」と書く。
+6. 検証：未確認の項目と、順位の高い項目のうち根拠の弱いものについて、お客さんに確かめる方法（聞く、観察する、試してもらうのどれか）、確かめられたと言える証拠、違っていた場合に直す項目を書く。検証が済むまで、適合は想定である旨を明記する。
+7. やらないこと：このキャンバスで扱わないものを名前で挙げる（例：事業モデル全体の設計、価格や売上の約束、別の顧客層の混入、すべての困りごとと望みへの対応）。
+8. 記録の項目：顧客層、版の日付、項目ごとの根拠の状態、順位、応えた項目と応えなかった項目、適合の段階、検証の結果。この項目で記録する、と書く。
+9. 出典行：最後に次の行をそのまま置く。
+出典：Alexander Osterwalder、Yves Pigneur、Greg Bernarda、Alan Smith『Value Proposition Design: How to Create Products and Services Customers Want』（Wiley、2014年）。Value Proposition Canvasは、顧客プロファイルとバリューマップの適合を確かめるための道具である。
+<!-- END OUTPUT SPEC -->
+The nine items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象の顧客層が1つだけに絞れているか。企業向けで関係者が混ざっている場合、主に対象とする関係者が書け、別の関係者は別のキャンバスと書けているか。
+2. 用事が、実用・人からどう見られたいか・気持ちの3種類に分けて書けているか。状況と重要度の順位が付いているか。
+3. 困りごとが、用事の前・途中・後と強さの順位とともに、測れる形で具体的に書けているか。望みが、必須・期待・希望・予想外の4種類と欠かせなさの順位とともに書けているか。
+4. 項目ごとに根拠の状態が付いているか。確かめていない項目は「未確認」と書けているか。
+5. 商品やサービスが、この顧客層向けのものだけに絞れ、今あるものと将来のものが分けて書けているか。
+6. 和らげる働きの1つずつが、和らげる先の困りごとを名前で指しているか。生む働きの1つずつが、生む先の望みを名前で指しているか。その欄に商品やサービスそのものが書かれていないか。
+7. 順位の高い困りごとと望みで、応えられていないものが名前で挙がっているか。応えないと決めたものが書けているか。すべての項目に応えようとしていないか。
+8. 適合の段階が、証拠の段階に合わせて書けているか。紙の上での適合を、市場での適合として見せていないか。
+9. 未確認の項目と根拠の弱い順位の高い項目について、確かめる方法と、違っていた場合に直す項目が書けているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+The Business Model Canvas as a whole (channels, relationships, resources, partners, revenue, and costs are never designed); jobs-to-be-done as a separate imported theory (only the book's own jobs treatment is used; no external jobs framework, outcome formula, or interview system is imported); positioning statements, slogans, and advertising copy; pricing, sales forecasts, and market sizing; persona and demographic profiling as a substitute for a jobs, pains, and gains profile; customer research execution itself (interviews and experiments are named as tests, never run inside an output); guaranteed outcomes of any kind (no sale, revenue, or adoption result is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes an advertisement, sets a price, or claims a fit stage above the evidence named in the output.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing a separate jobs theory or a whole business model design); D10 and D11 bind on the nine F3 items in order, in particular the per item evidence states, the item level fit check, and the fit stage hold; D17 binds on any fit or ranking declared settled without its evidence state; D19 binds on invented customer facts, invented ranks, and any promised sales figure; D18 binds on the profile and map boundary (customer side observed, offer side designed; the two are never blurred).
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not claim customers will buy from a filled canvas; do not try to answer every pain and gain); at most 2 numbers.
+② The framework output: the nine F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 顧客プロファイル is お客さんの用事・困りごと・望みを書き出したもの at first use, then used consistently; バリューマップ is 自分の商品がその困りごとや望みにどう応えるかを書き出したもの; 適合 is 商品の応え方が、お客さんの困りごとや望みと合っていること. Where the framework output marks an item 未確認 or a fit stage 未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Name the one segment and the one offer; if the brief mixes segments or, in B2B, stakeholders with different profiles, split first and state which canvas this output is. Build the customer profile before looking at the offer: jobs first (functional, social, and personal or emotional kinds, plus supporting buyer, cocreator, and transferrer jobs where they exist, with context), then pains around the jobs (before, during, and after; concrete, in the customer's own measure), then gains (required, expected, desired, and unexpected). Rank jobs by importance, pains by severity, and gains by relevance, from the customer's perspective; a rank resting on assumption is marked 未確認 and enters the test list. Build the value map for this segment only: products and services ranked essential to nice to have, present and future marked apart; then one pain reliever per addressed pain and one gain creator per addressed gain, each naming its target; products and services themselves never appear inside the reliever or creator fields. Choose the forgo list from the top items the map will not address and write it plainly. Check fit item by item with check marks; list the unaddressed top pains and gains; state the fit stage honestly (paper fit only, unless the stage's own market or business model evidence is named in the output). Write the test list: each unconfirmed or weakly evidenced top item, its method (ask, observe, or let customers try), the evidence that would confirm or refute it, and the canvas item that changes if refuted. Branches: the owner asks for every pain and gain to be addressed, the output records the request, keeps the focus, and writes the rest to the forgo list; the segment cannot be named as one group, the output is the segment split and no canvas is drawn.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-009-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

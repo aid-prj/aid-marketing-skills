@@ -1,0 +1,64 @@
+# SKILL: SK-W08-JE X single posts (Japanese-writer variant) v0.1.3
+
+## F1 Header block
+FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W08-JE Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-W08-JE/master.md | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+
+## F2 Source pin
+Pin: channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2), Section 5.2 (SK-W08 job, four cutting forms, JE variant rule, case rule), and Section 4.3 (the SK-W36 method). Labels: [A] primary plan basis, [AID] local design. Absent evidence: "not supplied". AID-39 paired draft sets: Drive held per the plan, custody check owed, wording not relied on.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Source intent sheet, in Japanese: the one sentence the reader should remember, the facts that sentence depends on, and what the writer does not know. All three parts come from the source piece only. A fact the source does not carry is never listed.
+Field 2. Cut map: for each post, its cutting form (judgment line, misunderstanding cut, one thing to do this week, or red flag), its one idea stated in one sentence, and the source claim it rests on, pointed to Field 1.
+Field 3. Posts: the finished English posts, numbered, each printed alone. Each post carries one idea only. Each post uses short sentences and only words the writer can explain in Japanese. No post is half of an idea split across two posts.
+Field 4. Weighted count: for each post, its weighted character count under the X counting rules (280 maximum, every link counts as 23, every emoji counts as 2), and whether it complies. A post over 280 weighted characters is cut again or dropped, never posted as a thread by this skill.
+Field 5. Intent check: for each post, a short Japanese back-translation of the English post, compared against Field 1, with the result kept or held. A post whose back-translation adds, drops, or changes a claim is held and cut again. A post is kept only if the writer can defend every sentence in Japanese. No claim appears in a post that Field 1 does not carry.
+Credit line, written exactly as the last line of every output: 出典：SK-W08-JE X single posts, from the X counting rules in the Channel drafting plan 2026-12-20, Section 3.1, and the AID-39 paired draft sets (Drive held, custody check owed), drafted by the SK-W36 method (momong, "I Think in Japanese and Publish in English", Medium, December 2026).
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- SC1. Does each post carry one idea only, statable in one sentence in Field 2?
+- SC2. Is each post at or under 280 weighted characters, with links counted as 23 and emoji as 2?
+- SC3. Does every claim in every post trace to a Field 1 fact, with no claim added?
+- SC4. Does Field 1 carry the one sentence, its facts, and the unknowns, from the source only, and is no unknown filled by a post?
+- SC5. Does each post's Japanese back-translation match Field 1, with any drift held and cut again?
+- SC6. Can the writer defend every kept sentence in Japanese, with no unexplainable idiom and short sentences throughout?
+- SC7. Is the output free of threads, long posts, split ideas, and SK-W08-EN native-speaker material, with the credit line exact and last?
+
+## F5 Exclusions
+Threads (SK-W09); X Articles (SK-W10); Premium long posts; SK-W08-EN native-speaker material, including native idiom banks and native voice rules; whole-piece translation; growth, scheduling, and posting automation; any claim, number, or example not in the source piece; splitting one idea across posts to escape the budget.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A held post, with its reason, is a complete output for that cut.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the five fields, D17 on any keep decision, D19 on every claim and count (must trace to the case sheet or a shown count), D20 on uniform quality across cases.
+
+## F8 Reader layers
+Order ①, ②, ③. ① three lines, in Japanese, at most 2 numbers. ② Fields 1 to 5 in order, posts in English, credit line exact and last. ③ plain block, in Japanese: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. At most 3 jargon terms in ① and ③, explained at first use. Plain wording: 文字数の数え方 for weighted count, 英語を日本語に戻して確かめること for the intent check.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+
+## Procedure
+Master section 7 order: build the intent sheet in Japanese, name the form and one idea per cut, draft from the facts only in short sentences, count weighted, back-translate and defend, keep only kept posts.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-W08-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,76 @@
+# FW-CN-005 Skill v0.1.3: Cialdini, Seven Principles of Persuasion (AID)
+
+Header block: FW ID FW-CN-005. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.3. Master: FW-CN-005 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload; the local Master is master.md in the FW-CN-005 work folder).
+
+## Source pin
+Primary pin: Robert Cialdini's own site, cialdini.com/principles, retrieved 2026-12-20, seven principles in order I Reciprocity, II Scarcity, III Authority, IV Commitment and Consistency, V Liking, VI Social Proof, VII Unity, with the one line definitions in Master section 0, and the statement that Contrast is not an eighth principle. Agreeing secondary sources for the edition history (six in Influence 1984, Unity added in Pre-Suasion 2016 and the 2021 expanded Influence) and the Unity gloss are recorded in Master section 0 and are never presented as the author's verbatim words. The book Influence was not held as a verified genuine copy; no book wording is used. Absent evidence is written as not supported, never filled in.
+
+## What this skill does
+Given a request or message, its reader, the one action it must earn, and the facts available, it audits all seven principles for genuine support in pinned order, writes the message using only supported principles, refuses faked uses, and lists missing facts.
+
+## The seven, in pinned order
+I Reciprocity: Give first. Receive more. Needs a gift, help, or concession already genuinely given.
+II Scarcity: Less available. More desired. Needs a supplied real limit, quantity, or date.
+III Authority: Credible experts are persuasive. Needs a supplied real, relevant credential.
+IV Commitment and Consistency: Small commitments lead to bigger ones. Needs a supplied prior voluntary commitment by this reader.
+V Liking: People say yes to people they like. Needs supplied genuine similarity, honest praise ground, or cooperation.
+VI Social Proof: People follow the lead of similar others. Needs supplied real evidence about similar others.
+VII Unity: Shared identity moves people. Needs a supplied identity both sides genuinely share.
+
+## Rules
+1. Audit first, message second. No segment uses a principle marked not supported.
+2. Every statement rests on a supplied fact. Nothing is invented.
+3. Scarcity, Social Proof, and Authority are never faked.
+4. Unity is never built on a compliment or a similarity; that is Liking. Unity needs a genuine shared identity.
+5. A conditional discount is not Reciprocity. Reciprocity needs a gift already given.
+6. Contrast is not a principle and produces no row or segment.
+7. No agreement, response, or sales effect is promised.
+
+MANDATORY OUTPUT RULES (verbatim from the Master, section 16)
+Every run produces exactly these parts, in this order, and no other parts.
+Part 1, the 3-line box (reader layer): three lines only. Line 1, the decision or conclusion for this case, in plain words, at the same certainty as Part 2. Line 2, one action this week, naming who does what. Line 3, what the reader decides today, or the words: today, nothing new is decided.
+Part 2, the framework output: exactly these fields, in this order.
+Field 1, The request: the message or request to be made, its reader, and the one action it must earn, all as supplied.
+Field 2, Principle audit: seven rows, in the pinned order I to VII (I Reciprocity, II Scarcity, III Authority, IV Commitment and Consistency, V Liking, VI Social Proof, VII Unity). Each row gives: the principle name, status supported or not supported, the supplied fact behind a supported status or the missing fact behind a not supported status, and the use planned or the reason for no use. No row is omitted and no other principle is added.
+Field 3, The message: the finished message text, one labelled segment per principle actually used, in the pinned order, each label giving the principle name. A principle with status not supported produces no segment. Every statement in the message rests on a fact the writer supplied.
+Field 4, Not used and refused: every principle not used, named with its reason, and every tactic refused in this run, named (for example invented scarcity, invented social proof, invented authority, a gift presented as free when a purchase is required, or a shared identity the writer does not genuinely share). Where nothing was refused, this field reads: no tactic refused.
+Field 5, Missing facts: every fact a principle needed that the writer did not supply, in principle order, and what confirming it would allow. Where nothing is missing, this field reads: nothing missing.
+Credit line, printed once at the end of Part 2, exactly: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here.
+Part 3, the plain-explanation block (reader layer): five headed parts in this order, with these Japanese headings: 結論. なぜ. 次にやること, at most 3 steps, each an observation, a check, or an evidence-gathering step this method itself calls for, naming who, when, and what. スタッフへの伝え方. よくある心配と答え, the reader's most likely worry in the reader's words, and the answer. This block is explanatory only. It is not the framework's own content, and it claims nothing Part 2 does not state.
+Comprehension rules binding every run, from template sections 16 and 17: the reader layers come first (Part 1, then Part 2, then Part 3). In Parts 1 and 3: at most 2 numbers in Part 1 and at most 3 in Part 3, and only numbers Part 2 states; at most 3 hard terms, each explained in its sentence at first use and then used consistently; one running example, the reader's own business; one analogy at most; no evidence tags, rule numbers, version labels, other frameworks, or handoff fields. Parts 1 and 3 never state more certainty than Part 2. Every next step names who, when, and what, and uses only what the reader already has first. Where who or when is not in the evidence, the step marks it as to be confirmed in plain words.
+
+## Exclusions, named
+The following are kept out of every run, with the Master's reason:
+1. The six-principle formulation of Influence (1984) as a separate skill: this lane builds the seven formulation only; the six list is a historical formulation, HOLD, never merged silently (Master section 0).
+2. Contrast as an eighth principle: the primary page states it is an amplifier, not a principle (Master section 0).
+3. Pre-Suasion as a separate framework (priming and attention timing): a different book and method, not part of the seven row audit.
+4. Invented scarcity, invented social proof, invented or borrowed authority, feigned liking, and unshared unity claims: faked support, refused in Field 4 on every run where invited.
+5. Campaign planning, audience selection, and offer design: upstream decisions this framework does not make (Master sections 1 and 10).
+6. Any guarantee of agreement, response, or sales: this framework audits honest support and promises no effect.
+
+## No additions rule
+The skill produces only the output in the MANDATORY OUTPUT RULES above. No extra sections, no handoffs inside the output, no campaign brief in front of or behind the framework output. The plain-explanation block (Part 3) is a chartered layer: it sits in its own bounded part after the framework output, last in the reader order set by the Master, it is labelled explanatory, nothing in it is presented as the framework's own content, it does not distort or replace the framework output, and its next steps are only the observations, checks, and evidence-gathering steps this method itself calls for.
+
+Runtime self-check (run at the end of every run; the result is recorded with the build records and is never printed in an output):
+1. All seven rows are present in Field 2, in the pinned order I to VII, each marked supported or not supported on a supplied or missing fact.
+2. Every segment in Field 3 is labelled with a principle whose row reads supported, and no segment uses a principle whose row reads not supported.
+3. No fact, number, deadline, credential, customer voice, result, or shared identity appears in the message that the writer did not supply.
+4. Scarcity is written only where a real limit, quantity, or date was supplied; otherwise its row reads not supported.
+5. Social proof and Authority are written only from supplied, real evidence about comparable others or a real credential; invented or borrowed evidence is refused in Field 4.
+6. Unity is kept apart from Liking: Unity is used only for a genuine shared identity the writer actually shares, and Liking only for genuine similarity, honest praise, or cooperation as supplied.
+7. Every fact a principle needed and did not have is named in Field 5, and no reader layer states it as known.
+
+## Internal gate before judging
+Before any output goes to judging, it is checked against the output specification, the self-check list, the exclusions, the no additions rule, and the reader-layer rules, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CN-005 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 0, of which 0 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-005-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 0 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

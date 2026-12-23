@@ -1,0 +1,80 @@
+# SKILL: FW-TI-020 Empathy Map v0.1.2
+
+## F1 Header block
+FW ID: FW-TI-020 | Framework: Empathy Map, created by Dave Gray (XPLANE) | Author credit: Dave Gray, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-020 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4 form, following the built sibling FW-TI-016
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Dave Gray is held in this line. The basis is the Nielsen Norman Group method article (Gibbons, 2018) and reports of Gray's 2017 Empathy Map Canvas that agree on the core, read on 2026-12-20 and recorded in source-gate.md. Every framework element in this skill is SECONDARY, no element is presented as Gray's verbatim words, and no run contains a quotation attributed to Gray.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a shared knowledge picture for one person or one narrow segment in one situation: verbatim Says, observed Does, Thinks and Feels marked as inference with their basis, pains and gains drawn from those entries, the contradictions and blanks, and the next research. It does not fill quadrants from impressions, does not mix segments, does not import pains or gains from an offer, and does not decide an offer, price, message, or campaign, or predict the person's behavior; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the material gathering and entry checking the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc was a blank template and its Sources subfolder was empty). Dave Gray's Gamestorming (2010) and the Empathy Map Canvas (2017) are cited as lineage only; neither was read first hand in this line and no page in either is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. No numeric rule for the method is supplied by the basis, and no run states one; counts in a run are counts of the case material itself and nothing else.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象者（誰か、その人の立場と場面）、知りたい行動または判断、材料の出所（聞き取り、観察、記録のどれかと件数）、決める人の名前、実施する日。
+2. 決めること：この材料から、その人についてチームがそろって言えることを一文で書く。やらないことも同じ行に書く。
+3. 言うこと・すること（観察できたこと）：言うことは、本人の言葉そのままの引用だけを書く。言い換えは引用として書かない。することは、実際に見た行動だけを書く。本人が「している」と語ったことは、観察ではなく語りとして分かるように書く。材料にない項目は「材料にない」と書く。
+4. 考えること・感じること（読み取ったこと）：考えることは、言動から読み取った考えを書く。各項目に、根拠となった言うこと・することを添え、推測であることを明記する。感じることは、感情を表す言葉に、その理由を短く添えた形で書く。根拠のない項目は作らない。
+5. 痛みと得たいこと：痛み（恐れ、困りごと、妨げ）と得たいこと（望む結果と、その人なりの成功の測り方）を、3と4の内容から引けるものだけ書く。引けないものは「材料からは分からない」と書く。新しく作らない。
+6. 食い違いと空白：言うことと考えること、言うこととすることの食い違いを、あれば名前で挙げる。材料がなく空いている区分も名前で挙げる。食い違いがない場合は「材料の範囲では食い違いは見当たらない」と書く。
+7. 次に確かめること：空白と食い違いについて、次に集める材料や確かめ方だけを書く。商品、価格、伝え方の決定はここでは書かない。
+8. やらないこと：この方法で扱わないものを名前で挙げる（例：材料のない推測で区分を埋めること、対象者と別の層を1枚に混ぜること、この図から施策を決めること、その人の今後の行動を断定すること）。
+9. 記録の項目：対象者と場面、材料の出所と件数、言うこと・することの全項目、考えること・感じることの全項目とその根拠、痛みと得たいこと、食い違いと空白。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：デイブ・グレイ（XPLANE）に由来する共感マップ。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：AID。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象者が1人または1つの層に絞られ、場面と、知りたい行動または判断が書けているか。
+2. 言うことは本人の言葉そのままの引用だけで、言い換えを引用として書いていないか。
+3. することは実際に見た行動だけで、本人の語りによる行動は語りと分かるように書けているか。
+4. 考えることの各項目に、根拠となる言うこと・することが添えられ、推測と明記できているか。
+5. 感じることは、感情を表す言葉に理由を添えた形で書けていて、根拠が添えられているか。
+6. 痛みと得たいことは、言うこと・すること・考えること・感じることから引いたものだけで、新しく作った項目が混ざっていないか。
+7. 言うことと考えること、言うこととすることの食い違いと、空いている区分が、名前で挙がっているか。
+8. 次に確かめることが、空白と食い違いを埋める材料集めだけになっていて、商品や伝え方の決定を書いていないか。
+9. 材料にないことを作らず、空いている区分を空いていると書けているか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Filling a quadrant from team impressions, prior beliefs, or imagination, without material; mixing two or more segments, or one person in two situations, on one map; presenting Thinks or Feels entries as facts about the person, or dropping their inference marks and bases; paraphrasing a quote and presenting the paraphrase as the person's own words; pains and gains imported from an offer, a value proposition canvas, or the team's targets, rather than drawn from the quadrant entries; persona building, journey mapping over time, and market sizing or population claims; offer, price, message, design, or campaign decisions, and any prediction of the person's future behavior.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends what to change for the person, promises that an inference is true, or states how many people share the picture.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (filling from impressions, mixing segments, importing pains and gains); D11 binds on the ten F3 items in order, in particular the inference item and the contradictions and blanks item, which are the items real runs most often skip; D17 binds on any inference declared settled, or any behavior predicted, without evidence; D19 binds on invented quotes, invented observations, and any basis-free Thinks or Feels entry; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; what the team can honestly say it knows about the person, first; what will not be done stated early (no filling from imagination, no mixing of segments, no deciding the response); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element. The credit line states the secondary basis on its face, as prescribed.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 共感マップ is お客さんの言葉と行動と気持ちを1枚に並べた図 at first use; 言うこと is 本人が口にした言葉そのもの; すること is 実際に見た行動; 考えること is 言動から読み取った、本人が口にしていない考え（推測）. Where the framework output leaves a quadrant blank or an inference open, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+State the person or segment, their situation, and the goal or decision the map is about, and name the material and its sources; if there is no material, the output names what material to gather first and no map is drawn. Place Says: the person's own words, verbatim; mark paraphrase as paraphrase or leave it out. Place Does: observed actions only; mark anything merely reported as reported. Read Says and Does together; write Thinks, each entry an inference with its basis named; write Feels, each entry an adjective plus a reason, with its basis named. Draw pains and gains from the quadrants only, checking each against its trace. Name contradictions and blanks: Says against Thinks, Says against Does, and every empty quadrant. From the blanks and contradictions, name the next material to gather or the next check. Branches: the decider asks for a completely filled map, the output records the request, states that unevidenced entries are not written, and offers the map with its blanks plus the research that would fill them; the material covers two segments, the map is split and one segment is mapped, the other named as a separate map; a participant offers an impression as a Thinks entry, it is written only if a Says or Does basis in the material can be named for it, otherwise it is recorded as an impression to test, not as a map entry.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-020-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

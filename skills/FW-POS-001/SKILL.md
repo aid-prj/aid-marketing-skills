@@ -1,0 +1,80 @@
+# SKILL: FW-POS-001 Ries and Trout, Positioning v0.1.2
+
+## F1 Header block
+FW ID: FW-POS-001 | Framework: Positioning (Ries and Trout), deciding the one position an offering owns in the prospect's mind | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-001 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Al Ries and Jack Trout, Positioning: The Battle for Your Mind (McGraw-Hill; 2001 edition carrying the 20th Anniversary Edition print text; print ISBN 978-0-07-137358-6, eBook ISBN 978-0-07-170587-5; first edition 1981), read first hand on 2026-12-20: Introduction, Chapters 1, 3, 4, 6, 7, 8, and 24 in the passages the Master cites, Chapters 2, 5, 9, 12, and 23 in part. No element of this skill rests on an unread chapter passage, and no printed page number is claimed except where the chapter's own printed page is visible in the retrieved text layer.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a positioning decision for one named offering, specified at F3. It reads the position the offering already owns from marketplace evidence, draws the category ladder, chooses one target concept and one route, names the competitor, checks the name, fits money to scope, and states the holding terms and refusals. It does not improve or redesign the product, does not set prices, distribution, or media, does not write advertising copy, and never recommends extending a successful name into a different category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the marketplace checks, ladder readings, and consistency checks the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Al Ries and Jack Trout, Positioning: The Battle for Your Mind, McGraw-Hill, 2001 edition as above; text layer read 2026-12-20 through the retrieved PDF record, verified by title page, copyright page, and contents against the edition's bibliographic record. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only number the pinned source supplies is a cited bound on recall (about seven brands in a high interest category, one or two in a low interest one, Chapter 4, citing Dr. George A. Miller); no run states a share, sales, or awareness target, and numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象（商品、サービス、会社、人のどれか）、見込み客は誰か、決める人の名前、適用を始める日。
+2. 決めること：ねらう位置を一文で書く（どの種類の商品・サービスとして思い出される話か、その中で何者として覚えられるか）。やらないことも同じ行に書く。
+3. 今の位置：見込み客の頭の中で対象が今どう思われているかを、市場の側の根拠（聞き取り、売り場での声、既存の調査など、入手の方法と日付）と並べて書く。根拠がまだない項目は「未確認」と書き、確かめる手順を先に置く。社内の希望や自己評価は根拠として書かない。
+4. 種類のはしご：見込み客がその種類の商品・サービスを思い出す順番（はしご）を、段ごとに対象と競合の名前で書く。思い出される数が限られること（高関心の種類でも7つほどまで）を前提に、対象が今どの段にいるか、または、はしご自体がまだないかを書く。
+5. ねらう位置：1つの概念に絞って短い言葉で書く。すでに他社が持っている位置でないこと、広すぎて誰の頭にも残らない位置でないことを確かめて書く。先行者が持つ位置と同じ言葉の言い換えは、ねらう位置として書かない。
+6. 進み方：次のどれか1つを選び、選ばなかった進み方とその理由も書く。(a)その種類で最初になる、(b)新しい種類（新しいはしご）を作ってその最初になる、(c)先行者に対する位置を取る（何番目かを認めて先行者と結びつける）、(d)空いている穴（大きさ、高い価格、安い価格、性別、年齢、使う時間帯、買える場所、よく使う人、のどれか）を埋める、(e)競合の位置を組み替える（競合の見られ方そのものを変える事実を示す。単に「うちの方が良い」と言うだけの比較は進み方として認めない）。
+7. 競合：正面からぶつかる相手の名前と、その相手が持っている位置を書く。先行者の位置が強い場合は、正面攻撃をしないと明記し、回り込む先を項目6と一致させる。対象の強みだけでなく競合の強みと弱みも書く。
+8. 名前：対象の名前が、ねらう位置を伝え始める名前かどうかを確かめた結果を書く。位置を伝えない名前、種類そのものの一般名になってしまう名前、頭文字だけの名前は、その旨を書き、名前を決めるのは誰かを書く。名前の変更そのものはこの出力では決めない。
+9. 裏づけと続ける力：ねらう位置を支える事実（見込み客の側から見て本当だと言えること）を書く。その位置を築いて守るのに足るお金と範囲（地域や客層を絞る場合はその範囲）か、基本の言い方を何年続けるかを書く。足りない場合は、範囲を絞った形で書き直す。
+10. やらないこと：この枠組みで扱わないものと、位置を弱めるのでやらない手を名前で挙げる（例：今の名前を別の種類の商品に広げること、先行者と同じ土俵での正面攻撃、「一番です」とだけ言う言い方、位置と合わない宣伝や見た目）。最後に次の出典行をそのまま置く。
+出典：Al Ries、Jack Trout『Positioning: The Battle for Your Mind』（McGraw-Hill、2001年）。ポジショニングは商品にするものではなく、見込み客の心にするものである。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 今の位置が、市場の側の根拠と並べて書けているか。根拠のない項目は「未確認」とし、確かめる手順が先に置けているか。社内の希望を根拠として書いていないか。
+2. 種類のはしごが、段ごとに対象と競合の名前で書けているか。対象の今の段が、根拠のある形で示せているか。
+3. ねらう位置が1つの概念に絞られ、短い言葉で書けているか。他社がすでに持っている位置や、広すぎる位置になっていないか。
+4. 進み方が1つに決まり、選ばなかった進み方と理由が書けているか。強い先行者への正面攻撃になっていないか。「うちの方が良い」というだけの比較を、競合の組み替えとして見せていないか。
+5. 競合の名前と、その競合が持っている位置が書けているか。対象の強みだけでなく、競合の強みと弱みも書けているか。
+6. 名前の確かめの結果が書けているか。位置を伝えない名前、一般名になる名前、頭文字だけの名前は、その旨と、名前を決める人が書けているか。
+7. ねらう位置を支える事実が、見込み客の側から見て本当だと言える形で書けているか。支える事実のない位置を、願いとしてではなく位置として見せていないか。
+8. お金と範囲が釣り合っているか。足りない場合は範囲を絞って書き直せているか。基本の言い方を続ける期間が書けているか。
+9. やらないことが名前で挙がっているか。同じ名前を別の種類に広げることや、位置と合わない宣伝を、勧める形で書いていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Product development and product improvement decisions (name, price, and package changes appear only as position securing moves, never as a product plan); the marketing mix as a design task (price calculation, distribution contracts, media planning, copywriting); the authors' other frameworks and later books (brand focus, marketing warfare, the immutable laws titles) as imported method; other authors' positioning systems and textbook positioning statement formulas; comparative advertising presented as a route; research methods as a taught discipline (the skill specifies what marketplace check is needed and consumes evidence as supplied); guaranteed outcomes of any kind (no share, sales, recall, or ranking result is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes an advertisement, sets a price, chooses a medium, redesigns a product, or promises that sales or recall will rise by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D2 binds in this framework's own form: the target position component must be identifiable and first in the decision line, before the route and the refusals; D3 binds on the category: a ladder category too generic to function as a frame of reference (for example "food" or "services") fails; D9 binds on the F5 exclusions (importing a textbook positioning statement formula or a later Ries and Trout title's rules); D11 binds on the ten F3 items in order, in particular the current position evidence states and the name check; D17 binds on any position declared owned without per item marketplace evidence; D19 binds on invented prospect opinions, invented competitor positions, and any promised share or recall figure.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not attack the leader head-on; do not claim the position the leader already owns; do not stretch the name into another category); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: ポジショニング is お客さんの頭の中での覚えられ方 at first use, then used consistently; はしご is その種類で思い出す順番; クレニュー is まだ誰も取っていない空き場所. Where the framework output leaves a point 未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive calls.
+
+## Procedure (Master section 7 order)
+Name the offering and the prospect group. Read the current position from marketplace evidence only (interviews, point of sale voices, existing research as supplied); where evidence is missing for an item, write 未確認 and write the check first (who is asked, how many, by when, who reads the answers), and do not choose a target on internal opinion. Draw the ladder as prospects organise the category, from the case facts, with unknown rungs marked 未確認. Work the six questions in the authors' order: current position; target position (one concept, not owned, not too broad); whom to outgun (never head-on against a firm leader); money and scope; staying power; match. Choose exactly one route (first in the category; a new ladder positioned against the old; the against position; a creneau of a named kind; repositioning the competition on a stated fact) and record the rejected routes with reasons. Run the name check (does the name begin the positioning; the generic trap; the initials trap; who owns a rename decision). Check the support: facts visible from the prospect's side that make the target believable; a position with no supporting fact is returned as a wish. Set the holding terms: scope fitted to the money, the years the basic line will be held, the tactics that may vary, and the refusal list. Branches: the owner insists on a concept the ladder shows is owned, the output records the request, states the framework's verdict, and offers the nearest ownable concept the facts support; the evidence shows no open slot at all, the output says so and stops at the evidence and category narrowing steps rather than inventing a slot.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-POS-001-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

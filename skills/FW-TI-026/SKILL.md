@@ -1,0 +1,81 @@
+# SKILL: FW-TI-026 Cultural Branding v0.1.2
+
+## F1 Header block
+FW ID: FW-TI-026 | Framework: Cultural Branding | Author credit: Douglas B. Holt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-026 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Douglas B. Holt is held in this line. The basis is the secondary record in source-gate.md: Holt's 2003 article-form statements of the argument as reported in secondary copies, a review of "How Brands Become Icons" (2004), a chapter summary of that book, a critical review article on Holt 2004 and Holt and Cameron 2010, and practitioner cross-checks marked [P]. Every framework element in this skill is [secondary], no element is presented as Holt's verbatim words, and no run contains a quotation attributed to Holt's books.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a cultural brief for one business, one named group, and one cultural contradiction in one place and period: the evidenced tension, the myth market, the identity myth as a story, the populist world with the business's evidenced real connection, the cultural codes, the three-part cultural brief, and the next checks. It does not do mind-share positioning, does not write brand essence or personality lists, does not borrow a populist world the business has not lived in, does not use the 2010 cultural strategy model, and does not promise icon status, popularity, uptake, or sales; those are excluded or are other work. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the material gathering, uptake checks, and tension re-readings the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc was a blank template and its Sources folder was empty). Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked [secondary] wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Holt's "How Brands Become Icons" (Harvard Business School Press, 2004) and "Cultural Strategy" (Holt and Cameron, 2010) are cited as lineage only; neither was read in this line and no page in either is claimed. No numeric rule for the framework is supplied by the agreed core, and no run states one.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の事業またはブランド名、対象とする人々（誰か、具体的に）、地域と時期、決める人の名前、実施する日。
+2. 決めること：この事業が向き合う文化の緊張を一文で書く。やらないことも同じ行に書く。
+3. 材料と文化の緊張：緊張の根拠になる材料（お客さんの言葉、地域の出来事、競合の表現、事業者自身の記録）を、材料のあるものだけ書く。社会で言われている理想と、実際に起きている暮らしの食い違いを分けて書く。材料にない緊張は作らない。
+4. 神話市場：その食い違いが開く機会を書く。誰が、どんな気持ちの置き場を探しているかを書く。
+5. アイデンティティ神話：緊張に向き合う物語を書く。誰が主人公で、何とぶつかり、どういう姿で乗り越えるのかが分かる形で書く。抽象的な性格の言葉だけで書かない。
+6. ポピュリストワールド：物語の舞台になる、人々が実際に尊敬し、事業者が本当に属している世界を書く。事業者とその世界との実際の関わり（経歴、土地、修業、長年の付き合い）を根拠として書く。関わりが書けない世界は選ばない。
+7. 文化的コード：神話を表す具体的な符号を書く。使う言葉と使わない言葉、見た目（色、形、素材、写真の撮り方）、店や商品での振る舞い、儀式になる行動（繰り返し行う、みんなで共有する行動）を、それぞれ具体的に書く。
+8. 文化ブリーフ：神話の扱い（ミストリートメント：物語の筋と主人公）、ポピュリストとしての真正性（その世界から見て本物だと言える根拠）、カリスマ的な美意識（人々の目を引く表現の型）の3点を書く。
+9. 次に確かめること：神話が人々に受け取られているか、緊張が動いていないかを確かめる材料と確かめ方を書く。売上や人気の約束はここでは書かない。
+10. やらないことと記録の項目：この枠組みで扱わないものを名前で挙げる（例：機能の優劣の主張、値引きの決定、抽象的なブランドの性格づけ、社会全体への一般化）。記録の項目（対象、緊張とその材料、神話市場、神話、ポピュリストワールドと真正性の根拠、文化的コード、文化ブリーフ、残った分からないこと）もこの項目に書く。この項目で記録する、と書く。
+11. 出典行：最後に次の行をそのまま置く。
+出典：ダグラス・B・ホルト『How Brands Become Icons』（Harvard Business School Press、2004年）に由来するカルチュラル・ブランディング。この説明は二次資料で確認した考え方にもとづき、ホルトの原文の引用は含まない。作成：AID。
+<!-- END OUTPUT SPEC -->
+The items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象の事業、対象とする人々、地域と時期、決める人が書けているか。
+2. 文化の緊張が、理想と実際の暮らしの食い違いとして、材料にもとづいて書けているか。材料にない緊張を作っていないか。
+3. 神話市場が、その緊張を感じている人々の話として書けているか。
+4. アイデンティティ神話が、主人公とぶつかりと乗り越え方のある物語として書けているか。標語や性格の言葉の並びになっていないか。
+5. ポピュリストワールドに、事業者との実際の関わりの根拠が書けているか。関わりの書けない世界を選んでいないか。
+6. 文化的コードが、その神話とその世界ならではの具体的な言葉、見た目、振る舞い、儀式として書けているか。どの事業者でも使える表現になっていないか。
+7. 文化ブリーフが、神話の扱い、ポピュリストとしての真正性、カリスマ的な美意識の3点で書けているか。
+8. 次に確かめることが、神話の受け取られ方と緊張の動きを見る材料と確かめ方になっているか。売上や人気を約束していないか。
+9. やらないことが名前で挙がっていて、地域の観察を社会全体の話に広げていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Mind-share positioning as the output's method; emotional branding and viral branding as substitutes; brand essence and brand personality lists; the 2010 cultural strategy model (subcultures, media myths, cultural orthodoxy, social disruption, ideological opportunity as working terms); borrowed populist worlds, meaning any world the business cannot evidence a real connection to, including fashionable subcultures adopted for their looks; product, price, discount, and media-budget decisions; promises of icon status, popularity, uptake, or sales, and any generalisation from a local community to a whole society.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends a fashionable world, promises that a myth will be taken up, or states how a whole society feels on the basis of local material.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing positioning, essence lists, the 2010 model, or a borrowed world); D11 binds on the F3 items in order, in particular the populist world item and the cultural brief item, which are the items real runs most often soften; D17 binds on any uptake, icon status, or sales declared without material from the named group itself; D19 binds on invented tensions, invented biography, and any generalisation past the material's community; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what will not be done stated early; at most 2 numbers.
+② The framework output: the F3 items in order, then the credit line character exact as the last element. The credit line states the secondary basis on its face, as prescribed.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: カルチュラル・ブランディング is 文化の食い違いから物語を作る方法 at first use; 文化の緊張 is 言われている理想と実際の暮らしの食い違い; アイデンティティ神話 is その食い違いを抱えた人が「自分のことだ」と思える物語; ポピュリストワールド is その物語をすでに生きていて、人々に尊敬されている世界. Where the framework output leaves a question open, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Gather material about the named group (their own words about the ideal and about their actual lives, the category's public claims, local events, the business's records); if there is no material, the output names what to gather first and no tension is stated. State the cultural contradiction: the stated ideal on one side, the lived reality on the other, each side evidenced from the material. Name the myth market: who is looking for a story about this tension, and what in the material shows they feel it. Write the identity myth as a story (protagonist, conflict, resolution posture) and check it addresses that tension. Choose the populist world and evidence the business's real connection to it; a world with no evidenced connection is excluded with its reason recorded. Draw the cultural codes from the myth and the world: words used and refused, visual forms, behaviour in the shop and the product, and the ritual action people can repeat and share. Compose the cultural brief in its three parts (myth treatment, populist authenticity, charismatic aesthetic). Re-read the tension on the rhythm stated in the output and record uptake signs from co-authors as they appear in material, never as the business's claim. Branches: the decider supplies a preferred story or a fashionable world first, the output records it, tests it against the material and the connection rule, and keeps it only if both hold; the material is thin, the run proceeds on what exists and writes the limit into the output.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-026-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

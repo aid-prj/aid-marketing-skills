@@ -1,0 +1,119 @@
+# SKILL: FW-BR-027 Brand Sense v0.1.0
+
+## F1 Header block
+- Framework ID: FW-BR-027
+- Framework name: Brand Sense (sensory branding)
+- Author credit: Brand Sense（マーティン・リンドストロム、2005年）の方法に基づく。原著の抜粋と出版社公認の要約による。
+- Skill version: v0.1.3
+- Master: FW-BR-027 Master v1.0, settled 2026-12-20 (local master.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+
+## F2 Source pin and evidence discipline
+- Source pin: partial primary plus marked secondary. P1: held excerpt of Brand Sense (title page, copyright page 2005, contents, Kotler foreword pp xi to xii, chapter 1 pp 1 to about 7; webcdm.it hosted PDF, verified genuine by readable text layer, title page and printed page numbers). S1: Audio-Tech Business Book Summaries summary of the book, by arrangement with Free Press, secondary only. S2: Emerald review; S3: Cooler Insights summary; S4: Google Books record, all secondary, used only where they agree with S1.
+- Evidence labels: rules from P1 are primary. The 12 components, the six steps, the Stimulate Enhance Bond levels and the audit dimensions are secondary. Local choices are [AID]. The author's exact wording beyond the held pages is HOLD, never used.
+- The Brand Sense study percentages are Lindstrom's claims from his own research programme with Millward Brown, conducted for the book. They are never used as evidence in a run and never promised to a reader.
+- Absent evidence is written "not supplied", never filled in. The owner's intention is never customer experience evidence.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+MANDATORY OUTPUT RULES, FW-BR-027 Brand Sense. Every run produces exactly these fields, in this order, for one offer:
+1. 対象と接点: the offer assessed, who encounters it, and the touchpoints where customers meet it (shop, product, packaging, delivery, phone, web, and any other supplied).
+2. 五感の点検: sight, sound, smell, touch and taste, one by one, each with what a customer actually experiences today, whether that impression is positive, negative or mixed on the supplied evidence, whether it is distinctive to this offer or generic, or "not supplied", or "not applicable" with the reason. No state is stated without supplied evidence.
+3. スマッシュテスト: whether the offer would still be recognised if its logo and name were removed, with the evidence, then the 12 components (picture, colour, shape, name, language, icon, sound, behaviour, service, tradition, ritual, navigation), one by one, each as present and sensory, present but generic, or not supplied.
+4. 感覚の食い違い: any place where one sense says something another sense contradicts (for example a calm visual impression with a harsh smell), each named with its evidence, or "none found on the supplied evidence".
+5. 絆の段階: the strongest level the evidence supports, one of Stimulate (a branded sensory stimulus exists), Enhance (a sensory element improves the experience in a way customers notice), or Bond (a sensory element customers would miss and that holds them), with the evidence. Where evidence is thin, the level is written as provisional.
+6. 最初に育てる感覚と理由: the single first sensory priority, either building the sense named or removing the contradiction named in field 4, with the reason tied to fields 2 to 5. Only one first priority is named.
+7. やらないこと: the exclusions from the Master's exclusion list that this run applies, stated as guidance for this offer.
+8. 未確認と仮の点: every input that was not supplied, every provisional point, and what evidence would settle it, each named plainly.
+Credit line, printed exactly, as the last line of every framework output: 出典：Brand Sense（マーティン・リンドストロム、2005年）の方法に基づく。原著の抜粋と出版社公認の要約による。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output; the result is recorded with the build and never printed in an output)
+- INV1 五感が1つも飛ばさず、根拠つきで1つずつ点検されているか。
+- INV2 スマッシュテストで、ロゴと名前以外の要素の根拠を示しているか。12の要素が1つも飛ばさず点検されているか。
+- INV3 感覚の食い違いがあれば名指しされ、なければ根拠の範囲でそう書かれているか。
+- INV4 食い違いが残るのに、段階をStimulateより上に置いていないか。根拠が薄い場合は仮の段階として書かれているか。
+- INV5 最初に育てる感覚が1つだけに絞られ、その理由が点検の結果とつながっているか。
+- INV6 本の調査の数字を、この店の根拠として使っていないか。味が当てはまらない場合に、その理由つきで「当てはまらない」と書かれているか。
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Lovemarks (Roberts) and its Love/Respect axis.
+- Brand Holotype and Perception Flow (Otobe).
+- Keller's brand equity pyramid and Aaker brand personality.
+- Numeric sensory scores, star ratings, or percentage scores for senses or levels.
+- The book's six step process beyond step 1 (staging, dramatisation, signature design, implementation and evaluation as deliverables).
+- Inventing a sense experience, a customer quote, or a brand component to fill the audit.
+- Using the Brand Sense study percentages as evidence about a case, or as a promised effect.
+- Designing sensory elements (a scent, a sound, a texture, a shop layout) inside the audit.
+- Treating taste as required for an offer with no tasting touchpoint.
+
+## F6 No additions rule
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-off briefs, no design or implementation advice. The plain explanation block is a chartered layer: it sits in its own bounded container in the reader order (see F8), the skill states here on its face that the block is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the framework's scope (checking what customers actually experience, checking components, checking contradictions), never selections or implementation plans outside that scope.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Order in every output: 1 the first 3 lines box first (the conclusion in one sentence, one action this week naming who does what, what to decide today if anything); 2 the full framework output of F3, unchanged in substance, headed as the detailed part; 3 the plain explanation block from Master section 15 (conclusion, why, next steps, staff wording, common worries and answers). Limits: at most 2 numbers in layer 1 and at most 3 in layer 3; at most 3 jargon terms across layers 1 and 3, each explained in plain words in the same sentence at first use; one running example, the reader's own offer; one analogy at most; no evidence tags, rule numbers, version labels or other frameworks in layers 1 and 3; layers 1 and 3 never claim more than layer 2 and keep provisional points provisional.
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, rule numbers, other skills' framework IDs, evidence labels and builder commentary never appear in reader-facing output. The runtime self-check is run and recorded with the build; it is never reproduced in an output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old. A new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7 order, with the section 11 contract)
+1. Name the offer, its customers, and its touchpoints. An intended touchpoint that does not exist today is marked as such.
+2. Audit sight, sound, smell, touch and taste one by one, on supplied evidence of what customers actually experience. No evidence means not supplied. Taste with no tasting touchpoint is not applicable with the reason.
+3. Run the smash test: would the offer be recognised with its logo and name removed? Then audit the 12 components (picture, colour, shape, name, language, icon, sound, behaviour, service, tradition, ritual, navigation) one by one.
+4. Check contradictions between senses, and against the offer's heritage where supplied. A merely absent sense is not a contradiction.
+5. Read the level: Stimulate, Enhance, or Bond, at the highest level the evidence supports. An open contradiction caps the level at Stimulate.
+6. Name exactly one first priority: removing the contradiction if one is open, otherwise building the sense with the strongest existing evidence or the clearest harmful absence.
+7. State the exclusions applied to this offer as guidance, then the not supplied and provisional points.
+8. Print the credit line exactly, as the last line.
+9. Run the F4 self-check and record the result with the build. Wrap the output in the F8 reader layers.
+
+## Elements in brief (the Master's section 3 is the record)
+The five senses (sight, sound, smell, touch, taste); sensory touchpoints; smashability; the 12 smash components; sensory synergy; Stimulate, Enhance, Bond levels; the six step process as context only (this skill performs step 1, the audit); the authenticity and heritage check.
+
+## Conflicts register
+- The secondaries differ in small wording on steps 2 to 4 of the six step process (Master section 6.6 ruling): the S1 wording (staging, dramatisation, signature) is carried, the agreement on sequence is recorded, and those steps are context only in any case.
+- Any conflict between what customers report experiencing and what the owner intends: the customers' reported experience governs, the conflict is named in field 8.
+
+## Changelog
+- v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-BR-027-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-BR-027-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

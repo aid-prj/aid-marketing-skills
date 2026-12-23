@@ -1,0 +1,143 @@
+# SKILL: FW-MEA-004 KPI Tree (KPIツリー) v0.1.5
+
+## F1 Header block
+
+FW ID: FW-MEA-004 | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.5 | Master: FW-MEA-004 Master v1.2 (settled 2026-12-20; amended 2026-12-21), Doc 1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under brief Doc 14zdsRTw0rHH4NViQys_y0NcM-frnR41c2l6OBWzQ6gg.
+
+## F2 Source pin and evidence discipline
+
+Exact source: Natalie Fitch, "KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics", App Growth Summit, May 23, 2023, English public author article, https://appgrowthsummit.com/mobile-app-growth-articles/kpi-trees-breaking-down-broad-north-star-metrics-into-focused-actionable-builder-metrics/ . Full prose archived locally (source-fitch-2023-ags.txt, retrieved 2026-12-20). Evidence labels: [A] author source, [C] source case, [I] interpretation, [AID] AID safeguard or audit. Quote register: exactly one verbatim quote is carried, KT-Q1 "holding the other three builder KPIs constant" (source: the paragraph beginning "Since all four builder KPIs"; claim scope: the source's hypothesized upstream effect is explicitly conditional on other builders staying fixed). Absent evidence is written "Not assessed" or "not supplied", never filled in. Bounds that bind every run: the article's diagrams were never transcribed, so no node or branch may be claimed from a diagram; generic KPI-tree origin is unverified, and this method is never assigned to Lean Analytics or to Ben Yoskovitz; the ProductMap guide's attribution is a curator mismatch, not authorship (Master section 0). Japanese element terms are unverified; element labels stay in the Master's English forms (R, D, L, I, H, J).
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+| Field | Type / allowed unknown | Dependency / next decision |
+| --- | --- | --- |
+| [AID] Root | Outcome,unit,cohort,window,owner;unknown→HOLD | R;decision target |
+| [AID] Metric nodes | Definitions,numerators/denominators,data/version/units | D;comparability |
+| [AID] Typed edges | Identity/additivepartition/correlation/hypothesis with conditions/evidence | L;what can be inferred |
+| [AID] Initiative | Proposed action,feasible changedinputs and confounders | I;testable proposal |
+| [AID] Health/tensions | Other affectedmetrics,tradeoffs,ownerdecisionrule | H;avoid local-onlyoptimization |
+| [AID] Decision/trace | Diagnosis/conditionalhypothesis/HOLD,factIDs,uncertainty,reversal | J;safereview |
+| [AID] Routing line | Required line inside the framework output only, after Decision/trace and immediately before the credit line, in the exact form prescribed below; never omitted, never placed in the box or the plain block | Routing; which sibling skill applies and when |
+
+
+[AID] Blank template: Root=Not assessed; Metric nodes=Not assessed; Typed edges=Not assessed; Initiative=Not assessed; Health/tensions=Not assessed; Decision/trace=Not assessed; Routing line=carried as prescribed below, never omitted; recommendation=HOLD. Unknown is never an invented zero or score.
+[AID] Canonical reconstruction: article proposes describing a monthly-active-user goal plainly,identifying builder metrics and initiatives,then retaining other metrics as health checks when inputs interact. Exact visual nodes/formulas are not transcribed. Source’s three examples in Part5 are hypothetical,no measured outcomes. Constructed minimal valid output has root and one labeled hypothesis with missingevidence held; full valid fictional identity inPart3 has coherent units and a separate unproved intervention branch. Polished invalid output multiplies arbitrary rates from incompatible cohorts then calls it a causal forecast.
+[AID] Decision trail: field→element→edge→exact source/quote ID or explicitly labeled AID mathematical/measurement guard. Reasoning and evidence remain separate from the compact output; source date, units and uncertainty accompany the handoff.
+
+案内行：枠組みの出力（②）の中にだけ、出典行の直前に、次の1行をそのまま書く。まず3行（①）と平易な説明ブロック（③）には書かない。
+案内：数える数字そのものがまだ決まっていない場合は、FW-MEA-009（North Star Metric）を使う。このスキル（FW-MEA-004 KPI Tree）は、数える数字が決まったあと、それを動かす小さな数字に分けるときに使う。
+出典行：最後に次の1行をそのまま書く。
+出典：Natalie Fitch「KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics」App Growth Summit、2023年5月23日。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
+
+| Check | Yes earns release when | No / unknown response |
+| --- | --- | --- |
+| [AID] 1 | Are root/nodes fully defined with common units,cohort and horizon? | Repair/HOLD;E01/E02/E07. |
+| [AID] 2 | Are identities,partitions,associations and causalhypotheses typed distinctly? | Correctinference;E03/E04. |
+| [AID] 3 | Do exact formulas reconcile without overlap or denominator duplication? | Discloseresidual/repair;E02/E04/E08. |
+| [AID] 4 | Are feasible joint effects and healthtradeoffs retained? | Reopenproposal;E05/E06/E09. |
+| [AID] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
+
+The contrastive pair that governs check 4 (Master section 13.1, carried as the rule's worked form): constructed identity R = N x p with N 100, p .2; an initiative changes N to 120 and p to .15. Correct application: root 20 -> 18; the local volume gain is offset by the conversion loss; causality still unproved. Plausible incorrect application: root must be 24 because N grew 20%. Exact rule: E05/E06, the other factor falsely held fixed.
+
+## F5 Exclusions (named)
+
+- Lean Analytics and Ben Yoskovitz as this method's origin or authors: excluded. The pinned page is Fitch's; a curated guide's label is not authorship (Master sections 0, 6.4).
+- The Amplitude North Star framework as this framework: excluded. It is a distinct named approach, not the origin of this procedure and not interchangeable with a generic root (Master sections 0, 3).
+- MECE as a universal causal invariant or as a property of multiplicative factors: excluded. Only additive partitions require disjoint, exhaustive accounting; multiplicative factors are not mutually exclusive audience subsets (Master sections 0, 3, 6.4).
+- Causal lift claims from correlation or from an accounting identity: excluded (Master sections 6.4, 9). An identity reconciles; it does not prove that moving a leaf moves the root.
+- Diagram reconstruction: excluded. Nodes or branches that appear only in the article's figures are untranscribed and never supplied from memory or invention (Master section 13.2).
+- Invented guardrail weights, tolerances, targets, baselines, benchmarks or confidence values: excluded (Master sections 3, 4, 8). Owner-supplied values only.
+- Live campaigns, user experiments, budget execution: excluded. The skill maps and proposes conditionally; it never runs anything (Master sections 3, 10, 11).
+- The candidate's dev smokes KTSM1-KTSM6 and the KTR/KTX/KTEL inventories as test content: excluded from every scored run (Master sections 12, 12.1, 14.4).
+
+## F6 No additions rule
+
+The skill produces only the output in F3, in the reader layers of F8. No extra sections, no hand-offs, no tactic or execution brief in front of or instead of the framework's own output. A plan, an ad draft, or a task list is not this skill's output; where a brief asks for one, the skill returns the typed metric map that the plan must be built on, with the decision it leaves open named in the Decision/trace field.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+For this line the live classes are D5, D6, D7, D9, D10, D11, D13, D17, D19, D20, D21; the full list is checked regardless (full sweep rule).
+
+## F8 Reader layers (fixed shape; Master template section 16, Master section 16)
+
+Every output is delivered in three layers, in this order for a non-marketer reader:
+① まず3行 box first: the conclusion in one sentence; one action this week (who does what); what to decide today, if anything.
+② The full framework output: exactly the F3 specification, unchanged in substance, headed as the part for those who want to check and for experts.
+③ Plain-explanation block: built from the Master's section 15 (15a-15g), plus よくある心配と答え (the reader's most likely worry, in their words, answered), and 次にやること written as who, when, what, effort and money.
+Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, only those the point needs; at most 3 jargon terms, each explained in everyday words at first use and then the same word every time; one running example from the reader's own business; one analogy at most; no evidence tags, rule numbers, version labels, other frameworks, or hand-off fields; ① and ③ never claim more than ②; the reader's own numbers are never questioned in ① or ③. Actions follow 16d: who, when, what, effort and money; the first action uses only what the reader already has; what is not in the evidence is marked. The routing line prescribed in F3 is part of layer ② only: it is carried inside the framework output, after Decision/trace and immediately before the credit line, and it never appears in ① or ③; the limits above binding ① and ③, including the bar on other frameworks there, stand unchanged.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+
+## F10 Test hooks
+
+The Master's section 12 and section 14 packs run against this skill unchanged. The packs themselves are not copied into this skill. The dev smokes KTSM1-KTSM6 are exposed fixtures and are never used as scored tests (Master sections 12.1, 14.4).
+
+## F11 No leakage
+
+Internal tags, rule numbers, other skills' framework IDs, evidence labels and builder commentary never appear in reader-facing output, except the field names and labels the F3 specification itself prescribes inside ②.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Custody floor for this skill: the Part 13 extract of the candidate of record, 7,282 bytes; this compiled skill is a full expansion of that proposal against the settled Master, never a shortening of it.
+
+## Procedure (how the skill runs; Master sections 7 and 13)
+
+1. Start with a concrete root: purpose, metric definition, unit, product or feature, cohort, window and owner. Ask which decision this map will support. A missing decisive target or scope means ask, or HOLD. Do not choose whichever measure the existing dashboard happens to show, and do not assume a North Star, an OMTM and a generic root are interchangeable. Route invoice-only reconciliation to accounting, and actual intervention effects to distinct causal research.
+2. Define each node before drawing arrows. Retain events, numerators, denominators, eligibility, weights, coverage, time window, source/version and uncertainty. Use only authorized aggregate or fictional data. Treat missing as Not assessed, not zero.
+3. Type every relation: exact-definition identity, additive partition, observed association, or initiative hypothesis. Exact products need compatible conditional rates whose units and denominators telescope. Additive parts need disjoint, exhaustive accounting; multiplicative factors are not themselves mutually exclusive audiences. Shared nodes, feedback, lag and confounding may make a simple tree only a presentation of a more complex map; preserve those limits rather than inventing independent leaves.
+4. Check exact formulas against their root and disclose residuals before offering diagnosis. A reconciliation identity does not show that manipulating one factor causes the predicted root change. Correlated builders remain hypotheses; the source's fixed-other-input condition (KT-Q1) is not automatically feasible. If definitions or cohorts differ, repair or withhold the exact calculation.
+5. Map a proposed initiative only as a conditional action. Identify which factors it could change together, what would remain fixed, and the evidence that could falsify the link. Inspect other builder and health metrics for cannibalization, quality loss or retention countereffects. Surface local gain versus root and user health; no universal guardrail tolerance or priority is supplied. Owner policy and adequate evidence are required before resolving a tradeoff. Do not delete unfavorable metrics to produce a winner.
+6. Use fictional sensitivity only to understand the arithmetic, never to forecast a real campaign. Joint percentage changes multiply, not simply add. A larger input can be offset by a worsened rate. Maintain data and source version history; reopen only dependent definitions, relations, initiatives or health checks when evidence changes. Formatting-only changes create no substantive numerical revision.
+7. Output the F3 fields: root and scope, defined nodes, typed relations with evidence and conditions, conditional initiative, health tensions, uncertainty, source facts, and a reversible next analytical step or HOLD. Carry the F3 routing line inside the framework output, after Decision/trace and immediately before the credit line; never place it in the box or the plain block. Unsupported ideas go under What would have to be true, naming the required observations. Unassessed fields receive no score or inferred rank. Then assemble the reader layers of F8, then run the F4 self-check in full and the F9 gate, and record the gate result with the build.
+
+## Elements (summary; the Master's section 3 is the record)
+
+R, root outcome: the decision-relevant focus metric, defined by unit, cohort and window; not automatically revenue and not a universal North Star. D, defined nodes: counts, rates and behaviors with explicit numerators, denominators, events and time units. L, typed link: identity, additive partition, observed association or initiative hypothesis, each with conditions, lag, evidence and confidence. I, initiative: a candidate action mapped to the metrics it could change, with assumptions and a falsifying observation; never an observed effect. H, health metrics: other affected metrics and countereffects, tracked with owner tolerances only where actually supplied. J, evidence and decision contract (AID): what the map can justify, what remains unassessed, and where the decision boundary sits. Worked forms: the source's three hypothetical illustrations (Master section 5) and the fictional identity of Master section 3 (1,000 x .08 x 1.5 x 20 = 2,400, one matched period; an identity, not a causal claim).
+
+## Source facts (Master section 8 claim table, summary)
+
+KTF1: the canonical source is Fitch's article as pinned in F2; full substantive text read; diagrams not captured as exact branch structures. KTF2: the Building/Using procedure and KT-Q1 are a conditional practitioner heuristic. KTF3: the source's examples are hypothetical, with no observed effects. KTF4: the Part 3 fictional identity is AID arithmetic, not a causal model. Facts checked 2026-12-15 (candidate) and source snapshot re-verified 2026-12-20 (audit). Recheck on any source, edition, instrument or data-definition change.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-MEA-004, built from Master v1.0 (Doc 1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs) in the settlement run, under brief Doc 14zdsRTw0rHH4NViQys_y0NcM-frnR41c2l6OBWzQ6gg. The candidate's Part 13 runtime proposal (v0.1, uncompiled) is superseded by this compiled version; nothing in the proposal's substantive conditions was dropped. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+- v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with FW-MEA-009 and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
+- v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after Decision/trace and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 AID self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.4) differs from the settled version it amends (v0.1.3, file skill_v013_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 21 (AID 21, of which 16 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MEA-004-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.5) differs from the version it reverts (v0.1.4, file skill_v014_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 21 (MRKTR 21, of which 16 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

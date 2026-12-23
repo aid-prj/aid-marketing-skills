@@ -1,0 +1,80 @@
+# SKILL: FW-SC-022 7Ps (extended marketing mix for services) v0.1.2
+
+## F1 Header block
+FW ID: FW-SC-022 | Framework: 7Ps, the extended marketing mix for services (Booms and Bitner, 1981) | Author credit: Bernard H. Booms and Mary Jo Bitner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-022 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. The primary chapter (Booms and Bitner, "Marketing Strategies and Organization Structures for Service Firms", in Donnelly and George (eds), Marketing of Services, American Marketing Association, 1981, pp. 47-51) is not held and was not lawfully retrievable in full. This skill rests on the cross-checked secondary record pinned in the Master (Goi 2009 and 2005 reviews; Ophthalmology Times 2005; Zeithaml, Bitner and Gremler textbook lineage; corroborating summaries). No element is presented as the authors' verbatim words, and no direct quote from the chapter is used.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a seven element audit of one named service offer, specified at F3. It states each element as the customer meets it, finds where elements contradict each other, checks every promise against the people, the delivery sequence, and the tangible clues, and names at most 3 evidenced priority changes. It does not choose target customers or a position; it does not write advertising copy or set prices by formula; it does not design HR policy, a servicescape study, a service blueprint, or a satisfaction survey; it adds no eighth P. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the element checks, observations, and contradiction decisions the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: the framework of Booms and Bitner (1981) as carried by the cross-checked secondaries listed in the Master source gate record (source-gate-v2.md, S1 to S4). Evidence labels: [A] a held primary (none in this line; the label is never used for framework content), [C] a documented case in a source (none supplied), [I] interpretation, [P] named practitioner material, [AID] local design choice, SECONDARY for framework content resting on the cross-checked record. Absent evidence is written "not supplied", in Japanese reader text as 未確認, never filled in. The three additions' original 1981 names are Participants, Physical Evidence, and Process of Service Assembly; the modern labels People, Process, Physical Evidence are used, with the originals recorded. No weights, scores, or thresholds across the seven elements are supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象のサービス（店や事業の名前と、対象にするサービス内容）、決める人の名前、適用を始める日。対象がサービスではなく物だけの商品である場合は、その旨を書き、この枠組みは使わないと明記して終わる。
+2. 決めること：7つの要素をどうそろえるかを一文で書く。やらないことも同じ行に書く。
+3. 要素ごとの現状と根拠：7つの要素（商品・サービス内容、価格、場所・行き方、告知、人、流れ、形のある手がかり）それぞれについて、今の決め、お客さんが実際に目にする事実、その根拠が確かめ済みか未確認かを書く。確かめていない要素は「未確認」と書き、推測で埋めない。
+4. 要素どうしの食い違い：要素の組み合わせで互いに矛盾しているものを挙げる（例：告知で約束している内容と、担当者や流れの実物が合っていない）。食い違いがない組み合わせは、ないと書く。どちらに合わせるか決めていない矛盾は「未決」と書く。
+5. 先に直す要素：直す優先順位が高い要素を最大3つ挙げ、それぞれについて、変えること、変えないこと、なぜ先に直すのか（項目3と4の根拠から）を書く。根拠のない順位は付けない。
+6. 追加3要素の点検：人（担当する人と、居合わせる他のお客さん）、流れ（申し込みから提供、支払い、事後の連絡までの段取り）、形のある手がかり（店構え、身だしなみ、書類、画面など、お客さんが品質を判断する材料）について、それぞれ今の状態と、項目5の変更が及ぶ範囲を書く。
+7. 約束と実物の一致：告知や価格で表に出している約束が、人・流れ・形のある手がかりの実物で裏付けられているかを、約束ごとに書く。裏付けのない約束は「裏付けなし」と書き、約束を下げるか実物を直すかのどちらかを、決める人の判断として書く。
+8. 確かめ方と見直し日：項目5の変更ごとに、何を見て効いたか確かめるか、その日付を書く。数字は、事例で与えられた事実にあるものだけを使う。
+9. やらないこと：この枠組みで扱わないものを名前で挙げる（例：狙うお客さんや立ち位置の選択、広告の文案づくり、値付けの計算式の決定）。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Booms, B. H. and Bitner, M. J.「Marketing Strategies and Organization Structures for Service Firms」（『Marketing of Services』、American Marketing Association、1981年、pp. 47-51）に基づく7P（サービスのための拡張マーケティングミックス）。原典は未入手のため、本スキルは二次資料で相互確認した内容に基づく。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 7つの要素すべてについて、今の決め、お客さんが目にする事実、根拠が確かめ済みか未確認かが書けているか。
+2. 追加の3要素（人、流れ、形のある手がかり）が、元の4要素と同じ重さで扱われているか。1行で済ませていないか。
+3. 人の項目に、担当する人だけでなく、居合わせる他のお客さんも書けているか。
+4. 流れの項目が、お客さんが実際にたどる順序（申し込みから事後の連絡まで）で書けているか。内部の段取り表の写しになっていないか。
+5. 要素どうしの食い違いが、組み合わせごとに挙がっているか。決めていない矛盾に「未決」と書けているか。
+6. 告知と価格の約束すべてについて、人・流れ・形のある手がかりによる裏付けの有無が書けているか。裏付けのない約束に「裏付けなし」と書けているか。
+7. 先に直す要素が3つ以内で、それぞれに根拠、変えること、変えないことが書けているか。
+8. 変更ごとに、確かめ方と見直し日が書けているか。数字が、事例の事実にあるものだけになっているか。
+9. やらないことが名前で挙がっているか。狙うお客さんや立ち位置の選択を、この出力で決めていないか。
+10. 出典行が指定どおりに最後に置けているか。二次資料に基づくことが、出典行と本文の示し方で正直に伝わっているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+The 4Cs and every customer-side rewording of the mix (a different framework, never translated into this output); servicescape as a standalone framework, service blueprinting as a method, and SERVQUAL and gap models (later or neighbouring constructions; a tangible clue list under Physical Evidence is this framework's own element, not a servicescape study); segmentation, targeting, and positioning decisions (inputs to the mix, never outputs); advertising copywriting, campaign planning, and media selection (Promotion is audited as promises made; new copy is not written); pricing formulas and price setting calculations (Price is stated and read for consistency; its arithmetic belongs elsewhere); HR policy, hiring, and training programme design (People is audited as who the customer meets and in what state); added Ps beyond the seven, for example an eighth P for personalisation (recorded in the literature, not adopted); guaranteed outcomes of any kind (no sales, satisfaction, or repeat effect is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output chooses a target customer, writes an advertisement, computes a price, scores the seven elements, or promises that any change will raise sales or satisfaction.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing the 4Cs, a servicescape method, blueprinting, SERVQUAL, or an eighth P); D10 and D11 bind on the ten F3 items in order, in particular the per element evidence states, the contradiction list, and the promise backing check; D17 binds on any mix declared consistent while a contradiction stands 未決, and on any priority stated without its evidence; D19 binds on invented element facts, invented prices, and invented customer reactions; D8 binds on provenance honesty: nothing in this line may be dressed as a quote from the unheld 1981 chapter.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not add more promotion before the promises already made are backed; do not tick the seven boxes and call contradictions finished); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 7P is 売る内容・値段・場所・宣伝に、人・流れ・形のある手がかりを加えた7つの決めごと at first use; 形のある手がかり is 目に見えるものから品質を判断する材料; 流れ is お客さんが申し込みから終わりまでにたどる段取り. Where the framework output leaves an element 未確認 or a contradiction 未決, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output. The SECONDARY basis marking belongs to the Master and the build records; in a reader facing output it appears only inside the prescribed credit line, exactly as the Master prescribes it.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Name the service offer and the decider; confirm the offer is a service (an encounter, delivered by people, judged partly from clues); if it is a pure good, stop and say so. For each element in the order Product, Price, Place, Promotion, People, Process, Physical Evidence, write the current decision, the customer-visible fact, and the evidence state from the case facts; mark 未確認 honestly and never infer one element from another. Lay the elements side by side and list the contradictions across the five recorded pairs (promise against delivery; content against deliverers; access against sequence; price against clues; customers among themselves), each marked decided or 未決. Run the promise backing check for every promise in Promotion and every quality suggestion in Price. Choose at most 3 priority elements, each with its evidence reason, what changes, and what does not change; where a contradiction is 未決, name the decision owed and its owner. For each change set the check and the review date, using only numbers the case facts supply. Branches: an element nobody can describe stays 未確認 with its confirming step named; the owner asks to keep an unbacked promise, the output records the request and the 裏付けなし mark together; no decider is named, the output stops at the contradiction list and states that priorities are owed.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-022-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

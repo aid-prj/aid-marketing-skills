@@ -1,0 +1,108 @@
+# SKILL: FW-CB-016 DAGMAR v0.1.3
+
+## F1 Header block
+- FW ID: FW-CB-016. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.3. Master: FW-CB-016 Master v1.0, settled 2026-12-20 (local master.md in the lane folder; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
+
+## F2 Source pin and evidence discipline
+- Source pin: secondary basis only, Master section 0 and Settlement record: S1 Journalism University DAGMAR teaching text; S2 Investopedia DAGMAR; S3 Wikipedia DAGMAR marketing; S4 Umbrex DAGMAR Model Guide. All read 2026-12-20. No primary is held. Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] practitioner, [AID] local design. Framework rules here are secondary and are never presented as Colley's verbatim wording. Absent evidence is written "not supplied", never filled in.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+1. Audience: one defined audience only, stated with the facts the case supplies (who, where, and any relevant characteristic). If the case supplies no usable audience definition, this field is not supplied and the output is a hold.
+2. Current communication state and benchmark: for each of the four stages, Awareness, Comprehension, Conviction, Action, in that order, the audience's current state as the case facts show it, and the benchmark figure for the chosen stage, stated as a number with its source in the case, or not supplied. No benchmark is invented, estimated, or borrowed from another business.
+3. Chosen communication task: one stage movement only, stated as from one named stage to the next named stage (for example, Awareness to Comprehension), with the reason this movement is the task, tied to the benchmark and the current state in field 2. A task stated as a sales increase alone is not a DAGMAR task and fails this field.
+4. DAGMAR objective statement: one sentence in this exact form: audience, communication task and stage movement, benchmark starting point, target degree of change, time period, and measurement method. Any element the case does not supply is written as not supplied inside the sentence, never filled in.
+5. Requirements audit, four items, each marked met or not supplied, with the case fact relied on: (a) concrete and measurable; (b) target audience defined; (c) benchmark and degree of change stated; (d) time period specified.
+6. Measurement specification: what will be measured, in whom, by what method, and when, so the result can be compared with the benchmark in field 2. This field specifies measurement; it does not report a result, and it claims no sales effect.
+7. Hold and unresolved line: every element that is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An objective with no benchmark, no time period, or no defined audience is a hold, not a settled objective.
+出典行：最後に次の1行をそのまま書く。
+出典：DAGMAR（Russell H. Colley、1961年、Association of National Advertisers）。原典は未所持で、本スキルは二次資料に基づく。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check list (from the Master, section 13; run at the end of every output, recorded with the build, never reproduced in any output)
+1. Is the audience one defined audience only, with no widening?
+2. Is the current state given for all four stages in order, Awareness, Comprehension, Conviction, Action?
+3. Is the chosen task one stage movement only, and not a sales target alone?
+4. Does the objective sentence carry audience, task, benchmark, target change, time period, and measurement method, with any missing element written as not supplied?
+5. Is every benchmark and target figure taken from the case, with none invented or borrowed?
+6. Does the requirements audit mark all four requirements, each with its case fact or not supplied?
+7. Does the measurement specification compare a later reading with the benchmark, without reporting a result or claiming a sales effect?
+8. Are all not supplied and provisional items named in the hold line, and is a hold marked as a hold?
+
+## F5 Exclusions (named; from the Master, sections 1, 6.4 and 9)
+- AIDA as the goal-setting method: excluded, because it carries no mandated benchmark, degree or period; it may be named only as the descriptive rival.
+- A sales target as the advertising objective: excluded, because sales move with price, product, distribution and rivals as well as advertising.
+- Creative wording, channel or media choice, pricing, and sales forecasting: excluded, none of these is DAGMAR's output.
+- Dutka 1995 expansion material: excluded, noted as existing, not used as a basis.
+- Any benchmark, industry average, or stage figure not supplied by the case: excluded, never imported.
+
+## F6 No additions rule
+- The skill produces only the output in F3, in the reader order in F8. No extra sections, no hand-offs, no creative or channel brief in front of or after the framework output, apart from the chartered plain layers in F8.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+- For this framework, D2 to D4 are positioning-specific classes carried for completeness; they have no application to a DAGMAR output and are recorded as not applicable at Gate 1, never silently dropped.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+- Reader order in every output: 1 plain conclusion (the 3 line box) first; 2 the full framework output of F3 second, ending with the exact credit line; 3 plain next steps (the plain explanation block) third.
+- The plain explanation block is a chartered addition under the prevention pack section E plain-layer extension: it sits in a separate bounded container after the full framework output in reader order, the skill states here on its face that the block is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as observations, checks and measurements.
+- Plain block fixed form: 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方. No unexplained jargon, no new claims, no numbers the framework output does not carry.
+
+## F9 Internal self-check gate
+- Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the shape gate S1 to S5, and the result is recorded with the build records. The self-check itself is never shown in an output (F4 amendment).
+
+## F10 Test hooks
+- The Master's section 14 test pack runs against this skill unchanged; the pack itself is not copied into this skill beyond the F3 and F4 material above.
+
+## F11 No leakage
+- Internal tags, rule numbers, deviation-class labels, gate language and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+- Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces; the Master Index is not edited.
+
+## Procedure (Master section 7 order, with the section 11 contract)
+1. Define the audience from case facts; if impossible, hold.
+2. Record the current state at all four stages in order, with any benchmark the case supplies.
+3. Choose the one stage movement the facts point to.
+4. Write the objective sentence; missing elements are written as not supplied.
+5. Audit the four requirements.
+6. Specify the measurement, matching the benchmark method.
+7. Write the hold line, mark settled or provisional, and stop.
+
+## Elements (labels and definitions carried from the Master, section 3)
+- E1 Defined audience; E2 Awareness; E3 Comprehension; E4 Conviction; E5 Action; E6 Benchmark; E7 Degree of change; E8 Time period; E9 Measurement method. Definitions are as in Master section 3; the skill does not restate them in outputs beyond what F3 requires.
+
+## Changelog
+- v0.1.0 (2026-12-20): first build from FW-CB-016 Master v1.0.
+
+Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed. Re-check verdict: work/judging/FW-CB-016-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-016-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,82 @@
+# SKILL: FW-TI-017 Means-End Chain and Laddering v0.1.3
+
+## F1 Header block
+FW ID: FW-TI-017 | Framework: Means-End Chain and Laddering | Author credit: Jonathan Gutman, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-017 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, Jonathan Gutman, "A Means-End Chain Model Based on Consumer Categorization Processes", Journal of Marketing, Vol. 46, No. 2 (Spring 1982), pp. 60-72, pp. 60 to 65 read first hand. The laddering method detail and the five-level coding grid rest on the companion paper's held abstract plus two cross-checked published secondary guides and are marked SECONDARY in the Master; the full text of Reynolds and Gutman (1988) is not held, and no element of this skill presents secondary material as the authors' verbatim words.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a laddering study record for one named offer and one defined buyer group, specified at F3: the attributes respondents distinguish, their ladders in their own words, the coded elements, the counted links, the value map reading, and the judgment material for a positioning decision. It does not write advertising copy, does not decide product changes or prices, does not claim that a chain causes purchases, and never writes a chain that no respondent stated. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the interviews, coding checks, and link recounts the framework itself calls for. Master section 7.1 adds one AID extension, the small-operation mode, marked [AID] there and in the Procedure below: it scales the respondent count to customers the decider can reach in ordinary business and keeps every check in this skill unchanged. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Jonathan Gutman (1982), Journal of Marketing 46(2), pp. 60-72, JSTOR 3203341; full text layer read 2026-12-20, pp. 60 to 65. Companion: Thomas J. Reynolds and Jonathan Gutman (1988), Journal of Advertising Research 28(1), pp. 11-31; citation and published abstract held (PsycNET 1989-35012-001); method detail SECONDARY via the Skimle laddering guide and the Latenta means-end reference, read 2026-12-20 and cross-checked against each other and the abstract. Evidence labels: [A] the pinned paper, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Gutman supplies no sample size, threshold, or cut-off number; any cut-off in a run is an [AID] working choice stated with its reason. Counts in a run are respondent counts from ladders actually collected, and come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の商品またはサービスの名前、調べる購買層（誰を何人聞いたか、または聞く予定か）、決める人の名前、調査を始める日。
+2. 決めること：どの属性から結果を経て価値へ至る連鎖を位置づけと伝える内容の土台にするかを一文で書く。やらないことも同じ行に書く。聞き取りがまだなら、その旨を書き、決めることは調査設計の確定として書く。
+3. 属性の一覧：聞き取りで引き出された属性を、回答者の言葉に近い形で挙げ、それぞれ具体的属性（測れる、目に見える性質）か抽象的属性（感じ方や印象）かを書く。引き出しに使った方法（3つの商品を見せて違いを聞く方法など）も書く。売り手が考えた属性は、回答者が言ったものと分けて書く。
+4. ラダーの一覧：回答者ごとに、属性、結果、価値の順に連鎖を書く。各段は回答者自身の言葉で書く。途中で止まったラダーは、止まった段と、止まった理由（それ以上は言えなかった、同じ答えの繰り返しになった等）を書く。作った連鎖は書かない。
+5. 要素の表：全ラダーに出た要素を符号化し、属性、機能的結果（使うことで直接起きること）、心理社会的結果（気持ちや他人の目に関わること）、道具的価値（ありたい振る舞い方）、終末的価値（それ自体が目的である状態）の5段に振り分ける。各要素に、それを言った回答者の数と、代表となる回答者の言葉を1つ添える。どの段か判断が割れた要素は、その旨を書く。
+6. つながりの数え方：要素どうしの直接のつながり（隣り合う段のつながり）と間接のつながり（段を飛ばしたつながり）を分けて数えた表（インプリケーション・マトリクス）の要約を書く。地図に残す最低ライン（カットオフ）を数で書き、そのラインで落としたつながりも書く。
+7. 階層価値マップの読み：残ったつながりで描く地図について、支配的な連鎖（多くの回答者がたどった道）を順に書き、各つながりを何人が言ったかを添える。少数派の連鎖も、捨てずに分けて書く。
+8. 判断材料と未確認：支配的な連鎖が位置づけの判断にどう使えるか、どの連鎖はまだ薄くて土台にできないか、聞き取りで分からなかったことを書く。広告の文案、商品の改変、価格の決定は、この出力ではしないと明記する。
+9. やらないこと：この調査で扱わないものを名前で挙げる（例：回答していない人の動機の推測、因果の証明、広告文案の作成、別の調査手法の混入）。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Jonathan Gutman『A Means-End Chain Model Based on Consumer Categorization Processes』（Journal of Marketing、1982年、46巻2号、60-72頁）。手段と目的の連鎖は、属性、結果、価値のつながりとして描かれる。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 属性のすべてが、回答者自身の言葉から来ているか。売り手の特徴リストから写した属性はないか。
+2. ラダーの各段が、回答者が実際に言った段のまま書けているか。途中で止まったラダーは、止まった段と理由付きで書けているか。
+3. 要素の表で、各要素に言った回答者の数と代表の言葉が添えてあるか。段の判断が割れた要素は「未確認」と書けているか。
+4. 直接のつながりと間接のつながりを分けて数えているか。数はラダーの本数ではなく、言った回答者の数になっているか。
+5. 地図に残す最低ライン（カットオフ）を数で書き、そのラインで落としたつながりを書けているか。少数派の連鎖を言葉で残せているか。
+6. 各ラダーに、使われる場面（状況）が付いているか。違う場面のラダーを断りなく混ぜていないか。
+7. 価値まで届かなかったラダーに、価値を割り当てていないか。因果や売上の約束を書いていないか。
+8. 支配的な連鎖が位置づけの判断材料として読める形で書けているか。薄い連鎖と未確認の点が正直に書けているか。
+9. やらないことが名前で挙がっているか。広告の文案や商品の改変をこの出力で決めていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+MECCAS and advertising copywriting (the downstream advertising application; this skill stops at the chains and the map reading); benefit segmentation, conjoint and preference ranking as substitute methods (named alternatives, never blended into a laddering output); Jobs-to-be-Done as the organising method (a neighbouring approach for purchase triggers, not imported); Rokeach Value Survey administration and value inventories as a substitute for ladders; persona building and segment naming from chains; causal claims, sales forecasts, and willingness-to-pay estimates; product redesign and pricing decisions.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output writes an advertisement, recommends a product change, or promises that using a value in a message will lift sales.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing MECCAS copy components or a JTBD trigger analysis); D11 binds on the ten F3 items in order, in particular the separate direct and indirect link counts and the stated cut-off; D17 binds on any chain declared dominant without its respondent counts, and on any value assigned to a stopped ladder; D19 binds on invented respondent motives, invented ladder steps, and any causal or sales claim; D10 binds on the F3 fields exactly as specified, with the five-level grid labelled as the secondary subdivision it is, never as Gutman's own three-level model.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not write chains nobody said; do not treat the map as proof of why people buy); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: ラダリング is 「なぜ大事なの」と繰り返し聞いて理由を一段ずつ上る聞き方 at first use, then used consistently; 属性 is 商品の特徴や性質; 価値 is その人にとって最終的に大事なこと. Where the framework output leaves a ladder stopped or an element 未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Name the offer, the buyer group, and the product-use situations to be covered; fix who will be interviewed and how many, as the study design (the number is the owner's working choice, not an author rule). Elicit the distinguishing attributes first: triadic sorting (three alternatives; how are two alike and different from the third), preference or consumption differences, or differences between occasions; record attributes in the respondents' words and mark each concrete or abstract; keep the seller's own expected attributes in a separate list, never coded. Ladder each important attribute: ask why that is important to you, repeat on each answer one step at a time, until the respondent repeats themselves or reaches an answer that is an end in itself; use recovery probes when a respondent stalls (the negative form, a third-person form, going back to when they first cared); never supply the next level inside the question. Record each ladder whole, with its situation, including where it stopped and why. Code every ladder into the five levels, keeping the respondent's wording beside each code; where the level is contested, mark the element 未確認. Count the links: direct links (adjacent levels) and indirect links (across levels) separately, in respondent counts. Choose the cut-off, state it and what it drops, and write the map reading: dominant chains in order of respondent counts, minority chains in words. Write the judgment material and stop there. Branches: no interviews run yet, the output is the study design only, chains marked 未実施; the owner supplies expected chains in advance, they are recorded as the seller's expectations and never coded; a category where ladders honestly stop at functional consequences, the stopped ladders are the finding and no values are manufactured.
+
+Small-operation mode (Master section 7.1, [AID] extension): where the decider cannot staff a full study, name the mode and the respondent count in output item 1 and run the Procedure above unchanged at that scale: respondents reached in ordinary business with their knowledge, five to ten as the working guide, every ladder whole, coding, separate direct and indirect counts, stated cut-off and minority chains all as specified. The map reading carries the sample size on its face and calls a chain dominant only within these respondents. Fewer than five respondents, the output is the study design plus the ladders collected, marked preliminary, with no dominance claim.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 4 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-017-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 4 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

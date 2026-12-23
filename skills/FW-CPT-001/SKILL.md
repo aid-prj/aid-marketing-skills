@@ -1,0 +1,145 @@
+# SKILL: FW-CPT-001 System1 Creative Pre-Test v0.1.0
+
+## F1 Header block
+
+FW ID: FW-CPT-001 | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CPT-001 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the pre-test record and launch decision for one creative piece in one version specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin: System1 Group published sources P1 "Test Your Ad: Ad Testing Platform", P2 "Fame, Feeling and Fluency" (2015, updated 2024-11-01), P3 "The Four New Habits of Highly Effective Advertising" (System1 and Ebiquity study report), all on system1group.com, fetched and read in full 2026-12-20 (the citable pin per the settled Master).
+- The proprietary scoring is NOT a source for this skill: the weighting from emotion to Star, the Spike formula, the exact survey items, and all category norms are HOLD (Master section 13.2, H-CPT-1 and H-CPT-2). No score is computed, estimated, or reconstructed by this skill, ever. Orlando Wood's books Lemon (2019) and Look Out (2021) were not opened and are HOLD (H-CPT-3).
+- Evidence labels: [A] originator stated in a held primary source, [C] source's case, [P] named practitioner material, [I] interpretation, [AID] AID construction. Every sourced rule carries its locator.
+- Absent evidence is written "not supplied" or, for a measured state, "Not measured, no score" (in Japanese reader text: まだ測れていない), never filled in, never inferred from team opinion, likes, clicks, views, or follower counts.
+- Recorded disagreement carried from the Master: the facial coding reading of the method is rejected; the originator's published self-report method (emotion picked from Ekman's set or neutral, with strength, second-by-second on rewatching) governs.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Field=Test header | Content=the one named creative piece and its exact version, the brand, the production stage (script, storyboard, animatic, draft, or finished, from case facts only), the medium and length or size, the audience it was or will be shown to, and the date of the showing or "not shown yet" | Unknowns=any item not supplied is written not supplied | Next decision=fixes which version the measured states cover
+[AID] Field=Emotion row | Content=what the audience felt, from an actual showing only: the emotions named (from happiness, surprise, sadness, fear, anger, disgust, contempt, or neutral), which emotion was largest, how strong the feeling was reported, and the audience's own stated reasons where supplied; the source and date of the showing and how many people saw it, from case facts only | Unknowns=no showing is written Not measured, no score; team opinion, likes, clicks, and follower counts are never the emotion state | Next decision=states whether feeling supports launch, revision, or stopping this version
+[AID] Field=Emotional journey row | Content=for pieces with a sequence (video, audio, a multi-page piece): the moments where feeling rose and where it fell, as recorded in a second-by-second or moment-by-moment account supplied by the case, including what an opening surprise turned into (happiness, another feeling, or nothing) where recorded | Unknowns=no moment account supplied is written Not measured; a journey is never reconstructed from the maker's intention | Next decision=names the exact moment a revision must fix, or states that no moment is indicted
+[AID] Field=Branding row | Content=how quickly and how correctly the audience knew whose piece it was: recognition in the opening seconds where recorded, recognition by the end where recorded, and any naming of another brand, each with source and date from the showing | Unknowns=not recorded is written Not measured, no score; recognition is never inferred from how big or how early the logo appears | Next decision=states whether branding arrives early enough to be credited to this brand
+[AID] Field=Published metric row | Content=a Star Rating, Spike Rating, or Fluency Rating only where a real test supplied that exact value for this exact version, with the test's source and date; otherwise the row reads Not measured, no score, for each metric | Unknowns=a metric is never computed, estimated, converted from another measure, or carried over from a changed version or from an AI screening range | Next decision=states whether any published metric exists to support the decision at all
+[AID] Field=Exclusions for this piece | Content=what must not happen for this piece, named from the rows above: no launch on team opinion in place of a showing, no invented or converted score, no keeping a mainly negative feeling because recognition is high, no change to the measured version while keeping its results, no surprise left unexamined where it is the main emotion | Unknowns=none; an exclusion is a decision, not evidence | Next decision=stops the known failure shapes before launch
+[AID] Field=Pre-test decision | Content=one of: launch this version as it is; revise and retest, with the named fix; hold for the named measurement; or do not launch this version; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and do not launch are valid decisions and are never hidden | Next decision=closes the run
+出典行：最後に次の1行をそのまま書く。
+出典：System1 Group「Test Your Ad（広告テストの仕組み）」「Fame, Feeling and Fluency」「The Four New Habits of Highly Effective Advertising」System1 Group 公式サイト（2026年12月20日取得）。評価の計算方法と基準値は公開されていないため、数値スコアは作っていません。
+<!-- END OUTPUT SPEC -->
+
+The seven fields are produced in the block's order: Test header; Emotion row; Emotional journey row; Branding row; Published metric row; Exclusions for this piece; Pre-test decision; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
+
+- CPT-CK1 Header and version: the one named piece, its exact version, stage, medium, brand, and intended audience are stated from case facts, and every measured state is tied to that version, or the missing items are written not supplied.
+- CPT-CK2 Showing basis: every emotion, journey, and branding state traces to an actual audience showing of this version with its source, date, and count, or reads Not measured with no score; no state comes from team opinion, likes, clicks, views, or follower counts.
+- CPT-CK3 Emotion: the emotions named, the largest emotion, and its strength are recorded as supplied; mainly negative measured emotion is never followed by a launch decision for that version; an opening surprise is read by what it turned into, or that reading is recorded as missing.
+- CPT-CK4 Branding: recognition in the opening seconds and recognition by the end are recorded separately, as supplied, with any other brand named by viewers; positive emotion with late or wrong branding gives at most revise and retest, with the branding fix named.
+- CPT-CK5 Journey and revision: any revise decision names its target moment from the supplied journey account, or states honestly that no journey account exists and the revision is at whole-piece level with the journey named as the missing measurement.
+- CPT-CK6 Metrics and claims: the published metric row carries only real test values supplied for this version, or Not measured with no score; no metric is computed, estimated, or converted; no class study figure is entered as this piece's figure; no sales, share, or outcome is promised; the decision is one of launch this version, revise and retest, hold for the named measurement, or do not launch this version, with owner and reversing observation.
+
+Each item is answered yes or no against the finished output. Any "no" holds the output under the Master's section 8 hold rule until repaired. The run is recorded through the F9 gate, never printed inside an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- FW-AD-007 Fluent Devices and the distinctive asset lines (FW-AD-001, FW-BR-007): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
+- Test Your Brand and brand tracking: a different System1 platform and stage; its brand Star translation is not used for a creative piece.
+- Computing, estimating, or reconstructing a Star Rating, Spike Rating, or Fluency Rating, and converting an AI screening range into one.
+- Rational message testing and purchase intention questions as the basis of a state: the method measures feeling.
+- Likes, clicks, views, follower counts, and sales figures treated as emotion or branding states.
+- Positioning, offer, message, and media plan decisions; creative production itself (writing, filming, drawing the piece).
+- Any class study figure (including the 49 percent, the 21 percent, and the 14 percent) entered as a case piece's figure, target, or promised result.
+- Book material from Lemon or Look Out: not held; no book wording, locators, or examples.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. The decision's next step is a showing, a named fix and retest, or a recording step inside the framework's scope, never a marketing plan, a media choice, or an implementation brief.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line specific notes on the sweep for this framework: D9 binds hardest on FW-AD-007 device verdicts, Test Your Brand material, and any computed score (F5); D10 and D11 bind on the seven section 2S fields with their per-state evidence records; D17 binds on any launch declared without a showing; D19 binds on audience evidence: a state exists only where the case sheet supplies a showing of that version, otherwise Not measured.
+
+## F8 Reader layers (fixed shape; Master section 16)
+
+Order: first the 3 line box (plain conclusion); then the full framework output, unchanged in substance, ending with the prescribed credit line; then the plain explanation block.
+- 3 line box: three lines only; at most 2 numbers, each a case fact; no evidence tags, element IDs, edge IDs, check numbers, or other rule numbers; never claims more than the framework output.
+- Framework output: the seven F3 fields in order, then the credit line character exact as the last element.
+- Plain explanation block: the template's fixed form, 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方, plus the likely worry and its answer. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, names nothing the framework output left unknown as if known, and its next steps are the checks the framework itself calls for (showing the piece to the named audience in the published method shape, fixing the named moment or branding defect and showing it again, recording supplied results), never a tactic, media choice, or implementation plan.
+- Jargon: at most 3 jargon terms in the first two layers combined per output, each explained in plain words at first use in the same sentence.
+
+## F9 Internal self check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character exact), F4 (all six checks answered, showing basis and states present), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, check IDs, other skills' framework IDs, and builder commentary never appear in reader facing output (the 3 line box, the plain block, or the framework output). Inside the framework output, elements are named by their labels, not their IDs.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order, with the section 11 contract)
+
+1. Name the piece, its exact version, stage, medium, brand, and intended audience from case facts. Nothing showable stops the run with hold.
+2. Record whether an audience showing of this version exists: who, how many, when. No showing means every state is Not measured and the decision is hold for the named measurement, with the showing plan stated.
+3. Record the emotion state from the showing: emotions named, largest emotion, strength, and the audience's reasons where supplied.
+4. Record the emotional journey where a moment account is supplied, including what any opening surprise turned into. No account, no moment is indicted.
+5. Record the branding state: recognition in the opening seconds, recognition by the end, and any other brand named, each as supplied.
+6. Record the published metric row: real test values for this version only, else Not measured, no score.
+7. Write the exclusions for this piece, then the one decision with its owner and reversing observation.
+8. Run the F4 self check and record the result with the build. Stop rule: a piece with no showing, a mainly negative emotion state, or a fabricated metric is never launched in this run.
+
+Working rules that bind every run:
+- The showing comes before every state: no audience, no verdict on the piece.
+- Emotion and branding are separate states: a loved piece credited to another brand has failed branding, and a well branded piece that mainly disgusts has failed emotion.
+- A changed version resets every state to Not measured until it is shown again.
+- No score is ever produced by this skill. Supplied real test values are recorded with source and date, nothing else enters the metric row.
+- Unknown states stay unknown. Fabricated completeness is prohibited.
+
+## Elements in brief (the Master, section 3, governs)
+
+V Creative version; A Audience showing; E Emotion state; J Emotional journey; B Branding recognition; R Reasons in their own words; S Published metrics (record only). Definitions, evidence needs, missing input behaviour, and confusables are as the Master states them.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-CPT-001, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is CPT-CK1 to CK6 verbatim from Master section 13.1.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-gemini-cure1.md). The previous version (skill_v010.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CPT-001-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 10 (AID 10, of which 9 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CPT-001-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 10 (MRKTR 10, of which 9 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,0 +1,80 @@
+# SKILL: FW-SC-032 Five Ps for Strategy v0.1.2
+
+## F1 Header block
+FW ID: FW-SC-032 | Framework: Five Ps for Strategy (Plan, Ploy, Pattern, Position, Perspective) | Author credit: Henry Mintzberg, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-032 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The basis is the secondary record listed in source-gate-v2.md (University of Cambridge Institute for Manufacturing page read in full; MindTools; eCampusOntario open textbook chapter 1.3; FourWeekMBA and Rework guides), all agreeing on the author, the article, and the five definitions. Nothing in this skill is presented as the author's verbatim words, and no run uses a direct quote from the article.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a five-sense reading of one named organisation's strategy over a stated period, specified at F3. It separates what was planned, what manoeuvre was aimed at a rival, what was actually done consistently, where the organisation stands, and what way of seeing is shared, and it names the mismatches between those senses as the owner's decisions. It does not choose the next strategy, does not judge performance, does not score the organisation, and does not import any other framework. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence gathering and the owner's own decisions named as the owner's. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin (secondary record): Henry Mintzberg, "The Strategy Concept I: Five Ps for Strategy", California Management Review, Vol. 30, No. 1, Fall 1987, pp. 11-24, as recorded by MindTools and the eCampusOntario textbook (DOI 10.2307/41165263 in the textbook record). Substance pin: the Cambridge IfM page's five sections (Plan, Ploy, Pattern, Position, Perspective), read in full 2026-12-20. Evidence labels: [A] the pinned supplied document (none held in this line), [C] a documented case in a source (none supplied), [I] interpretation, [P] named practitioner or reference material, [AID] local design choice. Every framework element in this skill is [P] or [AID], as marked in the Master. Absent evidence is written "not supplied", in Japanese reader text as 確認できない or わからない, never filled in. No numeric threshold, score, or success rate for the five senses is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の組織または事業の名前、読み取る期間、決める人の名前、適用を始める日。
+2. 決めること：この組織の戦略を5つの意味に分けて読むと何が見えるかを一文で書く。やらないことも同じ行に書く。
+3. 計画（Plan）：その期間の前に意識して決められていた行動の進め方を、根拠となる資料や発言とともに書く。計画が資料として存在しない場合は「計画は資料として確認できない」と書き、推測で埋めない。
+4. 策略（Ploy）：競合相手を出し抜くための個別の動きがあれば、その動き、相手、狙いを書く。策略は計画の一種であり、組織全体の方向とは分けて書く。個別の動きが確認できない場合は「策略は確認できない」と書く。
+5. パターン（Pattern）：その期間に実際に行われた行動の一貫性を書く。計画と照らし、実現した部分は「意図どおり実現」、意図なしに生まれた一貫性は「意図なしに成立」、計画にありながら実現しなかった部分は「未実現」と分けて書く。行動の記録が不足する場合は、その旨を書く。
+6. 位置（Position）：その組織が環境の中でどこにいるか（どの顧客に、どの商品やサービスで、どの競合と並んで立っているか）を書く。環境との適合が崩れている点があれば、それも書く。
+7. 見方（Perspective）：その組織の成員に共有された、世界の見方や考え方の癖を、発言や行動の根拠とともに書く。1人の経営者の好みだけでは見方として書かず、共有されている根拠がない場合は「共有された見方は確認できない」と書く。
+8. 5つの読みの突き合わせ：計画とパターンのずれ、位置と見方の食い違い、策略と全体の方向の混同など、意味の間のずれを名前で挙げ、それぞれについて、決める人が受け入れるか直すかを決める対象として書く。ずれがない場合は「大きなずれは確認できない」と書き、その根拠も書く。
+9. やらないこと：この読み取りで扱わないものを名前で挙げる（例：次に採るべき戦略の選択、業績の良し悪しの判定、別の戦略フレームワークによる分析）。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Henry Mintzberg「The Strategy Concept I: Five Ps for Strategy」（California Management Review、1987年、30巻1号、11-24頁）。戦略は計画・策略・パターン・位置・見方の5つの意味で読む。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 対象の組織と期間が、対象行に書けているか。
+2. 計画（Plan）が、行動の記録ではなく、事前に決められていた意図の根拠だけで書けているか。計画の資料がない場合は、その旨が書けているか。
+3. 策略（Ploy）が、競合相手と狙いを伴う個別の動きとして書けているか。組織全体の方向として書いていないか。確認できない場合は、その旨が書けているか。
+4. パターン（Pattern）が、行動の記録だけで書けているか。計画のコピーになっていないか。
+5. 計画とパターンを同じ期間で照らし、意図どおり実現、意図なしに成立、未実現に分けて書けているか。
+6. 位置（Position）が、どの顧客に、どの商品やサービスで、どの競合と並んで立つかとして書けているか。標語だけで終わっていないか。
+7. 見方（Perspective）が、共有されている根拠とともに書けているか。1人の好みや標語だけで見方として書いていないか。根拠がない場合は、その旨が書けているか。
+8. 意味の間のずれが名前で挙がり、それぞれが決める人の決めることとして書けているか。
+9. やらないことが名前で挙がっているか。次に採るべき戦略の推薦を、読み取りの結論として書いていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Strategy making (choosing the next plan, position, or course of action); Porter's positioning and generic strategies, SWOT, and planning school methods as imported frameworks (position here is only the sense of locating the organisation in its environment); the Ten Schools and Strategy Safari (a later expansion, not used); marketing's four Ps (product, price, place, promotion), a different framework sharing only the letter; performance judgment and scoring of any kind; invented author wording presented as the author's verbatim text.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends the next strategy, grades the organisation, or presents a phrase as the author's own words.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing Porter, SWOT, the four Ps, or Strategy Safari); D10 and D11 bind on the ten F3 items in order, in particular the plan against pattern classification and the mismatch item; D17 binds on any gap declared settled without its evidence or any mismatch decided by the skill instead of the owner; D19 binds on invented plans, invented shared perspectives, and any wording presented as the author's; D18 binds on the boundaries between the five senses, which are never blurred into each other.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the main mismatch or finding first; what not to do stated early (do not treat the written plan alone as the whole strategy; do not let the skill choose the next strategy); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 計画 is 先に決めた進め方, パターン is 実際に続けてきた行動の型, 見方 is 組織のみんなに共有された、ものの見方の癖, at first use, then used consistently. Where the framework output marks a sense 確認できない or a point 要確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Fix the organisation and the period. Collect the evidence sense by sense: plan documents or dated intentions; specific manoeuvres and their targets; the action record across the period; customers, offers, and rivals; statements and decisions showing a shared way of seeing. Write the Plan reading from intention evidence only, never from behaviour. Write each Ploy as a specific manoeuvre with its rival and intended effect, or write that no ploy is confirmed. Write the Pattern reading from the action record only, then classify it against the Plan reading part by part: realised as intended, formed without intention, or unrealised. Write the Position reading from the customers, offers, and rivals in the facts. Write the Perspective reading only where sharing is evidenced, otherwise write that no shared perspective is confirmed. Write the mismatch list: plan against pattern, position against perspective, ploy against the whole direction, and any sense the case's own words claim beyond its evidence; each mismatch is the owner's decision to accept or to fix. Branches: a sense with no evidence is written as not evidenced with the settling evidence named, and never blocks the output; a case document that calls something its strategy in a sense the evidence contradicts keeps its claim labelled as a claim, with the evidenced reading beside it; no period or no organisation blocks the output entirely.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-032-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

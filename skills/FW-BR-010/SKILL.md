@@ -1,0 +1,119 @@
+# SKILL: FW-BR-010 Lovemarks v0.1.0
+
+## F1 Header block
+- Framework ID: FW-BR-010
+- Framework name: Lovemarks
+- Author credit: Lovemarks（ケビン・ロバーツ、2004年）の方法に基づく。原著の抜粋（35ページから46ページ）と著者公式サイトによる。
+- Skill version: v0.1.3
+- Master: FW-BR-010 Master v1.0, settled 2026-12-20 (local master.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+
+## F2 Source pin and evidence discipline
+- Source pin: partial primary. P1: held excerpt of Lovemarks, printed pages 35 to 46 (ECOTEC hosted PDF, verified genuine by readable text layer, printed page numbers, author named, axis figure on page 37). P2: the author's own page "Love/Respect Axis", saatchikevin.com, fetched in full 2026-12-20. S1: Wikipedia "Lovemark" article, secondary only, used only for subcomponent lists where it agrees with P1 and P2.
+- Evidence labels: rules from P1 and P2 are primary. Subcomponent lists completed from S1 are secondary. Local choices are [AID]. Nothing outside pages 35 to 46 and the author page is used; it is HOLD.
+- Absent evidence is written "not supplied", never filled in. The owner's opinion is never user evidence.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+MANDATORY OUTPUT RULES, FW-BR-010 Lovemarks. Every run produces exactly these fields, in this order, for one offer:
+1. 対象と目的: the offer assessed (brand, product, service, place or experience), who uses it, and the purpose it claims to serve in their life, in their words where supplied.
+2. 尊敬の土台の点検: Performance, Trust and Reputation, one by one, each with the user evidence supplied for it and its state (solid, weak, or not supplied). No state is stated without evidence.
+3. 愛と尊敬の軸の位置: the position on the Love/Respect axis, one of Products (low Love, low Respect), Fads (high Love, low Respect), Brands (high Respect, low Love), or Lovemarks (high Love, high Respect), with the evidence for Love stated separately from the evidence for Respect. Where evidence is thin, the position is written as provisional.
+4. Mysteryの点検: great stories (past, present and future), taps into dreams, myths and icons, and inspiration, one by one, each with what the offer actually has today or "not supplied".
+5. Sensualityの点検: sight, sound, smell, touch and taste, one by one, each with what a user actually experiences today or "not applicable" with the reason, or "not supplied".
+6. Intimacyの点検: commitment, empathy and passion, one by one, each with the user evidence supplied or "not supplied".
+7. 次に育てる要素と理由: the single ingredient of Mystery, Sensuality and Intimacy to build first, or the Respect repair that must come before any of them, with the reason tied to fields 2 to 6. Only one first priority is named.
+8. やらないこと: the exclusions from the Master's exclusion list that this run applies, stated as guidance for this offer.
+9. 未確認と仮の点: every input that was not supplied, every provisional point, and what evidence would settle it, each named plainly.
+Credit line, printed exactly, as the last line of every framework output: 出典：Lovemarks（ケビン・ロバーツ、2004年）の方法に基づく。原著の抜粋（35ページから46ページ）と著者公式サイトによる。
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output; the result is recorded with the build and never printed in an output)
+- INV1 愛の根拠と尊敬の根拠が、別々に書かれているか。
+- INV2 尊敬の土台（Performance、Trust、Reputation）が、利用者の根拠つきで1つずつ点検されているか。
+- INV3 Mystery、Sensuality、Intimacyの小項目が、1つも飛ばさず点検されているか。
+- INV4 尊敬が弱いのにLovemarksと置いていないか。根拠が薄い場合は仮の位置として書かれているか。
+- INV5 最初に育てる要素が1つだけに絞られ、その理由が点検の結果とつながっているか。
+- INV6 店主の思い入れや売上だけを、愛の根拠として使っていないか。
+
+## F5 Exclusions (named; from the Master, section 13.3)
+- Keller's customer based brand equity pyramid and resonance model.
+- Brand Holotype and Perception Flow (Otobe).
+- Aaker brand personality and any personality trait list.
+- Numeric scores, star ratings or percentage Love scores for the axis or the ingredients.
+- Inventing stories, myths, icons or user quotes to fill Mystery or Intimacy.
+- Withholding basic information (price, hours, ingredients, terms) and calling it Mystery.
+- Claiming Lovemark status from the owner's passion, awards, or sales alone.
+- Advertising executions, campaign ideas, prices, and product specifications.
+- Restating the author's premium or profit claims as findings of a run.
+
+## F6 No additions rule
+The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-off briefs, no campaign or execution advice. The plain explanation block is a chartered layer: it sits in its own bounded container in the reader order (see F8), the skill states here on its face that the block is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the framework's scope (gathering user evidence, checking stories, senses and closeness that exist today), never selections or implementation plans outside that scope.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+Order in every output: 1 the first 3 lines box first (the conclusion in one sentence, one action this week naming who does what, what to decide today if anything); 2 the full framework output of F3, unchanged in substance, headed as the detailed part; 3 the plain explanation block from Master section 15 (conclusion, why, next steps, staff wording, common worries and answers). Limits: at most 2 numbers in layer 1 and at most 3 in layer 3; at most 3 jargon terms across layers 1 and 3, each explained in plain words in the same sentence at first use; one running example, the reader's own offer; one analogy at most; no evidence tags, rule numbers, version labels or other frameworks in layers 1 and 3; layers 1 and 3 never claim more than layer 2 and keep provisional points provisional.
+
+## F9 Internal self-check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+The Master's section 14 test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, rule numbers, other skills' framework IDs, evidence labels and builder commentary never appear in reader-facing output. The runtime self-check is run and recorded with the build; it is never reproduced in an output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old. A new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7 order, with the section 11 contract)
+1. Name the offer, its users, and its purpose as users experience it. An owner only purpose is marked as such.
+2. Audit Performance, Trust and Reputation one by one, on user evidence only. No evidence means not supplied.
+3. Read Love from users' words and behaviour, stated separately from Respect. Repeat purchase for convenience alone is not Love.
+4. Place the offer on the axis: Products (low Love, low Respect), Fads (high Love, low Respect), Brands (high Respect, low Love), Lovemarks (high Love, high Respect). Weak Respect caps the position at Fads. Thin evidence makes the position provisional.
+5. Audit Mystery (great stories past, present and future; taps into dreams; myths and icons; inspiration), Sensuality (sight, sound, smell, touch, taste) and Intimacy (commitment, empathy, passion), subcomponent by subcomponent. Never invent a story, quote or sense experience.
+6. Name exactly one first priority: the Respect repair if step 4 was capped, otherwise the ingredient with the least evidence.
+7. State the exclusions applied to this offer as guidance, then the not supplied and provisional points.
+8. Print the credit line exactly, as the last line.
+9. Run the F4 self-check and record the result with the build. Wrap the output in the F8 reader layers.
+
+## Elements in brief (the Master's section 3 is the record)
+Respect foundation (Performance, Trust, Reputation); Love; axis position (Products, Fads, Brands, Lovemarks); Mystery; Sensuality; Intimacy; purpose; loyalty beyond reason as the outcome.
+
+## Conflicts register
+- The held excerpt names the Respect foundation two ways (Master section 6.6 ruling): field 2 audits Performance, Trust and Reputation; sustainability is recorded in the Master, not audited as a fourth item, and is HOLD as a field.
+- Any conflict between user evidence and the owner's claim: user evidence governs, the conflict is named in field 9.
+
+## Changelog
+- v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-BR-010-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-BR-010-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

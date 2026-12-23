@@ -1,0 +1,96 @@
+# SKILL: FW-CPT-011 Simulated Panel v0.1.0
+
+## F1 Header block
+
+FW ID: FW-CPT-011 | Framework: Simulated Panel | Author credit: Argyle, Busby, Fulda, Gubler, Rytting and Wingate, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first skill for this line) | Master: FW-CPT-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4.
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the simulated panel verdict record specified at F3. The Master limits the framework to one panel session for creative pre-testing: composing a panel of simulated respondents, running one creative version past it under a fixed task protocol, and handling the verdict under a claim ladder whose top rule is that a simulated panel's reactions are not human evidence and cannot validate creative. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, wording-fix, and human-check steps. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin [A]: Argyle et al., "Out of One, Many: Using Language Models to Simulate Human Samples", Political Analysis 31 (2023), pp. 337-351, DOI 10.1017/pan.2023.2, held and verified 2026-12-20. The four fidelity criteria are at printed p. 340; the domain restriction is at printed pp. 349-350; the preparatory uses are at printed pp. 348-349.
+- Pin [P]: Brand, Israeli and Ngwe, "Using LLMs for Market Research", HBS Working Paper 23-062 (2026-04-30), carried at prior AID record level only (precision is not validity; calibration gains stay inside the same category and population). Never quoted beyond the short anchors audited in the 2026-12-15 AID review; never the sole basis of a rule.
+- HOLDs: the Argyle Supplementary Material (not retrieved); vendor simulated-panel workings (unpublished, never reconstructed); any numeric fidelity threshold (the source sets none).
+- Evidence labels: [A] pinned primary, [C] author's case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator.
+- Absent evidence is written "not supplied" (in Japanese reader text: まだ分からない / 記録なし), never filled in and never estimated.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Table=Output specification | Field=Panel header | Type=creative name and version, the decision this panel informs, target audience in plain words, claim ceiling set before the run (one of the E6 ladder levels) | Allowed unknowns=any item may be not supplied; if the decision is not supplied the verdict is capped at level 0 | Dependencies=user-supplied facts only | Next decision=fixes what this session is allowed to conclude before it runs
+[AID] Table=Output specification | Field=Composition record | Type=each panel member type with its conditioning basis named (held audience material, identified by what it is, or invented, marked invented), the number of completions run per type, the sceptical or uninterested type included, and audience segments missing, marked not supplied | Allowed unknowns=missing segments stay not supplied; never silently dropped | Dependencies=Panel header audience | Next decision=shows whose reactions this panel can and cannot speak for
+[AID] Table=Output specification | Field=Session record | Type=model name and version, date, the creative shown exactly as the audience would meet it (form stated), the task wording used, one task per run, runs and completions per member type | Allowed unknowns=model version may be not supplied only when the tool does not disclose it, and then Criteria 1 and 4 are not assessed and no criterion counts as established beyond this session | Dependencies=Composition record | Next decision=lets a reader rerun or discount the session knowing exactly what produced it
+[AID] Table=Output specification | Field=Reaction summary | Type=per task, what the panel surfaced, grouped by member type, written as model output in the output's own words; no simulated quote is presented as a customer's words, and no completion count is written as a count of people | Allowed unknowns=a task with no usable output is recorded as no usable output, never summarised into a finding | Dependencies=Session record | Next decision=supplies the raw material the fidelity screen and verdict are drawn from, at the right strength
+[AID] Table=Output specification | Field=Fidelity screen | Type=the four criteria of section 3 E5, each marked supported, failed, or not assessed, with the session evidence for the call in one line each | Allowed unknowns=not assessed is a valid mark and caps the verdict; it is never upgraded by the number of completions | Dependencies=Composition record and Reaction summary | Next decision=sets the highest claim level the verdict may take
+[AID] Table=Output specification | Field=Verdict and claim level | Type=the verdict in one or two sentences, its E6 ladder level, what it may be used for, and what it may not be used for, stated in the output itself | Allowed unknowns=none; a verdict without a level is not a valid output | Dependencies=Fidelity screen | Next decision=the reader acts only up to the stated level
+[AID] Table=Output specification | Field=Exclusions surfaced | Type=what this panel did not test and must not be read as testing, drawn from section 13.3, stated as guidance for this case early enough to govern the reading of the verdict | Allowed unknowns=none | Dependencies=whole session | Next decision=stops the verdict being borrowed for decisions it cannot carry
+[AID] Table=Output specification | Field=Human check handoff | Type=the smallest real check the verdict points to, what it compares, who can run it with what the user already has, and the decision it would settle | Allowed unknowns=who runs it may be marked to be confirmed where the case does not say | Dependencies=Verdict and claim level | Next decision=converts panel questions into a real test instead of a conclusion
+[AID] Example=Blank template | Creative=supply | Decision=supply | Audience=supply | Ceiling=supply | Composition=type/basis/completions per type, sceptical type, missing segments | Session=model/version/date/stimulus form/task wording/runs | Reactions=per task, by member type, as model output | Screen=Turing/backward/forward/pattern each supported, failed, or not assessed | Verdict=statement/level/may use/may not use | Exclusions=case list | HumanCheck=smallest check/what it compares/decision it settles
+[AID] Item=Decision trail | Value=Keep the reaction summary separate from the verdict. Every number in the output is a count of model completions or a fact from the case; no number is a count of customers. The claim ceiling set before the run is never raised after the reactions are seen.
+出典行：最後に次の1行をそのまま書く。
+出典：Argyle ほか「Out of One, Many: Using Language Models to Simulate Human Samples」Political Analysis 31巻337-351頁（2023年）に基づく。模擬パネルの反応は人間の証拠ではない。
+<!-- END OUTPUT SPEC -->
+
+The fields are produced in the block's order: Panel header; Composition record; Session record; Reaction summary; Fidelity screen; Verdict and claim level; Exclusions surfaced; Human check handoff; and the credit line as the output's last element, character-exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
+
+INV1: Is the composition recorded member type by member type, with each type's conditioning basis stated (held material named, or invented and marked), and the sceptical type present?
+INV2: Was the creative shown exactly as the audience would meet it, with one task per run and the task wording fixed and free of leading questions?
+INV3: Are model name, version, date, and completions per type recorded, with no completion count anywhere written as a count of people?
+INV4: Is each of the four fidelity criteria marked supported, failed, or not assessed, with session evidence, and no numeric pass threshold invented?
+INV5: Does the verdict stay at or below the level the screen and the composition basis allow, with every preference statement labelled a hypothesis for a human check?
+INV6: Are the exclusions for this case named in the output, including that the panel is not human evidence?
+INV7: Is the smallest human check named, with what it compares and the decision it settles, wherever the verdict will be acted on?
+
+Each item is answered yes or no against the finished output. Any "no" holds the output: the failing field is corrected or the verdict level lowered before the output is released. The run and its result are recorded in the lane's build record only.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- FW-CPT-007 Synthetic Respondents: the respondent-generation and preference-estimation method (conjoint simulation, willingness to pay). An input question to a panel, never this framework's output.
+- Human research claims of any kind: the panel is not a survey, focus group, interview set, or sample, and its outputs are never reported as one.
+- Sales, uptake, or willingness-to-pay forecasts from panel reactions.
+- Individual-level prediction: what a named person or a single real customer will do.
+- Vendor simulated-panel or synthetic-audience products whose workings are unpublished (HOLD 3).
+- Political or protected-trait profiling of real people, and any reproduction of the primary source's survey backstories.
+- Brand, Israeli and Ngwe verbatim text beyond the short anchors audited in the 2026-12-15 AID review.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs beyond the F3 human check handoff, no creative rewrite offered as the panel's verdict. A wording fix suggested by a level 1 finding is recorded as the user's fix to make, inside the verdict's may-use lines, never as new creative produced by the skill.
+
+## F7 Deviation classes (carried from the prevention pack, checked on every build)
+
+D1 framework sentence not one clean sentence; D2 target component misplaced; D3 category too generic; D4 point of difference as temporary convenience; D5 plain block not first; D6 unexplained jargon; D7 credit line deviating; D8 citations without required quotes or invented labels; D9 importing excluded frameworks; D10 custom fields instead of the Master's dimensions; D11 skipping required audits, evidence states, or holds; D12 non-prescribed sections added; D13 drift into a tactic or execution brief; D14 compact-field expansion; D15 self-check uneven across cases (note: under the F4 amendment the self-check is run and recorded with the build, never printed); D16 invented checklist items; D17 claims declared settled without evidence; D18 actor or field boundaries blurred; D19 invented or unmarked facts; D20 uneven craftsmanship across cases; D21 internal tags or rule numbers leaking into reader output.
+
+## F8 Reader layers (fixed shape, Master section 16 order)
+
+Every output is laid out in the settled reader order: first the 3-line box (conclusion in one sentence, one action this week, what to decide today); then the full framework output per F3, unchanged in substance, ending with the prescribed credit line; then the plain-explanation block drawn from Master section 15 (conclusion, why, next steps up to 3, how to tell staff, the likely worry and its answer). Reader order is 1 plain conclusion, 2 framework output, 3 plain next steps. Limits: at most 2 numbers in the 3-line box, at most 3 in the plain block, at most 3 jargon terms each explained in plain words in the same sentence at first use, one running example from the reader's own business, one analogy at most, no evidence tags or rule numbers in the reader layers, and the reader layers never claim more than the framework output. The plain block's next steps are observations, wording fixes named by the framework output, and the human check; they never present an owner's open decision as already made.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and against shape gate S1 to S5 (prevention pack section G), and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+
+## F10 Test hooks
+
+The Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into the skill or into any output.
+
+## F11 No leakage
+
+Internal tags, rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output. The self-check list, its items, and its answers never appear in an output (F4 amendment, prevention pack section G item S5).
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces; the Master Index is not edited.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CPT-011-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 14 (AID 14, of which 11 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CPT-011-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 14 (MRKTR 14, of which 11 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

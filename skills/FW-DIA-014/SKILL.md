@@ -1,0 +1,78 @@
+# SKILL: FW-DIA-014 5C Analysis v0.1.0
+
+## F1 Header block
+FW ID: FW-DIA-014 | Framework: 5C Analysis (Customer, Competitor, Company, Channel, Context) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Dolan, Harvard Business School note 9-598-061, 1997, revised 2000) | Skill version: v0.1.3 | Master: FW-DIA-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Scope statement, on the skill's face: this skill produces only the Master's own output, an evidence stated five area situational analysis of one business and one offer, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence checks the framework itself calls for. There is no other addition layer in this skill. Target market selection and positioning are not part of this skill: where a reader wants them, they are a separate later step, named as such in Field 8 only.
+
+## F2 Source pin and evidence discipline
+Pin, primary and held: Robert J. Dolan, "Note on Marketing Strategy", Harvard Business School Background Note 9-598-061, copyright 1997, Rev. November 1, 2000, whole note read 2026-12-20 (local files dolan-1997.pdf and dolan-1997.txt in the lane folder; verification in source-gate.md). Agreeing secondaries, marked as such: Umbrex "5Cs Analysis"; Dotwork "The 5 Cs of Marketing"; MavenShift "5C Analysis". Harvard's own copy of the note is not held: HOLD for any wording difference. Ohmae's book text is not held and no procedure or wording is taken from it.
+Evidence labels: [A] author statement in the pinned source, [C] source case, [I] interpretation, [P] named secondary material, [AID] local design choice. Every sourced rule carries its locator. Absent evidence is written "not supplied", never filled in. The fourth area is named Channel per the inventory and defined as Dolan's Collaborators (channel partners and suppliers, note page 15); no content is taken from any other Channel framework. No inventor beyond the documentary record is credited for the 5C list, and neither Ohmae nor Kotler is credited with it.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1 Scope: the business, offer, or market entry analysed; the strategy question this analysis feeds; the period. Anything not given is written as not supplied.
+Field 2 Customer: the needs the business seeks to satisfy, stated at a disaggregate level (segments, or the buying roles where the case supplies them: who initiates, who decides, who influences, who buys, who uses), and the decision process facts the case supplies (search, criteria, where they wish to buy, how the product is used). Each entry carries its evidence state: case fact, documented record, or not supplied. A need or behaviour with no evidence is not listed here; it goes to Field 7.
+Field 3 Company: the special competence the business possesses for meeting those needs, and the weaknesses that bear on it, from its finances, skills, production or delivery capability, and other assets as the case supplies them. Each entry carries its evidence state. A claimed competence with no evidence is not listed here; it goes to Field 7.
+Field 4 Competitor: who competes in meeting those needs, current and potential, with their strengths and weaknesses and their objectives and strategies as the case supplies them, so a likely reaction can be considered. A reaction is stated only as a consideration tied to a supplied objective, never as a fact about the future. An unnamed or unevidenced rival goes to Field 7.
+Field 5 Channel (Collaborators): who the business should enlist to help it reach and serve the customer (channel partners, distributors, retailers, and suppliers), and how each is motivated: their cost structure, margin and task expectations, support and training needs, and their relationship with the business's competitors, as the case supplies them; for suppliers, their quality, reliability, and lead time against the delivery commitment downstream. A partner's willingness is never assumed; what is not supplied is written as not supplied.
+Field 6 Context: the cultural, technological, and legal factors that limit what is possible, with political, regulatory, and social change the case supplies, each with its date or source where supplied. Every entry states how it limits or opens this business specifically. A factor the business itself controls is not a context entry; it belongs in Field 3 or goes to Field 7.
+Field 7 Held and rejected entries: every entry that was offered or considered and did not pass. Each with the reason: no evidence (opinion, held until a check supplies it), wrong area (with the right area named, or no area), a partner's willingness assumed without evidence of their terms, or a decision (a target choice, a positioning claim, a mix move) written as an analysis entry.
+Field 8 Synthesis and handoff: what the established entries across the five areas together show, in at most five lines, and which established entries change the downstream decision this analysis feeds, stated by name. Then what stays unresolved, what evidence would settle it, and what this analysis does not decide, including that target market selection, positioning, and the marketing mix are separate later steps, not done here.
+Credit line: the last element of every output is the exact credit line below.
+出典：5C分析（顧客・競合・自社・チャネル・環境）は Dolan「Note on Marketing Strategy」（Harvard Business School 9-598-061、1997年、2000年改訂）に基づく。第4のC「チャネル」は同ノートの Collaborators（流通の協力者と仕入れ先）を指す。
+<!-- END OUTPUT SPEC -->
+The eight fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+INV1 Are all five areas present, Customer, Competitor, Company, Channel (Collaborators), and Context, each answering Dolan's question for that area?
+INV2 Does every established entry carry its evidence state, with no opinion counted as a finding and every unevidenced entry in Field 7 with its reason?
+INV3 Is the customer area stated at a disaggregate level (segments, or the buying roles where the case supplies them), not as one undifferentiated mass?
+INV4 Are current and potential competitors both covered where the case supplies them, with objectives considered for any likely reaction, and no reaction stated as a fact about the future?
+INV5 Does every channel entry name the partner to enlist and how they are motivated (their costs, margins, task expectations, support needs, or for suppliers their reliability and lead time), with willingness never assumed and unknown terms written as not supplied?
+INV6 Is every context entry a factor outside the business's control that limits or opens what is possible for this business, dated or sourced where the case supplies it, with its link to this business stated?
+INV7 Does the output make no target market selection, no positioning claim, and no marketing mix decision, and present no strategy as the 5C output?
+INV8 Is the credit line exact and last, and do the reader layers claim no more than the framework output?
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Target market selection, positioning statements, and the marketing mix (the 4 Ps) presented as part of this skill's output; SWOT boxes presented as this framework; PEST or PESTEL presented as the Context area (they may be named in Field 8 only as separate sources of context candidates); Porter's five forces presented as the Competitor area; any attribution of the 5C list to Ohmae or to Kotler; Collaborators or Climate treated as a sixth area alongside Channel or Context; numeric scoring, weighting, or ranking of the five areas or their entries as a verdict; any success claim or strategy presented as the 5C output; any wording presented as Dolan's verbatim words beyond the short located quotes in the Master.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions, above all target selection and positioning presented as output; D10 and D11 bind on the eight F3 fields in order; D17 binds on any entry declared established without an evidence state; D19 binds on invented entries, assumed partner willingness, and upgraded evidence states; D5 and D13 bind on layer order and on keeping the output an analysis, not a strategy or promotion plan.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: the 3 line box first, then the full framework output, unchanged in substance, ending with the prescribed credit line, then the plain explanation block.
+The 3 line box: three lines only, the decision or conclusion first, what not to do stated early, at most 2 numbers.
+The plain explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Its next steps are evidence checks the framework itself calls for (checking a record, counting, asking a partner for their terms), never a target choice, a positioning claim, or an implementation plan. Hard terms are explained in the sentence where they first appear. A word whose everyday meaning in the reader's trade differs from the intended meaning is written out as the event itself.
+The framework output: the eight F3 fields in order, then the credit line character exact as the last element.
+Exclusions are surfaced early: what the framework says not to do for this case appears in the reader layers or in the opening of the framework output, as guidance for this case.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, invariant numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (Master section 7 order)
+Fix the scope: business or offer, the strategy question this analysis feeds, period. Work the customer area first, at a disaggregate level: needs, buying roles, decision process, each with its evidence state. Work the company area against those needs: special competence and the weaknesses bearing on it. Work the competitor area: current and potential rivals for the same needs, with objectives where a reaction is considered. Work the channel area: the partners to enlist for each customer group, their motivation terms as supplied, supplier reliability and lead time against the delivery commitment. Work the context area: dated or sourced factors limiting or opening what is possible, each linked to this business. Move every unevidenced, misplaced, or decision shaped entry to Field 7 with its reason. Write the synthesis from established entries only, then the unresolved items and excluded decisions. No named offer or market means entries stay held and the gap is named. Conflicting facts on one entry hold that entry with the conflict named.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DIA-014-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DIA-014-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

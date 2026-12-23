@@ -1,0 +1,84 @@
+# FW-DM-017 Skill v0.1.0: PrOACT structured decision-making
+
+## F1. Header block
+
+- FW ID: FW-DM-017
+- Framework: PrOACT structured decision-making, John S. Hammond, Ralph L. Keeney, and Howard Raiffa, Smart Choices (Harvard Business School Press, 1999).
+- Skill version: v0.1.3 (2026-12-20)
+- Master: FW-DM-017 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder; Master Doc ID recorded at upload in the build record.
+
+## F2. Source pin
+
+- Exact source: Smart Choices: A Practical Guide to Making Better Decisions (Harvard Business School Press, 1999), Hammond, Keeney, and Raiffa. Evidence labels: [A] the pinned book; [C] an author's documented case in the book; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
+- Locators: printed book pages from the contents and read chapters. Chapters 7 to 9 fine detail is HOLD as recorded in Master section 13.2.
+- Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
+
+## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 決めること：決める問題を一文で書く。誰が、いつまでに決めるか、決めない場合に何が起きるかも同じ行に書く。最初に思いついた聞き方と違う言い方も1つ書く。
+2. 大切なこと（目標）の一覧：本当に手に入れたいことだけを、「〜を増やす」「〜を減らす」のように動詞と目的語の短い句で書く。手段にあたるもの（例：広告を出す、店を出す）は目標にせず、「手段として分けたもの」として別に分けて書く。評価に使うのは本当に手に入れたいことだけにする。
+3. 選び方（選択肢）の一覧：互いに違う選び方を書く。今のまま続ける案も必ず入れて比べる。案が1つしかない場合は、決める問題の言い方を変えて案を作り直す。
+4. それぞれの結果の表：行を2の目標、列を3の選択肢にした表を作る。各マスに、その選び方を取ったときにその目標がどうなるかを書く。数字で測れるものは数字で、測れないものは言葉で具体的に書く。材料にないものは「未確認」と書き、作らない。
+5. 譲ることと捨てる案：まず、ほかの案よりすべての目標で劣る案がないか確かめ、あれば捨てる案として名前と理由を書く。残った案の間では、何を得るために何を譲るかを、案ごとに一文で書く。点数の合計で決めない。
+6. 先の不確かさ・危なさの受け止め方・つながる決めごと：この3つが関係するかどうかを1つずつ書き、関係するものは内容を書く。関係しないものは「該当なし」と理由を書く。つながる決めごとがある場合は、今決めることと、後で決めることと、後までに集める情報を分けて書く。
+7. 決めたこと：選んだ案を1つ書き、5で書いた譲ることをそのまま理由に含める。選ばなかった案とその理由、次に決めることと期限も書く。
+8. 出典行：最後に次の行をそのまま置く。
+出典：John S. Hammond、Ralph L. Keeney、Howard Raiffa『Smart Choices』（Harvard Business School Press、1999年）。PrOACTはProblem、Objectives、Alternatives、Consequences、Tradeoffsの頭文字である。
+<!-- END OUTPUT SPEC -->
+
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
+
+## F4. Runtime self-check
+
+The Master's runtime self-check list (Master section 13.1, 9 items) is run at the end of every output run, item for item, in the Master's order. Its result is recorded with the build records. The self-check, its items, and its answers are never reproduced in any reader-facing output (prevention pack section G, S5, and the F4 amendment of 2026-12-20).
+
+## F5. Exclusions (named, from Master section 13.3)
+
+- Weighted scoring, point totals, and ranking formulas of any kind: never used to decide.
+- Value-Focused Thinking as a separate framework: not imported; only what Smart Choices itself states is used.
+- Decision Quality, Decision Analysis mathematics, expected value calculation, and decision trees as a required technique: no calculation is imported.
+- Psychological traps catalogue (chapter 10): a warning list, not an element; never a section in an output.
+- Negotiation, persuasion, and implementation planning methods: outside this skill's output.
+
+## F6. No additions rule
+
+The skill produces only the output in F3, in the reader-layer order F3 states. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework output. The plain-explanation block is the one chartered addition, bounded as F3 states.
+
+## Procedure (how a run is worked)
+
+1. Read the case facts. State the decision problem, decider, and deadline, and write one alternative framing.
+2. List candidate objectives and ask why for each until the fundamental objectives remain. Write each as a verb plus object phrase. Separate the means into their own list.
+3. Create genuinely different alternatives, including the status quo. If only one exists, reframe and create more.
+4. Build the consequences table over the fundamental objectives only. Fill each cell from a case fact, an estimate marked as an estimate, or 未確認.
+5. Check dominance. Eliminate any alternative beaten on every objective, with its reason.
+6. State each surviving alternative's tradeoff in one sentence. Mark uncertainty, risk tolerance, and linked decisions as applies with content or not applicable with a reason. Never invent a probability.
+7. State the choice with its tradeoff as its reason, the rejected alternatives, and the next linked decision where one exists. Build ① and ③ from ② only, under the limits in F3. Run the F4 self-check and record it with the build. Run the shape check S1 to S5 and record it per case.
+
+## Elements (working summary; the Master governs)
+
+Problem: the right problem, stated carefully with one reframe considered. Objectives: fundamental only, verb plus object, wanted for their own sake; means separated and never used to evaluate. Alternatives: genuinely different courses of action, status quo included; a decision can be no better than its best alternative. Consequences: a table, rows fundamental objectives, columns alternatives, each cell sourced or 未確認. Tradeoffs: dominance first, then an owned statement of what is gained and what is given up; even swaps may simplify; no total score. Uncertainty: what could happen, likelihood only on evidence. Risk tolerance: the decider's stated appetite for the downside in this decision. Linked decisions: near-term issues resolved now, later ones named with the information to gather before them.
+
+## Conflicts register
+
+- C-1: chapters 7 to 9 fine detail HOLD; the Master uses them only at contents and survey level.
+- C-2: the small-business working size of 3 to 5 objectives and 3 to 4 alternatives is [AID], recorded in Master section 8.
+- C-3: independent extraction of the Master's edges is NOT RUN; the Master is a single-extraction record.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DM-017-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 2, of which 2 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-017-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

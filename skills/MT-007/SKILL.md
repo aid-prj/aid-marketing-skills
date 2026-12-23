@@ -1,0 +1,101 @@
+# SKILL: MT-007 Causal chain （因果チェーン） v0.1.2
+
+## F1 Header block
+FW ID: MT-007 | Framework: Causal chain （因果チェーン）, AID's own original method, from strategic_depth_and_quality_standard.md (references/originals/familiar/), section 1 | Author credit: AID's own original method, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: MT-007 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: [A-original] held primary, AID's own original document named above, section 1 read in full, with sections 4, 7, 9, 11, and 13 as held context. No external author or theory is this method's source, and no run attaches one.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a chain record for one named plan: the ten links in the original order with their material states, every break named in order, a hypothesis, conditions, and necessary data for each break in place of a settled recommendation, and measurement placed in four layers tied to the links. It does not fill a missing link, does not rewrite the plan, and does not select tactics or decide budgets; those are later, separate acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: references/originals/familiar/strategic_depth_and_quality_standard.md in the installed Marketer, section 1 (the ten links and the break rule), with section 4 (sources of sales), section 7 (benefit, capability, evidence separated), section 9 (controllable levers), section 11 (measurement in four layers), and section 13 (depth self-check) as held context; Methods Index row TT-07 (spreadsheet [internal record]). Evidence labels: [A-original] the pinned original; [C] a documented case in a source (none used); [I] interpretation; [P] named practitioner or owner material (none used); [AID] local design choice, including the link states （材料あり / 材料なし / 材料はあるが弱い）. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, and inside the framework output as the link state 材料なし, never filled in. The source supplies no numeric threshold or scoring for a link, and no run states one; numbers in a run are numbers the case material itself supplies and nothing else.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：事業の名前、確かめる計画の名前、目指す事業成果、決める人の名前、実施する日。
+2. 決めること：因果が最後までつながっているか、途切れている場合はどこで途切れているかを一文で書く。やらないことも同じ行に書く。
+3. 因果チェーン：次の10のつながりを、順序を変えずに1つずつ書く。事業成果、売上の獲得元、変えるべき顧客行動、行動を妨げる認識・摩擦、選ばれる価値、価値を可能にする能力、信じられる証拠、企業が統制できる働きかけ、商品・サービス体験、測定。各つながりについて、計画と材料が述べていること、材料の状態（材料あり／材料なし／材料はあるが弱い）、次のつながりへ進むために成り立っていなければならないことを書く。材料にないことは作らない。材料がないつながりは「材料なし」と書く。
+4. 途切れている箇所：材料なし、または材料が弱くて因果が進まないつながりを、順序どおりにすべて挙げ、それぞれ何が足りないかを書く。途切れがない場合は、その旨を書く。
+5. 仮説・成立条件・必要データ：途切れごとに、推奨を確定事項として扱わず、仮説（そうかもしれない、という形で）、成立条件（何が成り立てば推奨が成り立つか）、必要データ（どの材料があれば確かめられるか）を書く。
+6. 測定の置き方：最後のつながり「測定」について、事業成果、行動変化、認識変化、活動指標の4層に分け、チェーンのどのつながりを見張る指標かを書く。材料にない数値は作らない。
+7. 次に確かめること：必要データのうち、記録や手元の材料で確かめられるものと、聞いて確かめるものを分け、順序を書く。計画そのものの書き直しはここでは書かない。
+8. やらないこと：この方法で扱わないものを名前で挙げる（例：途切れを推測で埋めること、推奨を確定事項として扱うこと、施策や予算の決定）。
+9. 記録の項目：計画と成果、10のつながりと材料の状態、途切れ、仮説・成立条件・必要データ、測定の置き方。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：MT-007「因果チェーン（Causal chain）」はAIDの独自メソッドです。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 10のつながりが、元の順序と名前のまま、すべて書けているか。
+2. 各つながりに、計画と材料が述べていること、材料の状態、次のつながりへ進む条件が書けているか。
+3. 材料にないことを、どのつながりにも作って足していないか。材料がないつながりは「材料なし」と書けているか。
+4. 途切れがすべて、順序どおりに挙がっているか。途切れがあるのに推奨を確定事項として扱っていないか。
+5. 途切れごとに、仮説・成立条件・必要データが書けているか。
+6. 選ばれる価値と、それを可能にする能力と、信じられる証拠が、混ざらずに別々に書けているか。商品の働きを価値として書いていないか。
+7. 働きかけは、社内の担当者が作る・変える・実施する・時期を決める・止めることができるものだけになっているか。購入や満足を働きかけに入れていないか。
+8. 測定が、事業成果・行動変化・認識変化・活動指標の4層に分かれ、どのつながりを見張るかが書けているか。
+9. 計画の書き直し、施策、予算の決定など、この方法で扱わないものが入り込んでいないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Filling a link from the checker's own knowledge or from general practice; treating a recommendation as settled over any break; adding, dropping, renaming, or reordering any of the ten links; writing function or performance as the value; listing purchase, satisfaction, emotion, or actual performance as a controllable lever; using measurement to close an earlier break; scoring links numerically or grading the plan; rewriting the plan, selecting tactics, or deciding budgets inside a chain record; importing another method's fields (the seven-level diagnosis of MT-005, the four evidence classes of MT-001) in place of the ten links.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output repairs the plan it checks, promises that a connected chain will produce its outcome, or states a numeric strength for any link.
+
+## F7 Deviation classes (checked on every build and every output)
+D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+D3. Positioning category too generic to function as a frame of reference.
+D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+D5. Plain block / 3-line summary not placed first; technical body leads.
+D6. Unexplained jargon left in the output.
+D7. Credit line wording/format deviates from the prescribed exact credit line.
+D8. Citations without the required short FOUND quotes; invented labels not in the source.
+D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+D12. Non-prescribed sections or hand-offs added.
+D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+D15. Runtime self-check section omitted in one case; format uneven across cases.
+D16. Inventing an extra checklist item not in the Master.
+D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+D18. Actor/job or field boundaries blurred.
+D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+Line specific weight: D9 binds on the F5 exclusions (a filled link, imported fields from a neighbour method, measurement used as a repair); D11 binds on the ten F3 items in order, in particular the break item and the hypothesis, conditions, and data item, which are the items real runs most often skip; D17 binds on any recommendation declared settled over a break, and on any link declared the weakest without the state record behind it; D19 binds on invented link content and invented figures; D10 binds on the F3 fields exactly as specified, with no custom grid replacing them.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box （まず3行） first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; whether the chain holds and where it breaks, first; what will not be done stated early (no filling a break by guesswork, no treating the recommendation as decided, no rewriting the plan here); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 因果チェーン is 計画の理由を、成果から測定まで一列につないだもの; 獲得元 is その売上がどこから来るのか; 働きかけ is 会社が自分で用意したり変えたりできること. Where the framework output leaves a link 材料なし or 材料はあるが弱い, or a recommendation not settled, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Name the plan, the business, the outcome it aims at, and the decider; record whether the full plan or only a summary was supplied. Lay the plan's reasoning onto the ten links in order; for each link record what the plan and material state, the link state, and what must be true for the arrow to the next link to hold. Collect every break in order: each link whose state is 材料なし or 材料はあるが弱い, with what is missing. For each break, write the hypothesis, the conditions under which the recommendation would hold, and the necessary data; the recommendation status follows the break rule exactly. Place measurement in the four layers, each tied to its link; write what to check next, separating what records can settle from what must be asked; write the exclusions that apply and the record items. Branches: the material conflicts on a link, the link is 材料はあるが弱い, both sides are recorded, and the conflict is named as the break's content; the decider asks for the plan to be fixed here, the output records the request, states that rewriting is a separate task, and delivers the chain record only; the plan supplies no outcome, the first link is 材料なし and every later link is checked as reasoning toward an unstated end, which the record says plainly.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-007-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

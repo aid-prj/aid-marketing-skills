@@ -1,0 +1,82 @@
+# SKILL: FW-TI-019 Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm v0.1.3
+
+## F1 Header block
+FW ID: FW-TI-019 | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-019 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: graded. Rogers's definitions, five perceived attributes, five-step decision process and five adopter categories rest on a published document reproducing Rogers's own text (sourced within it to Rogers 1995), read first hand and cross-checked against independent records; the book itself is not held and no page is claimed. Moore's chasm, whole product and beachhead rest on three independent secondary records that agree and are marked SECONDARY in the Master; Crossing the Chasm is not held, and no element of this skill presents secondary material as Moore's verbatim words.
+Scope statement, on the skill's face: this skill produces only the Master's own output, an adoption position judgement for one named offer in one named market, specified at F3: the continuity judgement, the category placements of the buyers so far from their recorded timing and reasons, the five perceived attributes as buyers receive them, the next group's stopping stage, the chasm judgement, the missing whole product pieces by name, and one narrow beachhead segment with the checks that would make a crossing honest. It does not forecast or schedule adoption, does not classify any person by character, does not use the category percentages as arithmetic on a headcount, does not design campaigns, prices, or copy, and does not attribute Moore's additions to Rogers or Rogers's research basis to Moore. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the record keeping, group asking, and reference and piece checks the framework itself calls for. Master section 7.1 adds one AID extension, the triage for continuous and local offers, marked [AID] there and in the Procedure below: a continuous offer runs the short form centred on the five attributes, the stopping stage and the missing whole-product pieces, with the chasm apparatus recorded as not applicable, and a discontinuous offer runs the full form. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Rogers basis as recorded in source-gate.md (the reproduced-text document of Rogers 1995; Everett M. Rogers, Diffusion of Innovations, first published 1962, fifth edition 2003, bibliographic record cross-checked; book not held, no page claimed). Moore basis: SECONDARY via the Wikipedia entry "Crossing the Chasm", the Rise in Reading chapter summary, and the Useful Consulting Frameworks reference, read 2026-12-20 and cross-checked against each other (Geoffrey A. Moore, Crossing the Chasm, HarperBusiness, 1991; revised 1999; third edition 2014). Evidence labels: [A, as reproduced] Rogers's text as held, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice; Moore material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The five category shares are the model's ideal types and are never used in a run as measurements, quotas, or arithmetic on the run's headcount; counts in a run are counts of the case's own recorded buyers only.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：新しい商品またはサービスの名前、対象とする市場（誰の集まりか）、決める人の名前、判断する日。これまでに買った人の数と、その記録の出所。
+2. 決めること：今の買い手がどの採用者グループにいて、次のグループに広がるために何が足りないかを一文で書く。やらないことも同じ行に書く。
+3. 新しさの性質と採用者グループの判定：その商品が、買い手の行動を変える不連続な新しさか、従来の延長かを、買い手の受け止めで書く。これまでの買い手を、買った時期と買った理由の記録にもとづいて、革新者、早期採用者、早期多数派、後期多数派、遅滞者のどれに当たるか書く。記録がない部分は「分からない」と書く。割合の目安（2.5%、13.5%、34%、34%、16%）は理想型の目安であり、この市場の実測ではないことを書く。
+4. イノベーションの5つの性質：相対的優位、適合性、複雑さ、試用可能性、観察可能性について、買い手の受け止めとして分かったことと、分からないことを分けて書く。売り手の思い込みで埋めない。
+5. 採用までの段階：買い手が、知る、態度を決める、決める、使い始める、確かめる、のどの段階にいるか、買い手の層ごとに書く。次のグループがどの段階で止まっているかを、記録にもとづいて書く。
+6. キャズムの判定と、まるごとの製品の不足：早期採用者と早期多数派の間に溝があるか、今の売れ方がどちらの側にあるかを書く。連続的な新しさの場合は、キャズムの議論は当てはまらないと書く。溝がある場合、早期多数派が求める「まるごとの製品」（本体に加えて、導入の支援、使い方の案内、同じ立場の買い手の実績など）のうち、欠けているものを名前で挙げる。
+7. 次に確かめること：次に広げる対象として絞る1つの狭いグループと、そのグループが採用の決め手とするものを用意できるかどうか、確かめることを書く。市場全体への一斉展開は書かない。
+8. やらないこと：この方法で扱わないものを名前で挙げる（例：割合の目安をこの市場の予測として使うこと、買い手を性格で分類すること、広がりを保証すること、価格や広告文案の決定）。
+9. 記録の項目：市場の範囲、買い手の記録（時期と理由）、グループ判定の根拠、5つの性質の分かったことと分からないこと、止まっている段階、キャズムの判定、不足の一覧。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Everett M. Rogers『Diffusion of Innovations』に由来する普及の考え方と、Geoffrey A. Moore『Crossing the Chasm』（1991年）のキャズムの考え方にもとづく。この説明は公表資料で確認した内容にもとづき、原文の直接の引用は含まない。作成：AID。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 商品の名前、市場の範囲、決める人、判断する日、これまでの買い手の数と記録の出所が書けているか。
+2. 新しさが不連続か連続かの判定が、買い手の側の受け止めで書けていて、キャズムの判定より前に置けているか。
+3. 買い手のグループ判定が、買った時期と理由の記録にもとづいているか。割合の目安を、この市場の実測ではないと書けているか。記録のない買い手を「分からない」のままにしているか。
+4. 5つの性質（相対的優位、適合性、複雑さ、試用可能性、観察可能性）が、買い手の受け止めとして分かったことと、分からないことに分けて書けているか。売り手の思い込みで埋めていないか。
+5. 次のグループが、採用までの段階のどこで止まっているかが、記録にもとづいて書けているか。試しただけの買い手を、採用した買い手に数えていないか。
+6. キャズムの判定が書けているか。連続的な新しさの場合は、当てはまらないと書けているか。
+7. まるごとの製品のうち欠けているものが、名前を挙げて書けているか。欠けているのに、広がりが可能と書いていないか。
+8. 次に広げる対象が1つの狭いグループに絞られていて、そのグループが決め手とするものが書けているか。市場全体への一斉展開を書いていないか。
+9. 買い手を性格や属性で分類していないか。広がりの約束や、採用の時期の断定を書いていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Moore's later-phase methods (the bowling alley as a full playbook, tornado and Main Street strategy from Inside the Tornado), lineage only; the Bass model and any numerical adoption forecasting; Technology Acceptance Model surveying as a substitute method; personality, demographic, or firmographic classification of buyers as adopter categories; campaign design, advertising copy, pricing, and channel selection for the segments; applying the chasm judgement to continuous innovations (such outputs read the position on Rogers's curve alone and say so); attributing Moore's chasm, whole product, or beachhead to Rogers, or Rogers's research synthesis to Moore.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output promises that the majority will adopt, schedules their arrival, or recommends launching more broadly in place of completing the missing pieces.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing a Bass forecast, a TAM survey, or a later-phase Moore playbook); D11 binds on the ten F3 items in order, in particular the continuity judgement item and the missing-pieces item, which are the items real runs most often skip; D17 binds on any group declared reached, crossed, or inevitable without its recorded basis; D19 binds on invented buyer reasons, percentage arithmetic on the headcount, and any scheduled adoption; D10 binds on the F3 fields exactly as specified, with Rogers's and Moore's contributions kept distinct in every field.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the position judgement first; what not to do stated early (do not promise the spread; do not judge buyers by character); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: キャズム is 熱心な早い買い手と、慎重な多数派の間にある溝 at first use; 早期多数派 is 同じ立場の人の実績を見てから買う、慎重な多数派; まるごとの製品 is 本体だけでなく、導入の助けや使い方の案内や実績までそろった状態. Where the framework output leaves a placement 分からない or a piece missing, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Fix the frame with the decider: the offer, the market boundary (who counts as the system), and the judgement date; assemble the adoption record (who bought or started, when, and the reasons and objections recorded at the time, including enquiries and trials that did not complete). Judge the continuity from the buyers' side: does adopting change the buyer's behaviour, tools, or habits, or is it an improvement inside their current way? Place the buyers so far by adoption order and recorded reasons; write 分からない where the record is silent; never place by percentage. Rate the five attributes from the buyers' recorded perceptions, known and unknown separated, and rate the next group's perceptions separately where they have stated them. Locate the next group's stopping stage in the decision process from what they have actually done and said. Judge the chasm: if the innovation is continuous, record that the chasm argument does not apply and read the position on Rogers's curve alone; if discontinuous, state which side of the joint current sales sit on and itemise the next group's whole product requirements against what exists, naming each missing piece. Name one narrow beachhead segment, the reference or support it would accept as decisive, and whether that can be produced; the next steps are checks (asking the segment, earning the reference, confirming a piece can be supplied), never a broader launch. Write the exclusions and unknowns and record the judgement with its date. Branches: no adoption record at all, the output is the record-keeping design with every judgement marked まだ分からない; the decider supplies a firmographic segmentation and asks for categories to be mapped onto it, the output records the request, states that categories classify adoption behaviour toward this offer, and places buyers from the adoption record only; recorded majority buyers adopt on visionary-style evidence, the placements or the chasm reading are re-judged from the reasons and the revision recorded.
+
+Triage for continuous and local offers (Master section 7.1, [AID] extension): decide continuity first, from the buyers' side. Continuous, run the short form: all ten F3 items in order, item 6 recording in one line that the chasm argument does not apply, item 7 naming one narrow next group and its decisive missing piece as checks, and the working weight on the five attributes, the stopping stage and the missing-pieces list. Discontinuous, run the full Procedure above. Continuity undecided on the record, say so, run the short form, and name the deciding record as the next check.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 3 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-019-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 3 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

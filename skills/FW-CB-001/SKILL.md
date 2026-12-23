@@ -1,0 +1,149 @@
+# SKILL: FW-CB-001 FCB Grid v0.1.0
+
+## F1 Header block
+
+FW ID: FW-CB-001 | Framework: FCB Grid | Author credit: Richard Vaughn, Foote, Cone and Belding, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-001 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder, Drive Doc ID recorded in the build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the placement specified at F3 with its placement record, quadrant decision, response sequence, advertising approach, coherence audit and hold line. The Master limits the framework to deciding the advertising approach for one purchase by one buyer group. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container in the reader order fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the placement evidence. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin [A]: Richard Vaughn, "How Advertising Works: A Planning Model Revisited", Journal of Advertising Research, February/March 1986, full text read 2026-12-20 (title page, author biography, journal page footers 57 to 64, readable text layer). The 1980 original paper is not separately held; 1980 only material is HOLD and never used.
+- Secondary cross checks, marked secondary, never quoted as the author's words: (S1) Semrush FCB Grid explainer (Bendinger teaching); (S2) Commplace FCB explainer; (S3) MDPI Information 2025, 16, 642, framework section; (S4) The Investors Book FCB Grid explainer.
+- Evidence labels: [A] the pinned 1986 paper, [P] named practitioner and secondary material, [I] interpretation, [AID] local design. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+- No sentence in this skill is presented as Vaughn's verbatim words. Quadrant definitions, names and sequences are paraphrases of the pinned paper with locators in the Master.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+1. Placement record: the purchase being placed (product or service, and the buyer group whose decision it is), the involvement call (high or low) with the case evidence for it (what is at stake, what is lost if the choice is wrong, how much thought the decision takes), and the think or feel call (which leads) with the case evidence for it (whether the decision rests mainly on checkable features and facts, or mainly on feeling, identity, taste and the senses). Each axis carries its evidence state: case fact, provisional reading, or not supplied. A position note states whether the purchase sits clearly inside one quadrant, near the centre, or split across buyer groups.
+2. Quadrant decision: exactly one of Quadrant 1 Informative (high involvement, thinking), Quadrant 2 Affective (high involvement, feeling), Quadrant 3 Habitual (low involvement, thinking), Quadrant 4 Satisfaction (low involvement, feeling), or HOLD where the evidence cannot place the purchase. Where buyer groups split, one primary quadrant is named for the purchase as briefed and the split is recorded in item 1 and item 6, never averaged away.
+3. Response sequence: the quadrant's order of learn, feel and do, stated in full: Quadrant 1 learn, then feel, then do. Quadrant 2 feel, then learn, then do. Quadrant 3 do, then learn, then feel. Quadrant 4 do, then feel, then learn. The sequence is stated as what the advertising must produce in that order.
+4. Advertising approach for this case: what the message leads with, what supports it, and what must not lead, all derived from the quadrant and the sequence. Quadrant 1 leads with specific, checkable information the buyer can compare. Quadrant 2 leads with feeling, image and the buyer's sense of self, with facts in support. Quadrant 3 leads with an easy first purchase or trial and a reminder at the moment of choice, keeping the habit. Quadrant 4 leads with immediate pleasure, taste and social enjoyment at the moment of choice. No channel, budget or finished wording is prescribed.
+5. Coherence audit, four checks stated as pass or hold with a one line reason each: (a) the involvement call rests on what is at stake in this purchase, not on the seller's pride in the product; (b) the think or feel call names which one leads, while recording that the other is still present, because the two are complementary, never independent; (c) the approach in item 4 follows the sequence in item 3, first response first; (d) no channel, budget, sales promise or competitor claim has been added.
+6. Hold and unresolved line: every axis or part whose evidence is not supplied or only provisional is named here, the check that would settle it is named, and the whole placement is marked settled or provisional accordingly. A placement with an invented axis is a hold, not a placement.
+出典行：最後に次の1行をそのまま書く。
+出典：FCBグリッド（Richard Vaughn、Foote, Cone & Belding、「How Advertising Works: A Planning Model」、Journal of Advertising Research、1980年。1986年の再訪論文に基づく）
+<!-- END OUTPUT SPEC -->
+
+The fields are produced in the block's order: the placement record; the quadrant decision; the response sequence; the advertising approach; the coherence audit; the hold and unresolved line; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
+
+- INV1: Is the purchase and the buyer group named, one purchase and one group, not a whole shop or brand?
+- INV2: Does the involvement call rest on the buyer's stake, loss and thought, with its evidence state stated?
+- INV3: Does the think or feel call name which leads, record that the other is still present, and carry its evidence state?
+- INV4: Is exactly one primary quadrant named (or an explicit hold), matching the two axis calls, with any buyer split recorded and not averaged?
+- INV5: Is the response sequence the quadrant's own sequence, stated in full and in order?
+- INV6: Does the approach produce the sequence's first response first, lead only with what the case supports, and prescribe no channel, budget or promise?
+- INV7: Is every call filled only from case facts, with unknowns marked, and no later grid or foreign taxonomy imported?
+
+Each item is answered yes or no against the finished output. Any no holds the output or marks the affected part provisional, as the Master's section 8 requires. The run and its answers are recorded in the build record only.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- The Rossiter Percy grid: a later, different framework that adds motivation and redefines the task.
+- The Elaboration Likelihood Model as a substitute: a persuasion theory, not this planning grid.
+- Fixed per quadrant media, channel or creative recipes, including modern channel mixes from secondary sources: the author abandoned per quadrant prescriptions as premature.
+- Numeric scoring or coordinate plotting of a single case from the eight scales: the scales were the author's research apparatus across hundreds of categories, not a case scoring rule.
+- Treating think and feel as independent or exclusive: against the author's own correction.
+- Positioning, pricing and product decisions: upstream of an advertising approach, not this framework's output.
+- Channel, budget, finished wording and sales promises of any kind in an output.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no media plan or execution brief in front of or instead of the framework's own output. The plain block's next steps are checks of the placement evidence, inside the Master's scope, never a channel plan, a spending decision or an implementation brief.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line specific notes on the sweep for this framework: D9 binds hardest on the Rossiter Percy grid, channel recipes and numeric case scoring (F5). D10 and D11 bind on the six F3 items in order, each axis with its evidence state, plus the four check coherence audit and the hold line. D17 binds on both axis calls: neither is declared settled without its case evidence or a provisional mark. D18 binds on the unit: one purchase by one buyer group, never a whole shop. D19 binds on buyer behaviour: case material is the fictional case it is, marked as such, never presented as a real customer's behaviour.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: the 3 line box first; the full framework output, unchanged in substance, ending with the prescribed credit line; the plain explanation block.
+- 3 line box: three lines only; at most 2 numbers, each a case fact; the conclusion in one sentence, one action this week naming who does what, and what to decide today if anything; no evidence tags, element IDs, edge IDs, invariant numbers or other rule numbers; never claims more than the framework output.
+- Framework output: the six F3 items in order, then the credit line character exact as the last element.
+- Plain explanation block: the fixed form, conclusion, why, next steps (up to 3, this week, each naming who, when, what, effort and money), and how to tell staff. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, names nothing the framework output left unknown as if known, and its next steps are the checks the framework itself calls for (asking buyers what they compared or what they felt first, watching the moment of choice, trying one lead in one piece of advertising), never a tactic, media choice or implementation plan. A step may name a decision that only the owner can make, as the owner's, with later steps gated on it.
+- Jargon: at most 3 jargon terms in the 3 line box and the plain block combined per output, each explained in plain words in the same sentence at first use, then the same word every time. The quadrant names and the words involvement, think and feel are the framework's own labels; in the plain layers the ideas are stated in plain Japanese and the English quadrant name is not used.
+- Trap words: a word whose everyday meaning in the reader's trade can reverse the intended meaning is written out as the event itself in the plain layers. Named trap for this framework: the Japanese word for involvement is never used in a plain layer; the stake is written out as what the buyer loses and how carefully they choose.
+
+## F9 Internal self-check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (item order and completeness, credit line character exact), F4 (all seven invariants answered), F5 (no excluded material), F6 (nothing beyond the specified output) and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs and builder commentary never appear in reader facing output. Inside the framework output, the axes and quadrants are named by their labels, not by element IDs.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order, with the section 11 contract)
+
+1. Name the purchase and the buyer group whose decision it is.
+2. Assemble the case facts on stakes, loss and thought, and on what leads the decision. Name what is not supplied.
+3. Call the involvement axis, with its evidence state.
+4. Call the think or feel axis, naming the leader and recording the other side.
+5. Read off the quadrant. If either axis cannot be called, hold.
+6. State the quadrant's sequence in full.
+7. Derive the approach: lead, support, and what must not lead.
+8. Note the position: clear, near centre, or split.
+9. Run the four coherence checks and mark the placement settled or provisional.
+
+Working rules that bind every run:
+- One purchase, one buyer group, one primary quadrant. A split is recorded, never averaged into a centre placement.
+- Think and feel are complementary. An approach with the support side deleted fails the run.
+- An unevidenced axis holds the placement. A confident quadrant over a guessed axis is the framework's named failure, not a pass.
+- Unknowns stay marked. Fabricated completeness is prohibited.
+- No channel, budget, positioning, pricing or product conclusion is drawn, in any layer.
+
+## Elements (labels and definitions carried from the Master, section 3)
+
+- EL1 Involvement axis: how important the decision is to the buyer, how much there is to lose on a wrong choice, how much thought it requires. High or low.
+- EL2 Think or feel axis: which leads, checkable facts and function, or feeling, identity, taste and the senses. The other is always present.
+- EL3 Quadrant: 1 Informative, 2 Affective, 3 Habitual, 4 Satisfaction.
+- EL4 Response sequence: the quadrant's own order of learn, feel and do.
+- EL5 Advertising approach: lead, support, and what must not lead, for this case.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for FW-CB-001, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CB-001-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-001-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

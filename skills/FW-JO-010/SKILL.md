@@ -1,0 +1,67 @@
+# SKILL: FW-JO-010 Dual AISAS v0.1.0
+
+## F1 Header block
+FW ID: FW-JO-010 | Framework: Dual AISAS | Author credit: Dentsu Inc. Promotion Design Bureau, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-JO-010 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/FW-JO-010/master.md | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Dual AISAS diagnosis at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and link checking steps.
+
+## F2 Source pin
+Pin: Dentsu Inc. Promotion Design Bureau, Dentsu Ho, 2015-10-06, read in full. Labels: [A] primary, [P] secondary cross-checks marked secondary, [AID] local design. Absent evidence: "not supplied".
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Two interests, separated: for this case, state separately (a) product interest, interest in the product, service, or brand experience itself, and (b) communication interest, interest in the communication around it, such as a participatory campaign, a viral video, or a co-creation promotion. Never merge the two into one interest figure, and never infer product interest from communication interest alone.
+Field 2. The buy flow, AISAS: Attention, Interest, Search, Action, Share, in that order, for the product interest group. For each stage state the case evidence, or "not supplied". The Share here is sharing of product, service, or brand experience information.
+Field 3. The spread flow, A+ISAS: Activate, then the loop Interest, Share, Accept, Spread, in that order, for the communication interest group. For each element state the case evidence, or "not supplied". Accept is a third party receiving the shared information together with the sharer's emotion and finding it unignorable; Spread is that third party becoming a new sender into their own network. Activate is not a loop stage.
+Field 4. The Activate link: state whether a working link from the communication interest group to the product interest group is present in the case evidence, what it is, and what evidence supports it. A named example the source gives is making existing customers' reasons for purchase explicit and discoverable, for example reviews and ratings, user introductions, or newly shown usage scenarios. If no link is evidenced, write "not supplied" and hold any conversion claim.
+Field 5. Gap and misreading: state where each flow stops on the evidence, and name the specific misreading this case risks, in particular treating buzz, reach, or shares in the spread flow as product interest or as sales. State what the evidence does not show.
+Field 6. Decision and next check: one decision (build the Activate link first, strengthen a named buy flow stage, or hold and gather the named missing evidence), tied to Fields 1 to 5, plus the one next evidence check that would change the decision. No tactic list replaces this decision.
+Credit line, written exactly as the last line of every output: 出典：Dentsu Inc. Promotion Design Bureau, "Strategies for Selling More, Considered Through 'Dual AISAS'", Dentsu Ho, 2015. Model conceived by Yuichi Arisono (Atara LLC) and developed with Dentsu Inc. Promotion Design Bureau.
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- DA1. Are product interest and communication interest stated separately, with neither inferred from the other?
+- DA2. Is the buy flow read Attention, Interest, Search, Action, Share in order, on product information only?
+- DA3. Is the spread flow read Activate, then Interest, Share, Accept, Spread in order, with Activate outside the loop?
+- DA4. Are Accept and Spread defined by receiver behaviour, not by the originator's posting?
+- DA5. Is the Activate link evidenced by a named mechanism, or held as not supplied?
+- DA6. Is any spread, reach, or buzz kept from being reported as product interest or sales?
+- DA7. Does the decision follow Fields 1 to 5, with one next evidence check named?
+
+## F5 Exclusions
+Plain AISAS as the whole answer (FW-JO-013); SIPS; ALSAS; AIDMA as a substitute flow; follower, reach, or view counts as product interest; influencer selection tactics; content production briefs; invented stage scores or conversion rates.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10/D11 on the six fields, D17 on any link claim, D19 on every stage claim (must trace to the case sheet or be marked not supplied).
+
+## F8 Reader layers
+Order ①, ②, ③. ① three lines, at most 2 numbers. ③ plain block: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. ② six fields in order, credit line exact and last. At most 3 jargon terms in ① and ③, explained at first use. Plain wording: 買いたいの流れ, 広めたいの流れ, 切り替わるきっかけ.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+
+## Procedure
+Master section 7 order: separate interests, read buy flow, read spread flow, test Activate, name gap and misreading, decide with one next check.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-JO-010-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-JO-010-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

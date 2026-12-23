@@ -1,0 +1,104 @@
+# SKILL: SK-EX-READER-DECISIONS Six Reader Decisions Check and Rewrite v0.2 (DRAFT)
+
+Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-08. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READER-DECISIONS-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a six-decision check of one post or article, the rewrite the check calls for (including a story rewrite and a 4-pass edit where those decisions fail), and its run record.
+
+## F1 Header block
+
+- FW ID: SK-EX-READER-DECISIONS
+- Framework name: Six Reader Decisions Check and Rewrite (Stop, Care, Keep Reading, Remember, Feel Easy, Come Back). Japanese working name: 読者の6つの決断チェックと書き直し.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v0.2 DRAFT (2026-12-21).
+- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in full in the discovery Doc export, and every decision below carries that pin.
+- Last checked against sources: 2026-12-21.
+- Job of this skill: given one post or article the reader has written (or is about to publish), check it against the source's six reader decisions in order, rewrite what fails (with the source's story method and 4-pass edit where those decisions call for them), and produce the run record of F3. This is the queue's CONVERTIBLE form for this entry: "Check and rewrite a post or article against the 6 decisions, with a story rewrite and a 4-pass edit."
+- Scope statement: one post or article per run. Not a content strategy, not a posting schedule, and not a promise about reach: the results the source cites are the author's own posts, carried at F2 as the author's claims only.
+- Disposition of the other Row 6 entries (recorded here per the build queue and gap inventory A9): Q06-02 is the cold email survivor, SK-EX-COLD-EMAIL, already built, with Q06-05 inside it as its template appendix; neither is rebuilt here. Q06-08 is this skill. Q06-01, Q06-03, Q06-04, Q06-06, and Q06-07 convert separately as their own lines in this batch.
+
+## F2 Source pin and evidence discipline
+
+Pinned source, held locally:
+
+1. X Article by Jay Yang (@Jayyanginspires), 2026-12-18 JST, https://x.com/Jayyanginspires/status/2133578052370416011. Popularity as read 2026-12-21: 154 saves, 11 reposts, 1 quote, 103 likes, 5,005 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters), whose FORM record states the full text is held. Queue entry: Q06-08 in internal/fidelity-queue/execution-build-queue-2026-12-21.md. Record difference, recorded here on the skill's face: the held Doc block records the popularity as 154 saves, 11 reposts, 1 quote, 103 likes, 5,005 views, while the queue entry omits the quote count (154 saves, 11 shares (reposts), 103 likes, 5,005 views). The block governs, and this skill follows the block, including the 1 quote.
+
+The source's technique, in the source's own order (this is the whole of what the skill may teach). Readers make six decisions, in order:
+
+- (1) Stop scrolling. Virality = (Benefit × Relevance × Credibility) / Perceived Effort. Make a promise and open a question in the same breath; lead with proof you can point at (a number).
+- (2) Care. Start from the reader's pain points.
+- (3) Keep reading. Use a specific curiosity gap: the question sits in the hook and the answer in the body; write down the promise and the exact line that delivers it; rehook at every section break.
+- (4) Remember. Write stories with "but" and "therefore", not "and then"; start in the middle of one scene; pair the story with a framework and credibility. Collect stories with a 5-minute daily voice note. Exercise 4, carried as the source gives it: voice-note the day, find the moment a lesson was learned, write it in 5 beats with but/therefore, and pair it with credibility and the framework.
+- (5) Feel easy. Remove what is not clear; write what they can picture; write how people talk; vary sentence rhythm. Exercise 5, carried as the source gives it: the 4-pass edit, Clear, Concise, Concrete, Cadence.
+- (6) Come back. The payoff must beat the hook's promise; put one clear peak in the piece and end strong; give the reader something to do, not only something to know; put the best line last; leave an exercise the reader will save.
+- Tools named: Wispr Flow and Notion (optional, for the story notes), Claude (as the author's writing tool).
+
+The queue's Caution, carried with the technique: the results cited in the article are the author's own posts. In this skill they are never stated as expected results; a check verdict rests only on the piece in front of the run and the source's six decisions.
+
+Evidence discipline: the piece's promise, proof, pain, and story are the reader's real ones. A proof point the piece claims but the reader cannot point at is recorded as unproven and the decision (1) verdict says so. A fact the reader does not supply is recorded as not supplied and never filled.
+
+## F3 MANDATORY OUTPUT RULES
+
+<!-- BEGIN OUTPUT SPEC -->
+The output is one run record with the following fields in this order, followed by the credit line as the last line. The rewritten piece accompanies the record; the record is what is checked.
+
+Field 1. Piece record. The post or article as supplied (its text, its surface, its promise as written), each as supplied or recorded as not supplied. No piece, no run.
+
+Field 2. Six-decision check. One verdict per decision, in the source's order (1) Stop scrolling, (2) Care, (3) Keep reading, (4) Remember, (5) Feel easy, (6) Come back, each verdict naming the exact line or absence it rests on. Decision (1) records the piece against the source's formula terms (benefit, relevance, credibility, perceived effort) and whether its lead proof is one the reader can point at. Decision (3) records the promise and the exact line that delivers it, as written down in the check. A verdict with no line named is not a verdict.
+
+Field 3. Rewrite record. For each decision that failed: the rewrite as made. Where decision (4) failed, the story rewrite in the source's form (5 beats with but/therefore, started in the middle of one scene, paired with the framework and credibility), with Exercise 4 named as its method. Where decision (5) failed, the 4-pass edit (Clear, Concise, Concrete, Cadence), with each pass's changes named. A decision that passed is recorded as passed, not rewritten for its own sake.
+
+Field 4. Hold and open line. Every unproven proof point, every unsupplied fact, and every decision left failing with its reason, listed plainly.
+
+出典行：最後に次の1行をそのまま書く。
+出典：AID「SK-EX-READER-DECISIONS 読者の6つの決断チェックと書き直し」v0.2、2026-12-21。土台はX記事1件（Jay Yang @Jayyanginspires、2026-12-18、保存154件）であり、外部の著者の理論ではない。6つの決断と2つの練習は記事の順序と形のままに記した。記事が挙げる成果は著者自身の投稿のものであり、期待値としては記していない。内容は2026-12-21時点の記録であり、使用前に再確認する。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+
+- CL1. Does Field 1 record the piece as supplied or as not supplied?
+- CL2. Do all six verdicts stand in the source's order, each naming the exact line or absence it rests on?
+- CL3. Does decision (1) record the formula terms and whether the lead proof can be pointed at?
+- CL4. Does decision (3) record the promise and the exact line that delivers it?
+- CL5. Does every failed decision (4) carry a story rewrite in the source's form, and every failed decision (5) a 4-pass edit with each pass named?
+- CL6. Does Field 4 name every unproven proof point, unsupplied fact, and decision left failing?
+- CL7. Is the credit line exact and last?
+
+## F5 Exclusions
+
+Promising reach, saves, or any result from passing the check; stating the author's cited results as expectations; inventing a proof point, a pain, or a story event; rewriting a decision that passed; publishing or posting the piece; a content calendar or posting schedule.
+
+## F6 No additions rule
+
+Only the F3 output, in the F8 layers. No addition is admitted in this skill; the convertible form at F1 (check and rewrite, with the story rewrite and the 4-pass edit) is the queue's own CONVERTIBLE line for this entry, and the exercises it uses are the source's own.
+
+## F7 Deviation classes
+
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number stated without its F2 locator; D19 on the source's formula, its six decision names, and its two exercises, carried in the source's own terms.
+
+## F8 Reader layers
+
+Order: ① the governing box (the F1 header facts and the F2 caution note in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the run to the reader in plain words; it never adds a decision or an exercise the source does not have.
+
+## F9 Internal self-check gate
+
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+
+No test pack exists yet for this line. The first judged run builds one from a worked run on a fictional post, and records it beside this skill before the line is offered.
+
+## F11 No leakage
+
+No queue IDs, save counts, gate language, or builder commentary in the reader-facing record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+
+## F12 Custody
+
+New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+
+Correction record for v0.2: the v0.1 source pin gave a wrong article URL, did not record the queue versus block quote count difference, and added two wordings the held block does not carry (a number described as best, and a causal gloss at decision (2)). All are corrected in v0.2 to the held block. The correction is recorded in the independent fidelity verdict for this line; the six decisions, their order, and both exercises are unchanged.
+
+## Section W: weekly update (execution layer)
+
+This skill sits on social writing practice and on the tools the source names (Wispr Flow, Notion, Claude), which change. Its last-checked date is in F1. A weekly refresh re-checks: the source article itself for edits; whether the named tools still do the jobs the source assigns them (voice notes, story notes, drafting); and whether the surfaces the reader writes for still present posts the way the six decisions assume. Moved ground means a new version of this skill and a fresh fidelity check. Framework skills carry no such cadence; this one does.
+
+## Procedure
+
+Order of work: record the piece (Field 1); check it against the six decisions in the source's order, naming the line each verdict rests on (Field 2); rewrite each failed decision, with the story rewrite and the 4-pass edit where decisions (4) and (5) call for them (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build.

@@ -1,0 +1,104 @@
+# SKILL: SK-EX-UGC-SWAP-TEST Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner v0.1 (DRAFT)
+
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 4, short video and photos). Source: queue entry Q04-05. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-UGC-SWAP-TEST-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill generates and posts nothing itself; it produces the swap test record of F3, and the reader runs the generation, the organic posting, and any ad spend in their own accounts.
+
+## F1 Header block
+
+- FW ID: SK-EX-UGC-SWAP-TEST
+- Framework name: Reference-Swap AI UGC Video Test & Organic-to-Paid Meta Ad Filter. Japanese working name: 参照差し替えAI UGC動画のオーガニックテスト.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v0.1 DRAFT (2026-12-21).
+- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and the two steps below carry that pin.
+- Last checked against sources: 2026-12-21.
+- Job of this skill: given one reference UGC video and one character sheet, produce five short UGC videos with the person swapped by the source's prompt, post all five organically first, and run only the best-performing organic videos as Meta ads, producing the record of F3: the swap inputs and prompt as run, the five videos and their organic results, the paid selection, and the disclosure record.
+- Scope statement: the test-and-filter method, steps 1 and 2 of the source. The source's step 3 (connecting FunnelFox MCP to build a web2app onboarding quiz funnel) is NOT part of this skill: it is a different job (an app onboarding funnel), app-specific in the queue's own caution, and is recorded here as a not-built part with its reason, at F2 and in the self-check, never silently dropped. The source's income claim ("$30k/month with $0.30 videos") is an unverified claim in the queue's caution; it is excluded from this skill's teaching and from every output, and survives only inside this caution record (F2) and the prohibition at F5.
+- Disposition of the other Row 4 entries: Q04-05 is this skill. The held block records that it also serves Row 8 (ads on a small budget); it is built once, here, in its home row, and no second Row 8 build of it is made. The queue records no near-duplicate cluster inside Row 4 and no silo pairing for this row, so nothing is folded or merged. The row's other entries convert separately in this same batch: Q04-01 (frame-1 title on short videos, the row's survivor, built as SK-EX-FRAME1-TITLE), Q04-02 (Midjourney character reference, built as SK-EX-CREF-CHARACTER), Q04-03 (real object and line-art composite photo prompt, built as SK-EX-LINEART-COMPOSITE), Q04-04 (one product photo to a listing image set, built as SK-EX-LISTING-IMAGE-SET).
+
+## F2 Source pin and evidence discipline
+
+Pinned source, held locally:
+
+1. X post by Simone Canc (@simonecanciello), 2026-11-27, https://x.com/simonecanciello/status/2126338658055676185. Popularity as read 2026-12-21: 101 saves, 2 reposts, 0 quotes, 55 likes, 6,171 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q04-05 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+
+The source's technique, in the source's own order (this is the whole of what this skill may teach). Two steps:
+
+(1) Produce 5 short UGC videos using a reference video and a character sheet, with the prompt: "Replace the girl in {video} with the girl in {character sheet}. Keep the same movements, camera quality, voice tone, background sounds, and hand gestures."
+(2) Post all 5 organically first, then run only the best-performing organic videos as Meta ads.
+
+The step 1 prompt is carried character for character from the held block, verified by programmatic string match at build time. The braces {video} and {character sheet} are the source's own slots, filled with the reader's reference video and character sheet.
+
+Not built, recorded on the face of the skill: the source's step 3 connects FunnelFox MCP to build a web2app onboarding quiz funnel. It is excluded because it is a different job from the video test (an app onboarding funnel, not the making or filtering of UGC videos) and because the queue's caution marks it app-specific. If it is ever built, it is built as its own line from its own held source, not folded into this one.
+
+Caution carried from the queue, on the face of the skill, in three parts: step 1 depends on paid AI video generation (MAGI-2), stated at Field 1 as the reader's cost; the source's "$30k/month with $0.30 videos" is an unverified claim, excluded from teaching and output (F5); and AI-swapped spokesperson disclosure and ethics apply, which Field 4 exists to carry into every run: the person in the character sheet must be the reader's own persona or one whose use they hold the rights and consent for, and a swapped video presented to viewers or to an ad platform is disclosed as AI-generated where the platform's rules or the reader's market's advertising rules require it, with the requirement recorded as checked or as open, never assumed away.
+
+Tools the source names: MAGI-2, Meta Ads, FunnelFox MCP (step 3 only, not built).
+
+Tool dependency judgment (the wide-acceptance rule): Meta Ads is a widely accepted platform. MAGI-2 is named on the face of the skill as what it is in the project's own record: a video model available on Higgsfield (the video ad chain's render record names MAGI-2 on Higgsfield), a widely accepted host; its per-generation cost is the reader's, stated at Field 1. FunnelFox is an app-specific tool for a step this skill does not build; no judgment on it is needed or made. The swap method itself is stated by the source through its prompt, and a run records the tool it actually used at Field 1; a different generator used with the source's prompt is recorded as the reader's tool choice, with the prompt and the two steps unchanged.
+
+Evidence discipline: "best-performing" is judged on the reader's own organic results as the platform displays them (Field 3), over a period the reader records; the source names no metric, threshold, or period, and this skill invents none. A video whose organic figures the reader cannot see is recorded as not measurable, and the paid selection does not rest on it. Ad spend is the reader's decision and money; the skill records the selection and the spend as the reader's, and never presents the test as a guarantee of ad performance.
+
+## F3 MANDATORY OUTPUT RULES
+
+<!-- BEGIN OUTPUT SPEC -->
+The output is one swap test record with the following fields in this order, followed by the credit line as the last line.
+
+Field 1. Swap inputs record. The reference video (whose it is and that the reader holds the right to reuse it), the character sheet (whose persona it carries, and the rights and consent state for that persona), the generation tool used (MAGI-2 as the source names it, or the reader's tool recorded as the reader's choice), and the paid generation cost stated as the reader's. Each item as supplied or recorded as not supplied. A persona whose consent state is not supplied stops the run at this field; the record shows the stop.
+
+Field 2. Generation record. The five videos produced (step 1), each with the prompt exactly as run, quoted as entered, the source's prompt standing at F2 as the form; a prompt that departs from the source's is recorded as departing, with what differed. A run that produced fewer than five records the count it produced and does not pad the set.
+
+Field 3. Organic results record. All five posted organically first (step 2), each with its results as the platform displays them, with the read date and the period covered, or recorded as not measurable. No video enters the paid selection from this field without displayed results.
+
+Field 4. Paid selection and disclosure record. The videos selected to run as Meta ads, being only the best-performing organic videos from Field 3, with the figures the selection rests on; the spend, recorded as the reader's decision and amount; and the disclosure state: the persona consent carried from Field 1, and AI-generation disclosure for the posted and advertised videos, recorded as made, as not required on the rule the reader checked (named), or as open. A selection resting on an open disclosure state is recorded as held, not run, under this skill.
+
+出典行：最後に次の1行をそのまま書く。
+出典：AID「SK-EX-UGC-SWAP-TEST 参照差し替えAI UGC動画のオーガニックテスト」v0.1、2026-12-21。土台はXの実務投稿1件（Simone Canc @simonecanciello、2026-11-27、保存101件）の2ステップであり、差し替えプロンプトは投稿の文字列のままに記した。投稿の第3ステップ（FunnelFoxのファネル構築）と収入のうたい文句は本スキルに含めない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+
+- CL1. Does Field 1 record the reference video and character sheet with their rights and consent states, the tool used, and the paid cost as the reader's, with a run stopped where consent is not supplied?
+- CL2. Does Field 2 quote the prompt exactly as run for each video, with departures recorded, and the count produced as produced?
+- CL3. Does Field 3 show all produced videos posted organically first, with displayed results and read dates, or not measurable?
+- CL4. Does Field 4 select only best-performing organic videos for paid, rest on Field 3's figures, and record the disclosure state, with an open state held?
+- CL5. Does no output anywhere state the source's income claim or any per-video cost figure as a result or expectation?
+- CL6. Is the credit line exact and last?
+
+## F5 Exclusions
+
+Running any video as a paid ad before its organic posting and results; selecting a paid video on anything but its displayed organic performance; using a character sheet persona without rights and consent; presenting a swapped video without the disclosure Field 4 records; stating the source's "$30k/month with $0.30 videos" claim, or any income or per-video cost figure, as a result, expectation, or teaching point (the claim survives only in the F2 caution record and in this prohibition); and the source's step 3 (the FunnelFox web2app quiz funnel), which is not part of this skill.
+
+## F6 No additions rule
+
+Only the F3 output, in the F8 layers. No [AID] addition is admitted in this skill. Field 4's disclosure record is the queue caution carried as a record, not an added technique step; it gates the paid selection the source prescribes and changes neither step.
+
+## F7 Deviation classes
+
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number (save counts, the five videos, displayed organic figures, spend) stated without its locator; D19 on the step 1 prompt, on the organic-before-paid order, and on Field 4's disclosure record, which may not be dropped or softened in any output.
+
+## F8 Reader layers
+
+Order: ① the governing box (the F1 header facts and the F2 caution in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the test to the reader in plain words; it states the paid generation cost and the consent and disclosure duties plainly, and never repeats the source's income claim.
+
+## F9 Internal self-check gate
+
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+
+## F10 Test hooks
+
+No test pack exists yet for this line. The first judged run builds one from a worked test for a fictional small shop's own persona, and records it beside this skill before the line is offered.
+
+## F11 No leakage
+
+No queue IDs, save counts, gate language, or builder commentary in the reader-facing record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+
+## F12 Custody
+
+New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door. Named limits: the source names no organic metric, threshold, or measurement period, and none is held; the source's step 3 is not built (recorded at F2 with its reason); the source's income claim is unverified and excluded. No upgrade path is named beyond the standing one: if the author posts a fuller or revised version, a new version absorbs it under a fresh fidelity check. Video rule check: the source is a text post stating a method and a written prompt; it is not a video whose content is unheld, and no part of this build awaits a Gemini scrape. The videos a run produces are the reader's own output, not sources.
+
+## Section W: weekly update (execution layer)
+
+This skill sits on a paid AI video generator and an ad platform, both of which move. A weekly refresh re-checks: the source post for edits; MAGI-2's availability and current form on its host, and any change to how reference-swap generation is offered; Meta Ads' current rules on AI-generated and swapped-persona advertising and its disclosure requirements; and the advertising disclosure rules in the reader's market where a run records them. Moved ground means a new version and a fresh fidelity check; a platform rule change that bars swapped-persona ads is marked dated on the skill's face and the paid step is pulled from offer until a held source supports a rebuilt version. Framework skills carry no such cadence; this one does.
+
+## Procedure
+
+Order of work: fix the reference video, the character sheet, their rights and consent states, the tool, and the cost (Field 1); produce the five videos with the prompt as quoted (Field 2); post all of them organically and read the displayed results (Field 3); select only the best-performing for Meta ads and record the spend and the disclosure state (Field 4); then run the F4 self-check and record it with the build.

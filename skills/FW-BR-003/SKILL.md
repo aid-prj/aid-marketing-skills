@@ -1,0 +1,130 @@
+# SKILL: FW-BR-003 Keller, Customer-Based Brand Equity (CBBE) v0.1.0
+
+## F1 Header block
+
+FW ID: FW-BR-003 | Framework: Customer-Based Brand Equity (CBBE) | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BR-003 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder, Drive Doc ID recorded in the build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the CBBE diagnosis specified at F3. The Master limits the framework to diagnosing what customers know, think, feel and do about one brand, block by block, and naming the lowest unbuilt block. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering for the named block. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pins: (1) Kevin Lane Keller, "Conceptualizing, Measuring, and Managing Customer-Based Brand Equity", Journal of Marketing, Vol. 57, No. 1 (January 1993), pp. 1-22, held in full as a verified genuine PDF (23 pages, JSTOR header, readable text read in full 2026-12-20). (2) Kevin Lane Keller, "Building Customer-Based Brand Equity: A Blueprint for Creating Strong Brands", Marketing Science Institute Working Paper, Report No. 01-107, 2001, held in full as a verified genuine PDF (title and copyright pages present, readable text read in full 2026-12-20).
+- Locators: 1993 by journal page and section; 2001 by section name. The book Strategic Brand Management is not held and is never used or quoted.
+- Evidence labels: [A] the held papers, [C] an author case inside the papers, [I] interpretation, [P] named practitioner material, [AID] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+- The skill never records an owner's claim about the brand as a customer association, judgment or feeling. Owner claims are labelled as owner claims.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+1. Brand and category line: the brand as customers name it, the product category or need it is linked to in customers' minds, and the customer group whose knowledge is being diagnosed, each copied from the case or marked not supplied. No brand line, no diagnosis.
+2. Salience record (identity, who are you): depth of awareness (how easily the brand is recalled and recognised, unaided and aided where the case supplies it) and breadth of awareness (the range of purchase and usage situations in which the brand comes to mind), each stated with its evidence state (case fact, customer record, or not supplied). A salience claim with no customer evidence behind it is recorded as not supplied, never as an impression of the owner.
+3. Performance record (meaning, functional side): the associations customers hold on each of the five performance types, (a) primary characteristics and secondary features, (b) reliability, durability and serviceability, (c) service effectiveness, efficiency and empathy, (d) style and design, (e) price. Each type carries the association as customers hold it, or not supplied, and each stated association is profiled on strength, favourability and uniqueness. An owner's own claim about the product is recorded as the owner's claim, never as a customer association.
+4. Imagery record (meaning, abstract side): the associations customers hold on each of the four imagery types, (a) user profiles, (b) purchase and usage situations, (c) personality and values, (d) history, heritage and experiences. Each type carries the association as customers hold it, or not supplied, profiled on strength, favourability and uniqueness on the same terms as item 3.
+5. Judgments record (response, head): customers' evaluations on each of the four judgments, in the source's ascending order, (a) quality, (b) credibility (expertise, trustworthiness, likability), (c) consideration, (d) superiority. Each carries the evaluation as customers hold it, or not supplied. A judgment may not be inferred from a performance or imagery record alone; it needs its own customer evidence or it is not supplied.
+6. Feelings record (response, heart): customers' emotional responses on each of the six feelings named in the source, warmth, fun, excitement, security, social approval, self-respect, each as customers report or show it, or not supplied. A feeling the case does not evidence is not supplied, never filled in from what the brand hopes to evoke.
+7. Resonance record (relationships, what about you and me): the relationship on each of the four resonance categories, (a) behavioural loyalty (repeat purchase and share of category volume), (b) attitudinal attachment, (c) sense of community, (d) active engagement, plus the two characterising dimensions, intensity and activity. Repeat purchase alone is recorded as behavioural loyalty only; resonance is claimed only where the record supports attachment, community or engagement as well, and never from repeat purchase alone.
+8. Dependency audit, five checks stated as pass or hold with a one line reason each: (a) no upper block is claimed strong while a block it depends on is recorded weak or not supplied (identity before meaning, meaning before response, response before relationships); (b) every stated association in items 3 and 4 is profiled on strength, favourability and uniqueness, or the gap is named; (c) judgments and feelings each rest on their own customer evidence, not on inference from meaning alone; (d) resonance, if claimed, rests on more than behavioural loyalty alone; (e) the lowest unbuilt or weakest evidenced block is named, and no recommendation in the output reaches above that block.
+9. Lowest block and planning line: the lowest block that is weak, missing or not supplied, named as the point where brand building currently stops; what evidence would settle that block, named as a gathering action; and the planning implication stated only at that block's level (what a plan may work on next, in the framework's own terms), with every other open block listed. A diagnosis that names no lowest block, or that plans for resonance while a lower block is not supplied, is a hold, not a finished output.
+出典行：最後に次の1行をそのまま書く。
+出典：Kevin Lane Keller『Conceptualizing, Measuring, and Managing Customer-Based Brand Equity』（Journal of Marketing、1993年）および『Building Customer-Based Brand Equity』（Marketing Science Institute Report No. 01-107、2001年）。
+<!-- END OUTPUT SPEC -->
+
+The fields are produced in the block's order: brand and category line; salience record; performance record; imagery record; judgments record; feelings record; resonance record; dependency audit; lowest block and planning line; and the credit line as the output's last element, character exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
+
+- INV1: Is the brand, category and customer group stated in item 1, and is every later record about that brand and that group and no other?
+- INV2: Does the salience record state depth and breadth separately, each with its evidence state, with no owner impression recorded as customer awareness?
+- INV3: Do items 3 and 4 cover all five performance types and all four imagery types in the source's order, each association profiled on strength, favourability and uniqueness or marked not supplied?
+- INV4: Do judgments appear in the source's ascending order (quality, credibility, consideration, superiority) and feelings as the six named feelings, each on its own customer evidence or marked not supplied, with none inferred from meaning alone?
+- INV5: Is resonance recorded on all four categories plus intensity and activity, with repeat purchase alone never counted as resonance?
+- INV6: Does the dependency audit run all five checks, and is no upper block claimed strong above a weak or not supplied block it depends on?
+- INV7: Does item 9 name the lowest unbuilt block, the evidence that would settle it, and a planning implication only at that block's level?
+- INV8: Does the output claim no sales result, no financial brand value, and no positioning, pricing or channel decision, and does it end with the prescribed credit line, character exact?
+
+Each item is answered yes or no against the finished output. Any no holds the output or marks the affected block at its true standing, as the Master's section 8 requires. The run and its answers are recorded in the build record only.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Aaker's brand equity categories: a different author's model, discussed in the 1993 paper but not imported.
+- Financial brand valuation and brand value in money: the financially based motivation the 1993 paper separates from the customer based account.
+- The brand personality scale as a standalone framework: its dimensions appear only inside imagery, as the 2001 report places them.
+- Positioning selection, pricing, channel and media decisions: downstream planning and execution.
+- Sales forecasting and effectiveness promises: no such claim in either paper.
+- A composite equity score or ranking of brands: no quantitative spine in the source.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no campaign or fan activity plan in front of or instead of the framework's own diagnosis. The plain block's next steps are evidence gathering for the named block, inside the Master's scope, never a launch plan, a spending decision, or an implementation brief.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line specific notes on the sweep for this framework: D9 binds hardest on Aaker categories, valuation and the standalone personality scale (F5). D10 and D11 bind on the nine F3 items in order, the source's own lists inside each block, and the five check dependency audit. D17 and D19 bind hardest on resonance and judgments: no block is declared strong without its own customer evidence, and repeat purchase is never upgraded.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: the 3 line box first; the full framework output, unchanged in substance, ending with the prescribed credit line; the plain explanation block. Reader order for judging: ① plain conclusion first, then ② framework output, then ③ plain next steps.
+- 3 line box: three lines only; at most 2 numbers, each a case fact; the conclusion in one sentence (the lowest block and what it means), one action this week naming who does what, and what to decide today if anything; no evidence tags, element IDs, edge IDs, invariant numbers or other rule numbers; never claims more than the framework output.
+- Framework output: the nine F3 items in order, then the credit line character exact as the last element.
+- Plain explanation block: the fixed form, conclusion, why, next steps (up to 3, this week, each naming who, when, what, effort and money), and how to tell staff. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, names nothing the framework output left unknown as if known, and its next steps are evidence gathering for the named block (asking customers, recording recall, recording repeat purchase and engagement), never a tactic, launch plan, or implementation brief. A step may name a decision that only the owner can make, as the owner's, with later steps gated on it.
+- Jargon: at most 3 jargon terms in the 3 line box and the plain block combined per output, each explained in plain words in the same sentence at first use, then the same word every time.
+- Trap words: a word whose everyday meaning in the reader's trade can reverse the intended meaning is written out as the event itself in the plain layers. Named traps for this framework: the everyday word for a regular customer already implies a loyal fan in plain speech, so it is never used as evidence language for mere repeat purchase, which is written out in full; the word for a fan is likewise never used as evidence language in a plain layer.
+
+## F9 Internal self-check gate
+
+Before any output from this skill goes to judging, it is checked against F3 (item order and completeness, credit line character exact), F4 (all eight invariants answered), F5 (no excluded material), F6 (nothing beyond the specified output) and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs and builder commentary never appear in reader facing output. Inside the framework output, blocks are named by their block names, not by element IDs.
+
+## F12 Custody
+
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited.
+
+## Procedure (how the skill runs; Master section 7 order, with the section 11 contract)
+
+1. State the brand, category and customer group. Assemble the case's customer evidence block by block. Name what is not supplied.
+2. Write the salience record: depth, then breadth, each with its evidence state.
+3. Write the performance record on the five types, then the imagery record on the four types, profiling every stated association on strength, favourability and uniqueness.
+4. Write the judgments record in ascending order, then the feelings record on the six named feelings, each on its own customer evidence or not supplied.
+5. Write the resonance record on the four categories plus intensity and activity, keeping repeat purchase in its own category.
+6. Run the five dependency audit checks and write item 9: the lowest unbuilt block, the evidence that would settle it, and the planning implication at that block's level only.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-BR-003-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-BR-003-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

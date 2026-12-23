@@ -1,0 +1,140 @@
+# SKILL: MT-010 Legitimate NO changes the plan v0.1.2
+
+## F1 Header block
+
+FW ID: MT-010 | Framework: Legitimate NO changes the plan (正当なNOがあれば企画そのものを変える), Logic Checks | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-010 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+Basis, on the skill's face: the held basis is the Marketer method index row TT-10 plus the full rule text in the original file that row names, references/originals/kikaku/Instructions.md, section 6 (lines 41 to 45), read in full locally. The index extract's Notes field is truncated to the heading; the coordinator's truncated-extract workaround of 2026-12-20 governs this basis, and source-gate.md records both records. The classification, the changeable parts, the evidence standard for promises, the re-check, and the stop rule are the source's own [A]. Only the legitimacy grounds kinds are AID operationalisation, marked [AID] in the Master.
+Scope statement (on the skill's face): this skill produces only the Master's own output, a per-NO legitimacy judgment and the resulting change to the plan itself, specified at F3. It does not persuade anyone out of a NO, does not answer a legitimate NO with wording, does not generate the plan, and does not decide the plan's fate; the plan's owner decides. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and owner decisions. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+
+- Pin: Marketer method spreadsheet (Methods Index, spreadsheet ID [internal record]), row TT-10; held extraction internal/fidelity-queue/expansion-sources/custody-47/MT-RULES/TT-10.md (Notes field truncated to the heading), cross-checked against MT-SHEET/Index.tsv row TT-10; full rule text in the named original, internal/custom-skills/marketer/references/originals/kikaku/Instructions.md, section 6, lines 41 to 45, read in full. Record in source-gate.md.
+- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule carries its locator.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 分からない), never filled in. Grounds claimed but not checkable are written 要確認 with the deciding check named, never upgraded.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+
+<!-- BEGIN OUTPUT SPEC -->
+見出しは「正当なNOによる企画の見直し」とする。入力で挙がったNOは、すべて取り上げ、一つも落とさない。
+1. 対象の企画と目的：企画の名前と、何を決めてほしいのかを書く。
+2. NOを言った人と役割：誰が、どの立場から言ったかを書く。言った人が分からない場合は、その旨を書く。まだ聞いていない必要な関係者がいる場合は、その役割もここに書く。
+3. NOの内容：言われた内容を、その意味を変えずに書く。要約で弱めたり強めたりしない。
+4. 正当かの判定と根拠：NOごとに、正当、根拠なし、要確認のどれかを書き、判定の根拠を書く。正当とは、その人の役割・責任・判断基準、確認できる事実、費用・時間・設備などの制約、のどれかに根拠があること。要確認の場合は、何を確かめれば判定できるかを書く。
+5. 扱いの分類：正当なNOごとに、根拠で回答できる、対策できる、検証が必要、成立を阻む、のどれに当たるかを書く。
+6. 企画そのものの変更点：正当なNOに対して、表現だけでなく、仕組み、範囲、費用、時期、媒体、運用、測定、相手、依頼する決定、案自体のどれを、どう変えたかを書く。商品効果の根拠がないというNOについては、注釈や脚注を消すだけで元の約束を残さず、約束そのものと、タイトルや企画名に同じ基準を適用した結果を書く。変えない場合は、変えなくてよい理由を根拠とともに書く。言い回しだけの変更は、変更点として数えない。
+7. 変更後の再確認：変更後に、商品との必然性と「あ、なるほど」が残っているか、成果への矢印が成立するかを書く。核が失われた場合は、そのことを明記し、別案か調査に戻ることを書く。
+8. 残るNOと未確認：まだ残っている正当なNOと、要確認のままの項目を書く。ない場合は、ないと書く。
+9. 今頼む決定：進める、変えて進める、確かめてから決める、別案か調査に戻る、中止を勧める、のどれを誰に頼むかを書く。決めるのは企画の責任者であり、この出力が決めるのではないことを書く。
+出典行：最後に次の1行をそのまま書く。
+出典：Marketer 方法索引 TT-10「正当なNOがあれば企画そのものを変える」（Logic Checks）。作成：AID。
+<!-- END OUTPUT SPEC -->
+
+The nine items are produced in that order inside the framework output, and the credit line is the framework output's last element, character-exact.
+
+## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
+
+SC1. Is every NO in the input taken up, with none dropped, softened, or sharpened?
+SC2. Does every legitimacy judgment name its grounds, of a recognised kind, or record that grounds were sought and none shown?
+SC3. Is any NO judged by the raiser's seniority, loudness, or preference alone?
+SC4. Is every legitimate NO sorted into one of the four classes (answerable on grounds, fixable by countermeasure, needs verification, blocks viability)?
+SC5. For every legitimate NO in the countermeasure or blocking classes, is the plan itself changed in a listed part (mechanism, scope, cost, timing, medium, operation, measurement, counterpart, the decision asked, or the proposal itself), or is the return or stop route stated?
+SC6. Is any legitimate NO answered by expression, a footnote, or presentation only?
+SC7. Where a NO named an ungrounded promise, is the promise itself changed, including the title and plan name, with no disclaimer left carrying it?
+SC8. Is the re-check recorded: necessity with the product, the aha, and the arrow to the result, with a lost core stated as lost and its return route named?
+SC9. Is every 検証が必要 or 要確認 item carried with its check named, blocking an unconditional go where material, and is every unsearched necessary role named as unconfirmed?
+SC10. Does the closing item name who is asked to decide, and state that this output does not decide?
+SC11. Is the credit line present, character-exact, as the last line of the framework output?
+
+Each item is answered yes or no against the finished output. Any "no" is repaired before the output goes anywhere. The run is recorded through the F9 gate, never printed inside an output.
+
+## F5 Exclusions (named; from the Master, section 13.3)
+
+- Persuasion or pressure techniques for overcoming a NO.
+- Rewording, footnoting, or presentation changes offered as the response to a legitimate NO.
+- Keeping an ungrounded promise behind a removed note, a disclaimer, or a body-text reservation.
+- Judging a NO by the raiser's seniority, role rank, or preference without grounds.
+- Generating the plan itself, or repairing the plan's customer evidence (a NO may name the missing evidence and a check; the method does not manufacture it).
+- Deciding the plan's fate in place of the plan's owner.
+- Scoring or ranking NOs or plans numerically.
+- Treating an unheard stakeholder's silence as agreement.
+- Importing another method's objection taxonomy as the source's.
+
+## F6 No additions rule
+
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand-offs, no tactic or execution brief in front of or instead of the framework's own output.
+
+## F7 Deviation classes (carried verbatim; checked on every build and every output)
+
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+Line-specific notes: D9 and D11 bind hardest here: the nine F3 items and the plan-itself change are the method. D19 binds on grounds: a ground not in the case material is invented fact. D17 binds on legitimacy: no NO is settled as legitimate without its grounds recorded.
+
+## F8 Reader layers (fixed shape; Master sections 15 and 16)
+
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+- 3-line box: three lines only; the decision-relevant result first (what changes in the plan, or that the plan cannot stand); what will not be done stated early (no wording-only cure, no persuasion); at most 2 numbers, each a case fact; no evidence tags or rule numbers; never claims more than the framework output.
+- Framework output: the heading 正当なNOによる企画の見直し, then the nine F3 items in order, then the credit line character-exact as the last element.
+- Plain-explanation block: the fixed form, 結論 / なぜ / 次にやること (up to 3, this week) / スタッフへの伝え方. It is explanatory and is not the Master's framework content. Its next steps stay inside the Master's scope: re-checking a changed item against the NO's grounds, running a named 要確認 check, and the owner's own decision named as the owner's. Never a persuasion step, never a new tactic. A 要確認 judgment in ② stays "not yet checked" in plain words here.
+- Jargon: at most 3 jargon terms in the reader layers combined per output, each explained in plain words at first use. 正当なNO is explained as 理由がはっきりしている反対 at first use in the reader layers.
+
+## F9 Internal self-check gate
+
+Before any output goes to judging, it is checked against F3 (item order, every NO judged, credit line character-exact), F4 (all eleven self-check items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+
+The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+
+Internal tags, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+
+## Procedure (how the skill runs; Master section 7)
+
+1. State the plan as proposed: purpose, mechanism, scope, cost, timing, audience, and the decision asked for. Mark any part not supplied.
+2. List every NO in the input, in the meaning it was raised, with its raiser and role. Note any necessary stakeholder (approver, executor, payer, user of the result) the input does not show as heard.
+3. For each NO, record its grounds and their kind (role or criteria, checkable fact, constraint, missing evidence basis), or record that none were shown after being sought.
+4. Judge each NO: 正当, 根拠なし, or 要確認 with the deciding check named.
+5. Classify each legitimate NO: 根拠で回答できる, 対策できる, 検証が必要, or 成立を阻む.
+6. For each legitimate NO, change the plan itself or state with grounds why it cannot stand; for 根拠で回答できる, show concretely how the plan already meets the grounds. Never answer with wording only.
+7. Run the re-check: state whether necessity with the product, the aha, and the arrow to the result survive the changes; if the core is lost, say so and name the return to another proposal or research; if execution is impossible, recommend stopping.
+8. List remaining legitimate NOs and 要確認 items, then write the closing decision request naming the decider.
+Working rules: no plan statement means no run; the output states that the plan and its NOs are needed first. Numbers appear only as the input states them. The output never decides the plan's fate.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first compiled skill for MT-010, built against Master v1.0. F3 spliced programmatically from the Master's section 2S block and re-verified by extraction comparison; F4 is the Master's section 13.1 list in full.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 4 (AID 4, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-010-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 4 (MRKTR 4, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

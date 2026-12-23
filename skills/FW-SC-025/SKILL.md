@@ -1,0 +1,82 @@
+# SKILL: FW-SC-025 Value Net / Co-opetition (PARTS) v0.1.3
+
+## F1 Header block
+FW ID: FW-SC-025 | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The framework elements in this skill are paraphrased from two secondary sources read first hand on 2026-12-20: the eCampusOntario Pressbooks Strategic Management chapter 6.8 on cooperation and co-opetition, and Ram Shivakumar, How Management and Game Theory Understand Strategy, California Management Review, 31 July 2020. Nothing in this skill is presented as the authors' verbatim words, and no page number of the primary book is claimed.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a value net map, added value readings, a create-versus-capture split, and a PARTS change shortlist for one named business and offer, specified at F3. It does not propose any agreement with a competitor on price, customers, markets, or output; it does not import any other framework as its output form; it does not draft contracts or run partnerships. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the mapping, evidence checks, and candidate tests the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: SECONDARY basis as stated at F1; the primary, Adam M. Brandenburger and Barry J. Nalebuff, Co-opetition (Doubleday, 1996), is NOT held in this line and is a HOLD in the Master section 13.2. Evidence labels: [A] a pinned primary (none held in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice, and SECONDARY for every framework element taken from S1 or S2. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, success rate, or effect size for this framework is supplied by the held sources, and no run states one; numbers in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：対象の事業と商品またはサービスの名前、決める人の名前、対象の期間。
+2. 決めること：どの相手と協力して全体の価値を増やし、どこで競うのか、そして変える候補にする要素を一文で書く。やらないことも同じ行に書く。
+3. バリューネット：自分の事業を中心に置き、顧客、仕入先、競合、補完者の4つのグループごとに、名前のある相手を挙げる。各相手について、その役割と言える根拠（材料にある事実）を書く。2つ以上の役割を持つ相手は、その両方を書く。根拠がない相手は挙げない。補完者が見つからない場合は「材料では見つからない」と書く。
+4. 付加価値：自分の事業と、主な相手それぞれについて、「その相手がいる場合の全体の価値」と「いない場合の全体の価値」の違いを書く。数字が材料にない場合は数字を作らず、言葉で違いを書き、「未確認」と書く。自分がいなくても全体の価値が変わらない相手がいる場合は、そのことを隠さず書く。
+5. PARTSの検討：要素ごとに分けて書く。P（参加者）：今いる相手と、入れる候補、出す候補。A（付加価値）：自分の付加価値を上げる方法と、相手の付加価値への影響。R（ルール）：契約、業界の決まり、法律などのルールで、変えられるものと変えられないもの。T（戦術）：相手の見方や受け取り方を変える動き。S（範囲）：別の商品、地域、時期とつなげるか、切り離すか。各要素について、変える候補がある場合は、対象の相手、期待する変化、危険を書く。候補がない要素は「候補なし」と書く。
+6. 協力と競争の切り分け：どの相手と、何について協力して全体の価値を増やすのか。どの相手と、何について競って自分の取り分を守るのか。同じ相手に両方ある場合は、両方を書く。
+7. やらないこと：この枠組みで扱わないものを名前で挙げる（例：競合との価格、顧客、市場の取り決め。別の枠組みの持ち込み。相手の評判を落とす動き）。
+8. 次に確かめること：付加価値と役割の判断で、まだ確かめていない点を挙げ、誰が、いつまでに確かめるかを書く。確かめるまでは、その判断は仮であることを書く。
+9. 記録の項目：対象の事業、期間、バリューネットの4グループの相手、付加価値の読み、PARTSの候補と選んだ要素、協力と競争の切り分け、確かめることの担当と期限。この項目で記録する、と書く。
+10. 出典行：最後に次の行をそのまま置く。
+出典：Adam M. Brandenburger and Barry J. Nalebuff『Co-opetition』（Doubleday、1996年）に基づくバリューネットとPARTS。本スキルは二次資料で確かめた内容であり、著者の原文の引用ではない。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 顧客、仕入先、競合、補完者の4グループすべてについて、材料に基づく相手が挙がっているか。見つからないグループは「材料では見つからない」と書けているか。
+2. 補完者を、顧客が自分の商品をより高く評価する効果の根拠で判定できているか。効果の根拠がない相手を補完者にしていないか。
+3. 自分と主な相手の付加価値が、「いる場合といない場合の違い」として書けているか。数字がないところは言葉で書き、「未確認」とできているか。作った数字はないか。
+4. 2つ以上の役割を持つ相手について、両方の役割が書けているか。
+5. PARTSの5要素すべてについて、候補か「候補なし」が書けているか。候補には対象の相手、期待する変化、危険が書けているか。
+6. 協力する相手については、価値を増やす協力と、取り分を競う競争の両方が書けているか。
+7. 競合と知識を共有する候補について、守るものが書けているか。書けない候補は落とせているか。
+8. 競合との価格、顧客、市場の取り決めなど、やらないことに触れる候補が紛れていないか。
+9. まだ確かめていない判断に、確かめる担当と期限が付いているか。仮の判断が確定した書き方になっていないか。
+10. 出典行が指定どおりに最後に置けているか。二次資料に基づくことが、出典行とおりに示されているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Five forces and any other industry framework, and SWOT (not imported as the output form or as extra groups in the net); agreements with a competitor on price, customers, markets, output, wages, or hiring (never proposed); reputation attacks, deception of other players, and tactics that mislead customers; negotiation scripts, alliance contracts, and legal drafting; alliance management and partnership operations; guaranteed outcomes of any kind (no growth, share, or saving is promised).
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output sets a price, drafts an agreement, or promises that the pie will grow by any amount.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing five forces, or proposing an excluded competitor agreement); D10 and D11 bind on the ten F3 items in order, in particular the four-group net and the PARTS item answered in full; D17 binds on any added value reading declared settled without its evidence or 未確認 mark; D19 binds on invented players, invented role effects, and any promised growth or share; D18 binds on role boundaries (a supplier is not a complementor without the valuing effect).
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first; what not to do stated early (do not agree prices or customers with a competitor; do not treat a partner as an ally on every point); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: バリューネット is 自分の商売に関わる相手の全体図 at first use, then used consistently; 補完者 is 自分の商品がより欲しくなる相手; 付加価値 is その相手がいなくなると全体から減る分の価値. Where the framework output marks a reading 未確認 or a group not found, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and made no Drive call of any kind.
+
+## Procedure (Master section 7 order)
+Name the business, the offer, the decider, and the period; if the offer or its customers cannot be named, the output stops at that naming gap. Draw the value net from case facts only: four groups, role evidence per player, dual roles marked, an unsupported group written 材料では見つからない. Read added value as the with-minus-without difference for the firm and each key player, numeric only from case facts, otherwise in words marked 未確認. Split creation and capture for every material relationship. Work PARTS in order P, A, R, T, S: candidate with target player, expected change, and risk, or 候補なし; apply the protection rule to any candidate sharing knowledge with a rival, and the legal boundary to every candidate. Put the one element worth changing first, or the honest statement that no change is supported yet, in the decision line, naming the choice as the owner's where the evidence leaves it open. Write the evidence gaps with owners and dates, and redraw the net after any accepted change. Branches: the owner asks for an excluded agreement, the output records the request and states this skill does not produce it; a complementor cannot be evidenced, the group is written not found and a search step is written in its place.
+
+v1.1 mode, the Small-net mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when the named players across the four groups are few (a handful of suppliers, one landlord or premises holder, a small set of regular customers), so the full net is drawn quickly and the PARTS machinery would otherwise idle or tempt the run to invent players to fill it. The mode is declared in the target line of the output, and all ten output items are still produced in full and in order; no item, group, or PARTS element is dropped or merged. An element with no candidate is written as no candidate and treated as a complete answer for a small net, never as a gap to be filled by inventing a player, a role, or an effect the facts do not show. The decision line names the one counterparty whose removal would change the whole the most (the largest added value, read in words and marked unconfirmed where no number exists) and the one check, with owner and date, that would confirm or overturn that reading; the cooperation and competition split is then worked in depth for that counterparty first, and for the rest at the depth the evidence supports. The plain block's next steps are limited to that one counterparty check and to the search step for any group written as not found; no step proposes a game-changing move against a player the net does not contain. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-025-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

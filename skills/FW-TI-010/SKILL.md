@@ -1,0 +1,82 @@
+# SKILL: FW-TI-010 Ethnography v0.1.3
+
+## F1 Header block
+FW ID: FW-TI-010 | Framework: Ethnography (participant observation and the Developmental Research Sequence) | Author credit: James P. Spradley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-010 Master v1.1 (settled 2026-12-20, amended 2026-12-21), local file master-v1.1.md in the lane folder | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: held primary, James P. Spradley, Participant Observation (Holt, Rinehart and Winston, 1980), full text layer read first hand on 2026-12-20. The marketing application framing (interpretation built first, strategy formulation downstream) rests on Arnould and Wallendorf 1994, held only as an abstract record and a quoted definition, and is marked SECONDARY wherever used; no rule of this skill rests on it alone.
+Scope statement, on the skill's face: this skill produces only the Master's own output, a checked ethnographic interpretation of one named social situation, specified at F3. It names the scene, the participation and recording plan, the analysis stages and their state, and the interpretation in the participants' own terms, each item traced to the record. It does not select a strategy, product, price, or message; it produces no population number of any kind; it never observes a scene without permission. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the visits, recording, and analysis steps the framework itself calls for. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: James P. Spradley, Participant Observation, Holt, Rinehart and Winston, 1980, ISBN 0-03-044501-9; full text layer read 2026-12-20 through a university e-learning host copy; copyright and cataloguing pages, preface, contents, chapter 1, the fieldnote principles passage, and the domain analysis chapters read in the book's own prose. Secondary [P]: Arnould and Wallendorf, Journal of Marketing Research 31(4), 1994, pp. 484 to 504, abstract record and p. 484 definition as quoted in secondary literature only. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No count, rate, threshold, or fieldwork duration rule for a valid ethnography is supplied by the pinned source beyond its teaching horizon, and no run states one; counts in a run come only from the case facts.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：調べる場面の名前と場所、観察する人、決める人の名前、始める日と観察の期間。
+2. 決めること：この場面にいる人たちの暮らしや行動を、その人たち自身の見方で理解し、どの判断に使うかを一文で書く。やらないことも同じ行に書く。
+3. 場面の定義：場所、そこにいる人、その人たちがしている活動の3つで場面を書き、単純さ、入れること、邪魔にならないこと、許しが得られること、繰り返し起きる活動であることの5つの基準で、その場面を選んだ理由を書く。基準を満たさない点は、その旨を書く。
+4. 参加と観察の計画：観察する人がどの程度その場に参加するか（見ているだけに近い参加から、その場の一員としての参加まで）、いつ、どのくらいの回数入るか、観察していることを相手にどう伝えるかを書く。
+5. 記録の作り方：その場で書き留める短いメモ、その日のうちに広げて書く詳しい記録、の2段で記録すること。人々の言葉は要約せず、そのままの言葉で書くこと（逐語の原則）。具体的に書くこと（具体性の原則）。どの言葉が誰の言葉か分かるように書くこと（言語の識別の原則）。この3原則を守る、と明記する。
+6. 分析の段取り：広く見る観察と、その言葉の分類（領域分析）、焦点を絞った観察と分類の整理（分類体系分析）、違いを確かめる観察と対比の分析（成分分析）、場面全体に通る主題（文化的主題）の順に進めること。各段階について、済んだか、まだかが分かるように書く。段階を飛ばした場合は、その段階を「未実施」と書き、解釈の確かさへの影響を書く。
+7. 解釈：場面の人たち自身の言葉で組み立てた分類と主題を書く。各項目に、もとになった記録の箇所（いつの記録の、誰の言葉か、どういう行動か）を付ける。観察する人の言葉でしか言えない項目は、その旨を書いて「未確認」とする。相手に確かめていない主題は「未確認」と書く。
+8. 使い道と限界：この解釈が支える判断を名前で書き、この解釈では決められないことを名前で挙げる（例：商品や価格の決定、広告の文面、調査の数値の代わり）。人数の割合や市場規模のような数値は、この方法では出ないことを明記する。
+9. 倫理と同意：観察することの許しを誰からどう得たか、相手の名前や素性が分からないようにする方法、相手に不利になる使い方をしないことを書く。許しが得られていない場面は観察しない、と明記する。
+10. 出典行：最後に次の行をそのまま置く。
+出典：James P. Spradley『Participant Observation』（Holt, Rinehart and Winston、1980年）。エスノグラフィーは、人の暮らしを、その人たち自身の見方から理解する方法である。
+<!-- END OUTPUT SPEC -->
+The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
+1. 場面が、場所、そこにいる人、活動の3つで書けているか。観察の許しが得られているか。
+2. 観察する人の参加の程度と、その見落としやすい面が書けているか。
+3. 記録が、逐語と具体性の原則で、その日のうちに書かれているか。要約で済ませた箇所は、その旨が書けているか。
+4. 焦点を絞る前に、広く見る観察と領域分析が済んでいるか。飛ばした段階は「未実施」と書けているか。
+5. 分類（領域）の名前が、その場の人たち自身の言葉か。観察する人の言葉でしか言えない分類は、その旨と「未確認」が書けているか。
+6. 分類の整理（分類体系）と、違いの対比（成分分析）が、観察か相手の言葉にもとづいているか。推測の対比は「未確認」になっているか。
+7. 主題が、複数の分類にまたがって確かめられているか。反する記録がないか確かめたことが書けているか。
+8. 解釈の各項目に、もとになった記録の箇所が付いているか。
+9. この解釈で決められないことが名前で挙がっているか。人数の割合などの数値を、この方法の結果として書いていないか。
+10. 出典行が指定どおりに最後に置けているか。
+Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
+
+## F5 Exclusions (named, from the Master section 13.3)
+Surveys, questionnaires, and recruited interview panels as the evidence base (their results are never relabelled ethnographic); focus groups and meeting room research; netnography and social listening presented as participant observation; desk research, review mining, and secondary data analysis presented as fieldwork; covert observation of any kind; strategy selection, product, price, and message decisions (downstream of the interpretation); population numbers of any kind (shares, frequencies, market sizes, effect sizes); guaranteed insight by a date.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends a product change, a price, or a campaign, and no output states what share of people behave as observed.
+
+## F7 Deviation classes (checked on every build and every output)
+D1 to D21 as listed in the prevention pack, carried in full in the build record for this lane. Line specific weight: D9 binds on the F5 exclusions (importing survey evidence or online listening as fieldwork); D11 binds on the ten F3 items in order, in particular the analysis stage states and the interpretation's record locators; D17 binds on any theme declared settled without the cross-domain check, and on any domain presented as a folk domain on the observer's words alone; D19 binds on invented folk terms, invented quotations, and any population number; D8 binds on quotations: only words the record actually holds may be quoted, and paraphrase is never put in quote marks.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: ① the 3-line box (まず3行) first; ② the full framework output, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block last.
+① The 3-line box: three lines only; the decision first (what understanding will be built, from which scene, for which named decision); what not to do stated early (do not decide from impressions or from answers in a room; do not observe without permission); at most 2 numbers.
+② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
+③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: エスノグラフィー is お客さんの場所に通って、その人たちの見方で理解すること at first use, then used consistently; 領域 is その人たちの言葉での分類; 文化的主題 is 場面全体にくり返し出てくる、その人たちの決まりごとや考え方. Where the framework output leaves a stage 未実施 or an item 未確認, the plain layer carries the same openness in plain words.
+
+## F9 Internal self check gate
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+
+## F10 Test hooks
+The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
+
+## F11 No leakage
+Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
+
+## Procedure (Master section 7 order)
+Select the social situation: name the place, the actors, and the activities; test it against the five criteria (simplicity, accessibility, unobtrusiveness, permissibleness, frequently recurring activities); obtain permission and settle the privacy arrangement before the first visit; a scene that fails permission is not observed, and the output is that statement with the repair step. Begin participant observation at a chosen, recorded degree of participation; observe broadly across the scene's dimensions; after each visit write the record in two stages (jottings in the scene, the expanded account the same day) under the language identification, verbatim, and concrete principles. Analyse the record for domains: folk cover terms, included terms, one semantic relationship each; build the widest honest domain list before selecting any focus; a focus selected from a thin list is flagged premature and descriptive observation resumes. Make focused observations on the chosen domain or few related domains; build their taxonomies; make selective observations and ask contrast questions in the scene; build the componential analysis from contrasts actually observed or stated, marking guessed attributes 未確認. Search across the analysed domains for cultural themes; check each candidate against the whole record, including contradicting material; take the cultural inventory; write the interpretation with every item traced to the record, unconfirmed items marked 未確認. Branches: the owner asks for the conclusion before the sequence has run, the output delivers the stages actually completed, marked, and does not relabel an impression as a theme; the record is too thin for a stage, the output stops at the stage honestly reached and names the next visit or analysis that would advance it.
+
+v1.1 mode, the Shop-floor short-cycle mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when the scene is the reader's own shop, counter, or service floor, and the decision the work feeds is a near-term one about that floor (layout, wording, staff cues, the order of a service round). The mode is declared in the target line of the output, and the full Developmental Research Sequence is still run in its own order, with no stage dropped, merged, or reordered: broad observation and domain analysis, then focused observation and taxonomy, then contrast and componential analysis, then the cultural theme; the two-stage notes (jotted in the field, expanded the same day) and the verbatim rule (people's words recorded as spoken, never summarised into the observer's words) apply in every cycle exactly as in the full run. The sequence runs in short cycles bounded by the scene's own recurrence (one day's trading, one service round), one cycle per pass through the sequence's current stage, so a small scene reaches a checked first interpretation in days rather than weeks; the scene still has to pass the framework's own choosing criteria (simple, accessible, unobtrusive, permitted, recurring) before the first cycle, and permission is settled before any observation. The cultural theme from a first pass is labelled provisional in the output until a further cycle, run after a change in conditions the output names (a different day, a busier period, a different staff member on the floor), confirms or revises it; every interpretation stays tied to its place in the record, and the stated limits stand unchanged: the mode yields no percentages and decides no prices. The plain block's next steps are the next cycle's visit, its recording, and its analysis stage, with owner and timing; no strategy, product, or message decision is presented as settled by a provisional theme. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-TI-010-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

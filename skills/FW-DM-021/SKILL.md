@@ -1,0 +1,87 @@
+# FW-DM-021 Skill v0.1.0: Decision Quality
+
+## F1. Header block
+
+- FW ID: FW-DM-021
+- Framework: Decision Quality, Carl Spetzler, Hannah Winter, and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions (Wiley, 2016); developed in practice by Strategic Decisions Group.
+- Skill version: v0.1.3 (2026-12-20)
+- Master: FW-DM-021 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder; Master Doc ID recorded at upload in the build record.
+
+## F2. Source pin
+
+- Exact source: Decision Quality (Wiley, 2016), verified through the publisher companion PDF pages listed in Master section Source gate record, plus the authors' ChangeThis summary (2016). Evidence labels: [A] the pinned book pages; [A2] the authors' summary; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
+- Locators: printed book pages from the companion PDF. Coverage HOLD for unretrieved passages: Master section 13.2.
+- Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
+
+## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 決めることと枠組み：決めることを一文で書く。目的、含める範囲と含めない範囲、決める人と期限も同じ項目に書く。最初に思いついた聞き方と違う言い方も1つ書き、どちらの枠組みで進めるかを書く。
+2. 選び方（選択肢）の一覧：互いに大きく違う選び方を書く。今のまま続ける案も必ず入れる。案が似たものばかりの場合は、規模、時期、相手のどれかを変えた案を作り直す。決めることは、最もよい選び方よりよくはならないことを書く。
+3. 分かっていることと分かっていないこと：選び方を選ぶのに効く材料だけを書く。材料ごとに、出どころと、確かか未確認かを書く。分からないことは「未確認」と書き、埋めない。各選び方で起きうる結果の幅がある場合は、その幅と根拠を書く。
+4. 大切なことと譲ること：手に入れたいことを短い句で書き、順位の考え方を書く。選び方ごとに、何を得るために何を譲るかを一文で書く。譲ることを決めるのは決める人であり、点数の合計で決めない。
+5. 考え方のつながり：2から4をどうつないで、どの選び方が大切なことに最も合うかを書く。不確かな材料が結論を左右する場合は、どの材料が左右するかを名前で書く。材料にない確率や計算を作らない。
+6. 6つの輪の判定表：枠組み、選び方、材料、大切なことと譲ること、考え方、実行への約束の6つについて、1つずつ「足りている」か「足りていない」かを書き、その理由を case の事実で書く。足りているとは、これ以上直しても、かかる時間と費用に見合う得がもうない状態を指す。最も弱い輪を1つ名前で書く。
+7. 決めたこと、または決めないこと：6で全部が足りている場合だけ、選んだ案を1つ書く。1つでも足りていない場合は「まだ決めない」と書き、最も弱い輪を直すための確認事項と、その確認が終わる期限を書く。選ばなかった案と理由も書く。
+8. 実行への約束：決めた場合は、誰が、いつまでに、何をするか、最初にかける人とお金を書く。まだ決めない場合は、約束がまだないことを書き、決める人が約束する相手と場面を書く。
+9. 出典行：最後に次の行をそのまま置く。
+出典：Carl Spetzler、Hannah Winter、Jennifer Meyer『Decision Quality: Value Creation from Better Business Decisions』（Wiley、2016年）。Decision Qualityの6つの要件は、適切な枠組み、創造的な選択肢、関連性のある信頼できる情報、明確な価値観と譲ること、筋の通った考え方、実行への約束である。
+<!-- END OUTPUT SPEC -->
+
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order 1: the 3-line box, 2: the framework output, 3: the plain-explanation block exactly as specified above. The plain layers are a chartered explanatory layer of the Minna no Marketer template, not the Master's framework content, and they claim no more than the framework output. Limits: at most 2 numbers in layer 1, at most 3 in layer 3; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in layers 1 and 3; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
+
+## F4. Runtime self-check
+
+The Master's runtime self-check list (Master section 13.1, 10 items) is run at the end of every output run, item for item, in the Master's order. Its result is recorded with the build records. The self-check, its items, and its answers are never reproduced in any reader-facing output (prevention pack section G, S5, and the F4 amendment of 2026-12-20).
+
+## F5. Exclusions (named, from Master section 13.3)
+
+- PrOACT (FW-DM-017): not imported; no consequences table, no even swaps as output items.
+- Value-Focused Thinking (FW-DM-016): not imported; values are one link of six, never the driver structure of the whole output.
+- Weighted scoring, averaged percentages, and ranking formulas: never used to pass a decision.
+- Decision trees and expected value as required techniques: never required, and no probability is invented to feed one.
+- Outcome-based judging: a later result never changes a link rating.
+- Bias and megabias catalogues: warning material, never output items.
+- Strategy selection, negotiation, and implementation planning methods: outside this output.
+
+## F6. No additions rule
+
+The skill produces only the output in F3, in the reader-layer order F3 states. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework output. The plain-explanation block is the one chartered addition, bounded as F3 states.
+
+## Procedure (how a run is worked)
+
+1. Declare the decision. Write the frame (purpose, scope in and out, perspective, decider, deadline) and consider one reframe.
+2. Generate genuinely different, doable alternatives, including the status quo. Vary scale, timing, or partner when the set is variants of one plan.
+3. List material information with source and uncertainty. Mark unknowns unconfirmed and name how a load-bearing unknown could be obtained.
+4. State values and the tradeoffs the decider accepts, in the decider's terms. Never substitute a score.
+5. Reason from alternatives, information, and values. Name any unconfirmed item the conclusion depends on.
+6. Judge all six links, name the weakest, and apply the readiness rule: all sufficient means choose; any not sufficient means hold and improve the weakest link first.
+7. Record commitment with actor, timing, and first resources, or record its absence and whose acceptance is missing. Build layers 1 and 3 from layer 2 only, under the limits in F3. Run the F4 self-check and the shape check S1 to S5, and record both with the build.
+
+## Elements (working summary; the Master governs)
+
+Frame: purpose, scope, and perspective, agreed where others are involved; givens, current, and later decisions separated. Alternatives: genuinely different and doable, status quo included; a decision is only as good as its best alternative. Information: relevant to the choice and reliable in source, with uncertainty stated; unknowns unconfirmed. Values and tradeoffs: what the decider wants and what exchange they accept, in their terms. Reasoning: a followable path combining the other links, with load-bearing unknowns named. Commitment: acceptance and resources to act, judged last; premature commitment is a defect. Chain rule: the weakest link caps the decision; 100 percent on a link means more work on it would cost more than it adds.
+
+## Conflicts register
+
+- C-1: coverage HOLD for book passages outside the retrieved companion pages; the Master uses only retrieved pages plus the authors' summary, with secondaries marked and never quoted as the authors.
+- C-2: word ratings (sufficient, not sufficient) instead of percentages are [AID], recorded in Master section 8.
+- C-3: independent extraction of the Master's edges is NOT RUN; the Master is a single-extraction record.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DM-021-muse-verdict-fix1.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-021-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
