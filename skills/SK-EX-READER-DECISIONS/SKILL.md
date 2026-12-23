@@ -18,7 +18,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 Pinned source, held locally:
 
-1. X Article by Jay Yang (@Jayyanginspires), 2026-12-18 JST, https://x.com/Jayyanginspires/status/2133578052370416011. Popularity as read 2026-12-21: 154 saves, 11 reposts, 1 quote, 103 likes, 5,005 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters), whose FORM record states the full text is held. Queue entry: Q06-08 in internal/fidelity-queue/execution-build-queue-2026-12-21.md. Record difference, recorded here on the skill's face: the held Doc block records the popularity as 154 saves, 11 reposts, 1 quote, 103 likes, 5,005 views, while the queue entry omits the quote count (154 saves, 11 shares (reposts), 103 likes, 5,005 views). The block governs, and this skill follows the block, including the 1 quote.
+1. X Article by Jay Yang (@Jayyanginspires), 2026-12-18, https://x.com/Jayyanginspires/status/2133578052370416011. Popularity as read 2026-12-21: 154 saves, 11 reposts, 1 quote, 103 likes, 5,005 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters), whose FORM record states the full text is held. Queue entry: Q06-08. Record difference, recorded here on the skill's face: the held Doc block records the popularity as 154 saves, 11 reposts, 1 quote, 103 likes, 5,005 views, while the queue entry omits the quote count (154 saves, 11 shares (reposts), 103 likes, 5,005 views). The block governs, and this skill follows the block, including the 1 quote.
 
 The source's technique, in the source's own order (this is the whole of what the skill may teach). Readers make six decisions, in order:
 
@@ -91,7 +91,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 Correction record for v0.2: the v0.1 source pin gave a wrong article URL, did not record the queue versus block quote count difference, and added two wordings the held block does not carry (a number described as best, and a causal gloss at decision (2)). All are corrected in v0.2 to the held block. The correction is recorded in the independent fidelity verdict for this line; the six decisions, their order, and both exercises are unchanged.
 

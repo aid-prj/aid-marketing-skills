@@ -18,10 +18,10 @@ Status: DRAFT v0.2, corrected 2026-12-21 after the independent fidelity verdict 
 
 Pinned sources, held locally:
 
-1. Survivor, Q10-26: the 77-page SpeakerDeck deck named in the held block as 見やすいプレゼン資料の作り方 (How to Make Easy-to-Read Presentation Slides) by Yuta Morishige, https://speakerdeck.com/morishigeyuta/howtodesignslides, 2021-12-09, filed into the discovery by 医療統計start-upサロン (@tokei389950), X post 2026-11-24, https://x.com/tokei389950/status/2125150907977654733. Popularity as read 2026-12-21: 123 saves, 18 reposts, 1 quote, 155 likes, 11,128 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters), whose FORM record states the deck's full text is held.
+1. Survivor, Q10-26: the 77-page SpeakerDeck deck named in the held block as 見やすいプレゼン資料の作り方 (How to Make Easy-to-Read Presentation Slides) by Yuta Morishige, https://speakerdeck.com/morishigeyuta/howtodesignslides, 2021-12-09, filed into the discovery by 医療統計start-upサロン (@tokei389950), X post 2026-11-24, https://x.com/tokei389950/status/2125150907977654733. Popularity as read 2026-12-21: 123 saves, 18 reposts, 1 quote, 155 likes, 11,128 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters), whose FORM record states the deck's full text is held.
 2. Folded, Q10-16: X post by すぴかあやか（角田綾佳） (@spicagraph), 2023-09-07, https://x.com/spicagraph/status/1699678781005566000; linked note: https://note.com/spicagraph/n/naf0de6e85929. Popularity as read 2026-12-21: 317 saves, 92 reposts, 14 quotes, 588 likes, 124,253 views. Held text: the candidate block in the same export. This post is a sponsored post (#PR, an Adobe campaign); its Acrobat AI assistant promotion is the post's advertising framing and is not carried as technique. The PDF compress step itself is carried, as a finishing step.
 
-Queue entries: Q10-26 and Q10-16 in internal/fidelity-queue/execution-build-queue-2026-12-21.md; the fold is ruling 2C.5. Record note on a queue and block difference: the queue entry for Q10-26 lists the popularity with no quote count (123 saves, 18 shares, 155 likes, 11,128 views), while the held Doc block records 1 quote. The block governs; the popularity at point 1 above follows the block (1 quote), and the difference is recorded here on the skill's face.
+Queue entries: Q10-26 and Q10-16; the fold is ruling 2C.5. Record note on a queue and block difference: the queue entry for Q10-26 lists the popularity with no quote count (123 saves, 18 shares, 155 likes, 11,128 views), while the held Doc block records 1 quote. The block governs; the popularity at point 1 above follows the block (1 quote), and the difference is recorded here on the skill's face.
 
 The survivor deck's rules, in the deck's own order (this is the design core of what the skill may teach):
 
@@ -105,7 +105,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

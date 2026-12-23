@@ -5,7 +5,7 @@
 - FW ID: FW-JO-002
 - Framework: The Consumer Decision Journey, Court, Elzinga, Mulder and Vetvik, McKinsey Quarterly 2009. Basis: PRIMARY (the publisher's own PDF of the 2009 article, fetched in full and verified 2026-12-21; see Master v1.1 and primary-fetch-record-2026-12-21.md).
 - Skill version: v0.1.4 (2026-12-21)
-- Master: FW-JO-002 Master v1.1 (v1.0 settled 2026-12-20; basis amendment 2026-12-21), local master-v1.1.md in this line's work folder; Master Doc ID recorded at upload in the build record.
+- Master: FW-JO-002 Master v1.1 (v1.0 settled 2026-12-20; basis amendment 2026-12-21); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
@@ -78,16 +78,6 @@ Trigger: the starting event, outside the four phases. Initial consideration: the
 
 - v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
-- v0.1.2 (2026-12-21, value fix lane 2): built against Master v1.1. Basis upgraded from SECONDARY to PRIMARY (publisher PDF held and verified); F3 item 11 credit line follows Master v1.1 section 2 and no longer carries the SECONDARY sentence; F1, F2 and the conflicts register updated to the held primary. No output item, self-check, or exclusion is changed. Fidelity verdict: work/judging/FW-JO-002-muse-verdict-fix-value.md.
+- v0.1.2 (2026-12-21, value fix lane 2): built against Master v1.1. Basis upgraded from SECONDARY to PRIMARY (publisher PDF held and verified); F3 item 11 credit line follows Master v1.1 section 2 and no longer carries the SECONDARY sentence; F1, F2 and the conflicts register updated to the held primary. No output item, self-check, or exclusion is changed. Fidelity verdict: a working file.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-JO-002-muse-verdict-fix1.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.3) differs from the settled version it amends (v0.1.2, file skill-v0.1.2.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 1, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-JO-002-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.4) differs from the version it reverts (v0.1.3, file skill-v0.1.3.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.

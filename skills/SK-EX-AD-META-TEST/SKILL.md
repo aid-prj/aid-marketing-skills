@@ -18,7 +18,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 Pinned sources, held locally:
 
-1. X post (thread and author replies) by Joshua (@joshiii999), 2026-12-11, https://x.com/joshiii999/status/2131409557956206742. Popularity as read 2026-12-21: 7,374 saves, 125 reposts, 80 quotes, 2,532 likes, 408,626 views; the second most saved candidate in the whole discovery. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post (thread and author replies) by Joshua (@joshiii999), 2026-12-11, https://x.com/joshiii999/status/2131409557956206742. Popularity as read 2026-12-21: 7,374 saves, 125 reposts, 80 quotes, 2,532 likes, 408,626 views; the second most saved candidate in the whole discovery. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-01.
 2. X post by Cody Schneider (@codyschneider), 2026-12-16, https://x.com/codyschneider/status/2133342576824680740 (video tutorial; only the written outline was read by the discovery seat, never the 11.6-minute video). Popularity as read 2026-12-21: 162 saves, 7 reposts, 3 quotes, 118 likes, 8,541 views. Held text: the candidate block in the same export. Queue entry: Q08-05. This source enters only through the local variant note, and only at outline level: the variant note teaches nothing the outline does not state.
 
 The survivor source's technique, in the source's own order (this is the whole of what the main body of this skill may teach):
@@ -110,7 +110,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

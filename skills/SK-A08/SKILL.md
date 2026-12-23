@@ -8,7 +8,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F2 Source pin and evidence discipline
 
-Pin: AID Skills Map v0.3, Part A, skill 8 (internal/fidelity-queue/expansion-sources/aid-skills-map-v03.txt). The Map is a planning draft flagging its entrants UNVERIFIED. Its named sources (Tufte; Knaflic; the dataviz skill; FW-AD-018) are candidates to study, NOT held in this lane, and no rule, quotation, or figure from any of them is used or attributed. Every substantive rule is [AID], an AID design choice grounded in the Map entry's job statement [A]. Evidence labels: [A] the Map entry's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice.
+Pin: AID Skills Map v0.3, Part A, skill 8. The Map is a planning draft flagging its entrants UNVERIFIED. Its named sources (Tufte; Knaflic; the dataviz skill; FW-AD-018) are candidates to study, NOT held in this lane, and no rule, quotation, or figure from any of them is used or attributed. Every substantive rule is [AID], an AID design choice grounded in the Map entry's job statement [A]. Evidence labels: [A] the Map entry's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice.
 Absent evidence is written "not supplied", never filled in, never inferred. Data with no held or named source is not charted.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
@@ -100,7 +100,7 @@ Internal tags, rule numbers, other skills' framework IDs, and builder commentary
 
 ## F12 Custody
 
-Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. This lane is local only: no Drive calls were made.
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces.
 
 ## Small-operation mode (AID extension, chartered by Master v1.1 amendment 2026-12-21)
 
@@ -117,13 +117,3 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## Changelog
 
 v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled apparatus was sized for AID's programme figures, not for one figure for a reader's own business). One addition: the small-operation mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.2.1) differs from the settled version it amends (v0.2.0, file skill-v0.2.0.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 30 (AID 30, of which 21 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-A08-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.2.2) differs from the version it reverts (v0.2.1, file skill-v0.2.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 30 (MRKTR 30, of which 21 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

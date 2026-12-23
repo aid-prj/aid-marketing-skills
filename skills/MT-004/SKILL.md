@@ -1,12 +1,12 @@
 # SKILL: MT-004 Objective Discovery (SMART/SMAC) v0.1.0
 
 ## F1 Header block
-FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: MT-004 Master v1.0 (settled 2026-12-20), local master-settled.md in this lane, Drive Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the objective discovery output specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, counting, and owner choice steps. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Brand Holotype & Perception Flow Operating Framework section 6, held local file references/originals/native/brand_holotype_perception_flow_framework.md, indexed as row TT-04 in Methods Index Sheet [internal record].
+Pin: Brand Holotype & Perception Flow Operating Framework section 6, held local file references/originals/native/brand_holotype_perception_flow_framework.md, indexed as row TT-04 in Methods Index.
 Evidence labels: [A] verified source statement, [C] source case, [P] named secondary, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator. Absent evidence is written not supplied, in Japanese reader text as まだ分からない or 材料なし, never filled in. The source does not expand SMART or SMAC, so no expansion is ever written.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
@@ -64,14 +64,4 @@ Every change is a new version saved as a new Doc beside the old. A new version i
 ## Procedure
 Follow Master section 7 steps 1 to 7, then run F4, then F9, then the shape gate S1 to S5.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-settled.md). The previous version (skill_v010.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/MT-004-muse-verdict-fix1.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-004-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.

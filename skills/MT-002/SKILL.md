@@ -5,10 +5,10 @@
 - Framework name: Research protocol (K02)
 - Author credit, exact form: Method: Research protocol (K02), from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-02.
 - Skill version: v0.1.2
-- Master: MT-002 Master v1.0, settled 2026-12-20 (local master.md in this lane folder; Drive Doc ID recorded by the coordinator after upload)
+- Master: MT-002 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
-- Source pin: references/originals/kikaku/02_Research_Protocol.md in the installed Marketer, read in full, plus Methods Index row TT-02 (spreadsheet [internal record]) and its extraction at expansion-sources/custody-47/MT-RULES/TT-02.md.
+- Source pin: references/originals/kikaku/02_Research_Protocol.md in the installed Marketer, read in full, plus Methods Index row TT-02 and its extraction.
 - Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. No research is claimed where tools or sources were unavailable. The companion text 08_Marketing_Foundation.md is not held and is never quoted or paraphrased as content.
 
@@ -114,13 +114,3 @@ Placement; external first; kill permission; chain and weak links; foundation bef
 
 ## Changelog
 - v0.1.0, 2026-12-20: built from Master v1.0.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 1, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-002-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

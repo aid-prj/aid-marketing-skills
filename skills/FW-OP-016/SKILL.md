@@ -2,7 +2,7 @@
 
 ## F1 Header block
 
-FW ID: FW-OP-016 | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.2 | Master: FW-OP-016 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under brief Doc 1jwqb3PZmCOTlD1nu7dp871IYlY6eEKcj8MYBJL8_SB0.
+FW ID: FW-OP-016 | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.2 | Master: FW-OP-016 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
@@ -122,15 +122,5 @@ OPF1: the assigned source is the 7th edition as pinned in F2; the held primary r
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-OP-016, built from Master v1.0 (settled 2026-12-20) in the settlement run, under brief Doc 1jwqb3PZmCOTlD1nu7dp871IYlY6eEKcj8MYBJL8_SB0. Bounded scope: the EVC/EVE method is carried at the [secondary]-validated identity-and-steps level, with HOLD-1 to HOLD-5 named in F2 and F5. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1.0 (2026-12-20): first compiled skill for FW-OP-016, built from Master v1.0 (settled 2026-12-20) in the settlement run. Bounded scope: the EVC/EVE method is carried at the [secondary]-validated identity-and-steps level, with HOLD-1 to HOLD-5 named in F2 and F5. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill_v011_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-OP-016-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill_v012_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

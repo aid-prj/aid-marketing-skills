@@ -1,7 +1,7 @@
 # SKILL: FW-CB-016 DAGMAR v0.1.3
 
 ## F1 Header block
-- FW ID: FW-CB-016. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.3. Master: FW-CB-016 Master v1.0, settled 2026-12-20 (local master.md in the lane folder; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
+- FW ID: FW-CB-016. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.3. Master: FW-CB-016 Master v1.0, settled 2026-12-20; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only, Master section 0 and Settlement record: S1 Journalism University DAGMAR teaching text; S2 Investopedia DAGMAR; S3 Wikipedia DAGMAR marketing; S4 Umbrex DAGMAR Model Guide. All read 2026-12-20. No primary is held. Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] practitioner, [AID] local design. Framework rules here are secondary and are never presented as Colley's verbatim wording. Absent evidence is written "not supplied", never filled in.
@@ -95,14 +95,4 @@
 ## Changelog
 - v0.1.0 (2026-12-20): first build from FW-CB-016 Master v1.0.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed. Re-check verdict: work/judging/FW-CB-016-muse-verdict-fix1.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-016-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.

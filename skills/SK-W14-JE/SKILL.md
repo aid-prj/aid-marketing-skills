@@ -1,7 +1,7 @@
 # SKILL: SK-W14-JE Fact-Checking and Citations (Japanese-writer variant) v0.1.2
 
 ## F1 Header block
-FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W14-JE Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-W14-JE/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W14-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field checking output at F3 (draft and source record, claim trace, numbers and names check, quotation and citation check, flags cuts and marks, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and recording steps. JE variant only: the cross-language check points (the SK-W18 drift classes applied to numbers, names, and claims) live in this file; the EN variant is a separate line and file with none of that material. The drift classes are referenced from SK-W18, a passed line, and are not rebuilt here. Each checked framework keeps its own credit line, carried exactly as its Master prescribes.
 
 ## F2 Source pin
@@ -49,17 +49,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: record the draft and its record, trace every claim, check characters and drift classes, verify quotations and place citations, record flags cuts and marks, decide.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-W14-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

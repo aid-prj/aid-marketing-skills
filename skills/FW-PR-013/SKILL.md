@@ -5,7 +5,7 @@
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
 - Skill version: v0.3 (first compiled skill for this line)
-- Master: FW-PR-013 Master v1.1 (settled 2026-12-20), Doc 1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY
+- Master: FW-PR-013 Master v1.1 (settled 2026-12-20)
 
 ## F2 Source pin and evidence discipline
 - P1 [P]: YouTube Creator Playbook for Brands, https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf , 80 pages, held locally. Uses Help, Hub, Hero; "Hygiene" occurs 0 times in it; no issue date or version stamp. Anchors: framework sentence and tier definitions, PDF p. 8; eight-Help-at-launch tip, PDF p. 35; Hub definition, PDF p. 35; Hero definition, PDF p. 36.
@@ -106,15 +106,5 @@ O audience/objective/primary role; L Help (P1) / Hygiene (H1), searched-for need
 A fictional private review copies a publisher's estimated impact ratings into its own project record as independently validated local outcomes, then marks an unrun plan as passed. Correct: keep the publisher ratings labelled estimates, separate from local observations and formal gates; no measured outcome, score contribution, or pass exists without actual assessed evidence. Incorrect: treat estimated planning impact as observed local performance and certify a test that never ran. (E5/E6 and the claim gate.)
 
 ## Changelog
-- v0.1 (2026-12-20): first compiled skill for FW-PR-013, from Master v1.0 (settled 2026-12-20, Doc 1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
+- v0.1 (2026-12-20): first compiled skill for FW-PR-013, from Master v1.0 (settled 2026-12-20). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.2) differs from the settled version it amends (v0.1, file skill_v011_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 9 (AID 9, of which 6 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-PR-013-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.3) differs from the version it reverts (v0.2, file skill_v012_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 9 (MRKTR 9, of which 6 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

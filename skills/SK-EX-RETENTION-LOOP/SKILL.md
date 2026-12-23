@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keepi
 
 Pinned source, held locally:
 
-1. X post by DTC Midas (@DTCMidas), 2025-07-13, https://x.com/DTCMidas/status/1944318443437601005. Popularity as read 2026-12-21: 217 saves, 3 reposts, 0 quotes, 135 likes, 15,812 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 1169 to 1177. Queue entry: Q11-02 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by DTC Midas (@DTCMidas), 2025-07-13, https://x.com/DTCMidas/status/1944318443437601005. Popularity as read 2026-12-21: 217 saves, 3 reposts, 0 quotes, 135 likes, 15,812 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from), at export lines 1169 to 1177. Queue entry: Q11-02.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach). The source frames the three steps as reducing customer churn:
 
@@ -93,7 +93,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

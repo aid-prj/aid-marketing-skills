@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 21, findi
 
 Pinned source, held locally:
 
-1. X post by 大澤 (@osawa_FlyEdge), 2024-06-25, https://x.com/osawa_FlyEdge/status/1805735941572903154. Popularity as read 2026-12-21: 145 saves, 16 reposts, 1 quote, 158 likes, views as shown on post. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 2451 to 2460. Queue entry: Q21-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md. Record note: the queue entry lists no quote count for this post; the held block records 1 quote. This skill follows the held block, per the earlier rows' judging precedent, and the difference is recorded here, never silently resolved.
+1. X post by 大澤 (@osawa_FlyEdge), 2024-06-25, https://x.com/osawa_FlyEdge/status/1805735941572903154. Popularity as read 2026-12-21: 145 saves, 16 reposts, 1 quote, 158 likes, views as shown on post. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from), at export lines 2451 to 2460. Queue entry: Q21-01. Record note: the queue entry lists no quote count for this post; the held block records 1 quote. This skill follows the held block, per the earlier rows' judging precedent, and the difference is recorded here, never silently resolved.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach):
 
@@ -101,7 +101,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

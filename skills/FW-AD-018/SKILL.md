@@ -5,10 +5,10 @@
 - Framework name: Graphical perception and encoding accuracy
 - Author credit: Graphical Perception（ウィリアム・S・クリーブランド、ロバート・マギル、1984年）の方法に基づく。原典論文（JASA 79巻387号、531から554ページ）を所持し確認した。
 - Skill version: v0.1.3
-- Master: FW-AD-018 Master v1.0, settled 2026-12-20 (local master.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+- Master: FW-AD-018 Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
-- Source pin: Cleveland and McGill, "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods", JASA Vol. 79 No. 387 (September 1984), pp. 531-554, JSTOR scan PDF held locally in the lane folder and read in full. Rules marked [A] in the Master rest on this paper with page locators.
+- Source pin: Cleveland and McGill, "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods", JASA Vol. 79 No. 387 (September 1984), pp. 531-554, JSTOR scan PDF and read in full. Rules marked [A] in the Master rest on this paper with page locators.
 - Evidence labels: [A] the pinned paper; [C] the authors' documented cases in the paper; secondary material (course summaries, the Heer and Bostock 2010 replication as reported secondarily) is marked secondary and never used for author wording; local design choices are [AID].
 - Absent evidence is written "not supplied", never filled in. Values are never read off a drawing as if measured.
 
@@ -100,14 +100,4 @@ Six rank groups: 1 position along a common scale; 2 position along nonaligned sc
 ## Changelog
 - v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-AD-018-muse-verdict-fix1.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-AD-018-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.

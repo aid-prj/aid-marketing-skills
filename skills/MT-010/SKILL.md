@@ -2,13 +2,13 @@
 
 ## F1 Header block
 
-FW ID: MT-010 | Framework: Legitimate NO changes the plan (正当なNOがあれば企画そのものを変える), Logic Checks | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-010 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-010 | Framework: Legitimate NO changes the plan (正当なNOがあれば企画そのものを変える), Logic Checks | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-010 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 Basis, on the skill's face: the held basis is the Marketer method index row TT-10 plus the full rule text in the original file that row names, references/originals/kikaku/Instructions.md, section 6 (lines 41 to 45), read in full locally. The index extract's Notes field is truncated to the heading; the coordinator's truncated-extract workaround of 2026-12-20 governs this basis, and source-gate.md records both records. The classification, the changeable parts, the evidence standard for promises, the re-check, and the stop rule are the source's own [A]. Only the legitimacy grounds kinds are AID operationalisation, marked [AID] in the Master.
 Scope statement (on the skill's face): this skill produces only the Master's own output, a per-NO legitimacy judgment and the resulting change to the plan itself, specified at F3. It does not persuade anyone out of a NO, does not answer a legitimate NO with wording, does not generate the plan, and does not decide the plan's fate; the plan's owner decides. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and owner decisions. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-- Pin: Marketer method spreadsheet (Methods Index, spreadsheet ID [internal record]), row TT-10; held extraction internal/fidelity-queue/expansion-sources/custody-47/MT-RULES/TT-10.md (Notes field truncated to the heading), cross-checked against MT-SHEET/Index.tsv row TT-10; full rule text in the named original, internal/custom-skills/marketer/references/originals/kikaku/Instructions.md, section 6, lines 41 to 45, read in full. Record in source-gate.md.
+- Pin: Marketer method spreadsheet (Methods Index), row TT-10; held extraction a working file (Notes field truncated to the heading), cross-checked against MT-SHEET/Index.tsv row TT-10; full rule text in the named original, a working file, section 6, lines 41 to 45, read in full. Record in source-gate.md.
 - Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 分からない), never filled in. Grounds claimed but not checkable are written 要確認 with the deciding check named, never upgraded.
 
@@ -111,7 +111,7 @@ Internal tags, self-check item numbers, test IDs, other skills' framework IDs, a
 
 ## F12 Custody
 
-Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing and makes no Drive call of any kind.
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces.
 
 ## Procedure (how the skill runs; Master section 7)
 
@@ -128,13 +128,3 @@ Working rules: no plan statement means no run; the output states that the plan a
 ## Changelog
 
 - v0.1.0 (2026-12-20): first compiled skill for MT-010, built against Master v1.0. F3 spliced programmatically from the Master's section 2S block and re-verified by extraction comparison; F4 is the Master's section 13.1 list in full.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 4 (AID 4, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-010-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 4 (MRKTR 4, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

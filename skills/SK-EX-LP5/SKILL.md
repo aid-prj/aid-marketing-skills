@@ -18,7 +18,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 1, Row 
 
 Pinned source, held locally:
 
-1. X post by あい (@ai_300), 2026-07-15 JST (2026-07-14 UTC), https://x.com/ai_300/status/2077166255669153973. Long post with numbered steps; the queue records it as a finished skill in post form. Popularity as read 2026-12-21: 4,242 saves, 210 reposts, 24 quotes, 2,516 likes, 608,565 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q02-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by あい (@ai_300), 2026-07-15 (2026-07-14 UTC), https://x.com/ai_300/status/2077166255669153973. Long post with numbered steps; the queue records it as a finished skill in post form. Popularity as read 2026-12-21: 4,242 saves, 210 reposts, 24 quotes, 2,516 likes, 608,565 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q02-01.
 
 The source's technique, in the source's own order (this is the whole of what the skill may teach):
 
@@ -102,7 +102,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

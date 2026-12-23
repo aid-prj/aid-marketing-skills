@@ -2,7 +2,7 @@
 
 ## F1 Header block
 
-FW ID: FW-OP-012. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.2. Master: FW-OP-012 Master v1.0 (2026-12-20), local file master.md in the lane folder; Master Doc ID: not supplied (no Drive upload in this lane; upload is the coordinator's batch worker).
+FW ID: FW-OP-012. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.2. Master: FW-OP-012 Master v1.0 (2026-12-20);
 
 ## F2 Source pin
 
@@ -84,14 +84,4 @@ EL1 Mismatch at the interaction. EL2 The designer's own baseline. EL3 Recognize 
 
 ## Changelog
 
-v0.1.0, 2026-12-20, Muse: first build from FW-OP-012 Master v1.0.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 11 (AID 11, of which 11 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-OP-012-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 11 (MRKTR 11, of which 11 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+v0.1.0, 2026-12-20, another reader: first build from FW-OP-012 Master v1.0.

@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 4, short 
 
 Pinned source, held locally:
 
-1. X post by Simone Canc (@simonecanciello), 2026-11-27, https://x.com/simonecanciello/status/2126338658055676185. Popularity as read 2026-12-21: 101 saves, 2 reposts, 0 quotes, 55 likes, 6,171 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q04-05 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by Simone Canc (@simonecanciello), 2026-11-27, https://x.com/simonecanciello/status/2126338658055676185. Popularity as read 2026-12-21: 101 saves, 2 reposts, 0 quotes, 55 likes, 6,171 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q04-05.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach). Two steps:
 
@@ -93,7 +93,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door. Named limits: the source names no organic metric, threshold, or measurement period, and none is held; the source's step 3 is not built (recorded at F2 with its reason); the source's income claim is unverified and excluded. No upgrade path is named beyond the standing one: if the author posts a fuller or revised version, a new version absorbs it under a fresh fidelity check. Video rule check: the source is a text post stating a method and a written prompt; it is not a video whose content is unheld, and no part of this build awaits a Gemini scrape. The videos a run produces are the reader's own output, not sources.
+New version beside old, never shorter. This draft is local only; independent checking is still owed. Named limits: the source names no organic metric, threshold, or measurement period, and none is held; the source's step 3 is not built (recorded at F2 with its reason); the source's income claim is unverified and excluded. No upgrade path is named beyond the standing one: if the author posts a fuller or revised version, a new version absorbs it under a fresh fidelity check. Video rule check: the source is a text post stating a method and a written prompt; it is not a video whose content is unheld, and no part of this build awaits a Gemini scrape. The videos a run produces are the reader's own output, not sources.
 
 ## Section W: weekly update (execution layer)
 

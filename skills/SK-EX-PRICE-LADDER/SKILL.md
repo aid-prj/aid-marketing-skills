@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 7, pricin
 
 Pinned source, held locally:
 
-1. X post by イラストレーター生存戦略の粕田 (@ksd_illust), 2026-12-20, https://x.com/ksd_illust/status/2134611268745007119. Popularity as read 2026-12-21: 320 saves, 23 reposts, 1 quote, 286 likes, 18,959 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q07-02 in internal/fidelity-queue/execution-build-queue-2026-12-21.md. One record note: the queue entry omits the quote count the held block carries (1 quote); this skill follows the held block, and the omission is recorded in the self-check.
+1. X post by イラストレーター生存戦略の粕田 (@ksd_illust), 2026-12-20, https://x.com/ksd_illust/status/2134611268745007119. Popularity as read 2026-12-21: 320 saves, 23 reposts, 1 quote, 286 likes, 18,959 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q07-02. One record note: the queue entry omits the quote count the held block carries (1 quote); this skill follows the held block, and the omission is recorded in the self-check.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach). Arrange the merchandise in a clear 6-step price ladder combining volume drivers and margin drivers:
 
@@ -92,7 +92,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door. Named limit, on the face: the held record is the discovery Doc's candidate block, not the post's full verbatim text, so the skill teaches only what the block records. The source case's sales outcome is not in the held text and none is stated.
+New version beside old, never shorter. This draft is local only; independent checking is still owed. Named limit, on the face: the held record is the discovery Doc's candidate block, not the post's full verbatim text, so the skill teaches only what the block records. The source case's sales outcome is not in the held text and none is stated.
 
 ## Section W: weekly update (execution layer)
 

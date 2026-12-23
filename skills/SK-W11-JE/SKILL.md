@@ -1,7 +1,7 @@
 # SKILL: SK-W11-JE Substack Posts (Japanese-Writer Variant) v0.1.3
 
 ## F1 Header block
-FW ID: SK-W11-JE | Skill: Substack posts, Japanese-writer variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W11-JE Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-W11-JE/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-W11-JE | Skill: Substack posts, Japanese-writer variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W11-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field Substack post package at F3, for a Japanese writer publishing in English. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps. The growth module (Notes-first discovery, recommendation exchanges across time zones) is part of this skill inside Fields 5 and 7; it is not a separate skill in this build.
 
 ## F2 Source pin
@@ -16,7 +16,7 @@ Field 4. Body, email-final: the complete post text, finished to the standard tha
 Field 5. Notes companion set: at least two Notes written alongside the post as its discovery surface, each self-contained, each pointing to the post without repeating its title verbatim, plus, for a writer starting from Japan, one recommendation or exchange action that works across time zones and needs no local network.
 Field 6. Pre-send check and send decision: the test-send result, the deliberate-error screen (subtitle promise against body, Section fit, links, names, numbers, and the rule that an emailed post cannot be fixed after sending), each planted or found error named with its fix, and one decision, send-ready or hold. A post with an uncaught or unfixed error is held, never sent.
 Field 7. JE setup and first-month record: for a Japanese writer, the subscribe versus follow distinction stated in plain words, the welcome email state (written, checked, or not supplied), the drafting route through SK-W36 (facts first, back-translation check, defendability pass) or not supplied where the brief does not use it, and the first-month discovery state. Native-speaker assumptions are never imported into this field.
-Credit line, written exactly as the last line of every output: 出典：Substack writer documentation and support pages (Sections, subtitles, and email delivery, held via channel plan Section 3.3, 2026-12-20); Yasui Takashi, Substack no susume operating record (note, held via channel plan Sections 3.3 and 4.1); AID-38 and AID-39 Substack drafts as worked examples (held, Drive custody check owed).
+Credit line, written exactly as the last line of every output: 出典：Substack writer documentation and support pages (Sections, subtitles, and email delivery, held via channel plan Section 3.3, 2026-12-20); Yasui Takashi, Substack no susume operating record (note, held via channel plan Sections 3.3 and 4.1); AID-38 and AID-39 Substack drafts as worked examples (held).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -50,17 +50,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: fix facts and concept term, draft body via SK-W36 where used, write title and subtitle, assign Section, draft Notes and exchange action, record JE setup, test send and error screen, decide.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 7 (AID 7, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-W11-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 7 (MRKTR 7, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

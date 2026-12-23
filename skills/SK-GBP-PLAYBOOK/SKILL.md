@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 Pinned source, held locally:
 
-1. X article by Sarvesh Shrivastava (@bloggersarvesh), 2026-11-23, https://x.com/bloggersarvesh/status/2124855314252243222 (also quoted by the same author on 2026-12-20 at https://x.com/bloggersarvesh/status/2134647838407839778). Long article (28,546 characters as recorded); the queue records it as the complete playbook and the near-duplicate survivor for Row 1. Popularity as read 2026-12-21: article post 1,464 saves, 42 reposts, 8 quotes, 324 likes, 535,182 views; quote post 172 saves, 7 reposts, 1 quote, 69 likes, 11,328 views. Corroboration on record in the discovery Doc: @noelcetaSEO, 594 saves, merged with this entry as one cluster in the discovery dedupe. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q01-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X article by Sarvesh Shrivastava (@bloggersarvesh), 2026-11-23, https://x.com/bloggersarvesh/status/2124855314252243222 (also quoted by the same author on 2026-12-20 at https://x.com/bloggersarvesh/status/2134647838407839778). Long article (28,546 characters as recorded); the queue records it as the complete playbook and the near-duplicate survivor for Row 1. Popularity as read 2026-12-21: article post 1,464 saves, 42 reposts, 8 quotes, 324 likes, 535,182 views; quote post 172 saves, 7 reposts, 1 quote, 69 likes, 11,328 views. Corroboration on record in the discovery Doc: @noelcetaSEO, 594 saves, merged with this entry as one cluster in the discovery dedupe. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q01-01.
 
 The source's technique, in the source's own order (this is the whole of what the skill may teach):
 
@@ -98,7 +98,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

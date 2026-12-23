@@ -14,7 +14,7 @@ version: 0.6.4
   Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by AID; not Porter's own tool.
   Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。
 - **Skill version:** 0.6.4 (base: v0.4 package; supersedes truncated v0.5 draft)
-- **Master Doc ID / Reference files:** No single Master Doc; pinned to `references/sources-and-credit.md` and `references/quote_check.md` (FW-SC-005 v0.3) in folder `[internal record]`.
+- **Master Doc ID / Reference files:** No single Master Doc; pinned to `references/sources-and-credit.md` and `references/quote_check.md` (FW-SC-005 v0.3) in folder an internal record.
 
 ## Job (read this first)
 **Diagnosis. "Given a company's stated strategy and its activities as of a date, say whether it is a real strategy or only operational effectiveness, and where it is weak."**
@@ -424,18 +424,18 @@ Plain-explanation check (AID):
 A reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
 
 ## Package record & custody (F12)
-- Version 0.6.1, 2026-12-19: D1-D21 list inserted verbatim by Muse (mechanical completion of the Gate 1 cure, 2026-12-19); no other content changed.
+- Version 0.6.1, 2026-12-19: D1-D21 list inserted verbatim by AID (mechanical completion of the Fidelity cure, 2026-12-19); no other content changed.
 - Version 0.6.0, 2026-12-19: Full unabridged rebuild superseding the truncated v0.5 draft. Restores every section of v0.4 whole and unabridged (nothing deleted, shortened, or condensed), embeds the Master's exact credit line and FOUND-quote rules verbatim from `references/sources-and-credit.md` and `references/quote_check.md`, moves ① まず3行 and ③ わかりやすい説明ブロック（AID） BEFORE ② full framework output (fixes D5), enforces plain-first glossing and the 3-jargon cap on ①/③ (fixes D6), adds explicit F1–F12 header/source-pin/exclusions/no-additions/custody structure and full D1–D21 sweep checklist, and marks all absent facts `資料にない` / `不明` / `要確認` (fixes D19). Base v0.4 remains unchanged in its own folder. Correction (recorded in v0.6.1): this entry's statement that v0.6.0 adds the full D1–D21 sweep checklist was incorrect; the list was not carried in v0.6.0. It is inserted verbatim in v0.6.1, in the Deviation Classes (F7) section.
 - Version 0.4, 2026-12-19: AID plain-explanation layer added.
-- Version 0.3.1, 2026-12-18, by Claude Duet (AID project), applying the 13 fixes of the Fable G2/G3 review of v0.3.0.
+- Version 0.3.1, 2026-12-18, by Claude Duet (AID project), applying the 13 fixes of the G2/G3 review of v0.3.0.
 - Version 0.3.0, built 2026-12-18 by Claude Duet (AID project, build thread), from rebuild brief v1.0, the full 1996 article (licensed internal copy), Gemini research answers S1–S5, and process audit fixes 1–11.
 - Quote gate G1: run by script against the extracted article text; v0.3.0 and v0.3.1 results in `references/quote_check.md`. Every quote in this package is FOUND, 15 words or fewer, on the printed page given.
-- Source gate G2 and build trace G3 (Fable): run on v0.3.0; fixes applied in v0.3.1; re-review of v0.3.1 not yet run. Diagnosis test: NOT RUN. Leak check G4: NOT RUN. Publishing stays held.
+- Source gate G2 and build trace G3: run on v0.3.0; fixes applied in v0.3.1; re-review of v0.3.1 not yet run. Diagnosis test: NOT RUN. Leak check G4: NOT RUN. Publishing stays held.
 Part 4 of 4 — FW-SC-005 v0.6.0 (Reference Files Manifest & Custody Record)
 
 ## Reference Files Attached / Carried in Full (FW-SC-005 v0.6.0)
 
-Per the rebuild brief (`AID fidelity brief line2 FW-SC-005 2026-12-19`, F12 custody rule: never shorten, delete, or condense a replacement version), the following reference files from the v0.4 base package (`[internal record]`) are carried unchanged alongside `SKILL.md` v0.6.0:
+Per the rebuild brief (`AID fidelity brief line2 FW-SC-005 2026-12-19`, F12 custody rule: never shorten, delete, or condense a replacement version), the following reference files from the v0.4 base package are carried unchanged alongside `SKILL.md` v0.6.0:
 
 ### 1. `references/sources-and-credit.md` (pinned Master reference)
 - Exact credit line (English & Japanese) embedded verbatim in `SKILL.md` v0.6.0 F1/F3/Output Format item 13:
@@ -486,14 +486,4 @@ Per the rebuild brief (`AID fidelity brief line2 FW-SC-005 2026-12-19`, F12 cust
 - **F11 (No leakage):** Internal tags, rule numbers, and FW codes barred from reader-facing output.
 - **F12 (Custody):** Version 0.6.0 supersedes the truncated v0.5 draft; v0.4 base package remains unchanged beside it; Master Index not edited.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the settled catalogue form of the 2026-12-20 reader order patch (this line is one of the Master-silent lines: the Master carries no reader order statement of its own, and the skill's F8 is the operative statement). The previous version (skill_v061_gemini.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-SC-005-muse-verdict-fix1.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.6.3) differs from the settled version it amends (v0.6.2, file skill_v062_gemini.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 84 (AID 75, of which 4 are [AID] labels; Japanese name 9). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-005-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.6.4) differs from the version it reverts (v0.6.3, file skill_v063_gemini.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 84 (MRKTR 84, of which 4 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the settled catalogue form of the 2026-12-20 reader order patch (this line is one of the Master-silent lines: the Master carries no reader order statement of its own, and the skill's F8 is the operative statement). No other content is changed.

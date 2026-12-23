@@ -19,7 +19,7 @@ Correction record: v0.1 carried a fabricated pin and an invented technique. v0.1
 
 Pinned source, held locally:
 
-1. X Article by Phil (@rentierdigital), 2026-11-25, https://x.com/rentierdigital/status/2125513082738819306. Popularity as recorded in the held block, read 2026-12-21: 157 saves, 4 reposts, 1 quote, 50 likes, 24,099 views. (The build queue's Q03-07 entry records the same figures without a quote count; this pin follows the held block, which records 1 quote.) Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from; the block begins at export line 2218). Queue entry: Q03-07 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X Article by Phil (@rentierdigital), 2026-11-25, https://x.com/rentierdigital/status/2125513082738819306. Popularity as recorded in the held block, read 2026-12-21: 157 saves, 4 reposts, 1 quote, 50 likes, 24,099 views. (The build queue's Q03-07 entry records the same figures without a quote count; this pin follows the held block, which records 1 quote.) Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from; the block begins at export line 2218). Queue entry: Q03-07.
 
 The source's technique, in the source's own order (this is the whole of what the skill may teach):
 
@@ -112,7 +112,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. v0.1 is left untouched beside this file. This draft is local only; the catalogue pipeline (independent fidelity judging, recorded in the verdict file beside this skill, and the value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. v0.1 is left untouched beside this file. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

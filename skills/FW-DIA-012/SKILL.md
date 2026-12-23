@@ -5,10 +5,10 @@
 - Framework name: Industry Evolution (Porter)
 - Author credit: 出典：産業の進化の分析（Porter『Competitive Strategy』第8章）の方法に基づく。原典（Free Press版）を所持し、内容は原典による。
 - Skill version: v0.1.2
-- Master: FW-DIA-012 Master v1.0, settled 2026-12-21 (local master.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+- Master: FW-DIA-012 Master v1.0, settled 2026-12-21; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
-- Source pin: PRIMARY. Porter, Competitive Strategy (The Free Press; edition with a new introduction, ISBN 0-684-84148-7), Chapter 8, "Industry Evolution", printed pp. 156-188, held in the lane folder: source-primary-chapter8-archive.txt (paginated scan OCR of the identified edition; duplicates printed p. 170, omits printed p. 171), source-primary-p171-calibre.txt (printed p. 171 from a corroborated full text copy of the same book, join-verified against the scan at both ends), source-primary-chapter8-calibre.txt (the corroborating full chapter), verification record source-verification-2026-12-21.md. Every framework element carries its printed page locator in the Master, section 3.
+- Source pin: PRIMARY. Porter, Competitive Strategy (The Free Press; edition with a new introduction, ISBN 0-684-84148-7), Chapter 8, "Industry Evolution", printed pp. 156-188: source-primary-chapter8-archive.txt (paginated scan OCR of the identified edition; duplicates printed p. 170, omits printed p. 171), source-primary-p171-calibre.txt (printed p. 171 from a corroborated full text copy of the same book, join-verified against the scan at both ends), source-primary-chapter8-calibre.txt (the corroborating full chapter), verification record source-verification-2026-12-21.md. Every framework element carries its printed page locator in the Master, section 3.
 - Evidence labels: every framework element is PRIMARY (the chapter). The fixed fourteen-process order, the eight-field packaging, and the not supplied discipline are [AID] template packaging, marked as such in the Master. Absent evidence is written "not supplied", never filled in. No fact, figure, or direction is ever quoted from memory. Short anchors only are quoted from the chapter; framework content is stated in the Master's own words.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
@@ -102,14 +102,4 @@ P01 成長の長期変化 (growth changes through five external causes: demograp
 - No other conflict is open in the primary record used.
 
 ## Changelog
-- v0.1.0, 2026-12-21: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment. Basis PRIMARY, held chapter text (see F2). Signed: Muse.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DIA-012-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+- v0.1.0, 2026-12-21: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment. Basis PRIMARY, held chapter text (see F2). Signed: AID.

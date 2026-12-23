@@ -1,7 +1,7 @@
 # SKILL: SK-A21 Licensing, credit and attribution v0.1.2
 
 ## F1 Header block
-FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-A21 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-A21/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-A21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six field output at F3. The plain block is a chartered explanatory layer under the prevention pack rulings: it sits in a separate bounded container after the full framework output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as observations, checks, and evidence gathering. It may name a decision only the owner can make, as the owner's, with later steps gated on it.
 
 ## F2 Source pin
@@ -49,17 +49,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, internal IDs, gate language, or builder commentary in reader facing output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive upload owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: inventory, classify, write credits, check limits, record licence states, decide per item.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 8 (AID 7, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-A21-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 7 (MRKTR 7, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -3,7 +3,7 @@
 - Framework: Decoy effect (asymmetric dominance), FW-OP-021
 - Authors: Joel Huber, John W. Payne, and Christopher Puto, in the exact form the Master prescribes: Joel Huber、John W. Payne、Christopher Puto「Adding Asymmetrically Dominated Alternatives」(1982年)
 - Skill version: v0.1.2
-- Master: FW-OP-021 Master v1.0 (settled 2026-12-20), local text at internal/fidelity-queue/expansion-work/FW-OP-021/master.md. Master Doc ID: not held in the local record (Drive upload owed to the coordinator's batch worker).
+- Master: FW-OP-021 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary fragment, the abstract of Huber, Payne, and Puto (1982), Journal of Consumer Research, volume 9, issue 1, pages 90 to 98, DOI 10.1086/208899, as indexed in the APA PsycNet record for the paper (record 1982-29226-001) [A]; cross-checked secondary for the attribute level definition, the fuller regularity statement, the study categories, and the later boundary evidence (source gate record S1 to S5) [SECONDARY]. Evidence labels used in this skill: [A] held primary fragment, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
@@ -58,14 +58,4 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the role and check definitions, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
-Signed: Muse
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-OP-021-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Signed: AID

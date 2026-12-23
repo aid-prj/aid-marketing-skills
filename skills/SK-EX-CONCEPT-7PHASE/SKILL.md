@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, decid
 
 Pinned source, held locally:
 
-1. X Article by 田部正樹 (@tabemasaki1), 2026-08-10, article title 「成果の出るWho/Whatは、AIには作れない。属人的に成果を出すためのマーケティング戦略の手順書」, https://x.com/tabemasaki1/status/2086722279715774737. Popularity as read 2026-12-21: 117 saves, 16 reposts, 5 quotes, 109 likes, views as shown on post. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 2627 to 2636. Queue entry: Q22-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X Article by 田部正樹 (@tabemasaki1), 2026-08-10, article title 「成果の出るWho/Whatは、AIには作れない。属人的に成果を出すためのマーケティング戦略の手順書」, https://x.com/tabemasaki1/status/2086722279715774737. Popularity as read 2026-12-21: 117 saves, 16 reposts, 5 quotes, 109 likes, views as shown on post. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from), at export lines 2627 to 2636. Queue entry: Q22-01.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach):
 
@@ -110,7 +110,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

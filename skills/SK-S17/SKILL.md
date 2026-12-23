@@ -1,11 +1,11 @@
 # SKILL: SK-S17 Moderation and Crisis Handling v0.1.2
 
 ## F1 Header block
-FW ID: SK-S17 | Framework: Moderation and crisis handling | Author credit: AID Skills Map v0.3 (AID), in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S17 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-S17/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-S17 | Framework: Moderation and crisis handling | Author credit: AID Skills Map v0.3 (AID), in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S17 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field moderation output at F3 (record, classification and escalation check, decision, draft or silence or escalation note, exclusions and holds, next evidence and report). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checks and evidence gathering, and it may name a decision only the owner can make, as the owner's, with later steps gated on it. Standing caveat on the face of the Master: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the external texts the entry names, which are not held.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3, Part C entry S-17 and its framing lines, held locally at internal/fidelity-queue/expansion-sources/aid-skills-map-v03.txt, read first-hand. Labels: [A] held Map text, [AID] standing rule or local design. Absent evidence: "not supplied". Not held, no rule rests on them: Coombs, Situational Crisis Communication Theory; Difficult Conversations; any B-20 text beyond the Map framing.
+Pin: AID Skills Map v0.3, Part C entry S-17 and its framing lines, read first-hand. Labels: [A] held Map text, [AID] standing rule or local design. Absent evidence: "not supplied". Not held, no rule rests on them: Coombs, Situational Crisis Communication Theory; Difficult Conversations; any B-20 text beyond the Map framing.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -49,17 +49,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: preserve the record, classify and run the escalation check, choose the one decision, produce the matching Field 4 artefact from Field 1 facts only, write the refusals and holds, close with the next check and the separate counts.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-S17-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

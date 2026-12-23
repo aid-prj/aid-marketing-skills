@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, openi
 
 Pinned source, held locally:
 
-1. X post by アプリマーケティング研究所 (@appmarkelabo), 2026-07-29, https://x.com/appmarkelabo/status/2082395156981154195. Popularity as read 2026-12-21: 117 saves, 9 reposts, 10 quotes, 104 likes, 40,767 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 1259 to 1267. Queue entry: Q13-02 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by アプリマーケティング研究所 (@appmarkelabo), 2026-07-29, https://x.com/appmarkelabo/status/2082395156981154195. Popularity as read 2026-12-21: 117 saves, 9 reposts, 10 quotes, 104 likes, 40,767 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from), at export lines 1259 to 1267. Queue entry: Q13-02.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach):
 
@@ -93,7 +93,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

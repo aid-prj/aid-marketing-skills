@@ -1,7 +1,7 @@
 # SKILL: SK-B13 Making People Feel Appreciated (Recognition) v0.1.2
 
 ## F1 Header block
-FW ID: SK-B13 | Framework: Making people feel appreciated (recognition) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-B13 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-B13/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-B13 | Framework: Making people feel appreciated (recognition) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-B13 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field recognition record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking, recording, and evidence-gathering steps. Boundaries on the face of this skill: SK-B37 Error recovery and apology (built) owns an owed apology for AID's own error; thanks never replace it. SK-B31 Referrals, testimonials and case studies is a separate catalogue line (not yet built) and will own public testimonials and referrals; this skill records the permission state and hands any public use to the permission record, and never publishes. SK-B06 and SK-B02 (built) own the honesty rules that generic invented praise breaches.
 
 ## F2 Source pin
@@ -51,17 +51,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: intake and basis state, specifics, recognition or refusal, channel and permission, substitution check, record, decision.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 6 (AID 6, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-B13-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 6 (MRKTR 6, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

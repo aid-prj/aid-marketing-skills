@@ -8,7 +8,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F2 Source pin and evidence discipline
 
-- Pin: custody extract TT-19 (internal/fidelity-queue/expansion-sources/custody-47/MT-RULES/TT-19.md), whose Question field carries the rule text and whose Original file field names references/originals/native/brand_holotype_perception_flow_framework.md; held primary read at line 180 (the rule), line 386 (the vanity KPI quality check), and lines 142, 166, and 188 (behaviour evidence examples and the source's worked example).
+- Pin: custody extract TT-19, whose Question field carries the rule text and whose Original file field names references/originals/native/brand_holotype_perception_flow_framework.md; held primary read at line 180 (the rule), line 386 (the vanity KPI quality check), and lines 142, 166, and 188 (behaviour evidence examples and the source's worked example).
 - Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule in the Master carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, and never resolved by promoting an exposure count.
 
@@ -118,13 +118,3 @@ Working rules: no desired behaviour stated means no KPI is set; the output state
 ## Changelog
 
 - v0.1.0 (2026-12-20): first compiled skill for MT-019, built against Master v1.0. F3 is the Master's section 2S block, verified by extraction comparison at Gate 1; F4 is the Master's section 13.1 list in full.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-019-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

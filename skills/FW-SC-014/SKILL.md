@@ -6,7 +6,7 @@
 - Framework name: Reason to Believe (RTB)
 - Author credit, in the exact form the Master prescribes: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005)
 - Skill version: v0.1.2 (first compiled skill for this line; no prior skill exists)
-- Master: FW-SC-014 Master v1.1, settled 2026-12-20 (work/29-FW-SC-014/master-settled.md)
+- Master: FW-SC-014 Master v1.1, settled 2026-12-20
 - What this skill is: an audit of the support (reason to believe) behind one defined brand claim. RTB is element 4 of the four positioning components in the pinned chapter (1 target, 2 frame of reference, 3 point of difference, 4 supporting evidence, "referred to as reasons to believe", printed pp. 12-13). It is not a standalone theory, and this skill never presents it as one.
 
 ## F2 Source pin and provenance discipline
@@ -154,13 +154,3 @@ Rank 1, exact assertion and scope. Rank 2, separate evidence lanes. Rank 3, prop
 
 - v0.1.0 (2026-12-20): first compiled skill for FW-SC-014, built from Master v1.0 (settled 2026-12-20) in the same run. F3 is the Master's output specification verbatim; F4 is the candidate's Part 13.1 runtime self-check list (RTB-Y1 to RTB-Y5) verbatim, per settlement ruling R29-2; the [AID] inference-admission gate with P1/P2 is carried in the procedure as AID policy, per ruling R29-3.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill_v011_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 11 (AID 11, of which 5 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-014-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill_v012_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 11 (MRKTR 11, of which 5 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

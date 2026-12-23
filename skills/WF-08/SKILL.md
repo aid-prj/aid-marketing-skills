@@ -1,7 +1,7 @@
 # SKILL: WF-08 08 Iteration v0.4.2
 
 ## F1 Header block
-FW ID: WF-08 | Framework: 08 Iteration (AID-original workflow skill) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.4.2 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local internal/fidelity-queue/expansion-work/WF-08/master-v1.3.md | Template: Framework Study Master v1.4.
+FW ID: WF-08 | Framework: 08 Iteration (AID-original workflow skill) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.4.2 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field iteration record at F3 (decision and destination, route as received and its basis, the iteration set, what does not change and what is refused, the hand to the destination step, approval and next cycle start). The 3 line opening box and the plain block at F8 are chartered explanatory layers: separate containers, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's approval decision as the owner's. The destination ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the reporting step's reports and routes; the strategy step reworks strategy and, with the plan step, sets observables; the plan step rewrites the plan; the launch step launches. This skill does none of those jobs.
 
 ## F2 Source pin
@@ -53,7 +53,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, gate language, rule numbers, or builder commentary in reader output. Internal step codes appear only where the chain hand itself requires them (the destination step of a route), never as apparatus.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody is the coordinator's, except the AID Inbox Doc append that routes this line to Claude for approval.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: read the report exactly as written, check it is decidable (one route, inputs tied to results or stuck points) or return it to the reporting step with the gap named, write Field 2 as received, build the iteration set with owner, time, and budget or effort per item, write Field 4 with the unchanged items, the unapproved changes, and the mid-loop observable refusals and forwardings, write Field 5 for the one destination, write Field 6 gating release on the owner's approval of the set, set Field 1 first in the finished record, close with the plain block, the destination ending, and the credit line.
@@ -73,13 +73,3 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## Changelog
 
 v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.4.1) differs from the settled version it amends (v0.4.0, file skill-v0.4.0.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 19 (AID 19, of which 9 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/WF-08-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.4.2) differs from the version it reverts (v0.4.1, file skill-v0.4.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 19 (MRKTR 19, of which 9 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -1,7 +1,7 @@
 # SKILL: FW-MED-022 Content Production Set (the two article forms) v0.1.3
 
 ## F1 Header block
-ID: FW-MED-022 | Skill: Content Production Set, execution | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MED-022 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/FW-MED-022/master.md | Template: Framework Study Master v1.4.
+ID: FW-MED-022 | Skill: Content Production Set, execution | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MED-022 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field article set output at F3, as the form layer on top of the Article Production Waterfall (the gate sequence, not rebuilt; catalogue check and boundary in source-gate.md). The plain block at F8 is a chartered explanatory layer: separate container after the full output, not the Master's framework content, nothing presented as the Master's, no distortion, next steps inside checking and preparing the article set. This skill is the production specification the drafting seat runs under. Drafting is preparation only; nothing is published, posted, or scheduled.
 
 ## F2 Source pin
@@ -50,17 +50,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output. The credit line is the only standing line, and it is reader-clean: AID only, no personal name, no internal index apparatus.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: brief and catalogue check, pass gate, lesson, sample confirmation, media and link plan, form drafts under the waterfall tests, claim list, plain block last.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 4, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MED-022-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 4 (MRKTR 4, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

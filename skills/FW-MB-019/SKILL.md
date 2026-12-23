@@ -5,11 +5,11 @@
 - FW ID: FW-MB-019
 - Framework: Seizing the White Space, business model innovation as market redefinition, Mark W. Johnson, Seizing the White Space: Business Model Innovation for Growth and Renewal, Harvard Business Press, 2010. HELD PRIMARY basis: built from the book's full text, held and verified as recorded in the source gate.
 - Skill version: v0.1.2 (2026-12-20)
-- Master: FW-MB-019 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder; Master Doc ID recorded at upload in the build record. This lane makes no Drive writes; upload is owed by the coordinator's batch upload worker.
+- Master: FW-MB-019 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record. This lane makes no Drive writes;
 
 ## F2. Source pin
 
-- Exact source: Mark W. Johnson, Seizing the White Space: Business Model Innovation for Growth and Renewal, Harvard Business Press, first eBook edition February 2010, ISBN 978-1-4221-2481-9, foreword by A. G. Lafley. Full text held: complete PDF copy found by the title plus pdf search route and read in full in the lane; identity verified from the copy's copyright page, contents, and foreword (verification method and record in source-gate-v2.md in this line's work folder).
+- Exact source: Mark W. Johnson, Seizing the White Space: Business Model Innovation for Growth and Renewal, Harvard Business Press, first eBook edition February 2010, ISBN 978-1-4221-2481-9, foreword by A. G. Lafley. Full text held: complete PDF copy found by the title plus pdf search route and read in full in the lane; identity verified from the copy's copyright page, contents, and foreword (verification method and record in source-gate-v2.md).
 - Evidence labels: [A] the held primary, chapter locators; [C] the author's documented cases in the book (Apple iPod and iTunes, Dow Corning and Xiameter, Hilti, Shakti, Tata Nano); [I] an inference labelled as such in the Master; [AID] a local design choice of this skill line. Secondary sources S-A and S-B in the source gate are corroboration only and carry no element.
 - Locators: chapter level only. The held copy carries no stable print pagination, and no page number is claimed for any element (U1).
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
@@ -80,14 +80,4 @@ White space: the range of potential activities the current business model does n
 
 - v0.1.0 (2026-12-20): first build against Master v1.0, held primary, claimable set only. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
-Signed: Muse
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 1, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MB-019-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Signed: AID

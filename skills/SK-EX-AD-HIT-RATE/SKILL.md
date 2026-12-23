@@ -21,7 +21,7 @@ Pinned sources, held locally:
 1. X post by DTC Midas (@DTCMidas), 2025-07-16, https://x.com/DTCMidas/status/1945406980480291008. Popularity as read 2026-12-21: 231 saves, 4 reposts, 0 quotes, 120 likes, 18,639 views (the queue entry's figures; the held candidate block records 1 quote for this post, see the record disagreement below).
 2. X post by DTC Midas (@DTCMidas), 2025-08-10, https://x.com/DTCMidas/status/1954485477932667381, restating the technique with the explicit 7-day benchmark. Popularity as read 2026-12-21: 228 saves, 9 reposts, 0 quotes, 163 likes, 22,791 views.
 
-Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from), at export lines 1219 to 1227, which merges both posts as one technique. Queue entry: Q12-02 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from), at export lines 1219 to 1227, which merges both posts as one technique. Queue entry: Q12-02.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach):
 
@@ -95,7 +95,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

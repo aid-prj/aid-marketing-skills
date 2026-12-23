@@ -5,7 +5,7 @@
 - Framework name: Grid Systems
 - Author credit: Grid Systems（ヨーゼフ・ミュラー＝ブロックマン、1981年）の方法に基づく。本書の本文は未所持であり、この内容は二次資料による。
 - Skill version: v0.1.4
-- Master: FW-AD-002 Master v1.2, settled 2026-12-20, amended 2026-12-21 (local master-v1.1.md in the lane folder; Drive Doc ID recorded in the build record after upload)
+- Master: FW-AD-002 Master v1.2, settled 2026-12-20, amended 2026-12-21; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only. The author's book (Grid Systems in Graphic Design, Niggli, 1981) is not held. Pins: S1 WE AND THE COLOR book review and worked constructions; S2 iamarchie.com method essay; S3 Stanford SearchWorks and City of Melbourne Libraries catalogue records. All retrieved 2026-12-20.
@@ -108,13 +108,3 @@ Format and inventory; body text setting; line unit; type area and margins; colum
 - v0.1.1, 2026-12-21: follows Master v1.1 (self-application fix). F3 fields 1, 4 and 5 now carry the screen-native form of the measure (one fixed named viewport in CSS pixels) beside the print form; F5 gains the exclusion against presenting that mode as the author's guidance. F8 reader order corrected to the Master's governing order (① box, ② framework output, ③ plain block); v0.1.0's F8 still stated the superseded ①, ③, ② order. No other rule changed.
 
 - v0.1.2, 2026-12-21: follows Master v1.2 (re-run fix). F3 field 1 and the procedure now carry the viewport selection rule, and F4 gains INV7 recording the chosen viewport and its rule step. No other rule changed.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.3) differs from the settled version it amends (v0.1.2, file skill-v0.1.2.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 3 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-AD-002-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.4) differs from the version it reverts (v0.1.3, file skill-v0.1.3.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 3 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

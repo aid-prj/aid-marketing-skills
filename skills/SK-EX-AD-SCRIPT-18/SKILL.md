@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 Pinned source, held locally:
 
-1. X post by DTC Midas (@DTCMidas), 2026-11-09, https://x.com/DTCMidas/status/2119807201862697200. Popularity as read 2026-12-21: 629 saves, 14 reposts, 1 quote, 347 likes, 15,180 views (the held block carries the quote count; the queue entry omits it, and the block governs). Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters). Queue entry: Q06-01 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by DTC Midas (@DTCMidas), 2026-11-09, https://x.com/DTCMidas/status/2119807201862697200. Popularity as read 2026-12-21: 629 saves, 14 reposts, 1 quote, 347 likes, 15,180 views (the held block carries the quote count; the queue entry omits it, and the block governs). Held text: the candidate block in the shared discovery Doc export (372,090 characters). Queue entry: Q06-01.
 
 The source's technique, in the source's own order (this is the whole of what the skill may teach). Script the piece in eighteen ordered beats:
 
@@ -87,7 +87,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

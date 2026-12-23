@@ -18,8 +18,8 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Row 6, writin
 
 Pinned sources, held locally:
 
-1. X Article by Will (@bretonwill), 2026-12-13 JST (2026-12-12 UTC), https://x.com/bretonwill/status/2131875815105433855. Title as filed: "How To Actually Write Cold Email Scripts: Full Guide" (the filed title's dash is rendered as a colon here; this build writes no em dashes). Popularity as read 2026-12-21: 434 saves, 10 reposts, 2 quotes, 125 likes, 80,175 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q06-02. The queue records the article's full text as read by the discovery seat, with the checklist image matching the listed points; the held block carries the technique in the source's order, as recorded below.
-2. X post by Eric Nowoslawski (@ENowoslawski), 2026-11-25 JST (2026-11-24 UTC), https://x.com/ENowoslawski/status/2125289474875707864. An image-slide guide: cover, fifteen templates, and a closing "how to run them" slide. Popularity as read 2026-12-21: 272 saves, 14 reposts, 3 quotes, 114 likes, 7,047 views. Held text: the candidate block in the same discovery Doc export. Queue entry: Q06-05. The queue records that all slides were opened and read, nothing missing; the held block carries each template's name and shape, and quotes template 01's text and template 09's subject in full, and fragments of templates 02 and 07, all carried character for character in the appendix.
+1. X Article by Will (@bretonwill), 2026-12-13 (2026-12-12 UTC), https://x.com/bretonwill/status/2131875815105433855. Title as filed: "How To Actually Write Cold Email Scripts: Full Guide" (the filed title's dash is rendered as a colon here; this build writes no em dashes). Popularity as read 2026-12-21: 434 saves, 10 reposts, 2 quotes, 125 likes, 80,175 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q06-02. The queue records the article's full text as read by the discovery seat, with the checklist image matching the listed points; the held block carries the technique in the source's order, as recorded below.
+2. X post by Eric Nowoslawski (@ENowoslawski), 2026-11-25 (2026-11-24 UTC), https://x.com/ENowoslawski/status/2125289474875707864. An image-slide guide: cover, fifteen templates, and a closing "how to run them" slide. Popularity as read 2026-12-21: 272 saves, 14 reposts, 3 quotes, 114 likes, 7,047 views. Held text: the candidate block in the same discovery Doc export. Queue entry: Q06-05. The queue records that all slides were opened and read, nothing missing; the held block carries each template's name and shape, and quotes template 01's text and template 09's subject in full, and fragments of templates 02 and 07, all carried character for character in the appendix.
 
 The first source's technique, in the source's own order (this, with the appendix, is the whole of what this skill may teach):
 
@@ -124,7 +124,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 

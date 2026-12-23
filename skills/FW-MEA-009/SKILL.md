@@ -2,7 +2,7 @@
 
 ## F1 Header block
 
-FW ID: FW-MEA-009 | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.5 | Master: FW-MEA-009 Master v1.2 (settled 2026-12-20; amended 2026-12-21), Doc 1yJiGHIauCx-lXZUJlBpMFkyShBzQg7kq8wM5e-LNY5E | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under brief Doc 1MX68kTA16sJe1L5jSGfvXh8PBsc8l-tDiOJy5vNUIJw.
+FW ID: FW-MEA-009 | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.5 | Master: FW-MEA-009 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
@@ -119,7 +119,7 @@ Internal tags, rule numbers, other skills' framework IDs, evidence labels and bu
 
 ## F12 Custody
 
-Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Custody floor for this skill: the base supplement (value-received gate for a rising metric, v0.1; Doc 1qZtQDiVQeGOkGYkOzo4tNkMXXVu76LPeacgEr4qeGc8) carried in full, 9,651 bytes of carried content, held in the annex to this skill; this compiled skill is a full build against the settled Master around that carried content, never a shortening of it.
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Custody floor for this skill: the base supplement (value-received gate for a rising metric, v0.1) carried in full, 9,651 bytes of carried content, held in the annex to this skill; this compiled skill is a full build against the settled Master around that carried content, never a shortening of it.
 
 ## Procedure (how the skill runs; Master Parts 7 and 13, and the Annex S gate)
 
@@ -139,7 +139,7 @@ EL1 Value/strategy scope lock (AID): the product/customer boundary, the actual v
 
 FACT-SOURCE: the pinned source is the 2024 revised 63-page Playbook at the URL in Master Part 0; scope Chapters 1-7, printed pp. 6-61 (definition pp. 6-11, checklist pp. 14-19, metric/input definitions pp. 23-33, traps pp. 34-42, revision pp. 43-47, work/bets pp. 48-58); checked 2026-12-15, supplement read 2026-12-16. Allowed finding: scoped publication and specification identity only; not measured effectiveness or current market state. Independent all-quote/locator review (Q-ALL) remains PENDING; the settlement's mechanical verification (Master, settlement record) is structural only. Every mutable applied definition needs owner, version, date and a recheck trigger.
 
-## Annex: base supplement, carried in full (custody; FW-MEA-009 value-received gate for a rising metric, v0.1; Doc 1qZtQDiVQeGOkGYkOzo4tNkMXXVu76LPeacgEr4qeGc8)
+## Annex: base supplement, carried in full (custody; FW-MEA-009 value-received gate for a rising metric, v0.1)
 
 FW-MEA-009 — value-received gate for a rising metric v0.1
 OWNER-PRIVATE Working | Rank 29 | case-free source-scoped supplement | 2026-12-16
@@ -186,17 +186,7 @@ Next gate and retained holds
 
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-MEA-009, built from Master v1.0 (Doc 1yJiGHIauCx-lXZUJlBpMFkyShBzQg7kq8wM5e-LNY5E) in the settlement run, under brief Doc 1MX68kTA16sJe1L5jSGfvXh8PBsc8l-tDiOJy5vNUIJw. The base supplement (value-received gate v0.1, Doc 1qZtQDiVQeGOkGYkOzo4tNkMXXVu76LPeacgEr4qeGc8) is carried in full in the annex, neither duplicated nor dropped, and its gate is operationalized at Procedure step 6. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1 (2026-12-20): first compiled skill for FW-MEA-009, built from Master v1.0 in the settlement run. The base supplement (value-received gate v0.1) is carried in full in the annex, neither duplicated nor dropped, and its gate is operationalized at Procedure step 6. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 - v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with FW-MEA-004 and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
 - v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after the evidence/gate record and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 AID self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.4) differs from the settled version it amends (v0.1.3, file skill_v013_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 49 (AID 49, of which 32 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MEA-009-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.5) differs from the version it reverts (v0.1.4, file skill_v014_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 49 (MRKTR 49, of which 32 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

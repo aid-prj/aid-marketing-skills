@@ -4,12 +4,12 @@
 - FW ID: FW-CN-021
 - Framework: Five Levels of Awareness and Market Sophistication (Breakthrough Advertising), Eugene M. Schwartz. SECONDARY basis only; no primary is held and nothing in this skill is a Schwartz quotation.
 - Skill version: v0.2.3
-- Master: FW-CN-021 Master v2.0 (local master.md in the lane folder; template v1.4)
+- Master: FW-CN-021 Master v2.0; template v1.4)
 
 ## F2 Source pin and evidence discipline
-- Source pin: the secondary hunt for queue line 141 (local file expansion-sources/secondary/141-secondary.md). Every framework element is SECONDARY paraphrase, cross-checked across at least two independent secondaries in that file. No Schwartz-authored text is held. Purported quotations inside secondaries are unverified and are never used as quotes.
+- Source pin: the secondary hunt for queue line 141. Every framework element is SECONDARY paraphrase, cross-checked across at least two independent secondaries in that file. No Schwartz-authored text is held. Purported quotations inside secondaries are unverified and are never used as quotes.
 - Evidence labels: SECONDARY for framework content; [AID] local safeguard or apparatus. Absent evidence is written "not supplied", never filled in.
-- Excluded evidence: schwartz.pdf, ch3.txt, and chapters23.txt in the lane folder are unauthorized reproduction material, recorded as excluded in the Master's holds, and are never used.
+- Excluded evidence: schwartz.pdf, ch3.txt, and chapters23.txt are unauthorized reproduction material, recorded as excluded in the Master's holds, and are never used.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -96,14 +96,4 @@ Awareness: Most Aware; Product Aware; Solution Aware; Problem Aware; Completely 
 - v0.1.0 (2026-12-20): first build, on the void primary basis. PASS void, see audit-record-v2.md.
 - v0.2.0 (2026-12-20): rebuilt for the claimable SECONDARY set only, grade B, under the prevention pack including sections F and G and the F4 amendment. All quotations, page locators, and book only content removed; credit line states the secondary basis.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CN-021-muse-verdict-fix1.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.2.2) differs from the settled version it amends (v0.2.1, file skill-v0.2.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-021-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.2.3) differs from the version it reverts (v0.2.2, file skill-v0.2.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.

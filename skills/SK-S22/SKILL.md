@@ -1,11 +1,11 @@
 # SKILL: SK-S22 Scheduling Operations and Queue QA v0.1.2
 
 ## F1 Header block
-FW ID: SK-S22 | Skill: Scheduling operations and queue QA | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S22 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-S22/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-S22 | Skill: Scheduling operations and queue QA | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S22 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill checks approved posts before they go out (images, links, language versions, affiliate tag, credits, SEO fields, timing), lets only items that pass every check stand in the queue, and holds and routes back every item that fails. It publishes and posts nothing itself, and no live loading happens without the owner's go-ahead for that queue. The plain block at F8 is a chartered explanatory layer: separate container, stated here as explanatory and not the Master's framework content, nothing in it presented as the Master's content, no distortion of the framework output, and its next steps stay inside the Master's scope as checks, holds, and evidence gathering. A plain block may name a decision only the owner can make, as the owner's, with later steps gated on it; it never decides in the framework's place.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3 (2026-12-15), Part C entry S-22 Scheduling operations and queue QA, and Part A skill 16 Publishing QA and operations, held locally and read first-hand; see source-gate.md. Labels: [A] the Map entries, [AID] standing rules from the lane brief and local design choices. The RULEBOOK and the Checklist method (FW-OQA-026) are NOT HELD and no rule rests on them. Absent evidence: "not supplied".
+Pin: AID Skills Map v0.3 (2026-12-15), Part C entry S-22 Scheduling operations and queue QA, and Part A skill 16 Publishing QA and operations, held locally and read first-hand; see source-gate.md. Labels: [A] the Map entries, [AID] standing rules from the lane brief and local design choices. AID's own rules and the Checklist method (FW-OQA-026) are NOT HELD and no rule rests on them. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -29,7 +29,7 @@ Credit line, written exactly as the last line of the whole output, after the pla
 - SL8. Does the plain block claim nothing the framework output does not support, keep its next steps inside this Master's scope as checks, holds, and evidence gathering, and is the credit line exact and last?
 
 ## F5 Exclusions
-Any rule resting on the RULEBOOK or the Checklist method (FW-OQA-026); approving, editing, or rewriting post content; creating, replacing, or retouching an image; retargeting a link or choosing its destination; translating or producing a language version; deciding whether publishing opens, which is the owner's word only; publishing or posting anything from this skill's output; a batch level pass that upgrades a held item; a check taken on trust from a label; refilling a held item's slot with an unchecked or unapproved item; stating a scheduled result (reach, reads, or response) as if a queue check could promise it.
+Any rule resting on AID's own rules or the Checklist method (FW-OQA-026); approving, editing, or rewriting post content; creating, replacing, or retouching an image; retargeting a link or choosing its destination; translating or producing a language version; deciding whether publishing opens, which is the owner's word only; publishing or posting anything from this skill's output; a batch level pass that upgrades a held item; a check taken on trust from a label; refilling a held item's slot with an unchecked or unapproved item; stating a scheduled result (reach, reads, or response) as if a queue check could promise it.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold or a refusal is a complete output.
@@ -50,17 +50,7 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: define the batch, run all eight checks on every item, give each item its verdict from the check record alone, route every held item back with its defect and release fix and leave its slot empty, state refusals and holds, close with standing and held items exactly as Field 3 states them with the next recheck and the reopening observation.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-S22-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

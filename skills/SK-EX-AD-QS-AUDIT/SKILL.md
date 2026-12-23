@@ -18,7 +18,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 Pinned source, held locally:
 
-1. X post by 大澤要輔｜ガッツリ動く社外CMO (@osawa_FlyEdge), 2024-08-26, https://x.com/osawa_FlyEdge/status/1828208741310964036, merged with the same author's repost of 2024-11-27, https://x.com/osawa_FlyEdge/status/1861899482067329118 (198 saves, 12 reposts, 154 likes, 17,037 views), merged per the discovery's dedupe ruling as one technique in two posts. Popularity of the main post as read 2026-12-21: 404 saves, 22 reposts, 3 quotes, 316 likes, 44,264 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-02 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by 大澤要輔｜ガッツリ動く社外CMO (@osawa_FlyEdge), 2024-08-26, https://x.com/osawa_FlyEdge/status/1828208741310964036, merged with the same author's repost of 2024-11-27, https://x.com/osawa_FlyEdge/status/1861899482067329118 (198 saves, 12 reposts, 154 likes, 17,037 views), merged per the discovery's dedupe ruling as one technique in two posts. Popularity of the main post as read 2026-12-21: 404 saves, 22 reposts, 3 quotes, 316 likes, 44,264 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-02.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach). Aim: Quality Score of 6 or above overall and 7 or above on branded or shop-name searches (the source's benchmark; see the caution below). Three pillars, ten checks each:
 
@@ -99,7 +99,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door. One named upgrade path stands open: if the source post's full text is later held and enumerates the two missing checks, a new version absorbs them under a fresh fidelity check; until then the slots stay marked not held.
+New version beside old, never shorter. This draft is local only; independent checking is still owed. One named upgrade path stands open: if the source post's full text is later held and enumerates the two missing checks, a new version absorbs them under a fresh fidelity check; until then the slots stay marked not held.
 
 ## Section W: weekly update (execution layer)
 

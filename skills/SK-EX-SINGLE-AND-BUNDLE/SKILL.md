@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 7, pricin
 
 Pinned source, held locally:
 
-1. X post by DTC Midas (@DTCMidas), 2026-09-07, https://x.com/DTCMidas/status/2096967770659312126. Popularity as read 2026-12-21: 228 saves, 10 reposts, 8 quotes, 214 likes, 61,695 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q07-03 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by DTC Midas (@DTCMidas), 2026-09-07, https://x.com/DTCMidas/status/2096967770659312126. Popularity as read 2026-12-21: 228 saves, 10 reposts, 8 quotes, 214 likes, 61,695 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q07-03.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach). Two concrete pricing levers to improve unit economics without slashing margins:
 
@@ -90,7 +90,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door. Named limit, on the face: the held record is the discovery Doc's candidate block, not the post's full verbatim text, so the skill teaches only what the block records. The source names no amounts for the threshold or the raise, and none are stated anywhere in this skill.
+New version beside old, never shorter. This draft is local only; independent checking is still owed. Named limit, on the face: the held record is the discovery Doc's candidate block, not the post's full verbatim text, so the skill teaches only what the block records. The source names no amounts for the threshold or the raise, and none are stated anywhere in this skill.
 
 ## Section W: weekly update (execution layer)
 

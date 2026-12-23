@@ -5,9 +5,9 @@
 - FW ID: FW-POS-002
 - Framework name: Points of Parity and Difference (Positioning)
 - Author credit, in the exact form the Master prescribes: Kevin Lane Keller, Brian Sternthal and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002, reprint R0209F. The prescribed credit line for outputs is section F3, item 10, character-exact.
-- Skill version: CJ-1.4.4, 2026-12-20, Muse rebuild (internal takeover) under brief Doc 17ZObjBV0m1Rcykeq6l_I8LXZneL_2sqNSTF8TYg7aok and its addendum.
+- Skill version: CJ-1.4.4, 2026-12-20, AID rebuild (internal takeover) under and its addendum.
 - Master: FW-POS-002 Master v1.1 (settled 2026-12-20), Doc ID recorded in the build record (state.md, "Internal takeover builds 2026-12-20"); Master template of record v1.4 (the Framework Study Master template).
-- Base: skill CJ-1.3 (Doc 1XFCho4rYDQx73ov9RiXgf3uOInayYTqc5uqX0_8IXn0; 25,405 bytes by Drive export), carried in full below between the CJ-1.3 BASE markers, with [CJ-1.4] lines added in place (the CJ-1.2 method: every base line kept word for word; where a [CJ-1.4] line differs, the [CJ-1.4] line governs). Custody: this file is never shorter than the base.
+- Base: skill CJ-1.3 (25,405 bytes by Drive export), carried in full below between the CJ-1.3 BASE markers, with [CJ-1.4] lines added in place (the CJ-1.2 method: every base line kept word for word; where a [CJ-1.4] line differs, the [CJ-1.4] line governs). Custody: this file is never shorter than the base.
 - Status: AID / Working. Untested. Not published, not installed.
 
 ## CJ-1.4 changelog (what changed, and why)
@@ -23,7 +23,7 @@
 - Canonical source, held in full: Kevin Lane Keller, Brian Sternthal and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002, reprint R0209F (local facsimile PDF, 8 pages; reprint pagination 3-8; journal pagination printed pp.80-86 per the Kellogg research page; the source sheet's pp.80-89 is not adopted). Verbatim quotes come only from this article and carry reprint-page locators.
 - Evidence labels: [A] author proposition from the pinned article; [C] author-reported case; [I] interpretation; [P] named secondary or unverified material; [AID] AID operational design. Absent evidence is written "not supplied", never filled in.
 - Separate sources, never merged: Keller's Strategic Brand Management textbook (no edition selected; body NOT retrieved; only [secondary]-marked structure and definitions per the Master's coverage list may be used, and the textbook deliverability triad is in discrepancy and never presented as verified text); Tybout and Sternthal, "Brand Positioning", Kellogg on Branding (Wiley, 2005), a separate chapter; Kotler and Keller's Marketing Management restatement, [secondary] only.
-- HOLD, never used as source evidence: the "Master v1.3" full text (Doc 1yqOV_7zMEbYOivr_hov0aEcHsq4tXlcHlg_h4BB5SEE); all 2020 textbook body content beyond contents level.
+- HOLD, never used as source evidence: the "Master v1.3" full text; all 2020 textbook body content beyond contents level.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 
@@ -119,20 +119,20 @@ Job (rule 27 / Master rule 13): For a brand in a chosen frame of reference, set 
 
 
 
-Version: CJ-1.2, Claude rebuild, 2026-12-17 JST, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54 JST).
-Status: AID / Working. Untested. Not published, not installed, not pushed to GitHub. Next: Fable review and the rebuilt light test (run by Muse).
+Version: CJ-1.2, Claude rebuild, 2026-12-17, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54).
+Status: AID / Working. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by AID).
 Version: CJ-1.3, 2026-12-19 — added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
 
 
 
 
 Previous version kept unchanged: CJ-1.1 ([internal link]).
-Source scope: Keller, Sternthal & Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002. Article only (owner authorization 2026-12-16 21:21 JST); the textbook is not cleared.
+Source scope: Keller, Sternthal & Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002. Article only (owner authorization 2026-12-16 21:21); the textbook is not cleared.
 
 
 
 
-Edit rule followed: nothing from CJ-1.1 was deleted, condensed or reworded. Every CJ-1.1 line appears below word for word and keeps its [AID] mark. New and correcting lines are marked [CJ-1.2]. Where a [CJ-1.2] line differs from an older line, the [CJ-1.2] line governs. No fixed word cap (dropped 2026-12-16 22:57 JST).
+Edit rule followed: nothing from CJ-1.1 was deleted, condensed or reworded. Every CJ-1.1 line appears below word for word and keeps its [AID] mark. New and correcting lines are marked [CJ-1.2]. Where a [CJ-1.2] line differs from an older line, the [CJ-1.2] line governs. No fixed word cap (dropped 2026-12-16 22:57).
 
 
 
@@ -146,7 +146,7 @@ Fix 5 (answer = the POP/POD set; fact sheet and full hand-off only on request, a
 Fix 6 (second worked pair showing the opposite error): new [CJ-1.2] second worked pair right after the CJ-1.1 pair.
 Fix 7 (maintenance routes R9/R10 out of the way of a new-positioning answer): kept in place word for word (the owner's no-delete, no-condense rule outranks moving it out of the runtime); a [CJ-1.2] gate line right after it says to skip it unless the request is about maintaining an existing position. Effect on length: see the runtime note below.
 Fix 8 (align brief items a-f, self-checks and rubric): the [CJ-1.2] "Default answer" line lists items a-f in the brief's order, including a short hand-off line for item f; Q6 checks a-f coverage. Rubric side is in the Test-designer notes.
-Fixes 9-12 (clean packets, new cases, two judges, no tuning to Grok's comments): test-side; recorded in the Test-designer notes at the end.
+Fixes 9-12 (clean packets, new cases, two judges, no tuning to one checker's comments): test-side; recorded in the Test-designer notes at the end.
 Correction (not an audit fix): the CJ-1.1 linkage line "Intake job and 900-word cap remain" is kept as written, with a [CJ-1.2] correction after it, because the cap was dropped on 2026-12-16.
 
 
@@ -350,7 +350,7 @@ Case/rubric evidence preserved: [internal link] pinned AIABs59DDoZzXz6dkOwAvN4CB
 
 
 
-[CJ-1.2] Correction: the 900-word cap above no longer applies. The owner dropped it on 2026-12-16 22:57 JST: no fixed answer cap in skills or tests; both test arms get the same length rule.
+[CJ-1.2] Correction: the 900-word cap above no longer applies. The owner dropped it on 2026-12-16 22:57: no fixed answer cap in skills or tests; both test arms get the same length rule.
 
 
 
@@ -365,7 +365,7 @@ Fix 8 (rubric side): score brief item (f), the hand-off line, or drop it from th
 Fix 9: Clean packets per Master rule 17: only facts, job line, date and the same length rule for both arms. No method words (desirability, deliverability, neutralize, tensions, and so on) in the common task.
 Fix 10: New cases: one packaged good, one service or retail, one B2B or tech; snapshots at least a year old with the later outcome kept outside the score; each case carries customer association evidence and at least one cost or capability fact. Do not reuse Oatly, Costco or 1Password.
 Fix 11: Two judges from different makers, blind, random A/B order; count a win only when both agree.
-Fix 12: Do not tune the skill to Grok's comments on the spent cases (Master rule 14).
+Fix 12: Do not tune the skill to one checker's comments on the spent cases (Master rule 14).
 
 
 ================================================================
@@ -388,13 +388,3 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 === CJ-1.3 BASE ENDS ===
 
 - CJ-1.4.2 (2026-12-20): reader-order patch only. F8 and the section 2 design statement now prescribe ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the layer statements are swapped, their text unchanged. The version is CJ-1.4.2, not CJ-1.4.1, because the outputs of record already name a CJ-1.4.1 cure skill. See gate-record-reader-order-2026-12-20.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v1.4.3) differs from the settled version it amends (v1.4.2, file skill_v141_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 42 (AID 37, of which 22 are [AID] labels; Japanese name 5). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-POS-002-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v1.4.4) differs from the version it reverts (v1.4.3, file skill_v142_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 42 (MRKTR 42, of which 22 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

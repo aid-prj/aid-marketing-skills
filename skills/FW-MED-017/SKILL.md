@@ -1,7 +1,7 @@
 # SKILL: FW-MED-017 Double Jeopardy v0.1.2
 
 ## F1 Header block
-FW ID: FW-MED-017 | Framework: Double Jeopardy | Author credit: McPhee (1963) and Ehrenberg, Goodhardt and Barwise (1990), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.2 | Master: FW-MED-017 Master v1.0 (settled 2026-12-20), local master.md in the lane folder, Drive Doc ID recorded by the coordinator's batch upload worker after upload (this lane is local only; upload owed) | Master template of record: Framework Study Master v1.4.
+FW ID: FW-MED-017 | Framework: Double Jeopardy | Author credit: McPhee (1963) and Ehrenberg, Goodhardt and Barwise (1990), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.2 | Master: FW-MED-017 Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pattern diagnosis specified at F3. The Master limits the framework to reading a brand's penetration and loyalty figures against what its size predicts in its category, and deciding where the growth problem sits. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: SECONDARY only. No primary work for this framework is held; every element is paraphrase level from the cross-checked record in the lane source gate record, and no wording from any primary work is ever presented as a quote.
 
@@ -108,14 +108,4 @@ The law: lower market share brands have both far fewer buyers in a period and lo
 ## Changelog
 - v0.1.0 (2026-12-20): first compiled skill for FW-MED-017, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
 
-Signed: Muse
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 18 (AID 18, of which 18 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-MED-017-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 18 (MRKTR 18, of which 18 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+Signed: AID

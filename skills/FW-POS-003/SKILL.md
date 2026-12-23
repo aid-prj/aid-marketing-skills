@@ -149,7 +149,7 @@ Author rules (each with page; details in the reference)
 AID additions (label them as AID, never as Calder)
 * A1. Every factual claim in the point of difference (and whole sentence per R7) rests on a fact in the brief. With no fact, write it as a hypothesis (見立て) and put it on the 要確認 list with the check that would settle it.
 * A2. The reader layers (① and ③) never say more, or more surely, than the analysis (②).
-* A3. Execution layer (RULEBOOK 0f): every action names who, when, what, effort and money; anything not in the brief is 【要確認】 or 目安.
+* A3. Execution layer (AID's own rules 0f): every action names who, when, what, effort and money; anything not in the brief is 【要確認】 or 目安.
 
 Review check (run before returning; never print it)
 * Fidelity: one clean single-language sentence (statement AND diagnosis free of English-template hybrids); all three parts identifiable; target says to whom as the first element (「[Target] にとって、」); category is a familiar frame; difference is a real, meaningful experience within that category (never temporary seasonal capacity or scheduling convenience); no vague words; written for the team, not as copy; support/personality never replace the difference; alternatives shown; zero internal tags leaked. Any fatal miss: fix before output.
@@ -255,13 +255,3 @@ Changelog — fw-pos-003-positioning-statement
 * Source: Calder 2010 ch.5, read directly in the Wiley-permitted preview (pp.92-101, 108-110). Clears the 2026-12-15 source hold.
 * AID output: ① まず3行, ③ やさしい説明 (結論 / なぜ / よくある心配と答え / 次にやること / スタッフへの伝え方), ② 詳しい分析. Plain-explanation review check included.
 * Not in this version: Calder's brand-design translation (pp.102-110).
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v1.5.2) differs from the settled version it amends (v1.5.0, file skill_v150_gemini.txt) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 15 (AID 10, of which 3 are [AID] labels; Japanese name 5). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-POS-003-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v1.5.3) differs from the version it reverts (v1.5.2, file skill_v152_gemini.txt) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 15 (MRKTR 15, of which 3 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.

@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 Pinned source, held locally:
 
-1. X post by Shri Kanase (@EcomShri), 2026-11-27, https://x.com/EcomShri/status/2126359135583392172. Popularity as read 2026-12-21: 110 saves, 0 reposts, 1 quote, 32 likes, 8,869 views. Held text: the candidate block in the shared discovery Doc export (Doc [internal record], local export /tmp/discovery-doc.txt, 372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-07 in internal/fidelity-queue/execution-build-queue-2026-12-21.md.
+1. X post by Shri Kanase (@EcomShri), 2026-11-27, https://x.com/EcomShri/status/2126359135583392172. Popularity as read 2026-12-21: 110 saves, 0 reposts, 1 quote, 32 likes, 8,869 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q08-07.
 
 The source's technique, in the source's own order (this is the whole of what this skill may teach):
 
@@ -107,7 +107,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; the catalogue pipeline (independent fidelity judging, value read) is owed before the line is offered through the front door.
+New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
 ## Section W: weekly update (execution layer)
 
