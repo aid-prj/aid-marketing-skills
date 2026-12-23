@@ -1,3 +1,8 @@
+---
+name: fw-sc-014-reason-to-believe-audit
+description: "Check whether the reasons a brand gives really support its promise, after Alice M. Tybout and Brian Sternthal. Use when a claim needs support customers will accept."
+---
+
 # FW-SC-014 Skill v0.1.1: Reason to Believe (RTB) audit
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-cn-009-copywriting
+description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use FW-CN-018."
+---
+
 # FW-CN-009 Copywriting, skill v0.1.3
 
 Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.1.1. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).

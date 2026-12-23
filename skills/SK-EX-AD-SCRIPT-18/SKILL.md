@@ -1,3 +1,8 @@
+---
+name: sk-ex-ad-script-18
+description: "Write a video ad script or long sales post in eighteen ordered beats from problem to offer. Use when an offer needs a persuasive long script. Draft."
+---
+
 # SKILL: SK-EX-AD-SCRIPT-18 18-Beat Problem-to-Offer Ad Script v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-SCRIPT-18-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and films nothing; it produces one ad or sales-post script in the source's eighteen beats and its run record.

@@ -1,3 +1,8 @@
+---
+name: fw-br-017-brand-personality-dimensions
+description: "Describe a brand's personality on Jennifer L. Aaker's five dimensions: sincerity, excitement, competence, sophistication and ruggedness. Use when asking what kind of person the brand would be, before setting tone or look."
+---
+
 # FW-BR-017 Skill v1.2: Brand Personality Dimensions (Aaker 1997)
 
 Header: FW ID FW-BR-017. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version v1.2. Master: FW-BR-017 Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).

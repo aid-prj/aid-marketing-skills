@@ -1,3 +1,8 @@
+---
+name: fw-med-003-reach-and-recency
+description: "Decide how to spread a fixed advertising budget over weeks and places, after Erwin Ephron: reach more people once, close to when they buy. Use when choosing between short bursts and steady advertising."
+---
+
 # SKILL: FW-MED-003 Erwin Ephron, Reach and Recency v0.1.2
 
 ## F1 Header block

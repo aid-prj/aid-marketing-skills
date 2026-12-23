@@ -1,3 +1,8 @@
+---
+name: sk-ex-unit-economics
+description: "Work backwards from order value and cost to the highest cost per customer and the ROAS you need. Use before running ads or a sale. For lifetime value, use FW-MEA-008. Draft."
+---
+
 # SKILL: SK-EX-UNIT-ECONOMICS Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS) v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-05. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-UNIT-ECONOMICS-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sells nothing and runs no ad; it produces the calculation record of F3 from the reader's own figures.

@@ -1,3 +1,8 @@
+---
+name: sk-a21-licensing-credit-attribution
+description: "Decide for each borrowed image, quote, font or data item whether it may be used and how to credit it. Use before publishing anything that contains other people's material."
+---
+
 # SKILL: SK-A21 Licensing, credit and attribution v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-ti-020-empathy-map
+description: "Put what one person says, does, thinks and feels in one situation on a page, after Dave Gray, with facts apart from guesses. Use to share an understanding of a customer quickly."
+---
+
 # SKILL: FW-TI-020 Empathy Map v0.1.2
 
 ## F1 Header block

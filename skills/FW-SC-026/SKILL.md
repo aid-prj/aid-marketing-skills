@@ -1,3 +1,8 @@
+---
+name: fw-sc-026-dynamic-capabilities
+description: "Judge how one business should respond to one change by sensing, seizing and reconfiguring, after Teece, Pisano and Shuen. Use when technology, rules or customers change and old strengths may not be enough."
+---
+
 # SKILL: FW-SC-026 Dynamic Capabilities v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-b25-handoffs
+description: "Hand work over to a named person with the real file, its state, what is missing and a request to confirm. Use when a task moves to a colleague, another AI or a client."
+---
+
 # SKILL: SK-B25 Handoffs v0.1.3
 
 ## F1 Header block

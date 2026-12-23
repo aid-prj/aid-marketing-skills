@@ -1,3 +1,8 @@
+---
+name: fw-pr-004-product-video-plan
+description: "Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works."
+---
+
 # SKILL: FW-PR-004 Product Video Skill v0.1.2
 
 ## F1 Header block

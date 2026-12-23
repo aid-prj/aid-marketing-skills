@@ -1,3 +1,8 @@
+---
+name: fw-pos-014-consumption-chain-differentiation
+description: "Look for ways to differ at every step a customer goes through, from noticing a need to throwing the product away, after MacMillan and McGrath. Use when the product itself is like everyone else's."
+---
+
 # SKILL: FW-POS-014 Consumption-chain differentiation v0.1.2
 
 ## F1 Header block

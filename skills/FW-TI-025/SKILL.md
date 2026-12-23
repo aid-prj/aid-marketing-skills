@@ -1,3 +1,8 @@
+---
+name: fw-ti-025-netnography
+description: "Interpret the culture of one online community for a research question, after Robert V. Kozinets, with ethics and member types recorded. Use for forums, groups and hashtags where customers talk."
+---
+
 # SKILL: FW-TI-025 Netnography v0.1.3
 
 ## F1 Header block

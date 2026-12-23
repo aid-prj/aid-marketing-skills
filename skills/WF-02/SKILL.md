@@ -1,3 +1,8 @@
+---
+name: wf-02-workflow-02-strategy
+description: "Step 2 of the AID campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
+---
+
 # SKILL: WF-02 02 Strategy v0.2.2
 
 ## F1 Header block

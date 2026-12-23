@@ -1,3 +1,8 @@
+---
+name: sk-b33-lead-qualification
+description: "Decide whether an inquiry fits what you can deliver and write a yes or a kind no. Use when a new inquiry comes in."
+---
+
 # SKILL: SK-B33 Lead Qualification and Fit (Saying No Well) v0.1.3
 
 ## F1 Header block

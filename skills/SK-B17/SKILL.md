@@ -1,3 +1,8 @@
+---
+name: sk-b17-objection-handling
+description: "Answer one objection from a possible customer with facts on record and without pressure. Use when someone says it is too expensive, not now or not sure. For objections to a plan, use MT-010."
+---
+
 # SKILL: SK-B17 Objection Handling v0.1.3
 
 ## F1 Header block

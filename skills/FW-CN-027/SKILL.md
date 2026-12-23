@@ -1,3 +1,8 @@
+---
+name: fw-cn-027-slippery-slide-and-triggers
+description: "Audit sales copy after Joseph Sugarman's Adweek Copywriting Handbook: does each line make the reader read the next, and which of the 31 triggers are used honestly. Use for long sales pages, mail and product stories that people stop reading."
+---
+
 # SKILL: FW-CN-027 Triggers and the Slippery Slide v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: mt-018-media-choice-reach-efficiency-effectiveness
+description: "Choose among media or touchpoints for one objective by reach times efficiency times effectiveness. Use when comparing flyers, search ads, social media, events and others. It sets no goal and makes no material."
+---
+
 # SKILL: MT-018 Media choice, Reach × Efficiency × Effectiveness v0.1.2
 
 ## F1 Header block

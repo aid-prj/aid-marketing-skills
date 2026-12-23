@@ -1,3 +1,8 @@
+---
+name: fw-dm-023-kepner-tregoe-rational-processes
+description: "Sort several worries and handle each with the Kepner-Tregoe processes: find the cause, choose, or protect a plan. Use when a manager faces many problems at once and does not know which kind each one is."
+---
+
 # FW-DM-023 Skill v0.1.0: Rational Manager, the Kepner-Tregoe Rational Processes
 
 ## F1. Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-winback
+description: "Write four emails for subscribers who stopped opening, with the days, angles and list clean-up. Use for a silent mailing list. Draft."
+---
+
 # SKILL: SK-EX-WINBACK 4-Email Win-Back Sequence and Lapsed-Customer Angles v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-WINBACK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends no email itself; it produces the run record of F3, and the reader writes and sends the emails in their own email tool by their own hand.

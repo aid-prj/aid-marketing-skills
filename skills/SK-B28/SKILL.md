@@ -1,3 +1,8 @@
+---
+name: sk-b28-follow-up-without-nagging
+description: "Write one polite follow-up when a reply, decision, material or payment is awaited, after checking that it has not arrived. Use for unanswered quotes and overdue replies."
+---
+
 # SKILL: SK-B28 Follow-up and Nudging Without Nagging v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-med-006-bullseye
+description: "Find the channel that works by listing many, testing a few cheaply and focusing on one, after Weinberg and Mares's Bullseye. Use when a new business does not know where to look for customers."
+---
+
 # SKILL: FW-MED-006 Bullseye v0.1.2
 
 ## F1 Header block

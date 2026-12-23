@@ -1,3 +1,8 @@
+---
+name: fw-ti-003-switch-interview-four-forces
+description: "Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently bought, switched or almost did."
+---
+
 # SKILL: FW-TI-003 Switch Interview and Four Forces v0.1.2
 
 ## F1 Header block

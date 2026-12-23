@@ -1,3 +1,8 @@
+---
+name: fw-cn-010-humanizer
+description: "Edit an English draft so it stops sounding machine-written, after blader's Humanizer, without changing what it says. Use when text reads like AI. For Japanese text, use FW-CN-019."
+---
+
 # SKILL: FW-CN-010 Humanizer v0.1.0
 
 ## F1 Header block

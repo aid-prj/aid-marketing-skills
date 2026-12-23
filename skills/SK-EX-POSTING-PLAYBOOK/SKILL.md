@@ -1,3 +1,8 @@
+---
+name: sk-ex-posting-playbook
+description: "Plan and record handing out your own flyers: versions by area, how to drop them, and a decision after one week. Use for ポスティング by a local shop. Draft."
+---
+
 # SKILL: SK-EX-POSTING-PLAYBOOK Self-Managed Flyer Posting: Variants by Area, Unfolded Drops, the One-Week Cut v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 3, Row 5, flyers and print). Source: queue entry Q05-04. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-POSTING-PLAYBOOK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and hires nobody itself; it produces the distribution record of F3, and the reader walks the areas and drops the flyers by their own hand, or records the agency decision the source prices.

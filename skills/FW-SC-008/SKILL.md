@@ -1,3 +1,8 @@
+---
+name: fw-sc-008-blue-ocean-errc
+description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use FW-POS-010."
+---
+
 # SKILL: FW-SC-008 Blue Ocean Strategy and ERRC v0.1.2
 
 ## F1 Header block

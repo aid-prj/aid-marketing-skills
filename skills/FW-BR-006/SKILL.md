@@ -1,3 +1,8 @@
+---
+name: fw-br-006-brand-identity-prism
+description: "Describe one brand on the six sides of Jean-Noël Kapferer's identity prism (physique, personality, culture, relationship, reflection, self-image) and find where they do not fit together. Use when a brand's look, voice and values seem inconsistent."
+---
+
 # SKILL: FW-BR-006 Brand Identity Prism v0.1.0
 
 ## F1 Header block

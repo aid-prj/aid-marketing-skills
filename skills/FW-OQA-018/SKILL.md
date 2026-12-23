@@ -1,3 +1,8 @@
+---
+name: fw-oqa-018-kanban-agile-marketing
+description: "Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and finishes few."
+---
+
 # SKILL: FW-OQA-018 Kanban / Agile Marketing Sprints v0.1.0
 
 ## F1 Header block

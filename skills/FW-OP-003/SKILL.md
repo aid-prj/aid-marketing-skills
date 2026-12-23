@@ -1,3 +1,8 @@
+---
+name: fw-op-003-kano-model
+description: "Sort features into must-have, more-is-better and delightful with Kano's paired questions. Use when deciding which parts of a product or service to keep, improve or add."
+---
+
 # FW-OP-003 skill v0.1.2: Kano Model
 
 - Framework: Kano Model (the theory of Attractive Quality), FW-OP-003

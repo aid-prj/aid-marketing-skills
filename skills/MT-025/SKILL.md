@@ -1,3 +1,8 @@
+---
+name: mt-025-output-and-evidence-rules
+description: "Deliver a proposal with a one-page memo in the same answer, with evidence and unknowns marked. Use when presenting a plan for a decision."
+---
+
 # SKILL: MT-025 Output and evidence rules (K06) v0.1.2
 
 ## F1 Header block

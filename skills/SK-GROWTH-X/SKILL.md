@@ -1,3 +1,8 @@
+---
+name: sk-growth-x
+description: "Grow a new X account from zero: profile, 30-day start, then a weekly loop with replies. Written for AID's own Japanese account. Use as a plan for an X account nobody knows yet. Draft."
+---
+
 # SKILL: SK-GROWTH-X AID X Account Growth Plan v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 on the owner's end-of-day order for content production and social media growth plan skills for AID on all platforms. Held sources only, pinned at F2: content plan v10, the copy test design, the Levoshin paper and article as held in the social silo, the silo's other X candidates adopted below, and SK-SOCIAL-WEEKLY-LOOP as the posting cadence line this plan runs on. Fidelity self-check written beside this file (fidelity-self-check-SK-GROWTH-X-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, replies to nothing, and schedules nothing by itself; it produces the weekly growth record of F3, and it runs only after the owner authorizes publishing (plan v10, Sections 9 and 14: all publishing on every channel is held until his word).

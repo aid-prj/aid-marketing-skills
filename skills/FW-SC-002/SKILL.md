@@ -1,3 +1,8 @@
+---
+name: fw-sc-002-playing-to-win
+description: "Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a business must choose a market and a way to win in it."
+---
+
 # SKILL: FW-SC-002 Playing to Win (戦略の5つの選択) v0.4.1
 
 ## F1 Header block

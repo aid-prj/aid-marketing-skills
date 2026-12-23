@@ -1,3 +1,8 @@
+---
+name: fw-cn-005-cialdini-principles-of-persuasion
+description: "Write or audit a request with Robert B. Cialdini's seven principles of persuasion, using only those the facts honestly support. Use when an email, page or ask must win a yes without fake scarcity or fake proof."
+---
+
 # FW-CN-005 Skill v0.1.3: Cialdini, Seven Principles of Persuasion (AID)
 
 Header block: FW ID FW-CN-005. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.3. Master: FW-CN-005 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.

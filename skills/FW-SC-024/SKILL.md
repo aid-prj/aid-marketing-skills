@@ -1,3 +1,8 @@
+---
+name: fw-sc-024-how-brands-grow
+description: "Choose a growth route from the laws in Byron Sharp's How Brands Grow: more buyers, mental and physical availability. Use for widely sold brands, or when someone wants to grow by loyalty alone."
+---
+
 # SKILL: FW-SC-024 How Brands Grow laws v0.1.2
 
 ## F1 Header block

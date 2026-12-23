@@ -1,3 +1,8 @@
+---
+name: fw-ad-021-itten-color-theory
+description: "Audit the colours of one piece or one shared palette with Johannes Itten's colour theory: palette list, circle relations, the seven contrasts, balance of areas and how colours change each other. Use when choosing or checking brand, flyer or web colours."
+---
+
 # SKILL: FW-AD-021 Itten Color Theory (The Art of Color) v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-dm-025-plain-language-translator
+description: "Turn one finished framework result into plain words: conclusion, why, what to do next and how to tell staff. Use when an analysis is right but the reader does not know marketing terms. It adds nothing to the result."
+---
+
 # SKILL: FW-DM-025 Plain-Language Translator Layer v0.1.2
 
 ## F1 Header block

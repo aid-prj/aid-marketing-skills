@@ -1,3 +1,8 @@
+---
+name: sk-a16-publishing-qa
+description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use SK-S22."
+---
+
 # SKILL: SK-A16 Publishing QA and Operations v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-cb-005-unique-selling-proposition
+description: "Test one advertising proposition with Rosser Reeves's USP: a clear benefit, not claimed by rivals, strong enough to move people. Use when asking whether a claim really is a unique selling point."
+---
+
 # SKILL: FW-CB-005 Unique Selling Proposition (USP) v0.1.0
 
 ## F1 Header block

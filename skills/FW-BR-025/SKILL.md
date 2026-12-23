@@ -1,3 +1,8 @@
+---
+name: fw-br-025-identity-reputation-gap
+description: "Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use when outsiders' picture differs from what the owner and staff believe."
+---
+
 # SKILL: FW-BR-025 de Chernatony, Brand Identity System (Identity to Reputation Gap) v0.1.0
 
 ## F1 Header block

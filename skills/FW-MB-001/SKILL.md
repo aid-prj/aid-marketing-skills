@@ -1,3 +1,8 @@
+---
+name: fw-mb-001-marketing-myopia
+description: "Redefine a business by the customer need it serves rather than the product it makes, after Theodore Levitt. Use when a business describes itself only by its product and may miss what will replace it."
+---
+
 # FW-MB-001 Marketing Myopia — skill v0.6.3 (Quality Cure Rebuild: Master's Output Contract Only, AID Build)
 
 ## Header Block (F1)

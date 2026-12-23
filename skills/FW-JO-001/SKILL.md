@@ -1,3 +1,8 @@
+---
+name: fw-jo-001-perception-flow-model
+description: "Plan how one target's perceptions change on the way to one marketing goal with 音部大輔's Perception Flow Model: eight states, seven stimuli and the final advocacy state. Use when several activities must work together from first notice to recommendation. To check the brand definition itself, use MT-012."
+---
+
 # SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-w11-je-substack-post-je
+description: "Prepare an English Substack post for a Japanese writer, with a check before sending and account set-up. Use when the writer works from Japanese. For native English writers, use SK-W11-EN."
+---
+
 # SKILL: SK-W11-JE Substack Posts (Japanese-Writer Variant) v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-dm-021-decision-quality
+description: "Build a good decision through the six links of decision quality: frame, options, information, values, reasoning and commitment. Use while making an important choice. To check a decision that is about to be signed, use FW-SC-020."
+---
+
 # FW-DM-021 Skill v0.1.0: Decision Quality
 
 ## F1. Header block

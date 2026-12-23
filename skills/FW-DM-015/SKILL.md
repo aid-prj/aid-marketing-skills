@@ -1,3 +1,8 @@
+---
+name: fw-dm-015-pre-mortem
+description: "Imagine a plan has already failed and list why, with Gary Klein's premortem, then change the plan and set warning signs. Use just before committing to a launch, campaign or investment."
+---
+
 # SKILL: FW-DM-015 Pre-Mortem (Project Premortem) v0.1.0
 
 ## F1 Header block

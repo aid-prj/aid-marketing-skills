@@ -1,3 +1,8 @@
+---
+name: fw-bi-016-bisociation
+description: "Find a big idea by joining the product's own world with a distant one, after Arthur Koestler's bisociation: candidate worlds, trials, the chosen link and fit checks. Use when an ad for one product and one message needs a surprising but fitting combination."
+---
+
 # SKILL: FW-BI-016 Bisociation v0.1.0
 
 ## F1 Header block

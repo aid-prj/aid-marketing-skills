@@ -1,3 +1,8 @@
+---
+name: fw-br-013-kantar-meaningful-different-salient
+description: "Read a brand's strength in Kantar's three terms: meaningful, different and salient, against a named comparison set. Use to find whether the weak link is meeting needs, standing apart or coming to mind, and what to work on first."
+---
+
 # SKILL: FW-BR-013 Kantar MDS (Meaningful, Different, Salient) v0.1.0
 
 ## F1 Header block

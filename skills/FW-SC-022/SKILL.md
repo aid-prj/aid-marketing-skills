@@ -1,3 +1,8 @@
+---
+name: fw-sc-022-seven-ps-of-services
+description: "Audit a service on product, price, place, promotion, people, process and physical evidence, after Booms and Bitner, and find where they contradict each other. Use for shops, clinics, schools and other services."
+---
+
 # SKILL: FW-SC-022 7Ps (extended marketing mix for services) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-pos-016-zag-only-test
+description: "Test whether a brand can honestly say it is the only one that does something, after Marty Neumeier's Zag, and write its trueline. Use when a brand wants to be radically different."
+---
+
 # SKILL: FW-POS-016 Zag (Radical Differentiation; the "Only" Test) v0.1.2
 
 ## F1 Header block

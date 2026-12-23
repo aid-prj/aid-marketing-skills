@@ -1,3 +1,8 @@
+---
+name: sk-ex-first-customers
+description: "Win the first 100 customers through the founder's own messages, then up to 1,000 through communities, while watching first use. Use for a business that has just opened. Draft."
+---
+
 # SKILL: SK-EX-FIRST-CUSTOMERS Founder-Led First 100 and First 1,000 Customers v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, opening a business). Source: queue entry Q13-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-FIRST-CUSTOMERS-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader sends the messages, joins the communities, and watches the sessions by their own hand.

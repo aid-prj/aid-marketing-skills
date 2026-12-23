@@ -1,3 +1,8 @@
+---
+name: sk-w08-je-x-single-posts-je
+description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
+---
+
 # SKILL: SK-W08-JE X single posts (Japanese-writer variant) v0.1.3
 
 ## F1 Header block

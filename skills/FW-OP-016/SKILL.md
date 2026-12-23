@@ -1,3 +1,8 @@
+---
+name: fw-op-016-value-based-pricing-evc
+description: "Work out what an offer is worth to one customer compared with the next best alternative, after Nagle, Müller and Gruyaert. Use for business services and equipment when price is set only from cost."
+---
+
 # SKILL: FW-OP-016 Value-based pricing / Economic Value to the Customer (EVC) v0.1.1
 
 ## F1 Header block

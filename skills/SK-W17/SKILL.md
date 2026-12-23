@@ -1,3 +1,8 @@
+---
+name: sk-w17-geo-writing-for-ai-answers
+description: "Shape a page so that AI answers can quote it: clear definition, direct answer, named sources. Use when you want to be cited by AI search. For ordinary search, use SK-W15-EN or SK-W15-JE."
+---
+
 # SKILL: SK-W17 GEO Writing (Being Cited by AI Answers) v0.1.3
 
 ## F1 Header block

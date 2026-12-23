@@ -1,3 +1,8 @@
+---
+name: sk-ex-ad-qs-audit
+description: "Audit a running Google Ads account on 30 points about ads, keywords and landing pages and list fixes in order. Use when clicks are expensive or Quality Score is low. Draft."
+---
+
 # SKILL: SK-EX-AD-QS-AUDIT Google Ads Quality Score 30-Point Audit v0.2 (DRAFT)
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-QS-AUDIT-v0.1.md). v0.2 corrects one point found by independent fidelity judging of v0.1 (verdict: fidelity-verdict-independent-SK-EX-AD-QS-AUDIT.md): the F2 count note named the wrong fields for the two not-held slot lines (Field 2 and Field 4); the slots are carried in Field 3 and Field 4, and the note now says so. Nothing else changed. The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the audit record and the fix list, and the reader (or the operating seat under the reader's approval) makes the changes.

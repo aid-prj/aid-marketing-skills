@@ -1,3 +1,8 @@
+---
+name: fw-pos-015-differentiate-or-die
+description: "Choose one differentiating idea and its proof, after Jack Trout with Steve Rivkin, and screen out claims such as quality and service that do not differentiate. Use when a business says only that it is good."
+---
+
 # SKILL: FW-POS-015 Differentiate or Die v0.1.2
 
 ## F1 Header block

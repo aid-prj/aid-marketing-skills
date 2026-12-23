@@ -1,3 +1,8 @@
+---
+name: fw-dia-014-5c-analysis
+description: "Describe the situation of one business and one offer on the 5Cs: customer, company, competitor, channel and context, each with evidence. Use as a first overview before a strategy."
+---
+
 # SKILL: FW-DIA-014 5C Analysis v0.1.0
 
 ## F1 Header block

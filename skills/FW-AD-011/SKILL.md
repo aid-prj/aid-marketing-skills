@@ -1,3 +1,8 @@
+---
+name: fw-ad-011-feature-vs-design-complexity
+description: "Diagnose whether one ad picture is cluttered or richly designed, after Pieters, Wedel and Batra: feature complexity and design complexity judged separately, plus how easily the brand is identified. Use when someone says an ad visual is too busy or too plain."
+---
+
 # SKILL: FW-AD-011 Feature vs. Design Complexity v0.1.4
 
 ## F1 Header block

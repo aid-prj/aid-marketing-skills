@@ -1,3 +1,8 @@
+---
+name: sk-w08-en-x-single-posts-en
+description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
+---
+
 # SKILL: SK-W08-EN X Single Posts (Native English) v0.1.3
 
 ## F1 Header block

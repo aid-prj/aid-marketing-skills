@@ -1,3 +1,8 @@
+---
+name: sk-b06-trust-and-credibility
+description: "Check which claims of experience, results or qualifications the records support, and write them honestly. Use for profiles, about pages and proposals of a new or small business."
+---
+
 # SKILL: SK-B06 Trust and Credibility Building v0.1.3
 
 ## F1 Header block

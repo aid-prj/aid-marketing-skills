@@ -1,3 +1,8 @@
+---
+name: fw-sc-023-bowmans-strategy-clock
+description: "Place one offer on Bowman's strategy clock from the value buyers see and its relative price, and choose where to move. Use when price and quality feel out of step with rivals."
+---
+
 # SKILL: FW-SC-023 Bowman's Strategy Clock v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: mt-001-evidence-inference-hypothesis-rules
+description: "Sort every claim in a plan into observed, inference, hypothesis or unknown, and test the chain from action to result. Use when a plan sounds sure and it is unclear what is really known."
+---
+
 # MT-001 Skill v1.3: Evidence / inference / hypothesis rules (AID)
 
 Header block: FW ID MT-001. Framework name: Evidence / inference / hypothesis rules. Author credit, exact form: Method: Evidence, inference and hypothesis rules, from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-01. Skill version v1.3. Master: MT-001 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.

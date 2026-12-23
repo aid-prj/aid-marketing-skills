@@ -1,3 +1,8 @@
+---
+name: fw-ti-010-ethnography
+description: "Plan and interpret observation of how people act in a real place, after James P. Spradley, with consent and records. Use when asking is not enough and you can visit. For online communities, use FW-TI-025."
+---
+
 # SKILL: FW-TI-010 Ethnography v0.1.3
 
 ## F1 Header block

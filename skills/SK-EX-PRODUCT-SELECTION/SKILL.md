@@ -1,3 +1,8 @@
+---
+name: sk-ex-product-selection
+description: "Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft."
+---
+
 # SKILL: SK-EX-PRODUCT-SELECTION 6-Point Small-EC Product Selection Checklist v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-PRODUCT-SELECTION-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill lists or sources nothing itself; it produces the scoring record of F3, and the decision stays the reader's.

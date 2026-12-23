@@ -1,3 +1,8 @@
+---
+name: sk-b35-self-check-of-own-work
+description: "Check a finished output before handing it over: numbers recalculated, claims traced, promises and form checked. Use as the maker's own last check."
+---
+
 # SKILL: SK-B35 Self-checking and Verification of Its Own Work v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-op-013-working-backwards
+description: "Develop a product idea from the customer backwards: answer five questions about the customer and draft the press release first. Use at the very start of a new product or service. For a decision memo in the same style, use FW-DM-002."
+---
+
 # FW-OP-013 skill v0.1.2: Working Backwards
 
 - Framework: Working Backwards (PR/FAQ), FW-OP-013

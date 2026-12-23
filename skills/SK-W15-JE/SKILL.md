@@ -1,3 +1,8 @@
+---
+name: sk-w15-je-seo-writing-je
+description: "Shape an English article by a Japanese writer to search demand: intent, where it should be published, title and opening. Use when planning from Japanese. For native English writers, use SK-W15-EN."
+---
+
 # SKILL: SK-W15-JE SEO Writing, Search Intent and On-Page (Japanese-writer variant) v0.1.3
 
 ## F1 Header block

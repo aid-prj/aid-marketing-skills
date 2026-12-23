@@ -1,3 +1,8 @@
+---
+name: sk-w13-en-line-editing-en
+description: "Edit an English draft line by line and remove signs of AI writing without changing claims, with a log. Use for native English drafts. For English written from Japanese, use SK-W13-JE."
+---
+
 # SKILL: SK-W13-EN Line Editing and AI-Tell Removal (Native English) v0.1.2
 
 ## F1 Header block

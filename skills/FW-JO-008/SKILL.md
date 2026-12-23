@@ -1,3 +1,8 @@
+---
+name: fw-jo-008-east
+description: "Make one wanted action easy, attractive, social and timely with the Behavioural Insights Team's EAST. Use for bookings, forms, replies, payments and return visits that people put off."
+---
+
 # SKILL: FW-JO-008 EAST v0.1.0
 
 ## F1 Header block

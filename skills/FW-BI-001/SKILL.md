@@ -1,3 +1,8 @@
+---
+name: fw-bi-001-webb-young-idea-technique
+description: "Produce one idea for one stated problem with James Webb Young's five steps in order: gather, digest, let it rest, the idea arrives, shape it for use. Use when someone is stuck for an advertising or business idea and wants a step-by-step way to get one."
+---
+
 # SKILL: FW-BI-001 Webb Young, A Technique for Producing Ideas v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-ti-002-outcome-driven-innovation
+description: "Rate the outcomes customers want from a job by importance and satisfaction, after Anthony W. Ulwick, and find the unmet ones. Use when choosing what to improve from survey ratings."
+---
+
 # SKILL: FW-TI-002 Outcome-Driven Innovation (ODI) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-op-005-pretotyping
+description: "Test whether people want something with the cheapest possible imitation of it, after Alberto Savoia. Use before building, to get real behaviour rather than opinions."
+---
+
 # SKILL: FW-OP-005 Pretotyping (Savoia) v0.1.2
 
 ## F1 Header block

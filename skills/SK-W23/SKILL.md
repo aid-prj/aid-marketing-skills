@@ -1,3 +1,8 @@
+---
+name: sk-w23-case-study-writing
+description: "Write a case study only from recorded facts and permitted names, and list what was left out. Use when a finished job may be published. To ask for permission, use SK-B31."
+---
+
 # SKILL: SK-W23 Case Studies v0.1.3
 
 ## F1 Header block

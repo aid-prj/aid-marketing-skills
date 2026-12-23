@@ -1,3 +1,8 @@
+---
+name: fw-br-016-brand-boost-method
+description: "Choose from evidence which growth route a brand should try first (Communication, Fan or Future Boost), with a fact sheet and a check of what may be claimed, after ADK Marketing Solutions. Use when a brand has customer, fan or society evidence and must pick one route for a small trial."
+---
+
 # SKILL: FW-BR-016 Brand Boost Method v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-sc-009-generic-strategies
+description: "Choose one of Michael E. Porter's generic strategies (cost leadership, differentiation or focus) from evidence and see the signs of being stuck in the middle. Use when a business tries to be both cheap and special."
+---
+
 # SKILL: FW-SC-009 Generic Strategies (Porter) v0.1.2
 
 ## F1 Header block

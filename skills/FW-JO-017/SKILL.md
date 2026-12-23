@@ -1,3 +1,8 @@
+---
+name: fw-jo-017-see-think-do-care
+description: "Check whether content and measurement cover people at four levels of intent with Avinash Kaushik's See, Think, Do, Care. Use when all marketing aims at people ready to buy, or none does."
+---
+
 # SKILL: FW-JO-017 See-Think-Do-Care v0.1.3
 
 ## F1 Header block

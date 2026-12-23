@@ -1,3 +1,8 @@
+---
+name: sk-ex-ai-order
+description: "Put a small shop's work in order so that AI assistants and local search can recommend it: basics, local ads, customer voices, case stories, upkeep. Use when an owner asks how to be recommended by AI. Draft."
+---
+
 # SKILL: SK-EX-AI-ORDER Small-Shop Order of Work for AI Recommendations v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AI-ORDER-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing itself; it produces the run record of F3, and the reader makes the changes, runs the ads, and writes the posts by their own hand in their own accounts.

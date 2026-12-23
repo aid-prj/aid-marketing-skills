@@ -1,3 +1,8 @@
+---
+name: fw-br-018-brand-mantra
+description: "Compress an existing positioning into a three to five word internal brand mantra after Kevin Lane Keller, and screen one proposed action against it. Use when staff need a short phrase for what fits the brand. It is not an advertising tagline."
+---
+
 # SKILL: FW-BR-018 Keller, Brand Mantras v0.1.0
 
 ## F1 Header block

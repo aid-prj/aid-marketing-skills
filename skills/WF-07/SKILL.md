@@ -1,3 +1,8 @@
+---
+name: wf-07-workflow-07-reporting
+description: "Step 7 of the AID campaign workflow: report results against what was expected before launch, with limits. Use after a campaign has run."
+---
+
 # SKILL: WF-07 07 Reporting v0.1.2
 
 ## F1 Header block

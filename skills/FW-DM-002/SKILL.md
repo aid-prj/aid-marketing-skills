@@ -1,3 +1,8 @@
+---
+name: fw-dm-002-amazon-six-pager-and-pr-faq
+description: "Write a PR-FAQ or a six-page narrative memo for one decision, after Amazon's practice (Bezos, Bryar and Carr). Use when a proposal must be read and discussed in full rather than shown as slides. To start a product from the customer, use FW-OP-013."
+---
+
 # SKILL: FW-DM-002 Amazon Six-Pager and PR-FAQ v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-ad-consolidate
+description: "Merge many small Google Ads campaigns into one main campaign, then raise the budget in two phases. Use when a budget is split too thin across campaigns. Draft."
+---
+
 # SKILL: SK-EX-AD-CONSOLIDATE Google Ads Campaign Consolidation and Two-Phase Scaling v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-CONSOLIDATE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the consolidation plan and the scaling record, and the reader (or the operating seat under the reader's approval) makes the account changes, including every pause and budget move the plan calls for.

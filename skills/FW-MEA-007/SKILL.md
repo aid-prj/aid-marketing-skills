@@ -1,3 +1,8 @@
+---
+name: fw-mea-007-after-action-review
+description: "Review one finished event with the US Army's after-action review: what was meant to happen, what happened, why, what to keep and what to change. Use right after a launch, fair, sale or campaign."
+---
+
 # SKILL: FW-MEA-007 After-Action Review (AAR) v0.1.2
 
 ## F1 Header block

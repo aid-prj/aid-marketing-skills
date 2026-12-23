@@ -1,3 +1,8 @@
+---
+name: fw-op-006-van-westendorp-price-sensitivity
+description: "Find an acceptable price range by asking four questions about too cheap, cheap, expensive and too expensive (Van Westendorp). Use for a new product whose price nobody knows yet."
+---
+
 # FW-OP-006 skill v0.1.2: Van Westendorp Price Sensitivity Meter (PSM)
 
 - Framework: Van Westendorp Price Sensitivity Meter (PSM), FW-OP-006

@@ -1,3 +1,8 @@
+---
+name: fw-br-004-aaker-brand-equity
+description: "Read what is linked to a brand's name in David A. Aaker's five categories: loyalty, awareness, perceived quality, associations and other assets such as trademarks. Use for an overview of what a brand owns and where it is weak. It gives no money value."
+---
+
 # SKILL: FW-BR-004 Aaker Brand Equity Model v0.1.0
 
 ## F1 Header block

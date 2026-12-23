@@ -1,3 +1,8 @@
+---
+name: fw-dm-010-toyota-a3
+description: "Work through one problem on one page with Toyota's A3: background, current state, goal, analysis, countermeasures, plan and follow-up. Use when solving a work problem and getting agreement at the same time."
+---
+
 # FW-DM-010 Skill v0.1.0: Toyota A3 (A3 problem solving)
 
 ## F1. Header block

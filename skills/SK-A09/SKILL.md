@@ -1,3 +1,8 @@
+---
+name: sk-a09-headers-thumbnails-social-cards
+description: "Specify one header image, thumbnail or social card: what it shows, its words, order of importance and credit. Use before the image is made. It does not make the image."
+---
+
 # SKILL: SK-A09 Headers, thumbnails and social cards v0.2.2
 
 ## F1 Header block

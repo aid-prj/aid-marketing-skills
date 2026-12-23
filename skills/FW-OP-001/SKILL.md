@@ -1,3 +1,8 @@
+---
+name: fw-op-001-systematic-inventive-thinking
+description: "Create new versions of an existing product or service with Boyd and Goldenberg's five techniques: subtraction, division, multiplication, task unification and attribute dependency. Use when you want new ideas from what you already have."
+---
+
 # FW-OP-001 skill v0.1.2: Systematic Inventive Thinking (SIT)
 
 - Framework: Systematic Inventive Thinking (SIT), FW-OP-001

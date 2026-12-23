@@ -1,3 +1,8 @@
+---
+name: fw-dia-012-industry-evolution
+description: "Forecast how an industry's structure may change, after chapter 8 of Porter's Competitive Strategy, and list the signs to watch. Use for questions about where a trade is heading. For how profit is shared today, use FW-DIA-001."
+---
+
 # SKILL: FW-DIA-012 Industry Evolution v0.1.2
 
 ## F1 Header block

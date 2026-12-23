@@ -1,3 +1,8 @@
+---
+name: fw-op-004-concept-testing
+description: "Test a product idea with possible buyers before making it, after Ulrich and Eppinger: who to ask, how to show it, how to measure and forecast. Use when there is a concept but no product yet."
+---
+
 # SKILL: FW-OP-004 Concept Testing v0.1.2
 
 ## F1 Header block

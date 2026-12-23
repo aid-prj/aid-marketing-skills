@@ -1,3 +1,8 @@
+---
+name: sk-w11-en-substack-post-en
+description: "Prepare a Substack post for native English readers: title, section, body for email, Notes and close. Use for an English draft. For a Japanese writer, use SK-W11-JE."
+---
+
 # SKILL: SK-W11-EN Substack Posts (Native-English Variant) v0.1.3
 
 ## F1 Header block

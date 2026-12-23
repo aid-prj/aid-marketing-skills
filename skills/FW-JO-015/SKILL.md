@@ -1,3 +1,8 @@
+---
+name: fw-jo-015-zmot
+description: "Check what a buyer finds when looking something up before buying, after Jim Lecinski's Zero Moment of Truth. Use when customers research online first and you want to be present with the right answer."
+---
+
 # SKILL: FW-JO-015 ZMOT, Zero Moment of Truth v0.1.3
 
 ## F1 Header block

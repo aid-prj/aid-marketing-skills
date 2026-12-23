@@ -1,3 +1,8 @@
+---
+name: sk-b31-referrals-testimonials-case-studies
+description: "Ask one client for a referral, testimonial or case study and record exactly what they allow. Use after a finished job. To write the case study, use SK-W23."
+---
+
 # SKILL: SK-B31 Referrals, Testimonials and Case Studies v0.1.2
 
 ## F1 Header block

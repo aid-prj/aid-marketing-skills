@@ -1,3 +1,8 @@
+---
+name: wf-08-workflow-08-iteration
+description: "Step 8 of the AID campaign workflow: decide from the report what to change and which step to return to. Use after reporting."
+---
+
 # SKILL: WF-08 08 Iteration v0.4.2
 
 ## F1 Header block

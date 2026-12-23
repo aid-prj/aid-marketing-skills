@@ -1,3 +1,8 @@
+---
+name: fw-op-020-best-worst-scaling-maxdiff
+description: "Rank a list by asking people for the best and worst of small sets, after Louviere, Flynn and Marley. Use when everything gets high scores in a survey and you need real priorities."
+---
+
 # SKILL: FW-OP-020 Best-Worst Scaling (MaxDiff) v0.1.2
 
 ## F1 Header block

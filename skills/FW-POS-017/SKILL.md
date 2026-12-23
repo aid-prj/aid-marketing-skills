@@ -1,3 +1,8 @@
+---
+name: fw-pos-017-focus
+description: "Narrow a business to one word and one scope, after Al Ries, and name what to give up. Use when a shop or company sells too many things to too many people."
+---
+
 # SKILL: FW-POS-017 Focus (Al Ries) v0.1.2
 
 ## F1 Header block

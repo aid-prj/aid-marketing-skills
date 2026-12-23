@@ -1,3 +1,8 @@
+---
+name: fw-oqa-011-billing-accuracy
+description: "Measure how often and by how much invoices are wrong in one period, rank the causes and check for unbilled work. Use when customers complain about bills or money is missing."
+---
+
 # SKILL: FW-OQA-011 Billing (請求の正確さの測定) v0.1.2
 
 ## F1 Header block

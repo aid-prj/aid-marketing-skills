@@ -1,3 +1,8 @@
+---
+name: fw-br-003-keller-customer-based-brand-equity
+description: "Diagnose a brand block by block with Kevin Lane Keller's customer-based brand equity pyramid (salience, performance, imagery, judgments, feelings, resonance) and name the lowest block not yet built. Use when asking how strong a brand is in customers' minds and what to build next."
+---
+
 # SKILL: FW-BR-003 Keller, Customer-Based Brand Equity (CBBE) v0.1.0
 
 ## F1 Header block

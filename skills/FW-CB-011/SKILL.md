@@ -1,3 +1,8 @@
+---
+name: fw-cb-011-elaboration-likelihood-model
+description: "Decide whether one message should persuade by strong arguments or by simple cues, with Petty and Cacioppo's elaboration likelihood model. Use when judging how much an audience will think about a message and what to show them."
+---
+
 # SKILL: FW-CB-011 Elaboration Likelihood Model (ELM) v0.1.0
 
 ## F1 Header block

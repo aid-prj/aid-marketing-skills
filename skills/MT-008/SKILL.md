@@ -1,3 +1,8 @@
+---
+name: mt-008-insight-definition
+description: "Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no insight has been put into words."
+---
+
 # SKILL: MT-008 Insight definition (tension, friction, contradiction) v0.1.2
 
 ## F1 Header block

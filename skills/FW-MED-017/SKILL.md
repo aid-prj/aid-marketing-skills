@@ -1,3 +1,8 @@
+---
+name: fw-med-017-double-jeopardy
+description: "Read whether a brand's loyalty is normal for its size, after McPhee and Ehrenberg, and decide whether the problem is too few buyers. Use when someone wants a loyalty programme for a small brand."
+---
+
 # SKILL: FW-MED-017 Double Jeopardy v0.1.2
 
 ## F1 Header block

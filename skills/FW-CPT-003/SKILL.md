@@ -1,3 +1,8 @@
+---
+name: fw-cpt-003-branded-attribution
+description: "Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets are strong enough to use without the name."
+---
+
 # FW-CPT-003 Skill v0.1.3: Branded Attribution (Distinctive BAT cue measurement) (AID)
 
 Header block: FW ID FW-CPT-003. Framework name: Branded Attribution (Distinctive BAT cue measurement). Author credit, exact form: 出典：Cathal Gillen / Distinctive BAT「The DNA of Distinctive Brands」の Asset Recognition、Brand Attribution、Misattribution と BAT スコア（R+A-M、最大200）、および Distinctive BAT「Distinctive Brand Asset Grid」の4象限に基づく。本マスター第0節に資料を記録。Romaniuk の原典は未検証。 Skill version v0.1.3. Master: FW-CPT-003 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.

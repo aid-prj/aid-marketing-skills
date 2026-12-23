@@ -1,3 +1,8 @@
+---
+name: fw-pr-002-communication-design-for-video
+description: "Decide the brief and concept for one video before production: route, audience and meeting point, one change, claim and support, tasks for production. Use at the start of a video project. For a product demo plan, use FW-PR-004."
+---
+
 # SKILL: FW-PR-002 Communication Design for Video (CD for Video) v0.1.2
 
 ## F1 Header block

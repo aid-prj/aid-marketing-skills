@@ -1,3 +1,8 @@
+---
+name: fw-exp-007-conversion-lift
+description: "Design or read a conversion lift study with random test and control groups, after Gordon and co-authors. Use when asking how many sales an ad campaign really added."
+---
+
 # SKILL: FW-EXP-007 Conversion Lift v0.1.3
 
 ## F1 Header block

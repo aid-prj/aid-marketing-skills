@@ -1,3 +1,8 @@
+---
+name: fw-dm-013-scqa-opening
+description: "Write only the opening of a document as situation, complication, question and answer, after Barbara Minto. Use when a proposal or one-page plan starts badly and the reader does not see why it matters. For the whole structure, use FW-DM-005."
+---
+
 # SKILL: FW-DM-013 SCQA (導入の型) v0.1.1
 
 ## F1 Header block

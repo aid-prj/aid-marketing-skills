@@ -1,3 +1,8 @@
+---
+name: sk-b20-difficult-conversations
+description: "Give bad news early and plainly, with facts, effect and options. Use for delays, price rises, refusals or endings. If you made the mistake, use SK-B37; if the customer complains, use SK-B21."
+---
+
 # SKILL: SK-B20 Difficult Conversations and Bad News v0.1.3
 
 ## F1 Header block

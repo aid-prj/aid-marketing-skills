@@ -1,3 +1,8 @@
+---
+name: sk-b26-negotiation
+description: "Prepare and record a negotiation: mandate, facts, limits, walk-away point and trades. Use for price, terms or scope talks with a client or supplier."
+---
+
 # SKILL: SK-B26 Negotiation v0.1.2
 
 ## F1 Header block

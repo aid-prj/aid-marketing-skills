@@ -1,3 +1,8 @@
+---
+name: sk-ex-concept-7phase
+description: "Decide what a shop or service is, for whom and how it differs in seven phases, from market structure to a one-page concept story. Use when the concept itself is undecided. Draft."
+---
+
 # SKILL: SK-EX-CONCEPT-7PHASE 7-Phase Who/What Concept & Differentiation Playbook v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, deciding the concept; the thin rows batch under gap inventory item A10). Source: queue entry Q22-01, the row's only candidate (117 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-CONCEPT-7PHASE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader runs the interviews, the sizing, and the tests by their own hand and with AI help where the source assigns it.

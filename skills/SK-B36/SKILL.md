@@ -1,3 +1,8 @@
+---
+name: sk-b36-client-memory-hygiene
+description: "Check what is remembered about a client for source, age, contradictions and sensitive details before using it again. Use when returning to a client after a while or passing notes on."
+---
+
 # SKILL: SK-B36 Memory and Context Hygiene (Remembering the Client) v0.1.2
 
 ## F1 Header block

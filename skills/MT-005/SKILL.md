@@ -1,3 +1,8 @@
+---
+name: mt-005-constraint-closest-to-sales
+description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
+---
+
 # SKILL: MT-005 Diagnose from the constraint closest to sales (7 levels) v0.4.1
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-jo-010-dual-aisas
+description: "Separate the people who want to buy from those who want to share, with Dentsu's Dual AISAS, and find the missing link between the two flows. Use when a topic spreads on social media but sales do not follow, or the reverse."
+---
+
 # SKILL: FW-JO-010 Dual AISAS v0.1.0
 
 ## F1 Header block

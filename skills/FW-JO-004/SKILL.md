@@ -1,3 +1,8 @@
+---
+name: fw-jo-004-hierarchy-of-effects
+description: "Place an audience on Lavidge and Steiner's steps from awareness to purchase, find where most people are stuck and match the plan to that step. Use when asking whether to work on being known, liked, preferred or bought."
+---
+
 # SKILL: FW-JO-004 Hierarchy of Effects v0.1.0
 
 ## F1 Header block

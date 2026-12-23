@@ -1,3 +1,8 @@
+---
+name: fw-dm-014-rapid-daci-decision-roles
+description: "Assign who recommends, agrees, gives input, decides and carries out one decision, with RAPID (Rogers and Blenko) or DACI. Use when a decision is stuck or nobody knows who decides."
+---
+
 # SKILL: FW-DM-014 RAPID / DACI decision roles v0.1.0
 
 ## F1 Header block

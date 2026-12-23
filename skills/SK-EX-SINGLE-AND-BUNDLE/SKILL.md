@@ -1,3 +1,8 @@
+---
+name: sk-ex-single-and-bundle
+description: "Raise profit without discounts by a free-shipping threshold and a higher single price with the bundle price unchanged. Use for online sellers of goods people buy again. Draft."
+---
+
 # SKILL: SK-EX-SINGLE-AND-BUNDLE Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 7, pricing and offers in practice). Source: queue entry Q07-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-SINGLE-AND-BUNDLE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no price itself; it produces the pricing change record of F3, and the reader makes the changes in their own store. The source also serves Row 14 (selling online) in its own filing; it is built once here, in Row 7, as the queue files it.

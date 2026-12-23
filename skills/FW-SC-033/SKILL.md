@@ -1,3 +1,8 @@
+---
+name: fw-sc-033-adjacency-profit-from-the-core
+description: "Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or customer group."
+---
+
 # SKILL: FW-SC-033 Adjacency / Profit from the Core v0.1.2
 
 ## F1 Header block

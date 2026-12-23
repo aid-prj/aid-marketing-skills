@@ -1,3 +1,8 @@
+---
+name: fw-pos-009-coup-marketing-document-set
+description: "Rewrite an objective, put a decision on a one-page memo, check it against the overall blueprint and brief a partner, after Coup Marketing Company's documents. Use when a strategy must be carried through a team or agency."
+---
+
 # SKILL: FW-POS-009 Coup Marketing Items (the Coup document set) v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-cpt-014-copy-test-criterion-validation
+description: "Judge which ad test measures really go with sales, after Haley and Baldinger's ARF Copy Research Validity Project. Use when choosing between liking, recall, persuasion or other scores."
+---
+
 # SKILL: FW-CPT-014 Copy-test criterion validation (ARF Copy Research Validity Project) v0.1.0
 
 ## F1 Header block

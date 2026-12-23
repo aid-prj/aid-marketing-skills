@@ -1,3 +1,8 @@
+---
+name: fw-med-022-content-production-set
+description: "Plan a pair of articles from the same facts, one that starts from the reader's trouble and one that explains the framework, with samples, media and links. Use when one topic should reach both searchers and learners."
+---
+
 # SKILL: FW-MED-022 Content Production Set (the two article forms) v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-s17-moderation-and-crisis
+description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use SK-B21."
+---
+
 # SKILL: SK-S17 Moderation and Crisis Handling v0.1.2
 
 ## F1 Header block

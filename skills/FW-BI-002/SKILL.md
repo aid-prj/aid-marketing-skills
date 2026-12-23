@@ -1,3 +1,8 @@
+---
+name: fw-bi-002-creativity-templates
+description: "Choose a big idea by trying the creativity templates of Goldenberg, Mazursky and Solomon (such as pictorial analogy, extreme situation or consequence) on one product and one message. Use when an ad needs an idea and the message is already fixed."
+---
+
 # SKILL: FW-BI-002 Creativity Templates v0.1.2
 
 ## F1 Header block

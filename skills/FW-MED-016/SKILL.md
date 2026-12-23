@@ -1,3 +1,8 @@
+---
+name: fw-med-016-share-of-search
+description: "Compare how often people search for a brand and its rivals as a sign of demand, after Les Binet and James Hankins. Use when market share figures are missing or come too late."
+---
+
 # SKILL: FW-MED-016 Share of Search v0.1.2
 
 ## F1 Header block

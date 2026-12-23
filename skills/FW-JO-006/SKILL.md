@@ -1,3 +1,8 @@
+---
+name: fw-jo-006-com-b
+description: "Diagnose why a behaviour does not happen with COM-B (capability, opportunity, motivation), after Michie, van Stralen and West, and choose fitting types of action. Use when people know about something and still do not do it."
+---
+
 # SKILL: FW-JO-006 COM-B v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-creative-review
+description: "Review one week's ads and posts, winners first, score them on eight dimensions and brief next week's versions. Use as a weekly meeting on creative work. Draft."
+---
+
 # SKILL: SK-EX-CREATIVE-REVIEW Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-CREATIVE-REVIEW-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill runs no review itself; it produces the review record of F3, and the reader holds the review and writes next week's pieces.

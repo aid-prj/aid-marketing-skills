@@ -1,3 +1,8 @@
+---
+name: mt-012-brand-holotype-check
+description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype and list what to mend. Use to review a finished definition. To write one, use FW-BR-001."
+---
+
 # SKILL: MT-012 Brand Holotype 8-element check v0.1.0
 
 ## F1 Header block

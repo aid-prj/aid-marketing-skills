@@ -1,3 +1,8 @@
+---
+name: fw-op-024-pay-what-you-want
+description: "Judge and set up a pay-what-you-want offer with its conditions and measurement. Use when an event, museum, café or creator thinks of letting people choose the price."
+---
+
 # FW-OP-024 skill v0.1.2: Pay What You Want
 
 - Framework: Pay What You Want (PWYW), FW-OP-024

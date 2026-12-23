@@ -1,3 +1,8 @@
+---
+name: sk-w27-structural-editing
+description: "Edit the structure of a draft: order, argument, what is missing and what does not belong. Use before line editing."
+---
+
 # SKILL: SK-W27 Structural Editing (Developmental Edit) v0.1.2
 
 ## F1 Header block

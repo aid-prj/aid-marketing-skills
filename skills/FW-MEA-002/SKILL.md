@@ -1,3 +1,8 @@
+---
+name: fw-mea-002-incrementality
+description: "Measure what an activity really added compared with doing nothing, with its cost per extra result. Use when reports show many sales from ads but some would have come anyway."
+---
+
 # SKILL: FW-MEA-002 Incrementality v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-lp-blueprint
+description: "Lay out and write a landing page in a fixed order: four-part hero, then fifteen blocks. Use when you need the text and structure of one sales page. To build the page as code from an image, use SK-EX-LP5. Draft."
+---
+
 # SKILL: SK-EX-LP-BLUEPRINT 834-Word Landing Page Section Blueprint v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 2, the shop front online). Source: queue entry Q02-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LP-BLUEPRINT-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces one landing page section plan, the copy written into it, and its run record. It is the copy-structure complement to SK-EX-LP5 (the Row 2 build survivor): that skill builds the page, this one decides what each section of the page says and in what order.

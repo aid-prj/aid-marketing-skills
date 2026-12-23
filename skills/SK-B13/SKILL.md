@@ -1,3 +1,8 @@
+---
+name: sk-b13-recognition
+description: "Thank or praise a person for one specific contribution, with a check on permission and channel. Use for staff, partners and customers who helped."
+---
+
 # SKILL: SK-B13 Making People Feel Appreciated (Recognition) v0.1.2
 
 ## F1 Header block

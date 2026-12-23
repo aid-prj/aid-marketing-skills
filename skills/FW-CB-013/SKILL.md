@@ -1,3 +1,8 @@
+---
+name: fw-cb-013-ipa-effectiveness-brief
+description: "Write an effectiveness brief after Les Binet and Peter Field that keeps long-term brand building and short-term activation apart, with evidence and a balanced scorecard. Use when setting goals and budget balance for a campaign."
+---
+
 # SKILL: FW-CB-013 IPA Effectiveness Brief (Binet & Field) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-exp-009-trimmed-match
+description: "Estimate return on ad spend from paired areas with the trimmed match method of Chen and Au, which drops the most unusual pairs. Use to analyse a geo experiment with few or uneven regions."
+---
+
 # SKILL: FW-EXP-009 Trimmed Match v0.1.0
 
 ## F1 Header block

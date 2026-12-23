@@ -1,3 +1,8 @@
+---
+name: fw-bi-019-design-thinking
+description: "Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or experience for real users with a small, quick test. For a whole project from discovery to delivery, use FW-PR-015."
+---
+
 # SKILL: FW-BI-019 Design Thinking (d.school five-mode model) v0.1.0
 
 ## F1 Header block

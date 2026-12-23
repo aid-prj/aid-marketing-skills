@@ -1,3 +1,8 @@
+---
+name: sk-w14-en-fact-checking-en
+description: "Trace every claim, number and quotation in an English draft to its source and mark what fails. Use before publishing. If the draft came from Japanese, use SK-W14-JE."
+---
+
 # SKILL: SK-W14-EN Fact-Checking and Citations (Native English) v0.1.2
 
 ## F1 Header block

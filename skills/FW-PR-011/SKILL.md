@@ -1,3 +1,8 @@
+---
+name: fw-pr-011-google-abcd
+description: "Audit one YouTube ad on Google's ABCD: attract, brand, connect, direct. Use for a finished or drafted video ad with one goal."
+---
+
 # SKILL: FW-PR-011 Google ABCD v0.1.2
 
 ## F1 Header block

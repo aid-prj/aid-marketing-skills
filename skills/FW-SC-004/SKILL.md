@@ -1,3 +1,8 @@
+---
+name: fw-sc-004-morioka-4s
+description: "Test one stated strategy on Tsuyoshi Morioka's four points: selective, sufficient, sustainable and synchronized with the company's strengths. Use as a quick check before resources are committed."
+---
+
 # SKILL: FW-SC-004 Morioka 4S v0.1.2
 
 ## F1 Header block

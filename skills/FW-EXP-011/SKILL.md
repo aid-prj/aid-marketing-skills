@@ -1,3 +1,8 @@
+---
+name: fw-exp-011-cuped
+description: "Make an A/B test more precise with data from before it began, by the CUPED method of Deng, Xu, Kohavi and Walker. Use when an experiment has past data for the same users and the result is too noisy."
+---
+
 # SKILL: FW-EXP-011 CUPED v0.1.0
 
 ## F1 Header block

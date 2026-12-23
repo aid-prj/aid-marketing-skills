@@ -1,3 +1,8 @@
+---
+name: sk-w19-en-framework-explainer-en
+description: "Write an article that teaches one checked marketing framework to native English readers without distorting it. Use for educational posts. For a Japanese writer, use SK-W19-JE."
+---
+
 # SKILL: SK-W19-EN Framework Explainers (Teaching Writing), Native-English Variant v0.1.2
 
 ## F1 Header block

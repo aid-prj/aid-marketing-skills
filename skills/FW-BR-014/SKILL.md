@@ -1,3 +1,8 @@
+---
+name: fw-br-014-humankind
+description: "Set a brand's human purpose and specify and score one Act that serves it, after Leo Burnett's HumanKind. Use when judging whether a campaign or action really changes people's behaviour rather than only advertising."
+---
+
 # SKILL: FW-BR-014 HumanKind v0.1.0
 
 ## F1 Header block

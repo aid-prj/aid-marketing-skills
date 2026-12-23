@@ -1,3 +1,8 @@
+---
+name: fw-bi-003-disruption
+description: "Write a Disruption statement after Jean-Marie Dru (TBWA): list the category's conventions, pick one to break, state the vision and the disruptive idea. Use when every competitor looks and talks the same and a brand wants to break one rule on purpose."
+---
+
 # SKILL: FW-BI-003 Disruption v0.1.3
 
 ## F1 Header block

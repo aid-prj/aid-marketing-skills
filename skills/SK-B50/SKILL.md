@@ -1,3 +1,8 @@
+---
+name: sk-b50-reviews-and-ratings
+description: "Handle one review: reply, ask for one fairly, or hold or refuse. Use for good and bad reviews on maps, shops and skill sites."
+---
+
 # SKILL: SK-B50 Reviews and Ratings v0.1.3
 
 ## F1 Header block

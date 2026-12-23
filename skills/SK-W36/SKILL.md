@@ -1,3 +1,8 @@
+---
+name: sk-w36-english-from-japanese-thinking
+description: "Draft English from a Japanese writer's thoughts, translate it back as a check, and keep only what the writer can defend. Use to write something new in English. For a finished Japanese text, use SK-W18."
+---
+
 # SKILL: SK-W36 English Drafting from Japanese Thinking (JE only) v0.1.3
 
 ## F1 Header block

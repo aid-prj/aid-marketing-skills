@@ -1,3 +1,8 @@
+---
+name: fw-mb-019-seizing-the-white-space
+description: "Design or test a new business model with Johnson's four parts: customer value, profit formula, key resources and key processes. Use when an opportunity does not fit the way the business works today."
+---
+
 # FW-MB-019 Skill v0.1.2: Seizing the White Space (Johnson)
 
 ## F1. Header block

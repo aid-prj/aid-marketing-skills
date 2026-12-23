@@ -1,3 +1,8 @@
+---
+name: wf-03-workflow-03-creative
+description: "Step 3 of the AID campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed."
+---
+
 # SKILL: WF-03 03 Creative v0.4.2
 
 ## F1 Header block

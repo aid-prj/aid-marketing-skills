@@ -1,3 +1,8 @@
+---
+name: fw-ad-022-vignelli-canon
+description: "Direct one design piece by Massimo Vignelli's Canon: discipline, few typefaces, clear hierarchy, grid and restraint. Use when a layout has too many fonts, sizes or decorations and needs a simple, timeless direction."
+---
+
 # SKILL: FW-AD-022 The Vignelli Canon v0.1.0
 
 ## F1 Header block

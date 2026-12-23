@@ -1,3 +1,8 @@
+---
+name: fw-op-015-good-better-best-tiering
+description: "Design two or three versions of one offer at different prices, after Rafi Mohammed, with clear reasons to choose each. Use for service plans, menus and packages."
+---
+
 # SKILL: FW-OP-015 Good-Better-Best tiering / versioning (Mohammed) v0.1.1
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: mt-019-behaviour-first-kpi-rules
+description: "Choose a final measure that counts what people do, not how often something was shown, and say how to count it. Use when a report is full of views and likes."
+---
+
 # SKILL: MT-019 Behaviour-first KPI rules v0.1.2
 
 ## F1 Header block

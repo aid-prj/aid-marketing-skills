@@ -1,3 +1,8 @@
+---
+name: fw-mea-015-balanced-scorecard
+description: "Set measures for a strategy from four views: financial, customer, internal processes, learning and growth, after Kaplan and Norton. Use when a business is run on sales figures alone."
+---
+
 # SKILL: FW-MEA-015 Balanced Scorecard v0.1.2
 
 ## F1 Header block

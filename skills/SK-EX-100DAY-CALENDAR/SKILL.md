@@ -1,3 +1,8 @@
+---
+name: sk-ex-100day-calendar
+description: "Plan a month of marketing for one offer in seven steps with an AI assistant, from the offer page to a checked first week. Use when a small business wants one plan to follow. Draft."
+---
+
 # SKILL: SK-EX-100DAY-CALENDAR Plan a Month of Marketing with Claude v0.2 (DRAFT)
 
 Status: DRAFT v0.2, built 2026-12-21 as the judge-and-fix rebuild of v0.1. v0.1 failed independent fidelity judging on a fabricated pin and an invented technique (see fidelity-verdict-independent-SK-EX-100DAY-CALENDAR.md, Round 1); v0.2 is rebuilt wholly from the real held source for queue entry Q03-07, pinned at F2. Source: queue entry Q03-07 (Conversions Batch A, Row 3, social posting; also serves Row 9 and Row 6). The source is an X Article; its prompt texts appear as images and are not transcribed in the held record, so this skill teaches the file setup, the core split, the 7 steps, and the weekly routine, and invents no prompt text. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.

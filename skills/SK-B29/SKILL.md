@@ -1,3 +1,8 @@
+---
+name: sk-b29-client-health-monitoring
+description: "Watch one existing client's records on delivery, replies, payment and agreed measures for signs of trouble. Use for a regular look at current clients."
+---
+
 # SKILL: SK-B29 Client Health Monitoring v0.1.2
 
 ## F1 Header block

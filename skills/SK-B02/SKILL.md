@@ -1,3 +1,8 @@
+---
+name: sk-b02-honesty-and-ai-disclosure
+description: "Check a text for promises, hidden facts and undisclosed AI use, and give honest wording. Use for customer-facing pages and messages. For ads and sponsored posts under platform rules, use SK-S15."
+---
+
 # SKILL: SK-B02 Safety, Honesty and AI Disclosure v0.1.3
 
 ## F1 Header block

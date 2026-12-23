@@ -1,3 +1,8 @@
+---
+name: sk-s15-platform-disclosure-rules
+description: "Check a post for sponsorship, gifts or hidden advertising against platform and stealth-marketing rules, and give the disclosure wording. Use for PR posts, affiliate links and influencer work."
+---
+
 # SKILL: SK-S15 Platform Policy, Disclosure and Stealth-Marketing Rules v0.1.3
 
 ## F1 Header block

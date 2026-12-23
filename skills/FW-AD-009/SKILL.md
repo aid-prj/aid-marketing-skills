@@ -1,3 +1,8 @@
+---
+name: fw-ad-009-idea-led-craft
+description: "Give craft direction for one piece or set so every visual and verbal choice serves one idea: message, insight, central idea, craft table, what to cut, and whether it travels to other formats. Use when a design looks good but its idea is unclear, or before briefing a designer."
+---
+
 # SKILL: FW-AD-009 Idea-Led Craft v0.1.0
 
 ## F1 Header block

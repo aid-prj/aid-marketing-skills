@@ -1,3 +1,8 @@
+---
+name: sk-gbp-playbook
+description: "Improve a shop's Google Business Profile in five parts: baseline, profile, reviews, weekly posts and website. Use when a local business wants to be found on Google Maps. Draft."
+---
+
 # SKILL: SK-GBP-PLAYBOOK Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 1, getting found). Survivor source: queue entry Q01-01. Fidelity self-check written beside this file (fidelity-self-check-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing itself; it produces the run record of F3, and the reader makes the profile changes and posts by their own hand in their own Google account.

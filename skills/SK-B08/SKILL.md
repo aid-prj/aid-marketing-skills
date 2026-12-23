@@ -1,3 +1,8 @@
+---
+name: sk-b08-problem-framing
+description: "Define what a project's problem is and is not, what would count as solved and what is in scope. Use when a client asks for a solution before the problem is clear."
+---
+
 # SKILL: SK-B08 Problem Framing and Project Definition v0.1.3
 
 ## F1 Header block

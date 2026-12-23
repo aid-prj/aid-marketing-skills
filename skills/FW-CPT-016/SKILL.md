@@ -1,3 +1,8 @@
+---
+name: fw-cpt-016-neurophysiological-measures
+description: "Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one person's feeling or of sales. For brain scans, use FW-CPT-009."
+---
+
 # FW-CPT-016 Skill v0.1.3: Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)
 
 Header: FW-CPT-016, Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG), framework, Creative Pre-Test stage. Credit: Venkatraman et al. (2015); Bell et al. (2018, marked secondary, facial EMG only), as pinned in the Master. Skill version v0.1.3. Master: FW-CPT-016 Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).

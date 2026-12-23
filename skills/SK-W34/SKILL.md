@@ -1,3 +1,8 @@
+---
+name: sk-w34-public-changelog
+description: "Write public update notes that say what changed, for whom, and what does not work yet. Use when a product, page or tool gets a new version."
+---
+
 # SKILL: SK-W34 Public Changelogs and Update Notes v0.1.3
 
 ## F1 Header block

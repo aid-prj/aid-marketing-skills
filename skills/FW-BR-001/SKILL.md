@@ -1,7 +1,8 @@
 ---
 name: fw-br-001-brand-holotype
-description: Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision by AID, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged).
-version: 1.9.3
+description: "Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision by AID, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged)."
+metadata:
+  version: "1.9.3"
 ---
 
 # [v1.9.0 MANDATORY MASTER STRUCTURE, FIXED PARTS (F1-F12) & SELF-CHECK GATE, WITH v1.8.0 RENDERING OVERRIDE (SECTION R), v1.8.1 DECISION HAND-OFF OVERRIDE (SECTION R2), AND v1.9.0 SEPARATION OVERRIDE (SECTION S)]

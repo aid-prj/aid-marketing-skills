@@ -1,3 +1,8 @@
+---
+name: fw-dm-026-boss-agreement-kit
+description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
+---
+
 # FW-DM-026 Boss-Agreement Kit （上司の合意キット）, skill v0.1.2
 
 - ID: FW-DM-026

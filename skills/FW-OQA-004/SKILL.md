@@ -1,3 +1,8 @@
+---
+name: fw-oqa-004-kaizen
+description: "Improve one work process in small steps after Masaaki Imai: standard, waste seen on site, small cycles, new standard. Use for daily operations that are slow, wasteful or uneven."
+---
+
 # SKILL: FW-OQA-004 Kaizen v0.1.3
 
 ## F1 Header block

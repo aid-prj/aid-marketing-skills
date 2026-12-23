@@ -1,3 +1,8 @@
+---
+name: fw-exp-016-uplift-modeling
+description: "Find who buys because of a contact and who would buy anyway, with uplift models. Use when choosing whom to send coupons or calls, if data from a randomised campaign exist."
+---
+
 # SKILL: FW-EXP-016 Uplift Modeling v0.1.0
 
 ## F1 Header block

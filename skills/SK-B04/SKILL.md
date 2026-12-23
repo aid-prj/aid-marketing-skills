@@ -1,3 +1,8 @@
+---
+name: sk-b04-discovery-interview
+description: "Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job."
+---
+
 # SKILL: SK-B04 Discovery Interviews (Asking the Right Questions) v0.1.3
 
 ## F1 Header block

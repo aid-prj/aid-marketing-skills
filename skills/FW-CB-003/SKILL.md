@@ -1,3 +1,8 @@
+---
+name: fw-cb-003-get-who-to-by
+description: "Write a one-line communication brief as GET, WHO, TO, BY, after BBDO's Martyn Straw. Use when briefing one ad, post or campaign to one audience quickly and clearly."
+---
+
 # SKILL: FW-CB-003 Get, Who, To, By v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-price-ladder
+description: "Arrange goods so that cheap items stop passers-by and high-priced items carry sales. Use for market stalls, pop-up shops and small retail. Draft."
+---
+
 # SKILL: SK-EX-PRICE-LADDER Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items) v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 7, pricing and offers in practice). Source: queue entry Q07-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-PRICE-LADDER-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and stocks nothing itself; it produces the lineup record of F3, and the reader stocks their own booth or shelf. The source also serves Row 5 (flyers and print, in-person booths) in its own filing; it is built once here, in Row 7, as the queue files it.

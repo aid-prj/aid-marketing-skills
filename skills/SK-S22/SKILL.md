@@ -1,3 +1,8 @@
+---
+name: sk-s22-scheduled-queue-qa
+description: "Check a batch of approved posts before they go out: images, links, language, credits and times. Use for a posting queue. For a single article, use SK-A16."
+---
+
 # SKILL: SK-S22 Scheduling Operations and Queue QA v0.1.2
 
 ## F1 Header block

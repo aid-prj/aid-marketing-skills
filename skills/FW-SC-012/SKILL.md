@@ -1,3 +1,8 @@
+---
+name: fw-sc-012-who-what-how
+description: "Settle who the brand is for, what it promises and how it delivers, in P&G's order, and name every item that does not follow the promise. Use for a one-page brand plan or before a product or package change."
+---
+
 # SKILL: FW-SC-012 P&G Who, What, and How v0.1.2
 
 ## F1 Header block

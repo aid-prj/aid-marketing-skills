@@ -1,3 +1,8 @@
+---
+name: sk-s13-trend-and-news-use
+description: "Decide whether a trend or news item may be used in a post: real connection, facts, possible harm. Use before reacting to something in the news."
+---
+
 # SKILL: SK-S13 Trend and News Use v0.1.3
 
 ## F1 Header block

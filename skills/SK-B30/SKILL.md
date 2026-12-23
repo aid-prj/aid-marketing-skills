@@ -1,3 +1,8 @@
+---
+name: sk-b30-renewals-and-expansion
+description: "Prepare a talk about renewing or extending a contract from the results against what was agreed, with an honest price. Use before a contract ends."
+---
+
 # SKILL: SK-B30 Renewals and Expansion v0.1.2
 
 ## F1 Header block

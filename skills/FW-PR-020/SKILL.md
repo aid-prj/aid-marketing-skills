@@ -1,3 +1,8 @@
+---
+name: fw-pr-020-contrast-affinity-visual-progression
+description: "Plan how the pictures of a scene or series build and release intensity through contrast and affinity, after Bruce Block. Use for videos, slide shows or image series that feel flat."
+---
+
 # SKILL: FW-PR-020 Contrast, Affinity and Visual Progression v0.1.2
 
 ## F1 Header block

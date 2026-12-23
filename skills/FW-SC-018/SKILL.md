@@ -1,3 +1,8 @@
+---
+name: fw-sc-018-strategy-as-a-story
+description: "Check whether the parts of a strategy cause one another and lead to lasting profit, after Ken Kusunoki, including the critical core that rivals find foolish. Use when a plan is a list of separate good ideas."
+---
+
 # SKILL: FW-SC-018 Competitive Strategy as a Story v0.1.2
 
 ## F1 Header block

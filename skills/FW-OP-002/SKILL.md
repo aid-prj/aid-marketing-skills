@@ -1,3 +1,8 @@
+---
+name: fw-op-002-ten-types-of-innovation
+description: "Check a business against ten types of innovation, from profit model to customer engagement, and find where it could be new besides the product. Use when innovation means only new products."
+---
+
 # FW-OP-002 skill v0.1.2: Ten Types of Innovation
 
 - Framework: Ten Types of Innovation, FW-OP-002

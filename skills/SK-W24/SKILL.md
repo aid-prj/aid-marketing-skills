@@ -1,3 +1,8 @@
+---
+name: sk-w24-writing-with-numbers
+description: "Check and rewrite sentences with statistics so that size, source and uncertainty are right. Use for articles and reports with figures."
+---
+
 # SKILL: SK-W24 Writing with Numbers (Stats in Prose) v0.1.3
 
 ## F1 Header block

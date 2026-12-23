@@ -1,3 +1,8 @@
+---
+name: fw-pr-014-story-spine
+description: "Build a short story from true facts in Kenn Adams's eight lines, each caused by the one before. Use for founder stories, customer stories and short videos."
+---
+
 # SKILL: FW-PR-014 Story Spine v0.1.2
 
 ## F1 Header block

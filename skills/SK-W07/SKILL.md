@@ -1,3 +1,8 @@
+---
+name: sk-w07-note-long-form-article-ja
+description: "Write the full text of a long Japanese article for note, with rhythm, examples and an ending that leads to one action. Use when the facts and outline are ready. For format and settings on note, use FW-MED-020."
+---
+
 # SKILL: SK-W07 note Long-Form Articles (JA) v0.1.2
 
 ## F1 Header block

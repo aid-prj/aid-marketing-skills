@@ -1,3 +1,8 @@
+---
+name: fw-mb-006-jobs-based-competition
+description: "List everything a customer could use for the same job, after Clayton M. Christensen: rivals in and outside the category, workarounds and doing nothing. Use when asking who the real competitors are."
+---
+
 # SKILL: FW-MB-006 Jobs-Based Competition v0.1.2
 
 ## F1 Header block

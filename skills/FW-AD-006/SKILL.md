@@ -1,3 +1,8 @@
+---
+name: fw-ad-006-visual-rhetoric
+description: "Judge one finished picture or ad for one named lay audience with Sonja K. Foss's visual rhetoric: does it qualify, what is presented and suggested, what function it has, and how well it serves it. Use when asking what an existing image communicates and whether it does its job."
+---
+
 # SKILL: FW-AD-006 Visual Rhetoric v0.1.4
 
 ## F1 Header block

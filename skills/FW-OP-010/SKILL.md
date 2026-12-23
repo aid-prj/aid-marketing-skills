@@ -1,3 +1,8 @@
+---
+name: fw-op-010-obppc
+description: "Plan a product range by occasion, brand, package, price and channel (OBPPC), after The Coca-Cola Company. Use when the same product sells in different places, sizes and moments."
+---
+
 # SKILL: FW-OP-010 OBPPC v0.1.3
 
 ## F1 Header block

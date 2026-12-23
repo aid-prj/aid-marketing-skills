@@ -1,3 +1,8 @@
+---
+name: fw-dm-006-investment-memo
+description: "Write a memo that recommends an investment or spending: what it solves, numbers with sources, alternatives, risks and what to check before deciding. Use when asking a boss, bank or partner for money."
+---
+
 # FW-DM-006 Skill v0.1.0: Investment Memo
 
 ## F1. Header block

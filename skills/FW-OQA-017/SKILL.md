@@ -1,3 +1,8 @@
+---
+name: fw-oqa-017-theory-of-constraints
+description: "Find the one bottleneck that limits a system and make everything serve it, after Eliyahu M. Goldratt's five focusing steps. Use when everyone is busy and output does not grow."
+---
+
 # SKILL: FW-OQA-017 Theory of Constraints / Five Focusing Steps v0.1.2
 
 ## F1 Header block

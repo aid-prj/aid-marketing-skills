@@ -1,3 +1,8 @@
+---
+name: fw-cn-028-ogilvy-on-advertising-print
+description: "Specify or audit one print ad by David Ogilvy's reported evidence on headline, picture, body copy, layout and type, after the homework, positioning and promise are settled. Use for newspaper, magazine, poster or flyer ads."
+---
+
 # SKILL: FW-CN-028 Ogilvy on Advertising, copy and layout evidence (David Ogilvy) v0.1.3
 
 ## F1 Header block

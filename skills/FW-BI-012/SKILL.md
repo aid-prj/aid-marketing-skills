@@ -1,3 +1,8 @@
+---
+name: fw-bi-012-product-truth-big-idea
+description: "Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it is made that could carry the ad. It writes no finished copy."
+---
+
 # SKILL: FW-BI-012 Product Truth (Big Idea) v0.1.0
 
 ## F1 Header block

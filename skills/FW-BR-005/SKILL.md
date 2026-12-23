@@ -1,3 +1,8 @@
+---
+name: fw-br-005-brand-relationship-spectrum
+description: "Decide how two or more brand names in one business should relate, with Aaker and Joachimsthaler's brand relationship spectrum: one master brand, sub-brands, endorsed brands or separate brands. Use when naming a new line, shop or acquired business and deciding how visible the main name should be."
+---
+
 # SKILL: FW-BR-005 Brand Relationship Spectrum v0.1.0
 
 ## F1 Header block

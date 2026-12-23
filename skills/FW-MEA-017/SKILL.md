@@ -1,3 +1,8 @@
+---
+name: fw-mea-017-customer-equity-cohort-payback
+description: "Work out how long one group of new customers takes to pay back its cost and what it is worth over time, after Blattberg and Deighton. Use when deciding how much to spend on winning customers or on keeping them."
+---
+
 # SKILL: FW-MEA-017 Customer Equity (CLV-CAC cohort payback) v0.1.2
 
 ## F1 Header block

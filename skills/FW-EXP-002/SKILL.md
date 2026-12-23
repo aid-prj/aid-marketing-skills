@@ -1,3 +1,8 @@
+---
+name: fw-exp-002-geo-experiments
+description: "Design a test that runs ads in some areas and not in others, after Vaver, Koehler and Au, with a check of precision before it starts. Use when people cannot be split one by one but regions can."
+---
+
 # SKILL: FW-EXP-002 Geo Experiments v0.1.2
 
 ## F1 Header block

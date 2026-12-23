@@ -1,3 +1,8 @@
+---
+name: sk-ex-local-seo-blog
+description: "Plan search terms, page roles and blog articles for a small local business that competes with big portals. Use when portals fill the first page. Draft."
+---
+
 # SKILL: SK-EX-LOCAL-SEO-BLOG Small Local-Business SEO & Blog Procedure Against Giant Portals v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 29, getting found beyond the neighbourhood; the thin rows batch under gap inventory item A10). Source: queue entry Q29-01, the row's more saved candidate (278 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LOCAL-SEO-BLOG-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing on any site itself; it produces the run record of F3, and the reader does the searches, the mapping, and the page work by their own hand.

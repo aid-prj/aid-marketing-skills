@@ -1,3 +1,8 @@
+---
+name: fw-bi-005-lateral-thinking
+description: "Generate new ideas for one focus with Edward de Bono's lateral thinking: name the current pattern, challenge its assumptions, run deliberate operations and list candidates. Use when obvious answers keep coming back. It selects nothing."
+---
+
 # SKILL: FW-BI-005 Lateral Thinking v0.1.0
 
 ## F1 Header block

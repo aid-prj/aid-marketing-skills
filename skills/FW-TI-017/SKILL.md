@@ -1,3 +1,8 @@
+---
+name: fw-ti-017-means-end-laddering
+description: "Trace from a product's features to what people value in life by asking why it matters, after Jonathan Gutman. Use with interviews, to find the deeper reason behind a preference."
+---
+
 # SKILL: FW-TI-017 Means-End Chain and Laddering v0.1.3
 
 ## F1 Header block

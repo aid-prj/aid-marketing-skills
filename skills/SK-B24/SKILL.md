@@ -1,3 +1,8 @@
+---
+name: sk-b24-presenting-results
+description: "Check and prepare a presentation of results and a recommendation so that each statement matches the evidence. Use before reporting to a client or boss."
+---
+
 # SKILL: SK-B24 Presenting Results and Recommendations v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-ad-creative-research
+description: "Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Draft."
+---
+
 # SKILL: SK-EX-AD-CREATIVE-RESEARCH Competitor Top-Ad and Customer-Quote Creative Research v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-06. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-CREATIVE-RESEARCH-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill is research only: it changes no ad account, collects nothing paid, and writes no ad copy; it produces the research record from which the reader approves or edits creative ideas.

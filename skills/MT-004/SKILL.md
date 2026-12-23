@@ -1,3 +1,8 @@
+---
+name: mt-004-objective-discovery
+description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
+---
+
 # SKILL: MT-004 Objective Discovery (SMART/SMAC) v0.1.0
 
 ## F1 Header block

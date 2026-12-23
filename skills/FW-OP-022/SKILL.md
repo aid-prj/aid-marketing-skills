@@ -1,3 +1,8 @@
+---
+name: fw-op-022-price-waterfall
+description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
+---
+
 # FW-OP-022 skill v0.1.2: Price Waterfall
 
 - Framework: Price Waterfall (the pocket price waterfall), FW-OP-022

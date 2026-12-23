@@ -1,3 +1,8 @@
+---
+name: sk-b47-pre-purchase-questions-and-quotes
+description: "Answer a question before purchase and draft a custom quote, or say why there is none. Use for messages on selling and skill sites and inquiry forms."
+---
+
 # SKILL: SK-B47 Pre-purchase Questions and Custom Quote Replies v0.1.3
 
 ## F1 Header block

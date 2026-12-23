@@ -1,3 +1,8 @@
+---
+name: fw-cb-008-storybrand-sb7
+description: "Structure a message as a story where the customer is the hero, with Donald Miller's StoryBrand: character, problem, guide, plan, call to action, failure, success. Use for a website, talk or leaflet whose message is muddled."
+---
+
 # SKILL: FW-CB-008 StoryBrand (SB7) v0.1.0
 
 ## F1 Header block

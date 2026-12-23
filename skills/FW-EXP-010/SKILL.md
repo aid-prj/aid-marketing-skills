@@ -1,3 +1,8 @@
+---
+name: fw-exp-010-switchback-experiments
+description: "Design a test that switches one unit on and off over time, after Bojinov, Simchi-Levi and Zhao. Use for a single shop, app or market where everyone is affected at once, such as delivery fees or opening hours."
+---
+
 # SKILL: FW-EXP-010 Switchback Experiments v0.1.0
 
 ## F1 Header block

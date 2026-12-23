@@ -1,3 +1,8 @@
+---
+name: fw-ti-022-lead-user-method
+description: "Find people who are ahead of a trend and already solve the problem for themselves, after Eric von Hippel, and develop ideas with them. Use when looking for new product ideas outside the company."
+---
+
 # SKILL: FW-TI-022 Lead-user research / Lead User Method v0.1.2
 
 ## F1 Header block

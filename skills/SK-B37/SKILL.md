@@ -1,3 +1,8 @@
+---
+name: sk-b37-error-recovery-and-apology
+description: "Own up to a mistake with a specific apology, a checked fix and prevention. Use when you or your business made the error."
+---
+
 # SKILL: SK-B37 Error Recovery and Apology v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-w15-en-seo-writing-en
+description: "Shape an English article for Medium or Substack to what people search for: intent, title, opening and structure. Use for native English writing. For a Japanese writer, use SK-W15-JE."
+---
+
 # SKILL: SK-W15-EN SEO Writing (search intent and on-page), native-English variant, for Medium and Substack v0.1.3
 
 ## F1 Header block

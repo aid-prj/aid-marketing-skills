@@ -1,3 +1,8 @@
+---
+name: fw-dm-020-wardley-mapping
+description: "Draw a map of the parts a service depends on, how visible each is to the user and how mature it is, after Simon Wardley. Use when deciding what to build, buy or outsource. It produces only the map."
+---
+
 # FW-DM-020 Skill v0.1.3: Wardley Mapping (Simon Wardley)
 
 ## F1. Header block

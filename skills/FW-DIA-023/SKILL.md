@@ -1,3 +1,8 @@
+---
+name: fw-dia-023-market-sensing-and-customer-linking
+description: "Audit how well an organisation notices changes in its market and keeps close ties with customers, after George S. Day. Use when a business is often surprised by customers or rivals."
+---
+
 # SKILL: FW-DIA-023 Market-sensing and customer-linking capability audit v0.1.0
 
 ## F1 Header block

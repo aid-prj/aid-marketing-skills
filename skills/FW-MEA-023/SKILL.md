@@ -1,3 +1,8 @@
+---
+name: fw-mea-023-small-n-measurement
+description: "Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a change helped."
+---
+
 # SKILL: FW-MEA-023 Small-N Measurement (one before-and-after test) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-jo-016-service-blueprinting
+description: "Draw a service step by step, with what the customer does, what staff do in view and behind the scenes, and where it can fail, after Bitner, Ostrom and Morgan. Use to improve a visit, booking or delivery."
+---
+
 # SKILL: FW-JO-016 Service Blueprinting v0.1.3
 
 ## F1 Header block

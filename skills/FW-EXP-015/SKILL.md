@@ -1,3 +1,8 @@
+---
+name: fw-exp-015-sequential-testing
+description: "Plan a test you may look at any time without fooling yourself, with the always-valid p-values of Johari, Koomen, Pekelis and Walsh. Use when people keep checking an A/B test early."
+---
+
 # SKILL: FW-EXP-015 Sequential Testing and Always-Valid P-Values (mSPRT) v0.1.0
 
 ## F1 Header block

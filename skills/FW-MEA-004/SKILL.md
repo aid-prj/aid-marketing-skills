@@ -1,3 +1,8 @@
+---
+name: fw-mea-004-kpi-tree
+description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
+---
+
 # SKILL: FW-MEA-004 KPI Tree (KPIツリー) v0.1.5
 
 ## F1 Header block

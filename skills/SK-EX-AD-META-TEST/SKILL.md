@@ -1,3 +1,8 @@
+---
+name: sk-ex-ad-meta-test
+description: "Plan a small test of Facebook and Instagram ads by seven rules, scaled to the budget. Use for a first Meta campaign of a shop or service. Draft."
+---
+
 # SKILL: SK-EX-AD-META-TEST Meta Ads Small-Test Playbook v0.2 (DRAFT)
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Survivor source: queue entry Q08-01, with Q08-05 carried inside as the local variant note per the build queue's near-duplicate ruling. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-META-TEST-v0.1.md). v0.2 corrects the one failure found by independent fidelity judging of v0.1 (verdict: fidelity-verdict-independent-SK-EX-AD-META-TEST.md): the F3 local variant note omitted three points of the variant source's outline that F2 carries (the budget math and junk leads, targeting against creative, and the one starter campaign); items (l), (m), and (n) are added to the note, and CL9 now checks for them. Nothing else changed. The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the test plan and the run record, and the reader (or the operating seat under the reader's approval) makes the account changes.

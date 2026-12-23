@@ -1,3 +1,8 @@
+---
+name: sk-coconala-listing
+description: "Write a complete listing for a service on Coconala: title, catch copy, who it is for, service text, price check, FAQ and image plan. Use when offering a skill on ココナラ. Draft."
+---
+
 # SKILL: SK-COCONALA-LISTING Coconala Listing Package v0.3 (DRAFT)
 
 Status: DRAFT v0.3, built 2026-12-21 in the judge-and-fix loop; supersedes the v0.2 draft, which stands as drafted with its verdict beside it (fidelity-verdict-v0.2.md, FAIL on four minor points). v0.3 corrects those four points only; everything else is carried from v0.2 unchanged, including the settled rules from the rule reconciliation of 2026-12-21 and the two Coconala Kindle books read in full as named sources (F2, sources 8 and 9). Fidelity: this version is judged in fidelity-verdict-v0.3.md. The value read (another reader, 2026-12-21, yes) was read on v0.2 and carries to v0.3, whose changes are corrections of record, not of substance. Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and sends nothing.

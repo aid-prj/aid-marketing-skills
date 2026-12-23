@@ -1,3 +1,8 @@
+---
+name: fw-cn-018-copy-editing
+description: "Copy-edit a finished text at a chosen level (light, medium, heavy) with a change log and questions to the author. Use for grammar, consistency and clarity before publishing. It does not rewrite the message."
+---
+
 # FW-CN-018 Copy Editing, skill v0.1.3
 
 Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.3. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).

@@ -1,3 +1,8 @@
+---
+name: fw-ad-007-fluent-devices-art-direction
+description: "Direct how a recurring character, scene or phrase should look and act across a campaign, after System1 and Orlando Wood's fluent devices. Use when a brand has or wants a mascot, running scenario or repeated line and needs a treatment for each candidate."
+---
+
 # SKILL: FW-AD-007 Fluent Devices (Art Direction) v0.1.0
 
 ## F1 Header block

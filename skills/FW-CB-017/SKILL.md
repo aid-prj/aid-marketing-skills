@@ -1,3 +1,8 @@
+---
+name: fw-cb-017-scientific-advertising
+description: "Write or check one sales message by Claude C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct response ads, mail and sales pages."
+---
+
 # SKILL: FW-CB-017 Scientific Advertising v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-sc-006-structural-move-appraisal
+description: "Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or a standard. To diagnose the industry first, use FW-DIA-001."
+---
+
 # FW-SC-006 — Five Forces as Strategy (Porter): Structural move appraisal — skill v0.7
 
 ## Header block (F1)

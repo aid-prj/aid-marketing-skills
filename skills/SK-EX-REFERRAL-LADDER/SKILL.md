@@ -1,3 +1,8 @@
+---
+name: sk-ex-referral-ladder
+description: "Design friend referral rewards as visible steps instead of one goal. Use for a shop, salon or service whose referral offer is not used. Draft."
+---
+
 # SKILL: SK-EX-REFERRAL-LADDER Step-Ladder Friend Referral Rewards v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-REFERRAL-LADDER-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any account itself; it produces the run record of F3, and the reader prints the cards and sets the programme by their own hand.

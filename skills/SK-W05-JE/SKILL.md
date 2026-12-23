@@ -1,3 +1,8 @@
+---
+name: sk-w05-je-article-outline-je
+description: "Outline an article for a Japanese writer: claims, places for evidence, outline, draft check. Use before writing from Japanese notes. For native English writers, use SK-W05-EN."
+---
+
 # SKILL: SK-W05-JE Article Structure and Outlining (Japanese-writer variant) v0.1.3
 
 ## F1 Header block

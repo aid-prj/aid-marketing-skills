@@ -1,3 +1,8 @@
+---
+name: fw-exp-017-ad-lift-precision-gate
+description: "Check before an ad lift study whether it can detect anything at its size and budget, and what to change if it cannot. Use before paying for a test or when a small test shows no effect."
+---
+
 # SKILL: FW-EXP-017 Ad-lift precision and power gate v0.1.2
 
 ## F1 Header block

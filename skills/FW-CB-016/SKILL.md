@@ -1,3 +1,8 @@
+---
+name: fw-cb-016-dagmar
+description: "Set a measurable communication objective with Russell H. Colley's DAGMAR: audience, starting point, one communication task, amount of change and period. Use when an ad goal is only to sell more or be known."
+---
+
 # SKILL: FW-CB-016 DAGMAR v0.1.3
 
 ## F1 Header block

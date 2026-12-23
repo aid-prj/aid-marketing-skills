@@ -1,3 +1,8 @@
+---
+name: fw-ad-005-visual-metaphor
+description: "Specify one visual metaphor for one picture, after Charles Forceville: target, source, the single attribute carried over, what is not carried over, and how viewers will notice it. Use when an ad or image should say one benefit through a picture of something else. Not for checking an analogy in words (FW-BI-018)."
+---
+
 # SKILL: FW-AD-005 Visual Metaphor v0.1.4
 
 ## F1 Header block

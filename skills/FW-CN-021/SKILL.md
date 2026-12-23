@@ -1,3 +1,8 @@
+---
+name: fw-cn-021-levels-of-awareness-and-sophistication
+description: "Diagnose how aware the market is and how many similar claims it has heard, in the five levels and stages of awareness and sophistication, and set what the headline must do. Use before writing ads or landing pages."
+---
+
 # SKILL: FW-CN-021 Five Levels of Awareness and Market Sophistication v0.2.0
 
 ## F1 Header block

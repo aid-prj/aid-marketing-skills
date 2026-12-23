@@ -1,3 +1,8 @@
+---
+name: fw-exp-008-google-brand-lift
+description: "Design or read a Google Brand Lift study: exposed and baseline groups, lift in awareness, recall or intent, and enough responses. Use for Google video campaigns meant to change what people think."
+---
+
 # SKILL: FW-EXP-008 Google Brand Lift v0.1.0
 
 ## F1 Header block

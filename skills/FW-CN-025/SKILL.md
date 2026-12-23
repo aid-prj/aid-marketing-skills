@@ -1,3 +1,8 @@
+---
+name: fw-cn-025-smile-and-scratch-name-test
+description: "Test candidate names with Alexandra Watkins's SMILE and SCRATCH: five qualities a good name has and seven faults that rule it out. Use when a shortlist of names exists and you must choose or drop."
+---
+
 # FW-CN-025 Skill v0.1.3: SMILE and SCRATCH name tests (AID)
 
 Header block: FW ID FW-CN-025. Framework name: SMILE and SCRATCH name tests. Author credit, exact form: 出典：Alexandra Watkins, SMILE & SCRATCH Test (Eat My Words, eatmywords.com/free-name-evaluation-test, retrieved 2026-12-20) and Hello, My Name Is Awesome, 2nd edition, chapter 1. This test is not an Igor International framework. Skill version v0.1.3. Master: FW-CN-025 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.

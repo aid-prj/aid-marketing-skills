@@ -1,3 +1,8 @@
+---
+name: fw-exp-001-ab-testing
+description: "Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or email can be shown to random visitors."
+---
+
 # SKILL: FW-EXP-001 A-B Testing and Randomized Controlled Trials (RCTs) v0.1.0
 
 ## F1 Header block

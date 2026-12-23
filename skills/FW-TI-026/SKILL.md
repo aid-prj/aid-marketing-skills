@@ -1,3 +1,8 @@
+---
+name: fw-ti-026-cultural-branding
+description: "Write a cultural brief for a brand from a tension in society, after Douglas B. Holt. Use when a brand wants to stand for something in its culture rather than for a benefit."
+---
+
 # SKILL: FW-TI-026 Cultural Branding v0.1.2
 
 ## F1 Header block

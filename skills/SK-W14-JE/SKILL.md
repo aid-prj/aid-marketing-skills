@@ -1,3 +1,8 @@
+---
+name: sk-w14-je-fact-checking-je
+description: "Check facts, names, numbers and quotations in English text written from Japanese, including drift in translation. Use before publishing. For native English drafts, use SK-W14-EN."
+---
+
 # SKILL: SK-W14-JE Fact-Checking and Citations (Japanese-writer variant) v0.1.2
 
 ## F1 Header block

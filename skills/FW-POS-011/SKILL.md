@@ -1,3 +1,8 @@
+---
+name: fw-pos-011-repositioning-the-competition
+description: "Decide whether and how to change what people believe about a rival with one fact they can check, after Ries and Trout. Use when no open position is left. It keeps to true, checkable statements."
+---
+
 # SKILL: FW-POS-011 Repositioning the Competition v0.1.2
 
 ## F1 Header block

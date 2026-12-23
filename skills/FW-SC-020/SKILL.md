@@ -1,3 +1,8 @@
+---
+name: fw-sc-020-strategic-decision-check
+description: "Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from the start, use FW-DM-021."
+---
+
 # SKILL: FW-SC-020 Strategic Decision Check (Decision Quality) v0.1.2
 
 ## F1 Header block

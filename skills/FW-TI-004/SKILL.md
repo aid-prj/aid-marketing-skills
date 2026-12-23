@@ -1,3 +1,8 @@
+---
+name: fw-ti-004-category-entry-points
+description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
+---
+
 # SKILL: FW-TI-004 Category Entry Points v0.1.2
 
 ## F1 Header block

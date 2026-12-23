@@ -1,3 +1,8 @@
+---
+name: fw-ti-018-rfm-segmentation
+description: "Group existing customers by how recently, how often and how much they buy, and decide whom to contact. Use when a shop has a customer or sales list."
+---
+
 # SKILL: FW-TI-018 RFM Segmentation / Analysis v0.1.2
 
 ## F1 Header block

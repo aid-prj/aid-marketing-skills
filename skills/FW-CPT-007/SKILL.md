@@ -1,3 +1,8 @@
+---
+name: fw-cpt-007-synthetic-respondents-audit
+description: "Audit a result or plan that uses AI-generated respondents in place of people, after Brand, Israeli and Ngwe. Use when someone shows survey answers made by AI and asks if they can be trusted. It does not create respondents."
+---
+
 # SKILL: FW-CPT-007 Synthetic Respondents v0.1.0
 
 ## F1 Header block

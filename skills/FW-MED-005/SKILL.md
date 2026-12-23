@@ -1,3 +1,8 @@
+---
+name: fw-med-005-objective-and-task-budgeting
+description: "Set a promotion budget from a measurable goal, the tasks it needs and their cost, and name the gap if it is not affordable. Use when asking how much to spend on marketing."
+---
+
 # SKILL: FW-MED-005 Objective-and-Task Budgeting v0.1.2
 
 ## F1 Header block

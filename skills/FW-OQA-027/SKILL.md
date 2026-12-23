@@ -1,3 +1,8 @@
+---
+name: fw-oqa-027-quote-and-proposal-audit
+description: "Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions to ask. Use when an agency, vendor or AI has handed something over."
+---
+
 # SKILL: FW-OQA-027 検収 (Audit of a Quote, Proposal, or AI Marketing Output) v0.1.3
 
 ## F1 Header block

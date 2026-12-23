@@ -1,3 +1,8 @@
+---
+name: sk-ex-cold-email
+description: "Write one short cold email from a clear list and one real offer, with a ten-point check. Use for business-to-business outreach. Check consent rules first with SK-B34. Draft."
+---
+
 # SKILL: SK-EX-COLD-EMAIL Cold Email Scripts: List First, Ten-Point Check, Test the Offer v0.2 (DRAFT)
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Row 6, writing that sells; the row's outreach system); v0.2 corrects only the count of the second source's quoted material in the F2 pin and the custody statements that repeat it (independent fidelity verdict on v0.1, disagreement D1) and updates the version markers; no technique changed. Survivor source: queue entry Q06-02, with queue entry Q06-05 carried inside this build as its template appendix, per the build queue's ruling (execution-build-queue-2026-12-21.md, section 2C.7). Fidelity self-check written beside this file (fidelity-self-check-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and sends nothing; it produces a cold outreach email script, its check record, and its testing record. Sending is the reader's own act, outside this skill.

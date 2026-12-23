@@ -1,3 +1,8 @@
+---
+name: sk-a08-data-figures-and-charts
+description: "Specify one chart or data figure from supplied numbers: chart type, axes, scales, labels and honesty rules. Use before a figure is drawn. To audit an existing graph, use FW-AD-018."
+---
+
 # SKILL: SK-A08 Data figures and charts (radar, leaderboards) v0.2.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-pos-001-ries-trout-positioning
+description: "Decide which position in the customer's mind an offer should own, after Al Ries and Jack Trout: present position, ladder, target concept, route and name. Use when a business is not remembered for anything."
+---
+
 # SKILL: FW-POS-001 Ries and Trout, Positioning v0.1.2
 
 ## F1 Header block

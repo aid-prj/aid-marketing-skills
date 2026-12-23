@@ -1,3 +1,8 @@
+---
+name: wf-05-workflow-05-media
+description: "Step 5 of the AID campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018."
+---
+
 # SKILL: WF-05 05 Media v0.3.2
 
 ## F1 Header block

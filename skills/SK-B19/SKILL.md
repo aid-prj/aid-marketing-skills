@@ -1,3 +1,8 @@
+---
+name: sk-b19-change-requests-and-scope-creep
+description: "Handle a request that goes beyond what was agreed: check the record, give options and get agreement. Use when a client asks for a bit more."
+---
+
 # SKILL: SK-B19 Change Requests and Scope Creep v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-exp-014-difference-in-differences
+description: "Estimate an effect by comparing before and after in a changed group with an unchanged one, after Card and Krueger and later authors. Use when a change was not randomised but a fair comparison group exists."
+---
+
 # SKILL: FW-EXP-014 Difference-in-Differences v0.1.3
 
 ## F1 Header block

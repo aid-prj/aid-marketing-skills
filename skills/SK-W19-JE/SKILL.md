@@ -1,3 +1,8 @@
+---
+name: sk-w19-je-framework-explainer-je
+description: "Write an article that teaches one checked framework, for a Japanese writer, with a faithfulness check. Use when working from Japanese. For native English writers, use SK-W19-EN."
+---
+
 # SKILL: SK-W19-JE Framework Explainers (Teaching Writing), Japanese-Writer Variant v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-jo-020-implementation-intentions
+description: "Turn a good intention into an if-then plan, after Gollwitzer and Sheeran: when this situation comes, I will do this. Use to help customers or staff follow through on something they already want to do."
+---
+
 # SKILL: FW-JO-020 Implementation Intentions v0.1.3
 
 ## F1 Header block

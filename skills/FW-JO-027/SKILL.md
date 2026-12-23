@@ -1,3 +1,8 @@
+---
+name: fw-jo-027-front-door-triage
+description: "Take one worry about a business, check that there are enough facts, find the constraint and choose which skill to use and in what order. Use when someone does not know where to start with marketing."
+---
+
 # SKILL: FW-JO-027 Front Door (triage and sequencing orchestration) v0.1.2
 
 ## F1 Header block

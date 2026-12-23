@@ -1,3 +1,8 @@
+---
+name: fw-dm-024-issue-tree-hypotheses
+description: "Break one problem into an issue tree with a hypothesis for each branch, set priorities and a work plan. Use when a question is too big to answer directly, such as why sales fell."
+---
+
 # FW-DM-024 Skill v0.1.3: Hypothesis-driven problem solving and issue trees
 
 ## F1. Header block

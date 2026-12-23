@@ -1,3 +1,8 @@
+---
+name: sk-w13-je-line-editing-je
+description: "Edit English written by a Japanese writer: signs of AI, translated phrasing, and sentences the writer can defend. Use after SK-W36 or a translation. For native English drafts, use SK-W13-EN."
+---
+
 # SKILL: SK-W13-JE Line Editing and AI-Tell Removal (Japanese-writer variant) v0.1.2
 
 ## F1 Header block

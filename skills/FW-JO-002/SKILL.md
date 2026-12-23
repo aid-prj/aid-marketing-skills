@@ -1,3 +1,8 @@
+---
+name: fw-jo-002-consumer-decision-journey
+description: "Map how customers choose, buy and come back with the consumer decision journey: trigger, first candidates, active comparison, purchase, after purchase and loyalty loop. Use to see where a business drops out of consideration."
+---
+
 # FW-JO-002 Skill v0.1.4: The Consumer Decision Journey
 
 ## F1. Header block

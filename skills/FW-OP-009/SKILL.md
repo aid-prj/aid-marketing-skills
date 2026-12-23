@@ -1,3 +1,8 @@
+---
+name: fw-op-009-monetizing-innovation
+description: "Design a new product around what customers will pay, with the price talk before development. Use when a product is being planned and price is left to the end."
+---
+
 # FW-OP-009 skill v0.1.2: Monetizing Innovation
 
 - Framework: Monetizing Innovation, FW-OP-009

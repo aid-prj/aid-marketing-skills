@@ -1,3 +1,8 @@
+---
+name: fw-ti-019-diffusion-and-crossing-the-chasm
+description: "Judge which adopter group a new offer has reached and what stops the next one, after Everett M. Rogers and Geoffrey A. Moore. Use when early customers came and growth then stopped."
+---
+
 # SKILL: FW-TI-019 Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm v0.1.3
 
 ## F1 Header block

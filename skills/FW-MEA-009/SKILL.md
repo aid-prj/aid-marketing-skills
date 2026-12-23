@@ -1,3 +1,8 @@
+---
+name: fw-mea-009-north-star-metric
+description: "Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them guides daily work."
+---
+
 # SKILL: FW-MEA-009 North Star Metric （ノーススター指標) v0.1.5
 
 ## F1 Header block

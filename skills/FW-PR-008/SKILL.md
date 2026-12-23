@@ -1,3 +1,8 @@
+---
+name: fw-pr-008-storyboard-and-shot-list
+description: "Turn one scene into panels and a shot list and check that the shots connect, after Steven D. Katz. Use when a script is ready and filming comes next."
+---
+
 # SKILL: FW-PR-008 Storyboard and Shot List v0.1.2
 
 ## F1 Header block

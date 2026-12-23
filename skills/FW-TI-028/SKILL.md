@@ -1,3 +1,8 @@
+---
+name: fw-ti-028-the-mom-test
+description: "Prepare questions for a customer talk that bring facts instead of compliments, after Rob Fitzpatrick. Use before showing an idea to friends or customers."
+---
+
 # SKILL: FW-TI-028 The Mom Test, customer interview discipline v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-dm-016-value-focused-thinking
+description: "Start a decision from what really matters: separate basic aims from means and create new options from them, with value-focused thinking. Use when the choices on the table all feel wrong."
+---
+
 # FW-DM-016 Skill v0.1.0: Value-Focused Thinking
 
 ## F1. Header block

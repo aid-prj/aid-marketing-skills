@@ -1,3 +1,8 @@
+---
+name: fw-br-021-brand-value-chain
+description: "Trace how marketing spending becomes brand value with Keller and Lehmann's brand value chain: programme, customer mindset, market results, shareholder value. Use when money is spent on marketing but results do not follow, to find where the chain breaks."
+---
+
 # SKILL: FW-BR-021 Brand Value Chain v0.1.0
 
 ## F1 Header block

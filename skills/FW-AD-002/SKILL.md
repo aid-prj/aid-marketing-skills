@@ -1,3 +1,8 @@
+---
+name: fw-ad-002-grid-systems
+description: "Set up a layout grid for one printed or screen piece with Müller-Brockmann's grid systems: format, content list, text setting, margins, columns, fields and a placement table. Use when a page, flyer, slide or screen looks untidy or needs a consistent layout before it is designed."
+---
+
 # SKILL: FW-AD-002 Grid Systems v0.1.4
 
 ## F1 Header block

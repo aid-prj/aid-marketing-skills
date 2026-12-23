@@ -1,3 +1,8 @@
+---
+name: fw-mb-015-disruptive-innovation
+description: "Judge whether a new offer is a disruptive innovation in Clayton M. Christensen's sense, with a low-end or new-market foothold, or an ordinary improvement. Use when a cheap or simple newcomer appears, or you plan to be one."
+---
+
 # SKILL: FW-MB-015 Disruptive Innovation (low-end and new-market footholds) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-sc-030-miles-and-snow-typology
+description: "Read which type an organisation is (defender, prospector, analyzer or reactor) from how it solves three problems, after Miles and Snow. Use when strategy and the way of working do not match."
+---
+
 # SKILL: FW-SC-030 Miles and Snow Typology v0.1.2
 
 ## F1 Header block

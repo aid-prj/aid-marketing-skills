@@ -1,3 +1,8 @@
+---
+name: fw-cb-015-account-planning
+description: "Turn customer understanding into a one-page communication brief with account planning, after Stephen King and Stanley Pollitt: task, insight, current and desired response, brief core. Use when an ad needs a real insight before creative work."
+---
+
 # SKILL: FW-CB-015 Account Planning v0.1.0
 
 ## F1 Header block

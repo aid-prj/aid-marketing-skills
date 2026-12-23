@@ -1,3 +1,8 @@
+---
+name: fw-dm-008-kernel-of-strategy
+description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding policy and coherent actions. Use when a plan is a list of goals or wishes and not yet a strategy."
+---
+
 # FW-DM-008 Skill v0.1.0: Rumelt's Kernel of Strategy
 
 ## F1. Header block

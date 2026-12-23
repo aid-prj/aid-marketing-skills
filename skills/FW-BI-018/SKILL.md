@@ -1,3 +1,8 @@
+---
+name: fw-bi-018-structure-mapping
+description: "Check one proposed analogy or comparison with Gentner's structure-mapping: which relations really carry over, which are only surface likeness, and what it wrongly implies. Use before explaining a product by saying it is like something else."
+---
+
 # SKILL: FW-BI-018 Structure-Mapping v0.1.0
 
 ## F1 Header block

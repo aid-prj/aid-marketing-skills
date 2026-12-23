@@ -1,3 +1,8 @@
+---
+name: fw-sc-025-value-net-co-opetition
+description: "Map customers, suppliers, competitors and complementors and look for ways to change the game (PARTS), after Brandenburger and Nalebuff. Use when others could make your offer worth more. It proposes no agreement with rivals on price or markets."
+---
+
 # SKILL: FW-SC-025 Value Net / Co-opetition (PARTS) v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-sc-017-mathematical-marketing
+description: "Work out where growth can come from through preference, awareness and distribution, after Tsuyoshi Morioka and Seiki Imanishi, with a demand forecast. Use when a business can estimate its market and wants numbers behind its strategy."
+---
+
 # SKILL: FW-SC-017 Katana, Mathematical Marketing v0.1.2
 
 ## F1 Header block

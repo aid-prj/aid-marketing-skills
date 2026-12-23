@@ -1,3 +1,8 @@
+---
+name: fw-br-027-brand-sense
+description: "Check a brand's touchpoints on all five senses after Martin Lindstrom's Brand Sense, including the smash test: is it recognisable without the logo? Use for shops, packages and services where sound, smell, touch or taste could be used."
+---
+
 # SKILL: FW-BR-027 Brand Sense v0.1.0
 
 ## F1 Header block

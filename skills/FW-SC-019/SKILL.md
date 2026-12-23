@@ -1,3 +1,8 @@
+---
+name: fw-sc-019-probability-thinking
+description: "Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work."
+---
+
 # SKILL: FW-SC-019 Probability Thinking in Strategy v0.1.2
 
 ## F1 Header block

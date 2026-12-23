@@ -1,3 +1,8 @@
+---
+name: mt-002-research-protocol
+description: "Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003."
+---
+
 # MT-002 Skill v0.1.2: Research protocol (K02) (AID)
 
 ## F1. Header block

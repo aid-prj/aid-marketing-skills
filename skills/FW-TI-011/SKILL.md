@@ -1,3 +1,8 @@
+---
+name: fw-ti-011-nine-segments-and-n1-analysis
+description: "Split the market into nine groups by awareness, use and preference, then study single real customers, after 西口一希. Use to find which group to move and an idea that could move it."
+---
+
 # SKILL: FW-TI-011 M-Force 9 Segments and N1 Analysis v0.1.2
 
 ## F1 Header block

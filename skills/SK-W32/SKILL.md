@@ -1,3 +1,8 @@
+---
+name: sk-w32-opinion-essay
+description: "Write an opinion piece from a position the author really holds, with evidence and the best counter-view. Use for columns and point-of-view posts."
+---
+
 # SKILL: SK-W32 Opinion and Point-of-View Essays v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: wf-04-workflow-04-production
+description: "Step 4 of the AID campaign workflow: make approved creative into finished, checked files for each place it will run. Use when drafts are approved."
+---
+
 # SKILL: WF-04 04 Production v0.3.2
 
 ## F1 Header block

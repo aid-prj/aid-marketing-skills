@@ -1,3 +1,8 @@
+---
+name: fw-dia-005-vrio
+description: "Test whether a strength gives a lasting advantage with Jay B. Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths of the business really matter. For the test without the organisation question, use FW-DIA-015."
+---
+
 # SKILL: FW-DIA-005 VRIO (Barney 1995) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-exp-003-holdouts-and-ghost-ads
+description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
+---
+
 # SKILL: FW-EXP-003 Holdouts and Ghost Ads v0.1.0
 
 ## F1 Header block

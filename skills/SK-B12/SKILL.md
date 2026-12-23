@@ -1,3 +1,8 @@
+---
+name: sk-b12-status-updates
+description: "Write a project update in which every item rests on evidence, with what is late or blocked said plainly. Use during a job. For passing work on to someone else, use SK-B25."
+---
+
 # SKILL: SK-B12 Status Updates and Pushing Projects Forward v0.1.3
 
 ## F1 Header block

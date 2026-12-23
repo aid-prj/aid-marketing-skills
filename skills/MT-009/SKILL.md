@@ -1,3 +1,8 @@
+---
+name: mt-009-customer-value-five-way-split
+description: "Separate what customers want, what the business can do, the support for it, the barriers and the company's own conditions. Use when a value statement mixes benefits with features and wishes."
+---
+
 # SKILL: MT-009 Customer value 5-way split v0.1.2
 
 ## F1 Header block

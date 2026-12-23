@@ -1,3 +1,8 @@
+---
+name: fw-cn-019-stop-ai-slop-jp
+description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use FW-CN-010."
+---
+
 # SKILL: FW-CN-019 stop-ai-slop-jp v0.1.0
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: sk-ex-local-pages
+description: "Build pages for each service and area so that a local business is found for specific searches. Use when a homepage aims at one broad term. Draft."
+---
+
 # SKILL: SK-EX-LOCAL-PAGES Hyper-Specific Local Landing Pages v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-09. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LOCAL-PAGES-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the run record of F3, and the reader builds the pages and works the profile by their own hand.

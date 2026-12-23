@@ -1,3 +1,8 @@
+---
+name: fw-br-023-brand-relationship-quality
+description: "Diagnose how strong one customer group's bond with a brand is on Susan Fournier's six facets, from love and commitment to partner quality, and name the weakest. Use when regulars exist and the question is what holds them or lets them drift."
+---
+
 # SKILL: FW-BR-023 Fournier, Brand Relationship Quality (BRQ) v0.1.0
 
 ## F1 Header block

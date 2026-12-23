@@ -1,3 +1,8 @@
+---
+name: fw-oqa-025-poka-yoke
+description: "Design simple devices that prevent or catch a mistake at the step where it happens, after Shigeo Shingo. Use for wrong orders, missed bookings or packing errors that keep coming back."
+---
+
 # SKILL: FW-OQA-025 Poka-Yoke (Mistake-Proofing) v0.1.2
 
 ## F1 Header block

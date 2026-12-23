@@ -1,3 +1,8 @@
+---
+name: sk-ex-readable-slides
+description: "Prepare and design slides that can be read: outline first, then type, layout and colour rules, then finishing checks. Use for any presentation. Draft."
+---
+
 # SKILL: SK-EX-READABLE-SLIDES Readable Slide Design, Prepared and Checked v0.2 (DRAFT)
 
 Status: DRAFT v0.2, corrected 2026-12-21 after the independent fidelity verdict on v0.1 (source pin URLs and author name corrected, deck name corrected to the held candidate name, and the queue and block quote difference recorded at F2), built 2026-12-21 from the execution discovery (Batch B, Row 10 remainders). Sources: queue entry Q10-26 (survivor) with queue entry Q10-16 folded in as this skill's preparation stage, per the build queue's ruling 2C.5. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READABLE-SLIDES-v0.1.md and the independent verdict fidelity-verdict-independent-SK-EX-READABLE-SLIDES.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces one slide deck prepared, designed, and finished under the two sources, and its run record.

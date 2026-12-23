@@ -1,3 +1,8 @@
+---
+name: fw-pos-002-points-of-parity-and-difference
+description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
+---
+
 # FW-POS-002 | Points of Parity and Difference (POP/POD) | Skill CJ-1.4.2
 
 ## F1 Header block

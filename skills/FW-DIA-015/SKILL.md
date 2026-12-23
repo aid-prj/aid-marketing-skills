@@ -1,3 +1,8 @@
+---
+name: fw-dia-015-resource-based-view-vrin
+description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use FW-DIA-005."
+---
+
 # SKILL: FW-DIA-015 Resource-Based View (RBV / VRIN) v0.1.0
 
 ## F1 Header block

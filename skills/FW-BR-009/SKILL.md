@@ -1,3 +1,8 @@
+---
+name: fw-br-009-brand-ideals
+description: "State a business's ideal, the way it improves people's lives, after Jim Stengel's Grow, and check how far daily work follows it. Use when a business wants a higher purpose tied to growth and to what it really does."
+---
+
 # SKILL: FW-BR-009 Brand Ideals v0.1.0
 
 ## F1 Header block

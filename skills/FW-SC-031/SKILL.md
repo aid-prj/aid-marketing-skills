@@ -1,3 +1,8 @@
+---
+name: fw-sc-031-hypercompetition-new-7s
+description: "Plan a series of short-lived advantages in a fast-moving market, after Richard A. D'Aveni's new 7S. Use when rivals copy everything within months."
+---
+
 # SKILL: FW-SC-031 Hypercompetition (new 7S) v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-br-011-brandasset-valuator
+description: "Measure one brand against its competitors on Young and Rubicam's four pillars (differentiation, relevance, esteem, knowledge) and place it on the power grid. Use when survey or comparable evidence exists and you want to know which pillar fails first."
+---
+
 # SKILL: FW-BR-011 BrandAsset Valuator (BAV) v0.1.0
 
 ## F1 Header block

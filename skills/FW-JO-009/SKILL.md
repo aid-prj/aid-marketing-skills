@@ -1,3 +1,8 @@
+---
+name: fw-jo-009-aarrr-pirate-metrics
+description: "Count one group of customers through acquisition, activation, retention, referral and revenue, after Dave McClure, and find the weakest step. Use for apps, online services and shops that have numbers for each step."
+---
+
 # SKILL: FW-JO-009 AARRR (Pirate Metrics) v0.1.0
 
 ## F1 Header block

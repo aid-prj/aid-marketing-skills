@@ -1,3 +1,8 @@
+---
+name: sk-ex-review-mining
+description: "Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft."
+---
+
 # SKILL: SK-EX-REVIEW-MINING Competitor Review Mining to Copy Table v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-REVIEW-MINING-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a ranked complaint-to-differentiator copy table and the first copy written from it.

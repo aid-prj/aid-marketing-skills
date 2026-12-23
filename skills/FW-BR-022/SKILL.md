@@ -1,3 +1,8 @@
+---
+name: fw-br-022-brand-extension-fit
+description: "Evaluate one proposed brand extension with Aaker and Keller's fit questions: quality of the original, transfer of skill, complement, substitute and difficulty. Use when a known name is about to be put on a new product category."
+---
+
 # SKILL: FW-BR-022 Brand-extension fit (Aaker and Keller) v0.1.0
 
 ## F1 Header block

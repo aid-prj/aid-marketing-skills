@@ -1,3 +1,8 @@
+---
+name: fw-cpt-005-pact-copy-testing
+description: "Check a planned ad test against PACT, the nine principles for copy testing issued by US agencies in 1982. Use when buying or designing ad research and asking whether the test itself is sound."
+---
+
 # FW-CPT-005 Skill v1.2: PACT (Positioning Advertising Copy Testing, 1982)
 
 Header: FW ID FW-CPT-005. Framework name: PACT. Author credit: PACT (1982), the nine principles issued by 21 United States advertising agencies, reported as Yuspeh (1982), Journal of Advertising 11(4), pp. 3-29, as prescribed by the Master. Skill version v1.2. Master: FW-CPT-005 Master v1.0, settled 2026-12-20 (local master.md in this lane).

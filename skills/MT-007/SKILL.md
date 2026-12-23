@@ -1,3 +1,8 @@
+---
+name: mt-007-causal-chain
+description: "Check one plan's ten links from business result back to action and measurement and name every break. Use when it is unclear how an activity would lead to sales. It does not rewrite the plan."
+---
+
 # SKILL: MT-007 Causal chain （因果チェーン） v0.1.2
 
 ## F1 Header block

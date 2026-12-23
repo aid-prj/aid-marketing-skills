@@ -1,3 +1,8 @@
+---
+name: sk-b11-expectation-setting
+description: "Check what an offer promises about results, time and scope, and write what the client can expect. Use before a job starts."
+---
+
 # SKILL: SK-B11 Expectation Setting v0.1.3
 
 ## F1 Header block

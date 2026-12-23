@@ -1,3 +1,8 @@
+---
+name: fw-op-018-price-elasticity-and-thresholds
+description: "Measure how sales react to a price change and whether the first digit or a price ending in 9 makes a difference. Use before raising or lowering a price, if past prices and sales are known."
+---
+
 # FW-OP-018 skill v0.1.2: Price elasticity and psychological pricing thresholds
 
 - Framework: Price elasticity and psychological pricing thresholds, FW-OP-018

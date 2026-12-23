@@ -1,3 +1,8 @@
+---
+name: fw-oqa-026-checklist-method
+description: "Write a short checklist for one recurring task, after Atul Gawande: pause points, only the vital items, and a trial. Use when experienced people still forget steps."
+---
+
 # SKILL: FW-OQA-026 Checklist Method (Gawande) v0.1.2
 
 ## F1 Header block

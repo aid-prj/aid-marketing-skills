@@ -1,3 +1,8 @@
+---
+name: fw-dia-011-tows-matrix
+description: "Turn opportunities, threats, strengths and weaknesses into strategy options with Heinz Weihrich's TOWS matrix. Use when a SWOT list exists and nobody knows what to do with it."
+---
+
 # SKILL: FW-DIA-011 TOWS Matrix v0.1.0
 
 ## F1 Header block

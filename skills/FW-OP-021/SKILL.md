@@ -1,3 +1,8 @@
+---
+name: fw-op-021-decoy-effect
+description: "Check whether adding a third option makes one of two others look better, and whether it is honest. Use when designing a price list or plan table."
+---
+
 # FW-OP-021 skill v0.1.2: Decoy effect (asymmetric dominance)
 
 - Framework: Decoy effect (asymmetric dominance), FW-OP-021

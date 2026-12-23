@@ -1,3 +1,8 @@
+---
+name: fw-bi-004-ogilvy-big-ideal
+description: "State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a brand or company needs a point of view. It writes no brief, campaign or tagline."
+---
+
 # SKILL: FW-BI-004 Ogilvy Big IdeaL v0.1.0
 
 ## F1 Header block

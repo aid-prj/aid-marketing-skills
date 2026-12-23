@@ -1,3 +1,8 @@
+---
+name: fw-cb-001-fcb-grid
+description: "Decide the advertising approach for one purchase with Richard Vaughn's FCB grid: high or low involvement, thinking or feeling. Use when unsure whether to inform, build feeling, prompt habit or offer small pleasure."
+---
+
 # SKILL: FW-CB-001 FCB Grid v0.1.0
 
 ## F1 Header block

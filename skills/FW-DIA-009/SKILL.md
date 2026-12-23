@@ -1,3 +1,8 @@
+---
+name: fw-dia-009-mckinsey-7s
+description: "Diagnose whether an organisation's strategy, structure, systems, style, staff, skills and shared values fit together, after Waterman, Peters and Phillips. Use when a plan is right on paper but the team cannot carry it out."
+---
+
 # SKILL: FW-DIA-009 McKinsey 7S v0.1.3
 
 ## F1 Header block

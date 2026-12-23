@@ -1,3 +1,8 @@
+---
+name: fw-sc-032-five-ps-for-strategy
+description: "Read an organisation's strategy in five senses (plan, ploy, pattern, position and perspective), after Henry Mintzberg. Use when what is said and what is done differ."
+---
+
 # SKILL: FW-SC-032 Five Ps for Strategy v0.1.2
 
 ## F1 Header block

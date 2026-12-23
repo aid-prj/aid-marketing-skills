@@ -1,3 +1,8 @@
+---
+name: sk-w33-interview-and-qa-piece
+description: "Turn a real exchange into an interview or Q&A without changing what was said, or prepare the questions. Use for interviews with owners, customers or experts."
+---
+
 # SKILL: SK-W33 Interview and Q&A Pieces v0.1.3
 
 ## F1 Header block

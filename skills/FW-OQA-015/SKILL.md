@@ -1,3 +1,8 @@
+---
+name: fw-oqa-015-rollback
+description: "Prepare how to undo a change: last good state, trigger, who decides by when, steps and checks. Use before changing a website, price, menu or system."
+---
+
 # SKILL: FW-OQA-015 Rollback (変更を元に戻す手順) v0.1.2
 
 ## F1 Header block

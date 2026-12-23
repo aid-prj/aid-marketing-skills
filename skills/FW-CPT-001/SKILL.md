@@ -1,3 +1,8 @@
+---
+name: fw-cpt-001-system1-creative-pre-test
+description: "Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must decide to run, fix or stop."
+---
+
 # SKILL: FW-CPT-001 System1 Creative Pre-Test v0.1.0
 
 ## F1 Header block

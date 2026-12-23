@@ -1,3 +1,8 @@
+---
+name: fw-ad-016-semiotics-in-advertising
+description: "Read what one ad piece means to its audience through signs: what is shown, what it stands for, and which cultural codes it uses, in seven fields. Use when a picture, colour or symbol may be sending the wrong meaning, or when comparing the codes of a category."
+---
+
 # SKILL: FW-AD-016 Semiotics in advertising (signifier, signified, codes) v0.1.4
 
 ## F1 Header block

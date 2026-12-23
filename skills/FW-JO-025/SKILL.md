@@ -1,3 +1,8 @@
+---
+name: fw-jo-025-choice-architecture-and-nudge
+description: "Audit how choices are laid out and design a fair nudge, after Thaler and Sunstein, with a check on people's welfare and freedom. Use for menus, forms, defaults and price lists."
+---
+
 # SKILL: FW-JO-025 Choice Architecture and Nudge v0.1.3
 
 ## F1 Header block

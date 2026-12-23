@@ -1,3 +1,8 @@
+---
+name: fw-med-009-marginal-roas
+description: "Decide whether to raise or cut an ad budget from the return on the last money spent, not the average. Use when average ROAS looks good and someone wants to spend more."
+---
+
 # SKILL: FW-MED-009 Marginal ROAS v0.1.2
 
 ## F1 Header block

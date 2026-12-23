@@ -1,3 +1,8 @@
+---
+name: fw-cb-010-gacc-marketing-brief
+description: "Write a one-page brief for one piece of content with Emily Kramer's GACC: goals, audience, creative, channels. Use before making a blog post, video, page or email, so it has a purpose and a place to go."
+---
+
 # SKILL: FW-CB-010 GACC (The GACC Marketing Brief) v0.1.0
 
 ## F1 Header block

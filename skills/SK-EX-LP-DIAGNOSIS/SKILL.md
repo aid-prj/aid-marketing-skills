@@ -1,3 +1,8 @@
+---
+name: sk-ex-lp-diagnosis
+description: "Find why a landing page is read but does not sell, with a comparison table of rivals' offers in three steps. Use when search ads bring visitors and nobody buys. Draft."
+---
+
 # SKILL: SK-EX-LP-DIAGNOSIS "Traffic Is Up, LP Is Read, Still Not Selling" Diagnosis & 3-Step Competitor Comparison Table Fix v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 21, finding why customers are not coming; the thin rows batch under gap inventory item A10). Source: queue entry Q21-01, the row's only candidate (145 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LP-DIAGNOSIS-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing on any page itself; it produces the diagnosis record of F3, and the reader makes the page changes and reads the results by their own hand.

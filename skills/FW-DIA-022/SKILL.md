@@ -1,3 +1,8 @@
+---
+name: fw-dia-022-sources-position-performance
+description: "Audit whether a business's skills and resources lead to an advantage customers see, and then to results, after Day and Wensley. Use when sales fall and you want to see at which link the advantage is lost."
+---
+
 # FW-DIA-022 Skill v0.1.0: Sources, Position, Performance Advantage Audit (Day and Wensley)
 
 ## F1. Header block

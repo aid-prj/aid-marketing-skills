@@ -1,3 +1,8 @@
+---
+name: sk-s07-social-hook-test
+description: "Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better."
+---
+
 # SKILL: SK-S07 Hook Testing on Social v0.1.2
 
 ## F1 Header block

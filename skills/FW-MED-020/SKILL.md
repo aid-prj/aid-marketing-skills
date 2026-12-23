@@ -1,3 +1,8 @@
+---
+name: fw-med-020-japanese-note-channel
+description: "Specify a Japanese article for note: form and reader, title, opening, headings, images, magazine and hashtags. Use when an article is to be published on note. For writing the full text, use SK-W07."
+---
+
 # SKILL: FW-MED-020 Japanese Note Channel Skill v0.1.2
 
 ## F1 Header block

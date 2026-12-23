@@ -1,3 +1,8 @@
+---
+name: fw-cpt-011-simulated-panel
+description: "Run one ad version past a small panel of simulated readers under a fixed task, after Argyle and co-authors, and record the verdict under a strict limit on what may be claimed. Use for a rough first check before asking real people."
+---
+
 # SKILL: FW-CPT-011 Simulated Panel v0.1.0
 
 ## F1 Header block

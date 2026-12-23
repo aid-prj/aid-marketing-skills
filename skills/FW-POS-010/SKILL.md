@@ -1,3 +1,8 @@
+---
+name: fw-pos-010-strategy-canvas
+description: "Draw the value curves of a market and design a different one, after W. Chan Kim and Renée Mauborgne. Use when all rivals compete on the same things. To design the four actions with costs and tests, use FW-SC-008."
+---
+
 # SKILL: FW-POS-010 Strategy Canvas / Value Curve v0.1.2
 
 ## F1 Header block

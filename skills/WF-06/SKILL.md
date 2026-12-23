@@ -1,3 +1,8 @@
+---
+name: wf-06-workflow-06-launch
+description: "Step 6 of the AID campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
+---
+
 # SKILL: WF-06 06 Launch v0.2.2
 
 ## F1 Header block

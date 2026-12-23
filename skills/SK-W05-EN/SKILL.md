@@ -1,3 +1,8 @@
+---
+name: sk-w05-en-article-outline-en
+description: "Outline an article for native English readers: order of claims, evidence and a check of the draft. Use before writing. If the writer thinks in Japanese, use SK-W05-JE."
+---
+
 # SKILL: SK-W05-EN Article Structure and Outlining (native-English variant) v0.1.3
 
 ## F1 Header block

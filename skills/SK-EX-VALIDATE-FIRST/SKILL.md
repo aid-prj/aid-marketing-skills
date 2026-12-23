@@ -1,3 +1,8 @@
+---
+name: sk-ex-validate-first
+description: "Test demand before building: sell the offer as a simple PDF, then with a landing page. Use when someone is about to invest in a new product or service. Draft."
+---
+
 # SKILL: SK-EX-VALIDATE-FIRST Validate Before Building (Sell via PDF, Test via Landing Page) v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, opening a business). Source: queue entry Q13-01, the row's lead entry by the brief's popularity order (161 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-VALIDATE-FIRST-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader makes the PDF, the page, and the selling attempts by their own hand.

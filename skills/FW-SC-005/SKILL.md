@@ -1,3 +1,10 @@
+---
+name: fw-sc-005-porter-tradeoffs
+description: "Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense (\"What Is Strategy?\", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is \"really a strategy\", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics."
+metadata:
+  version: "0.6.4"
+---
+
 Part 1 of 4 — FW-SC-005 v0.6.0 (SKILL.md, Header through Procedure Step 4)
 
 ---

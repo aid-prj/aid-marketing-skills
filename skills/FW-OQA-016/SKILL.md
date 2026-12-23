@@ -1,3 +1,8 @@
+---
+name: fw-oqa-016-pdca-pdsa-cycle
+description: "Run one plan, do, study, act cycle for one change, after W. Edwards Deming, with a prediction written first. Use to try an improvement small and decide to adopt, adapt or drop it."
+---
+
 # SKILL: FW-OQA-016 PDCA / PDSA cycle v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-bi-020-morphological-analysis
+description: "Lay out every combination of a problem's parts with Zwicky and Ritchey's morphological analysis, remove the ones that contradict each other, and show what is left. Use for product, package or offer options with several dimensions."
+---
+
 # SKILL: FW-BI-020 Morphological Analysis v0.1.0
 
 ## F1 Header block

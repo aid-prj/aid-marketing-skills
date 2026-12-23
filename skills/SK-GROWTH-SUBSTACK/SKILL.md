@@ -1,3 +1,8 @@
+---
+name: sk-growth-substack
+description: "Plan the week for the AID Substack from reader behaviour and the drafts ready. Use for running a Substack publication with a linked Japanese article series. Draft."
+---
+
 # SKILL: SK-GROWTH-SUBSTACK Substack Growth Plan v0.2 (DRAFT)
 
 Status: DRAFT v0.2, built 2026-12-21 on the owner's end-of-day order for content production and social media growth plan skills for AID on all platforms. v0.2 corrects one point found by independent fidelity judging of v0.1: the growth-hack and auto-engagement exclusion was attributed to SK-W11-EN in its own words; those words stand in SK-W11-JE F5, and SK-W11-EN F5 excludes growth guarantees. The attribution is corrected at F2 and at F5; nothing else changed. Fidelity self-check written beside this file (fidelity-self-check-SK-GROWTH-SUBSTACK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and schedules nothing. Substack publishing is frozen under plan v10; this skill governs drafting preparation and measurement only, and its output is an operator record, never a post.

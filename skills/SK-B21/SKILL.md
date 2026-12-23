@@ -1,3 +1,8 @@
+---
+name: sk-b21-complaint-handling
+description: "Answer one complaint calmly: what was heard, what the record shows, what is still being checked and what can be offered. Use when an upset customer writes or calls."
+---
+
 # SKILL: SK-B21 Complaint Handling and De-escalation v0.1.2
 
 ## F1 Header block

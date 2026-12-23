@@ -1,3 +1,8 @@
+---
+name: fw-med-021-japanese-x-channel
+description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use SK-W08-EN or SK-W08-JE."
+---
+
 # SKILL: FW-MED-021 Japanese X channel skill v0.1.3
 
 ## F1 Header block

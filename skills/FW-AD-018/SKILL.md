@@ -1,3 +1,8 @@
+---
+name: fw-ad-018-graphical-perception
+description: "Audit one graph with Cleveland and McGill's graphical perception: name the comparison the reader must make, which visual task it now needs, and a chart form that makes it easier to read accurately. Use when a chart is hard to read or misleads. To specify a new chart from data, use SK-A08."
+---
+
 # SKILL: FW-AD-018 Graphical perception and encoding accuracy v0.1.0
 
 ## F1 Header block

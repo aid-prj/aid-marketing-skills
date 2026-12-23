@@ -1,3 +1,8 @@
+---
+name: sk-ex-ad-hit-rate
+description: "Count how many ads in a test batch really worked, with minimum spend, goal and seven-day window fixed first. Use after a batch of test ads. Draft."
+---
+
 # SKILL: SK-EX-AD-HIT-RATE Batch Ad Hit-Rate Calculation v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-02 (one technique merged from two posts by the same author, as the discovery record merges them). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-HIT-RATE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill launches no ad itself; it produces the judgement record of F3 from the reader's own ad account figures.

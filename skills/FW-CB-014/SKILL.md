@@ -1,3 +1,8 @@
+---
+name: fw-cb-014-resonating-focus-value-proposition
+description: "Build a business-to-business value proposition after Anderson, Narus and van Rossum: the customer's next best alternative, points of parity and difference, and the one or two that matter most. Use when selling to another company and listing every benefit does not work."
+---
+
 # SKILL: FW-CB-014 Resonating-focus value proposition (B2B) v0.1.1
 
 ## F1 Header block

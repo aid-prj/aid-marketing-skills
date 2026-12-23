@@ -1,3 +1,8 @@
+---
+name: sk-ex-ugc-swap-test
+description: "Make five short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft."
+---
+
 # SKILL: SK-EX-UGC-SWAP-TEST Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner v0.1 (DRAFT)
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 4, short video and photos). Source: queue entry Q04-05. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-UGC-SWAP-TEST-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill generates and posts nothing itself; it produces the swap test record of F3, and the reader runs the generation, the organic posting, and any ad spend in their own accounts.

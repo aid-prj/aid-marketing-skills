@@ -1,3 +1,8 @@
+---
+name: fw-pos-004-obviously-awesome-positioning
+description: "Work out positioning from the real alternatives, unique attributes, value, best-fit customers and market category, in April Dunford's order. Use for products that people like once they understand them but find hard to place."
+---
+
 # SKILL: FW-POS-004 Obviously Awesome (Dunford positioning method) v0.1.2
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-pr-021-rule-of-six-editing
+description: "Judge one cut in a video by Walter Murch's six criteria in order, emotion first. Use when choosing where to cut or between two edits."
+---
+
 # SKILL: FW-PR-021 Rule of Six (editing) v0.1.2
 
 ## F1 Header block

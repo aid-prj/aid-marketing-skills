@@ -1,3 +1,8 @@
+---
+name: fw-cb-002-rossiter-percy-grid
+description: "Place one purchase on the Rossiter-Percy grid (awareness objective, involvement, positive or negative motive) and get the tactics that fit that quadrant. Use when choosing ad tactics by why people buy. It is the grid only, not the authors' full planning model."
+---
+
 # SKILL: FW-CB-002 Rossiter-Percy Grid v0.1.3
 
 ## F1 Header block

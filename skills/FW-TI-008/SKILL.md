@@ -1,3 +1,8 @@
+---
+name: fw-ti-008-personas
+description: "Build personas from observed behaviour and choose one primary persona, after Alan Cooper and Robert Reimann. Use when designing a website, app or service. For a single person in one situation, use FW-TI-020."
+---
+
 # SKILL: FW-TI-008 Personas v0.1.3
 
 ## F1 Header block

@@ -1,3 +1,8 @@
+---
+name: fw-mea-010-product-market-fit-survey
+description: "Ask users how they would feel if they could no longer use the product, after Sean Ellis, and read the share who would be very disappointed. Use to judge whether a product is ready for more marketing."
+---
+
 # SKILL: FW-MEA-010 Product-Market Fit Survey v0.1.0
 
 ## F1 Header block

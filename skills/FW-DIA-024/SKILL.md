@@ -1,3 +1,8 @@
+---
+name: fw-dia-024-little-data-intake
+description: "Collect a minimum fact sheet for a small business from free sources: its own pages, visible competitors and search demand, with guesses and gaps marked. Use at the start, when the owner has almost no data."
+---
+
 # SKILL: FW-DIA-024 Little-Data Intake v0.1.2
 
 ## F1 Header block

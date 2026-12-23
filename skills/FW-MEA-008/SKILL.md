@@ -1,3 +1,8 @@
+---
+name: fw-mea-008-unit-economics-and-ltv
+description: "Work out cost per new customer, churn and lifetime value and read them against David Skok's guidelines. Use for subscriptions and repeat businesses asking whether growth pays. For payback by customer group, use FW-MEA-017."
+---
+
 # SKILL: FW-MEA-008 Unit Economics and LTV v0.1.2
 
 ## F1 Header block

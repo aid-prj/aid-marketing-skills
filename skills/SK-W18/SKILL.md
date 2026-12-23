@@ -1,3 +1,8 @@
+---
+name: sk-w18-ja-to-en-localization
+description: "Localise a Japanese text into English by term and tone instead of translating word for word, with a check back. Use for finished Japanese text. To draft new English from Japanese thinking, use SK-W36."
+---
+
 # SKILL: SK-W18 JA and EN Localization (Not Translation), JE Only v0.1.3
 
 ## F1 Header block

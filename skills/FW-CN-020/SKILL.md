@@ -1,3 +1,8 @@
+---
+name: fw-cn-020-doc-coauthoring
+description: "Write a document together with the user in three stages, after Anthropic's doc-coauthoring workflow: gather context, build section by section, test it on a fresh reader. Use for proposals, plans and specifications that others must understand."
+---
+
 # FW-CN-020 Skill v0.1.3: Anthropic Doc-Coauthoring Workflow (Anthropic)
 
 ## F1. Header block

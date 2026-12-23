@@ -1,3 +1,8 @@
+---
+name: fw-op-012-inclusive-design
+description: "Review one interaction for people it shuts out, permanently, temporarily or in a situation, after Microsoft's inclusive design, and choose what to mend. Use for websites, shops, forms and packages."
+---
+
 # FW-OP-012 Skill v0.1.2: Inclusive Design (Microsoft)
 
 ## F1 Header block

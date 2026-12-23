@@ -1,3 +1,8 @@
+---
+name: fw-dm-005-pyramid-principle
+description: "Restructure a document so the answer comes first and grouped reasons follow, with Barbara Minto's pyramid principle. Use for plans, reports and proposals that are hard to follow. For the opening only, use FW-DM-013."
+---
+
 # SKILL: FW-DM-005 The Pyramid Principle (ピラミッド原則) v0.1.1
 
 ## F1 Header block

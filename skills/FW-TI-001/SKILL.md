@@ -1,3 +1,8 @@
+---
+name: fw-ti-001-jobs-to-be-done-demand
+description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use FW-TI-003."
+---
+
 # FW-TI-001 Jobs to Be Done (JTBD): demand diagnosis — skill v0.9.3 (Blind-test Rebuild)
 
 ## Header Block (F1)

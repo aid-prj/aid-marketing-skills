@@ -1,3 +1,8 @@
+---
+name: sk-ex-reader-decisions
+description: "Check a post or article against six decisions a reader makes, from stopping to acting, and rewrite what fails. Use before publishing on social media or a blog. Draft."
+---
+
 # SKILL: SK-EX-READER-DECISIONS Six Reader Decisions Check and Rewrite v0.2 (DRAFT)
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-08. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READER-DECISIONS-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a six-decision check of one post or article, the rewrite the check calls for (including a story rewrite and a 4-pass edit where those decisions fail), and its run record.

@@ -1,3 +1,8 @@
+---
+name: fw-sc-029-strategic-intent
+description: "Write a long-term ambition that stretches the organisation and the steps toward it, after Gary Hamel and C. K. Prahalad. Use when goals only follow last year's results."
+---
+
 # SKILL: FW-SC-029 Strategic Intent v0.1.3
 
 ## F1 Header block

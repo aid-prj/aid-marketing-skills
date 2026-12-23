@@ -1,3 +1,8 @@
+---
+name: fw-br-010-lovemarks
+description: "Check how much respect and love a brand has with Kevin Roberts's Lovemarks: mystery, sensuality and intimacy on a base of respect. Use when customers are satisfied but not attached, and the owner asks how to become loved."
+---
+
 # SKILL: FW-BR-010 Lovemarks v0.1.0
 
 ## F1 Header block

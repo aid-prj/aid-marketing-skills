@@ -1,3 +1,8 @@
+---
+name: mt-003-recency-rules
+description: "Check whether the material behind a decision is too old (18 and 36 months) and whether the recommendation holds when estimates move by 20 percent. Use when a plan rests on old or rough numbers."
+---
+
 # MT-003 Skill v0.1.2: Recency rules (18/36 months, ±20% sensitivity) (AID)
 
 ## F1. Header block

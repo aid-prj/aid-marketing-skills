@@ -1,3 +1,8 @@
+---
+name: mt-010-legitimate-no-changes-the-plan
+description: "Judge whether an objection to a plan is justified and change the plan itself if it is. Use when a boss, customer or partner says no. It never argues people out of a fair objection."
+---
+
 # SKILL: MT-010 Legitimate NO changes the plan v0.1.2
 
 ## F1 Header block

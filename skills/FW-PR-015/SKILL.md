@@ -1,3 +1,8 @@
+---
+name: fw-pr-015-double-diamond
+description: "Run and record a design project through discover, define, develop and deliver, after the Design Council. Use for a whole project with research and tests. For one quick prototype test, use FW-BI-019."
+---
+
 # SKILL: FW-PR-015 Double Diamond v0.1.2
 
 ## F1 Header block

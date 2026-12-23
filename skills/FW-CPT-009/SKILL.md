@@ -1,3 +1,8 @@
+---
+name: fw-cpt-009-fmri-creative-pre-test
+description: "Read what an fMRI ad study can and cannot tell you about a creative. Use when an agency or article cites brain scans. It runs no scans and never treats a brain activation as evidence that an ad will sell."
+---
+
 # FW-CPT-009 Skill v0.1.3: fMRI (Creative Pre-Test)
 
 Header: FW-CPT-009, fMRI, framework, Creative Pre-Test stage. Credit: Falk, Berkman and Lieberman (2012); Gore (2003); Poldrack (2006), as pinned in the Master. Skill version v0.1.3. Master: FW-CPT-009 Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).

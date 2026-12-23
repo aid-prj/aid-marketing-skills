@@ -1,3 +1,8 @@
+---
+name: fw-exp-004-multi-armed-bandits
+description: "Plan a test that shifts traffic to better versions while it runs, after Scott and Russo. Use when there are several versions and you want to lose less during the test. For a clean comparison, use FW-EXP-001."
+---
+
 # SKILL: FW-EXP-004 Multi-Armed Bandits v0.1.0
 
 ## F1 Header block

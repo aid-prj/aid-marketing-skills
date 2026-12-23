@@ -1,3 +1,8 @@
+---
+name: fw-cn-029-clear-useful-essay
+description: "Audit and revise one essay or article by Paul Graham's advice: is it true, important, new and stated as strongly as it can be, in plain spoken language. Use when a piece is vague, padded or says little."
+---
+
 # SKILL: FW-CN-029 Writing a Clear, Useful Essay (Paul Graham's published writing advice) v0.1.2
 
 ## F1 Header block

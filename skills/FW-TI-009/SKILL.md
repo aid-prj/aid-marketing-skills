@@ -1,3 +1,8 @@
+---
+name: fw-ti-009-value-proposition-canvas
+description: "Match one customer group's jobs, pains and gains with what an offer does for them, after Osterwalder, Pigneur, Bernarda and Smith. Use to check whether an offer fits before writing about it."
+---
+
 # SKILL: FW-TI-009 Value Proposition Canvas v0.1.2
 
 ## F1 Header block

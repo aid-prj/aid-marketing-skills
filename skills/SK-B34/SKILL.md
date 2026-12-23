@@ -1,3 +1,8 @@
+---
+name: sk-b34-consent-based-outreach
+description: "Write one first message to one person or business only where there is a lawful, recorded reason to contact them. Use before any cold contact. For the cold email method itself, use SK-EX-COLD-EMAIL."
+---
+
 # SKILL: SK-B34 Outbound Outreach (Consent-Based) v0.1.2
 
 ## F1 Header block

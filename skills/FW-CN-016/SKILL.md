@@ -1,3 +1,8 @@
+---
+name: fw-cn-016-naming-scout
+description: "Find a usable name after the Naming Scout workflow: short interview, metaphor territories, rounds of names, a brand filter, then domain and other checks. Use when a name must also be available as a domain or account."
+---
+
 # FW-CN-016 Skill v0.1.2: Naming Scout
 
 Header: FW ID FW-CN-016. Framework name: Naming Scout. Author credit: Naming Scout v1.0.1, by me-shaon (Ahmed Shamim). Skill version v0.1.2. Master: FW-CN-016 Master v1.0 (settled 2026-12-20, local master.md in this lane; Drive Doc ID recorded in the lane state record after upload).

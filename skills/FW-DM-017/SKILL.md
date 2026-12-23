@@ -1,3 +1,8 @@
+---
+name: fw-dm-017-proact-decision-making
+description: "Work through one hard choice with PrOACT: problem, objectives, alternatives, consequences and trade-offs, plus uncertainty and linked decisions. Use for a personal or business decision between several options."
+---
+
 # FW-DM-017 Skill v0.1.0: PrOACT structured decision-making
 
 ## F1. Header block

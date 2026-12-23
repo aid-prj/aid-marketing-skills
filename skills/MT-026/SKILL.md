@@ -1,3 +1,8 @@
+---
+name: mt-026-final-checks
+description: "Check a finished detailed plan against twelve fixed questions before it is handed over. Use as the last step of planning. It makes no plan of its own."
+---
+
 # SKILL: MT-026 Final checks （最終品質確認） v0.1.2
 
 ## F1 Header block

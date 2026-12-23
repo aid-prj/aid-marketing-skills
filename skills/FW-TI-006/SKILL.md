@@ -1,3 +1,8 @@
+---
+name: fw-ti-006-benefit-segmentation
+description: "Group buyers by the benefits they seek, after Russell I. Haley, and describe the groups afterwards. Use when age and income do not explain what people choose."
+---
+
 # SKILL: FW-TI-006 Benefit Segmentation v0.1.3
 
 ## F1 Header block

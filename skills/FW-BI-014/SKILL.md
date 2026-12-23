@@ -1,3 +1,8 @@
+---
+name: fw-bi-014-synectics
+description: "Look at one owned problem from new viewpoints with William J. J. Gordon's synectics: excursions through analogies, then force-fitting them back to the problem. Use when a team is too close to a problem and needs fresh angles to test."
+---
+
 # SKILL: FW-BI-014 Synectics v0.1.0
 
 ## F1 Header block

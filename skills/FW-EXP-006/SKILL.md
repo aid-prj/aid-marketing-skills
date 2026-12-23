@@ -1,3 +1,8 @@
+---
+name: fw-exp-006-synthetic-control
+description: "Estimate the effect on one treated area or shop by weighting untreated ones into a comparison, after Abadie and co-authors. Use when only one place changed and long data from others exist."
+---
+
 # SKILL: FW-EXP-006 Synthetic Control v0.1.0
 
 ## F1 Header block
