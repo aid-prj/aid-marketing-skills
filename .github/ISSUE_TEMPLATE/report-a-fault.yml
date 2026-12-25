@@ -1,5 +1,5 @@
 name: Report a fault
-description: Something in a skill, in MRKTR or on these pages is wrong or does not work.
+description: Something in a skill, in AID-Marketer or on these pages is wrong or does not work.
 title: "Fault: "
 body:
   - type: markdown
@@ -10,7 +10,7 @@ body:
     id: where
     attributes:
       label: Where is the fault?
-      description: The code of the skill, MRKTR, or the page.
+      description: The code of the skill, AID-Marketer, or the page.
       placeholder: "For example: FW-POS-003"
     validations:
       required: true

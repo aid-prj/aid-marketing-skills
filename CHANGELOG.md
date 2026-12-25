@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.2, 25 December 2026
+
+No skill has changed.
+
+- The front door skill has a new name: AID-Marketer. It was MRKTR before. Its address is the same. The README and the fault form use the new name.
+- The README now speaks to people with a product, a service, an app or a company as well as to shops.
+
 ## 0.1.1, 25 December 2026
 
 No skill has changed.
