@@ -21,7 +21,11 @@ The framework skills are the stable layer. The library also grows an execution l
 
 ## Version and changes
 
-The library is at version 0.1.0 (25 December 2026). The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
+The library is at version 0.1.1 (25 December 2026). The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
+
+## Work by others
+
+Three skills contain text from other people's work. Their names and license stand in [this file](./THIRD_PARTY_NOTICES.md) and in the folder of each skill.
 
 ## Something wrong?
 

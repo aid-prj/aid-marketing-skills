@@ -2,6 +2,12 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.1, 25 December 2026
+
+No skill has changed.
+
+- New: the notices for three skills that contain text from other people's work (FW-CN-009, FW-CN-010 and FW-CN-016), in one [file](./THIRD_PARTY_NOTICES.md) and in the folder of each skill.
+
 ## 0.1.0, 25 December 2026
 
 The first version with a number. The skills are the same as on 24 December.
