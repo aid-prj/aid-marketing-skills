@@ -1,0 +1,101 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>あなたのスライド</title>
+<style>body{margin:0;background:#eee;font-family:sans-serif;text-align:center;color:#111}img{display:block;width:100%;max-width:540px;margin:0 auto;background:#fff}button{font-size:18px;font-weight:700;margin:16px 0 4px;padding:14px 28px;border:0;border-radius:6px;background:#111;color:#fff}p{font-size:15px;margin:8px 16px 32px}</style>
+<img id="i" alt="スライド"><button id="b">画像を保存</button><p id="p">絵を長く押すと、保存できます。</p>
+<script>
+// An AI that shows pages itself writes the slide between the quotes. Otherwise the address after # is used.
+const SLIDE="";
+const DEFS={
+"TI-004":{n:"カテゴリー・エントリー・ポイント",w:"ジェニー・ロマニウク",t:"「{0}」に、\n思い出してもらう",s:"「{1}」の場面を、AIが選んだ",
+ pick:{h:"どんな時",c:["うちに\nできる","強い相手\nがいない","よくあって\n買われる"],b:"最初に見せる場面"},
+ ex:"足元から冷えてくる時/三陰交をあたためるソックス/1だけ。残した5つの中で、いちばんよくありそうだから/冬、家で座っていると足元が冷える=ooo/寝る前になっても、足が冷たい=ooo/朝、台所や廊下の床が冷たい=ooo/ひざかけをしても、足だけ冷たい=ooo/冷えがつらい親に、何か贈りたい=ooo/はいたまま寝たい=x/冬の靴下を買い足したい=ox/夏、冷房で足が冷える=oox"},
+"SC-008":{n:"ERRCグリッド",w:"W・チャン・キム、レネ・モボルニュ",t:"{0}",s:"「{1}」の、やめることと始めること",
+ box:[["かかるお金と手間を下げる",0],["なくす",1,"*"],["減らす",1],["浮いた分を回す先",0],["お客さまのうれしさを上げる",0,"-"],["上げる",1],["新しく作る",1]],rows:[["#かかるお金と手間を下げる"],[["なくす",1],["減らす"]],[["浮いた分を、何に回す？"]],["#お客さまのうれしさを上げる"],[["上げる"],["新しく作る"]]]},
+"OP-005":{n:"プレトタイピング",w:"アルベルト・サヴォイア",t:"{0}",s:"「{1}」を、作る前に試す",
+ rows:[[["試したいこと"]],[["誰に、どこで、いつまで"]],[["お客さまから見えるもの"],["裏で、本物の代わりに使うもの",1]],[["何をしたら「動いた」と数える？"],["何人が動いたら進む？"]]]},
+"MB-006":{n:"ジョブで見る競争相手",w:"クレイトン・M・クリステンセン",t:"{0}",s:"「{1}」の代わりに、何で済ませている？",
+ rows:[[["お客さまは、どんな時に何をしたい？"]],[["同じ種類の商品"],["違う種類の商品"]],[["自分で工夫"],["何もしない"]],[["いちばんの相手と、来てもらうために変えること",1]]]},
+"TI-003":{n:"スイッチ・インタビューと4つの力",w:"モエスタ、スピーク",t:"{0}",q:"このお客さまは、買うまでに、何があった？",H:1760,
+ sw:{who:["誰の、どの買い物？","誰が、いつ、何から何に変えた？"],
+  time:[["最初に気になった","「いつか買おうかな」と思ったのは、何があった時？",["気にするだけ","どれくらいの間？"]],["本気になった出来事","ほんとうに探しはじめたのは、何があった時？",["本気で探す","どれくらいの間？"]],["決め手の出来事","「もう買おう」となったのは、何があったから？"],["決めた","いつ、何を選んだ？"],["使ってみて","思っていた使い方と、実際は？"]],
+  f:[["前へ進める力",["今の不満","何に困っていた？"],["新しい物の魅力","何が良くなると思った？"]],["引き止める力",["今のままでいい気持ち","変えなくても、何が良かった？"],["新しい物への心配","買う前に、何が心配だった？"]]],
+  gap:["まだ聞けていないこと","次の人に、何を聞く？"],next:["次に小さく試すこと","引き止める力を、どれか1つ減らす"]}},
+"TI-001":{n:"ジョブ理論",w:"クレイトン・M・クリステンセン",t:"{0}",s:"「{1}」は、何を片づけるために買われる？",
+ rows:[[["誰が、どんな場面で"]],[["片づけたいこと",1]],[["役に立つこと"],["人からどう見えるか"],["どんな気持ちに"]],[["今、代わりにしていること"],["ふみ切れないわけ"]]]}};
+delete DEFS["SC-008"].box;
+// the empty form of the codes below: the data is "TI-004/blank". The question, what stands for the name, then for each place what belongs there, in grey
+const BLANK={
+"TI-004":"どんな時に、\n思い出してもらう？/商品の名前/「1だけ。」のあとに、そのわけ/決めた場面=ooo/残した場面=ooo/　=/　=/　=/外した場面=ox/　=/　=",
+"SC-008":"何をやめて、\n何を新しく始める？/商品の名前/同業はみんな出しているが、お客さまにいらないものは？/同業より、ずっと少なくてよいものは？/何のお金や手間を、何に回す？/お客さまが、ずっと我慢してきたことは？/同業のどこも、まだ出していないものは？",
+"OP-005":"これは、作る価値がある？\n作る前に試す/思いつきの名前/どんな商品やサービス？ いちばん小さい形で/誰に見せる？ 期間は？/お客さまは、何を見て、何ができる？/機械の代わりに人がやる、入口だけ作る、など/お金を払う？ 予約する？ 口だけの「いいね」は数えない/始める前に決める。何人のうち、何人？",
+"MB-006":"お客さまは、うちの代わりに\n何で済ませている？/商品の名前/「〇〇の時に、〇〇したい」と、商品の名前なしで/似た商品と、選ぶわけ/人や別の道具と、選ぶわけ/手作り、手作業と、足りるわけ/あきらめて、どうしている？/いちばん勝ちたいのは、どれ？ そのために変えることを、1つ",
+"TI-001":"その人は、何を\n片づけたくて買う？/商品の名前/どんな人に、いつ、何があった？/その人は、どうなりたい？ 商品の名前は書かない/何ができる？/だれの目が気になる？/どうなると、ほっとする？/何を使っている？ 何もしない、も答え/高い、面倒、不安？"};
+const INK="#111111",GR="#767676",HL="#BEBEBE",RED="#C62128",PK="#FBE6E6",FF='"Inter","Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
+function draw(g,code,f,foot){
+ const d=DEFS[code],L=48,R=1032,W=R-L,H=d.H||1350,E=f[0]=="blank"&&BLANK[code];if(E)f=E.split("/").map((t,i)=>i<2||!t.replace(/=.*/,"").trim()?t:"〈"+t.replace(/=.*/,"")+"〉"+(t.match(/=.*/)||[""])[0]);
+ const font=(z,b)=>{g.font=(b?"700 ":"400 ")+z+"px "+FF};
+ // Japanese marks carry half a letter of air: take it out, so that lines look set and not typed
+ const set=(t,z,b,x,y,c)=>{font(z,b);let X=0,r="",p="";const go=()=>{if(r){if(c)g.fillText(r,x+X,y);X+=g.measureText(r).width;r=""}};
+  for(const q of t){if("「『（〈".includes(q)){go();if(p)X-=0;X-=z*.44;r=q;go();}else if("、。」』）〉".includes(q)){r+=q;go();X-=z*(q=="、"||q=="。"?.36:.42)}else if("・：".includes(q)){go();X-=z*.22;r=q;go();X-=z*.22}else r+=q;p=q}go();return X};
+ const wid=(t,z,b)=>set(t,z,b);
+ const put=(t,x,y,z,b,c,a)=>{g.textAlign="left";g.textBaseline="alphabetic";g.fillStyle=c||INK;if(a){const w=wid(t,z,b);x-=a=="right"?w:w/2;g.fillStyle=c||INK}set(t,z,b,x,y+z*.88,1)};
+ const line=(x,y,x2,y2,c,w)=>{g.strokeStyle=c||INK;g.lineWidth=w||1.5;g.beginPath();g.moveTo(x,y);g.lineTo(x2,y2);g.stroke()};
+ const rect=(x,y,w,h,hot)=>{if(hot){g.fillStyle=PK;g.fillRect(x,y,w,h)}g.strokeStyle=hot?RED:HL;g.lineWidth=hot?4:2;g.strokeRect(x+(hot?2:1),y+(hot?2:1),w-(hot?4:2),h-(hot?4:2))};
+ // where a line may end: only between words, never before a small word or a closing mark; as few lines as possible, evenly filled
+ const seg=typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter("ja",{granularity:"word"}):0;
+ const units=p=>{const o=[];for(const w of seg?[...seg.segment(p)].map(x=>x.segment):p.match(/[0-9A-Za-z.,%]+|[\s\S]/g)||[]){const l=o[o.length-1];
+   if(o.length&&(/^[、。！？」』）〉ー・：%％〜\s方的]/.test(w)||/[「『（〈]$/.test(l)||/^[ぁ-ん]{1,4}$/.test(w)&&!/[、。！？」]$/.test(l)||/^[ぁ-ん]/.test(w)&&/[一-龠]$/.test(l)||/[0-9０-９]$/.test(l)||/[A-Za-z一-龠]$/.test(l)&&/^[ァ-ヶ]/.test(w)||/(その|この|あの|どの)$/.test(l)))o[o.length-1]+=w;else o.push(w)}return o};
+ let cut=0,thin=0; // thin: lines inside a box that stop before half of it is filled
+ const wrap=(t,w,z,b,box)=>{let out=[];for(const p of String(t).split("\n")){let u=[];for(const x of units(p)){if(wid(x,z,b)<=w)u.push(x);else{cut++;let q=x;while(q){let n=q.length;while(n>1&&wid(q.slice(0,n),z,b)>w)n--;u.push(q.slice(0,n));q=q.slice(n)}}}
+   const N=u.length,B=[[0,0,0]];for(let j=1;j<=N;j++){let best;for(let i=j-1;i>=0;i--){const m=wid(u.slice(i,j).join(""),z,b);if(m>w&&i<j-1)break;const r=(w-m)/w,c=[B[i][0]+1,B[i][1]+r*r-(j<N&&/[、。]$/.test(u[j-1])&&(!box||r<.6)?.12:0)+(box&&j<N&&r>.6?1:0)+(j<N&&(u.slice(0,j).join("").match(/[「『（]/g)||[]).length>(u.slice(0,j).join("").match(/[」』）]/g)||[]).length?.4:0),i];if(!best||c[0]<best[0]||c[0]==best[0]&&c[1]<best[1])best=c}B[j]=best}
+   const o=[];for(let j=N;j>0;j=B[j][2])o.unshift(u.slice(B[j][2],j).join(""));if(box)o.forEach((l,i)=>{if(i<o.length-1&&wid(l,z,b)<w*.5)thin++;if(i&&i==o.length-1&&wid(l,z,b)<z*2.2)thin++});out.push(...o)}return out};
+ const fit=(t,w,h,z,min,b,lh)=>{let l;for(;;z-=1){l=wrap(t,w,z,b);if(l.length*z*lh<=h||z<=min)return{l,z,h:l.length*z*lh}}};
+ const text=(q,x,y,b,c,lh)=>q.l.forEach((t,i)=>put(t,x,y+i*q.z*lh+q.z*(lh-1)/2,q.z,b,c));
+ const one=(t,w,z,min,b)=>{while(z>min&&wid(t,z,b)>w)z--;return z};
+ const fill=t=>t.replace("{0}",f[0]||"").replace("{1}",f[1]||"");
+ g.fillStyle="#fff";g.fillRect(0,0,1080,H);
+ put(d.n,L,42,28);line(L,92,R,92);
+ let tt=E?f[0]:fill(d.t)||d.q,q;for(let z=64;;z-=2){q={l:wrap(tt,W,z,1),z};if(q.l.length<=2||z<=40)break}
+ text(q,L-3,122,1,INK,1.32);
+ if(d.s){const sub=E?"〈"+f[1]+"〉":fill(d.s);put(sub,L,326,one(sub,W,31,22),0,E?GR:INK)}
+ const y=d.sw?0:398;if(!d.sw)line(L,y,R,y,INK,2.5);
+ if(d.sw){const D=d.sw,LB="#5A5A5A",v=i=>(f[i]||"").replace(/^\*/,""),hot=i=>/^\*/.test(f[i]||"");
+  // one answer, or the question where nothing is written yet
+  const say=(i,hint,x,Y,w,h,z,b,c)=>{const e=!v(i),t=e?hint:v(i),k=e||t=="不明"?LB:c||INK,a=fit(t,w,h,e?Math.min(z,33):z,26,b&&!e,1.26);text(a,x,Y,b&&!e,k,1.26);return a.h};
+  let Y=122+q.l.length*q.z*1.32+18;put(D.who[0],L,Y,29,0,LB);say(1,D.who[1],L,Y+38,W,48,38);Y+=102;line(L,Y,R,Y,INK,2.5);Y+=22;
+  const X=L+54,rh=108,idx=[2,4,6,7,8],sp=[3,5],cx=L+18;
+  line(cx,Y+17,cx,Y+17+rh*4,INK,2);line(cx,Y+17+rh,cx,Y+17+rh*2,INK,8);
+  D.time.forEach((t,n)=>{const yy=Y+n*rh;g.fillStyle=INK;g.beginPath();g.arc(cx,yy+17,18,0,7);g.fill();put(String(n+1),cx,yy+4,26,1,"#fff","center");put(t[0],X,yy+1,29,0,LB);
+   if(t[2]){const s=v(sp[n]);put(t[2][0]+"："+(s||"　　　"),R,yy+1,29,0,s?INK:LB,"right")}say(idx[n],t[1],X,yy+38,R-X,50,38)});
+  Y+=rh*5+4;const w=(W-14)/2,ah=158,tip=28;let k=9;
+  D.f.forEach((r,n)=>{put(r[0],L,Y,31,1);Y+=44;[1,2].forEach(j=>{const x=L+(j-1)*(w+14),i=k++;g.fillStyle=hot(i)?"#D4D4D4":n?"#E9E9E9":"#F3F3F3";g.beginPath();if(n){g.moveTo(x,Y+ah/2);g.lineTo(x+tip,Y);g.lineTo(x+w,Y);g.lineTo(x+w,Y+ah);g.lineTo(x+tip,Y+ah)}else{g.moveTo(x,Y);g.lineTo(x+w-tip,Y);g.lineTo(x+w,Y+ah/2);g.lineTo(x+w-tip,Y+ah);g.lineTo(x,Y+ah)}g.fill();
+    const tx=x+(n?tip+6:16);put(r[j][0],tx,Y+13,29,0,LB);say(i,r[j][1],tx,Y+53,w-tip-20,98,36,hot(i))});Y+=ah+18});
+  line(L,Y+4,R,Y+4,INK,2);Y+=18;put(D.gap[0],L,Y,29,0,LB);say(13,D.gap[1],L,Y+38,W,50,38);Y+=104;
+  const bh=H-84-Y;g.fillStyle=PK;g.fillRect(L,Y,W,bh);g.strokeStyle=RED;g.lineWidth=4;if(v(14))g.strokeRect(L+2,Y+2,W-4,bh-4);put(D.next[0],L+20,Y+16,31,1,RED);say(14,D.next[1],L+20,Y+58,W-40,bh-66,44,1);
+ }else if(d.pick){const X=[704,836,966],P=d.pick,rows=f.slice(3).filter(r=>r.trim()).slice(0,8).map(r=>{const i=r.lastIndexOf("=");return i<0?[r,""]:[r.slice(0,i),r.slice(i+1)]});
+  P.c.forEach((c,i)=>c.split("\n").forEach((l,j)=>put(l,X[i],y+17+j*34,25,1,INK,"center")));put(P.h,100,y+33,28,1);
+  const y0=y+92,n=rows.length,h=Math.min(592/Math.max(n,1),100);
+  for(let i=1;i<=n;i++)line(L,y0+i*h,R,y0+i*h,HL,1.5);rect(L,y0,W,h,1);
+  rows.forEach(([t,m],i)=>{const yy=y0+i*h,dead=m.includes("x"),b=i==0&&!E,z=wid(t,33,b)<=560?33:Math.max(28,one(t,560,33,28,b)),l=wid(t,z,b)<=560?[t]:wrap(t,560,26,b).slice(0,2),zz=l.length>1?26:z;
+   put(String(i+1),L+14,yy+h/2-15,30,1);l.forEach((s,j)=>put(s,100,yy+h/2-l.length*zz*.62+j*zz*1.24+zz*.12,zz,b,E||dead?GR:INK));
+   [...m].slice(0,3).forEach((c,j)=>{const cx=X[j],cy=yy+h/2;if(c=="o"){g.strokeStyle=E?HL:INK;g.lineWidth=2.6;g.beginPath();g.arc(cx,cy,15,0,7);g.stroke()}if(c=="x"){line(cx-13,cy-13,cx+13,cy+13,E?HL:RED,4);line(cx-13,cy+13,cx+13,cy-13,E?HL:RED,4)}})});
+  const b=y0+592+22;rect(L,b,W,118,1);put(P.b,L+22,b+16,27,1);const v=fit(f[2]||"",W-44,60,34,22,!E,1.25);text(v,L+22,b+52+(v.l.length<2?4:0),!E,E?GR:INK,1.25);
+ }else{let k=2,Y=y+22,top=Y,bot=1254;const hs=d.rows.map(r=>typeof r[0]=="string"?0:1),nh=hs.filter(x=>!x).length,gap=16;
+  // each row gets the height its longest text needs, the rest is shared
+  const room=bot-top-gap*(d.rows.length-1),nb=hs.filter(x=>x).length;let Z=E?31:42,need,sum;
+  const lay=()=>{let kk=2;cut=0;thin=0;need=d.rows.map(r=>{if(typeof r[0]=="string")return 34;const w=(W-gap*(r.length-1))/r.length-36;return Math.max(...r.map(c=>{const t=f[kk++]||"";return wrap(c[0],w,24,1).length*32+wrap(t,w,Z,!E&&c[1],1).length*Z*1.36+44}))});sum=need.reduce((a,b)=>a+b,0)};
+  for(;;Z--){lay();if(sum<=room&&(!cut||Z<=28)||Z<=20)break}
+  // a little smaller, if that fills the lines better
+  let bz=Z,bt=thin;for(let z=Z-1,m=Math.max(Z-5,E?28:34);bt&&z>=m;z--){Z=z;lay();if(thin<bt){bt=thin;bz=z}}Z=bz;lay();
+  const ex=Math.max(0,room-sum)/nb,sc=Math.min(1,room/sum);
+  d.rows.forEach((r,i)=>{if(typeof r[0]=="string"){put(r[0].slice(1),L,Y+2,28,1,GR);Y+=34+gap;return}
+   const h=need[i]*sc+ex,w=(W-gap*(r.length-1))/r.length;r.forEach((c,j)=>{const x=L+j*(w+gap);rect(x,Y,w,h,c[1]);const a=wrap(c[0],w-36,24,1);a.forEach((s,n)=>put(s,x+18,Y+16+n*32,24,1,c[1]?RED:GR));const v={l:wrap(f[k++]||"",w-36,Z,!E&&c[1],1),z:Z};text(v,x+18,Y+20+a.length*32,!E&&c[1],E?GR:INK,1.36)});Y+=h+gap})}
+ put(foot||"考え方："+d.w+(E?"":"　AIが作成"),L,H-60,24,0,GR);
+ g.save();g.translate(918,H-68);g.scale(.46,.46);[["M73 82H33L27 100H1L38 0H68L105 100H80ZM39 63H67L53 23Z",RED,0],["M119 0H145V100H119Z",RED,-12.5],["M196 19V81H205Q221 81 229 73Q237 65 237 50Q237 35 229 27Q221 19 205 19ZM170 0H197Q220 0 231 3Q242 6 250 14Q257 21 260 30Q264 39 264 50Q264 61 260 70Q257 79 250 86Q242 94 231 97Q219 100 197 100H170Z",INK,-20]].forEach(([p,c,x])=>{g.save();g.translate(x,0);g.fillStyle=c;g.fill(new Path2D(p),"evenodd");g.restore()});g.restore();
+}
+function read(h){let s=h.replace(/^#/,"");for(let i=0;i<2;i++)try{s=decodeURIComponent(s)}catch(e){}const a=s.split("/").map(x=>x.trim());return[a.shift().toUpperCase().replace(/^FW-/,""),a]}
+
+const go=()=>{let h=SLIDE||location.hash,x=read(h);if(!DEFS[x[0]]||x[1].length<3){x=["TI-004",DEFS["TI-004"].ex.split("/")];p.textContent="これは見本です。AIの答えにあるリンクから開くと、あなたの商品で出ます。"}
+const c=document.createElement("canvas");c.width=2160;c.height=2*(DEFS[x[0]].H||1350);const g=c.getContext("2d");g.scale(2,2);draw(g,x[0],x[1]);i.src=c.toDataURL("image/png");if(SLIDE)b.style.display="none";i.alt=x[1].join("、");
+b.onclick=()=>c.toBlob(async o=>{const f=new File([o],"slide.png",{type:"image/png"});try{if(navigator.canShare&&navigator.canShare({files:[f]})&&/iPhone|iPad|Android/.test(navigator.userAgent))return await navigator.share({files:[f]})}catch(e){if(e.name=="AbortError")return}const a=document.createElement("a");a.href=URL.createObjectURL(o);a.download="slide.png";a.click()})};
+const i=document.getElementById("i"),b=document.getElementById("b"),p=document.getElementById("p");go();onhashchange=go;
+</script></html>
