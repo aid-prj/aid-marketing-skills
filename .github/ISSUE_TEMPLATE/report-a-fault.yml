@@ -1,0 +1,36 @@
+name: Report a fault
+description: Something in a skill, in MRKTR or on these pages is wrong or does not work.
+title: "Fault: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. Everything you write here is public. Please leave out names, customer details and passwords. You can write in English or Japanese.
+  - type: input
+    id: where
+    attributes:
+      label: Where is the fault?
+      description: The code of the skill, MRKTR, or the page.
+      placeholder: "For example: FW-POS-003"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you ask for, and what did you get? You can paste the part that was wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: false
+  - type: input
+    id: app
+    attributes:
+      label: Which AI app did you use?
+      placeholder: "For example: ChatGPT, free version, on a phone"
+    validations:
+      required: false

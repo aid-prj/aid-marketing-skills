@@ -11,13 +11,21 @@ AID is a library of marketing skills for people who ended up in charge of market
 
 There is nothing to install and nothing to configure. Pasting is how you start.
 
-Start with the front door skill, MRKTR, at `skills/front-door-marketer/`. It asks three easy questions, works out which step of the marketing work is actually missing, and routes you to the one skill that fits, with the reason in plain words. If you already know the skill you want, open it directly.
+Start with the front door skill, [MRKTR](https://github.com/aid-prj/marketer). It has its own page: open its [SKILL.md](https://github.com/aid-prj/marketer/blob/main/SKILL.md) and paste it the same way. The file is written in Japanese; if you want to talk in English, say so in your first message. It asks three easy questions, works out which step of the marketing work is actually missing, and routes you to the one skill that fits, with the reason in plain words. If you already know the skill you want, open it directly.
 
 ## What is in the library
 
-355 skill files, plus the front door skill, MRKTR. 317 of the files were checked against their named source before they were admitted. The other 38 are drafts and still wait for that check. Every skill carries its source, its version, and its working assumptions inside its own `SKILL.md`. Every answer follows the same shape: the conclusion first, why, the next steps for this week (at most three), and words you can pass on to your staff or your boss as they are.
+355 skill files, all in the [skills](./skills) folder. The front door skill, MRKTR, is kept [on its own page](https://github.com/aid-prj/marketer). 317 of the files were checked against their named source before they were admitted. The other 38 are drafts and still wait for that check. Every skill carries its source, its version, and its working assumptions inside its own `SKILL.md`. Every answer follows the same shape: the conclusion first, why, the next steps for this week (at most three), and words you can pass on to your staff or your boss as they are.
 
 The framework skills are the stable layer. The library also grows an execution layer (tool-based, practical skills), which is reviewed on a weekly cycle because the tools behind it change fast.
+
+## Version and changes
+
+The library is at version 0.1.0 (25 December 2026). The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
+
+## Something wrong?
+
+[Report a fault here](https://github.com/aid-prj/aid-marketing-skills/issues/new?template=report-a-fault.yml): a dead link, a wrong fact, or a skill that gave you a bad answer. You need a free GitHub account. Everything you write there is public, so leave out names, customer details and passwords.
 
 ## Status
 
