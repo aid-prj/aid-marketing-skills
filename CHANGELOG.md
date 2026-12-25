@@ -2,6 +2,12 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.3, 25 December 2026
+
+No skill has changed.
+
+- The README links the English edition of the front door skill, AID-Marketer.
+
 ## 0.1.2, 25 December 2026
 
 No skill has changed.

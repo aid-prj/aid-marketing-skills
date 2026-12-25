@@ -11,7 +11,7 @@ AID is a library of marketing skills for people who ended up in charge of market
 
 There is nothing to install and nothing to configure. Pasting is how you start.
 
-Start with the front door skill, [AID-Marketer](https://github.com/aid-prj/marketer). It has its own page: open its [SKILL.md](https://github.com/aid-prj/marketer/blob/main/SKILL.md) and paste it the same way. The file is written in Japanese; if you want to talk in English, say so in your first message. It asks three easy questions, works out which step of the marketing work is actually missing, and routes you to the one skill that fits, with the reason in plain words. If you already know the skill you want, open it directly.
+Start with the front door skill, [AID-Marketer](https://github.com/aid-prj/marketer). It has its own page: open its [SKILL.md](https://github.com/aid-prj/marketer/blob/main/SKILL.md) and paste it the same way. It is there in English too: [SKILL.en.md](https://github.com/aid-prj/marketer/blob/main/SKILL.en.md). Give it a name, a website, a photo or one sentence. It looks up what it can, works out which step of the marketing work is actually missing, and routes you to the one skill that fits, with the reason in plain words. If you already know the skill you want, open it directly.
 
 ## What is in the library
 
@@ -21,7 +21,7 @@ The framework skills are the stable layer. The library also grows an execution l
 
 ## Version and changes
 
-The library is at version 0.1.2 (25 December 2026). The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
+The library is at version 0.1.3 (25 December 2026). The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
 
 ## Work by others
 
