@@ -5,7 +5,7 @@ description: "Start a letter on Substack that people want to read, for a small b
 
 # The first letter on Substack, finished / Substackの最初の1通を仕上げる
 
-SK-GROWTH-SUBSTACK v0.3.1, 24 December 2026, not published. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+SK-GROWTH-SUBSTACK v0.3.3, 24 December 2026. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (who they are, what they do or sell). What customers ask, an old text of theirs, or a story from work helps. **What they get:** one honest sentence on whether Substack fits, the promise of the letter, the About page, the welcome mail, the first issue finished, three Notes, how the first readers come, and a rhythm that fits their hours.
 

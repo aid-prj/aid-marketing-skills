@@ -1,8 +1,13 @@
+---
+name: fw-ad-007-fluent-devices-art-direction
+description: "Direct how a recurring character, scene or phrase should look and act across a campaign, after System1 and Orlando Wood's fluent devices. Use when a brand has or wants a mascot, running scenario or repeated line and needs a treatment for each candidate."
+---
+
 # SKILL: FW-AD-007 Fluent Devices (Art Direction) v0.1.4
 
 ## F1 Header block
 
-FW ID: FW-AD-007 | Framework: Fluent Devices | Author credit: System1 Group, Orlando Wood, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-AD-007 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4 (Doc 1jSe64gEKQsHIQgEuIH3dkmjKRlsOZuDwKkmlQ450Bm0).
+FW ID: FW-AD-007 | Framework: Fluent Devices | Author credit: System1 Group, Orlando Wood, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-AD-007 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the per candidate device treatment for one named campaign specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -132,7 +137,7 @@ D Device candidate; T Drives the story test; R Recurrence; K Recognition state; 
 
 - v0.1.0 (2026-12-20): first compiled skill for FW-AD-007, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is AD007-CK1 to CK6 verbatim from Master section 13.1.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-settled.md). The previous version (skill-gemini-cure1.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-AD-007-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] Before running F3 when a solo owner asks whether to create a recurring character, mascot, or visual motif for X, Instagram, flyers, or packaging, collect four short facts (mark absent items 「未確認（not supplied）」):
@@ -141,16 +146,6 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 3. 出し続ける場所と頻度（例：週2回のX投稿、店頭POP、毎月チラシ）。
 4. 使える制作費と時間（スマホ撮影のみ、外注イラスト3万円まで等）。
 Never route the user to missing skill IDs; if distinctive brand assets (logo, color, font) are raised, note plainly that asset-grid scoring is a separate discipline outside this skill.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 9 (AID 9, of which 8 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-AD-007-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 9 (MRKTR 9, of which 8 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets) by naming them in plain text as separate disciplines currently not in the AID library, and added a 4-item Solo-Owner Minimum Intake. All Master F3 rules, D-class checks, and earlier amendments are preserved untouched.

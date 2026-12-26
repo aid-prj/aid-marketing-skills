@@ -1,8 +1,13 @@
+---
+name: fw-cn-019-stop-ai-slop-jp
+description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use FW-CN-010."
+---
+
 # SKILL: FW-CN-019 stop-ai-slop-jp v0.1.4
 
 ## F1 Header block
 
-FW ID: FW-CN-019 | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-019 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (Doc 1jSe64gEKQsHIQgEuIH3dkmjKRlsOZuDwKkmlQ450Bm0) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
+FW ID: FW-CN-019 | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-019 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the review of one Japanese draft specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -116,7 +121,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 8. Run the full 35-item quick check in its five groups; score the five axes （立場、リズム、主体性、具体性、削減） at 1 to 10 each; state the total and, below 35 of 50, the rewrite verdict.
 9. Assemble the output in the F8 layer order, run F4, record it through F9, and close ② with the credit line character-exact.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-settled.md). The previous version (skill_v010.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CN-019-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] When a solo owner pastes a rough AI-assisted Japanese draft (note article, X post, email, or LP) from their phone, collect three short items before scoring and rewriting (if only raw text is pasted, infer channel/reader cautiously and mark assumptions 「未確認」):
@@ -124,16 +129,6 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 2. 公開する場所（note、X、メルマガ、LP、店頭POPなど）。
 3. 読む相手と普段の話し方（例：丁寧なです・ます、親しみやすい口調、専門語は避けたい）。
 Rule: never use em dashes (—) in Japanese output, and never invent new facts or numbers while removing AI-slop phrasing.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 8 (AID 8, of which 8 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-019-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 8 (MRKTR 8, of which 8 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item Solo-Owner Minimum Intake (raw draft, channel, reader/tone) plus an explicit no-fact-invention and no-em-dash guard for Japanese rewrites. All Master F3 scoring/rewrite rules and prior amendments are preserved untouched.

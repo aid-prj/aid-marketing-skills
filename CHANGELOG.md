@@ -2,6 +2,12 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.6, 26 December 2026
+
+- 22 skills are easier to use when you work alone: they ask for less at the start and say what to do when a number is missing. They are [FW-AD-007](./skills/FW-AD-007/SKILL.md), [FW-BR-017](./skills/FW-BR-017/SKILL.md), [FW-BR-022](./skills/FW-BR-022/SKILL.md), [FW-CB-010](./skills/FW-CB-010/SKILL.md), [FW-CN-019](./skills/FW-CN-019/SKILL.md), [FW-CN-029](./skills/FW-CN-029/SKILL.md), [FW-CPT-001](./skills/FW-CPT-001/SKILL.md), [FW-CPT-005](./skills/FW-CPT-005/SKILL.md), [FW-DM-026](./skills/FW-DM-026/SKILL.md), [FW-OQA-017](./skills/FW-OQA-017/SKILL.md), [FW-POS-004](./skills/FW-POS-004/SKILL.md), [FW-PR-013](./skills/FW-PR-013/SKILL.md), [FW-PR-015](./skills/FW-PR-015/SKILL.md), [FW-SC-001](./skills/FW-SC-001/SKILL.md), [FW-SC-002](./skills/FW-SC-002/SKILL.md), [FW-SC-005](./skills/FW-SC-005/SKILL.md), [FW-SC-014](./skills/FW-SC-014/SKILL.md), [FW-TI-002](./skills/FW-TI-002/SKILL.md), [FW-TI-020](./skills/FW-TI-020/SKILL.md), [MT-003](./skills/MT-003/SKILL.md), [MT-004](./skills/MT-004/SKILL.md) and [MT-005](./skills/MT-005/SKILL.md).
+- New versions of three skills: the first week on X ([SK-GROWTH-X](./skills/SK-GROWTH-X/SKILL.md), v0.3.4), the first letter on Substack ([SK-GROWTH-SUBSTACK](./skills/SK-GROWTH-SUBSTACK/SKILL.md), v0.3.3) and trend and news use ([SK-S13](./skills/SK-S13/SKILL.md), v0.2.2).
+- For a few hours on 26 December, 22 of these 25 files had no name and description at the top, so an AI could not load them as skills. If you copied one that day, copy it again.
+
 ## 0.1.5, 26 December 2026
 
 - Six skills now end their answer with a link that opens the finished slide, filled in with your own answer and ready to save as a picture. The slides are in Japanese for now. The six are [FW-TI-001](./skills/FW-TI-001/SKILL.md), [FW-TI-003](./skills/FW-TI-003/SKILL.md), [FW-TI-004](./skills/FW-TI-004/SKILL.md), [FW-SC-008](./skills/FW-SC-008/SKILL.md), [FW-OP-005](./skills/FW-OP-005/SKILL.md) and [FW-MB-006](./skills/FW-MB-006/SKILL.md). Everything else in them is unchanged.

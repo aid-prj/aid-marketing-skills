@@ -1,3 +1,8 @@
+---
+name: fw-cpt-005-pact-copy-testing
+description: "Check a planned ad test against PACT, the nine principles for copy testing issued by US agencies in 1982. Use when buying or designing ad research and asking whether the test itself is sound."
+---
+
 # FW-CPT-005 Skill v1.2.1: PACT (Positioning Advertising Copy Testing, 1982)
 
 Header: FW ID FW-CPT-005. Skill version: v1.2.1. Framework name: PACT. Author credit: PACT (1982), the nine principles issued by 21 United States advertising agencies, reported as Yuspeh (1982), Journal of Advertising 11(4), pp. 3-29, as prescribed by the Master. Master: FW-CPT-005 Master v1.0, settled 2026-12-20 (local master.md in this lane).
@@ -32,7 +37,7 @@ No additions rule: this skill produces only the output in the MANDATORY OUTPUT R
 ## Reader layers
 Every output is presented in this order: ① the plain conclusion box (まず3行) first; ② the full framework output (Fields 1 to 6, ending with the credit line exactly) second; ③ the plain explanation block (結論, なぜ, 次にやること at most 3 and within this week, スタッフへの伝え方) last. Limits from Master section 16 bind: at most 2 numbers in ① and at most 3 numbers in ③, only case facts; at most 3 trade terms across both plain layers, each explained in its sentence at first use; one running example, the case's own business; at most one analogy; no evidence labels, rule numbers, or framework IDs in ① and ③; ① and ③ claim no more than ②, carry its provisional wording at the same strength, add no fact, cause, or promised outcome, and their next steps stay inside this framework's scope as checks and observations, naming an owner's open decision as the owner's where ② leaves it open. The plain block is explanatory and is not the Master's framework content.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CPT-005-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] PACT (1982) was written for formal advertising copy tests, but solo owners often need to sanity-check a small flyer, Instagram ad, or headline test before spending 10,000 to 50,000 yen. Before auditing P1 to P9, collect four short items (mark missing items 「未確認（not supplied）」):
@@ -41,16 +46,6 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 3. テスト結果で変える判断（例：クリック率が高い方だけ本配信する／反応が◯件未満ならやり直す）。
 4. 予算と試す人数・期間（例：Instagram広告1万円・7日間、または店頭チラシ200枚）。
 Solo-owner bridge: if the owner has no formal agency protocol, still audit P1 to P9 honestly (marking unmet principles clearly), and in the plain-explanation block show a 2-line pre-test decision note they can write before spending so P1 and P2 are met without a research vendor.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v1.1) differs from the settled version it amends (v1.0, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CPT-005-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v1.2) differs from the version it reverts (v1.1, file skill-v1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v1.2.1)
 Normalized skill version to semver v1.2.1 in title and header, and added a 4-item Solo-Owner Minimum Intake plus a plain-language bridge showing solo owners how to write a 2-line advance decision rule (P1/P2) before spending small ad budgets without fabricating vendor protocols. All P1 to P9 audit rules and prior amendments are preserved untouched.

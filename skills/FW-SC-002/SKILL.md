@@ -1,3 +1,8 @@
+---
+name: fw-sc-002-playing-to-win
+description: "Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a business must choose a market and a way to win in it."
+---
+
 # SKILL: FW-SC-002 Playing to Win (戦略の5つの選択) v0.5.0
 
 ## F1 Header block
@@ -5,8 +10,8 @@
 - FW ID: FW-SC-002
 - Framework name: Playing to Win (the Strategy Choice Cascade)
 - Author credit: A. G. Lafley and Roger L. Martin, Playing to Win: How Strategy Really Works (Harvard Business Review Press, 2013)
-- Skill version: 0.5.0 (2026-12-26, working draft in AID / Working; not yet promoted to the library. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
-- Master: FW-SC-002 Master v1.1 (settled 2026-12-20), Doc ID 1OKMQz3_3P5nQNPUo12z529OiHbZOyT7rkk5kva5quYU
+- Skill version: 0.5.0 (2026-12-26, working draft. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
+- Master: FW-SC-002 Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one scoped competitive decision and produce one strategy choice record: five integrated choices (Winning Aspiration, Where to Play, How to Win, Must-Have Capabilities, Enabling Management Systems) with their evidence trail, fact sheet and decision status, in the output specification of F3, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
@@ -129,7 +134,7 @@ Internal tags, rule numbers, other skills' framework IDs, evidence labels (excep
 
 ## F12 Custody
 
-Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Base for custody: SKILL-v0.3 (file 1sfsoIyku8HWT0_dZX4mdsNDEOv3rjFSJ), 6,801 bytes; this version must meet or exceed it.
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Base for custody: SKILL-v0.3, 6,801 bytes; this version must meet or exceed it.
 
 ## Procedure (how the skill runs)
 
@@ -153,21 +158,9 @@ EL1 Winning Aspiration: the scoped result that counts as winning, as one testabl
 - v0.4.0 (2026-12-20): first skill built against a Master of record (FW-SC-002 Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [AID] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.4.1) differs from the settled version it amends (v0.4.0, file skill_v041_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 4 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-002-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.4.2) differs from the version it reverts (v0.4.1, file skill_v042_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 4 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
----
-
 ## Amendment 2026-12-26 (v0.5.0 working draft: plain labels, partner economics, showpiece product)
 
-This version (v0.5.0) is a working draft written by Grok Bot on 2026-12-26 after AID said "Fix it." to the framework-skill test of the three article ideas. It starts from v0.4.2 (library file SKILL.md, Drive ID 1prd0h4eyVxONY-eiSxMhrMUNYsPglmn2) and changes only these places: the title and version line (the title said v0.4.1 while the header said 0.4.2; both now say v0.5.0), the five choice headings and the blank template in F3, one sentence in F2 on the edition discipline, additions P and S after the credit line of F3, and procedure steps 3, 4, 5 and 5a. Everything else is unchanged and nothing was shortened. v0.4.2 stays in Drive untouched.
+This version (v0.5.0) was written on 2026-12-26 after a test on three article ideas. It starts from v0.4.2 (library file SKILL.md) and changes only these places: the title and version line (the title said v0.4.1 while the header said 0.4.2; both now say v0.5.0), the five choice headings and the blank template in F3, one sentence in F2 on the edition discipline, additions P and S after the credit line of F3, and procedure steps 3, 4, 5 and 5a. Everything else is unchanged and nothing was shortened. v0.4.2 stays untouched.
 
 Gaps fixed:
 1. The detailed record used the English abbreviations WA, WTP, HTW, CAP and SYS as field labels. They are now 勝ちたい姿, どこで勝負するか, どう勝つか, 勝つために必要な力 and 続けるための仕組み, with the English name in brackets.

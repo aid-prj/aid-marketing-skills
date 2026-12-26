@@ -1,7 +1,8 @@
 ---
 name: aid-ficc-strategy-quadrant
-description: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building.
-version: 1.3.3
+description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
+metadata:
+  version: "1.3.3"
 ---
 
 ## Changelog
@@ -352,17 +353,6 @@ Corrected loop (abbreviated model showing all required blocks):
 
 * [AID] This skill hands the chosen loop to Brand Holotype (音部大輔), Perception Flow Model (音部大輔：proposed intake adapter is an unverified AID design, not an official PFM specification), and Objective Setting.
 * [AID] What travels with every handed field: exact statement, source, date, scope, uncertainty/condition, and original units. Downstream edits to any field reopen the touching edges (E1–E6) here.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v1.3.1) differs from the settled version it amends (v1.3.0, file skill_v130_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 69 (AID 65, of which 57 are [AID] labels; Japanese name 4). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-001-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v1.3.2) differs from the version it reverts (v1.3.1, file skill_v131_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 69 (MRKTR 69, of which 57 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] 小規模事業者が「うちの戦略を1枚にまとめたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：

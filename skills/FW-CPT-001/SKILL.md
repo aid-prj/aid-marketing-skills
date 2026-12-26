@@ -1,3 +1,8 @@
+---
+name: fw-cpt-001-system1-creative-pre-test
+description: "Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must decide to run, fix or stop."
+---
+
 # SKILL: FW-CPT-001 System1 Creative Pre-Test v0.1.4
 
 ## F1 Header block
@@ -132,7 +137,7 @@ V Creative version; A Audience showing; E Emotion state; J Emotional journey; B 
 
 - v0.1.0 (2026-12-20): first compiled skill for FW-CPT-001, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is CPT-CK1 to CK6 verbatim from Master section 13.1.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-gemini-cure1.md). The previous version (skill_v010.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CPT-001-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] Solo owners almost never have paid System1 Test Your Ad panel scores (Star Rating, Spike Rating, Fluency). Before running F3, collect three plain items (mark missing items 「未確認（not supplied）」):
@@ -142,16 +147,6 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 ## Unverified & Honesty Gate for Solo Owners（未測定スコアの扱い）
 [AID] When no paid System1 showing exists, never invent Star/Spike/Fluency numbers. Record 「未測定（Not measured）」 in the metric row exactly as F3 requires, and in the plain-explanation block give a practical 5-person real-reaction check (show the ad silently for 5 seconds to 5 target customers, ask what they felt first and whether they remembered the shop name) before spending ad budget.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 10 (AID 10, of which 9 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CPT-001-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 10 (MRKTR 10, of which 9 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets), added a 3-item Solo-Owner Minimum Intake, and added an explicit Unverified & Honesty Gate guiding solo owners without paid System1 panel scores to a 5-person reaction check. All Master F3 rules and prior amendments are preserved untouched.

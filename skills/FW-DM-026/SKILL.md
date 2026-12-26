@@ -1,7 +1,12 @@
+---
+name: fw-dm-026-boss-agreement-kit
+description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
+---
+
 # FW-DM-026 Boss-Agreement Kit （上司の合意キット）, skill v0.3.0
 
 - ID: FW-DM-026
-- Version: v0.3.0 (2026-12-26, working draft in AID / Working; not yet promoted to the library)
+- Version: v0.3.0 (2026-12-26, working draft)
 - Master: FW-DM-026 Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
 - Chain layer: execution
 - Job, one sentence: turn one completed framework result (or one front door result) into the internal case for agreement, carried in one of four formats, always with one page the reader can hand to the decider as it is, without changing the result.
@@ -145,18 +150,6 @@ Every output is delivered in this order: ① まず3行 box first (the conclusio
 - BK12 (v0.3.0). ソロオーナー聞き取りを使ったとき、結論に「仮の案」が付き、聞き取りをフレームワークの実行として見せていないか。
 - BK13 (v0.3.0). 引退した旧形式のスキルを指す記述が、このファイルに残っていないか。
 
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 0 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-026-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 0 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
----
-
 ## Amendment 2026-12-22 (retired formats replaced)
 
 This version (v0.2.0) differs from v0.1.2 in these places only: the title and header lines, the last sentence of Inputs, items 8 and 9 and the credit line of the output specification, procedure steps 1 and 7, the last sentence of Reader layers, and self-check lines BK2, BK5 and BK9 (new). Everything else is unchanged and nothing was shortened. Reason: two of the four formats rested on skills retired in the cut program of 2026-12-21, which are not named here so that nobody follows them; the change record of 2026-12-22 names them. This skill was built on 2026-12-20, when all four had passed, and its two updates of 2026-12-21 changed names only. The two formats are replaced by AID's own layouts, which follow template T001 (One-page meeting paper v1.0). They are not versions of the retired skills and carry no author's or company's name. The two amendment notes above are kept as they were.
@@ -165,13 +158,13 @@ This version (v0.2.0) differs from v0.1.2 in these places only: the title and he
 
 ## Amendment 2026-12-26 (v0.3.0 working draft: solo-owner fixes)
 
-This version (v0.3.0) is a working draft written by Grok Bot on 2026-12-26 after AID said "Fix it." to the framework-skill test of the three article ideas. It starts from v0.2.0 (file FW-DM-026_SKILL_v0.2.0.md, Drive ID 1SHFyljc1A-tvikqbXAsCp-NW6dFkN8pP) and changes only these places: the title and version line, the second exception in Inputs, additions A and B after item 12 of the output specification, procedure steps 1, 8a and 8b, the new section Solo-Owner Intake, the two honesty and exclusion lines about pilots, and self-check lines BK10 to BK13. Everything else is unchanged and nothing was shortened. v0.2.0 stays in Drive untouched.
+This version (v0.3.0) was written on 2026-12-26 after a test on three article ideas. It starts from v0.2.0 (file FW-DM-026_SKILL_v0.2.0.md) and changes only these places: the title and version line, the second exception in Inputs, additions A and B after item 12 of the output specification, procedure steps 1, 8a and 8b, the new section Solo-Owner Intake, the two honesty and exclusion lines about pilots, and self-check lines BK10 to BK13. Everything else is unchanged and nothing was shortened. v0.2.0 stays untouched.
 
 Gaps fixed:
 1. A solo owner with no finished analysis could not start. v0.3.0 adds the Solo-Owner Intake, at most six questions, which builds an intake record carried as 仮の案.
 2. The kit never asked what the specific decider worries about. v0.3.0 adds the Blocker-Specific Concern Check, with examples for a spouse or family member who manages household money, a co-owner, a staff member, and a boss or business partner.
 3. A "not yet" ended with no reversible next step, because the skill banned any pilot conversion of a refusal. v0.3.0 allows a bounded small trial only beside the unchanged conclusion, labelled 案, with a cap, a stop rule and a check-in date, and leaves the choice to the decider.
 
-Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy FW-DM-026 skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2. Promoting v0.2.0 or this v0.3.0 into the next library release, and updating that sheet row, is for Claude and Muse.
+Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy FW-DM-026 skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2.
 
 Status: self-run simulated smoke test only (see the handoff note). Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.

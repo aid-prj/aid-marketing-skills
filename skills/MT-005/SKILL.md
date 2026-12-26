@@ -1,17 +1,22 @@
+---
+name: mt-005-constraint-closest-to-sales
+description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
+---
+
 # SKILL: MT-005 Diagnose from the constraint closest to sales (7 levels) v0.4.3
 
 ## F1 Header block
 
 - FW ID: MT-005 (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
-- Author credit, in the exact form the Master prescribes: AID (AID), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
+- Author credit, in the exact form the Master prescribes: AID (the owner), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
 - Skill version: v0.4.3 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
-- Master: MT-005 Master v1.1, settled 2026-12-20 (Doc: see the settlement record in ~/workspace/fidelity-queue/state.md; local file work/MT-005/master-settled.md)
+- Master: MT-005 Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
 - Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 
 ## F2 Source pin and evidence discipline
 
-- Source pin, exact: the original is AID's own document strategic_depth_and_quality_standard.md, file 1ByLB3qh9qj2JWWdlHOVtdNHLQXRkvtVv (references/originals/familiar/, modified 2026-12-14), 7,034 bytes, SHA-256 d3d34b339ef397c1d9dac4589400daa8dd7a2717d148930ea724b38cf1237282. The seven levels and their order are that document's section 3 (lines 27-37); sections 1, 4, 7, and 11 supply the conditional-reasoning, source-of-business, benefit/capability/evidence, and measurement layers.
+- Source pin, exact: the original is AID's own document strategic_depth_and_quality_standard.md (references/originals/familiar/, modified 2026-12-14), 7,034 bytes, SHA-256 d3d34b339ef397c1d9dac4589400daa8dd7a2717d148930ea724b38cf1237282. The seven levels and their order are that document's section 3 (lines 27-37); sections 1, 4, 7, and 11 supply the conditional-reasoning, source-of-business, benefit/capability/evidence, and measurement layers.
 - Layer tags used in this skill: [A] = the original's own text or a rule the original states; [AID] = AID developer interpretation or developer policy (the four-status evidence scheme, the applicability handling, the precedence mechanics, the inspection prompts, the falsification contract's operative form). [AID] material is never presented, in the skill or in any output, as text the original contains.
 - Attribution bar: the Goldratt / Theory of Constraints credit is UNCONFIRMED and is not this method's source. Goldratt, the Theory of Constraints, and The Goal are never named as this method's source, credit, or lineage, in the skill or in any output. No external source is used, and none may be used to upgrade the method's authority: no external validation, effect evidence, or performance claim exists for MT-005.
 - Evidence discipline: absent evidence is written "not supplied", never filled in. A low metric is not automatically a supported constraint. Zero recorded failures without reliable observation is not evidence of absence. Stated preference is not completed purchase; reach, clicks, and likes are not sales. A transaction record can establish behavior while its causal explanation remains an inference; evidence type and causal confidence are recorded separately. No numerical confidence scale, cutoff, or threshold is invented anywhere in this skill.
@@ -106,7 +111,7 @@ Internal tags ([A], [AID]), rule numbers, evidence-status labels, other skills' 
 
 ## F12 Custody
 
-Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces (reproduce-in-full); the Master Index is not edited. This version's floor is the base runtime v0.3.0-dev.3 export, 37,823 bytes. The base file (Doc 12-xmgML3l98FAFmDi94UxIxOtNUA7cUnqZpkOQ1SERk) is untouched.
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces (reproduce-in-full); the Master Index is not edited. This version's floor is the base runtime v0.3.0-dev.3 export, 37,823 bytes. The base file is untouched.
 
 ## Procedure (how the skill runs; the base runtime's operative sections R0 to R6, carried in full with their tags)
 
@@ -114,16 +119,10 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 [A] Diagnose sales constraints in the seven-level order below, then define what changes, for whom, by how much and by when; weak numerical support requires labeled estimates, multiple candidates and calculation assumptions. Source: strategic_depth_and_quality_standard.md, unversioned owner-attributed snapshot modified 2026-12-14T13:02:30.084Z, §3 lines 27–37; §1 line 11 requires hypotheses, conditions and necessary data where causal reasoning breaks.
 [AID] This is a qualitative diagnostic procedure, not a chronological journey, fixed causal chain, severity ranking or optimizer. The evidence states, precedence mechanics, applicability handling and checks below are developer policy. No empirical law, numeric cutoff, external authorship or causal guarantee is established. Diagnose only; do not select tactics, campaigns, budgets or execution sequences. Hand off to a separate authorized decision or measurement task when needed. Source/review references support audit; this runtime contains all operative rules.
 
-
-
-
 # R1 · Establish scope and inputs
 [AID] Record the outcome/unit, product or service, customer/cohort, market/channel, horizon and proposed source of incremental sales. Separate acquisition from repeat/expansion; incompatible cohorts or periods cannot support a global diagnosis. Record marketing stage (Setting the Problem), actual analysis unit and decision output (constraint diagnosis plus objective) separately; a shared job label never proves handoff compatibility.
 [AID] Record available magnitude evidence and dated baseline separately from proposed targets. Unknown magnitude/deadline remains unresolved, not zero or proof of a constraint. Use supplied shared AID context only within its supported scope; it cannot fill missing observations.
 [AID] For each level retain observed behavior/operational fact, source and locator/date, eligible denominator/exposure, scope, hypothesized outcome mechanism, evidence state, conflicts, missing discriminator, falsifier and investigation owner if supplied; otherwise mark missing. Maintain a claim-to-evidence fact sheet, with last-checked date and recheck trigger for changeable facts. Unsupported ideas belong under “What would have to be true” with observable conditions. Unassessed elements receive no numerical score or ranking contribution.
-
-
-
 
 # R2 · Inspect all seven levels in source order
 [AID] Assess applicability to the declared sales source and horizon. Record a scope-based reason when a level is irrelevant; missing evidence is not an inapplicability reason. An exclusion does not certify universal health. Keep relevance unknown when unsupported, and do not claim a verified first constraint until the evidence excludes earlier limitations as binding on this scope.
@@ -142,30 +141,18 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 [A] L7 · ブランド想起と課題・機会の認識
 [AID] Inspect brand recall and recognition of the relevant problem/opportunity. Exposure does not establish recall, recognized need or incremental sales. These prompts add no levels; new evidence can require returning to an earlier level.
 
-
-
-
 # R3 · Classify evidence
 [AID] Use four qualitative states: SUPPORTED CANDIDATE = credible scoped evidence of a current restriction, plausible mechanism and relevant alternatives considered; NOT CURRENTLY BINDING ON REVIEWED SCOPE = affirmative evidence of adequate operation for this objective, with coverage and uncertainty; PROXY / SIGNAL = an indirect clue for investigation, insufficient alone; UNKNOWN / CONFLICTED = missing, stale, incomparable or materially contradictory evidence prevents resolution.
 [AID] A low metric is not automatically binding. Zero recorded failures without reliable observation is not evidence of absence. Preference, reach, clicks and likes are not sales. A transaction can establish behavior while its explanation remains inferred. Record evidence type separately from causal confidence; do not invent a numerical confidence scale.
-
-
-
 
 # R4 · One operative precedence rule
 [AID] Inspect L1→L7, connecting each credible restriction to the chosen outcome and identifying what else would still prevent release. Select the earliest SUPPORTED CANDIDATE with verified-first status only when every earlier level has been examined and either affirmative scoped evidence establishes it is NOT CURRENTLY BINDING ON REVIEWED SCOPE or supported scope-based inapplicability excludes it from the declared sales source and horizon. Applicability is separate from the four evidence states: a supported exclusion requires an evidence-backed scope reason and stated limits, not proof of healthy operation, and certifies no universal health. Missing evidence never justifies exclusion. If any earlier level's applicability is unresolved, or any earlier level not validly excluded is unknown, conflicted or proxy-only, retain a later supported issue only as a provisional best-evidenced candidate; name every earlier unresolved level, coverage limit and resolving observation. A later supported issue cannot make an earlier unknown nonbinding or inapplicable. If none is supported, return unresolved diagnosis with the smallest material evidence request; never default to awareness. This is the sole selection/precedence rule; nearest position alone proves nothing.
 [AID] Retain interacting supported constraints and their dependency. Diagnostic precedence proves neither economic optimality nor that fixing one issue releases sales or removes the others. Narrow partial constraints to the affected segment/channel/time; one subgroup's shortage does not establish another subgroup's constraint. Removing purchase friction cannot be assumed to create desire for an unwanted proposition. Continue a useful bounded diagnosis while keeping its unresolved conditions explicit.
 
-
-
-
 # R5 · Objective and diagnostic output
 [AID] After diagnosis, specify what should change, for which cohort/scope, measure/unit, established baseline/date/evidence, proposed magnitude and deadline. Keep proposals distinct from observations and accepted owner decisions; no change or approval is implied. With weak numerical support, show multiple labeled estimate candidates/ranges, calculation assumptions, evidence and required validation, explaining their differences. Do not invent quantities, calculation inputs, thresholds, sample adequacy, economics or effects to complete fields. If a numerical operating condition is needed, label it a proposed decision assumption and explain how changing that assumption could change the diagnosis. If meaningful estimates cannot be grounded, retain an incomplete/conditional objective with named missing data.
 [AID] Output: timestamp; stage/unit/decision-output fields and declared scope; selected level and qualitative status/confidence or unresolved diagnosis; traceable evidence and proposed mechanism; earlier levels reviewed/unresolved with applicability and coverage; interacting constraints and competing explanations; objective above; outcome measure separate from diagnostic/leading measures and from behavior/perception/activity measures; validity conditions; one disconfirming observation and next material evidence request, carrying any supplied investigation owner. Do not add tactic selection or assign an implementation owner.
 [AID] The falsifier must change the diagnosis: name the observation, matched scope and implication. Reliable absence of the suspected restriction downgrades/rejects it. If verified release leaves the expected intermediate behavior unchanged under a credible comparison, reconsider mechanism and alternatives. A null under weak execution or incompatible periods is inconclusive. “Monitor results” is insufficient. A diagnostic evidence plan authorizes no live experiment.
-
-
-
 
 # R6 · Reopen and preserve
 [AID] Timestamp and preserve each diagnosis and its scope/evidence. Reopen when fulfillment, offer/price, access, customer mix, alternatives, usage evidence or objective changes, or predicted intermediate behavior fails. Monitoring conditions are not scheduled jobs.
@@ -236,20 +223,9 @@ Full D1-D21 sweep run on this build, as the governing brief requires; classes fo
 
 ## Changelog
 
-- v0.4.0 (2026-12-20): first compiled skill against the settled Master v1.0, built in the settlement run under brief Doc 1RhWMAW1rrrSEHqgZlcSkzVNxQRx9sQ9tEEegBpgbijo. Carries the Master's output specification verbatim (F3), the Master's five runtime self-checks verbatim (F4), the base runtime v0.3.0-dev.3's operative sections R0 to R6 in full (Procedure), and the developer candidate's operative contracts in full (Elements in detail). The base runtime's build trace and review receipts are not carried (build history, preserved in the base file). The AID plain-explanation layer is carried through F8 and Master section 15, in the form the base runtime's v0.3.0-dev.3 addition introduced, extended by the template's よくある心配と答え element.
+- v0.4.0 (2026-12-20): first compiled skill against the settled Master v1.0, built in the settlement run. Carries the Master's output specification verbatim (F3), the Master's five runtime self-checks verbatim (F4), the base runtime v0.3.0-dev.3's operative sections R0 to R6 in full (Procedure), and the developer candidate's operative contracts in full (Elements in detail). The base runtime's build trace and review receipts are not carried (build history, preserved in the base file). The AID plain-explanation layer is carried through F8 and Master section 15, in the form the base runtime's v0.3.0-dev.3 addition introduced, extended by the template's よくある心配と答え element.
 - v0.3.0-dev.3 (base, preserved unchanged): standalone case-free runtime; added the plain-explanation layer to v0.3.0-dev.2 (IR-01 applicability repair integrated at dev.2; F1/F2 operative repairs integrated at dev.1).
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.4.1) differs from the settled version it amends (v0.4.0, file skill_v041_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 34 (AID 33, of which 25 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-005-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.4.2) differs from the version it reverts (v0.4.1, file skill_v042_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 34 (MRKTR 34, of which 25 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] 小規模事業者が「売上が伸びない原因を知りたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：

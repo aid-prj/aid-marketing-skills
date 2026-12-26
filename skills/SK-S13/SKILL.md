@@ -1,7 +1,12 @@
+---
+name: sk-s13-trend-and-news-use
+description: "Decide whether a trend or news item may be used in a post: real connection, facts, possible harm. Use before reacting to something in the news."
+---
+
 # SKILL: SK-S13 Trend and News Use v0.2.2
 
 ## F1 Header block
-FW ID: SK-S13 | Skill: Trend and news use | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.2 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: SK-S13 Master v1.0 (2026-12-20), local internal/fidelity-queue/expansion-work/SK-S13/master.md | Template: Framework Study Master v1.4.
+FW ID: SK-S13 | Skill: Trend and news use | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.2 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: SK-S13 Master v1.0 (2026-12-20) | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field trend record at F3, for one supplied trend or news item. THE GOVERNING RULES stand on the face of this skill: a trend or news item is used only when it genuinely meets the audience's problem (a real connection to a named pain door or a named passed skill's lesson, stated in the output); riding a trend with no real connection is refused by name; a news fact is carried only from a held source with its date, and an unverified claim about an event is marked unconfirmed, never repeated as fact; tragedies, disasters, and other people's misfortune are never used as reach material, refused by name, with no softened version; speed never outranks the check, so a trend that cannot be verified in time is let go, and the record says so. Nothing is posted by this skill; a human approves each use draft. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-keeping steps.
 
 ## F2 Source pin
@@ -168,20 +173,10 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
+New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: record the item from supplied facts only; run the connection test; run the fact check; run the harm screen; decide use, refuse, let go, or hold with the reason tied to the tests; where use, draft the exact response stating the connection and carrying only checked facts; record readiness and the observation note, credit line last.
-
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v011.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/SK-S13-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v012.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
 
 ## Amendment 2026-12-23 (the timely news step)
 

@@ -5,7 +5,7 @@ description: "Finish the first week on X for any small business: an honest word 
 
 # The first week on X, finished / Xの最初の1週間を仕上げる
 
-SK-GROWTH-X v0.3.2, 24 December 2026, not published. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+SK-GROWTH-X v0.3.4, 24 December 2026. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, town, what they sell). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
 
