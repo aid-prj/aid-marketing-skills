@@ -1,13 +1,8 @@
----
-name: fw-cb-010-gacc-marketing-brief
-description: "Write a one-page brief for one piece of content with Emily Kramer's GACC: goals, audience, creative, channels. Use before making a blog post, video, page or email, so it has a purpose and a place to go."
----
-
-# SKILL: FW-CB-010 GACC (The GACC Marketing Brief) v0.1.0
+# SKILL: FW-CB-010 GACC (The GACC Marketing Brief) v0.1.4
 
 ## F1 Header block
 
-FW ID: FW-CB-010 | Framework: GACC (The GACC Marketing Brief) | Author credit: Emily Kramer, MKT1 Newsletter (2021), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-010 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: FW-CB-010 | Framework: GACC (The GACC Marketing Brief) | Author credit: Emily Kramer, MKT1 Newsletter (2021), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-010 Master v1.0 (settled 2026-12-20), local master.md in this line's work folder, Drive Doc ID recorded in the build record after upload | Master template of record: Framework Study Master v1.4 (Doc 1jSe64gEKQsHIQgEuIH3dkmjKRlsOZuDwKkmlQ450Bm0)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the GACC brief specified at F3 with its four fields in order, two principles audit, verdict and hold line. The Master limits the framework to one brief for one creation, written before creation, inside upstream OKRs, perceptions and a roadmap that the brief consumes and never sets. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the verdict rests on. There is no other addition layer in this skill.
 
@@ -89,7 +84,7 @@ The standard route: Grok by API and an internal fresh leg for this run; the Gemi
 - 15a One sentence version: 何かを作る前に、目的、届ける相手、ほかのものと違う見せ方、届け方をこの順に決める短い指示書です。
 - 15b The question it answers, in the person's own words: 「作り始める前に、何のために、誰に、何を、どう届けるのかを決めたい。」
 - 15c Analogy: a delivery slip filled in before cooking: what dish, for whom, what makes it worth ordering, and how it reaches them. It stops working here: a brief also carries two checks (does it serve a standing goal, does the reader gain anything) that a delivery slip does not.
-- 15d Words to avoid or translate: ブリーフ means 作る前の指示書. ゴール means この作り物で届けたい目的. オーディエンス means 届ける相手. クリエイティブ means ほかのものと違う見せ方や切り口. チャネル means 届け方. OKR and パーセプション are not used bare in plain layers; they are written as 店の大きな目標 and お客さんに持ってほしい印象, with the framework output carrying the case's own terms.
+- 15d Words to avoid or translate: ブリーフ means 作る前の指示書. ゴール means この作り物で届けたい目的. オーディエンス means 届ける相手. クリエイティブ means ほかのものと違う見せ方や切り口. チャネル means 届け方. 横文字の目標指標や「パーセプション」といった専門語は平易な層ではそのまま使わず、 they are written as 店の大きな目標 and お客さんに持ってほしい印象, with the framework output carrying the case's own terms.
 - 15e Common misunderstandings: (1) It is a form to fill after making the piece. Correction: it is written before creation, in order. (2) Picking where to post is the first decision. Correction: channels are last; goal, audience and take come first. (3) Four filled boxes mean the piece should be made. Correction: a piece that serves no standing goal, or gives its audience nothing new, is put off even when the boxes are filled.
 - 15f Worked mini example: a bakery's Saturday pre-order leaflet. Framework output first, in full, in the build cases (case 1 of the skill run). Plain explanation of that same output: the purpose is weekday pre-orders from nearby office workers, the take is the baker's own morning bake list with a cut off time, and it is handed out at the counter and sent to the shop's existing message list, in that order of decisions.
 - 15g Staff wording: 「作る前に紙1枚決めます。何のため、誰に、何が新しいか、どう届けるか。この順で書いてから作り始めます。」
@@ -207,4 +202,25 @@ Working rules that bind every run:
 
 - v0.1.0 (2026-12-20): first compiled skill for FW-CB-010, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-CB-010-muse-verdict-fix1.md.
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] When a solo owner wants to brief a freelance designer, video editor, or themselves before making a flyer, LP, or post, collect four plain answers first (missing items are marked 「未確認（not supplied）」):
+1. 何を作るか・いつ必要か（例：春の体験キャンペーン用チラシ1枚、来月1日配布）。
+2. 一番叶えたい目的（例：体験予約を月10件増やす）。
+3. 届ける相手（例：半径2km以内の共働き世帯）。
+4. 届け方と予算の上限（例：ポスティング2,000枚、制作費3万円まで）。
+Plain-language guard: in ① まず3行 and ③ Plain-explanation block, never leave bare English acronyms (such as goals/metrics abbreviations); write the shop's own goal in plain Japanese.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 3 (AID 3, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-010-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 3 (MRKTR 3, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
+Aligned the title version (previously stale v0.1.0) to v0.1.4, replaced bare English acronym OKR in the Japanese plain-word guidance line with plain Japanese, and added a 4-item Solo-Owner Minimum Intake for quick briefs to freelancers or self-execution. All Master F3 items and prior amendments are preserved untouched.

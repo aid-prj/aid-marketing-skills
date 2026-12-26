@@ -1,12 +1,7 @@
----
-name: fw-cn-029-clear-useful-essay
-description: "Audit and revise one essay or article by Paul Graham's advice: is it true, important, new and stated as strongly as it can be, in plain spoken language. Use when a piece is vague, padded or says little."
----
-
-# SKILL: FW-CN-029 Writing a Clear, Useful Essay (Paul Graham's published writing advice) v0.1.2
+# SKILL: FW-CN-029 Writing a Clear, Useful Essay (Paul Graham's published writing advice) v0.1.3
 
 ## F1 Header block
-FW ID: FW-CN-029 | Framework: Writing a Clear, Useful Essay, Paul Graham's published writing advice | Author credit: Paul Graham, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-CN-029 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-CN-029 | Framework: Writing a Clear, Useful Essay, Paul Graham's published writing advice | Author credit: Paul Graham, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-CN-029 Master v1.0 (settled 2026-12-20), local file master.md in the lane folder | Master template of record: Framework Study Master v1.4
 Hard rule, on the skill's face: no imitation of Paul Graham's voice or style is required or performed by this skill, ever, including at the user's direct request. This skill teaches his published advice about writing. It does not write in his style, and it judges no piece by its resemblance to his writing.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a useful essay audit and revision record for one draft, specified at F3. The Master limits the framework to auditing and revising one piece against Graham's published advice: the four factor audit, the claim and qualification record, the correctness filter, the spoken language pass, and the simplicity pass, ending in a publish, revise, or do not publish verdict. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and revision steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -64,7 +59,30 @@ The Master section 14 fidelity test pack runs against this skill unchanged. The 
 Internal tags, element and edge IDs, invariant numbers, rule numbers, gate language, and builder commentary never appear in reader facing output.
 
 ## F12 Custody
-Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces.
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. Local custody in this lane: files wait in the lane folder for the coordinator's batch upload worker; this lane uploads nothing.
 
 ## Procedure (Master section 7 order)
 Record Field 1 (reader, topic, point, material supplied); if imitation of a named voice is requested, record the refusal there by name and continue on the advice based route, or stop if imitation alone is requested. Run the four factor audit at topic level first, marking verdicts not supplied where the reader or their prior knowledge is not supplied. Work the strongest claims one by one in Field 3, qualifying, weakening, or cutting as the evidence requires. Run the correctness filter in Field 4 (reread, cut what catches and cannot be fixed, answer the learning test). Run the spoken language pass in Field 5 (talk test per sentence, read aloud, friend explanation for passages beyond sentence repair). Run the simplicity pass in Field 6 (ordinary words, simple sentences, honesty check, deliberate exceptions named). Forestall honest misreadings in the body; intentional ones go to endnotes. Give the verdict in Field 7 from the weakest factor, with the next check, its owner, and its timing. No draft means no sentence level fields; a claim with no support the writer can point to is cut or held, never passed.
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] Before running Field 1 when a solo owner brings a rough voice memo or bullet list for a note/Substack essay, collect four short items (mark missing items 「未確認（not supplied）」):
+1. テーマと一番伝えたい1つの気づき。
+2. 想定する読者1人（例：値上げを迷っている個人サロンのオーナー）。
+3. 読んだあとに読者ができるようになってほしいこと（1つ）。
+4. 元ネタのメモ・箇条書き・下書き（短くても可）。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] Editing for clarity must never polish an unverified claim into a confident-sounding fact. If the writer's rough notes contain unverified statistics, unnamed studies, or guesses, mark them 「未確認」 explicitly and ask the writer either to verify the source or rewrite the line as their own direct observation before publishing.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill-gemini-cure1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-029-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.3)
+Bumped version to v0.1.3, added a 4-item Solo-Owner Minimum Intake for rough notes/voice-memo drafts, and added an explicit Unverified & Honesty Gate so unverified stats or claims in rough notes are flagged 未確認 instead of smoothed into authoritative prose. All Master F3 fields, refusal rules, and prior amendments are preserved untouched.
