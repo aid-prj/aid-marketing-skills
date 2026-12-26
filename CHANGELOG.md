@@ -2,6 +2,19 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.4, 26 December 2026
+
+No skill has changed.
+
+- New: finished slides for six frameworks, as PowerPoint files in Japanese and English, in the [slides](./slides) folder. Each file has blank slides to fill in, a made-up example and what to do next.
+  - Jobs to be done (FW-TI-001): [Japanese](./slides/jobs-to-be-done_ja.pptx), [English](./slides/jobs-to-be-done_en.pptx)
+  - Switch interview and four forces (FW-TI-003): [Japanese](./slides/switch-interview_ja.pptx), [English](./slides/switch-interview_en.pptx)
+  - Category entry points (FW-TI-004): [Japanese](./slides/category-entry-points_ja.pptx), [English](./slides/category-entry-points_en.pptx)
+  - ERRC grid (FW-SC-008): [Japanese](./slides/errc-grid_ja.pptx), [English](./slides/errc-grid_en.pptx)
+  - Pretotyping (FW-OP-005): [Japanese](./slides/pretotyping_ja.pptx), [English](./slides/pretotyping_en.pptx)
+  - Jobs-based competition (FW-MB-006): [Japanese](./slides/jobs-competition_ja.pptx), [English](./slides/jobs-competition_en.pptx)
+- `slide.html` now draws these same slides, in Japanese, from the words in its link.
+
 ## 0.1.3, 25 December 2026
 
 No skill has changed.
