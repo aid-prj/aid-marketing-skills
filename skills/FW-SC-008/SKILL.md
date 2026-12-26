@@ -73,3 +73,28 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the offering, the industry, the buyers, and the noncustomer range. List the factors the industry competes on and invests in; for each factor record the industry's level, the firm's level, and the main competitors' levels, each with its evidence state (fact, estimate, or 根拠なし). State where the current curves converge, factor by factor. Run the four questions in order (eliminate, reduce, raise, create); for each candidate item write the factor, the reason (which taken-for-granted cost, overdesign, buyer compromise, or noncustomer barrier it answers), and its evidence state. Fill the ERRC grid: all four cells carry an item or an explicit empty declaration with the value innovation consequence stated. Pair the sides: each raise and create item names the eliminate or reduce item whose cost drop funds it, or is marked unfunded, with 金額は未検証 where no amount is evidenced. Restate the new value curve factor by factor in the factor list's order, created factors added, eliminated factors as なし. Answer the three tests on the drawn curve with verdicts and grounds; a failed test sends the grid back for that quality only, at most twice, after which the failed verdict stands. Write the noncustomer line with its evidence states. Branches: a factor with no evidence blocks only the placements that depend on it, and the factor check is written in its place with an owner; a missing competitor picture blocks the divergence verdict only, recorded as 不合格 (根拠なし); an owner item with no funding stays in the grid, marked unfunded, with the value innovation claim withheld for that item.
+
+---
+
+## 最後に：スライドを1枚（読む人にわたすもの）
+
+答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+
+`[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#SC-008/題/そのわけ/商品の名前/まだ買っていない人と、今のすませ方/なくす/減らす/浮いた分の使い道/上げる/作る)`
+
+- 「/」で区切り、この順番で、全部うめる。字数をこえそうなら、言葉を短くする。
+- **題**：決めたことを、読んで分かる1文で。まだ決められない時は、次に試すことを。22字まで
+- **そのわけ**：1文か2文で。55字まで。まだ聞いていないなら、そう書く
+- **商品の名前**：20字まで。名前がなければ、何なのかを短く
+- **まだ買っていない人と、今のすませ方**：だれが、今は何ですませているか。買わないわけも。55字まで
+- **なくす**：同じ業界ではみんな出しているが、やめるもの。わけも。36字まで
+- **減らす**：ずっと少なくするもの。わけも。36字まで
+- **浮いた分の使い道**：何のお金と手間を、何に回すか。45字まで
+- **上げる**：お客さまが、ずっと我慢してきたこと。36字まで
+- **作る**：まだどこも出していないもの。26字まで
+- 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
+- リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
+- 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
+- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+
+何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/errc-grid_ja.pptx

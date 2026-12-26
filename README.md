@@ -21,7 +21,7 @@ The framework skills are the stable layer. The library also grows an execution l
 
 ## Version and changes
 
-The library is at version 0.1.4 (26 December 2026). It now has [slides](./slides) for six frameworks, in Japanese and English. The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
+The library is at version 0.1.5 (26 December 2026). It has [slides](./slides) for six frameworks, in Japanese and English. The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
 
 ## Work by others
 

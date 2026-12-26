@@ -273,3 +273,29 @@ Run **every** item below in exact order at the end of every output. Nothing adde
 5. Source-use/incorporation and archival-policy resolution pending.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the settled catalogue form of the 2026-12-20 reader order patch (this line is one of the Master-silent lines: the Master carries no reader order statement of its own, and the skill's F8 is the operative statement). No other content is changed.
+
+---
+
+## 最後に：スライドを1枚（読む人にわたすもの）
+
+答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+
+`[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#TI-001/題/そのわけ/商品の名前/誰が、どんな場面で/片づけたいこと/役に立つこと/人からどう見えるか/どんな気持ちになりたいか/今、代わりにしていること/ふみ切れないわけ)`
+
+- 「/」で区切り、この順番で、全部うめる。字数をこえそうなら、言葉を短くする。
+- **題**：決めたことを、読んで分かる1文で。まだ決められない時は、次に試すことを。22字まで
+- **そのわけ**：1文か2文で。55字まで。まだ聞いていないなら、そう書く
+- **商品の名前**：20字まで。名前がなければ、何なのかを短く
+- **誰が、どんな場面で**：いつ、何があったか。40字まで
+- **片づけたいこと**：その人は、どうなりたいか。商品や会社の名前は書かない。36字まで
+- **役に立つこと**：何ができればよいか。30字まで
+- **人からどう見えるか**：だれの目が気になるか。17字まで
+- **どんな気持ちになりたいか**：どうなると、ほっとするか。17字まで
+- **今、代わりにしていること**：何もしない、も答え。36字まで
+- **ふみ切れないわけ**：高い、面倒、不安など。40字まで
+- 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
+- リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
+- 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
+- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+
+何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/jobs-to-be-done_ja.pptx

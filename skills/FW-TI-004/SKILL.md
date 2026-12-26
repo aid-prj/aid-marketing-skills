@@ -73,3 +73,27 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the category, the brand, and the decider, and fix the buyer population (category buyers, not only current customers). Generate the candidate CEP list with the seven Ws (When, Where, While, With what, Why, How feeling, With/for whom), from buyer research where it exists, otherwise from sales and service records, marking every CEP's source; in B2B run each W from the business perspective and the professional's perspective. Clean the list: merge duplicates, keep buyer wording, remove entries that are brand attributes or benefit claims. Where a pick any survey exists, compute actual and expected scores and classify each cell with the plus or minus 5 point band; where none exists, mark every cell 未測定 and design the survey as a later step. Run the 3Cs elimination in order (Credibility, Competitiveness, Commonality), recording every removal with its C and reason; the residue, trimmed to about 5 to 8, is the priority long-short list, honestly shorter where fewer survive. For each priority CEP assign co-presentation touchpoints and the sequence: one CEP per execution, in a named order across periods, the brand clearly identified in every touchpoint. Set the measurement: the pick any survey, the three metrics (Mental Market Share, Mental Penetration, Network Size), the deviation table, and the next survey date. Branches: a CEP with no buyer source stays 未確認 with the elicitation step written in its place; the owner asks for a dropped CEP back, the output records the request and the C that dropped it and does not restore it without a change in the underlying fact.
+
+---
+
+## 最後に：スライドを1枚（読む人にわたすもの）
+
+答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+
+`[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#TI-004/題/そのわけ/商品の名前/最初に見せる場面と、次に調べること/場面1=ooo=見せる場所/場面2=ooo=見せる場所/場面3=ox=落とす理由)`
+
+- 「/」で区切り、この順番で、全部うめる。字数をこえそうなら、言葉を短くする。
+- **題**：決めたことを、読んで分かる1文で。まだ決められない時は、次に試すことを。22字まで
+- **そのわけ**：1文か2文で。55字まで。まだ聞いていないなら、そう書く
+- **商品の名前**：20字まで。名前がなければ、何なのかを短く
+- **最初に見せる場面と、次に調べること**：「1番だけを、」で始めて、28字まで。どこに見せるか、いつ、だれに聞いて確かめるか
+- **場面**：お客さまが商品を思い出す「どんな時」。5つから7つ。1つ13字まで。1番は、最初に見せると決めた場面。残した場面、落とした場面の順
+- **しるし**：場面のあとに「=」と、1文字ずつ。順番は、うちにできる、強い相手がいない、よく起きる。合えば o、合わなければ x。x が出たら、そこで止める（1つめで x、2つめで ox、3つめで oox）。まだ分からない時は、いちばんありそうな方を付ける。1番は、いつも ooo
+- **見せる場所か、落とす理由**：しるしのあとに「=」と、15字まで。残すなら「残す。」、落とすなら「落とす。」で始める
+- **いま思い出す人**：調べた数がある時だけ、うしろに「=」と「60人中14人」のように足す。なければ何も足さない。スライドには「未測定」と出る
+- 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
+- リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
+- 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
+- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+
+何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/category-entry-points_ja.pptx

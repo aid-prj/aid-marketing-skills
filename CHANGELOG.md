@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.5, 26 December 2026
+
+- Six skills now end their answer with a link that opens the finished slide, filled in with your own answer and ready to save as a picture. The slides are in Japanese for now. The six are [FW-TI-001](./skills/FW-TI-001/SKILL.md), [FW-TI-003](./skills/FW-TI-003/SKILL.md), [FW-TI-004](./skills/FW-TI-004/SKILL.md), [FW-SC-008](./skills/FW-SC-008/SKILL.md), [FW-OP-005](./skills/FW-OP-005/SKILL.md) and [FW-MB-006](./skills/FW-MB-006/SKILL.md). Everything else in them is unchanged.
+- The empty table in the category entry points slides (FW-TI-004) explains more clearly which moments to keep.
+
 ## 0.1.4, 26 December 2026
 
 No skill has changed.
