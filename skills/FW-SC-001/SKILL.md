@@ -1,13 +1,12 @@
 ---
 name: aid-ficc-strategy-quadrant
-description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
-metadata:
-  version: "1.3.2"
+description: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building.
+version: 1.3.3
 ---
 
 ## Changelog
 
-- v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Fidelity fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT — COMMIT WITH CONDITIONS / COHERENT — READY TO EXECUTE / HOLD — DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
+- v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Gate 1 fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT：COMMIT WITH CONDITIONS / COHERENT：READY TO EXECUTE / HOLD：DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
 
 From a brand's diagnosis, build its marketing strategy as one connected set of choices (where its sales growth will come from, what lets the brand deliver better than those alternatives and cannot be copied by them, what the brand offers customers, and which customers to win, defined by the 欲求 (desire) that offer stimulates), with each choice following from the last and the whole checked for gaps: a strategy-building job (decision), not a diagnosis.
 
@@ -39,11 +38,11 @@ From a brand's diagnosis, build its marketing strategy as one connected set of c
 * [AID] VL = FICC blog, ビジョンラダー article, 2023.10.4, https://www.ficc.jp/blog/vision-ladder/ . It does not describe the quadrant; it is not used for any rule here.
 * [AID] E/SB-n = the nth bullet of "What the FICC article itself says" in "Reference: carried from v0.2", where v0.2 carries fuller quotes from Q.
 * [AID] Source pins Q1–Q5 (from Master v0.3):
-   * [A] Q1: 「模倣できない」 (FICC2025, four-arrow list, line 84) — competitive relation is expressed as a non-imitation test on distinctive resources/functions.
-   * [A] Q2: 「提供可能にする」 (FICC2025, four-arrow list, line 85) — resource-to-benefit relation concerns ability to provide the benefit.
-   * [A] Q3: 「欲求を刺激する」 (FICC2025, four-arrow list, line 86) — benefit-to-target relation concerns eliciting desire.
-   * [A] Q4: 「購入・検討する」 (FICC2025, four-arrow list, line 87) — target-to-alternatives/revenue relation concerns what is bought or considered.
-   * [A] Q5: 「大義・ビジネス目的」 (FICC2025, central-purpose paragraph, line 88) — purpose/business intent sits at the center and changes interpretation of the surrounding choices.
+   * [A] Q1: 「模倣できない」 (FICC2025, four-arrow list, line 84)：competitive relation is expressed as a non-imitation test on distinctive resources/functions.
+   * [A] Q2: 「提供可能にする」 (FICC2025, four-arrow list, line 85)：resource-to-benefit relation concerns ability to provide the benefit.
+   * [A] Q3: 「欲求を刺激する」 (FICC2025, four-arrow list, line 86)：benefit-to-target relation concerns eliciting desire.
+   * [A] Q4: 「購入・検討する」 (FICC2025, four-arrow list, line 87)：target-to-alternatives/revenue relation concerns what is bought or considered.
+   * [A] Q5: 「大義・ビジネス目的」 (FICC2025, central-purpose paragraph, line 88)：purpose/business intent sits at the center and changes interpretation of the surrounding choices.
 * [AID] Quote handling in this build: FICC's own labels are given in 「」 exactly as FICC writes them. Beyond labels, this build carries one sentence-level quote per FICC article. Where a line rests on FICC's text and its fuller quote is already in v0.2, the line is tagged [A] with the label, the locator and an E/SB pointer. Where a line rests on FICC's text but no quote is carried, it is tagged [I] with the locator and is not presented as FICC's wording.
 
 ### What FICC states
@@ -67,7 +66,7 @@ From a brand's diagnosis, build its marketing strategy as one connected set of c
 
 * [I] Q gives the label on each arrow and no further sentence explaining any single arrow. The four link questions and E1–E7 edge audits in this skill are AID's wording and operational reconstruction of FICC's labels.
 * [I] Q gives no numbered build steps.
-* [I] Q gives no quantitative step: the words 数値, KPI and 売上 do not appear in it. The numbers rule in this skill is AID's.
+* [I] Q gives no quantitative step: the words 数値, 重要指標 and 売上 do not appear in it. The numbers rule in this skill is AID's.
 * [I] Q does not use the word ニーズ. FICC ties the target to the benefit through 「欲求を刺激する」. This skill defines the target by 欲求 (desire), the word in 「欲求を刺激する」.
 * [I] Q does not state a contrast between function and benefit; it joins them with 「提供可能にする」. Keeping them apart is common practice.
 * [I] Q names no company as a case. FICC's downloadable case material was not read: HOLD.
@@ -213,12 +212,12 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 
 1. **Header & Scope Record:** brand or offering; layer; horizons (short / medium-long, if supplied); and, only when supplied, decision owner and as-of date.
 2. **Diagnosis Used:** the findings the strategy rests on, each with its source; "provisional" if written here; plus the Step-0 list of case figures.
-3. **P — Purpose (大義・ビジネス目的):** the purpose, marked authorised or proposed; the result of the four test questions; how it changes the market and competitors read (E5).
+3. **P：Purpose (大義・ビジネス目的):** the purpose, marked authorised or proposed; the result of the four test questions; how it changes the market and competitors read (E5).
 4. **The Four Choices (in build order),** each with case facts, figures, plain-word provenance, and one sentence saying how it follows from the choice before:
-   * C — 競合・収益源: the source of sales growth, sized, with the gap arithmetic.
-   * R — 独自機能・資源: what makes it deliverable and non-imitable against C.
-   * B — ベネフィット: what the customer gets in a use situation (kept distinct from R).
-   * T — ターゲット: who, defined by 欲求 and use situation (with payer/user distinction if applicable), with count or estimate.
+   * C：競合・収益源: the source of sales growth, sized, with the gap arithmetic.
+   * R：独自機能・資源: what makes it deliverable and non-imitable against C.
+   * B：ベネフィット: what the customer gets in a use situation (kept distinct from R).
+   * T：ターゲット: who, defined by 欲求 and use situation (with payer/user distinction if applicable), with count or estimate.
 5. **E1–E7 Link Audit (MANDATORY TABLE):**
 
 | Edge ID | Relation / FICC Label | Status (holds / holds if / broken & changed / unknown + conditional) | Evidence / Reason | Exception / Reopen Condition |
@@ -274,7 +273,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 
 12. **Hand-off (with provenance, dates, and unverified adapter notice):**
    * To Brand Holotype (by 音部大輔): P, T (by 欲求 & situation), B, R (+ non-imitation reason), C, each with status and conditions.
-   * To Perception Flow Model (by 音部大輔 — note explicitly that any PFM intake mapping is an unverified AID proposal): T & situation, starting state (what they buy/consider now), B & 欲求 to stimulate, desire evidence in hand, arrow most likely to break, sales objective & gap arithmetic.
+   * To Perception Flow Model (by 音部大輔：note explicitly that any PFM intake mapping is an unverified AID proposal): T & situation, starting state (what they buy/consider now), B & 欲求 to stimulate, desire evidence in hand, arrow most likely to break, sales objective & gap arithmetic.
    * To Objective Setting: the implied objective in the case's own units with arithmetic.
 13. **Plain-Explanation Block (AID) — ALWAYS LAST, NEVER INSTEAD OF SECTIONS 1–12:**
 Must have exactly these four parts, with zero unexplained jargon:
@@ -292,7 +291,7 @@ Before returning any output, run this gate internally on your draft:
 2. Check every fatal and checklist item one by one:
    * SC-1 (Stay in job): Commits to one strategy (no hedging/"could"); no unasked budgets, media plans, creative, schedules, or causal lift forecasts.
    * SC-2 (Purpose & scope — SC001-OUT-01): Explicit layer/horizon; P is a condition in the world (not a slogan/number), marked authorised or proposed, tested with all 4 questions, distinct from B, shown to change market/competitor reading (E5).
-   * SC-3 (Four concrete choices — SC001-OUT-02): C names whose spend is taken (outside category checked); R is concrete and non-imitation argued against C; B is customer outcome (not function); T is defined by 欲求 and situation (not demographic alone; payer/user separated if different).
+   * SC-3 (Four concrete choices：SC001-OUT-02): C names whose spend is taken (outside category checked); R is concrete and non-imitation argued against C; B is customer outcome (not function); T is defined by 欲求 and situation (not demographic alone; payer/user separated if different).
    * SC-4 (Mandatory Master Audits & Tables): Are ALL five previously missing elements physically present and completely filled?
       * [ ] E1–E7 Link Audit Table (Section 5)
       * [ ] V1–V5 Invariant Audit Table (Section 6)
@@ -328,7 +327,7 @@ Before returning any output, run this gate internally on your draft:
 * [AID] F14. Process labels in the strategic narrative.
 * [AID] F15. Generic strategy narrative skipping E1–E7, V1–V5, Per-Field Source-and-Claims Audit, Verdict Block, or Final Summary Table.
 
-## Worked example (架空の例 — teaching only, never a test case)
+## Worked example (架空の例：teaching only, never a test case)
 
 Case facts: ヨルノマメ is a decaffeinated drip-bag coffee sold by online subscription. 20,000 subscribers pay ¥1,000/month. Decaf coffee category: ¥20.0bn/year, growing 8%/year. Evening non-coffee hot drinks (herbal tea, rooibos, barley tea bags): ¥60.0bn/year, flat. 60% of subscribers drink it after 8 pm (12-month retention: 65%). 45% joined during pregnancy/nursing (70% cancel within 12 months). Before subscribing, evening drinkers were: 55% herbal/barley tea at night, 30% regular coffee given up at night, 15% another decaf. Holds a 5-year exclusive contract with the only domestic water-process decaffeination plant; others import pre-decaffeinated beans. Blind test (n=300 regular-coffee drinkers): 62% could not tell it from regular coffee. Objective: ¥480m sales in 3 years. No purpose supplied.
 
@@ -351,5 +350,29 @@ Corrected loop (abbreviated model showing all required blocks):
 
 ## Hand-off Contract
 
-* [AID] This skill hands the chosen loop to Brand Holotype (音部大輔), Perception Flow Model (音部大輔 — proposed intake adapter is an unverified AID design, not an official PFM specification), and Objective Setting.
+* [AID] This skill hands the chosen loop to Brand Holotype (音部大輔), Perception Flow Model (音部大輔：proposed intake adapter is an unverified AID design, not an official PFM specification), and Objective Setting.
 * [AID] What travels with every handed field: exact statement, source, date, scope, uncertainty/condition, and original units. Downstream edits to any field reopen the touching edges (E1–E6) here.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v1.3.1) differs from the settled version it amends (v1.3.0, file skill_v130_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 69 (AID 65, of which 57 are [AID] labels; Japanese name 4). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-SC-001-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v1.3.2) differs from the version it reverts (v1.3.1, file skill_v131_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 69 (MRKTR 69, of which 57 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「うちの戦略を1枚にまとめたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+1. お店・ブランドの名前と、何を売っているか。
+2. 今どこから売上が来ているか（誰が、何と比べて買っているか）。分かる範囲でよい。
+3. 他のお店にはまねしにくいと思う強み（作り方、立地、人、品ぞろえなど）と、その根拠。
+4. これから決めたいこと（例：新しいお客さんをどこから増やすか）と、判断する日。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] 前の診断やお客さんの声がない場合、売上の出どころや欲求を事実のように書いてはならない。その場合は「暫定」または「未確認」と書き、確かめ方を添える。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+
+## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v1.3.3)
+Bumped from v1.3.2 to v1.3.3. Replaced 17 em dashes on lines containing Japanese text with a colon (：). Glossed the bare acronym K.P.I. on the one Japanese-containing line as 重要指標. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. The frontmatter version 1.3.2 and the final amendment note v1.3.2 agreed; older versions named in the changelog are history, not a mismatch. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.

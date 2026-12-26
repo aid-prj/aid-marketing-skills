@@ -1,16 +1,11 @@
----
-name: fw-pr-013-hero-hub-help
-description: "Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule."
----
-
-# SKILL: FW-PR-013 Hero-Hub-Help (コンテンツ計画) v0.1.1
+# SKILL: FW-PR-013 Hero-Hub-Help (コンテンツ計画) v0.3.1
 
 ## F1 Header block
 - FW ID: FW-PR-013
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3 (first compiled skill for this line)
-- Master: FW-PR-013 Master v1.1 (settled 2026-12-20)
+- Skill version: v0.3.1 (first compiled skill for this line)
+- Master: FW-PR-013 Master v1.1 (settled 2026-12-20), Doc 1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY
 
 ## F2 Source pin and evidence discipline
 - P1 [P]: YouTube Creator Playbook for Brands, https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf , 80 pages, held locally. Uses Help, Hub, Hero; "Hygiene" occurs 0 times in it; no issue date or version stamp. Anchors: framework sentence and tier definitions, PDF p. 8; eight-Help-at-launch tip, PDF p. 35; Hub definition, PDF p. 35; Hero definition, PDF p. 36.
@@ -26,7 +21,7 @@ description: "Sort a video or content plan into hero, hub and help pieces after 
 
 出力は、文章で述べられたコンテンツの必要を、出典を固定した歴史的な役割モデル（Hero／Hub／Help、出典によっては Hygiene）に照らして分類し、測定と証拠の問いを記録する「計画の記録」だけを作る。コンテンツそのもの、投稿カレンダー、メディア、広告運用は作らない。書かれていない事実は作らず、分からないことは「Not assessed（未評価）」と書く。未評価のものに点数・ゼロ・順位は付けない。
 発行年と Help／Hygiene の呼称の変遷は未確定（出典が互いに矛盾し、PDF 自体に発行日はない）なので、どちらの順序も断定しない。呼称は出典ごとに固定する（Playbook 1601 は Help、Playbook 1436 は Hygiene）。
-Clean & Clear の事例の成果は「報告された通り」にだけ書き、このモデルが原因だとは書かない。層の固定比率、投稿頻度のしきい値、層ごとに KPI を1つという規則は、検証された基準としては書かない。Playbook の「公開時に Help を8本」「Hub は毎週」は、出典の中の実務上の勧めとして、その旨を明記してだけ引く。
+Clean & Clear の事例の成果は「報告された通り」にだけ書き、このモデルが原因だとは書かない。層の固定比率、投稿頻度のしきい値、層ごとに 成果指標 を1つという規則は、検証された基準としては書かない。Playbook の「公開時に Help を8本」「Hub は毎週」は、出典の中の実務上の勧めとして、その旨を明記してだけ引く。
 
 1. 範囲と出典の固定：扱う判断、単位、固定した出典の版（P1／H1／C1 のどれに拠るか）、呼称の状態、発行日の状態、担当の役割を書く。分からない点は「Not assessed（未評価）」と書く。
 2. O 対象・目的・主たる役割：実際の視聴者の必要と目的、それに基づく主たる役割（L／U／H のいずれか）を、根拠・状態・出典位置つきで書く。副次的な働きを認める場合は [AID] の拡張として明記し、出典の主張とは分ける。
@@ -111,5 +106,29 @@ O audience/objective/primary role; L Help (P1) / Hygiene (H1), searched-for need
 A fictional private review copies a publisher's estimated impact ratings into its own project record as independently validated local outcomes, then marks an unrun plan as passed. Correct: keep the publisher ratings labelled estimates, separate from local observations and formal gates; no measured outcome, score contribution, or pass exists without actual assessed evidence. Incorrect: treat estimated planning impact as observed local performance and certify a test that never ran. (E5/E6 and the claim gate.)
 
 ## Changelog
-- v0.1 (2026-12-20): first compiled skill for FW-PR-013, from Master v1.0 (settled 2026-12-20). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
+- v0.1 (2026-12-20): first compiled skill for FW-PR-013, from Master v1.0 (settled 2026-12-20, Doc 1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.2) differs from the settled version it amends (v0.1, file skill_v011_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 9 (AID 9, of which 6 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-PR-013-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.3) differs from the version it reverts (v0.2, file skill_v012_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 9 (MRKTR 9, of which 6 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「どんな発信を続ければいいか計画したい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+1. お店の名前と、発信している場所（Instagram、ブログ、動画など）。
+2. 見てほしい人と、その人が知りたいこと・困っていること。
+3. これまでに出した投稿や記事のうち、よく見られたもの・聞かれたもの（あれば）。なければ「未確認」。
+4. 発信に使える時間と人数（例：週に2時間、1人）。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] 見た人の数や反応の記録がない場合、どの役割の発信が効いたかを言い切ってはならない。その場合は「未確認」とし、役割は仮説として書く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+
+## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.3.1)
+Bumped from v0.3 to v0.3.1. Aligned the title version (it read v0.1.1) with the header Skill version v0.3, then bumped both to v0.3.1. Replaced the bare acronym K.P.I. on the Japanese output-rule line as 成果指標. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.

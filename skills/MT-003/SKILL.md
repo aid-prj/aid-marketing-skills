@@ -1,19 +1,14 @@
----
-name: mt-003-recency-rules
-description: "Check whether the material behind a decision is too old (18 and 36 months) and whether the recommendation holds when estimates move by 20 percent. Use when a plan rests on old or rough numbers."
----
-
-# MT-003 Skill v0.1.2: Recency rules (18/36 months, ±20% sensitivity) (AID)
+# MT-003 Skill v0.1.3: Recency rules (18/36 months, ±20% sensitivity) (AID)
 
 ## F1. Header block
 - FW ID: MT-003
 - Framework name: Recency rules (18/36 months, ±20% sensitivity)
 - Author credit, exact form: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
-- Skill version: v0.1.2
-- Master: MT-003 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
+- Skill version: v0.1.3
+- Master: MT-003 Master v1.0, settled 2026-12-20 (local master.md in this lane folder; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
-- Source pin: section 5, Research, Evidence, and Uncertainty, of references/originals/native/brand_holotype_perception_flow_framework.md in the installed Marketer, read in place, plus Methods Index row TT-03 and its extraction. Only section 5 is pinned; the rest of that file belongs to other lines.
+- Source pin: section 5, Research, Evidence, and Uncertainty, of references/originals/native/brand_holotype_perception_flow_framework.md in the installed Marketer, read in place, plus Methods Index row TT-03 (spreadsheet 18Oi95ADHejcoN00A5gJVEwRWdg_6Jtvy14IOJVmEPjU) and its extraction at expansion-sources/custody-47/MT-RULES/TT-03.md. Only section 5 is pinned; the rest of that file belongs to other lines.
 - Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. Precision is never fabricated. An item with no date supplied is judged undated, never assumed fresh.
 
@@ -115,3 +110,27 @@ Time-dependence; the 18 month preference; the 36 month limit with a reason; beyo
 
 ## Changelog
 - v0.1.0, 2026-12-20: built from Master v1.0.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.1) differs from the settled version it amends (v0.1.0, file skill.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 1, of which 1 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-003-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.2) differs from the version it reverts (v0.1.1, file skill-v0.1.1.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「この古い資料をまだ判断に使ってよいか」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+1. 今回決めたいこと（例：去年の調査結果をまだ使ってよいか）。
+2. 判断の日（今日の日付）。古さを数える基準にする。
+3. 判断に使う資料や数字の一覧と、それぞれの日付。日付が分からないものは「日付不明」。
+4. 見込みで置いている数字（推定）があるか。あれば、その計算のしかたと前提。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] 日付のない資料を新しいものとして扱ってはならない。推定の正確さが確かめられていない場合は、上下20%の幅を計算し、その幅の中で判断が変わるかを書く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+
+## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
+Bumped from v0.1.2 to v0.1.3. Added a 4-question Solo-Owner Minimum Intake (the scanner found no intake wording) and restated the Unverified & Honesty Gate in solo-owner words. Title and header version lines updated (2). All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.

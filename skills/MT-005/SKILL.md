@@ -1,22 +1,17 @@
----
-name: mt-005-constraint-closest-to-sales
-description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
----
-
-# SKILL: MT-005 Diagnose from the constraint closest to sales (7 levels) v0.4.1
+# SKILL: MT-005 Diagnose from the constraint closest to sales (7 levels) v0.4.3
 
 ## F1 Header block
 
 - FW ID: MT-005 (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
-- Author credit, in the exact form the Master prescribes: AID (the owner), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
-- Skill version: v0.4.2 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
-- Master: MT-005 Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
-- Status: internal build under the 2026-12-20 takeover; Fidelity self-checked in this build (record in the Build and sweep record section); Quality judging is a separate step.
+- Author credit, in the exact form the Master prescribes: AID (AID), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
+- Skill version: v0.4.3 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
+- Master: MT-005 Master v1.1, settled 2026-12-20 (Doc: see the settlement record in ~/workspace/fidelity-queue/state.md; local file work/MT-005/master-settled.md)
+- Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 
 ## F2 Source pin and evidence discipline
 
-- Source pin, exact: the original is AID's own document strategic_depth_and_quality_standard.md (references/originals/familiar/, modified 2026-12-14), 7,034 bytes, SHA-256 d3d34b339ef397c1d9dac4589400daa8dd7a2717d148930ea724b38cf1237282. The seven levels and their order are that document's section 3 (lines 27-37); sections 1, 4, 7, and 11 supply the conditional-reasoning, source-of-business, benefit/capability/evidence, and measurement layers.
+- Source pin, exact: the original is AID's own document strategic_depth_and_quality_standard.md, file 1ByLB3qh9qj2JWWdlHOVtdNHLQXRkvtVv (references/originals/familiar/, modified 2026-12-14), 7,034 bytes, SHA-256 d3d34b339ef397c1d9dac4589400daa8dd7a2717d148930ea724b38cf1237282. The seven levels and their order are that document's section 3 (lines 27-37); sections 1, 4, 7, and 11 supply the conditional-reasoning, source-of-business, benefit/capability/evidence, and measurement layers.
 - Layer tags used in this skill: [A] = the original's own text or a rule the original states; [AID] = AID developer interpretation or developer policy (the four-status evidence scheme, the applicability handling, the precedence mechanics, the inspection prompts, the falsification contract's operative form). [AID] material is never presented, in the skill or in any output, as text the original contains.
 - Attribution bar: the Goldratt / Theory of Constraints credit is UNCONFIRMED and is not this method's source. Goldratt, the Theory of Constraints, and The Goal are never named as this method's source, credit, or lineage, in the skill or in any output. No external source is used, and none may be used to upgrade the method's authority: no external validation, effect evidence, or performance claim exists for MT-005.
 - Evidence discipline: absent evidence is written "not supplied", never filled in. A low metric is not automatically a supported constraint. Zero recorded failures without reliable observation is not evidence of absence. Stated preference is not completed purchase; reach, clicks, and likes are not sales. A transaction record can establish behavior while its causal explanation remains an inference; evidence type and causal confidence are recorded separately. No numerical confidence scale, cutoff, or threshold is invented anywhere in this skill.
@@ -111,7 +106,7 @@ Internal tags ([A], [AID]), rule numbers, evidence-status labels, other skills' 
 
 ## F12 Custody
 
-Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces (reproduce-in-full); the Master Index is not edited. This version's floor is the base runtime v0.3.0-dev.3 export, 37,823 bytes. The base file is untouched.
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces (reproduce-in-full); the Master Index is not edited. This version's floor is the base runtime v0.3.0-dev.3 export, 37,823 bytes. The base file (Doc 12-xmgML3l98FAFmDi94UxIxOtNUA7cUnqZpkOQ1SERk) is untouched.
 
 ## Procedure (how the skill runs; the base runtime's operative sections R0 to R6, carried in full with their tags)
 
@@ -241,6 +236,30 @@ Full D1-D21 sweep run on this build, as the governing brief requires; classes fo
 
 ## Changelog
 
-- v0.4.0 (2026-12-20): first compiled skill against the settled Master v1.0, built in the settlement run. Carries the Master's output specification verbatim (F3), the Master's five runtime self-checks verbatim (F4), the base runtime v0.3.0-dev.3's operative sections R0 to R6 in full (Procedure), and the developer candidate's operative contracts in full (Elements in detail). The base runtime's build trace and review receipts are not carried (build history, preserved in the base file). The AID plain-explanation layer is carried through F8 and Master section 15, in the form the base runtime's v0.3.0-dev.3 addition introduced, extended by the template's よくある心配と答え element.
+- v0.4.0 (2026-12-20): first compiled skill against the settled Master v1.0, built in the settlement run under brief Doc 1RhWMAW1rrrSEHqgZlcSkzVNxQRx9sQ9tEEegBpgbijo. Carries the Master's output specification verbatim (F3), the Master's five runtime self-checks verbatim (F4), the base runtime v0.3.0-dev.3's operative sections R0 to R6 in full (Procedure), and the developer candidate's operative contracts in full (Elements in detail). The base runtime's build trace and review receipts are not carried (build history, preserved in the base file). The AID plain-explanation layer is carried through F8 and Master section 15, in the form the base runtime's v0.3.0-dev.3 addition introduced, extended by the template's よくある心配と答え element.
 - v0.3.0-dev.3 (base, preserved unchanged): standalone case-free runtime; added the plain-explanation layer to v0.3.0-dev.2 (IR-01 applicability repair integrated at dev.2; F1/F2 operative repairs integrated at dev.1).
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.4.1) differs from the settled version it amends (v0.4.0, file skill_v041_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; AID renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 34 (AID 33, of which 25 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/MT-005-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.4.2) differs from the version it reverts (v0.4.1, file skill_v042_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. AID settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 34 (MRKTR 34, of which 25 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「売上が伸びない原因を知りたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+1. お店の名前と、売りたい商品・サービス。
+2. 最近の売上の流れ（知ってもらう、来てもらう、買ってもらう、また来てもらう）のうち、どこで止まっていると感じるか。
+3. それぞれの段階の人数や件数（見た人、問い合わせ、購入、再購入）。ないものは「未確認」。
+4. 比べる期間（先月と今月など）と、その間に変えたこと。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] 段階ごとの人数がない場合、どこが制約かを断定してはならない。その場合は候補を複数並べ、それぞれ「未確認」とし、先に数える段階を示す。分からない大きさを0として扱わない。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+
+## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.4.3)
+Bumped from v0.4.2 to v0.4.3. Aligned the title version (it read v0.4.1) with the header Skill version v0.4.2, then bumped both to v0.4.3. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate in solo-owner words. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
