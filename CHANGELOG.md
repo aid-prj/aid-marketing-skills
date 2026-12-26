@@ -2,6 +2,12 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.1.7, 26 December 2026
+
+- How Brands Grow ([FW-SC-024](./skills/FW-SC-024/SKILL.md)) now ends its answer with a link that opens the finished slide, filled in with your own answer and ready to save as a picture, in Japanese or English. Everything else in it is unchanged.
+- New: the same slides as PowerPoint files, in [Japanese](./slides/how-brands-grow_ja.pptx) and [English](./slides/how-brands-grow_en.pptx). Each file has blank slides to fill in, a made-up example and what to do next.
+- `slide.html` can now draw a slide from a small file of its own, in the [lay](./lay) folder. The six slides it drew before look the same.
+
 ## 0.1.6, 26 December 2026
 
 - 22 skills are easier to use when you work alone: they ask for less at the start and say what to do when a number is missing. They are [FW-AD-007](./skills/FW-AD-007/SKILL.md), [FW-BR-017](./skills/FW-BR-017/SKILL.md), [FW-BR-022](./skills/FW-BR-022/SKILL.md), [FW-CB-010](./skills/FW-CB-010/SKILL.md), [FW-CN-019](./skills/FW-CN-019/SKILL.md), [FW-CN-029](./skills/FW-CN-029/SKILL.md), [FW-CPT-001](./skills/FW-CPT-001/SKILL.md), [FW-CPT-005](./skills/FW-CPT-005/SKILL.md), [FW-DM-026](./skills/FW-DM-026/SKILL.md), [FW-OQA-017](./skills/FW-OQA-017/SKILL.md), [FW-POS-004](./skills/FW-POS-004/SKILL.md), [FW-PR-013](./skills/FW-PR-013/SKILL.md), [FW-PR-015](./skills/FW-PR-015/SKILL.md), [FW-SC-001](./skills/FW-SC-001/SKILL.md), [FW-SC-002](./skills/FW-SC-002/SKILL.md), [FW-SC-005](./skills/FW-SC-005/SKILL.md), [FW-SC-014](./skills/FW-SC-014/SKILL.md), [FW-TI-002](./skills/FW-TI-002/SKILL.md), [FW-TI-020](./skills/FW-TI-020/SKILL.md), [MT-003](./skills/MT-003/SKILL.md), [MT-004](./skills/MT-004/SKILL.md) and [MT-005](./skills/MT-005/SKILL.md).

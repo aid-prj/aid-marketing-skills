@@ -73,3 +73,59 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Define the category and who counts as a category buyer; without that definition, the output stops at the definition and the measurement step. State penetration and one loyalty metric for the brand and its main competitors from the case facts, ordered by penetration; missing values are 未確認. Run the Double Jeopardy judgment across that order, marking any deviation as a point to investigate with no reason invented. Run the Duplication judgment: order sharing by competitor penetration, name the biggest brands as the main competitors, flag excess sharing only on evidence. Audit mental availability entry point by entry point from buyer situations in the case facts, and assess distinctive assets as recognisability. Audit physical availability place by place: presence, prominence, range fit, and stated barriers. Decide in one sentence: a penetration decision, the availability barriers removed first, and the exclusions named. Write an evidence step with an owner and a deadline for every 未確認 the decision depends on, and write a decision that depends on an unconfirmed value as provisional in plain words. Branches: the owner asks for a loyalty-first plan, the output records the request and states it is not a sustainable growth route under these laws, without relabelling it; a category cannot be defined from the facts, the output is the definition and counting step only.
+
+---
+
+## 最後に：スライドを1枚 / At the very end: one slide
+
+答えを全部書き終えたら（やさしい説明や出典よりも後ろ、いちばん下に）、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。「足さない」「出典を最後に」という上の決まりは、リンクより前の答えについてのもの。スライドを別に作らない。リンクの説明もしない。日本語で答えた時は「日本語」、ほかの言葉で答えた時は「English」の形を使う。
+
+When the whole answer is written, put one link in the form below at the very bottom (after the plain explanation and the source line too). It opens this framework's slide with the answer filled in, as a picture. The rules above about adding nothing and ending on the source line are about the answer before the link. Don't make another slide and don't explain the link. Answer in Japanese: use the form under 日本語. In any other language: use the form under English.
+
+### 日本語
+
+`[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#SC-024/題/そのわけ/商品の名前/次にすること・確かめる人と日/うちを思い出す場面/まだ思い出さない場面/買える場所・たのめる場所/まだ買えない場所/見て、うちだと分かる目印/見つけやすさ・ちょうどよい大きさ)`
+
+- 「/」で区切り、この順番で、全部うめる。字数をこえそうなら、言葉を短くする。
+- **題**：答えをひとことで。決めたこと、分かったこと、まだなら次に試すこと。22字まで
+- **そのわけ**：1文か2文で。まだ確かめていない大事なことも、ここに書く。55字まで
+- **商品の名前**：名前がなければ、何なのかを短く。20字まで
+- **次にすること・確かめる人と日**：どの「まだ」から始める？ 誰が、いつ、買う人の数を確かめる？（60字まで）
+- **うちを思い出す場面**：どんな時に、うちを買う？（38字まで）
+- **まだ思い出さない場面**：この品は買うのに、うちが浮かばない時は？（38字まで）
+- **買える場所・たのめる場所**：どの店の、どの棚？ どのサイト？（38字まで）
+- **まだ買えない場所**：買いたい人がいるのに、ない所は？（38字まで）
+- **見て、うちだと分かる目印**：色、絵、形、名前。隠しても分かる？（55字まで）
+- **見つけやすさ・ちょうどよい大きさ**：すぐ見つかる？ その場面に合う量がある？（55字まで）
+- 「やらないこと」（例：ポイントで常連だけを増やす）は、「そのわけ」の中に入れる。
+- 答えと同じ中身を、短い文で書く。答えにないことは足さない。分からない所には「未確認」と書く。
+- リンクのすぐ下に、1行だけ「予想で書いたところ：」と書き、自分で推測して入れた欄の名前を、「 」で囲んでならべる。欄の一部だけが推測なら、どこかも書く。相手が言ったこと、調べたこと、その数字から計算したこと、「未確認」と書いた所はならべない。1つもなければ、この行は書かない。
+- 言葉の中に、/ = # % * 空白 半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。割合は ％ と書く。数字は半角。
+- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+
+何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/how-brands-grow_ja.pptx
+
+### English
+
+`[Open the slide](https://aid-prj.github.io/aid-marketing-skills/slide.html#en/SC-024/title/why/name_of_the_product/What_we_do_next_and_who_checks_when/When_they_think_of_us/When_they_dont_yet/Where_they_can_buy_us/Where_they_cant_yet/What_tells_them_its_us/Easy_to_spot_and_the_right_size)`
+
+- Separate with "/", keep this order, fill every place. Too long? Use shorter words.
+- **title**: your answer in one plain sentence: what you decided, what you found, or what to try next. Up to 7 words
+- **why**: one or two sentences. If something important isn't checked yet, say it here. Up to 18 words
+- **name_of_the_product**: no name? Say what it is. Up to 5 words
+- **What we do next, and who checks when**: Which “not yet” do we start with? Who counts new buyers, and when? (up to 19 words)
+- **When they think of us**: When do they buy us? (up to 12 words)
+- **When they don’t yet**: When do they buy this, but not think of us? (up to 12 words)
+- **Where they can buy us**: Which stores, which shelf, which website? (up to 12 words)
+- **Where they can’t yet**: Where would people buy us if they could? (up to 12 words)
+- **What tells them it’s us**: Color, picture, shape, name. Would they know us without the name? (up to 17 words)
+- **Easy to spot, and the right size?**: Do they find us fast? Is there a size that fits the moment? (up to 17 words)
+- What we won't do (like points for regulars only) goes in "why".
+- Write the same as in your answer, only shorter. Add nothing that isn't in the answer. Don't know? Write "not_checked".
+- Right under the link write one line, "My guesses:", with the names of the places you filled by guessing. Only part of a place is a guess? Say which part. Leave out what you were told, what you looked up, what you worked out from those numbers, and what says "not checked". No guesses? Leave this line out.
+- Write _ instead of every space. Keep / = # % * ( ) and " out of the words. Apostrophes are fine. Write "24/7" as "all_day". Write percent as ％.
+- Only if you can't write a link: give the same content as a table, with the names of the places, in this order.
+
+The empty slide (PowerPoint), only when the reader asks for it: https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/how-brands-grow_en.pptx
+
+END OF FILE.
