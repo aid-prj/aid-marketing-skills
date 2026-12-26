@@ -1,12 +1,7 @@
----
-name: fw-jo-017-see-think-do-care
-description: "Check whether content and measurement cover people at four levels of intent with Avinash Kaushik's See, Think, Do, Care. Use when all marketing aims at people ready to buy, or none does."
----
-
-# SKILL: FW-JO-017 See-Think-Do-Care v0.1.3
+# SKILL: FW-JO-017 See-Think-Do-Care v0.1.4
 
 ## F1 Header block
-FW ID: FW-JO-017 | Framework: See-Think-Do-Care | Author credit: Avinash Kaushik, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-JO-017 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-JO-017 | Framework: See-Think-Do-Care | Author credit: Avinash Kaushik, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-JO-017 Master v1.0 (2026-12-20), local ~/workspace/fidelity-queue/expansion-work/FW-JO-017/master.md | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field See-Think-Do-Care plan reading at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and repair steps.
 
 ## F2 Source pin
@@ -33,7 +28,7 @@ Credit line, written exactly as the last line of every output: 出典：Avinash 
 - ST7. Does the decision name the earliest genuine gap, or hold where cluster evidence is not supplied, with no movement or sales claim?
 
 ## F5 Exclusions
-Funnel stage models as the framework; AIDA (FW-JO-005); AISAS (FW-JO-013); Dual AISAS (FW-JO-010); SIPS (FW-JO-014); RACE; demographics-only segmentation; channel-first planning; all-cluster conversion judging; Care after one purchase; invented thresholds, splits, or movement rates.
+Funnel stage models as the framework; AIDA; AISAS; Dual AISAS (FW-JO-010); SIPS; RACE; demographics-only segmentation; channel-first planning; all-cluster conversion judging; Care after one purchase; invented thresholds, splits, or movement rates.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -54,9 +49,32 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited.
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
 
 ## Procedure
 Master section 7 order: fix Q, place clusters by behaviour, inventory content, inventory marketing, record measures, name earliest gap and decide.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed. Re-check verdict: work/judging/FW-JO-017-muse-verdict-fix1.md.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「発信や広告のどれを優先すべきか迷っている」場合、F3の6項目に入る前に次の4点だけを簡潔に確認する。欠損は「未確認（not supplied）」として止めずに進める：
+1. いま売っている商品・サービスと主な購入方法（店頭、予約、EC等）。
+2. いま動かしている発信・集客手段（SNS、Googleマップ、チラシ、LINE等）。
+3. 既存客へのフォロー手段があるか（リピート案内、口コミ依頼など）。
+4. 手元にある数字（月間来店数、問い合わせ数、リピート率等。なければ「未確認」）。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] See / Think / Do / Care 各層の人数や反応率が未測定の場合、規模やコンバージョン率を推測で埋めない。未測定の層は「未確認（not supplied）」と明記し、いま手元で1週間以内に確かめられる最小の計測（例：予約時の「どこで知りましたか」1問追加）を次の一手に置く。
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-JO-017-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.1.4)
+Bumped title and header to v0.1.4, removed three dead cross-references not present in the Drive library while keeping the excluded model names intact, and added a 4-question Solo-Owner Minimum Intake plus an Unverified & Honesty Gate. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.

@@ -1,17 +1,12 @@
----
-name: fw-cb-013-ipa-effectiveness-brief
-description: "Write an effectiveness brief after Les Binet and Peter Field that keeps long-term brand building and short-term activation apart, with evidence and a balanced scorecard. Use when setting goals and budget balance for a campaign."
----
-
-# SKILL: FW-CB-013 IPA Effectiveness Brief (Binet & Field) v0.1.2
+# SKILL: FW-CB-013 IPA Effectiveness Brief (Binet & Field) v0.1.4
 
 ## F1 Header block
 
 - FW ID: FW-CB-013
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
-- Skill version: 0.1.3 (F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
-- Master: FW-CB-013 Master v1.1 (settled 2026-12-20)
+- Skill version: 0.1.4 (F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
+- Master: FW-CB-013 Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
@@ -34,7 +29,7 @@ description: "Write an effectiveness brief after Les Binet and Peter Field that 
 4. ブランドと活性化の仮説：長期の役割（好み・買ってもらいやすさ・価格を支える働き）と、短期の役割（近いうちの行動を促す働き）を分けて書く。両方をつなぐ中心の考えがあれば書く。測った結果ではなく、仮説として書く。
 5. 見込み客の範囲：今のお客さん、近いうちに買う人、これから買う人の3つに分けて書く。今のお客さんだけに狭めていないかを確認する。範囲の根拠がなければ「未評価」と書く。
 6. 感情・話題化・創造性の評価：気持ちに訴える作りかどうか、人に話したくなる要素（話題化）があるか、作品の賞などの記録があるかを分けて書く。いいねの数だけで「話題になっている」とは書かない。確かめていない項目は「未評価」と書く。
-7. 声の大きさの根拠（SOV／SOM／ESOV）：カテゴリ全体の広告の声に占める自社の割合（SOV）と、市場での売上の割合（SOM）を、同じカテゴリ・同じ期間でそろえて書く。ESOVは、SOVからSOMを引いた百分率ポイントの差であり、割り算の比ではない。数字がそろわなければ計算せず「未評価」と書く。出典の平均の効き方（係数）は、その調査の条件つきの参考としてだけ書き、予測として書かない。
+7. 声の大きさの根拠（広告シェア・売上シェア・その差）：カテゴリ全体の広告量に占める自社の割合と、市場での売上割合を同じカテゴリ・同じ期間でそろえて書く。差は広告割合から売上割合を引いた百分率ポイントであり、割り算の比ではない（原典用語: Share of Voice / Share of Market / Excess Share of Voice）。数字がそろわなければ計算せず「未評価」と書く。出典の平均の効き方（係数）は、その調査の条件つきの参考としてだけ書き、予測として書かない。
 8. 配分と統合の選択肢：長期と短期にどう分けるかの選択肢を、根拠と一緒に複数書く。出典の平均（60:40）は選択肢を考える材料であり、そのまま予算にしない。決めるのは実際の予算の権限を持つ人であり、ここでは配分を確定しない。
 9. バランス・スコアカード：短期と長期の両方について、反応（申し込み・問い合わせなど）、売上、店や商品への好み、価格、利益のうち、測るものを分けて書く。それぞれ、いつ・どうやって測るか、結果が出るまでの時間のずれも書く。測っていない項目は「未評価」と書き、点数を付けない。
 10. 条件つきの関係：どの所見がどの条件に支えられているか、条件が変わったら何を見直すかを書く。関係は仮説として書き、確かめた因果としては書かない。
@@ -138,6 +133,27 @@ Commercial objective and horizon; brand building; sales activation; prospect rea
 
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-CB-013, built fresh from Master v1.0 in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
-- v0.1.1 (2026-12-20): F12 rebuild only. Added the Master section 14.1 item 12 evidence-base-with-limits statement to the F2 population/output discipline, prescribed for F3 item 3 at the evidence-scope element （根拠の範囲）; no other rule, field, exclusion or procedure changed. Fidelity self-check for the added statement is recorded with the rebuild; the v0.1 files and Docs are unchanged.
+- v0.1 (2026-12-20): first compiled skill for FW-CB-013, built fresh from Master v1.0 (Doc 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU) in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1.1 (2026-12-20): F12 rebuild only. Added the Master section 14.1 item 12 evidence-base-with-limits statement to the F2 population/output discipline, prescribed for F3 item 3 at the evidence-scope element （根拠の範囲）; no other rule, field, exclusion or procedure changed. Gate 1 self-check for the added statement is recorded with the rebuild; the v0.1 files and Docs are unchanged.
 - v0.1.2 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] Solo owners almost never have category-wide advertising share or market share figures. Before running F3, collect four plain items (missing items are marked 「未確認／未評価」):
+1. 何を伸ばしたいか（売上・新規客数・リピート率など1つ）と目標期間。
+2. いま使える月間の販促費とオーナーの作業時間。
+3. 「すぐ売る動き（割引・予約訴求）」と「覚えてもらう動き（店の特徴・世界観発信）」の今の比率（感覚で可、未計測なら未確認）。
+4. 同じ商圏・カテゴリで競合がどのくらい発信しているかの実感（正式データがなければ「未評価」のまま進める）。
+Plain-language guard: in ① まず3行 and ③ Plain-explanation block, never use bare English acronyms; explain "広告の声の割合と売上の割合の差" in everyday Japanese and never fabricate missing market-share numbers.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-013-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v013_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
+Aligned the title version (previously v0.1.2) and header version (0.1.3) to v0.1.4, replaced bare English share acronyms in Japanese F3 item 7 with plain Japanese wording first, and added a 4-item Solo-Owner Minimum Intake handling missing market-share data honestly as unmeasured. All Master F3 rules and prior amendments are preserved untouched.

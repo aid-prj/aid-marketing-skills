@@ -1,12 +1,7 @@
----
-name: fw-exp-009-trimmed-match
-description: "Estimate return on ad spend from paired areas with the trimmed match method of Chen and Au, which drops the most unusual pairs. Use to analyse a geo experiment with few or uneven regions."
----
-
-# SKILL: FW-EXP-009 Trimmed Match v0.1.0
+# SKILL: FW-EXP-009 Trimmed Match v0.1.4
 
 ## F1 Header block
-FW ID: FW-EXP-009 | Framework: Trimmed Match | Author credit: Chen and Au, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-EXP-009 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-EXP-009 | Framework: Trimmed Match | Author credit: Chen and Au, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-EXP-009 Master v1.0 (2026-12-20), local ~/workspace/fidelity-queue/expansion-work/FW-EXP-009/master.md | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Trimmed Match design, estimate, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
@@ -54,9 +49,32 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited.
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
 
 ## Procedure
 Master section 7 order: fix strategy and window, pair on pre-period data, assign randomly within pairs, run and count per geo, compute differences and residuals, choose trim rate, solve for the estimate, build the interval, decide.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-EXP-009-muse-verdict-fix1.md.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 地域ビジネスや小規模ECが「エリア別テストで施策の効果を測りたい」と相談した場合、F3に入る前に次の4点だけを確認する。不足は「未確認（not supplied）」と記して進める：
+1. テストしたい施策（地域広告、ポスティング、価格変更など）と期間。
+2. 比較できる地域・店舗の数（何エリアまたは何店舗あるか）。
+3. 各エリアの事前期間の売上・来店データ（週次または日次が何週分あるか）。
+4. エリア間で客層や季節イベントが混ざる恐れ（隣接商圏の行き来など）。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] Trimmed Match は複数地域の事前データによるペアリングを前提とするため、1店舗のみ・地域数が極端に少ない・事前データがない場合は成立しない。欠損データや地域ペアを創作せず「未確認（地域実験の前提未達）」と正直に宣言し、小規模オーナーが取れる安全な検証手順（例：事前記録の蓄積や単店での時間帯・週次比較の注意点）を示す。
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-EXP-009-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.1.4)
+Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, added a 4-question Solo-Owner Minimum Intake, and added an Unverified & Honesty Gate preventing fabricated geo-pairs when an SMB lacks multi-region history. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.

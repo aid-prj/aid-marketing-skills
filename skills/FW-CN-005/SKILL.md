@@ -1,11 +1,6 @@
----
-name: fw-cn-005-cialdini-principles-of-persuasion
-description: "Write or audit a request with Robert B. Cialdini's seven principles of persuasion, using only those the facts honestly support. Use when an email, page or ask must win a yes without fake scarcity or fake proof."
----
+# FW-CN-005 Skill v0.1.4: Cialdini, Seven Principles of Persuasion (AID)
 
-# FW-CN-005 Skill v0.1.3: Cialdini, Seven Principles of Persuasion (AID)
-
-Header block: FW ID FW-CN-005. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.3. Master: FW-CN-005 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
+Header block: FW ID FW-CN-005. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.4. Master: FW-CN-005 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload; the local Master is master.md in the FW-CN-005 work folder).
 
 ## Source pin
 Primary pin: Robert Cialdini's own site, cialdini.com/principles, retrieved 2026-12-20, seven principles in order I Reciprocity, II Scarcity, III Authority, IV Commitment and Consistency, V Liking, VI Social Proof, VII Unity, with the one line definitions in Master section 0, and the statement that Contrast is not an eighth principle. Agreeing secondary sources for the edition history (six in Influence 1984, Unity added in Pre-Suasion 2016 and the 2021 expanded Influence) and the Unity gloss are recorded in Master section 0 and are never presented as the author's verbatim words. The book Influence was not held as a verified genuine copy; no book wording is used. Absent evidence is written as not supported, never filled in.
@@ -69,3 +64,24 @@ Runtime self-check (run at the end of every run; the result is recorded with the
 Before any output goes to judging, it is checked against the output specification, the self-check list, the exclusions, the no additions rule, and the reader-layer rules, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CN-005 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] Before auditing or improving persuasion copy for a solo business, ask for four concrete items (mark missing items 「未確認」):
+1. 見直したい文章（LP、チラシ、Instagramプロフィール、予約ページの本文をそのまま貼る）。
+2. 読む相手（初めて知る人か、検討中の人か、常連か）。
+3. 読んで取ってほしい1つの行動（例：無料相談の予約、初回購入）。
+4. 実際に手元にある「嘘のない根拠」（実在するお客様の声、実績件数、本当の定員・締切など。ないものは絶対に作らない）。
+Honesty boundary: never suggest fake scarcity, fake countdowns, or unverified social proof; if real proof is missing, list how to collect honest proof this week.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 0, of which 0 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-005-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 0 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
+Bumped version to v0.1.4 and added a 4-item Solo-Owner Minimum Intake plus an explicit honesty boundary forbidding fake scarcity or unverified social proof before running the seven-principle audit. All original framework rules and prior amendments are preserved untouched.

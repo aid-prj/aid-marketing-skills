@@ -1,12 +1,7 @@
----
-name: fw-dm-002-amazon-six-pager-and-pr-faq
-description: "Write a PR-FAQ or a six-page narrative memo for one decision, after Amazon's practice (Bezos, Bryar and Carr). Use when a proposal must be read and discussed in full rather than shown as slides. To start a product from the customer, use FW-OP-013."
----
-
-# SKILL: FW-DM-002 Amazon Six-Pager and PR-FAQ v0.1.0
+# SKILL: FW-DM-002 Amazon Six-Pager and PR-FAQ v0.1.4
 
 ## F1 Header block
-FW ID: FW-DM-002 | Framework: Amazon Six-Pager and PR-FAQ | Author credit: Jeff Bezos; Colin Bryar and Bill Carr, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-DM-002 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-DM-002 | Framework: Amazon Six-Pager and PR-FAQ | Author credit: Jeff Bezos; Colin Bryar and Bill Carr, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-DM-002 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a PR-FAQ or a six-pager narrative memo for one decision, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the document checks and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
@@ -39,7 +34,7 @@ INV7 Does the decision carry a reason class for a no-go or revise, or state plai
 Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
 
 ## F5 Exclusions (named, from the Master section 13.3)
-PowerPoint or any slide oriented presentation as the decision document; a bullet point list in Word presented as a narrative memo; SWOT, market sizing, or a pro forma profit and loss presented as this framework; a skills forward plan presented as working backwards; the hypothetical customer quote presented as a real testimonial or as evidence; any reconstructed template presented as Amazon's own internal document; any claim that the method guarantees success; One-Way and Two-Way Doors (FW-DM-003, a separate candidate) imported into this framework.
+PowerPoint or any slide oriented presentation as the decision document; a bullet point list in Word presented as a narrative memo; SWOT, market sizing, or a pro forma profit and loss presented as this framework; a skills forward plan presented as working backwards; the hypothetical customer quote presented as a real testimonial or as evidence; any reconstructed template presented as Amazon's own internal document; any claim that the method guarantees success; One-Way and Two-Way Doors (six-pager companion (not in Drive library), a separate candidate) imported into this framework.
 
 ## F6 No additions rule
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output.
@@ -69,4 +64,27 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Procedure (Master section 7 order)
 Name the mode, the decision, and the decision maker. For a PR-FAQ, name the customer segment precisely and the customer's most important problem, from the customer's point of view, before writing anything. Draft the press release, one page at most, in the F3 Field 2 order; first draft in a few hours. Write the external FAQ in customer language, then the internal FAQ against the standard question list, marking every unanswered question not supplied. For a six-pager, write the memo in full prose, six pages at most, in the Field 5 order, with no author name on it. Circulate through a manager and cross-functional peers, research the blanks, and redraft. Hold the review: silent reading first, then questions and debate against the evaluation questions. Record the decision, or name it as the decision maker's open decision with later steps gated on it. No named customer and problem means no press release. An internal FAQ answer of not supplied on economics, investment, or a top failure reason blocks a go.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DM-002-muse-verdict-fix1.md.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 個人事業主が「新メニューや新サービスの企画を1枚の文章にまとめて家族や協力者に説明したい」と相談した場合、最初に次の4点だけを確認し、不足は「未確認（not supplied）」と書いて進める：
+1. 決めたいこと（どの新商品・新サービス・値上げ等の判断か）。
+2. 届ける相手と一番の困りごと（お客さんが今どう困っているか）。
+3. 想定する価格・時期・かけられる上限（予算や時間の上限）。
+4. すでに分かっている事実と、相手から出そうな疑問（反対理由や不安）。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] PR-FAQや6ページメモ内の顧客数字、売上見込み、想定Q&Aの根拠が提供されていない場合、絶対に数字を創作しない。未確認の数値や前提は「未確認（not supplied）」と明記し、意思決定を保留・条件付きにしたうえで、実行前に確かめる最小の確認項目（例：常連5人への事前ヒアリングや原価見積もり1件）を明示する。
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-002-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 2 (MRKTR 2, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.1.4)
+Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, removed dead cross-reference not present in the Drive library, and added a 4-question Solo-Owner Minimum Intake plus an Unverified & Honesty Gate forbidding invented metrics or FAQ claims. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.

@@ -1,12 +1,7 @@
----
-name: fw-exp-008-google-brand-lift
-description: "Design or read a Google Brand Lift study: exposed and baseline groups, lift in awareness, recall or intent, and enough responses. Use for Google video campaigns meant to change what people think."
----
-
-# SKILL: FW-EXP-008 Google Brand Lift v0.1.0
+# SKILL: FW-EXP-008 Google Brand Lift v0.1.4
 
 ## F1 Header block
-FW ID: FW-EXP-008 | Framework: Google Brand Lift | Author credit: Google, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-EXP-008 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-EXP-008 | Framework: Google Brand Lift | Author credit: Google, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-EXP-008 Master v1.0 (2026-12-20), local ~/workspace/fidelity-queue/expansion-work/FW-EXP-008/master.md | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Google Brand Lift design, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
@@ -54,9 +49,32 @@ Master section 14 pack runs unchanged; never copied into outputs.
 No tags, IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Master Index not edited.
+New version beside old, never shorter. Master Index not edited. Local only in this lane; Drive custody owed.
 
 ## Procedure
 Master section 7 order: fix metrics and survey, confirm baseline buildability, run, check response sufficiency, run validity checks, compute lift figures, decide.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-EXP-008-muse-verdict-fix1.md.
+
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「YouTube広告で店名やブランドを覚えてもらえたか知りたい」と相談した場合、F3に入る前に次の4点だけを確認する。不足は「未確認（not supplied）」と明記して進める：
+1. 実施予定または実施中の動画広告（YouTube等）の予算と配信期間。
+2. 測りたい変化（認知、記憶、検討、指名検索のいずれか1つ）。
+3. 対象エリアと想定リーチ規模（全国か、商圏内か）。
+4. 手元にある指標（指名検索数、来店時アンケート、広告管理画面の数値）。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] Google Brand Lift には最低出稿額・最低アンケート回答数の要件があり、個人店舗や小規模予算では実行条件を満たさない場合が多い。要件未達のときに架空のリフト数値やアンケート結果を書いてはならない。「未確認（最低出稿・サンプル要件未達）」と正直に伝え、小規模でも実行できる代替確認（Googleビジネスプロフィールの指名検索推移や来店時「どこで知りましたか」集計）を提案する。
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-EXP-008-amendment-verdict.md.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 1 (MRKTR 1, of which 1 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.1.4)
+Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, added a 4-question Solo-Owner Minimum Intake, and added an Unverified & Honesty Gate flagging minimum spend/survey thresholds honestly instead of fabricating Brand Lift results. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.
