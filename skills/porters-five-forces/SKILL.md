@@ -1,6 +1,7 @@
 ---
 name: porters-five-forces
 legacy_id: FW-DIA-001
+version: "0.4.3"
 description: Diagnose how the structure of a defined industry distributes bargaining leverage and pressures industry returns, and hand off a descriptive, conditional positioning contrast, using Porter's Five Forces as specified in Master Working v0.8 (1979 article and 2008 restatement held distinct). Use when the question is why profit does or does not stay in an industry like the user's, who captures the value, and which customer group, channel, stage or offering is more or less exposed. Route away from investment, entry/exit, business-option and implementation choices, from campaign or tactic planning, and from structural-move appraisal (FW-SC-006).
 ---
 
@@ -158,7 +159,7 @@ Assemble the output exactly per F3 and F8: ① まず3行 box; ② the full fram
 
 ## Mandatory Self-Check List (F4) & Internal Self-Check Gate (F9)
 *Provenance, stated plainly: Master Working v0.8 carries no separate runtime self-check list of its own. The list below is carried in full and unchanged from package 0.3.0 - the five binary checks and the plain-explanation check - and is the skill's mandatory self-check. Nothing has been added to it and nothing dropped from it. Items 4 and 5 speak of response options in the base runtime's broader wording; under Master Working v0.8 they are applied to the conditional handoff's stated conditions (the structural condition and capability that would have to hold), never to options this skill proposes. [AID application note, not a change to the list.]*
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## Five binary checks before answering
 1. **Coherent scope?** All facts concern one operational industry/date/horizon, or separately marked branches. If no, reconcile before combining.
@@ -276,6 +277,15 @@ A run of `FW-DIA-001` is **NOT complete** until the filled framework template be
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
