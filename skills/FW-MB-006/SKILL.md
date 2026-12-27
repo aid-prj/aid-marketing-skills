@@ -3,10 +3,10 @@ name: fw-mb-006-jobs-based-competition
 description: "List everything a customer could use for the same job, after Clayton M. Christensen: rivals in and outside the category, workarounds and doing nothing. Use when asking who the real competitors are."
 ---
 
-# SKILL: FW-MB-006 Jobs-Based Competition v0.1.2
+# SKILL: FW-MB-006 Jobs-Based Competition v0.1.3
 
 ## F1 Header block
-FW ID: FW-MB-006 | Framework: Jobs-Based Competition | Author credit: Clayton M. Christensen and co-authors, in the exact credit line at F3 | Skill version: v0.1.2 | Master: FW-MB-006 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-MB-006 | Framework: Jobs-Based Competition | Author credit: Clayton M. Christensen and co-authors, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MB-006 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field job-defined competitive set examination at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin
@@ -47,7 +47,7 @@ D1 to D21 carried verbatim from the prevention pack and checked on every build (
 Order ①, ②, ③. ① three lines, at most 2 numbers. ③ plain block: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. ② seven fields in order, credit line exact and last. At most 3 jargon terms in ① and ③, explained at first use. Plain wording from Master section 15d.
 
 ## F9 Internal self-check gate
-Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -61,11 +61,14 @@ New version beside old, never shorter. Master Index not edited.
 ## Procedure
 Master section 7 order: fix the job or record it as not established, fill the four rival classes in order with evidence states, state why each class wins per dimension, decide by evidence state with non-rivals named, one decision, next evidence step.
 
+## Version note
+- v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9.
+
 ---
 
 ## 最後に：スライドを1枚（読む人にわたすもの）
 
-答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+【完了条件（必須・ハードゲート）】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（出典の行よりも後ろ）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。別の型のスライドを自作しない。型の説明もしない。
 
 `[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#MB-006/題/そのわけ/商品の名前/お客さまは、どんな時に何をしたい？/今は何で済ませている？/うちの商品=なぜ=まだ/同じ種類の商品=なぜ=まだ/違う種類の商品=なぜ=まだ/自分で工夫=なぜ=まだ/*何もしない=なぜ=まだ)`
 
@@ -80,6 +83,6 @@ Master section 7 order: fix the job or record it as not established, fill the fo
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。* は、上で決めた1か所だけに付ける。* と「」は、字数に入れない。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/jobs-competition_ja.pptx

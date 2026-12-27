@@ -3,16 +3,16 @@ name: fw-ti-001-jobs-to-be-done-demand
 description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use FW-TI-003."
 ---
 
-# FW-TI-001 Jobs to Be Done (JTBD): demand diagnosis — skill v0.9.3 (Blind-test Rebuild)
+# FW-TI-001 Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.4 (Blind-test Rebuild)
 
 ## Header Block (F1)
 - **FW ID**: FW-TI-001
-- **Framework Name**: Jobs to Be Done (JTBD) — demand diagnosis
+- **Framework Name**: Jobs to Be Done (JTBD) - demand diagnosis
 - **Author Credit (exact prescribed form)**: Christensen, Cook and Hall (2005) and Christensen, Hall, Dillon and Duncan (2016).
   - *Additional component credits*: a 2017 article on Jobs to Be Done is cited in Part A, R2. Brand Holotype and Perception Flow are credited to 音部大輔. The evidence rules added in v0.4.0 come from AID's v0.3.0 build and are credited to AID line by line. Master patch amendments (v1.3-patch.1, 16 December 2026) are credited to AID. FICC is not credited here (FICC is credited only for the strategy quadrant).
-- **Skill Version**: v0.9.3 (built 2026-12-20 by AID rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
+- **Skill Version**: v0.9.4 (built 2026-12-20 by AID rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
 - **Header note (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) was added to this version under a decision of AID of 2026-12-20, recorded in the changelog below; no framework substance changed. Rule G was extended in this same version, on 2026-12-20, under a decision of AID of 2026-12-20, to add the intended progress signal to the hand-off; no framework substance changed, and no measurement work was added.
-- **Master Doc ID & Master Version**: `FW-TI-001 Rank 12 JTBD — additive v1.3 Working Master patch — PRIVATE — HOLD Core book` (`v1.3-patch.1`, 16 December 2026, AID).
+- **Master Doc ID & Master Version**: `FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, AID).
 - **Status**: BUILT, UNTESTED. Source-backed additive Master patch (`v1.3-patch.1`) applied. Full Core three-source contract (B16, *Competing Against Luck*) remains **HOLD** (unread exact edition). Quote and source checks (G1, G2) queued. Test arms held: tester pending reliability result.
 - **Chain place**: 2 of 7 (FICC quadrant, JTBD, Levitt, Brand Holotype, PFM, one-page memo, then Marketer).
 - **Framework job (rule 27), one sentence**: Diagnose demand by finding the progress a customer seeks in a particular circumstance, its functional, social and emotional sides, the present hire or nonconsumption, and supported implications for switching, targeting and positioning.
@@ -41,12 +41,12 @@ description: "Diagnose why people would take on a product, as the progress they 
 
 ## Full-Sweep Log (v0.6.0 → v0.7.0)
 Classes checked and fixed in this full sweep (F1–F12 and D1–D21):
-1. **D9 (Named Failure — Fixed)**: Explicitly listed `Push`, `Pull`, `Holding back`, `Source of business`, `Sources of business`, `ソースオブビジネス`, and `Switch/Four Forces` (Moesta/Spiek) inside the **F5 Exclusions** section and **F9 Internal Self-Check Gate** scan list. Zero runtime use allowed.
-2. **D10 (Named Failure — Fixed)**: Removed any custom `Direct/Related` grid. Replaced strictly with the Master's verbatim **# 2. Finished output** specification and **functional / social / emotional dimensions** table with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
-3. **D17 (JTBD Sweep — Fixed)**: Prohibited declaring any job or claim settled or "most important" without per-dimension evidence, complete claim trail, rival explanations, and explicit uncertainty marking.
-4. **D18 (JTBD Sweep — Fixed)**: Strictly enforced `P0-U` separating **analytical unit** (`job-in-circumstance`) from **actor and role** (`buyer`, `user`, `decider`, `organization`).
-5. **D19 (JTBD Sweep — Fixed)**: Every fact tied strictly to brief/source facts; missing facts marked `unknown` / `not supplied` / `要確認`. No invented numbers, competitors, customer quotes, or outcomes.
-6. **D1–D8, D11–D16, D20–D21 (Prevention Pack Sweep — Fixed)**:
+1. **D9 (Named Failure - Fixed)**: Explicitly listed `Push`, `Pull`, `Holding back`, `Source of business`, `Sources of business`, `ソースオブビジネス`, and `Switch/Four Forces` (Moesta/Spiek) inside the **F5 Exclusions** section and **F9 Internal Self-Check Gate** scan list. Zero runtime use allowed.
+2. **D10 (Named Failure - Fixed)**: Removed any custom `Direct/Related` grid. Replaced strictly with the Master's verbatim **# 2. Finished output** specification and **functional / social / emotional dimensions** table with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
+3. **D17 (JTBD Sweep - Fixed)**: Prohibited declaring any job or claim settled or "most important" without per-dimension evidence, complete claim trail, rival explanations, and explicit uncertainty marking.
+4. **D18 (JTBD Sweep - Fixed)**: Strictly enforced `P0-U` separating **analytical unit** (`job-in-circumstance`) from **actor and role** (`buyer`, `user`, `decider`, `organization`).
+5. **D19 (JTBD Sweep - Fixed)**: Every fact tied strictly to brief/source facts; missing facts marked `unknown` / `not supplied` / `要確認`. No invented numbers, competitors, customer quotes, or outcomes.
+6. **D1–D8, D11–D16, D20–D21 (Prevention Pack Sweep - Fixed)**:
    - F1 header block complete; F2 source pin and `[A]/[C]/[I]/[P]/[AID]` labels pinned.
    - F3 **MANDATORY OUTPUT RULES** copied **word for word** from Master `# 2. Finished output` (Gate 1 character-compared).
    - F4 mandatory self-check list reproduced in full, exact order, zero added/dropped items.
@@ -60,7 +60,7 @@ Classes checked and fixed in this full sweep (F1–F12 and D1–D21):
 ---
 
 ## Quality Fix Log (v0.7.0 → v0.8.0)
-Gate 3 (Grok judging of the v0.7.0 case outputs, 2026-12-19) failed on exactly three items. v0.8.0 fixes those three and changes nothing else in substance:
+Gate 3 (independent judging of the v0.7.0 case outputs, 2026-12-19) failed on exactly three items. v0.8.0 fixes those three and changes nothing else in substance:
 1. **C14 Fatal Gate, job statement (fixed in the case outputs, enforced here)**: the v0.7.0 C14 job statement named a product category and the provider ("注文住宅を検討している人が、…この工務店に任せてよいか判断できる状態になること"). The C14 output's job statement is rewritten in `case-outputs-v080.md` to state only the progress the person seeks, with no category name and no provider reference, and Section 4 below now carries an explicit pre-finish check enforcing the F5 exclusion 7 ban before any output is finished.
 2. **Faithful, internal self-check note inside outputs (fixed)**: the v0.7.0 outputs appended an "Internal Self-Check Gate (F9)" result note after Section 12. That note is not in the Master's finished-output specification. The F9 gate below now states explicitly that it is internal only and its result is never printed in a delivered output; every output ends exactly where the specification ends.
 3. **Client-ready, same cause (fixed)**: with the self-check note removed, the delivered outputs contain only the client-facing content the Master specifies.
@@ -68,7 +68,7 @@ Gate 3 (Grok judging of the v0.7.0 case outputs, 2026-12-19) failed on exactly t
 ---
 
 ## MANDATORY OUTPUT RULES, verbatim (F3)
-*Copied word for word from FW-TI-001 Rank 12 JTBD — additive v1.3 Working Master patch (`v1.3-patch.1`, 16 December 2026), Section `# 2. Finished output`. Do not paraphrase, summarize, or reorder.*
+*Copied word for word from FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch (`v1.3-patch.1`, 16 December 2026), Section `# 2. Finished output`. Do not paraphrase, summarize, or reorder.*
 
 # 2. Finished output
 [AID] Amend the existing output specification with the following fields. These are proposed documentary requirements, not an author questionnaire or validated instrument.
@@ -100,14 +100,14 @@ Every reader-facing output produced by this skill follows the Master template se
 
 ## Exclusions, Named (F5)
 The following frameworks, taxonomies, terms, and moves are **explicitly excluded** by the Master and prohibited in any runtime output (including headings, tables, prose, and plain-explanation layers):
-1. **Push / Pull / Holding back** — excluded because they belong to the separate Switch/Four Forces protocol, not Christensen's checked M05/S16 passages. Replace strictly with **trigger**, **anxieties**, **inertia**, **tradeoffs**, and **actual choice sequence** (`S16 p.58, p.61`).
-2. **Source of business / Sources of business / ソースオブビジネス** — excluded from JTBD diagnosis because it imports Switch/Four Forces or category-blended framing. Replace strictly with **Present hire**, **Alternatives**, and **Non-consumption / no-hire** (`INV4`).
-3. **Switch / Four Forces protocol (Bob Moesta / Chris Spiek, FW-TI-003)** — excluded (`Push + Pull > Habit + Anxiety` inequality, force weights/scores, `Big Hire / Little Hire`, four-forces diagrams). Master Part 1 explicitly states a separate Switch/Four Forces method stays outside this patch.
-4. **Outcome-Driven Innovation (ODI, Tony Ulwick, FW-TI-002)** — excluded (desired-outcome statements, importance/satisfaction scores, opportunity algorithm, Ulwick job stages). Master Part 1 explicitly excludes Ulwick/ODI.
-5. **Intercom Job Story template** — excluded (`"When [situation], I want to [motivation], so I can [expected outcome]"` credited to Christensen or used as the primary formula).
-6. **Custom Direct/Related grid** — excluded (D10). Must use only the Master's **functional / social / emotional** dimensions with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
-7. **Product features, benefits, category names, or vague filler inside job statements** — excluded (`使いやすい`, `便利`, `コスパ`, `"convenient"`, `"high quality"`, `"delicious"`, `"save time"`, `"be happy"`, or un-evidenced stock motives like `"wants to feel confident"`).
-8. **Force-fitting & deterministic claims** — excluded: collapsing contrasting episodes into one job (`P6-E1`), filling unknown dimensions with invented motives (`INV3`), declaring a job settled or "most important" without per-dimension evidence/claim trail/rival explanations/uncertainty (`D17`), treating a recommendation as an implementation or measured result (`INV6`), or claiming unread `B16` (*Competing Against Luck*) coverage.
+1. **Push / Pull / Holding back** - excluded because they belong to the separate Switch/Four Forces protocol, not Christensen's checked M05/S16 passages. Replace strictly with **trigger**, **anxieties**, **inertia**, **tradeoffs**, and **actual choice sequence** (`S16 p.58, p.61`).
+2. **Source of business / Sources of business / ソースオブビジネス** - excluded from JTBD diagnosis because it imports Switch/Four Forces or category-blended framing. Replace strictly with **Present hire**, **Alternatives**, and **Non-consumption / no-hire** (`INV4`).
+3. **Switch / Four Forces protocol (Bob Moesta / Chris Spiek, FW-TI-003)** - excluded (`Push + Pull > Habit + Anxiety` inequality, force weights/scores, `Big Hire / Little Hire`, four-forces diagrams). Master Part 1 explicitly states a separate Switch/Four Forces method stays outside this patch.
+4. **Outcome-Driven Innovation (ODI, Tony Ulwick, FW-TI-002)** - excluded (desired-outcome statements, importance/satisfaction scores, opportunity algorithm, Ulwick job stages). Master Part 1 explicitly excludes Ulwick/ODI.
+5. **Intercom Job Story template** - excluded (`"When [situation], I want to [motivation], so I can [expected outcome]"` credited to Christensen or used as the primary formula).
+6. **Custom Direct/Related grid** - excluded (D10). Must use only the Master's **functional / social / emotional** dimensions with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
+7. **Product features, benefits, category names, or vague filler inside job statements** - excluded (`使いやすい`, `便利`, `コスパ`, `"convenient"`, `"high quality"`, `"delicious"`, `"save time"`, `"be happy"`, or un-evidenced stock motives like `"wants to feel confident"`).
+8. **Force-fitting & deterministic claims** - excluded: collapsing contrasting episodes into one job (`P6-E1`), filling unknown dimensions with invented motives (`INV3`), declaring a job settled or "most important" without per-dimension evidence/claim trail/rival explanations/uncertainty (`D17`), treating a recommendation as an implementation or measured result (`INV6`), or claiming unread `B16` (*Competing Against Luck*) coverage.
 
 ---
 
@@ -168,7 +168,7 @@ The diagnosis lands as a decision hand-off in plan-ready shape, on the Perceptio
 ---
 
 ## Mandatory Self-Check List, Complete (F4) & Internal Self-Check Gate (F9)
-Run **every** item below in exact order at the end of every output. Nothing added, nothing dropped. Before any output goes to judging, verify against F3, F4, F5, F6, F8, and record the pass/fail result. The gate is internal only: its result is recorded outside the delivered output, and the self-check, its verdict, and any builder commentary are **never printed inside an output** (added v0.8.0; the v0.7.0 outputs failed Gate 3 Faithful and Client-ready for appending an "Internal Self-Check Gate (F9)" note). Every delivered output ends exactly where the Master's finished-output specification ends, with the Section 12 plain-explanation block. Pre-delivery scans added in v0.9.0, in this gate prose only (the list below is unchanged): first, scan the whole output, every layer, heading, table and note, for the identifier patterns named as banned in rendering rule B (the P-code patterns, the INV patterns, F-numbers, D-numbers, the [AID] tag, the column name "Part A Tag", and code-form source labels), and remove or replace each hit with the plain replacement that rule gives before delivery, with the verbatim-grid exception stated in Rule B: the Section 2 grid is reproduced character-exact from the Master specification, identifiers appearing inside that grid block are the Master's own text and are exempt from the stripping rule and from the scan; the stripping rule and this scan bind everything the skill generates around the grid (headings, prose, all other tables, notes). Second, scan every figure in the output against rendering rule D: denominator present, date present or disclosed as unknown, status present, and arithmetic shown inline for any derived figure. An output that fails either scan is not delivered. Third, scan the hand-off against rendering rule G: the Section 11 hand-off and ③'s 結論 state the three parts (current state, implied state, and the gap) or mark each unsupported part as unknown, state the intended progress signal or mark it unknown, add no KPI, target value, or measurement work, and nothing in the hand-off exceeds ②'s findings.
+Run **every** item below in exact order at the end of every output. Nothing added, nothing dropped. Before any output goes to judging, verify against F3, F4, F5, F6, F8, and record the pass/fail result. The gate is internal only: its result is recorded outside the delivered output, and the self-check, its verdict, and any builder commentary are **never printed inside an output** (added v0.8.0; the v0.7.0 outputs failed Gate 3 Faithful and Client-ready for appending an "Internal Self-Check Gate (F9)" note). Every delivered output ends exactly where the Master's finished-output specification ends, with the Section 12 plain-explanation block. Pre-delivery scans added in v0.9.0, in this gate prose only (the list below is unchanged): first, scan the whole output, every layer, heading, table and note, for the identifier patterns named as banned in rendering rule B (the P-code patterns, the INV patterns, F-numbers, D-numbers, the [AID] tag, the column name "Part A Tag", and code-form source labels), and remove or replace each hit with the plain replacement that rule gives before delivery, with the verbatim-grid exception stated in Rule B: the Section 2 grid is reproduced character-exact from the Master specification, identifiers appearing inside that grid block are the Master's own text and are exempt from the stripping rule and from the scan; the stripping rule and this scan bind everything the skill generates around the grid (headings, prose, all other tables, notes). Second, scan every figure in the output against rendering rule D: denominator present, date present or disclosed as unknown, status present, and arithmetic shown inline for any derived figure. An output that fails either scan is not delivered. Third, scan the hand-off against rendering rule G: the Section 11 hand-off and ③'s 結論 state the three parts (current state, implied state, and the gap) or mark each unsupported part as unknown, state the intended progress signal or mark it unknown, add no KPI, target value, or measurement work, and nothing in the hand-off exceeds ②'s findings. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 - **Fatal Gate**:
   - [ ] Any occurrence of `Push`, `Pull`, `Holding back`, `Source of business`, `Sources of business`, `ソースオブビジネス`, `Big Hire`, `Little Hire`, Four Forces inequality, Ulwick ODI, or Intercom Job Story template?
   - [ ] Missing or altered Canonical Master Grid (Section 2)?
@@ -222,7 +222,7 @@ Run **every** item below in exact order at the end of every output. Nothing adde
 ## Test Hooks (F10) & No Leakage (F11) & Custody (F12)
 - **Test Hooks (F10)**: The Master's §14 test pack runs against this skill unchanged; test content is never copied into the skill.
 - **No Leakage (F11)**: Internal tags, rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output.
-- **Custody (F12)**: Saved as a new version (`v0.9.1`) beside `v0.9.0`. Longer than `v0.9.0`. Master Index is not edited.
+- **Custody (F12)**: Saved as a new version (`v0.9.4`) beside `v0.9.3`. Longer than `v0.9.3`. Master Index is not edited.
 
 ---
 
@@ -230,42 +230,43 @@ Run **every** item below in exact order at the end of every output. Nothing adde
 *Note: All earlier versions are preserved below for audit continuity. Wherever historical Part A prose contains superseded labels, the Mandatory Output Rules (F3) and Exclusions (F5) above strictly govern runtime output.*
 
 ### Changelog
+- **v0.9.4 (2026-12-27)**: Enforced the rendered filled-slide image file (PNG) as a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9; removed carried em dashes and seat names for public-standard compliance.
 - **v0.9.0 Rule G chain extension (2026-12-20)**: Rendering rule G extended, with the F9 gate prose scan extended to match, under a decision of AID of 2026-12-20 (the operating chain is strategy -> plan -> execution -> measurement, with measurement feeding back; JTBD sits in strategy as demand diagnosis). The Section 11 hand-off and ③'s 結論 now also state the intended progress signal alongside the three parts, drawn only from the evidenced job and ②'s findings, stated conditionally, and marked unknown where the evidence does not support one. The skill performs no measurement work, sets no KPI, and fixes no target value; it states the intended signal only. No framework substance changed, and the Section 11 stop-point binds unchanged.
 - **v0.9.0 Rule G addition (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) added to the rendering rules, with one line added to the F9 gate prose, under a decision of AID of 2026-12-20 (strategy output as decision hand-off, refined to plan-readiness on the Perception Flow pattern); rendering only, no framework substance changed.
 - **v0.9.0 (2026-12-20, AID rebuild under the blind-test protocol, rendering only)**: Rebuild-once after the blind-test loss for v0.8.0, answering the three failed items in the second checker. (A) Layer order, decision first: the delivered order is now ① まず3行 first, then the Section 12 plain-explanation block ③ directly after ①, then ② Sections 1 to 11 in their exact existing relative order; the Reader Layers section and the Mandatory Output Structure list are conformed to this order. (B) Identifier stripping: an explicit rendering rule bans internal identifiers from any delivered output, and the Mandatory Output Structure headings are conformed to it, with the dimensions tag column headed 根拠の確かさ, the 2005 versus 2016 wording stated in words with author-name citations, the unread-book boundary stated with the book's title, and claim trail source and locator columns in full source names and page numbers; the internal gate prose gains a pre-delivery scan for these patterns. (C) Plain-layer containment: the Reader Layers section now states on its face that ③ is an AID explanatory layer and not the Master's framework content, every delivered ③ opens under a plain-Japanese heading saying so, ③'s 次にやること is limited to in-scope observations, checks and evidence-gathering steps plus naming an open decision as the owner's, ③ and ① never prescribe what Section 11's stop-point excludes, the stop-point is stated in ③ in plain words as a conditional, and ①'s third line is an evidence-gathering step only. (D) Numbers rule enforcement: a rendering rule requires every figure to carry denominator, date (or 日付不明 disclosed) and status, with arithmetic shown inline for derived figures, and the gate prose gains this scan. (E) Exclusions surfaced early: a "not this job" finding is stated in plain words in ① and in ③'s なぜ. (F) Length discipline: each fact stated once in its home section, unknown-only sections render as one line with the stated exceptions, Section 3 episodes limited to episodes that change the diagnosis, a number, or the next action, and no prose paragraph restates a table. The verbatim output rules block, the 20-item self-check list, the exclusions, the deviation-classes list, the source pin and evidence labels, and the preserved reference and history layer are carried character-identical from v0.8.0. No framework substance changed.
 - **v0.9.0 Fidelity fix pass (2026-12-20, same version)**: Rule B and its F9 scan gain the verbatim-grid exception for the Section 2 grid, and Rule F's full-render exceptions extend to every separately-fielded section; no other text changed.
 - **v0.8.0 (2026-12-20, AID rebuild, Quality fixes only)**: (1) C14 job statement rewritten in the case outputs to remove the category name and the provider reference, with a Section 4 pre-finish check added to enforce the ban; (2) F9 self-check declared internal-only, its result never printed in a delivered output (Faithful fix); (3) delivered outputs end exactly at the Master's finished-output specification, Section 12 (Client-ready fix). No other substance changed; the F3 verbatim block and the F4 self-check list are carried character-identical from v0.7.0.
-- **v0.7.0 (2026-12-19, Full-Sweep Master-Aligned Rebuild)**: Applied Prevention Pack F1–F12 and full D1–D21 sweep against `FW-TI-001 Rank 12 JTBD — additive v1.3 Working Master patch` (`v1.3-patch.1`). Copied Master `# 2. Finished output` word for word; explicitly banned `Push`, `Pull`, `Holding back`, `Source of business`, `Switch/Four Forces` in F5 and F9 scan; enforced strict `functional / social / emotional` dimensions table with per-dimension evidence states; enforced F8 reader-layer order (`① まず3行` first); prevented D17/D18/D19 errors.
+- **v0.7.0 (2026-12-19, Full-Sweep Master-Aligned Rebuild)**: Applied Prevention Pack F1–F12 and full D1–D21 sweep against `FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch` (`v1.3-patch.1`). Copied Master `# 2. Finished output` word for word; explicitly banned `Push`, `Pull`, `Holding back`, `Source of business`, `Switch/Four Forces` in F5 and F9 scan; enforced strict `functional / social / emotional` dimensions table with per-dimension evidence states; enforced F8 reader-layer order (`① まず3行` first); prevented D17/D18/D19 errors.
 - **v0.6.0 (2026-12-19, Master-Aligned Rebuild & Deviations Fixed)**: Integrated `v1.3-patch.1` into runtime structure; removed Push/Pull/Holding back and Source of business; added Canonical Master Grid and Anti-Force-Fit Gate.
 - **v0.5.0 (2026-12-19)**: Added the AID plain-explanation layer.
 - **v0.4.0 (2026-12-17)**: Added AID v0.3.0 rules as Part A+, corrected A+6 attribution, recorded open points.
 
 ### Earlier versions (unchanged, in AID / Working)
-- v0.1.0 Claude: (carried as Part A)
-- v0.2.0 Gemini: empty shell (kept, not edited)
+- v0.1.0 build A: (carried as Part A)
+- v0.2.0 build B: empty shell (kept, not edited)
 - v0.3.0 another reader: (carried as Part B)
-- v0.3.0 Grok: (not used, Part C)
-- Gemini section 5 inventory
+- v0.3.0 build C: (not used, Part C)
+- build B section 5 inventory
 
-### Part A — v0.1.0 (Claude), preserved verbatim for audit
-- Lineage: Christensen, Cook and Hall (2005, M05 pp.74–83), Christensen, Hall, Dillon and Duncan (2016, S16 R1609D pp.54–62), *Competing Against Luck* (2016, B16 — unread/HOLD), a 2017 article on Jobs to Be Done.
-- Installed Marketer passages (R1, credited to 音部大輔): 2. Market / Competitor, 3. Target Consumer, 現状 / Current State, Problem / Opportunity Awareness — preserved as downstream hand-off references only.
+### Part A - v0.1.0 (build A), preserved verbatim for audit
+- Lineage: Christensen, Cook and Hall (2005, M05 pp.74–83), Christensen, Hall, Dillon and Duncan (2016, S16 R1609D pp.54–62), *Competing Against Luck* (2016, B16 - unread/HOLD), a 2017 article on Jobs to Be Done.
+- Installed Marketer passages (R1, credited to 音部大輔): 2. Market / Competitor, 3. Target Consumer, 現状 / Current State, Problem / Opportunity Awareness - preserved as downstream hand-off references only.
 - the 2017 article's worked teaching cases (never test items): Häagen-Dazs & tired office worker, fountain pens & neckties, body sheets grid.
 - Constructed worked pair (never a test item): ¥680 regional bakery shokupan.
 - Evidence tags: `[直接根拠あり]`, `[文脈からの推論]`, `[要検証の仮説]`.
 
-### Part A+ — v0.4.0 runtime additions (credited to AID v0.3.0)
+### Part A+ - v0.4.0 runtime additions (credited to AID v0.3.0)
 - A+1: Keep 2005 (`"with few exceptions"`, M05 p.76) and 2016 (`"Jobs are never simply about function"`, S16 p.58) separate.
 - A+2: Hire/fire are tendencies (`"tend to hire"`, S16 p.56), never guaranteed outcomes.
 - A+3: Keep proposed change, implemented change, and observed outcome in three separate fields.
-- A+4: Grouping rule — same purchased category is not proof of the same job.
+- A+4: Grouping rule - same purchased category is not proof of the same job.
 - A+5: Evidence states (`evidenced`, `contradicted`, `unknown`) and four kinds of alternative (`actually used`, `recalled as considered`, `available but untried`, `analyst's suggestion`).
 - A+6: Do not attribute push, pull, habit to Christensen; attribute only anxieties and inertia (`S16 p.58, p.61`).
 - A+7: B2B sidebar (`S16 p.61`), `"Creating customer experiences"` (`S16 p.59`), and `"Aligning processes"` (`S16 pp.59–60, 62`).
-- A+8: Numbers rule — every figure carries denominator, date, and status; show arithmetic.
+- A+8: Numbers rule - every figure carries denominator, date, and status; show arithmetic.
 - A+9: Milkshake two-job teaching pair (`M05 pp.76–78`; never a test item).
 
-### Part E — Open points
+### Part E - Open points
 1. S16 page range: Master patch `v1.3-patch.1` records R1609D printed pp. 54–62; G1 to confirm final citation string.
 2. The 2017 article on Jobs to Be Done is still an account, not the full text (Part A, R2).
 3. *Competing Against Luck* / 『ジョブ理論』 (B16) not read; whole-book coverage remains **HOLD**.
@@ -278,7 +279,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 ## 最後に：スライドを1枚（読む人にわたすもの）
 
-答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+【完了条件（必須・ハードゲート）】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（出典の行よりも後ろ）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。別の型のスライドを自作しない。型の説明もしない。
 
 `[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#TI-001/題/そのわけ/商品の名前/誰が、どんな場面で/片づけたいこと/役に立つこと/人からどう見えるか/どんな気持ちになりたいか/今、代わりにしていること/ふみ切れないわけ)`
 
@@ -296,6 +297,6 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/jobs-to-be-done_ja.pptx

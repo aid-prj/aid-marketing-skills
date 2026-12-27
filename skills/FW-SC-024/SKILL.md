@@ -3,10 +3,10 @@ name: fw-sc-024-how-brands-grow
 description: "Choose a growth route from the laws in Byron Sharp's How Brands Grow: more buyers, mental and physical availability. Use for widely sold brands, or when someone wants to grow by loyalty alone."
 ---
 
-# SKILL: FW-SC-024 How Brands Grow laws v0.1.2
+# SKILL: FW-SC-024 How Brands Grow laws v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-024 | Framework: How Brands Grow laws (mental and physical availability, penetration over loyalty, double jeopardy, duplication of purchase) | Author credit: Byron Sharp and the Ehrenberg-Bass Institute, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-024 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-024 | Framework: How Brands Grow laws (mental and physical availability, penetration over loyalty, double jeopardy, duplication of purchase) | Author credit: Byron Sharp and the Ehrenberg-Bass Institute, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-024 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primaries, the Ehrenberg-Bass Institute's own published works read first hand locally (How B2B Brands Grow compendium; How B2B Tech Brands Grow; Romaniuk and Sharp 2004; Romaniuk, Sharp and Ehrenberg 2007; Romaniuk, Sharp, Paech and Driesener 2004). The book How Brands Grow (Oxford University Press, 2010) is NOT held and no element of this skill rests on it, on its tables, or on any secondary summary.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a growth route decision for one named brand in one defined category, specified at F3. It diagnoses penetration and loyalty in penetration order, judges Double Jeopardy and Duplication of Purchase, audits mental and physical availability separately, names exclusions, and sets evidence steps for unconfirmed values. It does not write advertising copy, set prices, design products, or forecast sales. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions, counts, and availability checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -60,7 +60,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 浸透率 is その品目を買う人の中で、そのブランドを買った人の割合 at first use, then used consistently; 心の入手可能性 is 買う場面で思い出してもらえること; 体の入手可能性 is 買いたい場所で、見つけて買えること. Where the framework output leaves a value 未確認, the plain layer carries the same openness in plain words.
 
 ## F9 Internal self check gate
-Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -74,11 +74,14 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Procedure (Master section 7 order)
 Define the category and who counts as a category buyer; without that definition, the output stops at the definition and the measurement step. State penetration and one loyalty metric for the brand and its main competitors from the case facts, ordered by penetration; missing values are 未確認. Run the Double Jeopardy judgment across that order, marking any deviation as a point to investigate with no reason invented. Run the Duplication judgment: order sharing by competitor penetration, name the biggest brands as the main competitors, flag excess sharing only on evidence. Audit mental availability entry point by entry point from buyer situations in the case facts, and assess distinctive assets as recognisability. Audit physical availability place by place: presence, prominence, range fit, and stated barriers. Decide in one sentence: a penetration decision, the availability barriers removed first, and the exclusions named. Write an evidence step with an owner and a deadline for every 未確認 the decision depends on, and write a decision that depends on an unconfirmed value as provisional in plain words. Branches: the owner asks for a loyalty-first plan, the output records the request and states it is not a sustainable growth route under these laws, without relabelling it; a category cannot be defined from the facts, the output is the definition and counting step only.
 
+## Version note
+- v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9.
+
 ---
 
 ## 最後に：スライドを1枚 / At the very end: one slide
 
-答えを全部書き終えたら（やさしい説明や出典よりも後ろ、いちばん下に）、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。「足さない」「出典を最後に」という上の決まりは、リンクより前の答えについてのもの。スライドを別に作らない。リンクの説明もしない。日本語で答えた時は「日本語」、ほかの言葉で答えた時は「English」の形を使う。
+【完了条件（必須・ハードゲート） / Hard terminal gate】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（やさしい説明や出典よりも後ろ、いちばん下）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。「足さない」「出典を最後に」という上の決まりは、スライド出力より前の本文についてのもの。別の型のスライドを自作しない。リンクの説明もしない。日本語で答えた時は「日本語」、ほかの言葉で答えた時は「English」の形を使う。
 
 When the whole answer is written, put one link in the form below at the very bottom (after the plain explanation and the source line too). It opens this framework's slide with the answer filled in, as a picture. The rules above about adding nothing and ending on the source line are about the answer before the link. Don't make another slide and don't explain the link. Answer in Japanese: use the form under 日本語. In any other language: use the form under English.
 
@@ -101,11 +104,13 @@ When the whole answer is written, put one link in the form below at the very bot
 - 答えと同じ中身を、短い文で書く。答えにないことは足さない。分からない所には「未確認」と書く。
 - リンクのすぐ下に、1行だけ「予想で書いたところ：」と書き、自分で推測して入れた欄の名前を、「 」で囲んでならべる。欄の一部だけが推測なら、どこかも書く。相手が言ったこと、調べたこと、その数字から計算したこと、「未確認」と書いた所はならべない。1つもなければ、この行は書かない。
 - 言葉の中に、/ = # % * 空白 半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。割合は ％ と書く。数字は半角。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/how-brands-grow_ja.pptx
 
 ### English
+
+Hard terminal gate: this run is not complete until the filled slide from the link below has been rendered to an actual image file (PNG) and verified to exist and match the filled fields. Printing text or a link alone does not complete the run; the link may accompany the rendered image file, never replace it.
 
 `[Open the slide](https://aid-prj.github.io/aid-marketing-skills/slide.html#en/SC-024/title/why/name_of_the_product/What_we_do_next_and_who_checks_when/When_they_think_of_us/When_they_dont_yet/Where_they_can_buy_us/Where_they_cant_yet/What_tells_them_its_us/Easy_to_spot_and_the_right_size)`
 
@@ -124,7 +129,7 @@ When the whole answer is written, put one link in the form below at the very bot
 - Write the same as in your answer, only shorter. Add nothing that isn't in the answer. Don't know? Write "not_checked".
 - Right under the link write one line, "My guesses:", with the names of the places you filled by guessing. Only part of a place is a guess? Say which part. Leave out what you were told, what you looked up, what you worked out from those numbers, and what says "not checked". No guesses? Leave this line out.
 - Write _ instead of every space. Keep / = # % * ( ) and " out of the words. Apostrophes are fine. Write "24/7" as "all_day". Write percent as ％.
-- Only if you can't write a link: give the same content as a table, with the names of the places, in this order.
+- No table or text fallback: if the filled slide image file (PNG) cannot be produced and verified, do NOT substitute a table or text and do NOT report the run complete. Report the run as BLOCKED/INCOMPLETE, state what blocked image generation, and state what is needed to complete it. Printing the link alone never completes the run.
 
 The empty slide (PowerPoint), only when the reader asks for it: https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/how-brands-grow_en.pptx
 

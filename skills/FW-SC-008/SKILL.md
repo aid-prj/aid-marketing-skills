@@ -3,10 +3,10 @@ name: fw-sc-008-blue-ocean-errc
 description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use FW-POS-010."
 ---
 
-# SKILL: FW-SC-008 Blue Ocean Strategy and ERRC v0.1.2
+# SKILL: FW-SC-008 Blue Ocean Strategy and ERRC v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-008 | Framework: Blue Ocean Strategy and the ERRC grid (the four actions framework) | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-008 | Framework: Blue Ocean Strategy and the ERRC grid (the four actions framework) | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary excerpts, the authors' official site pages excerpting Blue Ocean Strategy (expanded edition 2015) and Blue Ocean Shift (2017), read first hand 2026-12-20, covering value innovation, the strategy canvas and value curve, the four questions verbatim, the ERRC grid, and the [yellow tail], citizenM, iPhone, and Marvel grids. The full book text is not held and no page number is claimed. Independent secondary summaries were used only as cross-checks, labelled [P] in the Master.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an ERRC design for one named offering, specified at F3. It lists the industry's competing factors with evidence states, fills all four ERRC cells with reasons, pairs the cost side with the value side, restates the new value curve, and answers the three tests (focus, divergence, compelling tagline) with honest verdicts. It does not set prices, write advertising, perform the commercial tests of an idea, or promise new demand, sales, or lasting freedom from competition. The six paths framework, the three tiers of noncustomers, and the strategic sequence are excluded as methods (Master section 13.3): they are SECONDARY in the Master's evidence state. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the factor evidence checks and grid revisions the framework itself calls for. There is no other addition layer in this skill.
 
@@ -60,7 +60,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 価値曲線 is 要素ごとにどれだけ提供しているかをつないだ線の形 at first use, then used consistently; ERRC is なくす・減らす・上げる・作るの四つの欄; 非顧客 is まだ買っていない人. Where the framework output marks a point 仮説 or 根拠なし, the plain layer carries the same openness in plain words.
 
 ## F9 Internal self check gate
-Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -74,11 +74,14 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Procedure (Master section 7 order)
 Name the offering, the industry, the buyers, and the noncustomer range. List the factors the industry competes on and invests in; for each factor record the industry's level, the firm's level, and the main competitors' levels, each with its evidence state (fact, estimate, or 根拠なし). State where the current curves converge, factor by factor. Run the four questions in order (eliminate, reduce, raise, create); for each candidate item write the factor, the reason (which taken-for-granted cost, overdesign, buyer compromise, or noncustomer barrier it answers), and its evidence state. Fill the ERRC grid: all four cells carry an item or an explicit empty declaration with the value innovation consequence stated. Pair the sides: each raise and create item names the eliminate or reduce item whose cost drop funds it, or is marked unfunded, with 金額は未検証 where no amount is evidenced. Restate the new value curve factor by factor in the factor list's order, created factors added, eliminated factors as なし. Answer the three tests on the drawn curve with verdicts and grounds; a failed test sends the grid back for that quality only, at most twice, after which the failed verdict stands. Write the noncustomer line with its evidence states. Branches: a factor with no evidence blocks only the placements that depend on it, and the factor check is written in its place with an owner; a missing competitor picture blocks the divergence verdict only, recorded as 不合格 (根拠なし); an owner item with no funding stays in the grid, marked unfunded, with the value innovation claim withheld for that item.
 
+## Version note
+- v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9.
+
 ---
 
 ## 最後に：スライドを1枚（読む人にわたすもの）
 
-答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+【完了条件（必須・ハードゲート）】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（出典の行よりも後ろ）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。別の型のスライドを自作しない。型の説明もしない。
 
 `[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#SC-008/題/そのわけ/商品の名前/まだ買っていない人と、今のすませ方/なくす/減らす/浮いた分の使い道/上げる/作る)`
 
@@ -95,6 +98,6 @@ Name the offering, the industry, the buyers, and the noncustomer range. List the
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/errc-grid_ja.pptx

@@ -3,11 +3,11 @@ name: fw-ti-003-switch-interview-four-forces
 description: "Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently bought, switched or almost did."
 ---
 
-# SKILL: FW-TI-003 Switch Interview and Four Forces v0.1.2
+# SKILL: FW-TI-003 Switch Interview and Four Forces v0.1.3
 
 ## F1 Header block
 
-FW ID: FW-TI-003 | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.2 (first compiled skill for this line; no prior skill exists) | Master: FW-TI-003 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: FW-TI-003 | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-TI-003 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bounded reconstruction of one actual switch or near-switch episode specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence-gathering steps. There is no other addition layer in this skill.
 
@@ -27,7 +27,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [AID] Table=Output specification | Field=Mental/actual consumption | Type=expected use at decision versus actual use | Allowed unknowns=actual use can be absent/not yet | Dependencies=purchase/use evidence | Next decision=checks experience gap
 [AID] Table=Output specification | Field=Evidence ledger | Type=customer words, observation/inference, time confidence and corrections | Allowed unknowns=no invented wording | Dependencies=source transcript/notes | Next decision=makes reconstruction auditable
 [AID] Table=Output specification | Field=Synthesis/action hypothesis | Type=bounded job/force pattern, rival, missing evidence and reversible next step | Allowed unknowns=no population claim or numerical forecast | Dependencies=whole account | Next decision=guides further learning
-[AID] Example=Blank template | Episode=author does not say — supply | FirstThought=author does not say | PassiveLooking=author does not say | Event1=author does not say | ActiveLooking=author does not say | Event2=author does not say | DecisionPurchase=author does not say | ExpectedUse=author does not say | ActualUse=author does not say | PushPullAnxietyHabit=author does not say | Reversal=author does not say
+[AID] Example=Blank template | Episode=author does not say - supply | FirstThought=author does not say | PassiveLooking=author does not say | Event1=author does not say | ActiveLooking=author does not say | Event2=author does not say | DecisionPurchase=author does not say | ExpectedUse=author does not say | ActualUse=author does not say | PushPullAnxietyHabit=author does not say | Reversal=author does not say
 [AID] Item=Decision trail | Value=Keep compact chronology/force map separate from transcript/evidence appendix. Every inferred force points to an event/utterance and confidence; alternative interpretations, gaps and changes remain visible.
 出典行：最後に次の1行をそのまま書く。
 出典：Bob Moesta and Chris Spiek「The Four Forces of Progress」「The Timeline: From First Thought to Purchase」Jobs to be Done 公式サイト（jobstobedone.org、2026年12月20日取得）。
@@ -98,7 +98,7 @@ Order: ① まず3行 first; ② the full framework output, unchanged in substan
 
 ## F9 Internal self-check gate
 
-Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character-exact), F4 (all seven invariants answered, evidence links present), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character-exact), F4 (all seven invariants answered, evidence links present), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -157,13 +157,14 @@ Working order and rules that bind every run:
 
 ## Changelog
 
+- v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9. Normalized 1 carried em dash in F3 example line to a hyphen.
 - v0.1.0 (2026-12-20): first compiled skill for FW-TI-003, built fresh against Master v1.0 (settled 2026-12-20) under the line's build brief. F3 spliced programmatically from the Master's §2S block and re-verified by extraction comparison; F4 is INV1–INV7 verbatim from Master §13.1.
 
 ---
 
 ## 最後に：スライドを1枚（読む人にわたすもの）
 
-答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+【完了条件（必須・ハードゲート）】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（出典の行よりも後ろ）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。別の型のスライドを自作しない。型の説明もしない。
 
 `[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#TI-003/題/そのわけ/だれの話か/誰の、どの買い物？/最初に気になった/気にするだけの長さ/本気になった出来事/本気で探した長さ/決め手の出来事/決めた/使ってみて/今の不満/新しい物の魅力/今のままの楽さ/*新しい物への心配/まだ聞けていないこと/次に小さく試すこと)`
 
@@ -180,6 +181,6 @@ Working order and rules that bind every run:
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。* は、上で決めた1か所だけに付ける。* と「」は、字数に入れない。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/switch-interview_ja.pptx

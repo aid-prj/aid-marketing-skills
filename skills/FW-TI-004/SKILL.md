@@ -3,10 +3,10 @@ name: fw-ti-004-category-entry-points
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
 
-# SKILL: FW-TI-004 Category Entry Points v0.1.2
+# SKILL: FW-TI-004 Category Entry Points v0.1.3
 
 ## F1 Header block
-FW ID: FW-TI-004 | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-004 | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Jenni Romaniuk, Category Entry Points in a B2B World (The B2B Institute at LinkedIn, 2022), full report read first hand; foundation paper Romaniuk and Sharp (2004) on brand salience held locally and read first hand. Better Brand Health (2023) and Building Distinctive Brand Assets (2018) are not held and no element of this skill rests on them.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a CEP portfolio for one named category and brand, specified at F3. It decides which buying situations the brand prioritises building memory links to, which it drops and why, through which touchpoints each priority situation is shown together with the brand, and how the links are measured. It does not design the product, the price, or distribution; it does not design the colours, shapes, or sounds that identify the brand; it does not write benefit claims as entry points. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the elicitation, record, sequencing, and survey steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -60,7 +60,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: カテゴリー・エントリー・ポイント is お客さんが買うことを思い出す場面やきっかけ at first use, then used consistently; 落とす判断の3つの観点 are named in plain words where the block needs them. Where the framework output leaves a CEP 未確認 or links 未測定, the plain layer carries the same openness in plain words.
 
 ## F9 Internal self check gate
-Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -74,11 +74,14 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Procedure (Master section 7 order)
 Name the category, the brand, and the decider, and fix the buyer population (category buyers, not only current customers). Generate the candidate CEP list with the seven Ws (When, Where, While, With what, Why, How feeling, With/for whom), from buyer research where it exists, otherwise from sales and service records, marking every CEP's source; in B2B run each W from the business perspective and the professional's perspective. Clean the list: merge duplicates, keep buyer wording, remove entries that are brand attributes or benefit claims. Where a pick any survey exists, compute actual and expected scores and classify each cell with the plus or minus 5 point band; where none exists, mark every cell 未測定 and design the survey as a later step. Run the 3Cs elimination in order (Credibility, Competitiveness, Commonality), recording every removal with its C and reason; the residue, trimmed to about 5 to 8, is the priority long-short list, honestly shorter where fewer survive. For each priority CEP assign co-presentation touchpoints and the sequence: one CEP per execution, in a named order across periods, the brand clearly identified in every touchpoint. Set the measurement: the pick any survey, the three metrics (Mental Market Share, Mental Penetration, Network Size), the deviation table, and the next survey date. Branches: a CEP with no buyer source stays 未確認 with the elicitation step written in its place; the owner asks for a dropped CEP back, the output records the request and the C that dropped it and does not restore it without a change in the underlying fact.
 
+## Version note
+- v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9.
+
 ---
 
 ## 最後に：スライドを1枚（読む人にわたすもの）
 
-答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+【完了条件（必須・ハードゲート）】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（出典の行よりも後ろ）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。別の型のスライドを自作しない。型の説明もしない。
 
 `[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#TI-004/題/そのわけ/商品の名前/最初に見せる場面と、次に調べること/場面1=ooo=見せる場所/場面2=ooo=見せる場所/場面3=ox=落とす理由)`
 
@@ -94,6 +97,6 @@ Name the category, the brand, and the decider, and fix the buyer population (cat
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/category-entry-points_ja.pptx

@@ -3,10 +3,10 @@ name: fw-op-005-pretotyping
 description: "Test whether people want something with the cheapest possible imitation of it, after Alberto Savoia. Use before building, to get real behaviour rather than opinions."
 ---
 
-# SKILL: FW-OP-005 Pretotyping (Savoia) v0.1.2
+# SKILL: FW-OP-005 Pretotyping (Savoia) v0.1.3
 
 ## F1 Header block
-FW ID: FW-OP-005. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.2. Master: FW-OP-005 Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
+FW ID: FW-OP-005. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.3. Master: FW-OP-005 Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
 
 ## F2 Source pin and evidence discipline
 Pinned source: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011, published by the author at pretotyping.org, held and read in full in the lane (see source-gate-v2.md). Evidence labels: [A] author statements in the pinned book, [C] author cases, [I] interpretation, [P] practitioner or secondary material, [AID] local design choices. Absent evidence is written "not supplied", never filled in. The 2019 book "The Right It" is SECONDARY in this lane: its elements (XYZ hypothesis, hypozooming, YODA, TRI Meter, skin in the game caliper, Law of Market Failure) are marked SECONDARY wherever used and are never quoted. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container after the full framework output, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
@@ -52,7 +52,7 @@ D1 to D21 from the prevention pack are checked on every build, in particular D7 
 First the 3-line box, second the full framework output ending with the prescribed credit line, third the plain-explanation block. The plain layers claim no more than the framework output. Numbers: at most 2 in the 3-line box, at most 3 in the plain block. At most 3 jargon terms, each explained at first use.
 
 ## F9 Internal self-check gate
-Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 test pack runs against this skill unchanged; the pack is never copied into an output.
@@ -81,13 +81,15 @@ Thoughtland; pretotype; the seven techniques (book p. 39); ILI formula (book pp.
 2011 core versus 2019 expansion: kept separate on the Master's face; this skill runs the 2011 core and marks every 2019 element SECONDARY. MVP appears in the author's own 2011 technique list as a pretotype technique; product building under the same name in other frameworks is excluded by F5.
 
 ## Changelog
+
+- v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9.
 - v0.1.0, 2026-12-20: built under the prevention pack from Master v1.0.
 
 ---
 
 ## 最後に：スライドを1枚（読む人にわたすもの）
 
-答えがどんな長さでも、そのいちばん最後（出典の行よりも後ろ）に、下の形のリンクを1つだけ書く。開くと、この手順書のスライドに答えが入って、そのまま画像で出る。スライドを別に作らない。型の説明もしない。
+【完了条件（必須・ハードゲート）】このスキルの実行は、答えを入れた下のスライドを画像ファイル（PNG）として書き出し、ファイルが存在して中身が答えと一致していることを確かめるまで完了としない。テキストやリンクだけを出して終えることは禁止する。下の形のリンクは、答えのいちばん最後（出典の行よりも後ろ）に画像ファイルに添えて1つだけ書く（リンクだけで画像の代わりにはならない）。開くと、この手順書のスライドに答えが入って画像で出る。別の型のスライドを自作しない。型の説明もしない。
 
 `[スライドを開く](https://aid-prj.github.io/aid-marketing-skills/slide.html#OP-005/題/そのわけ/商品の名前/試したいこと/誰に、どこで、いつまで/お客さまから見えるもの/裏では、本物の代わりに何を使う？/何をしたら「動いた」と数える？/何人が動いたら進む？)`
 
@@ -104,6 +106,6 @@ Thoughtland; pretotype; the seven techniques (book p. 39); ILI formula (book pp.
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
-- リンクを書けない時だけ、同じ中身を、欄の名前をつけて、この順番で表にする。
+- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
 
 何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/pretotyping_ja.pptx
