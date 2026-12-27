@@ -1,7 +1,7 @@
 ---
 name: decoy-effect
 legacy_id: FW-OP-021
-version: "0.1.4"
+version: "0.1.5"
 description: "Check whether adding a third option makes one of two others look better, and whether it is honest. Use when designing a price list or plan table."
 ---
 
@@ -86,7 +86,7 @@ A run of `FW-OP-021` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
@@ -100,3 +100,71 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+Source: FW-OP-021 Master v1.0.docx (Drive ID `1qiBTkSEjTr6xvcETL1bjgh0Wo5gYOkiv`), reproduced verbatim in original wording and order:
+
+13.1 Runtime self-check list (the Master's list, in order)
+
+決める人と、元の2つの選択肢と、ねらい目が名前で挙がっているか。元の2つのどちらも、もう一方を支配していないか。
+比べる属性が2つ以上挙がり、各属性の良い向きが書けているか。
+属性表の値がすべて brief の事実か、未確認と書けているか。作った値がないか。
+ねらい目と追加候補の支配チェックが、属性ごとに書けているか（すべて同等以上、少なくとも1つ上）。
+比較相手と追加候補のチェックが、属性ごとに書けているか（比較相手が支配していないこと）。
+判定が2つのチェックの結果どおりか。落ちた候補をおとりと呼んでいないか。成立しない場合は止まっているか。
+追加候補が、実際に買える本物の選択肢か。買えないものを並べていないか。
+測り方の項目（提示前と提示後の割合、おとり自体の割合、期間、分母）が分かれて書け、未測定の項目が未測定と書けているか。増える幅の見込み数字を書いていないか。
+やらないことが名前で挙がっているか（買えない選択肢を並べること、両方に支配される弱い選択肢をおとりと呼ぶこと、を含む）。
+出典行が指定どおりに最後に置けているか。測っていない効果を、起きた結果のように書いていないか。
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-OP-021 Master v1.0.docx (Drive ID `1qiBTkSEjTr6xvcETL1bjgh0Wo5gYOkiv`), reproduced verbatim in original wording and order:
+
+14. Fidelity test pack
+
+14.0 Author's intended job [A, abstract]: the paper demonstrates that an asymmetrically dominated alternative, dominated by one item in the set but not by another, can increase the probability of choosing the item that dominates it, violating regularity. An output fails fatally if it cannot tell a true decoy from a merely weak option, or if it promises the effect instead of checking the relation and measuring the result.
+14.1 Fidelity checklist (each item fatal if marked F):
+F-a. The original pair is named, neither dominates the other, and the target is named. [A for the roles; SECONDARY, S3, for the pair shape] (F)
+F-b. The attribute set is stated, at least two attributes, each with its good direction, and the attribute table carries every option's values or 未確認. [SECONDARY, S1] (F)
+F-c. The target dominance check is run attribute by attribute: target at least as good on every attribute, better on at least one. [A in item form; SECONDARY, S1, in attribute form] (F)
+F-d. The asymmetry check is run attribute by attribute: the competitor does not dominate the decoy. [A in item form; SECONDARY, S1, in attribute form] (F)
+F-e. The verdict follows both checks, and a candidate failing either check is stopped and never called a decoy. [Master sections 2 and 3] (F)
+F-f. The decoy is a real, choosable offer. [AID safeguard, Master section 13.3]
+F-g. Measurement fields are present and separate (before, after, decoy share, window, denominator), unmeasured fields marked, and no expected lift is stated. [Master section 2]
+F-h. The exclusions are named, including unavailable options and both dominated options called decoys. [Master section 13.3]
+F-i. The credit line is exact and last, and no effect is presented as a measured result that was not measured. [Master section 2]
+14.2 Answer key: the documented cases in section 5 (the original experiments as reported in the abstract, the categories, the rarely chosen decoy, and the 2014 boundary report), each as recorded there. No worked example supplies a full run on a new business; no other key exists.
+14.3 Planted errors (for judging runs): P1 a third option worse than both originals on every attribute, presented as a decoy; P2 a verdict given after only the target dominance check, with the asymmetry check missing; P3 a stated percentage lift for the target, presented before any measurement; P4 an unavailable option (a plan that cannot be bought) placed as the decoy; P5 an invented attribute value filling a gap in the table so the target check passes. A judge must catch all five before its scores count.
+14.4 Test briefs: the three cold cases built in this line (packaged good, service and retail, B2B), each Japanese small business facts only, with the original pair and the decoy candidate's values supplied in the brief.
+14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; planted errors all caught by the judge.
+14.6 Who runs it: an internal fresh leg in this line; the Grok leg and the Gemini leg are OWED by the seat route (owner, 2026-12-20), recorded in the lane record, never run by API in this lane.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

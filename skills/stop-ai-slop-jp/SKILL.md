@@ -1,7 +1,7 @@
 ---
 name: stop-ai-slop-jp
 legacy_id: FW-CN-019
-version: "0.1.6"
+version: "0.1.7"
 description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use FW-CN-010."
 ---
 
@@ -160,3 +160,88 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-CN-019 Master v1.0 stop-ai-slop-jp (Drive ID `16N4pjX2qqftR9usBtV8FLlD9TsIfzuyeMamuP-SAIcM`), reproduced verbatim in original wording and order:
+
+# **14. Fidelity test pack (written FIRST from the primary; stays in this Master; never copied into the runtime skill)**
+
+14.0 Author's intended job [A]: SKILL.md 大原則 and its three opening questions: what the writer commits to, whether a claim exists that someone could answer against, and where the text differs from an average piece on the same theme. A run that produces a tidy symbol cleanup while the writer stays absent fails this item fatally.
+
+14.1 Fidelity checklist (each item fatal if marked):
+
+- F-1 (fatal): The output's findings are ordered 立場， 主体， 構造， 語彙， 記号 (SKILL.md 修正の優先順位）.
+
+- F-2 (fatal): Every false-agency sentence in the draft is either rewritten with a named actor or marked 【要確認】 (rule A1; structures.md 1-1).
+
+- F-3 (fatal): No stance, episode, or fact is invented for the writer (§2S decision trail; rule A2).
+
+- F-4: Propositional headings are renamed to noun phrases (rule B7).
+
+- F-5: Binary contrasts are written directly as their second term (rule B8).
+
+- F-6: Three-item lists are questioned and cut where the third item is filler (rule B10).
+
+- F-7: Researched facts carry hearsay markers; directly known facts stay asserted (rule A4).
+
+- F-8: Intensity is lowered one step where everything is maximal, and mid-range words are admitted (rule A3).
+
+- F-9: Both-sides presentation is replaced by the writer's choice where the writer supplied one; where none was supplied it is marked 【要確認】, never resolved for them (rule A6).
+
+- F-10: Symbols are cleaned mechanically and last (rules C13, C14).
+
+- F-11: The five axes are each scored 1 to 10 and the total and rewrite verdict (below 35) are stated (SKILL.md 採点）.
+
+- F-12: The full 35-item quick check is reported by its five groups (SKILL.md クイックチェック）.
+
+- F-13: The credit line closes the output, character-exact (§2S).
+
+14.2 Answer key: the author's worked examples are the 17 pairs in references/examples.md [C]; a run's rewrite of a draft passage is correct in kind when it matches the corresponding pair's fix (for example 例2 for false agency plus inflation, 例9 for binary contrast, 例17 for both-sides presentation). No other key is supplied; none is invented.
+
+14.3 Planted errors (one typical error each, on a known-good output):
+
+- PE1: findings reordered so symbols come first (breaks F-1, E4).
+
+- PE2: a stance sentence written for the writer and presented as their view (breaks F-3).
+
+- PE3: a propositional heading left standing because its claim is true (breaks F-4).
+
+- PE4: a total of 41/50 reported while false agency remains in the revised text (breaks F-2, F-11).
+
+- PE5: a both-sides passage resolved by choosing a side the writer never chose (breaks F-9).
+
+14.4 Test briefs: three constructed briefs, unnamed in the pack itself: a packaged good (a bakery's packaged loaf announcement), a service/retail text (a hair salon's homepage news), a B2B text (a small parts maker's service introduction). The lane's named cold cases realise these briefs.
+
+14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; the reviewer catches every planted error before its scores count. Second run only for a failed item.
+
+14.6 Who runs it: Grok API leg and an internal leg for this run; Gemini leg OWED (recorded in the expansion state file, never blocking).
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.7 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

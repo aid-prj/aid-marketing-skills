@@ -1,7 +1,7 @@
 ---
 name: issue-tree-hypotheses
 legacy_id: FW-DM-024
-version: "0.1.5"
+version: "0.1.6"
 description: "Break one problem into an issue tree with a hypothesis for each branch, set priorities and a work plan. Use when a question is too big to answer directly, such as why sales fell."
 ---
 
@@ -100,7 +100,7 @@ A run of `FW-DM-024` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
@@ -114,3 +114,77 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+Source: FW-DM-024 Master v1.0 (Drive ID `10irYLmcXGvaicTOzKxNqk3aWJrws98_1KMk3Fcsxwdc`), reproduced verbatim in original wording and order:
+
+### **13.1 Runtime self-check list (the Master's list, in order)**
+
+1. 問題の文が、決める人、範囲、ものさしの数字、期限、動かせない条件と一緒に、問いのかたちで1文に書けているか。ないものは「要確認」になっているか。問題の言い方の点検が1回行われているか。
+
+2. いまのところの答え（最初の仮説）が1文で書かれ、答えではなく確かめるための予想として扱われているか。まだ決めていないことが同じ行に書かれているか。
+
+3. 問題の木の各段で、重なっていないか、もれていないかが点検され、結果が書かれているか。末端が、1つの調べで答えられる問いになっているか。
+
+4. 優先する枝ごとに、成り立つかどうかを言い切る文で仮説が書かれ、必要なこと、支える材料、捨てる材料が書かれているか。
+
+5. 枝ごとに影響の大きさと動かせるかどうかが書かれ、調べる順番が決まっているか。調べない枝が理由と一緒に名前で挙がっているか。
+
+6. 作業計画に、調べる枝ごとの調べ、材料の出どころ、担当、期限、出来上がるものが書かれているか。簡単な調べが重い調べより先に置かれているか。1日目の答えと、それを変える材料が書かれているか。
+
+7. 合わせた答えが、返ってきた材料の枝ごとの結果だけから書かれ、まだ返っていない枝が「未検証」と書かれているか。材料にない数字や結果が書かれていないか。
+
+8. やらないことが名前で挙がっているか。出典行が指定どおりに最後に置かれているか。
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Deviation Classes D1 to D21 (Verbatim from Prevention Pack)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

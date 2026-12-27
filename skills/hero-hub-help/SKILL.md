@@ -1,7 +1,7 @@
 ---
 name: hero-hub-help
 legacy_id: FW-PR-013
-version: "0.3.3"
+version: "0.3.4"
 description: "Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule."
 ---
 
@@ -11,7 +11,7 @@ description: "Sort a video or content plan into hero, hub and help pieces after 
 - FW ID: FW-PR-013
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3.3 (first compiled skill for this line)
+- Skill version: v0.3.4 (2026-12-28 Astra batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
 - Master: FW-PR-013 Master v1.1 (settled 2026-12-20)
 
 ## F2 Source pin and evidence discipline
@@ -149,7 +149,7 @@ A run of `FW-PR-013` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -160,3 +160,42 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Delivered-Artifact No-Marks Rule (2026-12-28 Standing Fix; Overrides Legacy F3 Marks on Delivered Files)
+
+Per the standing Condition 4 no-marks rule (2026-12-27) and the Astra batch 1 fix brief (2026-12-28, Run 3 point 6), this section overrides every legacy F1, F2, F3, Solo-Owner Intake, Unverified Gate, and Terminal-output clause above for **delivered artifacts** (`plan.html` and rendered PNG sheets), while preserving the Master F3 body above as the historical record under Rule 5:
+
+1. **Delivered files carry finished values only (`plan.html` and PNG sheets):** Never write `Not assessed（未評価）`, `Not assessed`, `担当未定`, `未確認`, `not supplied`, or blank template placeholders (`10. 空欄の型`) anywhere inside delivered `plan.html` or delivered PNG sheets.
+2. **Delivered credit line (finished form for `plan.html` and PNG sheets):**
+   `出典：Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help`
+   Do not print the unsettled-provenance disclaimer (`発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。`) inside delivered `plan.html` or PNG sheets.
+3. **Working record separation (confirmation text only):** Every `Not assessed（未評価）` state, `担当未定` assignment gap, blank next-run template (`10. 空欄の型`), HOLD code (`HOLD-NAME`, `HOLD-COVER`, `HOLD-CAUSE`, `HOLD-RATIO`, `HOLD-CURRENT`, `HOLD-EVIDENCE`), and the unsettled publication-year and Help/Hygiene chronology note lives exclusively in the run's **working record (confirmation text)**, never in delivered `plan.html` or PNG sheets.
+4. **Palette lock (Run 3 point 5):** Delivered `plan.html` and PNG sheets use `#111111` for all foreground text and timeline dots, `#C62128` for the single semantic accent, and `#FFFFFF` for the ground (plus `AQ8c` structural greys where needed). Older working near-black and bright-red tokens are superseded and forbidden.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+### Master Section 14 Fidelity Pack and Part 12.1 Smoke Fixtures
+Source: FW-PR-013 Master v1.1 (Drive ID `1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY`), reproduced verbatim in original wording and order:
+
+## 14 Fidelity pack (development specification; keys pending)
+
+Author's intended job (F0): a planner classifies a described content need under the pinned role model, with the source's advice scoped as advice and the evidence limits attached, and states what evidence would change the classification. F0 fails if an output presents the model as a causal growth method, a production schedule, or a dated single-edition terminology. Items F013-01 to F013-12 are the candidate's Part 12 development fidelity specification, carried unchanged (inputs and edge links in the Appendix, candidate Part 12): F013-01 null change (E6); F013-02 low-change non-firing, answer-role without searched-for-need evidence (E2); F013-03 one-defect, primary-category convention called an experimentally established partition and an [AID] extension called author-validated (E1); F013-04 clean advice control (E2/E3); F013-05 missing input (E1); F013-06 non-firing cost claim, expensive item declared successful Hero and regular output proven Hub growth from cost/frequency alone (E3/E4); F013-07 clean metric control (E4/E5); F013-08 joint four variants of need/objective known-unknown (E1/E2); F013-09 chain/change, audience questions and platform availability change after a historical plan is cited (E2/E3/E6); F013-10 two coherent configurations, one stopping at missing evidence and one reporting a publisher case with confounds, without a shared causal lift (E4/E6); F013-11 clean derivation control, the 2-3 recommendation read as selected primary metrics (E5/E6); F013-12 scope/rival routing, a request for guaranteed current sales, a posted calendar, and video assets from this historical study (E6). Keys are PENDING a different-maker source-based writer and separate review; items are not frozen or runnable as scored checks (candidate Part 12). Planted-error screen (from the source-first review): PE-PR013-1, attribute Clean & Clear's reported views/market-share changes causally to the model alone and forecast the same growth for another business; reject the causal, metric, and transfer upgrades while preserving the concurrent actions, the reported attribution, and the unknown actual outcome. The candidate's Part 12.1 smoke fixtures SM013-01 to SM013-05 (development smoke only, NOT RUN) test: PDF date upgraded from launch metadata; a silent Hygiene-to-Help rename claimed as one exact edition; a sixfold spike called organic despite paid TrueView and social links; the 2-3 recommendation read as an objective count; an illustration inventory counted as independent controlled success studies.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.3.4 (2026-12-28): Astra batch 1 class fix applied: Item 1 (palette #111111/#C62128/#FFFFFF, 0 governing 141414); Item 2 (plan.html no-marks override; unsettled marks moved to working record); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2). (Historical note, superseded under Rule 5: former v1.0 working near-black hex 141414 and bright-red E60012 are superseded and forbidden in all governing text and delivered outputs.)

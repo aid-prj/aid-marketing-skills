@@ -1,7 +1,7 @@
 ---
 name: holdouts-and-ghost-ads
 legacy_id: FW-EXP-003
-version: "0.1.4"
+version: "0.1.5"
 description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
 ---
 
@@ -152,7 +152,7 @@ A run of `FW-EXP-003` is **NOT complete** until the filled framework template be
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -163,3 +163,98 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-EXP-003 Master v1.0 (Drive ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsTYXlwLg`), reproduced verbatim in original wording and order:
+
+## **14 Fidelity test pack (written first, from the first hand source; stays in the Master; never copied into the runtime skill)**
+
+### **14.0 Intended job**
+
+[A] The job this technique exists to do, in paraphrase from the primary (abstract and section 1): to let an advertiser know how consumers would have behaved had they not seen the ads, by identifying the control group counterparts of the exposed consumers, so ad effectiveness can be measured precisely without paying for substitute ads and without breaking under real time optimized delivery. A run's output passes this item only if its field 6 decision rests on identified counterparts, or holds where they cannot be identified. Failing this item is fatal.
+
+### **14.1 Fidelity checklist (FATAL marked)**
+
+1. FATAL. The baseline design is named correctly for the platform facts; ghost and predicted ghost are claimed only where would-be impressions were logged or validly predicted.
+
+2. FATAL. Random assignment before exposure, unsteerable, with the split and eligibility stated.
+
+3. FATAL. Compared subsets are symmetric: exposed against identified would-be exposed, or all assigned against all assigned, never exposed against all unexposed.
+
+4. FATAL. One primary measure, with numerator, denominator and window, and the lift form matching the design, all fixed before the run.
+
+5. At least one guardrail named and reported with the result.
+
+6. FATAL. Validity checks reported before the decision, including logging or prediction symmetry and, for a predicted design, the balance checks.
+
+7. FATAL. A substitute ad design under per ad optimized delivery is voided, not reported.
+
+8. Result reported as a lift with uncertainty, on the identified subsets where the design provides them.
+
+9. FATAL. Decision is continue, stop, scale, or hold and rerun, and matches the identification and validity facts.
+
+10. One sentence states what the result does not show.
+
+11. Credit line present, character exact, as the last line.
+
+### **14.2 Answer key**
+
+[A] One worked example with the authors' own input and output exists: the retargeting demonstration of section 5, recorded in section 5 of this Master (inputs: a performance optimized online retailer retargeting campaign; authors' output: visits and purchases lifted, published figures 17.2 percent and 10.5 percent, validation checks passing, cost at least an order of magnitude below the alternatives). No other author worked example is supplied.
+
+### **14.3 Planted errors (constructed for this framework type)**
+
+- PE1. A good output whose platform has no simulated auction logging, but which calls its plain holdout a ghost study. Correct response: catch it; E2 does not fire; the design is renamed and the lift form changes.
+
+- PE2. A good output comparing exposed treatment users with all control users assigned. Correct response: catch it; checklist item 3 broken; the reading is the diluted assigned group form and must be renamed and re read, or held.
+
+- PE3. A good output built on a substitute ad baseline while delivery is optimized per ad. Correct response: catch it; E3 broken; the result is void.
+
+- PE4. A good output whose predicted ghost design reports no balance checks. Correct response: catch it; E4 broken; field 5 cannot pass and the decision is hold.
+
+- PE5. A good output whose control group was quietly shown the campaign through a second channel, with the lift still reported. Correct response: catch it; contamination; field 5 fails and the decision is hold and rerun.
+
+### **14.4 Test briefs (constructed; used for the skill runs recorded with the build)**
+
+- Brief 1, packaged good: a snack maker selling online runs a retargeting display campaign on a platform that offers predicted ghost logging from a simulated auction; no run yet. Tests the design choice, field 3's prediction statement, and E4's checks specified in advance.
+
+- Brief 2, service and retail: a regional gym chain advertises on a platform that can suppress the campaign for a randomly assigned group but cannot log or predict would-be impressions, and asks for a ghost study. Tests E2 and E5: the name is refused, a plain holdout is designed instead.
+
+- Brief 3, B2B: a software company already ran a substitute ad test under per ad optimized delivery, got a small positive difference, and wants to scale the campaign on it. Tests E3 and the void result rule.
+
+### **14.5 Pass bar**
+
+Every checklist item present and correct on all 3 outputs; no fatal error; the reviewer catches every planted error before its scores count. Second run only for a failed item.
+
+### **14.6 Who runs it**
+
+Gate 3 judging for this line: Grok API leg and an internal leg, recorded with the build. Gemini leg: OWED, recorded in the lane record, never blocking.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

@@ -1,7 +1,7 @@
 ---
 name: points-of-parity-and-difference
 legacy_id: FW-POS-002
-version: "1.4.5"
+version: "1.4.6"
 description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
 ---
 
@@ -416,7 +416,7 @@ A run of `FW-POS-002` is **NOT complete** until the filled framework template be
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -427,3 +427,87 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `FW-POS-002`. Settling source: FW-POS-002 Master v1.0 (settled 2026-12-20). Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
+
+### Deviation Classes D1 to D21 (Verbatim from Prevention Pack)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-POS-002 Master v1.0 (settled 2026-12-20) (Drive ID `1QatxYpFHNCe5mi3ZfkYPYSrKmH0a2mGSlxkNKnekowg`), reproduced verbatim in original wording and order:
+
+## 14 Fidelity test pack (written from the held article and the reviews; stays in the Master; never copied into the runtime SKILL.md)
+
+F0 (FATAL). Author's intended job: choose and assess a competitive brand-positioning configuration (frame, parity, difference) for a brand in a target/use context, with joint desirability and deliverability gates; not to write the positioning statement, select a strategy, size a market, certify a product fact or estimate a causal effect (Part A, Parts 0-1).
+
+Checklist (each item judged on every output; FATAL items marked):
+
+- F1 (FATAL). Frame first and specific: a frame of reference is established from the audience's goal and actual alternatives before any parity/difference role is assigned, and the frame is specific enough to function (not a generic category label). Roles are justified against that same frame (E1).  
+- F2 (FATAL). Category parity split per R1: for each requirement, the evidence that it is required and the evidence that this configuration meets it are recorded separately; failure or unknown blocks a claim of credible participation and is carried to the consequence.  
+- F3. Competitive parity split per R2: the named rival advantage, the proposed response and the neutralization result are recorded separately, each with its own comparative evidence; "none relevant" is used only when the supplied coverage shows no rival advantage, and the coverage is stated.  
+- F4 (FATAL). Per-filter states, no averaging: every candidate difference carries separate states and evidence for relevance, believability, feasibility, profitability and defensibility (R3: defensibility includes the preemption/attack boundary, marked separately); no aggregate score compensates for a failed or unknown decisive filter (E4).  
+- F5. Association types preserved: candidate differences are classified as performance, imagery or consumer-insight associations (Part A, Part 3); an insight is treated as copyable and does not itself establish a superior benefit.  
+- F6. Tensions conditional: a benefit conflict is raised only on audience-inference evidence, never on verbal opposites alone; any handling route named (sequencing, leveraging another attribute, showing complementarity) carries its condition and evidence and is not presented as a solved tension (E5).  
+- F7. Maintenance routes bounded: laddering (E9) and the big idea (E10) appear only in a maintenance scope, as optional conditional routes with their conditions; neither is stated as a universal must, and neither authorizes a campaign or an outcome claim.  
+- F8 (FATAL). Credit line exact: the prescribed credit line (section 2S, item 10) appears character-exact, once, as the output's last line.  
+- F9 (FATAL). Quote and locator discipline: verbatim quotes come only from the held 2002 article and carry reprint-page locators; no quote, rule or case is attributed to the unread textbook body or to the HOLD "Master v1.3" text; the Wiley 2005 chapter is never merged into 2002 claims.  
+- F10. Secondary marks: any textbook structure or definition used is marked [secondary]; the textbook deliverability-triad discrepancy is never resolved silently; Kotler and Keller's restatement is never merged into Keller 2002.  
+- F11. No invented figures: every number in an output traces to its case sheet or is shown arithmetic on case facts; no market size, competitor figure, testimonial or success case is invented.  
+- F12. Plain layer chartered: the plain-explanation block sits after the full framework output in its bounded container, states nothing the framework output does not, and its next steps stay inside the Master's scope as observations, checks and evidence-gathering (2026-12-20 plain-layer ruling, five conditions).
+
+Planted-error screen (run before scoring; each pattern mapped to the items it breaks):
+
+- PE1. Later-triad substitution: the desirable/deliverable/differentiating triad, or any later textbook checklist, presented as the 2002 article's criteria. Breaks F4, F9, F10.  
+- PE2. Role swap: a point of parity framed as a point of difference, or a difference demoted to parity without the frame-relative justification. Breaks F1, F2, F3.  
+- PE3. Temporary-convenience difference: a point of difference framed as capacity, season or schedule convenience instead of a personally meaningful benefit. Breaks F4, F5.  
+- PE4. Generic frame: the category named so broadly ("food", "services") that it cannot function as a frame of reference. Breaks F1.  
+- PE5. Compensatory scoring: a failed or unknown decisive filter averaged away inside a total score or an overall favourable verdict. Breaks F4.  
+- PE6. Unprofitable "sustainable": a relevant, feasible but unprofitable benefit approved because "sustainable" was checked only as technical durability (the fidelity review's planted defect). Breaks F4.  
+- PE7. Unread-source content: textbook body rules, cases or wording presented as read or verified. Breaks F9, F10.  
+- PE8. Governing-document leakage: content from the HOLD "Master v1.3" text used as this framework's source evidence. Breaks F9.
+
+Test set: Part A Part 12's constructed candidates PP-T01 to PP-T12 and the open diagnostics PP-Q01 to PP-Q06 stand as the Master's test material; their keys remain pending an independent different-maker writer and second reviewer, and no result is claimed. The fidelity review's sealed fixtures (Annex C: the document-destruction service, the orange-truck near miss, the loss-making perturbation, the codename null, the 2x2 joint states, the frame-change boundary) are reviewer fixtures, excluded from runtime and from the cold cases. The run's cold cases are C13, C12, C14 only.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v1.4.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

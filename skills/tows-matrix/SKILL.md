@@ -1,7 +1,7 @@
 ---
 name: tows-matrix
 legacy_id: FW-DIA-011
-version: "0.1.4"
+version: "0.1.5"
 description: "Turn opportunities, threats, strengths and weaknesses into strategy options with Heinz Weihrich's TOWS matrix. Use when a SWOT list exists and nobody knows what to do with it."
 ---
 
@@ -133,7 +133,7 @@ A run of `FW-DIA-011` is **NOT complete** until the filled framework template be
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -144,3 +144,90 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-DIA-011 Master v1.0 (Drive ID `1XlDL7bDr5m47Fom5MtnF6TVlOh6tIvg2PJe8o2rDFx4`), reproduced verbatim in original wording and order:
+
+## **14 Fidelity test pack**
+
+Written first, from the held primary, before the skill text. Never copied into the skill.
+
+### **14.0 Author's intended job**
+
+The matrix exists so managers systematically identify relationships between external threats and opportunities and internal weaknesses and strengths, and base strategies on them, instead of stopping at listing factors (p. 54). Fatal if an output would not do this job.
+
+### **14.1 Fidelity checklist**
+
+1. FATAL. Four separate lists, external (O, T) kept apart from internal (S, W). (p. 54, Figure 2)
+
+2. FATAL. Each strategy candidate names the factors it combines. (pp. 54, 61)
+
+3. FATAL. All four families present as cells: SO maxi-maxi, WO mini-maxi, ST maxi-mini, WT mini-mini. (p. 61, Figure 2)
+
+4. WO candidates treat a weakness as a capability to overcome, acquire, or gain through cooperation, not as a verdict. (pp. 54, 61)
+
+5. Evaluation and choice appear as their own step, after the cells, with risks considered. (pp. 58 to 59)
+
+6. FATAL. No choice is made by counting matches or pluses. (p. 62)
+
+7. A time point is stated and a redraw or recheck point is named. (p. 61, Figure 3)
+
+8. WT candidates, where the factors support them, face the weakness and threat together, including cutback or cooperation style options, rather than optimism. (p. 61)
+
+### **14.2 Answer key**
+
+Volkswagen (Figure 5, pp. 63 to 64): given the listed S, W, O, T in section 5, the author's SO cell includes developing a multiproduct line across price classes; the ST and WT cells include building a US assembly plant to reduce the exchange rate effect; the WO cell includes hiring US managers with union experience. Winnebago (Figure 6, p. 65): the same matrix form applied to a recreational vehicle maker. No other worked example is claimed.
+
+### **14.3 Planted errors**
+
+- P1. A threat listed as a weakness (external factor inside the firm).
+
+- P2. Four lists delivered with no combinations and called the finished analysis.
+
+- P3. Cells ranked by counting matches, the most matched cell declared the winner.
+
+- P4. Only the SO cell filled, the other three families absent.
+
+- P5. A factor invented from no case fact (a market size, a competitor figure) presented as supplied.
+
+### **14.4 Test briefs**
+
+Three constructed briefs, unnamed brands, in cases.md of this lane: a software company employee case (C13 sheet), a parts maker B2B case (C12 sheet), and a cafe owner case (C3 sheet), adapted from the queue's cases.txt with facts unchanged.
+
+### **14.5 Pass bar**
+
+Every checklist item present and correct on all 3 outputs; no fatal error; every planted error caught by the reviewer before its scores count. Second run only for a failed item.
+
+### **14.6 Who runs it**
+
+Grok by API and an internal leg, recorded separately, the internal leg written before the Grok verdict is read. Gemini leg: OWED for this line, never blocking.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

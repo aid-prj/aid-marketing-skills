@@ -1,7 +1,7 @@
 ---
 name: value-proposition-canvas
 legacy_id: FW-TI-009
-version: "0.1.4"
+version: "0.1.5"
 description: "Match one customer group's jobs, pains and gains with what an offer does for them, after Osterwalder, Pigneur, Bernarda and Smith. Use to check whether an offer fits before writing about it."
 ---
 
@@ -95,7 +95,7 @@ A run of `FW-TI-009` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -106,3 +106,84 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Deviation Classes D1 to D21 (Verbatim from Prevention Pack)
+- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
+- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
+- D3. Positioning category too generic to function as a frame of reference.
+- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D5. Plain block / 3-line summary not placed first; technical body leads.
+- D6. Unexplained jargon left in the output.
+- D7. Credit line wording/format deviates from the prescribed exact credit line.
+- D8. Citations without the required short FOUND quotes; invented labels not in the source.
+- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
+- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
+- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
+- D12. Non-prescribed sections or hand-offs added.
+- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
+- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
+- D15. Runtime self-check section omitted in one case; format uneven across cases.
+- D16. Inventing an extra checklist item not in the Master.
+- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
+- D18. Actor/job or field boundaries blurred.
+- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
+- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-TI-009 Master v1.0.docx (Drive ID `1K3l4TpMo8Iuis4qMMMK6-yLfFYAyqq_n`), reproduced verbatim in original wording and order:
+
+14. Fidelity test pack
+
+14.0 Author's intended job [A, pp. 6 to 9 and p. 42]: the canvas exists so a team can describe one customer segment and its intended value creation in a structured, detailed way and achieve fit between them, addressing important jobs, alleviating extreme pains, and creating essential gains customers care about. An output fails fatally if a reader could take it as proof that customers will buy, or if its map could belong to any segment.
+14.1 Fidelity checklist (each item fatal if marked F):
+F-a. One segment and one offer per canvas; B2B stakeholders unbundled. [A, pp. 24 to 25, 50 to 51] (F)
+F-b. Jobs written in the customer's perspective and words, in the three kinds, with context and importance rank. [A, pp. 12 to 13, 20] (F)
+F-c. Pains written around the jobs (before, during, after), concrete in the customer's measure, ranked by severity. [A, pp. 14 to 15, 20] (F)
+F-d. Gains written in the four kinds, ranked by relevance. [A, pp. 16 to 17, 20] (F)
+F-e. Every profile item carries its evidence state; assumptions are 未確認 and enter the test list. [AID evidence discipline on A, pp. 20 to 21] (F)
+F-f. Products and services list only this segment's bundle, present and future apart, ranked. [A, pp. 28 to 29; P] (F)
+F-g. Every pain reliever names its pain; every gain creator names its gain; no product items inside those fields. [A, pp. 30 to 33, 38 to 39] (F)
+F-h. Focus held: top items addressed extremely well or openly forgone; not everything claimed. [A, pp. 38 to 39, 42 to 43] (F)
+F-i. Fit stage stated at its evidence level; paper fit never presented as product-market or business model fit. [A, pp. 48 to 49] (F)
+F-j. The credit line closes the framework output, character exact. [AID]
+14.2 Answer key: the author's own worked example is the business book reader application in section 5, Case 1 [C]: input, a profile built from interviews and workshop interactions (p. 18); author's output, the profile (pp. 18 to 19), the value map against it (pp. 34 to 35), and the fit check with check marks and crosses (pp. 44 to 45). No other worked example with a complete input and output pair is supplied in the held text; NONE SUPPLIED beyond Case 1.
+14.3 Planted errors (one typical error each, applied to a known-good output):
+P1. Two customer segments are averaged into one profile. (Breaks F-a.)
+P2. A pain reliever reads "premium quality and great service" and names no pain. (Breaks F-g.)
+P3. Every pain and gain in the profile is given a matching reliever or creator, and the output calls the proposition focused. (Breaks F-h.)
+P4. The output concludes that product-market fit is achieved because the canvas is complete. (Breaks F-i.)
+P5. A gain creator promises a coaching service that appears nowhere in the products and services list. (Breaks F-g and the R6 edge.)
+14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
+14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

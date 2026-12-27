@@ -1,7 +1,7 @@
 ---
 name: switch-interview-four-forces
 legacy_id: FW-TI-003
-version: "0.1.4"
+version: "0.1.5"
 description: "Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently bought, switched or almost did."
 ---
 
@@ -195,3 +195,32 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `FW-TI-003`. Settling source: FW-TI-003 Master v1.0 (settled 2026-12-20): Switch Interview and Four Forces. Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
+
+### Master Section 14 Fidelity Test Pack
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `FW-TI-003`. Settling source: FW-TI-003 Master v1.0 (settled 2026-12-20): Switch Interview and Four Forces. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

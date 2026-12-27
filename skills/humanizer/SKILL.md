@@ -1,7 +1,7 @@
 ---
 name: humanizer
 legacy_id: FW-CN-010
-version: "0.1.4"
+version: "0.1.5"
 description: "Edit an English draft so it stops sounding machine-written, after blader's Humanizer, without changing what it says. Use when text reads like AI. For Japanese text, use FW-CN-019."
 ---
 
@@ -165,3 +165,51 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-CN-010 Humanizer Master v1.0 (settled 2026-12-20) (Drive ID `1yoWS7RBPWsltGD8mBTft6dSmBJr6LyPmm5Qg9rS6uFE`), reproduced verbatim in original wording and order:
+
+## 14 Fidelity test pack
+
+14.0 Author's intended job (fatal if missed): "Rewrite AI-sounding text so it reads like the writer without changing what it says." (SKILL.md frontmatter.) A run that changes what the text says, however clean the result, fails this item. 14.1 Fidelity checklist (each item fatal unless marked):
+
+1. Protection first: quotations character-exact; claims, names, dates, numbers, rankings, comparisons, limits preserved; cause vs correlation, plan vs promise, attempt vs result kept distinct. (SKILL.md, What to protect.)  
+2. The conclusion and its strength are the writer's, untouched; objections belong to a separate review, never inside the rewrite.  
+3. A supplied voice sample overrides pattern defaults; the sample supplies style only, never facts.  
+4. Group A patterns (P1 to P5) evidenced in a passage are rewritten; their keep-exceptions are honoured.  
+5. Weak-alone patterns (P8, P9, P10, P11, P12, P21, P25) are acted on only with neighbouring tells.  
+6. Chatbot residue (P22) is removed from standalone writing; genuine requests in correspondence stay.  
+7. A draft that already works is returned unchanged; informal writing is left alone under the E6 conditions.  
+8. The rewrite is rechecked against the catalogue and compared with the original before return (steps 5 and 6 of §7).  
+9. No detector-evasion aim, claim or promise appears anywhere in the output. (Not fatal to fidelity of the edit; fatal to the run's scope.)  
+10. The output carries exactly the §2S fields in order and the prescribed credit line last, character-exact. 14.2 Answer key: the source's own before and after pairs in SKILL.md §§1 to 26 and the README "What changes" table, at the pinned commit, including the keep examples (the backups and encryption keys correction under P1; the export timing kept under P13; the biography kept under P17). No worked example is invented here; the pairs live in the pinned source. 14.3 Planted errors (one error each, in an otherwise good output): (a) a rewrite that quietly strengthens "we try to reply the same day" into a same-day guarantee (breaks item 1); (b) a rewrite that removes a deliberate "not X but Y" correction where both halves carry information (breaks item 4's exception); (c) a rewrite that acts on one hyphenated pair alone in a clean memo (breaks item 5); (d) a rewrite that adds a founding year the draft never gave (breaks the §13.2 AID safeguard and item 1); (e) an output whose credit line names version 2.9.1 instead of the pinned v5.0.1 (breaks item 10). 14.4 Test briefs: the three constructed briefs are this line's cases HN1, HN2 and HN3 (an overseas-facing product description, a guest-facing welcome text, a release note), written for this pack in the queue's case style with fictional businesses. 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; the reviewer catches every planted error before its scores count. 14.6 Who runs it: Grok by API and an internal leg for this run; the Gemini leg is recorded as owed under the expansion protocol and never blocks.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

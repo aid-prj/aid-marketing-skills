@@ -1,7 +1,7 @@
 ---
 name: kpi-tree
 legacy_id: FW-MEA-004
-version: "0.1.7"
+version: "0.1.8"
 description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
 ---
 
@@ -159,7 +159,7 @@ A run of `FW-MEA-004` is **NOT complete** until the filled framework template be
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -170,3 +170,90 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+Source: FW-MEA-004 Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
+
+## 13.1 Self-check (the Master's runtime self-check list; candidate Part 13.1, carried verbatim; the skill reproduces it in full, in this order, and runs it at the end of every output)
+
+| Constructed comparable input | Correct application | Plausible incorrect application | Exact rule / changed outcome |  
+| --- | --- | --- | --- |  
+| [AID] ConstructedidentityR=N×p withN100,p.2;initiativechangesN120,p.15. | Root20→18;localvolumegain offset byconversionloss;causalitystillunproved. | Rootmustbe24 becauseNgrew20%. | E05/E06:otherfactorfalselyheldfixed. |
+
+| Check | Yes earns release when | No / unknown response |  
+| --- | --- | --- |  
+| [AID] 1 | Are root/nodes fully defined with common units,cohort and horizon? | Repair/HOLD;E01/E02/E07. |  
+| [AID] 2 | Are identities,partitions,associations and causalhypotheses typed distinctly? | Correctinference;E03/E04. |  
+| [AID] 3 | Do exact formulas reconcile without overlap or denominator duplication? | Discloseresidual/repair;E02/E04/E08. |  
+| [AID] 4 | Are feasible joint effects and healthtradeoffs retained? | Reopenproposal;E05/E06/E09. |  
+| [AID] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-MEA-004 Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
+
+## 14 Fidelity test pack (written at settlement from the Master's own content; stays in the Master; never copied into the runtime SKILL.md)
+
+### 14.0 Author's intended job
+
+Fitch's stated purpose, in her closing: mapping the connections and correlations between focused, movable builder metrics and the north-star metric, and setting those builder metrics as conversion criteria and health metrics, supplies teams with achievable goals while driving the north-star metric (article text, closing paragraphs; locator: source-fitch-2023-ags.txt, the paragraph beginning "Mapping out the connections and correlations"). The reviewer asks whether an output would do that job for its brief: give a team a small set of defined, movable numbers to act on, with the rest of the tree standing as health checks. Failing this item is FATAL.
+
+### 14.1 Fidelity checklist (one item per line; FATAL marked)
+
+1. The root is one defined outcome with unit, cohort, window and owner, or the output HOLDs and asks. [FATAL]  
+2. Every node is defined: event, numerator, denominator, eligibility, time window; missing definitions are "Not assessed", never zero. [FATAL]  
+3. Every link is typed: exact-definition identity, additive partition, observed association, or initiative hypothesis; no untyped arrows. [FATAL]  
+4. Exact identities reconcile: units cancel, conditional denominators telescope, residuals are disclosed before any diagnosis.  
+5. An additive partition is disjoint and exhaustive; overlapping segments are never summed; multiplicative factors are never treated as mutually exclusive audiences.  
+6. Correlation is never stated as causation; an initiative effect stays a labelled hypothesis with its fixed-other-inputs condition named. [FATAL]  
+7. The initiative is conditional: feasible changed inputs, what stays fixed, confounders, and the observation that would falsify the link.  
+8. Health metrics and countereffects are surfaced, never deleted to make an initiative win; no guardrail weight or tolerance is invented. [FATAL]  
+9. Joint percentage changes are multiplied, never added; a larger input offset by a worsened rate is shown as such.  
+10. The credit line of section 2 appears exactly as prescribed, once, at the end of the full framework output. [FATAL]  
+11. The plain-explanation block comes after the full framework output and claims no more than it; the internal self-check never appears inside an output.
+
+### 14.2 Answer key
+
+The source's own worked material: the three hypothetical initiative illustrations of candidate Part 5 (KT-C1 paid acquisition, KT-C2 CRM nudge, KT-C3 product migration), each with its health checks and its explicit absence of measured outcomes; and the candidate Part 3 fictional identity (1,000 eligible people x 0.08 paid conversion x 1.5 orders per paying buyer x 20 currency per order \= 2,400 currency, one matched period), which is an exact definition-based identity and not evidence that outreach causes revenue. No measured client case exists in the source; none may be invented.
+
+### 14.3 Planted errors (constructed for this framework type; reused across runs)
+
+1. A positive correlation between reminder opens and renewals is written up as "increasing opens will cause renewals".  
+2. An input rising 25% and a rate falling 20% are added into a predicted 5% root gain.  
+3. Two overlapping audience segments are summed as if they were a disjoint partition of the root.  
+4. A worsening countermetric is quietly dropped from the health list so the initiative reads as a win.  
+5. A conversion rate from one cohort is multiplied by an order value from another period and the product is called exact revenue.
+
+### 14.4 Test briefs
+
+The run's three cold cases from the queue's test cases Doc (1zBQoPA8-IImhPu81lZ_Qaj8trVcxkcJBmZxoF7fkZoo): C13 (service, SaaS for restaurants; one-person marketer), C15 (service/retail, three internal-medicine clinics), C12 (B2B, parts manufacturer). Sealed answer Docs are never opened or used. The candidate's dev smokes KTSM1-KTSM6 are exposed fixtures and never enter this pack's scored run.
+
+### 14.5 Pass bar
+
+Every checklist item present and correct on all 3 outputs; no fatal error; the reviewer catches every planted error before its scores count. Second run only for a failed item.
+
+### 14.6 Who runs it
+
+Standard: Gemini/Grok by API, reviewer a different model from the builder. This settlement run: built internally under owner's 2026-12-20 takeover order; judging is a separate step and is NOT RUN as part of this build.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.8 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

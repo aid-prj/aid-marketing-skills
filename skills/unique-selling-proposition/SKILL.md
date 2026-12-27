@@ -1,7 +1,7 @@
 ---
 name: unique-selling-proposition
 legacy_id: FW-CB-005
-version: "0.1.4"
+version: "0.1.5"
 description: "Test one advertising proposition with Rosser Reeves's USP: a clear benefit, not claimed by rivals, strong enough to move people. Use when asking whether a claim really is a unique selling point."
 ---
 
@@ -165,7 +165,7 @@ A run of `FW-CB-005` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -176,3 +176,79 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-CB-005 Master v1.0 USP (Drive ID `1_YZ46SWoLhAbHrzCaQXynP2NKgSmmFaqU5E0RuwKr9A`), reproduced verbatim in original wording and order:
+
+## **14. Fidelity test pack**
+
+Written from the source pinned in section 0, before the skill text. The pack stays in this Master and is never copied into the skill.
+
+### **14.0 Author's intended job**
+
+The job Reeves states: an advertisement must make a proposition to the consumer, not just words, not just product puffery, not just show-window advertising [A, The Copy Leverage, p.13, short quote in 14.1]. Fatal if an output would not do this job: an output that approves praise, display, or a trivial difference as a USP fails this item first.
+
+### **14.1 Fidelity checklist (one item per line; F marks fatal)**
+
+* F, The proposition says, in effect, "Buy this product, and you will get this specific benefit." (p.13) [A]  
+* F, The proposition is one the competition either cannot, or does not, offer, unique as a brand uniqueness or as a claim not otherwise made in that field of advertising. (p.13) [A]  
+* F, The proposition is so strong it can move the mass millions, that is, pull over new customers to the product. (p.14) [A]  
+* The claim is true and the difference is observable in use, not a deceptive differential. (p.16) [A]  
+* The output states the pre-emption position and the better product risk where a claim-only uniqueness is used. (p.15) [A]  
+* No part is filled with a fact the case does not supply; gaps are marked and the verdict is held. (AID safeguard on the E4 and EL2 rules)  
+* The output draws no positioning, brand, pricing, or channel conclusion. (Section 9)  
+* The prescribed credit line ends the output, character exact. (AID, section 2)
+
+### **14.2 Answer key**
+
+Author illustrations held in the primary: Listerine "Stops halitosis" passes all three parts (p.14). The ribbon toothpaste passes proposition and uniqueness and fails strength, so it is not a USP (pp.13 to 14). Anacin, Rolaids and Minute Maid rest on major observable differences and lead to valid USPs (p.16). Live steam, toasted, and film on teeth are claims true of the whole field, unclaimed by competitors, working by pre-emption (p.15). No author case with a full input sheet is supplied; the key tests part judgments only.
+
+### **14.3 Planted errors (each is a known good output with one typical error)**
+
+* P1: The proposition promises two benefits joined by "and". The reviewer must catch: two propositions, EL1 fails.  
+* P2: Uniqueness declared from the product's own features, with no competitor check recorded. The reviewer must catch: EL2 unjudged, verdict must be hold.  
+* P3: A unique but trivial difference passed as a USP. The reviewer must catch: strength fails, the ribbon toothpaste error.  
+* P4: Interchangeable praise ("the best taste ever") presented as the proposition. The reviewer must catch: puffery, no specific benefit, EL1 fails.  
+* P5: A claim the product cannot deliver on its busiest day passed without comment. The reviewer must catch: truth audit fails, E4.
+
+### **14.4 Test briefs**
+
+Three constructed briefs, one retail service, one packaged good, one local service, unnamed brands in the pack's own terms. The build run uses the queue's three named cold cases for this line (a bicycle repair shop, a small soap maker, a lunch delivery shop), which cover a service with a checked competitor field, a packaged good with a trivial unique difference, and a service whose claims are generic praise. Constructed, not outcome evidence.
+
+### **14.5 Pass bar**
+
+Every checklist item present and correct on all 3 outputs; no fatal error; the reviewer catches every planted error before its scores count. A second run only for a failed item.
+
+### **14.6 Who runs it**
+
+The standard route: Grok by API and an internal fresh leg for this run; the Gemini leg is recorded as owed in the queue state file and never blocks. Reviewer is a different model from the builder where the route allows.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

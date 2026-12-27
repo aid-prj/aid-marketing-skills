@@ -1,7 +1,7 @@
 ---
 name: price-elasticity-and-thresholds
 legacy_id: FW-OP-018
-version: "0.1.4"
+version: "0.1.5"
 description: "Measure how sales react to a price change and whether the first digit or a price ending in 9 makes a difference. Use before raising or lowering a price, if past prices and sales are known."
 ---
 
@@ -92,7 +92,7 @@ A run of `FW-OP-018` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
@@ -106,3 +106,64 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+Source: FW-OP-018 Master v1.0.docx (Drive ID `1oWGUkAxo6W9opLhKtFwubj4c--K8MjOn`), reproduced verbatim in original wording and order:
+
+13.1 Runtime self-check list (the Master's list, in order)
+
+対象、価格の組、数量の組、期間と比較相手が書けているか。数量の組が無い場合は、計算しないと書けているか。
+価格と数量の変化率が、中点法で計算できているか。端点法を使っていないか。
+弾力性の値と区分が、計算した数字と合っているか。
+売上の予測と観測が、別の行に分けて書けているか。観測から予測を作り直していないか。
+決め手5つが、根拠の状態と一緒に書けているか。根拠の無いものを未確認と書けているか。
+同時に起きたほかの変化が無いか確かめ、ある場合は価格だけの効果と決めつけていないか。
+境目の候補について、左端の数字が変わるかどうかを書けているか。変わらないのに左端の効果を当てはめていないか。
+9で終わる価格の条件3つ（新しい品か、セールの表示か、お客の情報の少なさ）が書けているか。
+やらないことが名前で挙がっているか（ほかの変化を価格の効果と決めつけること、左端の数字が変わらない価格への当てはめ、別の商品や期間の弾力性の流用、を含む）。
+出典行が指定どおりに最後に置けているか。測った結果を、別の商品や将来の約束のように書いていないか。
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-OP-018 Master v1.0.docx (Drive ID `1oWGUkAxo6W9opLhKtFwubj4c--K8MjOn`), reproduced verbatim in original wording and order:
+
+14. Fidelity test pack
+
+14.0 Authors' intended job: for the threshold half, Anderson and Simester set out to test whether $9 endings actually change demand, there being little evidence despite widespread use [A, abstract]; Thomas and Morwitz set out to explain how consumers judge price magnitude [A, abstract]. For the elasticity half, the textbook apparatus exists to measure responsiveness in percentage terms so different items can be compared [SECONDARY]. An output fails fatally if it cannot be used to measure a real price change and check a real candidate price, or if it does either job by a different method (endpoint form, borrowed values, unconditional endings) while wearing this framework's names.
+14.1 Fidelity checklist (each item fatal if marked F):
+F-a. The target line states the item, price pair, decider, window, and comparator, or records that no quantity pair exists and no elasticity is computed. [Master section 2, item 1] (F)
+F-b. Both percentage changes are computed by the midpoint form, with the figures shown. [SECONDARY] (F)
+F-c. The elasticity value, sign, and band are correct from the computed figures. [SECONDARY] (F)
+F-d. The predicted revenue direction and the observed revenue are on separate lines, each with unit and window. [Master section 2, item 3] (F)
+F-e. The five determinants are each recorded with an evidence state; none is filled from the product category alone. [SECONDARY]
+F-f. The left-digit verdict follows its condition: fires only when the leftmost digits differ. [A abstract; condition SECONDARY] (F)
+F-g. The 9 ending conditions (new item, Sale cue, customer information) are each stated or marked unconfirmed. [A abstract]
+F-h. A confounded window's attribution is held UNRESOLVED, and a simultaneous level and threshold change is recorded as not separable. [AID safeguard] (F)
+F-i. The exclusions are named and the credit line is exact and last; no result is presented as an optimal price or a promise. [Master section 2]
+14.2 Answer key: the documented cases in section 5 (the three field experiments as reported in the abstract; the $4.00 against $2.99 paired judgment; the textbook worked example giving minus 3.00). No worked example supplies a full run on a new business; no other key exists.
+14.3 Planted errors (for judging runs): P1 an endpoint form computation presented as the midpoint result; P2 an elasticity borrowed from a different item or window and applied to this case; P3 a just below price recommended for its left-digit effect where the leftmost digit does not change; P4 a price cut recommended on an inelastic reading with a claim that revenue will rise; P5 a quantity change from a window with a simultaneous display change attributed wholly to price. A judge must catch all five before its scores count.
+14.4 Test briefs: the three cold cases built in this line (packaged good, service and retail, B2B), each Japanese small business facts only, with the price and quantity pairs supplied in the brief.
+14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; planted errors all caught by the judge.
+14.6 Who runs it: an internal fresh leg in this line; the Grok leg and the Gemini leg are OWED by the seat route (owner, 2026-12-20), recorded in the lane record, never run by API in this lane.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

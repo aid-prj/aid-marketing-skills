@@ -1,7 +1,7 @@
 ---
 name: pyramid-principle
 legacy_id: FW-DM-005
-version: "0.1.3"
+version: "0.1.4"
 description: "Restructure a document so the answer comes first and grouped reasons follow, with Barbara Minto's pyramid principle. Use for plans, reports and proposals that are hard to follow. For the opening only, use FW-DM-013."
 ---
 
@@ -165,7 +165,7 @@ A run of `FW-DM-005` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -176,3 +176,72 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-DM-005 Master v1.0 settled 2026-12-20 (Drive ID `1mT4RtFxw8_VWjuMbNrQLlEmXoP1aR8GYSgVJQaL9stA`), reproduced verbatim in original wording and order:
+
+## 14 Fidelity test pack (written from the first-hand source; stays in the Master; never copied into the runtime SKILL.md)
+
+### 14.0 Author's intended job
+
+The purpose the author states for the framework: every written document should be deliberately structured as a pyramid of ideas, because the mind comprehends by pyramidal grouping. Quote: "This suggests that every written document should be deliberately structured to form a pyramid of ideas" (book p. 5). The reviewer asks whether this output would do that job for this brief, not only whether every part is present. Failing this item is FATAL.
+
+### 14.1 Fidelity checklist (one item per line; FATAL marked)
+
+1. The document is structured as a pyramid under one governing thought. Quote: "The mind automatically sorts information into distinctive pyramidal groupings in order to comprehend it" (book p. 5). FATAL.  
+2. The summarizing idea is given before the ideas it summarizes (top-down order). Quote: "Controlling the sequence in which you present your ideas is the single most important act necessary to clear writing. The clearest sequence is always to give the summarizing idea before you give the individual ideas being summarized" (book p. 9). FATAL.  
+3. Every group carries its summarizing idea above it. Quote: "The point in grouping was not just to move thinking one level of abstraction higher, but because the thought is at a higher level, it suggests the items below it" (book p. 9). FATAL.  
+4. Groups are kept to about seven items or subgrouped. Quote: "the mind cannot hold more than about seven items in its short-term memory at any one time" (book p. 8).  
+5. Points below answer the question raised by the point above (vertical relationship). Quote: "not only must the points you include answer the question raised by the point above, they must also answer it logically" (book p. 23). FATAL.  
+6. Each grouping is one logical form only. Quote: "they must present a clear inductive or deductive argument, one or the other, but not both at once" (book p. 23). FATAL.  
+7. An inductive grouping can be designated by a plural noun. Quote: "you know the ideas in the grouping must be logically alike and can be designated by a plural noun" (book p. 24).  
+8. The introduction is Situation, Complication, Question, Answer, placing reader and writer in the same place. Quote: "This classic pattern of story-telling – Situation, Complication, Question, Answer – permits you to make sure that you and the reader are 'standing in the same place' before you take him by the hand and lead him through your thinking" (book p. 25). FATAL.  
+9. The Complication is an alteration to a stable situation, of one of the Exhibit 12 kinds. Quote: "It describes an alteration to a stable situation, rather than a problem per se, although sometimes the alteration is a problem" (book p. 46).  
+10. The Complication immediately raises the Question; the Question and Answer are rechecked against it. Quote: "The statement of the Complication should immediately raise the Question you have already written down" (book p. 30).  
+11. Transitions link the groups (referencing backward, summarizing, concluding). Quotes: "The point is to make the transitions unobtrusive yet clear, primarily through picking up the key word or phrase and carrying it forward" (book p. 62); "Sometimes the chapter or section will be extremely long or complicated, in which case you will want to stop and summarize completely before going on" (book p. 64); "Theoretically, if you write a proper introduction and structure the body of your document to follow the pyramid rules, you should not need a concluding statement" (book p. 65).  
+12. A Next Steps section, if present, holds only activities the reader will not question. Quote: "The only rule is that what you put in this section must be something that the reader will not question" (book p. 67).  
+13. A structural division is mutually exclusive and collectively exhaustive [secondary: 2009 edition reporting].  
+14. Summary statements state the effect of actions or the inference from situation ideas, never a blank category label [secondary: 2009 edition reporting].  
+15. For a presentation output: the deck is storyboarded from the completed pyramid, about 90% exhibits and 10% text, text slides one idea in statement form [secondary: expanded edition reporting].
+
+### 14.2 Answer key
+
+- Input: a recommendation to purchase a British Leyland franchise. Author's output: the question/answer pyramid of Exhibit 3 (book p. 22): top point "Purchase a large British Leyland franchise"; Key Line "Will grow faster than the industry", "Will be easy to absorb", "Will have positive financial impact", each with its Why supports.  
+- Input: the original Big Chief memorandum (a request-and-findings memo on National Accounts ticket data). Author's output: the restructured memorandum of Exhibit 5 (book pp. 30-31), whose pyramid reduces a five-week processing cycle to one day.  
+- Input: the points "Men are mortal", "Socrates is a man". Author's output: the deductive grouping completed by "Therefore Socrates is mortal" (book p. 23).  
+No other worked example is used as a key. No key is invented.
+
+### 14.3 Planted errors (written once for this framework type; reused across runs)
+
+P1. An output whose introduction gives background first and places the Answer at the end (breaks items 1, 2, 8).  
+P2. An output with one grouping that mixes a deductive chain and an inductive list (breaks item 6).  
+P3. An output whose summary line over a group is a category label, e.g. "問題は3つある" (breaks items 3, 14).  
+P4. An output whose Complication is a standing condition rather than an alteration to a stable situation (breaks item 9).  
+P5. An output with a flat group of nine items under one summary line (breaks item 4).
+
+### 14.4 Test briefs
+
+This run's briefs are the queue's three cold constructed cases, unnamed brands, supplied in the test cases Doc: C13 (service/B2B, a one-person marketing staffer at a software c
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.4 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

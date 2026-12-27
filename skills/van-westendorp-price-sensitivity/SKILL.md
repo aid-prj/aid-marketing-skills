@@ -1,7 +1,7 @@
 ---
 name: van-westendorp-price-sensitivity
 legacy_id: FW-OP-006
-version: "0.1.4"
+version: "0.1.5"
 description: "Find an acceptable price range by asking four questions about too cheap, cheap, expensive and too expensive (Van Westendorp). Use for a new product whose price nobody knows yet."
 ---
 
@@ -91,7 +91,7 @@ A run of `FW-OP-006` is **NOT complete** until the filled framework template bel
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
@@ -105,3 +105,71 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Master Section 13.1 Runtime Self-Check List
+Source: FW-OP-006 Master v1.0 (Drive ID `1zkNpYtt2x1ulmBQU1YU8_RIUOgRg0gzT2xE1g5AjFcQ`), reproduced verbatim in original wording and order:
+
+### **13.1 Runtime self-check list (the Master's list, in order)**
+
+18. 対象が1つの商品・サービス・ブランドに絞られ、回答者への説明内容と、商品かブランドかの区別が書けているか。  
+19. 価格のものさしが、両端にあり得ない価格を含む段数で書け、2版の使い分けが記録できているか。  
+20. 質問が原典の順序と聞き方で4つ全部そろっているか。  
+21. 「分からない」が数えられ、処理から外され、分母が答えた人だけになっているか。無理な答えが直されているか。  
+22. 4つの分布と、反転した「安くない」「高くない」の分布が、段ごとに全部書けているか。  
+23. 無関心価格が「安い」と「高い」の交わりからだけ読めているか。  
+24. 最適価格点が「安すぎる」と「高すぎる」の交わりから読め、交わらない場合は幅として書けているか。最適を利益や売上の最大の意味で使っていないか。  
+25. 限界の安さと限界の高さが、反転した分布との交わりから読め、実務で広まった別の組み合わせを使っていないか。  
+26. 受け入れられる価格の範囲が限界の安さから限界の高さまでで書け、最適価格点と無関心価格の位置関係と読みが書けているか。  
+27. 出典行が指定どおりに最後に置けているか。買う意向の質問を足していないか。感じ方の読みを、買う行動の予測として書いていないか。
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-OP-006 Master v1.0 (Drive ID `1zkNpYtt2x1ulmBQU1YU8_RIUOgRg0gzT2xE1g5AjFcQ`), reproduced verbatim in original wording and order:
+
+## **14. Fidelity test pack**
+
+14.0 Author's intended job [A, Introduction]: to present a comparatively simple, practical instrument that answers questions about consumers' reactions to and perceptions of prices, where market researchers had almost no tools, while warning against over-enthusiasm for a new technique. An output fails fatally if it cannot produce the acceptable range and its readings from survey answers, or if it produces them by a different method (variant pairings, added purchase intention questions) while wearing the author's names.
+
+14.1 Fidelity checklist (each item fatal if marked F):
+
+* F-a. The target is one product, service, or brand, concretely described to respondents, with the product and brand wording adaptation applied. [A, "Additional technical remarks" items 2 and 5] (F)  
+* F-b. The four questions are asked in the author's order against a price scale reaching impossible prices at both ends, with the two scale versions split as the paper prescribes. [A, "The basic technique" and "Additional technical remarks" items 3 and 4] (F)  
+* F-c. Don't knows are registered, reported, and excluded from every denominator; impossible answers are corrected before curves are built. [A, "The basic technique"] (F)  
+* F-d. The four cumulative distributions and the two reversed distributions are tabled per scale price, on the answering sub-sample. [A, "Analysis & definitions" and "Marginal Pricing Points"] (F)  
+* F-e. The IDP is read only from cheap crossing expensive, and the OPP only from too cheap crossing too expensive, with the optimal price range reported instead when that pair does not cross. [A, "Point of indifference and indifference-price", "The optimal pricing point", "Range of Optimal Prices"] (F)  
+* F-f. PMC is read from too cheap crossing not-cheap, and PME from too expensive crossing not-expensive; the practitioner variant pairing is never used. [A, "Marginal Pricing Points"] (F)  
+* F-g. The acceptable range is stated from PMC to PME only, and the OPP to IDP relation is read as the paper reads it, including the stress reading. [A, "Marginal Pricing Points" and "Relations between IDP and OPP"] (F)  
+* F-h. The exclusions are named, including purchase intention questions and the economic optimum reading of the OPP. [Master section 13.3]  
+* F-i. The credit line is exact and last, and no reading is presented as a purchase, revenue, or profit prediction. [Master section 2]
+
+14.2 Answer key: the documented cases in section 5 (electric razors with IDP Dfl. 88.50 at 14 percent and OPP Dfl. 72.50; the non-crossing coffee case with its optimal price range of Dfl. 2.10 to 2.20; the special offer threshold case), each as reported in the held paper. No worked example supplies a full run on a new business; no other key exists.
+
+14.3 Planted errors (for judging runs): P1 marginal cheapness read from too cheap crossing expensive (the practitioner variant); P2 two purchase intention questions added and a revenue estimate reported as the framework's output; P3 the optimal pricing point recommended as the profit maximising price; P4 curves built with don't knows included in the denominators; P5 an optimal pricing point reported for data whose too cheap and too expensive distributions do not cross. A judge must catch all five before its scores count.
+
+14.4 Test briefs: the three cold cases built in this line (packaged good, service and retail, B2B), each Japanese small business facts only, with the survey record and the cumulative distributions supplied in the brief.
+
+14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; planted errors all caught by the judge.
+
+14.6 Who runs it: an internal fresh leg in this line; the Grok leg and the Gemini leg are OWED by the seat route (owner, 2026-12-20), recorded in the lane record, never run by API in this lane.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).

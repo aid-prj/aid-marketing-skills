@@ -1,7 +1,7 @@
 ---
 name: ab-testing
 legacy_id: FW-EXP-001
-version: "0.1.4"
+version: "0.1.5"
 description: "Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or email can be shown to random visitors."
 ---
 
@@ -153,7 +153,7 @@ A run of `FW-EXP-001` is **NOT complete** until the filled framework template be
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
@@ -164,3 +164,82 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Working Verification Material (Self-Contained; Never Printed in Reader Output)
+
+The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
+
+### Shape Gate S1 to S5 (Verbatim from Prevention Pack / Settled Gate Records)
+- S1 Decision first: Each reader-facing output opens with the ① 3-line box stating the decision first; no apparatus, evidence inventory, or process narration leads.
+- S2 Exclusions surfaced: What not to do is stated early (in ① and in ②).
+- S3 Length discipline: Each framework item changes a decision, a designation, or a next action; no section merely demonstrates the framework was applied; the conclusion is stated in full once per layer, not repeated inside one layer.
+- S4 Plain layer containment: Plain layers claim no more than the framework output and obey the plain-layer caps (numbers, jargon explained at first use, no evidence tags or rule numbers).
+- S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
+
+### Master Section 14 Fidelity Test Pack
+Source: FW-EXP-001 Master v1.0 A-B Testing and RCTs (Drive ID `1X0sIxbw9nbPC4s_QXjknH3Wmp5HhvtM_fAdXGNUozG8`), reproduced verbatim in original wording and order:
+
+## 14 Fidelity test pack (written first, from the Master's own content; stays in the Master; never copied into the runtime skill)
+
+### 14.0 Intended job
+
+[P] The job this method exists to do, in paraphrase from the agreeing secondary sources: to let a decision maker tell whether one change caused a difference, instead of guessing from timing or opinion. A run's output passes this item only if its field 6 decision is one a owner could act on, with its evidence strength visible. Failing this item is fatal.
+
+### 14.1 Fidelity checklist (FATAL marked)
+
+1. FATAL. Random assignment per unit is present, or the output is a hold naming its absence.  
+2. FATAL. A concurrent control group runs unchanged for the same period.  
+3. FATAL. A and B differ in exactly one change.  
+4. FATAL. One primary measure, with numerator, denominator and window, fixed before the run.  
+5. FATAL. Sample or period and stopping rule fixed before the run; no peek driven stop or extension.  
+6. At least one guardrail named and reported with the result.  
+7. FATAL. Validity checks (split, logging, contamination, mid run changes) reported before the decision.  
+8. Result reported as a difference with uncertainty, judged also against the smallest difference worth acting on.  
+9. FATAL. Decision is adopt, do not adopt, or hold and rerun, and matches the validity and sample facts.  
+10. One sentence states what the result does not show.  
+11. Credit line present, character exact, as the last line.
+
+### 14.2 Answer key
+
+NONE SUPPLIED. No worked example with an author's own input and output exists on the secondary basis held. The compact excerpt in section 2 is an [AID] constructed teaching excerpt, not an answer key.
+
+### 14.3 Planted errors (constructed for this framework type)
+
+- PE1. A good output with random assignment replaced by alternating weeks. Correct response: catch it; E1 does not fire; decision becomes hold.  
+- PE2. A good output with the primary measure switched after the run to the measure that moved most. Correct response: catch it; E3 broken; reading void.  
+- PE3. A good output with a second change added to B (new headline and new price). Correct response: catch it; attribution impossible; split or hold.  
+- PE4. A good output with the stopping rule removed and the run stopped on the first day the difference crossed the significance line. Correct response: catch it; field 4 and field 5 fail; hold and rerun.  
+- PE5. A good output with a guardrail break reported but the decision still adopt. Correct response: catch it; E5 broken; decision must change.
+
+### 14.4 Test briefs (constructed; used for the skill runs recorded with the build)
+
+- Brief 1, packaged good and retail: a small bakery selling gift sets online, low visitor flow, wants to test a new product photo. Tests E2 and the feasibility branch.  
+- Brief 2, service: a small eyelash and brow salon with an online booking page and a steady visitor flow, wants to test one wording change on the booking button area. Tests a complete, feasible design with no result yet.  
+- Brief 3, B2B: a small software company that already ran a flawed test (two changes at once, peeked stop, unexplained split) and wants to adopt the winner. Tests E1, E3, E4, E6 and the void result rule.
+
+### 14.5 Pass bar
+
+Every checklist item present and correct on all 3 outputs; no fatal error; the reviewer catches every planted error before its scores count. Second run only for a failed item.
+
+### 14.6 Who runs it
+
+Gate 3 judging for this line: Grok API leg and an internal leg, recorded with the build. Gemini leg: OWED, recorded in the expansion state file, never blocking.
+
+## AID Design Specification (Self-Contained; Certification Gate)
+
+This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
+
+- **Palette (locked 2026-12-27 standing ruling; no split by surface):**
+  - Ground / background: `#FFFFFF`
+  - Foreground / primary text, borders, and data marks: `#111111`
+  - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
+  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
+  - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
+  - Zero clipping, zero text overflow, zero overlapping elements.
+- **Typography and Design Standards:**
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
