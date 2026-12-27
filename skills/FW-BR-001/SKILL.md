@@ -1,19 +1,20 @@
 ---
 name: fw-br-001-brand-holotype
-description: Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged). Version 1.10.0 (2026-12-21) adds Section P, the A06 Personality content override (AID layer). Version 1.11.0 (2026-12-21) adds Section P4, the A06 wording gate (AID layer): this skill decides A06's content only, and A06's wording is locked only after the chain's step 6 writing judgment passes its text as a candidate. Version 1.12.0 (2026-12-22) adds one module by a second author (石井賢介) for keeping the definition over time. Version 1.13.0 (2026-12-27) adds Section T, the terminal image gate: a run is complete only when the filled Holotype template image exists as an image file and has been verified, and a run that cannot produce that image reports itself BLOCKED/INCOMPLETE.
-version: 1.13.0
+description: Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged). Version 1.10.0 (2026-12-21) adds Section P, the A06 Personality content override (AID layer). Version 1.11.0 (2026-12-21) adds Section P4, the A06 wording gate (AID layer): this skill decides A06's content only, and A06's wording is locked only after the chain's step 6 writing judgment passes its text as a candidate. Version 1.12.0 (2026-12-22) adds one module by a second author (石井賢介) for keeping the definition over time. Version 1.13.0 (2026-12-27) adds Section T, the terminal image gate: a run is complete only when the filled Holotype template image exists as an image file and has been verified, and a run that cannot produce that image reports itself BLOCKED/INCOMPLETE. Version 1.14.0 (2026-12-27) locks the rendered Holotype image to AID's fixed palette (red #C62128, near-black #111111, white #FFFFFF) and removes the markers （案）, （仮説）, 未確認 and 未判定 from the delivered Holotype; those annotations may stay only in the working record of a run.
+version: 1.14.0
 ---
 
-# [v1.11.0 MANDATORY MASTER STRUCTURE, FIXED PARTS (F1-F12) & SELF-CHECK GATE, WITH v1.8.0 RENDERING OVERRIDE (SECTION R), v1.8.1 DECISION HAND-OFF OVERRIDE (SECTION R2), v1.9.0 SEPARATION OVERRIDE (SECTION S), v1.10.0 A06 PERSONALITY CONTENT OVERRIDE (SECTION P), v1.11.0 A06 WORDING GATE (SECTION P4), AND v1.13.0 TERMINAL IMAGE GATE (SECTION T)]
+# [v1.11.0 MANDATORY MASTER STRUCTURE, FIXED PARTS (F1-F12) & SELF-CHECK GATE, WITH v1.8.0 RENDERING OVERRIDE (SECTION R), v1.8.1 DECISION HAND-OFF OVERRIDE (SECTION R2), v1.9.0 SEPARATION OVERRIDE (SECTION S), v1.10.0 A06 PERSONALITY CONTENT OVERRIDE (SECTION P), v1.11.0 A06 WORDING GATE (SECTION P4), v1.13.0 TERMINAL IMAGE GATE (SECTION T), AND v1.14.0 PALETTE LOCK AND DELIVERED-HOLOTYPE MARKER REMOVAL (SECTION T1)]
 
-**OVERRIDE AUTHORITY**: This v1.9.0 section (the F1-F12 block carried from v1.7.0, plus the Section R rendering override carried from v1.8.0, plus the Section R2 decision hand-off override carried from v1.8.1, plus the Section S separation override, plus the Section P A06 personality content override, plus the Section P4 A06 wording gate, plus the Section T terminal image gate) strictly overrides any conflicting instruction, template, box layout, hand-off instruction, deck-first rule, or ordering rule in the preserved historical v1.5.0 / v1.4.0 / v1.2 bodies below. Section S governs the separation of Brand Holotype from Perception Flow. Every output produced by this skill MUST comply with **Working Framework Master v0.3** (`BHM-WFM-SCOPED-20261215-02` + 2026-12-19 AID layer) and pass the internal self-check gate before delivery.
+**OVERRIDE AUTHORITY**: This v1.9.0 section (the F1-F12 block carried from v1.7.0, plus the Section R rendering override carried from v1.8.0, plus the Section R2 decision hand-off override carried from v1.8.1, plus the Section S separation override, plus the Section P A06 personality content override, plus the Section P4 A06 wording gate, plus the Section T terminal image gate, plus the Section T1 palette lock and delivered-Holotype marker removal) strictly overrides any conflicting instruction, template, box layout, hand-off instruction, deck-first rule, or ordering rule in the preserved historical v1.5.0 / v1.4.0 / v1.2 bodies below. Section S governs the separation of Brand Holotype from Perception Flow. Every output produced by this skill MUST comply with **Working Framework Master v0.3** (`BHM-WFM-SCOPED-20261215-02` + 2026-12-19 AID layer) and pass the internal self-check gate before delivery.
 
 ## F1. Header Block
 - **FW ID**: FW-BR-001
 - **Framework Name**: Brand Holotype（ブランドホロタイプ）
 - **Author Credit (exact form required)**: `Brand Holotype：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく`
 - **Skill Version**: 1.11.0 (2026-12-21)
-- **Skill Version, this file**: 1.13.0 (2026-12-27; follows 1.12.0. The line above and the heading of this block name an earlier version)
+- **Skill Version, this file**: 1.14.0 (2026-12-27; follows 1.13.0. The line above and the heading of this block name an earlier version)
+- **Version Difference (v1.13.0 to v1.14.0)**: Section T1 is added, under the owner's two live-test findings of 2026-12-27. (1) Palette lock: the filled Holotype template image uses only AID's fixed palette, red accent #C62128, near-black text and lines #111111, white background #FFFFFF, with at most neutral light gray for subtle dividers or borders, and no other accent or theme colour; the palette is written into the template specification (Output template), into Section T and into F9, and a PNG that drifts to another accent colour is regenerated before the run is complete. (2) Marker removal: the delivered Holotype (the rendered PNG and any delivered Holotype copy, including the delivered sheet text, the deck and the reader layers) carries none of the markers （案）, （仮説）, 未確認 and 未判定; the 案 marking is removed from the output instructions and is not moved to another delivered form; the working record of a run (internal notes, evidence ledger, build record) may keep the epistemic annotations. Every instruction that put one of these markers on a delivered form is rewritten to keep it in the working record, and the worked examples are cleaned on their delivered lines. The eight elements, their order, their tests, the procedure step order and the terminal image gate are otherwise unchanged.
 - **Version Difference (v1.12.0 to v1.13.0)**: Section T is added, the terminal image gate: a run may not report itself complete until the filled Holotype template image exists as an image file and has been verified, and every sheet-only or text-only ending is closed in the wording. Where the image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths carried from earlier versions are replaced with neutral wording, and the em dashes carried from earlier versions are replaced with commas, colons, or parentheses. No Master element or requirement is dropped or altered, the procedure step order is unchanged, and F3 stays character-identical.
 - **Version Difference (v1.8.1 to v1.9.0)**: Section S is added with the override material. The flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in `build-history-v190-removed-flow-material.md`. The combined-output paragraph is replaced with a separation instruction, and one first-touchpoint hand-off bullet is removed. No Master element or requirement is dropped or altered, the operative D12 prohibitions stay in force, and F3 stays character-identical.
 - **Version Difference (v1.9.0 to v1.10.0)**: Section P is added, the A06 Personality content override (AID layer): A06 is defined as who is most suitable to provide the benefit to the target (the governing definition the owner stated on 2026-12-21, restoring the Master's own element definition into the operative specification), enforced by a suitability test and three named failure shapes (process, hygiene, not-knowing lead) in Section P's own self-check. No Master element or requirement is dropped or altered, and F3 stays character-identical.
@@ -190,12 +191,12 @@ Later the same day the owner stated the governing definition (2026-12-21 18:44 J
 - **What this skill decides**: the CONTENT of A06. The suitable figure, derived from this run's A03 and A04, passing the suitability test in P2 and none of the failure shapes in P3. That content decision is this skill's to make and to lock.
 - **What this skill does not lock**: the WORDING of A06. No run of this skill declares A06's text locked, fixed, or final on the strength of Section P's content test, however clean the content is.
 - **Where the wording is produced and judged**: step 6 of the chain, by the copy skills (FW-CN-025, FW-CN-009, FW-CN-021, FW-CN-019), with the A06 text itself submitted as a candidate, under the FW-BR-028 tone lock when that line is in the chain, and under Section P's content test in all cases. A wording that passes step 6 keeps the content this skill decided; step 6 judges and repairs the writing, it does not re-derive the figure.
-- **Completion condition**: A06 is locked only when both are on record: (i) its content passes Section P, and (ii) a step 6 writing judgment on its text is recorded as passed, naming the judging route and where its record sits. Until both are recorded, a run delivers A06 marked **WORDING UNJUDGED** （言葉は未判定）, never as a locked text, and the mark travels with the field wherever it is handed forward, including the front door's F9 handoff to step 6.
+- **Completion condition**: A06 is locked only when both are on record: (i) its content passes Section P, and (ii) a step 6 writing judgment on its text is recorded as passed, naming the judging route and where its record sits. Until both are recorded, A06 is recorded as **WORDING UNJUDGED** in the working record of the run (the internal notes, the evidence ledger and the build record), never as a locked text, and that state travels with the field in the working record wherever it is handed forward, including the front door's F9 handoff to step 6. The delivered Holotype (the rendered PNG and any delivered Holotype copy) never carries 未判定 or （言葉は未判定）, and never carries the English state label in its place (Section T1).
 - A run that reports A06 as locked, fixed, or final without the step 6 record has failed this section, whatever its content test says.
 
 **Annotation (2026-12-21, closing the disclaimer audit's open instance)**: The worked example preserved in this skill's historical body (the small hair salon example, 小さな店での実例：町の小さな美容室） carries the A06 line 「パーソナリティ：分からないことは分からないと言い、できない施術は正直に断って、代わりにできることを伝える。」 (line 2407 of the v1.10.0 file). That line is a not-knowing lead, P3's third failure shape, and it is superseded by this Section P: no runner of this deployment fills A06 from that example. The preserved Master text itself is not altered; this annotation lives here, in the AID layer. This closes the one open instance recorded in the disclaimer audit.
 
-**Section P self-check, run on every output before delivery**: (1) A06 names the figure most suitable to provide this run's decided A04 benefit to this run's decided A03 target, in reader terms; (2) the Master's interchangeability question is answered no: a different brand with a different target and benefit could not use the same words; (3) no clause of A06 names a work procedure, a checking method, or a facilitation role; (4) the lead of A06 is the figure and the benefit it gives, not a not-knowing trait and not a hygiene trait; (5) the run records A06's wording state, judged and locked (naming the step 6 judging route and its record) or WORDING UNJUDGED, and the field as delivered carries that state; a run that reports A06 as locked without the step 6 record fails this item. A failure on any item is fixed before delivery, and the result is recorded with the build, not shown to the reader. [Ishii module, 2026-12-22] When the added module ran, the wording state of A06 is carried into it unchanged.
+**Section P self-check, run on every output before delivery**: (1) A06 names the figure most suitable to provide this run's decided A04 benefit to this run's decided A03 target, in reader terms; (2) the Master's interchangeability question is answered no: a different brand with a different target and benefit could not use the same words; (3) no clause of A06 names a work procedure, a checking method, or a facilitation role; (4) the lead of A06 is the figure and the benefit it gives, not a not-knowing trait and not a hygiene trait; (5) the run records A06's wording state, judged and locked (naming the step 6 judging route and its record) or WORDING UNJUDGED, and the working record of the run carries that state, never the delivered Holotype (Section T1); a run that reports A06 as locked without the step 6 record fails this item. A failure on any item is fixed before delivery, and the result is recorded with the build, not shown to the reader. [Ishii module, 2026-12-22] When the added module ran, the wording state of A06 is carried into it unchanged.
 
 ## T. v1.13.0 Terminal Image Gate (Filled Holotype Template Image)
 
@@ -203,11 +204,11 @@ Later the same day the owner stated the governing definition (2026-12-21 18:44 J
 
 **The terminal gate**: A run of this skill is complete only when the filled Holotype template image exists as an image file and has been verified. Until that image file exists and is verified, the run is not complete, and no part of the run reports it as complete, finished, done, or delivered.
 
-**What the image is**: the sheet slide of the Brand Holotype master of record (the slide titled 定義 / ブランドホロタイプ, with the 大義 block and the eight element boxes), filled from this run's checked sheet. The master of record is the one named in "The master of record and SK-SLIDE" below, or a later master of record that replaces it. Every box entry on the image is the sheet's entry, character for character, under the sheet's fixed element headings, and the credit line is on the image. The image file is a PNG (or another image format the requester names) exported from that filled slide. The image is produced by filling the master, never by drawing a new layout and never by generating a picture of a template.
+**What the image is**: the sheet slide of the Brand Holotype master of record (the slide titled 定義 / ブランドホロタイプ, with the 大義 block and the eight element boxes), filled from this run's checked sheet. The master of record is the one named in "The master of record and SK-SLIDE" below, or a later master of record that replaces it. Every box entry on the image is the sheet's entry, character for character, under the sheet's fixed element headings, and the credit line is on the image. The image file is a PNG (or another image format the requester names) exported from that filled slide. The image is produced by filling the master, never by drawing a new layout and never by generating a picture of a template. **Rendering colours (v1.14.0, Section T1)**: the image is rendered in AID's fixed palette only: red accent #C62128, near-black text and lines #111111, white background #FFFFFF. No other accent or theme colour (such as green, blue or teal) is permitted; only #C62128, #111111 and #FFFFFF may appear, plus at most neutral light gray for subtle dividers or borders. **Markers (v1.14.0, Section T1)**: the image carries none of （案）, （仮説）, 未確認 and 未判定.
 
 **How the image is made**: after procedure step 9, when the sheet has passed the self-checks, fill the sheet slide of a copy of the master with the checked sheet, exactly as deck rules 1 to 3 require, and export that filled slide as the image file. Where the deck is also made, the image is exported from the same filled sheet slide, so the image and the deck never differ. The image is saved as a real file beside the run's other outputs, named `[ブランド名]_BrandHolotype_v[版]_[YYYY-MM-DD].png`.
 
-**Verification**: before the run reports itself complete, the runner opens the saved image file and checks four things: (1) the file exists and is an image file; (2) it shows the filled sheet slide of the master, not a blank template and not a redrawn layout; (3) every box entry on it matches the checked sheet, character for character; (4) the credit line is present. The image file name, and the result of each check, are recorded with the build. If any check fails, the image is fixed and exported again, and the check is run again. A run whose image has not passed all four checks is not complete.
+**Verification**: before the run reports itself complete, the runner opens the saved image file and checks six things: (1) the file exists and is an image file; (2) it shows the filled sheet slide of the master, not a blank template and not a redrawn layout; (3) every box entry on it matches the checked sheet, character for character; (4) the credit line is present; (5) its colours are only #C62128, #111111 and #FFFFFF, plus at most neutral light gray dividers or borders, with no other accent colour such as green, blue or teal; (6) none of （案）, （仮説）, 未確認 and 未判定 appears anywhere on it. The image file name, and the result of each check, are recorded with the build. If any check fails, the image is fixed and exported again (for check (5), regenerated in the fixed palette), and the check is run again. A run whose image has not passed all six checks is not complete.
 
 **Delivery**: the run's delivery includes the image file, or a link to it where it is saved. The text of the sheet and the reader layers ① ② ③ may accompany the image. They never replace it.
 
@@ -215,10 +216,25 @@ Later the same day the owner stated the governing definition (2026-12-21 18:44 J
 
 **Blocked**: if the master cannot be opened or copied, if no tool can fill it, or if the filled slide cannot be exported as an image, the run reports itself **BLOCKED/INCOMPLETE**, names what blocked the image, and does not report itself complete. It may hand over the checked sheet as working material, marked BLOCKED/INCOMPLETE, but it never returns the sheet, or any text, as a finished answer, and it never recreates the template from memory.
 
-**Section T self-check, run at the end of every run**: (1) the filled Holotype template image exists as a saved image file; (2) the four verification checks passed on that file; (3) the delivery includes the image; (4) nothing in the run calls it complete, finished, or delivered without that image. If item (1) cannot be met, the run is BLOCKED/INCOMPLETE. The result is recorded with the build, not shown to the reader.
+**Section T self-check, run at the end of every run**: (1) the filled Holotype template image exists as a saved image file; (2) the six verification checks passed on that file, including the fixed palette (#C62128, #111111, #FFFFFF) and the absence of （案）, （仮説）, 未確認 and 未判定 (Section T1); (3) the delivery includes the image; (4) nothing in the run calls it complete, finished, or delivered without that image. If item (1) cannot be met, the run is BLOCKED/INCOMPLETE. The result is recorded with the build, not shown to the reader.
+
+## T1. v1.14.0 Palette Lock and Delivered-Holotype Marker Removal
+
+**Authority and scope**: This Section T1 is the v1.14.0 override, added under the owner's two live-test findings of 2026-12-27. It sits with the override material at the head of this skill, beside Section T. For the look of the rendered Holotype image and for the markers on the delivered Holotype, it overrides any conflicting instruction anywhere in this file, including F2, F3, the Ishii module, the deck rules, the deck quality check, the self-checks, and the preserved historical bodies below. It changes nothing else. The eight elements, their order, their tests, the procedure steps and their order, and the Section T terminal image gate stay as they are.
+
+**Delivered Holotype and working record**: the delivered Holotype is the rendered PNG image of the filled Holotype template, and every copy of the Holotype a run delivers or hands on: the sheet text when it accompanies the image or is handed on, the deck and its PDF, the reader layers ① ② ③, a brand book made by the added module, and a one-page AID sheet. The working record of a run is its internal notes (the 注記 beside the sheet), its evidence ledger, and its build record.
+
+**1. Fixed palette**: the filled Holotype template image uses AID's fixed palette only: red accent #C62128, near-black text and lines #111111, white background #FFFFFF. No other accent or theme colour (such as green, blue or teal) is permitted. Only #C62128, #111111 and #FFFFFF may appear, plus at most neutral light gray for subtle dividers or borders where the template needs subtle structure. The runner does not choose colours, and does not take colours from an earlier look of the slides or from the brand being defined. The template's own colours are kept as they are when they match this palette; where a filled copy would show another accent colour, the image is not accepted.
+
+**2. No markers on the delivered Holotype**: the delivered Holotype carries zero of the markers （案）, （仮説）, 未確認 and 未判定, in any bracket style or without brackets, and carries no English state label (such as WORDING UNJUDGED) in their place. The （案） marking is removed from the template and from the output instructions; it is not moved to another delivered form. Every box on the delivered Holotype holds its definition, written as the definition itself, with no marker beside it. Where Purpose, Vision, Mission or Values is a proposal for the owner, where evidence is missing, where a statement is a hypothesis, and where A06's wording is not yet judged, the box is written without a marker.
+
+**3. What the working record keeps**: the working record of a run may keep the epistemic annotations (a proposal awaiting the owner, 仮説, 未確認, 未判定, and A06's wording state) to track evidence status and owner decisions. Keeping them there is required where the earlier rules ask for them; it never puts them on the delivered Holotype. Nothing unknown is invented to fill a box: a box whose evidence is missing states only what is known, and what would settle it stays in the working record.
+
+**4. Checks before completion**: before the run reports itself complete, the runner opens the saved PNG and checks that (a) its colours are only #C62128, #111111 and #FFFFFF, plus at most neutral light gray dividers or borders, and (b) none of （案）, （仮説）, 未確認 and 未判定 appears anywhere on it. The runner also checks every other delivered Holotype copy for the same four markers. If check (a) fails, the image is regenerated in the fixed palette and checked again. If check (b) fails, the marker is removed from the delivered form, kept in the working record where it tracks evidence status, and the image is rendered and checked again. The result of both checks is recorded with the build, not shown on the image.
 
 ## Changelog
 
+- **1.14.0 (2026-12-27)** - Two live-test fixes from the owner, 2026-12-27. (1) Palette lock: a live run rendered the Holotype image in green because this file never named the template's colours. Section T1 added; AID's fixed palette (red accent #C62128, near-black #111111, white background #FFFFFF; no other accent colour; at most neutral light gray dividers or borders) written into the Output template rules, Section T and F9; palette check added to Section T verification. (2) Marker removal: a live run printed （案） on the Purpose, Vision, Mission and Values lines and （仮説）, 未確認 and 未判定 across the boxes. The delivered Holotype now carries none of these markers; the working record may keep them. Rewritten to keep the markers in the working record: Section P4 completion condition and self-check item (5), F2 Absent Evidence Rule, three Ishii module passages, Inputs and missing data (two lines), procedure step 5, two decision rules, the sourced-claim gate, the Output template rules, deck rules 2 and 5, deck quality items C5c and M2c, self-check 1, and the matching lines in the preserved v1.5.0 and v1.4.0 bodies and the preserved plain explanation. The worked example's delivered lines are cleaned (the four A01 lines, the Personality line, the Equity line, and the coherent summary line), and the hair salon example's delivered lines are cleaned. A v1.14.0 note after F3 scopes F3's states to the working record; F3 itself is character-identical. BUILT, NOT PROVEN.
 - **1.13.0 (2026-12-27)** - Terminal image gate, under the decided standard of 2026-12-27: a skill run is complete only when it produces the output the skill exists to produce, in its designed form, and for a framework skill that form is the filled template, which for this skill is an image. Section T added. The sheet-only and text-only endings are closed in the wording: the sheet-only return in "When the deck is made", the working-form fallback in "Load before filling the deck", the stop in deck rule 1, the optional-deck line in the preserved v1.5.0 body, the default line of the Output template, procedure steps 8 and 9, F9 item 5, and the self-check heading "before sending". Where the image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths carried from earlier versions are replaced with neutral wording, and carried em dashes are replaced. Substance and step order otherwise unchanged. BUILT, NOT PROVEN.
 - **1.12.0 (2026-12-22)** - Module "Keeping the definition over time", from 石井賢介's branding textbook on note, added 2026-12-22. Six sentences marked [Ishii module, 2026-12-22] let the module stand in the output, and one module is placed before F7. The eight elements, F3, F4 and Sections R, R2, S, P and P4 keep every word. Nothing is removed. BUILT, NOT PROVEN.
 - **1.11.0 (2026-12-21)** - A06 wording gate by AID, under the owner's rulings of 2026-12-21 at 18:49 JST ("the copywriting is piss poor", "It sounds like a kindergartner", "The direction is not that", "Don't rewrite it, fix the skill", "What is wrong with it what is wrong with it? Is it the skill or the chain or what?"). Diagnosis: Section P's self-check tested A06's content only, and nothing anywhere judged its wording. FW-BR-028 states in its own text that it writes no copy and judges no copy, and it is not yet in the live chain; the step 6 copy skills are the system's only writing judgment, and A06 crossed to step 6 only as a judging input, never as a candidate, while its text was declared locked inside step 4. The re-derived A06 text passed all four content items and was still a flat stringing of the required facts, which no content item can catch. Fix, all in Section P (AID layer): P4 changes A06's completion condition (content is decided and locked by this skill; the wording is produced and judged at step 6 by the copy skills, under the FW-BR-028 tone lock when that line is in the chain, with A06's text as a candidate; until that pass is recorded, A06 is delivered marked WORDING UNJUDGED, and the mark travels with the field); self-check item (5) records the wording state and fails any run that reports A06 as locked without the step 6 record; P1 gains the figure clarification (A06 names a figure, a person the target pictures, not a list of services that person performs, per the Master's own element definition of the field as a human character); and the Section P annotation names the preserved hair salon worked example's A06 line (v1.10.0 line 2407) as superseded by Section P, closing the disclaimer audit's one open instance without altering the preserved Master text. The AID self-application reading's A06 is re-marked WORDING UNJUDGED under the new condition; its text is untouched in this revision, on the owner's order. F3 is unchanged, the Master is unchanged in substance, and no existing gate is weakened. F12 count updated to the measured v1.11.0 count.
@@ -241,7 +257,7 @@ Later the same day the owner stated the governing definition (2026-12-21 18:44 J
   - `[P]`＝名前を付した実務資料
   - `[AID]`＝本運用の設計判断
 - **Locators**: S0（奥付UI 322）、S1（Col 6／UI 298）、S2（Col 6／UI 302）、S3（Col 3／UI 286–288、Col 6／UI 302–304）、S4（Col 6／UI 302）、S5（Col 6／UI 303–304）、S6（Col 3／UI 288終盤）、S7（Col 6／UI 304終盤）、SF（Col 6／UI 300–301図表示・判読未了HOLD）。
-- **Absent Evidence Rule**: 証拠がない・未確認の項目は「未確認」または「not supplied」と明記し、決して推測や架空の事実で埋めない。
+- **Absent Evidence Rule**: 証拠がない・未確認の項目は、作業記録（内部の注記・根拠台帳）に「未確認」または「not supplied」と明記し、決して推測や架空の事実で埋めない。届けるホロタイプ（PNG画像と、届けるホロタイプの写し）には「未確認」を書かない（Section T1）。
 
 ## F3. MANDATORY OUTPUT RULES (Verbatim from Working Framework Master v0.3, Part 2 Finished output)
 以下は Master v0.3 の Finished output 仕様の逐語コピーである（要約・言い換え・並べ替え禁止）。
@@ -299,6 +315,8 @@ Later the same day the owner stated the governing definition (2026-12-21 18:44 J
 [I] Polished but invalid＝NM04：共有用出力が使えないと分かったのに、便益に「記録をそのまま貸主へ渡せる」を無条件で残す。代替手段の証拠がない時はE6の支持条件を破る。代替手段が実際に確認できれば別構成は許される。
 [AID] Decision trail：各欄のnotesにSource ID又は人工与件ID、判断の種類、未確認、変える観察を付す。短い八箱に証拠全文を詰めず、次工程も条件を運ぶ（E7）。
 
+[v1.14.0 note, Section T1] The F3 text above is kept character for character as the Master record. Where it, or the preserved bodies below, keeps 「未確認」 or a hypothesis state as a valid state, that state is kept in the working record of the run (the separate notes, the evidence ledger). The delivered Holotype carries none of （案）, （仮説）, 未確認 and 未判定.
+
 ## F4. Mandatory Self-Check List (Complete, Master v0.3 Invariants V1–V5)
 毎回の出力末尾（クレジット行の直前）または内部検証で、Master v0.3 Part 6.3 / 13.1 の V1–V5 をこの順序で必ず実行する（項目の追加・削除禁止）：
 1. **V1**：八要素が存在し、著者順とAID表示順を取り違えていないか。
@@ -338,14 +356,14 @@ Whose is what, and this never blurs: the eight boxes and their meaning belong to
 - 石井 has no box for Equity. He treats the benefit as the meaning itself. In the Holotype, benefit (A04) and equity (A05) stay two boxes, so a change in equity is judged by the Holotype's own review condition and gets no time span from him.
 - 石井 lists the point of difference as one of his seven and says that as a rule it is a function. The Holotype has no such box. It is read from A08 beside A04 and A02. Work on it belongs to FW-POS-002.
 - On time they agree: the book advises against short term change and for at least some years of use after the definition. 石井 adds a span per item. That span is his, not the book's.
-How this stands next to Section S, F5 and F6: the list of contact points is only a list of places to look. It has no line for what people think or how that should change, no stage goals and no hand-off, so it is not a Perception Flow and is never turned into one here. It plans no campaign, budget or copy. A request for the flow is a separate job (FW-JO-001). How this stands next to Section P and P4: 石井's sixth point (a character, not a mascot) and A06 speak about the same thing, a person. Section P still decides who that person is, and nothing from 石井 is used to fill or to judge A06. The module copies A06 with its mark. When A06 is WORDING UNJUDGED, the copy carries （言葉は未判定） everywhere its words are quoted, in the table, in the brand book and in ① and ③ (naming the person in passing needs no mark), and the module never calls it 決まっている without that mark. Contact points are held against the person in A06, not against its exact words. A wish that keeps the person and changes only the words is not a change of the box: it goes to the step 6 writing judgment. A wish for another person is first answered by item 4 like any other box, and goes back to Section P only when item 4 ends in a real change of the box. If the person now in A06 fails P2 or P3, the box goes back to Section P whatever its age, and item 4 says so. The module proposes no new words for A06 in either case.
+How this stands next to Section S, F5 and F6: the list of contact points is only a list of places to look. It has no line for what people think or how that should change, no stage goals and no hand-off, so it is not a Perception Flow and is never turned into one here. It plans no campaign, budget or copy. A request for the flow is a separate job (FW-JO-001). How this stands next to Section P and P4: 石井's sixth point (a character, not a mascot) and A06 speak about the same thing, a person. Section P still decides who that person is, and nothing from 石井 is used to fill or to judge A06. The module copies A06, and records A06's wording state in the working record. When A06 is WORDING UNJUDGED, that state is recorded in the working record, and the delivered Holotype and any delivered copy of it (the table, the brand book, ① and ③) carry no 未判定 mark (Section T1); the module never calls it 決まっている in the working record without that state. Contact points are held against the person in A06, not against its exact words. A wish that keeps the person and changes only the words is not a change of the box: it goes to the step 6 writing judgment. A wish for another person is first answered by item 4 like any other box, and goes back to Section P only when item 4 ends in a real change of the box. If the person now in A06 fails P2 or P3, the box goes back to Section P whatever its age, and item 4 says so. The module proposes no new words for A06 in either case.
 For what buyers count as "a good one" in the market of A02, see the added module of FW-POS-002.
 <!-- BEGIN ADDED OUTPUT BLOCK -->
 決めごとを守る点検
 1. 何のための点検か：ブランドの決めごとをまとめた冊子を作る／変えたいことがある／お客さんの目に触れるものがばらばら、のうち当てはまるものを1文で書く。
 2. 決める人に確かめること：石井賢介は、決める人が、ブランドにかけるお金を「使って終わり」ではなく「先につながるもの」と見ていなければ、この後の作業はほとんど意味がなくなると言う。だから、いちばん先に見る。決める人（お金を出す人が別なら、その人も）がどう見ているかを1文で書く。分からなければ、聞く文を1つ書く。「使って終わり」と見ているか、そう聞こえる言葉があるなら、直し始める前に話すことを1つ書く。点検はそのまま続けてよい。
-3. 7つの点と、上の8つの箱：次の表を書く。箱の言葉は写すだけで、書き直さない。パーソナリティに「言葉は未判定」の印があれば、その印も写し、状態は「人物は決まっている（言葉は未判定）」と書く。1つの箱に決まった所と未確認の所があれば、分けて書く。
-   | 石井賢介の7つの点 | 上の箱と、その言葉 | 今の状態（決まっている／まだ仮／未確認） | 見直しの目安（石井賢介） |
+3. 7つの点と、上の8つの箱：次の表を書く。箱の言葉は写すだけで、書き直さない。パーソナリティの言葉がまだ判定されていなければ、その状態は作業記録に書き、届ける表には印を写さない（Section T1）。1つの箱に決まった所とまだ確かめていない所があれば、作業記録で分けて書く。
+   | 石井賢介の7つの点 | 上の箱と、その言葉 | 今の状態（作業記録に書く。届ける表には書かない） | 見直しの目安（石井賢介） |
    | --- | --- | --- | --- |
    | 目的 | 大義： | | よほどの大きな出来事がない限り、変えない。変えるなら、新しいブランドを始めるのと同じ |
    | 戦う市場 | 市場・競合： | | 1〜2年では変えない。3〜5年では進んで見直す。年数より、お客さんがしたいことから見た市場が変わったときに |
@@ -372,7 +390,7 @@ For what buyers count as "a good one" in the market of A02, see the added module
    - 組織：頼む会社や作り手が、毎回変わる。
    - 組織：部署や人の間で、このブランドは何かの理解がそろっていない。
 8. 先に直す所：いちばん先に直す所を1つと、直す人、直ったと分かる目印を書く。箱が未確認で比べられないことが先に立つなら、「先に、その箱を決める」でもよい。自分たちで変えられないもの（取引先の店など）は、だれに頼むかを書く。「ずれている」がなければ「直す所なし」とし、「まだ見ていない」もののうち、先に見るものを1つ書く。
-9. 冊子に入れるもの：1で冊子を作るときだけ書く。それ以外は「今回はなし」と書く。冊子を作るわけは3つ（石井賢介）。担当者や頼む会社が変わっても守れる。部署の間で同じ理解を持てる。したことが合っていたかを、書いたものに照らして見られる。入れるものは、上の8つの箱、目印の使い方、これまでの歩み、商品の並び。それに、出どころと未確認の印を付ける。まだ決まっていない所は「未確認」のまま、言葉が決まっていない人柄は「言葉は未判定」のまま入れる。だれが持ち、だれが変えてよいかを1行で書く。材料になければ「（案）」と付ける。
+9. 冊子に入れるもの：1で冊子を作るときだけ書く。それ以外は「今回はなし」と書く。冊子を作るわけは3つ（石井賢介）。担当者や頼む会社が変わっても守れる。部署の間で同じ理解を持てる。したことが合っていたかを、書いたものに照らして見られる。入れるものは、上の8つの箱、目印の使い方、これまでの歩み、商品の並び。出どころと、まだ確かめていない所・言葉が決まっていない人柄の状態は、作業記録に書く。冊子は届けるホロタイプの一部なので、「未確認」「言葉は未判定」「（案）」の印は付けない（Section T1）。だれが持ち、だれが変えてよいかを1行で書く。
 この点検だけの出典：7つの点、見直しの目安、大義と合わないことはしないという決まり、ずれの種類と原因、冊子と接点の点検は、石井賢介「【45分で分かる】P&Gでも教わらないブランディングの教科書」（note、2021年1月20日）第4章から第6章による。3〜5年などの目安は同氏の考えで、数字の裏づけは示されていない。上の8つの箱は音部大輔の考え方で、石井賢介のものではない。箱との対応表、3年で区切ること、判定の付け方、直す所を1つに決めることと直す人、冊子に付ける印と持つ人は、AIDの設計。
 <!-- END ADDED OUTPUT BLOCK -->
 
@@ -420,6 +438,8 @@ Before presenting any output:
 3. Verify exact proper names preserved, original subject/voice preserved, and awareness → liking → purchase-intent non-reversal if referenced.
 4. Verify no invented numbers/customers/reviews/claims (e.g., 認証がないものを「無農薬」と言い切らない).
 5. Rewrite any failing section immediately until 100% pass, then present cleanly, together with the filled Holotype template image; without that verified image the run is not complete (Section T). [Ishii module, 2026-12-22] When the added module ran, its own module self check is run here too.
+6. Visual self-check of the rendered PNG (v1.14.0, Section T1): open the saved image and confirm that its colours are only AID's fixed palette, red accent #C62128, near-black text and lines #111111, white background #FFFFFF, plus at most neutral light gray dividers or borders, and that no other accent or theme colour (such as green, blue or teal) appears. If the image drifts to another accent colour, regenerate it before completing.
+7. Marker self-check of the delivered Holotype (v1.14.0, Section T1): confirm that neither the rendered PNG nor any delivered Holotype copy carries （案）, （仮説）, 未確認 or 未判定 anywhere. Those annotations may remain only in the working record of the run. If any of the four markers appears on a delivered form, remove it and regenerate the image before completing.
 
 ## F10. Test Hooks, No Test Content
 Master v0.3 §14 のテスト要件（及び本件テストケース）を未変更のまま実行可能とするが、テストケース本文や解答はスキル内にコピーしない。
@@ -441,6 +461,7 @@ Master v0.3 §14 のテスト要件（及び本件テストケース）を未変
 ・v1.11.0（本版）：192,112字 - 本版は v1.10.0を基礎とし、Section P4（A06の言葉の判定ゲート、AID層）と自己チェック第5項、P1の像の明確化、保存された実例への注記と版記録を加えた版である。F3は不変。本版の文字数は本ファイル自体の実測値（文字数カウント）である。
 ・v1.12.0（このファイル）：203,236字 - v1.11.0に、石井賢介の考え方による点検を1つと、印のついた文6つ、版の記録を足した版。上の行の「本版」はv1.11.0のこと。文字数はUnicodeの文字数で、改行も数える。
 ・v1.13.0（このファイル）：211269字 - v1.12.0に、Section T（記入済みHolotypeテンプレート画像の終端ゲート）と、シートのみ・テキストのみで終わる出口を閉じる文言、版の記録を足した版。画像を作れないときはBLOCKED/INCOMPLETEと報告する。文字数はUnicodeの文字数で、改行も数える。
+・v1.14.0（このファイル）：224584字 - v1.13.0に、Section T1（AID固定パレットの固定と、届けるホロタイプからの（案）（仮説）未確認未判定の除去）と、印を作業記録に残すための書き換え、版の記録を足した版。文字数はUnicodeの文字数で、改行も数える。
 
 ---
 
@@ -470,26 +491,26 @@ Every output MUST contain the following sections in this exact order. Do NOT reo
       * パーソナリティ → 店の人柄・振る舞い
       * アイコン → 見てすぐ分かる目印
    * Preserve exact proper names (brand, store, product, place, person, organization) and the original grammatical person / voice (do NOT convert 1st-person or brief-given subject into detached 2nd/3rd-person paraphrases).
-   * Must match the eight-box definition with zero new claims, zero interpretations beyond the brief/evidence, and zero softening of 未確認 or 仮説.
+   * Must match the eight-box definition with zero new claims, zero interpretations beyond the brief/evidence, and zero softening of 未確認 or 仮説 (states kept in the working record, never as markers on the delivered Holotype, Section T1).
 2. 対象・前提（箱の外）
-   * ブランド名（固有名詞そのまま） ／ 単位（ブランド／商品／事業／施策） ／ 適用期間（未確認 or stated period） ／ 戦略の出所（与件 または 本回答で推論） ／ 作成日 ／ 対象外の明記（需要・売上・投資採否・実装完了はこの定義からは結論しない）
+   * ブランド名（固有名詞そのまま） ／ 単位（ブランド／商品／事業／施策） ／ 適用期間（未確認 or stated period; an unknown period is recorded in the working record, not on the delivered Holotype） ／ 戦略の出所（与件 または 本回答で推論） ／ 作成日 ／ 対象外の明記（需要・売上・投資採否・実装完了はこの定義からは結論しない）
 3. Brand Holotype 八項目定義（Master v0.3 A01–A08 固定・短文＋別ノート）
    * Each field MUST have:
       * A compact value (one clean short sentence; for A01, strictly ONE short sentence, do NOT expand into Purpose / Vision / Mission / Values / Role multi-line sub-fields inside A01).
       * Exact proper names preserved as supplied in the brief/evidence (never abstracted into generic labels like 「ある店」「対象顧客」「特定地域」「競合他社」 when a proper name is known).
       * Original grammatical person / subject preserved (do NOT convert 1st-person statements like 「私は…できる」「私たちは…」 into detached 2nd/3rd-person paraphrases like 「ユーザーは…」「消費者は…」「貴社は…」 where the field calls for the direct consumer or brand subject).
-      * An explicit per-field evidence state (確認済み（与件） / 確認済み（一次情報） / 推論 / 仮説 / 未確認 / author does not say（当該範囲）).
+      * An explicit per-field evidence state (確認済み（与件） / 確認済み（一次情報） / 推論 / 仮説 / 未確認 / author does not say（当該範囲）), recorded in the working record (the separate notes), never on the delivered Holotype (Section T1).
       * A separate notes entry (never stuffed into the compact value box) containing source ID/basis, scope, uncertainty, and what observation would change this field (変える観察).
    * Display order table (keeping both Author order IDs A01–A08 and AID display order clearly distinguishable so the listing order is never confused with filling order or causal order):
       * A01 大義 (AID表示 ①): Strictly ONE clean short sentence stating why the brand/business exists, faced outward. (Vision / Mission / Values / Role distinctions, naming variations, and portfolio check belong ONLY in the 別ノート for A01, NEVER expanded as multiple lines inside the A01 box.)
       * A02 市場・競合 (AID表示 ②): What is actually chosen for the same need/job (named direct rivals, other categories, substitute behavior, self-handling, delay, saving, non-consumption) AND the product category perspective, clearly separated in the notes. Never a category name alone; never list unconfirmed candidates as actual rivals.
       * A03 ターゲット消費者 (AID表示 ③): Need, role, and responsibility FIRST, NOT demographics first. Demographics belong only in the separate notes for sizing/valuation. Distinguish long-term Brand target (A03.Brand) from narrower temporary Promotion target (A03.Promotion).
-      * A04 ベネフィット (AID表示 ④): Written with the consumer as the subject (what the target gets, feels, becomes, or is enabled to do). Must explicitly reference its joint dependency on A03 need AND A08 availability (E6). If the enabling capability is unavailable or unconfirmed, narrow or hold the promise as conditional / 仮説, never leave an unconditional promise.
-      * A08 機能・性能 (AID表示 ⑤): Written with the product/service/brand as the subject (observable capability, specification, process, access). Separate currently available (現有) from planned (予定) and unconfirmed (未確認). Do NOT put 認証なし, missing features, or consumer feelings into A04 or blur A08 with A04.
-      * A05 エクイティ (AID表示 ⑥): Strictly separate current associations (現在), borrowed assets (借用, only with explicit license/evidence), and desired future meaning (目標の連想). Unmeasured = 未確認 (never zero, never assumed established). Never treat a wished-for meaning as an existing asset.
+      * A04 ベネフィット (AID表示 ④): Written with the consumer as the subject (what the target gets, feels, becomes, or is enabled to do). Must explicitly reference its joint dependency on A03 need AND A08 availability (E6). If the enabling capability is unavailable or unconfirmed, narrow or hold the promise as conditional, record it as 仮説 in the working record, and never leave an unconditional promise.
+      * A08 機能・性能 (AID表示 ⑤): Written with the product/service/brand as the subject (observable capability, specification, process, access). Separate currently available (現有) from planned (予定) and unconfirmed (recorded as 未確認 in the working record, not on the delivered Holotype). Do NOT put 認証なし, missing features, or consumer feelings into A04 or blur A08 with A04.
+      * A05 エクイティ (AID表示 ⑥): Strictly separate current associations (現在), borrowed assets (借用, only with explicit license/evidence), and desired future meaning (目標の連想). Unmeasured = 未確認 in the working record, never a marker on the delivered Holotype (never zero, never assumed established). Never treat a wished-for meaning as an existing asset.
       * A06 パーソナリティ (AID表示 ⑦): Written as observable human behavior / conduct in touchpoints and accountable moments (not decorative adjectives alone, and not a tone-of-voice list). Must explicitly match the values in A01 (E3) without duplicating A01 verbatim or contradicting it.
       * A07 アイコン (AID表示 ⑧): Strictly separate established recognizable signs (既存) from new candidates (候補, recognition unverified). Do not claim new logos/names/colors are established assets.
-   * 別ノート（A01の大義内訳）: Only here (outside the A01 compact box) record Vision / Mission / Values / Role (confirming whether portfolio exists; if single brand, write 単一ブランド設定・portfolio役割は未確認／該当なし), noting that company labels for Vision/Mission vary (S1) and keeping internal mission strictly excluded from external output.
+   * 別ノート（A01の大義内訳）: Only here (outside the A01 compact box) record Vision / Mission / Values / Role (confirming whether portfolio exists; if single brand, write 単一ブランド設定・portfolio役割は未確認／該当なし in this separate note, which is working record), noting that company labels for Vision/Mission vary (S1) and keeping internal mission strictly excluded from external output.
 4. 必須監査セクション（Master v0.3 Link / Joint Dependency / Invariant Audits）
    * E1–E7 整合・依存監査テーブル:
       * E1 (A08 → A04 enables): Is every benefit supported by an observable product/service capability? Is function never written as benefit?
@@ -514,7 +535,7 @@ Every output MUST contain the following sections in this exact order. Do NOT reo
 5. 根拠台帳（E7 Decision Trail）・未確認／HOLD一覧・見直し条件
    * Field-by-field evidence table: ID ｜ 記述の要約 ｜ 状態（確認済み／推論／仮説／未確認） ｜ 出典・日付（与件ID／推論の元／検証方法） ｜ 変える観察（これが起きたら見直す）
    * Explicit Horizon & UNRESOLVED / HOLD Statement: State the operating horizon (e.g., 数年単位・短期変更しない, S7 / or 未確認), explicitly list all UNRESOLVED / HOLD items (including Figure 7-1 fine print, quote gate, independent review if citing the Master), and list 不足データ（影響順） with who checks, least-cost method, and which field/decision it would change.
-   * オーナー判断が必要な点（ある場合のみ）: Surface conflicts or owner-only choices (e.g., A01 values/purpose proposals marked 案).
+   * オーナー判断が必要な点（ある場合のみ）: Surface conflicts or owner-only choices (e.g., A01 values/purpose proposals recorded as proposals for the owner in the working record, never marked 案 on the delivered Holotype).
 6. 正確な出典クレジット行（最末尾・一字一句そのまま）
 Brand Holotype：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく
 ________________
@@ -534,7 +555,7 @@ Any occurrence of the following is a FATAL FAIL and must be rewritten before pre
    * Never put unverified new logos/names/colors inside A07 as established icons.
    * Never list a product category name alone inside A02 without actual alternative choices.
    * FORBIDDEN EXCLUDED FRAMEWORKS: Never import Push/Pull/Holding back, Switch / Four Forces, Source of business templates, or custom grids not specified by Master v0.3.
-   * FORBIDDEN UNMARKED / INVENTED FACTS: Every claim not directly in the brief MUST be marked 推論 / 仮説 / 未確認 (要確認). Never invent awareness, reviews, sales, competitor claims, or ROI.
+   * FORBIDDEN UNMARKED / INVENTED FACTS: Every claim not directly in the brief MUST be marked 推論 / 仮説 / 未確認 (要確認) in the working record, never on the delivered Holotype. Never invent awareness, reviews, sales, competitor claims, or ROI.
    * FORBIDDEN ATTRIBUTION ERRORS:
    * Never attribute AID display rules (A01 parent VMV display, 4-vs-4 stability split, needs-before-demographics, current/borrowed/target equity split) to Daisuke Otobe as book rules.
    * Never reconstruct Figure 7-1 or fabricate verbatim quotes from the 2021 book.
@@ -557,7 +578,7 @@ Before presenting ANY output to the user, run this 5-step internal gate silently
    * [ ] A02 Real Alternatives: Does A02 show what is actually chosen for the same need (including non-consumption/delay/self-handling if relevant), not just a category name?
    * [ ] A03 Need First: Does A03 lead with need/role/responsibility rather than demographics, and distinguish Brand vs Promotion scope?
    * [ ] A04 / A08 Separation & E6 Joint Dependency: Is A04 consumer-subject, A08 provider-subject, and does A04 explicitly check A03 need + A08 availability (narrowing/holding promises if capability is unavailable or unconfirmed)?
-   * [ ] A05 Equity Split: Are current (現在), borrowed (借用), and desired (目標) separated, with unmeasured marked 未確認?
+   * [ ] A05 Equity Split: Are current (現在), borrowed (借用), and desired (目標) separated, with unmeasured recorded as 未確認 in the working record and not marked on the delivered Holotype?
    * [ ] A06 Values Match (E3): Is A06 written as observable behavior matching A01 values without duplicating A01 or using vague adjectives?
    * [ ] A07 Icons Split: Are established icons separated from unverified candidates (候補)?
    * [ ] Audits Present: Are E1–E7, V1–V5, awareness→liking→purchase-intent/causality check, and T-01/T-02 checks included?
@@ -593,7 +614,7 @@ Every output must actively avoid all recorded deviation classes:
    18. Custom grids/fields used instead of Master v0.3 A01–A08 with per-field evidence states.
    19. Required audits (E1–E7, V1–V5), per-field evidence trail, or explicit horizon/UNRESOLVED hold omitted.
    20. Declaring a claim "most important" or settled without evidence trail, rival explanations, or uncertainty marking.
-   21. Invented or unmarked facts not tied to brief facts or marked 未確認 / 仮説 / 要確認.
+   21. Invented or unmarked facts not tied to brief facts or marked 未確認 / 仮説 / 要確認 in the working record.
    22. Generic category unusable as a real frame of reference; temporary convenience framed as meaningful difference; uneven craftsmanship across multiple cases (C6/C1/C14).
 ________________
 5. Reference: Master v0.3 Core Facts, Crosswalk & Evidence Discipline (Preserved Complete)
@@ -660,7 +681,7 @@ Author Order
    * SF: Col 6 / UI 300–301 (Figure 7-1 fine print/layout illegible, HOLD, never reconstruct).
 5.4 Missing-Data & Change Triggers (D-Δ Discipline)
    * If a number is provided by the user, keep it exact (do not round, rescale, or replace).
-   * If data is missing, do NOT stop and do NOT invent: mark 未確認, state what observation would settle it, and rank missing data by impact.
+   * If data is missing, do NOT stop and do NOT invent: record 未確認 in the working record (never on the delivered Holotype), state what observation would settle it, and rank missing data by impact.
    * If a capability (A08) becomes unavailable and no alternative is confirmed, narrow or hold the dependent benefit (A04) immediately, do NOT rewrite A01, A05, A06, or A07 automatically (N1).
    * If only a temporary campaign/promotion target changes, update A03.Promotion only, do NOT automatically rewrite A03.Brand (E5).
    * If input evidence is unchanged (unchanged control D-N), keep all eight elements identical.
@@ -691,7 +712,7 @@ The output MUST follow this exact prescribed order and structure. No custom grid
 2. **Brand Holotype (8 prescribed boxes)**:
    - **A01 (Purpose / 大義)**: MUST be exactly one clean short sentence. Do NOT expand into Purpose, Vision, Mission, Values, Role lines.
    - **A02 to A08**: Use only the exact Master fields. 
-   - **Evidence States**: Each field MUST explicitly declare its per-dimension/per-field evidence state (e.g., provisional, confirmed, 仮説, 未確認). Invented or unmarked facts are strictly prohibited.
+   - **Evidence States**: Each field MUST explicitly declare its per-dimension/per-field evidence state (e.g., provisional, confirmed, 仮説, 未確認) in the working record, never on the delivered Holotype. Invented or unmarked facts are strictly prohibited.
 3. **Notes / Evidence Trail & Audits**: You must include the Master's required audits (link/invariant audits), an evidence trail per field, and an explicit horizon/UNRESOLVED hold missing statement.
 
 
@@ -1034,8 +1055,8 @@ Not confirmed from the book, so never attributed to it (HOLDs in the source note
 - Use every number the user gives exactly as given. Do not round, rescale, convert or replace it. If a given number looks wrong, use it and say so in the notes.
 - Do not stop on missing data. Proceed with conservative, labelled assumptions; end with a short list of the data that would most change the Holotype, ranked by impact.
 - Ask at most one question first, and only if the answer would change which strategy the Holotype rests on. When nobody is there to answer (a test run, a scheduled run), do not ask: take the most reasonable reading, label it as an assumption at the top of the notes, and continue.
-- If research tools are not available in the session, say so, work from what was supplied, and mark what could not be checked as 未確認. (The installed SKILL.md states the same principle: replace an unavailable function with a means that keeps the user's aim, and say what could not be done.)
-- Owner-only items. Purpose, Vision, Mission and Values belong to the owner. When they are not stated by the company and not visible in its actions, write a proposal marked 案 in the box and record it as a Hypothesis for the owner to decide. On a one-page AID sheet made from a master file, follow `aid-onepage-layout.md`: write 「正本に未設定（オーナー判断）」 and do not create one.
+- If research tools are not available in the session, say so, work from what was supplied, and record what could not be checked as 未確認 in the working record, never on the delivered Holotype (Section T1). (The installed SKILL.md states the same principle: replace an unavailable function with a means that keeps the user's aim, and say what could not be done.)
+- Owner-only items. Purpose, Vision, Mission and Values belong to the owner. When they are not stated by the company and not visible in its actions, write the proposal in the box without any marker, and record it in the working record (the notes) as a Hypothesis for the owner to decide. The delivered Holotype never carries 案 or （案） (Section T1). On a one-page AID sheet made from a master file, follow `aid-onepage-layout.md`: write 「正本に未設定（オーナー判断）」 and do not create one.
 
 
 
@@ -1107,7 +1128,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
 
 
 5. **Fix the stable layer.**
-  - エクイティ: current memory assets and what they make possible, kept apart from the Brand Meaning the brand wants to earn. Evidence of consumer memory is required for the first; without it the entry is 未確認.
+  - エクイティ: current memory assets and what they make possible, kept apart from the Brand Meaning the brand wants to earn. Evidence of consumer memory is required for the first; without it the box states only what is known (for a new brand, that no association is established yet) and carries no marker, and the working record notes 未確認 with what would settle it (Section T1).
   - パーソナリティ: derived from Target + Benefit + the needed relationship, embodying the Values in 大義 (book, S5: Column 6, UI 303-304).
   - アイコン: only assets whose change would stop people experiencing the same brand. New candidates are listed as candidates.
 
@@ -1177,7 +1198,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
 
 
 - Benefit vs Function: a benefit line that describes what the product does is a function; move it. A function with no benefit it enables is unused; say so.
-- Equity vs aspiration: a meaning not yet shown in evidence of consumer memory is a target meaning, not equity. Unmeasured is "未確認", never zero and never assumed.
+- Equity vs aspiration: a meaning not yet shown in evidence of consumer memory is a target meaning, not equity. Unmeasured is recorded as "未確認" in the working record, never written as a marker on the delivered Holotype (Section T1), and is never zero and never assumed.
 - Icons vs design elements: new candidates are candidates, not established assets.
 - Brand vs promotion target: a change in who one campaign reaches does not change the brand target.
 - When the only function behind a promised benefit is unavailable, narrow or hold the promise; do not keep it unconditionally and do not rewrite the whole brand.
@@ -1185,7 +1206,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
 - Keep the brand definition stable for several years (book, S7: Column 6, UI 304). Change it only on strong contrary evidence, and say which element moved and why.
 - Market vs category: the category is where the product is shelved; the market is where the money comes from. If the two are the same, show why on evidence.
 - Target vs size: demographics appear only to size and value a target already defined by need and role. They go in the notes, as an estimate with its formula.
-- Purpose vs slogan: if no choice, constraint or sacrifice can be named behind the Purpose, mark it 案 and say what action would make it true.
+- Purpose vs slogan: if no choice, constraint or sacrifice can be named behind the Purpose, record it as a proposal awaiting the owner in the working record and say what action would make it true; the Purpose line on the delivered Holotype carries no 案 (Section T1).
 - Personality vs tone: Personality is the character behind every touchpoint. A tone-of-voice list or a mood board is execution and is not written here.
 - Portfolio: when the brand sits in a portfolio, Role states what this brand does that its sister brands do not. When it stands alone, the Role line reads 該当なし; do not invent a role.
 - B2B and several decision-makers: name which role the target definition is built on (user, buyer, approver or influencer) and record the other roles in the notes for the Perception Flow, which separates them (original, framework section 7).
@@ -1214,7 +1235,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
  - Hypothesis: not yet supported; state what would test it.
 - Numbers that change a decision carry a source and a date. Estimates are labelled 推定 with formula, assumptions and ±20% sensitivity where useful.
 - Numbers the user gives are used exactly as given.
-- The tags live in the notes beside the sheet, keyed to the element they support. The boxes carry no tags, sources or dates. A box may carry 未確認 or 案, because those are the entry itself.
+- The tags live in the notes beside the sheet, keyed to the element they support. The boxes carry no tags, sources or dates. A box carries no 未確認, no 案 and no （案）, （仮説） or 未判定 either: those annotations live only in the working record, and the delivered Holotype carries none of them (Section T1).
 - Attribute something to 音部大輔 only when `references/otobe-2021-source-notes.md` supports it, with its locator. Everything in the installed original is the installed original's rule (the owner's practice), not a quote from the book. Never write verbatim quotes from the book.
 - Never invent equity, awareness, reviews, sales or competitor claims.
 
@@ -1284,7 +1305,8 @@ Rules for the sheet:
 
 
 - Box length (owner setting): every entry is short enough to fit its box. Working guide for this build (not an owner number, untested): one statement per line, about 40 full-width characters or fewer, no more than two lines per line item. If an entry does not fit, cut words and move the reasoning to the notes.
-- Every box holds a definition, or 未確認 with what would settle it written in the notes. No empty template text.
+- Every box holds a definition, written without （案）, （仮説）, 未確認 or 未判定. Where evidence is missing, the box states what is known without a marker, and what would settle it is written in the notes, which are the working record. No empty template text.
+- **Fixed palette (v1.14.0, Section T1).** The filled Holotype template image is rendered in AID's fixed palette: red accent #C62128, near-black text and lines #111111, white background #FFFFFF. No other accent or theme colour (such as green, blue or teal) is permitted; only #C62128, #111111 and #FFFFFF may appear, plus at most neutral light gray for subtle dividers or borders. The runner does not choose colours. If the rendered PNG shows another accent colour, it is regenerated before the run is complete.
 - 機能・性能 is shown fifth, as the installed original and the AID display do.
 - Order of the notes: the reading taken (if an assumption was needed to start), then evidence by element, estimates, assumptions, owner decisions, missing data by impact.
 - The layers and the coherence loop are not named on the sheet. A conflict found in step 6 appears only as an owner decision in the notes.
@@ -1463,14 +1485,14 @@ This subsection is added in 1.1.1 and is read together with the paragraph above;
 
 
 1. **Fill the template. Never build slides from scratch.** Copy the master (the master itself is never edited), name the copy `[ブランド名]_BrandHolotype_v[版]_[YYYY-MM-DD]`, and fill its placeholders. A slide of a kind the template does not hold is not added. Where the template allows a slide to repeat (the evidence slide in the appendix), duplicate the template's own slide. Where the template marks a slide as conditional, remove it from the copy only on the stated condition and list it in the deck record. If the template cannot be opened or copied (no tool, no access, file missing), say which and stop, and report the run as BLOCKED/INCOMPLETE (Section T); do not recreate it from memory or from the draft's description.
-2. **Every box entry is on the deck exactly as written on the sheet.** Copy each entry character for character: wording, punctuation, brackets, numbers, 未確認, 案, 該当なし, 本回答で推論, and the line breaks between line items. Short entries stay short. An entry is not lengthened, completed, improved, translated or re-punctuated on the slide. The sheet's fixed element headings are used as the box headings, unchanged.
+2. **Every box entry is on the deck exactly as written on the sheet.** Copy each entry character for character: wording, punctuation, brackets, numbers, 該当なし, and the line breaks between line items. The delivered boxes carry no （案）, （仮説）, 未確認 or 未判定 (Section T1). Short entries stay short. An entry is not lengthened, completed, improved, translated or re-punctuated on the slide. The sheet's fixed element headings are used as the box headings, unchanged.
 3. **The sheet and the deck never differ.** If an entry does not fit its box at the template's minimum type size, or a reviewer wants a box changed, fix the sheet first (procedure step 8: cut words, move the reasoning to the notes), run the self-checks again, then render again. Do not shrink the type below the minimum and do not edit the slide alone.
 4. **Reasoning, sources, dates, tags and assumptions go in the speaker notes or on an appendix slide, never on a sheet slide.** A sheet slide (the eight-element slide and the three enlarged slides) holds its title, the 【対象・前提】 line, the boxes and the credit, and nothing else. Everything in the sheet's 注記 lands somewhere in the deck; nothing is dropped:
    - 根拠 (Evidence / Inference / Hypothesis, with source and date): the speaker notes of the slide that shows that element, and appendix A-1 in full.
    - 推定 and 仮定: appendix A-2. An assumption needed to start (the reading taken) is also on the 対象・前提 slide.
    - オーナー判断が必要な点: the 今日の判断 slide (as a count) and the 承認事項 slide (in full).
    - 不足データ（影響順）: the top items on the 承認事項 slide, the full list in appendix A-3.
-5. **The 大義 block keeps the owner settings.** Purpose on its own line; Vision（理想の世界）, Mission（私たちがすること） and Values（利益になってもしないこと） as separate short entries inside the 大義 block; Role only when the brand sits in a portfolio, printed as the sheet has it. An entry marked 案 stays marked 案 on the deck. The reasoning for each line is in the speaker notes and the appendix.
+5. **The 大義 block keeps the owner settings.** Purpose on its own line; Vision（理想の世界）, Mission（私たちがすること） and Values（利益になってもしないこと） as separate short entries inside the 大義 block; Role only when the brand sits in a portfolio, printed as the sheet has it. No entry carries 案 or （案） on the deck (Section T1). The reasoning for each line is in the speaker notes and the appendix.
 6. **Titles and bridge lines are the only new sentences on the main slides, and they add nothing.** A title or a bridge line may say only what the sheet or its notes already hold: no new fact, number, claim, competitor statement, tagline or campaign wording. Every number on any slide is the number in the notes, used exactly as given.
 7. **What the sheet may not name, the deck may not name.** The layers and the coherence loop are not named on any slide or in any speaker note. A conflict found in procedure step 6 appears only as an owner decision. Alternatives are described in plain words, by which box would differ.
 8. **Credit.** The credit line 「Brand Holotype：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく」 is printed, unchanged, on every slide (the outer 「」 are this file's quotation marks). It sits in the master footer, so no slide can lose it. The appendix slide A-5 states that Brand Holotype and the Perception Flow Model are 音部大輔's and that this deck is an AID working build, not the author's own tool. No other person is named as an author of either framework. No verbatim quotation from the book appears anywhere in the deck.
@@ -1575,7 +1597,7 @@ Deck standard 1 (common standard). IDs C0 to C7.
 | C4c | Outcome metrics and operating metrics are separate. | The deck sets no KPI (KPIs sit on the Perception Flow's transitions). If a measure is mentioned, the two kinds are kept apart. | Yes, when the deck names no metric |
 | C5a | After one fix, check every page for the same kind of fault. | Recorded in the deck record for each fix (D7). | Yes, on a first version with no fix |
 | C5b | Do not cut content or grounds; drop only unneeded caveats. | Every 注記 item is found in the deck (rule 4); no disclaimer is added that changes no decision. | No |
-| C5c | Do not mix fact photos with concept images, confirmed with estimated, or today's decision with the next one. | Picture labels (rule 9); 推定, 案 and 未確認 visible wherever they apply; slide 10 separates 本日の承認事項 from 次回以降. | No |
+| C5c | Do not mix fact photos with concept images, confirmed with estimated, or today's decision with the next one. | Picture labels (rule 9); 推定 visible where it applies; 案 and 未確認 kept in the working record only, never on the delivered Holotype (Section T1); slide 10 separates 本日の承認事項 from 次回以降. | No |
 | C6a | Submit only after confirming that the previous failed version would fail. | When an earlier version got a HOLD, the check is run on that version again and must return the same HOLD before the new version is passed. | Yes, on a first version |
 | C6b | Read the latest PDF as a first-time reader, by titles only, by number matching, and by real pages (margins, display, links). | Four separate passes on the latest PDF, each recorded: first read, titles only, every number against the notes, page-by-page look. | No |
 | C6c | PASS or HOLD with version name, page and basis. | The deck record has these columns filled for every item. | No |
@@ -1605,7 +1627,7 @@ Deck standard 2 (Marketer standard v1). IDs M1a to M6.
 | M1c | Do not sell the conclusion before the grounds. | No title or bridge line before slide 4 argues for the definition; slide 2 states the question, not the answer. | No |
 | M2a | Headings and subheadings alone carry the reason and the decision. | Titles-only pass (shared with C6b), judged for reason and decision. | No |
 | M2b | Checked separately: adjacent pages and memo paragraphs carry "why this comes next"; a reason is given just before the audience, place or time changes. | Bridge pass, separate from M2a, on the PDF and on the memo. | No |
-| M2c | Body and memo agree on place names, audiences, numbers, and how settled each point is. | The deck, its speaker notes, the memo and the sheet agree on brand, unit, period, target wording, every number, and on which items are 与件, 本回答で推論, 案 or 未確認. | No |
+| M2c | Body and memo agree on place names, audiences, numbers, and how settled each point is. | The deck, its speaker notes, the memo and the sheet agree on brand, unit, period, target wording, every number, and, in the working record, on which items are 与件, 本回答で推論, proposals awaiting the owner or not yet confirmed; no delivered Holotype form carries 案 or 未確認 (Section T1). | No |
 | M2d | No talking down and no unneeded disclaimers, but the grounds needed for the decision stay. | Read for tone; grounds still present (C5b). | No |
 | M3a | The cover is a full-bleed key visual that belongs to the case. | Slide 1 carries a case-specific image across the whole slide, labelled as rule 9 requires. | No |
 | M3b | Photos have sources and separate real from concept; charts are checked for same conditions, unit, point in time and source. | Rule 9 for every picture; any chart is checked on the four points. | Chart part only, when there is no chart |
@@ -1721,7 +1743,7 @@ Brand: ヨアケ珈琲 (fictional single-origin coffee subscription). Given stra
 
 
 
-- Coherent: ターゲット = 在宅勤務の日も「仕事を始める合図」が欲しい人（role: 自分で一日を始める人）. Benefit = 家で淹れた一杯で、仕事に入る区切りをつけられる。Function = 挽きたてが届く週1配送と3分で淹れられる定量パック。Market = コンビニコーヒーと「朝の一杯を買う」行動. Equity = 未確認（新規ブランド）、獲得したい意味 =「朝の区切り」. Icons = 候補（夜明け色の帯）.
+- Coherent: ターゲット = 在宅勤務の日も「仕事を始める合図」が欲しい人（role: 自分で一日を始める人）. Benefit = 家で淹れた一杯で、仕事に入る区切りをつけられる。Function = 挽きたてが届く週1配送と3分で淹れられる定量パック。Market = コンビニコーヒーと「朝の一杯を買う」行動. Equity = 現在は新規ブランドで確立した連想なし、獲得したい意味 =「朝の区切り」. Icons = 候補（夜明け色の帯）.
 - Plausible but wrong: ターゲット =「30〜44歳女性・世帯年収800万円」(demographics first). Benefit =「スペシャルティ豆を100%使用」(a function in the benefit box). Equity =「朝の区切りとして広く知られている」(aspiration stated as an existing asset). Market =「コーヒー市場」(category only, no Source of Business).
 
 
@@ -1752,10 +1774,10 @@ The 大義 block, the パーソナリティ entry and the notes below were const
 ```
 【対象・前提】（箱の外） ブランド: ヨアケ珈琲（架空） ／ 単位: ブランド ／ 前提の戦略: 通勤途中に買うコンビニコーヒーからシェアを取る（与件） ／ 期間: 3年（仮定） ／ 作成日: 架空
 # 大義
-Purpose: 一日を自分の手で始める人を増やす（案）
-Vision（理想の世界）: 朝の始まりを自分で決められる暮らし（案）
-Mission（私たちがすること）: 挽きたてと淹れやすさを毎週届ける（案）
-Values（利益になってもしないこと）: 鮮度の落ちた豆は、売れるとしても売らない（案）
+Purpose: 一日を自分の手で始める人を増やす
+Vision（理想の世界）: 朝の始まりを自分で決められる暮らし
+Mission（私たちがすること）: 挽きたてと淹れやすさを毎週届ける
+Values（利益になってもしないこと）: 鮮度の落ちた豆は、売れるとしても売らない
 Role（ポートフォリオ内の役割、該当時のみ）: 該当なし（単独ブランド）
 # 市場・競合（Source of Business）
 コンビニコーヒーと「朝の一杯を買う」行動
@@ -1766,15 +1788,15 @@ Role（ポートフォリオ内の役割、該当時のみ）: 該当なし（�
 # 機能・性能
 挽きたてが届く週1配送と、3分で淹れられる定量パック
 # エクイティ（現在）／獲得したい意味
-現在: 未確認（新規ブランド） ／ 獲得したい意味:「朝の区切り」
+現在: 新規ブランドで、確立した連想はまだない ／ 獲得したい意味:「朝の区切り」
 # パーソナリティ（人格）
-せかさず、手順のきちんとした朝の同僚（案）
+せかさず、手順のきちんとした朝の同僚
 # アイコン
 確立したものはなし ／ 候補: 夜明け色の帯
-注記（箱の外）
+注記（箱の外、作業記録。届けるホロタイプには載せない）
 根拠:
 前提の戦略 ｜ コンビニコーヒーからシェアを取る ｜ Evidence（与件）
-大義 4行 ｜ 案 ｜ Hypothesis ｜ オーナー判断。裏づける選択・犠牲はまだない
+大義 4行 ｜ オーナーへの提案（作業記録のみ） ｜ Hypothesis ｜ オーナー判断。裏づける選択・犠牲はまだない
 市場・競合 ｜ 朝の一杯を買う行動 ｜ Inference ｜ 前提の戦略から。出社日の購入を家の一杯に置き換える想定
 ターゲット ｜ 合図が欲しい人 ｜ Hypothesis ｜ 検証方法: 在宅勤務者への聞き取りと朝の行動の観察
 ベネフィット ｜ 区切りをつけられる ｜ Hypothesis ｜ 検証方法: 試用後の使用場面の記録
@@ -1835,7 +1857,7 @@ Each wrong entry is plausible when read alone. The failure shows when the boxes 
 
 
 
-1. Are all eight elements filled with a definition or an explicit 未確認 with what would settle it (no empty template text), and does 大義 hold Purpose, Vision, Mission and Values, with Role only when the brand sits in a portfolio?
+1. Are all eight elements filled with a definition, with no （案）, （仮説）, 未確認 or 未判定 on any delivered box and any missing evidence recorded as 未確認 with what would settle it in the working record (no empty template text), and does 大義 hold Purpose, Vision, Mission and Values, with Role only when the brand sits in a portfolio?
 2. Does each element trace to the chosen strategy and to tagged evidence, inference or hypothesis, with a source and a date on every number that changes a decision?
 3. Do Market, Target, Benefit and Function fit each other, and does the strategy layer avoid contradicting Purpose, Equity, Personality and Icons (or is the conflict put to the owner)?
 4. Does the Holotype say what sets this brand apart from competitors' holotypes, without copying a competitor's elements?
@@ -2444,7 +2466,7 @@ Working revision v0.2, AID authoring record / 2026-12-15
 
 ================================================================
 Plain explanation (AID)
-2026-12-19追加（Working Framework Master v0.3）。この節は上記のフレームワークを平たい言葉で説明するもので、新しい主張は加えず、結果を弱めもしません。本Masterの規律どおり、分からない欄は「未確認」のまま残します。[AID]
+2026-12-19追加（Working Framework Master v0.3）。この節は上記のフレームワークを平たい言葉で説明するもので、新しい主張は加えず、結果を弱めもしません。本Masterの規律どおり、分からない欄は作業記録に「未確認」のまま残し、届けるホロタイプには書きません（Section T1）。[AID]
 ================================================================
 
 
@@ -2467,7 +2489,7 @@ c. 日常のたとえ
 - エクイティ ＝ お客さんの頭にすでに残っている店のイメージ
 - パーソナリティ ＝ 店の人柄・振る舞い
 - アイコン ＝ 見てすぐ分かる目印（名前・ロゴ・色・形）
-たとえの限界：プロフィール帳は「今の自分」を書くものですが、ホロタイプには「まだ分からない欄」を未確認として残す決まりと、証拠が変われば見直す決まりがあります。また、見た目（アイコン）は8つのうち1つにすぎません。
+たとえの限界：プロフィール帳は「今の自分」を書くものですが、ホロタイプには「まだ分からない欄」を作業記録に未確認として残し、届けるホロタイプには書かない決まりと、証拠が変われば見直す決まりがあります。また、見た目（アイコン）は8つのうち1つにすぎません。
 
 
 d. 避ける言葉・言い換える言葉
@@ -2484,7 +2506,7 @@ d. 避ける言葉・言い換える言葉
 e. 非マーケターのよくある誤解
 - 「ロゴや見た目を決める方法でしょ」→ 見た目は8つのうち1つ（アイコン）だけです。
 - 「キャッチコピーを作る方法でしょ」→ コピーは、この定義が決まった後の工程です。
-- 「全部の欄をきれいに埋めれば完成でしょ」→ 分からない欄は「未確認」と書くのが正しい完成形です。決めつけで埋めてはいけません。
+- 「全部の欄をきれいに埋めれば完成でしょ」→ 分からない欄は作業記録に「未確認」と残すのが正しく、届けるホロタイプには書きません。決めつけで埋めてはいけません。
 - 「機能を並べれば、お客さんの得が伝わるでしょ」→ 機能（できること）とベネフィット（お客さんが得ること）は分けて書きます。同じ機能でも、お客さんの得は人によって違います。
 
 
@@ -2495,11 +2517,11 @@ f. 小さな店での実例：町の小さな美容室（架空の記入例）
 - ターゲット消費者：白髪と髪の細さが気になり始めた、近隣の40〜50代の女性。
 - ベネフィット：悩みを説明しなくても分かってもらえ、次の手入れまで自分で扱いやすい髪になる。
 - 機能・性能：初回30分のカウンセリング、施術履歴のカルテ、髪への負担が少ない薬剤。
-- エクイティ：現在は未確認（お客さんの頭にどう残っているか、調べていない）。目標は「髪の相談といえばあの店」。
+- エクイティ：現在、お客さんの頭にどう残っているかは、まだ調べていない。目標は「髪の相談といえばあの店」。
 - パーソナリティ：分からないことは分からないと言い、できない施術は正直に断って、代わりにできることを伝える。
-- アイコン：店名と緑の暖簾は候補。お客さんに目印として定着しているかは未確認。
+- アイコン：店名と緑の暖簾は候補。お客さんに目印として定着しているかは、まだ確かめていない。
 平たい説明：
-「この店は『髪の悩みを相談できる店』と決めました。来てほしいのは、白髪や髪の細さが気になり始めた近所の方です。得られるのは、悩みを分かってもらえる安心と、家でも扱いやすい髪です。そのために、初めての方には30分話を聞き、履歴をカルテに残します。まだ分からないのは、お客さんの頭にこの店がどう残っているか。そこは『未確認』のまま残し、決めつけません。」
+「この店は『髪の悩みを相談できる店』と決めました。来てほしいのは、白髪や髪の細さが気になり始めた近所の方です。得られるのは、悩みを分かってもらえる安心と、家でも扱いやすい髪です。そのために、初めての方には30分話を聞き、履歴をカルテに残します。まだ分からないのは、お客さんの頭にこの店がどう残っているか。そこは作業記録に残し、決めつけません。」
 
 
 g. スタッフや上司への伝え方（そのまま言える形）
@@ -2529,3 +2551,7 @@ This version (v1.12.0) differs from the version it follows (v1.11.0) only by wha
 ## Amendment 2026-12-27 (terminal image gate)
 
 This version (v1.13.0) follows v1.12.0. It adds Section T, the terminal image gate, with its version entries (front matter, heading, override authority, F1, Changelog, F12), and it closes the sheet-only and text-only endings in the wording at these places: procedure steps 8 and 9, the default line of the Output template, the opening of "Deck output", the sheet-only return, the line on how the request types end and the reading line in "When the deck is made", deck step D8, the one-page AID sheet line, the two present steps in the preserved v1.5.0 and v1.4.0 bodies, the working-form fallback in "Load before filling the deck", deck rule 1, F9 item 5, the self-check heading "before sending", and the optional-deck line in the preserved v1.5.0 body. A run is complete only when the filled Holotype template image exists as an image file and has been verified. Where that image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths and pins carried from earlier versions are replaced with neutral wording, and the em dashes carried from earlier versions are replaced with commas. The eight elements, their order, F3, the procedure step order, and the deck rules are otherwise unchanged. BUILT, NOT PROVEN.
+
+## Amendment 2026-12-27 (palette lock and delivered-Holotype marker removal)
+
+This version (v1.14.0) follows v1.13.0. It adds Section T1, under the owner's two live-test findings of 2026-12-27. The filled Holotype template image uses only AID's fixed palette: red accent #C62128, near-black text and lines #111111, white background #FFFFFF, with at most neutral light gray for subtle dividers or borders, and no other accent or theme colour. The palette is written into the Output template rules, Section T and F9, and Section T verification gains a palette check and a marker check. The delivered Holotype carries none of （案）, （仮説）, 未確認 and 未判定; the working record of a run may keep those annotations. The instructions that put them on a delivered form are rewritten, the worked examples are cleaned on their delivered lines, and a note after F3 scopes F3's states to the working record, with F3 itself character-identical. The eight elements, their order, the procedure step order and the terminal image gate are otherwise unchanged. BUILT, NOT PROVEN.
