@@ -2,7 +2,7 @@
 
 Three skills contain text from other people's work. That work is shared under the MIT License, and this is its notice. The same notice lies as `NOTICE.md` in the folder of each skill. If you pass one of these skills on, pass its notice on too.
 
-## FW-CN-009: marketingskills, the copywriting skill, by Corey Haines
+## copywriting (legacy ID: FW-CN-009): marketingskills, the copywriting skill, by Corey Haines
 
 Source: https://github.com/coreyhaines31/marketingskills
 
@@ -30,7 +30,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## FW-CN-010: Humanizer, by Siqi Chen
+## humanizer (legacy ID: FW-CN-010): Humanizer, by Siqi Chen
 
 Source: https://github.com/blader/humanizer
 
@@ -58,7 +58,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## FW-CN-016: Naming Scout, by Ahmed Shamim
+## naming-scout (legacy ID: FW-CN-016): Naming Scout, by Ahmed Shamim
 
 Source: https://github.com/me-shaon/naming-scout
 

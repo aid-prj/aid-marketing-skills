@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 0.2.0 - 2026-12-27
+
+- Renamed all 356 skill folders, YAML frontmatter `name:` values, and H1 display titles from code IDs (`FW-*`, `MT-*`, `SK-*`, `WF-*`) to self-explanatory framework, author, or task slugs.
+- Added YAML frontmatter to the 13 framework skills that lacked it, and preserved every original code in `legacy_id` inside each `SKILL.md` frontmatter.
+- Added [LEGACY_ID_MAP.csv](./LEGACY_ID_MAP.csv) at the repository root mapping every legacy code to its new slug and path.
+- Updated `README.md`, `THIRD_PARTY_NOTICES.md`, and internal cross-references while keeping existing `slides/` and `lay/` asset paths intact.
+
 ## 0.1.7, 26 December 2026
 
 - How Brands Grow ([FW-SC-024](./skills/FW-SC-024/SKILL.md)) now ends its answer with a link that opens the finished slide, filled in with your own answer and ready to save as a picture, in Japanese or English. Everything else in it is unchanged.

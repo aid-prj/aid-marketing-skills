@@ -15,13 +15,13 @@ Start with the front door skill, [AID-Marketer](https://github.com/aid-prj/marke
 
 ## What is in the library
 
-355 skill files, all in the [skills](./skills) folder. The front door skill, AID-Marketer, is kept [on its own page](https://github.com/aid-prj/marketer). 317 of the files were checked against their named source before they were admitted. The other 38 are drafts and still wait for that check. Every skill carries its source, its version, and its working assumptions inside its own `SKILL.md`. Every answer follows the same shape: the conclusion first, why, the next steps for this week (at most three), and words you can pass on to your staff or your boss as they are.
+356 skill files, all in the [skills](./skills) folder, named by framework, author, or task slug so each skill is self-explanatory. Legacy code IDs (such as `FW-BR-001` or `MT-004`) are preserved in each file's `legacy_id` frontmatter field and mapped in [LEGACY_ID_MAP.csv](./LEGACY_ID_MAP.csv). The front door skill, AID-Marketer, is kept [on its own page](https://github.com/aid-prj/marketer). 317 of the files were checked against their named source before they were admitted. The other 38 are drafts and still wait for that check. Every skill carries its source, its version, and its working assumptions inside its own `SKILL.md`. Every answer follows the same shape: the conclusion first, why, the next steps for this week (at most three), and words you can pass on to your staff or your boss as they are.
 
 The framework skills are the stable layer. The library also grows an execution layer (tool-based, practical skills), which is reviewed on a weekly cycle because the tools behind it change fast.
 
 ## Version and changes
 
-The library is at version 0.1.7 (26 December 2026). It has [slides](./slides) for seven frameworks, in Japanese and English. The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
+The library is at version 0.2.0 (27 December 2026). It has [slides](./slides) for seven frameworks, in Japanese and English. The [list of changes](./CHANGELOG.md) says what changed and when. Each skill also has a version of its own inside its `SKILL.md`. To update a skill you pasted earlier, copy its `SKILL.md` again.
 
 ## Work by others
 
