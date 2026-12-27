@@ -1,0 +1,80 @@
+---
+name: fmri-creative-pre-test
+legacy_id: FW-CPT-009
+description: "Read what an fMRI ad study can and cannot tell you about a creative. Use when an agency or article cites brain scans. It runs no scans and never treats a brain activation as evidence that an ad will sell."
+---
+
+# fMRI (Creative Pre-Test)
+
+Header: FW-CPT-009, fMRI, framework, Creative Pre-Test stage. Credit: Falk, Berkman and Lieberman (2012); Gore (2003); Poldrack (2006), as pinned in the Master. Skill version v0.1.3. Master: FW-CPT-009 Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).
+
+## Purpose
+Audit an fMRI study design, report, or vendor claim about advertising: decide, per claim, whether it may be carried as a bounded group-level ranking hypothesis, must be downgraded to exploratory, or must be rejected. This skill does not run scans, does not diagnose anyone, and never presents a brain activation as proof an ad will sell.
+
+## Source pin
+A1 Falk, Berkman and Lieberman (2012), Psychological Science 23(5), 439-445, DOI 10.1177/0956797611434964, author manuscript and PMC text. P1 Gore (2003), JCI 112(1), 4-9, BOLD background only. A2 Poldrack (2006), Trends in Cognitive Sciences 10(2), 59-63, DOI 10.1016/j.tics.2005.12.004, reverse inference limit. HOLD: Venkatraman et al. (2015), Huettel (2014), A1 supplements and disputed magnitude wording, all proprietary vendor protocols, pipelines and norms. Absent evidence is written not supplied, never filled in.
+
+## MANDATORY OUTPUT RULES
+Present every output in the settled reader order: ① plain conclusion first, ③ plain next steps and plain block second, ② the full framework output last. The framework output itself follows this specification word for word:
+
+<!-- BEGIN OUTPUT SPEC -->
+[AID] Field=Audit header | Content=the study or claim under audit (who ran it, for which ads or campaigns, for which decision), the material supplied (report, paper, vendor summary, or claim only), and the date | Unknowns=any item not supplied is written not supplied | Next decision=fixes what is being judged and on what evidence
+[AID] Field=Criterion row | Content=the population criterion the neural result is said to predict: exact endpoint (what was counted), population, month before and month after or other stated window, denominator or unit, and whether the criterion was observed independently of the scan results | Unknowns=endpoint, window or denominator not supplied is written not supplied; a ranking with no criterion is not a validated forecast | Next decision=states whether any forecast claim can be tested at all
+[AID] Field=Units row | Content=three counts kept separate: participants recruited and participants analyzed; stimuli or ads shown; and independent campaign or market outcomes compared. Many participants do not create many independent outcomes | Unknowns=a count not supplied is written not supplied, never merged with another count | Next decision=states how much independent evidence the comparison actually contains
+[AID] Field=Signal and contrast row | Content=that the measure is the BOLD signal, an indirect blood oxygen signal that follows neural activity by seconds, not a direct reading of thought, feeling or buying; the contrast actually compared (which condition against which condition); and any region label kept as a region label, never rewritten as a mental state | Unknowns=contrast not supplied is written not supplied | Next decision=stops a blood signal from being read as a mind reading
+[AID] Field=Region and provenance row | Content=the region of interest and contrast: whether they were specified before the population outcome was known (a priori), what prior work or rationale supplied them, and which region, if any, served as a control region; a region or contrast chosen after the outcome was known is recorded as outcome-informed | Unknowns=timing or rationale not supplied is written not supplied, and the forecast label is withheld | Next decision=states whether a prospective forecast label is allowed or must be withdrawn
+[AID] Field=Reverse inference row | Content=every place the material turns activation in a region into a named mental state, emotion, liking, intent or cause; for each, whether the region is shown to be selective for that process, or the claim is downgraded to an unproven interpretation; activation alone never proves the named state | Unknowns=selectivity evidence not supplied is written not supplied | Next decision=separates a measured activation from an interpretation of it
+[AID] Field=Comparator row | Content=what the neural result was compared against: the same participants' self-report judgments where supplied, any control region, and any simpler behavioral measure; and whether the neural ranking and the comparator ranking agreed or differed | Unknowns=comparator not supplied is written not supplied; no added value over simpler measures may be claimed without one | Next decision=states whether the scan added anything a cheaper measure did not
+[AID] Field=Claim disposition | Content=one disposition per claim in the material: carry as a bounded group-level ranking hypothesis within its declared scope; downgrade to exploratory (retrospective or unproven interpretation); or reject (endpoint substitution, per-person verdict, sales proof, or a mental state presented as proven). Plus the audit decision: use the material for the named decision, use only with the named downgrades, or do not use; the owner of the next step; and the observation that would reverse the decision | Unknowns=a claim whose supporting row is not supplied receives no stronger disposition than exploratory | Next decision=closes the audit
+出典行：最後に次の1行をそのまま書く。
+出典：Falk, Berkman and Lieberman (2012) の神経フォーカスグループ研究と、Gore (2003) および Poldrack (2006) の方法上の限界に基づく fMRI 監査手順です。原著に基づきますが、2015年比較研究と教科書は未検証のため含みません。
+<!-- END OUTPUT SPEC -->
+
+## Elements and rules (summary, Master governs)
+Criterion, units (participants, stimuli, independent outcomes, never merged), BOLD signal and contrast, region and provenance (a priori or outcome-informed, control region), reverse inference check, comparator. Edges FM-E1 to FM-E5 and invariants INV-1 to INV-4 in the Master govern every disposition. Procedure: Master section 7, steps 1 to 8, in order.
+
+## Exclusions, named
+No vendor proprietary protocol, scanner pipeline, preprocessing recipe, statistical threshold, or norm database. No EEG, EDA, or facial EMG material (separate line FW-CPT-016). No Venkatraman et al. (2015) findings. No Huettel (2014) textbook material. No individual diagnosis, lie detection, or per-person reading. No claim that activation proves sales, liking, desire, intent, quitting, enrollment, or completion where the criterion was calls or inquiries.
+
+## Plain layer rules
+The plain block form is fixed: 結論, なぜ, 次にやること (up to 3 this week), スタッフへの伝え方. No unexplained jargon, no new claims, and it never claims more than the framework output. Reader limits: at most 2 numbers in ①, at most 3 in ③, at most 3 jargon terms explained at first use, one running example, one analogy at most, no evidence tags or rule numbers in ① and ③. Actions name who, when, what, effort, and money; missing who or when is marked 【要確認】.
+
+## Runtime self-check
+Run the Master's self-check list at the end of every run and record the result in the gate records only. It is never shown in any output. The list, in the Master's order:
+1. Source pin A1, A2, P1 present with locators and HOLDs named.
+2. Criterion row complete or not supplied, endpoint never substituted.
+3. Three unit counts separate.
+4. Signal described as indirect BOLD contrast, never as thought or buying.
+5. Provenance recorded; forecast label only when a priori.
+6. Every mental-state wording passed the reverse inference row.
+7. Comparator present before any added-value claim.
+8. Disposition per claim matches its rows; no claim stronger than its evidence.
+9. Exclusions named: no scans run, no diagnosis, no vendor protocol, no 2015 or textbook material.
+10. Credit line exact and last.
+11. Plain block present in the settled reader order, no new claims, no unexplained jargon.
+12. No em dash anywhere in the output.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CPT-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** fMRI ad test check (brain scans) / fMRI（脳の画像）を使った広告テストの点検
+- **Subject:** Measuring
+- **Core question:** Did the brain scan pick the ads that worked?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** the same ads put in order three times, joined by lines that cross, with six circles for the six possible orders; then each claim as a full line as far as the facts go and a dashed line beyond
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
