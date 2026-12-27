@@ -2,7 +2,7 @@
 name: ipa-effectiveness-brief
 legacy_id: FW-CB-013
 description: "Build an IPA Effectiveness Brief grounded in Binet & Field's evidence on long-term brand building and short-term activation."
-version: "0.1.5"
+version: "0.1.6"
 ---
 
 # IPA Effectiveness Brief (Binet & Field)
@@ -12,7 +12,7 @@ version: "0.1.5"
 - FW ID: FW-CB-013
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
-- Skill version: 0.1.4 (F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
+- Skill version: 0.1.6 (F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
 - Master: FW-CB-013 Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
@@ -109,7 +109,7 @@ Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, onl
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -184,6 +184,15 @@ A run of `FW-CB-013` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
