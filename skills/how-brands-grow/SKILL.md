@@ -1,6 +1,7 @@
 ---
 name: how-brands-grow
 legacy_id: FW-SC-024
+version: "0.1.4"
 description: "Choose a growth route from the laws in Byron Sharp's How Brands Grow: more buyers, mental and physical availability. Use for widely sold brands, or when someone wants to grow by loyalty alone."
 ---
 
@@ -135,3 +136,12 @@ Hard terminal gate: this run is not complete until the filled slide from the lin
 The empty slide (PowerPoint), only when the reader asks for it: https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/how-brands-grow_en.pptx
 
 END OF FILE.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

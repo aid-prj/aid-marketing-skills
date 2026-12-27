@@ -3,7 +3,7 @@ name: porter-tradeoffs
 legacy_id: FW-SC-005
 description: "Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense (\"What Is Strategy?\", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is \"really a strategy\", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics."
 metadata:
-  version: "0.6.6"
+  version: "0.6.7"
 ---
 
 Part 1 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Header through Procedure Step 4)
@@ -11,7 +11,7 @@ Part 1 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Header through Procedure Step 4)
 ---
 name: fw-sc-005-porter-tradeoffs
 description: Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense ("What Is Strategy?", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is "really a strategy", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics.
-version: 0.6.5
+version: 0.6.7
 ---
 # Porter trade-offs / What Is Strategy? (v0.6.5)
 
@@ -495,7 +495,7 @@ Per the rebuild brief (`AID fidelity brief line2 FW-SC-005 2026-12-19`, F12 cust
 - **F12 (Custody):** Version 0.6.0 supersedes the truncated v0.5 draft; v0.4 base package remains unchanged beside it; Master Index not edited.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the settled catalogue form of the 2026-12-20 reader order patch (this line is one of the Master-silent lines: the Master carries no reader order statement of its own, and the skill's F8 is the operative statement). No other content is changed.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] 小規模事業者が「うちのやり方は戦略になっているか見てほしい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
@@ -528,6 +528,15 @@ A run of `FW-SC-005` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

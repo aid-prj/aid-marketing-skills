@@ -1,6 +1,7 @@
 ---
 name: constraint-closest-to-sales
 legacy_id: MT-005
+version: "0.4.5"
 description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
 ---
 
@@ -11,7 +12,7 @@ description: "Find the one thing that holds sales back, looking first at what li
 - FW ID: MT-005 (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
 - Author credit, in the exact form the Master prescribes: AID (the owner), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
-- Skill version: v0.4.4 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
+- Skill version: v0.4.5 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
 - Master: MT-005 Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
 - Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 
@@ -101,7 +102,7 @@ Every output is delivered in three layers, in this order: ① まず3行 (the co
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3 (every field present, in order), F4 (all five checks run), F5 (nothing excluded appears), F6 (nothing added), and F8 (layer order, number caps, no tags or status labels in ① and ③, plain block inside the Master's scope), plus the plain-explanation review check of Master section 15 read as a small shop owner. The result is recorded with the build. A failed or unrun gate never reaches a judge. This gate is internal only and never appears in reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -260,6 +261,15 @@ A run of `MT-005` is **NOT complete** until the filled framework template below 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
