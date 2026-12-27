@@ -3,13 +3,13 @@ name: fw-pr-013-hero-hub-help
 description: "Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule."
 ---
 
-# SKILL: FW-PR-013 Hero-Hub-Help (コンテンツ計画) v0.3.1
+# SKILL: FW-PR-013 Hero-Hub-Help (コンテンツ計画) v0.3.2
 
 ## F1 Header block
 - FW ID: FW-PR-013
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3.1 (first compiled skill for this line)
+- Skill version: v0.3.2 (first compiled skill for this line)
 - Master: FW-PR-013 Master v1.1 (settled 2026-12-20)
 
 ## F2 Source pin and evidence discipline
@@ -85,6 +85,7 @@ Every output is delivered in three layers, in this order: ① まず3行 (the co
 
 ## F9 Internal self-check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's working is never printed in an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master's section 14 fidelity pack (F013-01 to F013-12, keys pending) and the Part 12.1 smoke fixtures run against this skill unchanged; the pack itself is never copied into the skill, and no test content appears in any output.
@@ -126,3 +127,25 @@ A fictional private review copies a publisher's estimated impact ratings into it
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.3.1)
 Bumped from v0.3 to v0.3.1. Aligned the title version (it read v0.1.1) with the header Skill version v0.3, then bumped both to v0.3.1. Replaced the bare acronym K.P.I. on the Japanese output-rule line as 成果指標. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
+---
+
+## Version note (2026-12-27)
+- v0.3.2 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-PR-013` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Hero, hub, help / ヒーロー・ハブ・ヘルプ
+- **Subject:** Making it
+- **Core question:** Big news, regular posts, answers: what do we make?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** three rows of dots on one time line: few and big, regular, many and small
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

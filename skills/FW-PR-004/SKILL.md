@@ -3,10 +3,10 @@ name: fw-pr-004-product-video-plan
 description: "Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works."
 ---
 
-# SKILL: FW-PR-004 Product Video Skill v0.1.2
+# SKILL: FW-PR-004 Product Video Skill v0.1.3
 
 ## F1 Header block
-FW ID: FW-PR-004 | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is AID only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-PR-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-004 | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is AID only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No single-author primary is held and none is claimed. The convergent secondary record is: What a Story, "How to Write a Product Demo Video Script (+ Template)", and UGCMade, "The Product Videos Playbook: Strategy, Story, and Conversion" (2025-11-08), both read first hand 2026-12-20, cross-checked against the Poindeo demo script template, with Wistia length data used only as reported inside those guides. Nothing in this skill is an author's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shootable plan for one product video, specified at F3. It decides the one viewer, the one problem, the one workflow to show, the one proof or its honest absence, the placement fit, and the one next step, and it writes the brief, the timed script, and the shot list. It does not buy advertising, schedule posts, promise views or sales, show features the product does not have, or present a feature tour as a product video. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the brief confirmations, claim checks, and measurement reads the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Fill the five-line brief: one viewer concretely, the trigger moment, the one job, the one decisive scene, the one next step. An unfilled line gets a confirmation step with an owner and scripting waits; missing proof never blocks the video, it blocks effect claims only. Choose the placement and check its current rules for length, shape, and captions. Write the one problem in the viewer's words and the one-line value statement. Script the six parts in order as a table (time, spoken words or on-screen text, what is on screen, camera cue): the viewer's situation or problem first, never a logo; one problem concretely; the value statement; one real workflow end to end in at most 3 steps, narrated as outcomes; one proof, held and sourced, or 証拠なし; one next step. Fit the word count to the length at about 140 spoken words per minute and leave a beat on the decisive scene. Build the shot list scene by scene from the real product only; a scene that cannot be shown truthfully is cut or repaired. Run the claim check over every line and scene: no claim without a verified product fact, no number without its source on the same line. Finish with the pre-publish check (script and screen in sync, captions accurate including product names, story readable with the sound off, one next step only) and the measurement plan (retention read by section, the next step's response, revisions one variable at a time). Branches: the owner wants every feature shown, the output records the request, states the result would be a feature tour rather than a product video under this framework, and offers the one-workflow cut or a series of one-workflow videos; the workflow cannot yet be shown, the output is the brief plus what must become showable first.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-PR-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Product video plan / 商品動画の企画
+- **Subject:** Making it
+- **Core question:** Which moment makes people get it?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a phone that shows a left hand with a knife over standing slices, beside a five-line plan; then 30 seconds cut into six parts at their real length, a picture under each
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

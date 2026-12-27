@@ -3,10 +3,10 @@ name: fw-oqa-027-quote-and-proposal-audit
 description: "Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions to ask. Use when an agency, vendor or AI has handed something over."
 ---
 
-# SKILL: FW-OQA-027 検収 (Audit of a Quote, Proposal, or AI Marketing Output) v0.1.3
+# SKILL: FW-OQA-027 検収 (Audit of a Quote, Proposal, or AI Marketing Output) v0.1.4
 
 ## F1 Header block
-FW ID: FW-OQA-027 | Framework: 検収 audit set (audit of an agency quote, a proposal, or AI generated marketing output) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-OQA-027 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-027 | Framework: 検収 audit set (audit of an agency quote, a proposal, or AI generated marketing output) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-OQA-027 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: AID-original. This skill is an audit set built by AID on the base of Marketing Reality Check (FW-DIA-010), an AID internal skill. It extends that base; it does not replace it, and a run of this skill is not a run of FW-DIA-010. No external author is a source of this audit set, and no output credits, quotes, or claims one.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a seven field audit result for one document, specified at F3. It checks the document against the owner's strategy as supplied, against price (structurally, and against a range only where a range is held in the project records or supplied by the owner), and against what is missing or unpriced. It never states a market price without a held basis. It does not negotiate, does not review contract terms as a lawyer, does not judge work already delivered, and does not produce a replacement proposal or a rebuilt strategy. Open question, stated and not settled: whether 検収 is also offered as a staffed per job service, as a self serve skill only, or as both is the plan revision gate's question; this skill takes no position on it. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the questions, checks, and document requests the audit itself calls for. There is no other addition layer in this skill.
 
@@ -55,6 +55,7 @@ Exclusions are surfaced early: what the audit says not to do for this case (do n
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -67,3 +68,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Fix Field 1 first: identify the document, its issuer, its date, and its stated total; record the strategy source (the owner's statement, or the FW-DIA-024 little data intake record where available); record the price range basis status in one of its three forms. Read the document against the strategy as supplied and write Field 3; write Field 2 from what survives the same reading plus the internal consistency checks. Run the structural price check (arithmetic, double pricing, priced scope against described scope) and, only where a range basis exists, the range comparison; write Field 4. Walk the described work end to end and list what it needs that the document omits or leaves unpriced; write Field 5. List every consequential number with no source, period, or denominator; write Field 6. Apply the Master's edges and write Field 7: one verdict, its resting findings, the questions before signing, and any condition a signature must carry. Branches: no strategy supplied, Field 3 records the check as not run and no strategy is reconstructed from the document; no range held, Field 4 carries structural findings only and no market judgment in either direction; document incomplete, Field 1 names the missing part and the verdict reflects it.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-027` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Quote and proposal check / 見積もり・提案の検収
+- **Subject:** Running and improving
+- **Core question:** Is this quote ready to sign?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a quote with a note beside each line, the wrong amounts framed, the total in red; then the verdict on a line of four and a question for each finding
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

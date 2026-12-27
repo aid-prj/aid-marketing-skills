@@ -3,10 +3,10 @@ name: fw-pos-004-obviously-awesome-positioning
 description: "Work out positioning from the real alternatives, unique attributes, value, best-fit customers and market category, in April Dunford's order. Use for products that people like once they understand them but find hard to place."
 ---
 
-# SKILL: FW-POS-004 Obviously Awesome (Dunford positioning method) v0.2.0
+# SKILL: FW-POS-004 Obviously Awesome (Dunford positioning method) v0.2.1
 
 ## F1 Header block
-FW ID: FW-POS-004 | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.0 (2026-12-26, working draft) | Master: FW-POS-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-004 | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.1 (2026-12-26, working draft) | Master: FW-POS-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Obviously Awesome (Ambient Press, 2019) is held. This skill rests on three cross-checked secondary sources read first hand on 2026-12-20 (PSI Selling book digest; Category Record explained guide; Lenny's Podcast playbook), recorded in source-gate-v2.md. No wording in this skill is presented as Dunford's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a captured positioning for one named product, specified at F3. It works, in order, the true competitive alternatives, the unique attributes against them, the value themes, the best-fit customers, and the market category and style, then the trend line and the capture form. It does not write messaging or copy, does not set prices, does not decide product features or the roadmap, and never starts from the category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence and checking steps the framework itself calls for. There is no other addition layer in this skill. v0.2.0 adds two checks inside the existing items (additions P and S below): the partner or venue economics check, and the split between a prestige showpiece product and the workhorse product. Neither sets a price or writes copy.
 
@@ -76,6 +76,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -98,3 +99,25 @@ Gaps fixed:
 2. The skill had no way to treat a prestige showpiece product. Addition S separates the showpiece from the workhorse product.
 
 Status: self-run simulated smoke test only. Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.
+---
+
+## Version note (2026-12-27)
+- v0.2.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Obviously Awesome positioning / ダンフォードのポジショニング
+- **Subject:** Positioning
+- **Core question:** What kind of product should we say this is?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** five steps in order, the kind of product last; then the name with the three things it makes people expect
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

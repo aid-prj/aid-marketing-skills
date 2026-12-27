@@ -3,10 +3,10 @@ name: fw-pos-009-coup-marketing-document-set
 description: "Rewrite an objective, put a decision on a one-page memo, check it against the overall blueprint and brief a partner, after Coup Marketing Company's documents. Use when a strategy must be carried through a team or agency."
 ---
 
-# SKILL: FW-POS-009 Coup Marketing Items (the Coup document set) v0.1.3
+# SKILL: FW-POS-009 Coup Marketing Items (the Coup document set) v0.1.4
 
 ## F1 Header block
-FW ID: FW-POS-009 | Framework: Coup Marketing Items, the four document items Coup Marketing Company publishes in its FRAMEWORK section (Perception Flow Model as the blueprint item, SMAC, the one-page memo template, the briefing template) | Author credit: Coup Marketing Company, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-009 Master v1.1 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-009 | Framework: Coup Marketing Items, the four document items Coup Marketing Company publishes in its FRAMEWORK section (Perception Flow Model as the blueprint item, SMAC, the one-page memo template, the briefing template) | Author credit: Coup Marketing Company, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-POS-009 Master v1.1 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, narrow scope. Coup Marketing Company Inc., official site top page, FRAMEWORK section, read first hand 2026-12-20; and the same company's パーセプションフロー・モデル概説 (2020-05-20) read first hand in full, used only for the blueprint item's role and the objective interpretation rule. The downloadable template documents' internal field layouts are NOT held; the fields this skill uses where the prose does not supply them are local design choices, marked as such in the Master. The set level assembly of the four items into one output, and the consistency checks between them, are also local design choices recorded in the Master. No book is used, and the company's representative is named nowhere in this skill's outputs.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a checked document set for one named strategy or positioning job, specified at F3. It rewrites and checks the objective, carries the decision on a one-page memo, checks the set against an existing overall design blueprint, and briefs a partner where a partner must act. It does not choose the strategy, the target, the position, or the offer; it does not draw a Perception Flow Model; it does not write the partner's proposal, an execution plan, or copy. Small-operation mode [AID extension, Master v1.1 amendment]: where no partner must act and no overall design blueprint exists, the mode is named in output item 1 and output items 5, 6 and 8 are each written in one line; no item is dropped and no check is weakened, and where a partner must act or a blueprint exists the full set runs as before. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the rewriting, checking, and briefing steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Mode step first [AID extension, Master v1.1]: where no partner must act and no overall design blueprint exists, run in small-operation mode: name the mode in output item 1 and write output items 5, 6 and 8 in one line each; every other step runs in full in both modes, and where a partner must act or a blueprint exists the full mode runs. Name the job and the decider, and write the objective exactly as supplied. Reinterpret the objective into activity units (people, frequency of use, amount used), with the applicable area, the target headcount, and a learning objective; where a conversion fact is missing, write the step and the missing fact instead, and never convert silently. Run the SMAC check on the reinterpreted objective: mark each of Specific, Measurable, Achievable, Consistent as pass, fail, or 判定できない, each with its ground; a failing item gets its fix step placed before the memo is written. Write the one-page memo to its items: conclusion in one sentence, up to 3 grounds each tied to a supplied fact, decide and not decide, resources as supplied, next check date; if it does not fit one page, cut grounds, never shrink the decision and never start a second page. Run the blueprint check: where a blueprint exists, compare its stated objective and KPI against the memo's and name any disagreement; where none exists, write 設計図なし and mark the memo provisional in the same line; never draw a blueprint. Where a partner must act, write the briefing from the finished memo, its purpose line the memo's objective unchanged, with the scope asked, the judgment criteria, and budget and deadline or 未定; where no partner acts, write ブリーフィング不要 with the reason. At the review date, compare every document in the set; a disagreement returns the set to the earliest document carrying it, and the set is reissued as one version. Branches: the owner insists the objective stay in money only, the output records the instruction, keeps the money objective as supplied, marks Measurable as failed for activity purposes, and does not relabel the set as passing; no decision is on the table, the output states that and names the decider, and no memo is written.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Coup Marketing document set / Coup Marketingの書類一式
+- **Subject:** Running and improving
+- **Core question:** Does our goal tell people what to do?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** A goal in money turned by an arrow into a goal in homes, with four checks hanging from it. Then three sheets of paper with one band, the same goal, running through all of them; the missing big plan is dashed.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

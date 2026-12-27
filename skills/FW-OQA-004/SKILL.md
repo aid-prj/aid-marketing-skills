@@ -3,10 +3,10 @@ name: fw-oqa-004-kaizen
 description: "Improve one work process in small steps after Masaaki Imai: standard, waste seen on site, small cycles, new standard. Use for daily operations that are slow, wasteful or uneven."
 ---
 
-# SKILL: FW-OQA-004 Kaizen v0.1.3
+# SKILL: FW-OQA-004 Kaizen v0.1.4
 
 ## F1 Header block
-FW ID: FW-OQA-004 | Framework: Kaizen, the continuous small-step improvement practice of Masaaki Imai | Author credit: Masaaki Imai, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-OQA-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-004 | Framework: Kaizen, the continuous small-step improvement practice of Masaaki Imai | Author credit: Masaaki Imai, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-OQA-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text of Imai's is held for this line. The basis is the Kaizen Institute's own published articles (the Institute Imai founded) cross-checked against independent published summaries of Kaizen: The Key to Japan's Competitive Success (1986) and Gemba Kaizen (1997); the books' bibliographic identity was verified from the Google Books record. Every framework element in this skill is marked SECONDARY in the Master, nothing is presented as Imai's verbatim words, no direct quote of his is used, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a kaizen plan for one named process, specified at F3. It settles the baseline standard (or records that none exists and writes the observation step first), lists waste from observation at the actual workplace, designs small PDCA improvement cycles with predictions and measurement contracts, standardises adopted gains in writing with a named checker, and names the participation forms used. It does not deliver large one-off changes, purchases, or reorganisations; it does not design just-in-time, jidoka, or 5S programmes; it never scores or ranks a person. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, standard writing, small trials, measurements, and standardisation steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the process and observe it at the actual workplace as actually run. Write the current standard, or record 標準なし and write the observation and writing step first (who observes, when, who signs the written standard); no cycle is designed for a process with no baseline. From the observation, list the waste with its facts; anything unobserved is marked 推測 with its observation step. Choose the first improvement with the people who do the work: small, low-cost, using what is at hand. Write the cycle: plan with a prediction and the baseline measure, the small trial scope and window. Run the trial, recording the process facts during it; check the measured result against the prediction under the measurement contract (target kept separate from observed). Act: adopt, adjust and retry, or abandon, with the reason stated. On adopt, write the new standard and name its checker and check timing; until that check passes the gain stays 定着が未完了. Repeat from step 2 on the new baseline: the loop has no end date, and a cycle that is abandoned is recorded with its reason, not deleted. Branches: the owner asks for a large one-off change instead, the output records the request, names it as the owner's separate decision outside kaizen, and does not relabel it; a step cannot be observed safely, its observation step is written with the safety reason and no waste is stated as fact for it.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Kaizen / カイゼン
+- **Subject:** Running and improving
+- **Core question:** Where is the waste in our daily work?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** One job as a bar of minutes; the waste rises out of the bar. Then a wheel (plan, do, check, act) that climbs from today's way to a better one, held by a wedge: the written rule.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

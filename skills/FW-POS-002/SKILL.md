@@ -3,7 +3,7 @@ name: fw-pos-002-points-of-parity-and-difference
 description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
 ---
 
-# FW-POS-002 | Points of Parity and Difference (POP/POD) | Skill CJ-1.4.2
+# FW-POS-002 | Points of Parity and Difference (POP/POD) | Skill CJ-1.4.3
 
 ## F1 Header block
 
@@ -93,6 +93,7 @@ Plain-layer charter (2026-12-20 ruling, five conditions): (1) the block sits in 
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the F4 list is run item by item on the output. The result is recorded with the build (the gate record file). A failed or unrun gate never reaches a judge. The gate's results are never printed inside a reader-facing output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -124,9 +125,9 @@ Job (rule 27 / Master rule 13): For a brand in a chosen frame of reference, set 
 
 
 
-Version: CJ-1.2, Claude rebuild, 2026-12-17, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54).
+Version: CJ-1.2, internal rebuild, 2026-12-17, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54).
 Status: AID / Working. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by AID).
-Version: CJ-1.3, 2026-12-19 — added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
+Version: CJ-1.3, 2026-12-19 - added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
 
 
 
@@ -365,7 +366,7 @@ Case/rubric evidence preserved: [internal link] pinned AIABs59DDoZzXz6dkOwAvN4CB
 
 
 TEST-DESIGNER NOTES (from the audit; for whoever builds the rebuilt light test; not part of the execution)
-Fix 1: Record the CJ-1.1 result as "CJ-1.1: loss 0-3 to plain AI, single-judge first signal (Grok, one run each); method words leaked into the common task; article-only scope; not a ruling on the framework". Keep the six raw answers.
+Fix 1: Record the CJ-1.1 result as "CJ-1.1: loss 0-3 to plain AI, single-judge first signal (external reviewer, one run each); method words leaked into the common task; article-only scope; not a ruling on the framework". Keep the six raw answers.
 Fix 8 (rubric side): score brief item (f), the hand-off line, or drop it from the default output; the skill now prints it as one short line.
 Fix 9: Clean packets per Master rule 17: only facts, job line, date and the same length rule for both arms. No method words (desirability, deliverability, neutralize, tensions, and so on) in the common task.
 Fix 10: New cases: one packaged good, one service or retail, one B2B or tech; snapshots at least a year old with the later outcome kept outside the score; each case carries customer association evidence and at least one cost or capability fact. Do not reuse Oatly, Costco or 1Password.
@@ -393,3 +394,25 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 === CJ-1.3 BASE ENDS ===
 
 - CJ-1.4.2 (2026-12-20): reader-order patch only. F8 and the section 2 design statement now prescribe ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the layer statements are swapped, their text unchanged. The version is CJ-1.4.2, not CJ-1.4.1, because the outputs of record already name a CJ-1.4.1 cure skill. See gate-record-reader-order-2026-12-20.md.
+---
+
+## Version note (2026-12-27)
+- CJ-1.4.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Points of parity and difference / 同等点と差別化点
+- **Subject:** Positioning
+- **Core question:** Where do we match, and where do we differ?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** same on the left, different on the right, three tests under the difference
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

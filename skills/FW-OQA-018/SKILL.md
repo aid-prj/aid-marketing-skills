@@ -3,7 +3,7 @@ name: fw-oqa-018-kanban-agile-marketing
 description: "Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and finishes few."
 ---
 
-# SKILL: FW-OQA-018 Kanban / Agile Marketing Sprints v0.1.0
+# SKILL: FW-OQA-018 Kanban / Agile Marketing Sprints v0.1.1
 
 ## F1 Header block
 
@@ -100,6 +100,7 @@ Order: ① まず3行 first; ② the full framework output, unchanged in substan
 ## F9 Internal self-check gate
 
 Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character exact), F4 (all seven self check items answered, failure behaviours applied), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -153,3 +154,25 @@ EL9 STATIK: the six step approach to designing the system, done with the people 
 - v0.1.0 (2026-12-20): first compiled skill for FW-OQA-018, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's §2S block and verified by extraction comparison at Gate 1; F4 is SC1 to SC7 from Master §13.1, run and recorded with the build, never printed in outputs.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-018` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Kanban / カンバン（仕事の流れの板）
+- **Subject:** Running and improving
+- **Core question:** Why don't we finish what we start?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** A real board: columns with limits, cards that go over the limit in red, the lines where work is promised and handed over. Then finished jobs as dots on a line of days, with the days we meet on a calendar.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,10 +3,10 @@ name: fw-oqa-011-billing-accuracy
 description: "Measure how often and by how much invoices are wrong in one period, rank the causes and check for unbilled work. Use when customers complain about bills or money is missing."
 ---
 
-# SKILL: FW-OQA-011 Billing (請求の正確さの測定) v0.1.2
+# SKILL: FW-OQA-011 Billing (請求の正確さの測定) v0.1.3
 
 ## F1 Header block
-FW ID: FW-OQA-011 | Framework: Billing, the measurement of billing accuracy (whether issued invoices match what was agreed and delivered, measured by count and by money, classified by cause, over a fixed window) | Author credit: no single author; the credit is the secondary basis line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-OQA-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-011 | Framework: Billing, the measurement of billing accuracy (whether issued invoices match what was agreed and delivered, measured by count and by money, classified by cause, over a fixed window) | Author credit: no single author; the credit is the secondary basis line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-OQA-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY basis throughout. Measure, "Measure billing: the B2B SaaS finance leader's guide to KPIs, accuracy, and revenue health" (2026), and Revenue Best Practices, "Invoice Accuracy: Measure Billing Error Rate by Cause" (2026), read first hand and cross-checked, with the accuracy formula confirmed against the Hyperbots glossary, "Billing Accuracy Rate". No primary or authored text exists for this practice and none is claimed; no direct quotes are used; no page numbers are claimed. Where the two lead sources disagree (a vendor target of above 99 percent against no standard rate), the Master follows the no-standard-rate source, and no benchmark appears in this skill as a standard.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a billing measurement for one period, specified at F3. It defines what counts as a billing error, computes the count accuracy rate and the dollar error rate with their numbers shown, builds the cause table ranked by money, reports the leakage check on its own line, and names the fix order or the record-keeping step. It does not set prices, write contracts, chase payment, state tax or legal requirements, choose billing software, or promise any accuracy level. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the recording, tagging, reconciling, and re-measuring steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Write the error definition down first, with direction recorded per error; no counting before the definition exists. Fix the period and the correction window, and state whether the read is early or settled. Count the invoices issued, the invoices corrected, and the billed total. Compute the count accuracy rate with its numbers shown; compute the dollar error rate only if every corrected amount is recorded, otherwise show the recorded partial sum and say the rate cannot be computed. Tag every correction with exactly one primary cause from the four labels, build the cause table by count and by dollars, state the untagged share, and stop the ranking where the untagged share could change the order. Run or record the leakage check by reconciling the period's delivery or work records against the invoice list, reported on its own line. Record disputes on their own line, never inside a rate, and time to invoice where the facts supply it. Decide the fix order by error dollars, each fix with an owner and a deadline; where the records cannot support a ranking, the decision is the record-keeping step that makes the next period measurable, named with its owner. Branches: corrections not recorded at all, the output specifies the correction record to keep and labels every rate not computable; the owner asks for one headline percentage, the output gives the two rates and the cause table anyway and states that one number cannot carry the decision.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Billing accuracy / 請求の正確さ
+- **Subject:** Running and improving
+- **Core question:** Which billing mistake should we fix first?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** 120 small sheets, six of them dark, and the causes ranked by money with a bar for how many and a bar for how much
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

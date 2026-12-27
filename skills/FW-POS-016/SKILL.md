@@ -3,10 +3,10 @@ name: fw-pos-016-zag-only-test
 description: "Test whether a brand can honestly say it is the only one that does something, after Marty Neumeier's Zag, and write its trueline. Use when a brand wants to be radically different."
 ---
 
-# SKILL: FW-POS-016 Zag (Radical Differentiation; the "Only" Test) v0.1.2
+# SKILL: FW-POS-016 Zag (Radical Differentiation; the "Only" Test) v0.1.3
 
 ## F1 Header block
-FW ID: FW-POS-016 | Framework: Zag, radical differentiation tested by the onliness statement | Author credit: Marty Neumeier, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-016 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-016 | Framework: Zag, radical differentiation tested by the onliness statement | Author credit: Marty Neumeier, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-016 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Marty Neumeier, Zag: The Number-One Strategy of High-Performance Brands (New Riders, copyright 2007; ISBN 0-321-42677-0), full text retrieved by the title plus pdf route and read first hand on 2026-12-20, including Checkpoint 6 (the onliness test, pages 65 to 69) and the good-different chart (pages 35 to 37). Published chapter notes were used as labelled cross-checks [P] only where the same point was first found in the held primary. No element of this skill rests on an unread source.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a differentiation decision for one named brand, specified at F3. It states the foundation five, runs the only test honestly, places the position on the good-different chart from customer reaction evidence, runs add or subtract, judges the existing name, and crafts the trueline. It does not design a logo or a campaign, does not create a new name, does not set prices, and never presents a claim a competitor can also make as a passed onliness. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, competitor checks, and alignment steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 State the foundation five, each with its evidence state: who you are (experience, credibility, passion), what you do in plain language, the vision as a vivid future picture, the wave (the trend powering the business), and the brandscape (who else competes, and who ranks first, second, and third in customers' minds). List what every rival claims; the shared claims are the zig. Draft the brief onliness sentence and apply the only test: brief, the word ONLY, and true against every named competitor. On a pass, expand to the six field form (WHAT, HOW, WHO, WHERE, WHY, WHEN), marking any field the facts do not supply as 未確認. On a failure, write the failure plainly, list every competitor who could make the same claim, and write the shift direction; never rescue the sentence by narrowing the category until the claim is trivially true, and never by deleting a rival. Place the position on the good-different chart from customer reaction evidence, reading comments by pattern: praise with nothing to dislike points to good but not different; strange or offbeat comments beside real want point toward good and different; a difference customers equate with bad fails. Run add or subtract over the full list of current and planned offerings and elements: keep what strengthens the onliness, sacrifice what undermines it, erring on the side of sacrifice. Name the community (who gives, who gets) and the enemy. Check the existing name against the book's seven criteria, judging only what the facts allow. Craft the trueline from the passed onliness only: one proposition, no commas or "ands" joining claims; derive a tagline separately and only where the case asks for customer facing wording. Choose the touchpoints where the brand can win and refuse the rest. Set the continuation conditions: loyalty to existing customers first, extensions that reinforce the brand's meaning only, portfolio protection against contagion, confusion, contradiction, and complexity, and the renewal timing that follows the brand's current state (scissors, rock, paper). Branches: the owner asks for a claim a competitor can also make, the output records the request, names the rival who can claim it, and does not write it as an onliness; a foundation point cannot be settled from the facts, it is written 未確認 with the check that would settle it, and the onliness built on it is marked provisional.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (7 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Zag (the "only" test) / ザグ（「唯一」のテスト）
+- **Subject:** Positioning
+- **Core question:** Can we honestly say we're the only one?
+- **Template slide count:** 7
+- **Visual layout and drawing structure:** the only sentence with blanks, a four-box chart, and five supports above and four actions below the one difference
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

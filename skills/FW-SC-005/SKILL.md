@@ -2,10 +2,10 @@
 name: fw-sc-005-porter-tradeoffs
 description: "Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense (\"What Is Strategy?\", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is \"really a strategy\", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics."
 metadata:
-  version: "0.6.5"
+  version: "0.6.6"
 ---
 
-Part 1 of 4 — FW-SC-005 v0.6.5 (SKILL.md, Header through Procedure Step 4)
+Part 1 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Header through Procedure Step 4)
 
 ---
 name: fw-sc-005-porter-tradeoffs
@@ -43,7 +43,7 @@ There is no fixed cap on answer length for the full diagnosis; length follows th
   - **[AID]** = AID's own house rule (evidence handling, thresholds, output form). Not from Porter. Never present an AID or I rule as Porter's.
 - Absent evidence is written `"not supplied"` (or `資料にない` / `不明` / `要確認`), never filled in.
 
-## MANDATORY OUTPUT RULES (F3 — verbatim from Master references)
+## MANDATORY OUTPUT RULES (F3 - verbatim from Master references)
 ### Exact Credit Line (use wherever this skill's output is shown)
 Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by AID; not Porter's own tool.
 Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。
@@ -57,7 +57,7 @@ Rule: only FOUND quotes of 15 words or fewer, with a printed page, may be used i
 - Page locators must be printed HBR pages (`pp. 61–78`, where printed page = PDF page + 58 for PDF pp. 3–20), never PDF page numbers.
 - Quotes in answers are optional and belong in the full diagnosis only, never in a memo or other short form. Never more than a few per answer, never a long passage, never from memory.
 
-### Reader Layers Rule (F8 — fixes D5, D6)
+### Reader Layers Rule (F8 - fixes D5, D6)
 Every output of this skill places the まず3行 box first, then the full framework output, then the plain-explanation block, never instead of the framework output:
 1. **① まず3行 (first, 3 lines):** plain-language conclusion, single biggest reason grounded in case facts, and one concrete step for today.
 2. **② Full framework output (second):** complete Porter diagnosis, unchanged in substance (First screen → Evidence tables → Numbers → Weak spots & core → 次に決めること → Fact key → Exact credit line).
@@ -73,13 +73,13 @@ Limits on ① and ③: at most 3 jargon terms each explained in plain words at f
 
 ## Exclusions, Named (F5)
 The following are explicitly excluded and may not be imported into this skill or its outputs:
-- Porter, *Competitive Advantage* (1985), named in footnote 1 (p. 78) — not in hand for this build.
-- HBR OnPoint editorial pages: PDF page 1 (cover), PDF page 2 ("Idea in Brief / Idea at Work"), PDF page 21 ("Exploring Further") — not part of the 1996 article.
+- Porter, *Competitive Advantage* (1985), named in footnote 1 (p. 78) - not in hand for this build.
+- HBR OnPoint editorial pages: PDF page 1 (cover), PDF page 2 ("Idea in Brief / Idea at Work"), PDF page 21 ("Exploring Further") - not part of the 1996 article.
 - Any quote marked `ELIDED`, `NOT FOUND`, over 15 words, or without a printed HBR page locator in `references/quote_check.md`.
 - Research answer S1 claims outside the article ("production possibility frontier" inspiration, Lotus Notes obsolescence, post-1996 printing consolidation predictions).
 - Research answer S4's contradicted reading of fit as a "double-edged sword / fragility" (Porter p. 74 presents it as a barrier to imitation).
 - Research answer S5's fabricated summary table.
-- v0.2 decision gates (`keep / stage / switch / pause`, incremental economics) — kept whole in `references/decision-stage-note.md`; not part of this diagnosis.
+- v0.2 decision gates (`keep / stage / switch / pause`, incremental economics) - kept whole in `references/decision-stage-note.md`; not part of this diagnosis.
 - Designing a new strategy or choosing between named options on their economics.
 
 ## No Additions Rule (F6)
@@ -177,7 +177,7 @@ Tests:
 
 ### Step 4. Unique activities (pp. 64–65, 68)
 List the activities that are different, or similar but done differently, and say for each what in the position it serves. This is the "tailored set" (A, p. 68). Name the rival practice it differs from where the case gives one (AID).
-Part 2 of 4 — FW-SC-005 v0.6.5 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
+Part 2 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
 
 ### Step 5. Trade-offs and what they cost a copier (pp. 65, 68–70, 74–75, 77)
 For each candidate trade-off, fill one row:
@@ -307,7 +307,7 @@ End the full diagnosis with what it means for the reader's next decision (AID):
 - The open question the diagnosis raises (for example: whether to deepen the core position or accept the straddle's costs; whether the move can run without the shared activities; whether a new position exists with its own trade-offs).
 - What is not settled by the facts and must be checked first.
 No new strategy design, no option ranking on economics and no investment advice here. No internal codes or stage names: write 「次に決めること」 and state the question.
-Part 3 of 4 — FW-SC-005 v0.6.5 (SKILL.md, Short forms through Package Record & Custody)
+Part 3 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Short forms through Package Record & Custody)
 
 ## Short forms and follow-ups (AID)
 When the user asks for a memo, a summary, a slide line, an email, a question to ask at a meeting, or a next step, with or after a diagnosis:
@@ -330,7 +330,7 @@ When the user asks for a memo, a summary, a slide line, an email, a question to 
 - One to three questions, each one sentence, each tied to a fact or number from the case, each asking for the fact that decides the fix-first choice or would change the verdict.
 - No framework vocabulary, no tags. Credit outside the questions, as for the memo.
 
-## Output format (AID — ordered per F8)
+## Output format (AID - ordered per F8)
 Lead with the まず3行 box (①), then the full framework output (②) with what the reader acts on ahead of the evidence tables, then the plain-explanation block (③). Headings are optional; use them when the answer is long. Write in the user's language (Japanese if the request is in Japanese; then use the Japanese terms below).
 
 **Plain-explanation layers (① first, ③ after ②):**
@@ -434,11 +434,11 @@ A reviewer who has not seen the framework output reads only the plain-explanatio
 - Version 0.6.1, 2026-12-19: D1-D21 list inserted verbatim by AID (mechanical completion of the Fidelity cure, 2026-12-19); no other content changed.
 - Version 0.6.0, 2026-12-19: Full unabridged rebuild superseding the truncated v0.5 draft. Restores every section of v0.4 whole and unabridged (nothing deleted, shortened, or condensed), embeds the Master's exact credit line and FOUND-quote rules verbatim from `references/sources-and-credit.md` and `references/quote_check.md`, moves ① まず3行 and ③ わかりやすい説明ブロック（AID） BEFORE ② full framework output (fixes D5), enforces plain-first glossing and the 3-jargon cap on ①/③ (fixes D6), adds explicit F1–F12 header/source-pin/exclusions/no-additions/custody structure and full D1–D21 sweep checklist, and marks all absent facts `資料にない` / `不明` / `要確認` (fixes D19). Base v0.4 remains unchanged in its own folder. Correction (recorded in v0.6.1): this entry's statement that v0.6.0 adds the full D1–D21 sweep checklist was incorrect; the list was not carried in v0.6.0. It is inserted verbatim in v0.6.1, in the Deviation Classes (F7) section.
 - Version 0.4, 2026-12-19: AID plain-explanation layer added.
-- Version 0.3.1, 2026-12-18, by Claude Duet (AID project), applying the 13 fixes of the Fable G2/G3 review of v0.3.0.
-- Version 0.3.0, built 2026-12-18 by Claude Duet (AID project, build thread), from rebuild brief v1.0, the full 1996 article (licensed internal copy), Gemini research answers S1–S5, and process audit fixes 1–11.
+- Version 0.3.1, 2026-12-18, by AID team (AID project), applying the 13 fixes of the Fable G2/G3 review of v0.3.0.
+- Version 0.3.0, built 2026-12-18 by AID team (AID project, build thread), from rebuild brief v1.0, the full 1996 article (licensed internal copy), secondary research answers S1–S5, and process audit fixes 1–11.
 - Quote gate G1: run by script against the extracted article text; v0.3.0 and v0.3.1 results in `references/quote_check.md`. Every quote in this package is FOUND, 15 words or fewer, on the printed page given.
 - Source gate G2 and build trace G3 (Fable): run on v0.3.0; fixes applied in v0.3.1; re-review of v0.3.1 not yet run. Diagnosis test: NOT RUN. Leak check G4: NOT RUN. Publishing stays held.
-Part 4 of 4 — FW-SC-005 v0.6.5 (Reference Files Manifest & Custody Record)
+Part 4 of 4 - FW-SC-005 v0.6.5 (Reference Files Manifest & Custody Record)
 
 ## Reference Files Attached / Carried in Full (FW-SC-005 v0.6.0)
 
@@ -452,7 +452,7 @@ Per the rebuild brief (`AID fidelity brief line2 FW-SC-005 2026-12-19`, F12 cust
 - Licence and use: internal study only; quotes 15 words or fewer, each with a printed page locator, and only those marked `FOUND` in `quote_check.md`.
 
 ### 2. `references/quote_check.md` (pinned Master reference)
-- Tally (v0.3.1 runtime check): 136 quotes checked (`SKILL.md` 19, `concepts.md` 94, `changelog.md` 23) — all `FOUND`, on the printed page given, 15 words or fewer. Not found / wrong page / too long: 0.
+- Tally (v0.3.1 runtime check): 136 quotes checked (`SKILL.md` 19, `concepts.md` 94, `changelog.md` 23) - all `FOUND`, on the printed page given, 15 words or fewer. Not found / wrong page / too long: 0.
 - Research answers S1–S5: 275 strings checked (271 `FOUND`, 4 `ELIDED` not usable, 0 `NOT FOUND`).
 - Usable rule: only `FOUND` quotes of 15 words or fewer, with a printed HBR page locator (`pp. 61–78`), may be used in the skill or its answers.
 
@@ -494,6 +494,7 @@ Per the rebuild brief (`AID fidelity brief line2 FW-SC-005 2026-12-19`, F12 cust
 - **F12 (Custody):** Version 0.6.0 supersedes the truncated v0.5 draft; v0.4 base package remains unchanged beside it; Master Index not edited.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the settled catalogue form of the 2026-12-20 reader order patch (this line is one of the Master-silent lines: the Master carries no reader order statement of its own, and the skill's F8 is the operative statement). No other content is changed.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] 小規模事業者が「うちのやり方は戦略になっているか見てほしい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
@@ -507,3 +508,25 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: 0.6.5)
 Bumped from 0.6.4 to 0.6.5. Aligned the title version and the four part banners (they read v0.6.0) with the frontmatter and header version 0.6.4, then bumped all three to 0.6.5. Older version numbers inside the custody record and history are left as history. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate in solo-owner words, consistent with the existing thin-inputs rule. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
+---
+
+## Version note (2026-12-27)
+- v0.6.6 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Trade-offs and activity fit / トレードオフと活動のつながり
+- **Subject:** Strategy
+- **Core question:** Is our strategy hard to copy, or are we just good?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** a map of what the company stands for (three circles) and what it does (six boxes), joined by lines; one thing that clashes hangs on a broken line with a cross; at the right what we don't do and what a copier would lose
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

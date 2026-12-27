@@ -3,10 +3,10 @@ name: fw-oqa-025-poka-yoke
 description: "Design simple devices that prevent or catch a mistake at the step where it happens, after Shigeo Shingo. Use for wrong orders, missed bookings or packing errors that keep coming back."
 ---
 
-# SKILL: FW-OQA-025 Poka-Yoke (Mistake-Proofing) v0.1.2
+# SKILL: FW-OQA-025 Poka-Yoke (Mistake-Proofing) v0.1.3
 
 ## F1 Header block
-FW ID: FW-OQA-025 | Framework: Poka-Yoke (mistake-proofing), the device layer of Shigeo Shingo's Zero Quality Control | Author credit: Shigeo Shingo, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-OQA-025 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-025 | Framework: Poka-Yoke (mistake-proofing), the device layer of Shigeo Shingo's Zero Quality Control | Author credit: Shigeo Shingo, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-OQA-025 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. This skill does NOT rest on a first-hand reading of Shigeo Shingo, Zero Quality Control: Source Inspection and the Poka-Yoke System (Productivity Press, English edition 1986), which is verified bibliographically only. Its basis is the ASEE paper by Ratan Kumar and Bill Watt, "Teaching Zero Quality Control Concepts in Mechanical Engineering Technology" (Session 1547, University of North Texas), read first hand in full on 2026-12-20, cross-checked against practitioner and reference summaries of Shingo's classification (SYMESTIC, Fabrico, HEFLO, Kaizumi, The Fabricator) and a review summary of the book (The Lean Suite), all agreeing on every point used. Nothing in this skill is presented as Shingo's verbatim words, no page number from the book is claimed, and no rule rests on a source read by only one of the basis documents.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a mistake-proofing device design for one named process, specified at F3. It lists the errors at each step, matches a detection method to each error, sets each device to stop the work or to warn with a named responder, places each device at the error's own step on every item, sets each device's verification, and carries the errors without devices openly as 未対応. It does not design the wider stop system (jidoka), does not offer training or reminders as countermeasures, does not add final inspection as a quality mechanism, and does not choose machines or vendors. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the error listing, device fitting, verification, and check steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -60,6 +60,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -72,3 +73,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the process and its steps. For each step list the errors that actually occur and those feared, each classified by kind (wrong part, missing part, wrong orientation, wrong count, skipped or out-of-order step), from observation of the step as run, or mark the step 未確認 and write the listing step first (who observes, over what period, who signs the list); a device is never designed for an unlisted error. For each listed error ask what physically changes, counts, or sequences when it occurs, and match the method: contact for a shape, size, position, or presence error; fixed-value for a count of parts or actions; motion-step for an order of steps. An error with no observable change, count, or sequence is recorded as not device-detectable at present and assigned to the successive checks and self-checks. Set the function: control wherever the step can stop or refuse; warning only with the reason and the named responder written, and never in control's wording. Place each device at the error's own step, in every item's path, acting at the moment of the error; where today's detection sits downstream, write the move as the design task. Set each device's verification: a deliberate wrong input test before use, a cycle, and an owner; a device that can be removed, covered, or bypassed unnoticed is recorded as a design gap. Write the residue: errors with no device stay 未対応 with a reason, an owner, and a review date, and the human checks that remain are named. Branches: the owner asks for a warning where a control is possible, the output records the request, the reason, and the responder, and states the device warns only; an error escapes despite a device, the record tells apart method mismatch, bypass, and unacted warning, and that cause is fixed and the device re-verified before the error is called covered again.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Poka-yoke (mistake-proofing) / ポカヨケ（ミスを防ぐ仕掛け）
+- **Subject:** Running and improving
+- **Core question:** What simple device would stop this mistake?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** a job in four steps, at each step the mistake and a sketch of the device that meets it; a bar = the work stops, a bell = someone is told, dashed = nothing yet
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

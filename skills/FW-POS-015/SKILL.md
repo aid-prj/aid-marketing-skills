@@ -3,10 +3,10 @@ name: fw-pos-015-differentiate-or-die
 description: "Choose one differentiating idea and its proof, after Jack Trout with Steve Rivkin, and screen out claims such as quality and service that do not differentiate. Use when a business says only that it is good."
 ---
 
-# SKILL: FW-POS-015 Differentiate or Die v0.1.2
+# SKILL: FW-POS-015 Differentiate or Die v0.1.3
 
 ## F1 Header block
-FW ID: FW-POS-015 | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-015 | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: partial primary plus secondary. Held primary: Trout with Rivkin, Differentiate or Die: Survival in Our Era of Killer Competition, Second Edition, John Wiley & Sons, 2008; the front matter, the complete Preface, the full Contents with printed page numbers, and the opening of Chapter 1 were read first hand. The four steps' standard wording and the three kinds of sacrifice rest on cross-checked published summaries of the book and are marked SECONDARY wherever this skill uses them; nothing secondary is presented as the author's verbatim words, and no direct quote in a run comes from a secondary source.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a differentiation decision for one named offering, specified at F3. It states the category context, chooses ONE differentiating idea on a named route from the book's chapter map, screens out the claims the book refuses as differentiating ideas, assembles the credentials, aligns every communication on the one idea, names the sacrifice as the owner's decision, and sets the maintenance check. It does not design products, prices, advertisements, names, or logos; it does not run market research; it never promises a sales, price, or survival effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the context gathering, credential gathering, and alignment and maintenance checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 State the category and the competing set from the case facts; write what buyers compare and what competitors already say. If the category or the set is not supplied, stop at the context: the output is the context-building step (who gathers competitors' current claims, by when), and no idea is chosen. Generate candidates from the offering's real facts, each tagged with its route (being first, attribute ownership, leadership, heritage, market specialty, preference, how it is made, being the latest, hotness); a route the facts cannot support is recorded as unavailable. Screen every candidate against the non-differentiators by name (quality, customer orientation, creativity, price, breadth of line); a screened-out candidate stays in the output as rejected, with its reason. Choose ONE surviving candidate and state it as a customer benefit. If two survive and the facts cannot separate them, carry both as candidates and name the separating evidence as the next step; never pick by taste. Assemble the credentials from the case facts; anything missing is 裏づけが未確認 with a gathering step and an owner, and the idea is provisional until the credentials hold. Align communication: list the touchpoints from the case facts, state how each reflects the one idea, and list expressions that fight the idea as to be stopped. Name the sacrifice (product, attribute, or target; typology marked SECONDARY in the Master) as the owner's decision, or record the owner's reasoned refusal and what protects the idea instead. Set the maintenance check: date, owner, and the two reopening events (a competitor matching the claim; a proposal to widen the line or the target). Branches: the owner insists on a screened claim as the idea, the output records the request, states the framework's refusal with its reason, and offers the strongest surviving candidate; it never relabels the screened claim. A founding year, a first, or a leadership fact the case does not supply is never used; the route is recorded as unavailable.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Differentiate or Die / Differentiate or Die
+- **Subject:** Positioning
+- **Core question:** What can we say that nobody else can?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** Four ideas fall on a sieve; what anyone could say stays on it, one falls through to the single difference. Then that one idea as a beam on three proofs, with every place customers meet us growing out of it.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

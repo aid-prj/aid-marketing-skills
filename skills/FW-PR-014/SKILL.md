@@ -3,10 +3,10 @@ name: fw-pr-014-story-spine
 description: "Build a short story from true facts in Kenn Adams's eight lines, each caused by the one before. Use for founder stories, customer stories and short videos."
 ---
 
-# SKILL: FW-PR-014 Story Spine v0.1.2
+# SKILL: FW-PR-014 Story Spine v0.1.3
 
 ## F1 Header block
-FW ID: FW-PR-014 | Framework: Story Spine, the eight-sentence story exercise invented by Kenn Adams | Author credit: Kenn Adams, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-PR-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-014 | Framework: Story Spine, the eight-sentence story exercise invented by Kenn Adams | Author credit: Kenn Adams, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The basis is four published sources read first hand on 2026-12-20: the Houghton Mifflin Harcourt lesson "Create a Story Spine"; a WCMU Public Media interview in which Kenn Adams himself states the eight starters and the exercise's purpose; The Improv Archive's Story Spine record; and Improwiki's Story Spine record. Adams' book, How to Improvise a Full-Length Play: The Art of Spontaneous Theater (Allworth Press), is held only for its Preface and Introduction; its Story Spine chapter is a HOLD and no element of this skill rests on it. No element is presented as Adams' verbatim book words. Variant starters in circulation (Until one day for line 3, And ever since that day for line 8, and a Pixar course moral line) are recorded in the Master and are not substituted for Adams' own form.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a checked eight-line spine for one named story, specified at F3. It sorts the supplied facts, writes the eight lines, checks each middle line for causation, checks the resolution against the disruption and the closing state against the opening routine, and checks every line against the supplied facts. It does not write the finished article, post, or page built from the spine; it does not promise the story any effect; it never uses a customer's story without the agreement recorded in the case facts; it never imports another narrative framework. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as fact recording, owner choices named as the owner's, and re-checks of the lines. There is no other addition layer in this skill.
 
@@ -59,6 +59,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -71,3 +72,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Sort the supplied facts into the six slots (character and setting; ordinary state; disruption; consequences in order; resolution; present state); mark every empty slot 【要確認】 and name what the owner must supply. Write lines 1 and 2 from the facts, one sentence each, with the prescribed starters in their Japanese form (the English originals are named in the output specification). Write line 3 as the one specific disruption; where the facts hold several candidate events, the owner chooses which story is being told and the skill never merges two disruptions into one line. Build the chain by asking, for each supplied consequence, what caused it; a consequence enters a Because line only when its cause is the line directly before it, and an event that merely followed is listed in the causal check as not connected, with the reason. Write line 7 as the event that settled the disruption and check it against line 3 before writing line 8. Write line 8 as the present ordinary state and state how it differs from line 2; no statable difference means the spine is recorded as unfinished. Run the fact check line by line; unsupported content leaves the lines and enters the 【要確認】 list. Branches: the owner prefers an ending the facts do not support, the output writes the factual ending and records the preferred one as 【要確認】; the material has no disruption, the output says it is not yet a story and returns the slot list instead of forcing one.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-PR-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Story Spine / ストーリー・スパイン
+- **Subject:** What to say
+- **Core question:** How do we tell our story, line by line?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** eight lines down a spine, heavy arrows for cause, two brackets that tie 3 to 7 and 2 to 8
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

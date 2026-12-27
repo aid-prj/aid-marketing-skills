@@ -3,19 +3,19 @@ name: fw-sc-006-structural-move-appraisal
 description: "Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or a standard. To diagnose the industry first, use FW-DIA-001."
 ---
 
-# FW-SC-006 — Five Forces as Strategy (Porter): Structural move appraisal — skill v0.7
+# FW-SC-006 - Five Forces as Strategy (Porter): Structural move appraisal - skill v0.7.1
 
 ## Header block (F1)
 - **FW ID**: FW-SC-006
 - **Framework name**: Five Forces as Strategy (Strategy Core). Runtime name: five-forces-as-strategy (Structural move appraisal).
 - **Author credit (exact form prescribed by the Master)**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E. This is an AID structural-appraisal application, not a new Porter framework.
-- **Skill version**: v0.7 (2026-12-20, AID rebuild build under an AID decision of 2026-12-20 that AID does all Gemini tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 — custody record at the end of this file).
+- **Skill version**: v0.7 (2026-12-20, AID rebuild build under an AID decision of 2026-12-20 that AID does all secondary model tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 - custody record at the end of this file).
 - **Master**: Master v1.3 (2026-12-19).
 - **Status**: BUILT, UNTESTED. Fidelity self-check passed by the builder (record in the sweep log below). Quality judging has not run on this version.
 - **Job (one line)**: Given a dated industry diagnosis and a specified move, appraise how that move could change structural pressures and the focal firm's retained margin relative to current policy.
 
 ## Source pin and evidence labels (F2)
-- **Pinned source**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E; English; no translation used. The exact 19-page reprint PDF the Master pins (IBM-hosted) is (Porter-2008-The-Five-Competitive-Forces-That-Shape-Strategy-HBR.pdf, 420,255 bytes; verified 2026-12-20 by pdfinfo page count and pdftotext read of the title page, reprint number and closing pages — see source-audit-2026-12-20.md).
+- **Pinned source**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E; English; no translation used. The exact 19-page reprint PDF the Master pins (IBM-hosted) is (Porter-2008-The-Five-Competitive-Forces-That-Shape-Strategy-HBR.pdf, 420,255 bytes; verified 2026-12-20 by pdfinfo page count and pdftotext read of the title page, reprint number and closing pages - see source-audit-2026-12-20.md).
 - **Locators** use the reprint's printed footer numbers. Printed p.14 is the 15th PDF page; printed pp.11–16 correspond to PDF pages 12–17. Do not confuse these with the magazine edition's page numbers.
 - **Evidence labels**: [A] author statement; [C] author-reported case; [I] analyst inference; [P] provisional or pending source pointer; [AID] AID design or policy. Absent evidence is written “author does not say” (about the source) or “not supplied” (about a case), never filled in.
 - Every sourced rule carries its locator. Verbatim quotations are at most 15 words and are verified against the held PDF before use (Gate 1 record in the sweep log).
@@ -23,12 +23,12 @@ description: "Judge whether one planned move would change an industry's five for
 ## Master settlement (sequenced step 1, recorded before the build)
 1. **Master of record**: Master v1.3. A fresh Drive export taken for this build is byte-identical to the working copy used (method: drive files export to text/plain, then cmp).
 2. **Boundary rule (E9)**: the Master's later source-backed supplement corrects the inherited v0.2 wording. The governing rule is the supplement's A-S5, anchored to the “Defining the Relevant Industry” sidebar at printed p.14 (verified against the held PDF: the sidebar stands on PDF page 15, and its operative words are that if industry structure “differs markedly” the products “may be best understood as separate industries”): a substantial difference in any one force, together with differences extending beyond that force, raises a tentative boundary question; it does not mandate a split, and no numerical threshold or “more than one or two forces” test applies. The base v0.4 runtime already states the rule in this corrected form (its step 1 and its provenance note on E9), so the runtime is carried unchanged on this point; the superseded wording survives only as history inside the Master.
-3. **Output specification**: the Master states one finished-output spec in three places — Part 2 (the finished-output fields), Part 13 (the runtime output rule), and the base runtime's return rule. They are consistent, and all three are carried verbatim in the F3 section and the Runtime section below. An output carries every Part 2 field; a field the evidence cannot support is held as unresolved, never dropped, and never filled by invention.
+3. **Output specification**: the Master states one finished-output spec in three places - Part 2 (the finished-output fields), Part 13 (the runtime output rule), and the base runtime's return rule. They are consistent, and all three are carried verbatim in the F3 section and the Runtime section below. An output carries every Part 2 field; a field the evidence cannot support is held as unresolved, never dropped, and never filled by invention.
 4. **Self-check list**: the Master's check list is the Part 6.3 invariants V1–V6 together with the Part 13.1 five release checks; the base runtime's closing check is the same list in runtime form. All are carried verbatim in the F4 section and the Runtime section. No item is added and none is dropped.
 5. **Case discipline**: the Master's published cases (Paccar, music labels, Sysco, IBM PC) teach the model; they never establish adoption causality and never serve as assessment material. Paccar, Kenworth, Peterbilt and recognizable customized-truck analogues are teaching-only.
 6. **Holds inherited from the Master, recorded not resolved**: the Master's own independent quote audit and Model-2 extraction remain pending inside the Master. This skill claims nothing beyond the Master's evidence status; every quote the skill itself relies on was re-verified against the held PDF at this build (Gate 1 record).
 
-## MANDATORY OUTPUT RULES (F3) — the Master's output specification, verbatim
+## MANDATORY OUTPUT RULES (F3) - the Master's output specification, verbatim
 Master Part 2, Finished output (field table and blank template, word for word):
 
 [AID] Field | Type | Allowed unknowns | Dependencies | Next decision supported | Tag
@@ -43,7 +43,7 @@ Master Part 2, decision trail (word for word):
 
 [AID] Decision trail: every output value carries evidence ID, observation date, boundary, confidence, alternative interpretation and edge ID. Keep interview transcripts and calculations in reasoning notes; deliver the compact chosen option, decisive uncertainty and reopen trigger.
 
-Master Part 2, the minimal valid output and the polished invalid output (word for word; these fix the permitted shape — an output may leave forces honestly unresolved, and may never carry a summed score):
+Master Part 2, the minimal valid output and the polished invalid output (word for word; these fix the permitted shape - an output may leave forces honestly unresolved, and may never carry a summed score):
 
 [I] Minimal valid output, constructed: Nerin certified-container inspection, one port, next renewal cycle; scarce accredited inspectors are the decisive supplier exposure; remaining four forces recorded as unresolved with supporting questions; pilot cross-training after qualification review, no expansion commitment; reverse if a documented qualified-labor pool makes inspection capacity readily replaceable.
 [I] Polished INVALID output, constructed: “five-force score 4.2, therefore invest 40% more and gain 12% margin.” It has no permitted score scale, no economic bridge, no reaction path, and no evidence for either number; see E1 and E8.
@@ -81,7 +81,7 @@ Handoff discipline, Part 10 (word for word):
 
 [AID] Bound-by-Edges: a downstream price or channel change reopens E4/E5/E6; input redesign reopens E3/E7; material strategic expansion reopens E8 and any changed boundary. Preserve source, uncertainty and valid scope with every handed field; no stripped “high attractiveness” label is a valid handoff.
 
-## Mandatory self-check list (F4) — verbatim, complete, in the Master's order
+## Mandatory self-check list (F4) - verbatim, complete, in the Master's order
 Invariants V1–V6, Master Part 6.3 (word for word):
 
 [AID] V1: Is every force tied to the same explicit industry and period?
@@ -102,7 +102,7 @@ Release checks, Master Part 13.1 (word for word):
 
 The base runtime's closing check, the same list in runtime form, is carried word for word at the end of the Runtime section. This list is run at the end of every output (F9). Nothing may be added to it and nothing dropped.
 
-## Exclusions (F5) — named
+## Exclusions (F5) - named
 1. **FW-DIA-001 Five Forces diagnosis output (line 11)**: this skill appraises a supplied move against a dated diagnosis; it does not re-issue the diagnosis output, and it does not borrow the diagnosis skill's fields.
 2. **Sixth forces**: industry growth rate, technology or innovation, government, and complements are never forces; each is traced only through N, S, B, T and R (E0).
 3. **Scores and forecasts**: no summed force score, no force average, no attractiveness total, no margin percentage or ROI derived from a force label, no company-return forecast, no superiority claim.
@@ -129,27 +129,28 @@ Before answering, check: same comparator/scope/period; each material path tracea
 
 ## Rule reference and provenance (carried in full from v0.4, word for word)
 
-Rule reference and provenance — not extra cases
+Rule reference and provenance - not extra cases
 Framework credit: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” HBR January 2008, R0801E. This is an AID structural-appraisal application, not a new Porter framework. Primary reprint: printed footer p.6 is PDF page 7; p.14 is PDF page 15. Source-derived support is distinct from an AID workflow and from practical efficacy.
 Source capsule [A]: input-cost pressure harms margins when recovery is limited (p.6); reciprocal dependence and switching costs moderate supplier leverage, and buyer leverage differs from price sensitivity (pp.6–8). Competitive pressures affect prices, costs and investment; different rivalry bases have different economics (pp.6,8–9). Context factors work through the forces (pp.10–11). Shaping can redistribute value or enlarge the pool, provoke adverse feedback, and leave capture to bargaining (pp.14–16). Large differences in any force together with differences beyond it suggest, rather than require, distinct industries (p.14). These are paraphrases; no source illustration is reproduced.
 Rebuild source [I/AID]: Exact v1.2 Master, observed revision AIABs580sXmZAFrZ579riAfG-zxhMNAzpqZjofSCbsZbmWDP5ElUQ0aD4ciLiZ9ob8R4VarD67SYcwx8k1b4MqOXrg6F2Q4v5diG8JS_Cw4. Operative recovery uses source/element/mechanism and non-case operating records in Tab 1, especially M1/M3, E3/E4/E6/E8 and V2/V4–V6; Strategy precision revision v0.2 (t.q4dfec5cpyhg), A-S1/A-S4–6 and H1–3/H5–6; case-free P1/P2 correction for pagination and nonexclusive mechanisms. H4’s strategy-choice obligation is outside this job. Superseded E9 counts/automatic split and any unsupported old E7 association are not operative.
 Preserved repair [I/AID]: v0.2.1 active Rule reference and exact independent R1 applied-delta ruling. E7’s either-side activation, combined state, unchanged baseline, non-firing and unknown branches are preserved. E9’s conjunction, tentative status and printed p.14 locator are preserved. The receipt supports that earlier delta, not this rebuild’s performance or a new independent acceptance.
 AID design map: step 1 narrows H1/H2 to a fixed supplied move and comparator; steps 2–3 adapt H2/H3, M1/M3 and E8 to changed-driver and reciprocal-response appraisal. Steps 4–6 operationalize the Master’s price/cost/investment bridge, capability/cost dependencies and industry-versus-firm safeguard with a payment/service reconciliation. This reconciliation is an AID accounting safeguard, not a Porter equation. Step 7 adapts H6 to a reversal observation without choosing another strategy. Output categories, missing-data requests and checks are AID policy. The primary supports their economic motivation, not a measured universal causal effect.
-Owner boundary: Full tie correction, approved 16 December 2026 governs. This is the one core-20 Master rebuild, prepared after reported parity, without using prior case outputs, scores or judge reasoning as design input. The older parity-completes disposition is superseded. A future single retest uses three entirely fresh cases and Grok alone; another parity eliminates, only a substantive win ships, and a loss routes via another reader to Claude before changes. No run or judging is authorized in this preparation.
-Packaging: case-free by explicit owner instruction, so no worked pair or prior fixture is embedded. The Master and all earlier artifacts remain intact. This document and a separate fresh public-evidence packet/rubric are private Working preparation only. No model execution, external transfer, Gemini, publication, scheduling, ACL change, Index edit or final filing is performed. Static source alignment and readback do not establish lift or completeness.
+Owner boundary: Full tie correction, approved 16 December 2026 governs. This is the one core-20 Master rebuild, prepared after reported parity, without using prior case outputs, scores or judge reasoning as design input. The older parity-completes disposition is superseded. A future single retest uses three entirely fresh cases and internal reviewer alone; another parity eliminates, only a substantive win ships, and a loss routes via another reader to internal reviewer before changes. No run or judging is authorized in this preparation.
+Packaging: case-free by explicit owner instruction, so no worked pair or prior fixture is embedded. The Master and all earlier artifacts remain intact. This document and a separate fresh public-evidence packet/rubric are private Working preparation only. No model execution, external transfer, internal reviewer, publication, scheduling, ACL change, Index edit or final filing is performed. Static source alignment and readback do not establish lift or completeness.
 
 ## Reader layers (F8)
 Every delivered output follows the fixed order: ① まず3行 box first (three lines, plain words, no evidence tags and no rule numbers); then ② the full framework output, unchanged in substance, in the F3 fields; then ③ the plain-explanation block in the form the plain-explanation rule at the end of this file prescribes. Limits: at most 3 jargon terms in ① and ③, each explained at first use; one running example; one analogy at most; ① and ③ never claim more than ②.
 
 ## Internal self-check gate (F9)
 Before any output from this skill goes to judging, it is checked against F3 (every field present, holds explicit), F4 (the full list, run item by item), F5 (nothing excluded appears), F6 (no section beyond the spec) and F8 (layer order and limits). The result is recorded with the build. The gate is internal: its text never appears inside a delivered output. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## Test hooks (F10)
 The Master's Part 12 test pack (P00–P11, R01–R16) runs against this skill unchanged; the pack itself is never copied into the skill. Scored runs use only the cold cases named in the line's brief.
 
 ## Full-sweep log (F7: D1–D21 and Gate 1, recorded with this build)
-- D1–D4, D6, D14 (positioning-specific classes): not applicable to this framework's output form; checked — the output carries no positioning sentence, no compact-field expansion, and ①/③ explain every term they use.
-- D5: fixed by the F8 order — ① first, framework output second, plain block last.
+- D1–D4, D6, D14 (positioning-specific classes): not applicable to this framework's output form; checked - the output carries no positioning sentence, no compact-field expansion, and ①/③ explain every term they use.
+- D5: fixed by the F8 order - ① first, framework output second, plain block last.
 - D7: the credit line is the F1 form, character-identical to the base runtime's framework credit.
 - D8: every quotation in this skill was verified against the held R0801E PDF at this build (method: pdftotext of the archived PDF, whitespace-normalized substring search, printed-page mapping printed = PDF − 1): “New entrants” printed p.3; “higher prices” p.6; “forcing down prices” p.7; “similar function” p.8; “ceiling” p.8; “price discounting” p.9; “earnings before interest and taxes” p.5; “undermine” p.16; the “Defining the Relevant Industry” sidebar at printed p.14. All found at their Master locators.
 - D9: exclusions named in F5, including the sixth-force ban (E0) and Generic Strategies.
@@ -163,13 +164,13 @@ The Master's Part 12 test pack (P00–P11, R01–R16) runs against this skill un
 - D19: every fact in the outputs is a case fact or is marked as an inference or as not supplied; no number appears that the case did not supply.
 - D20: all three outputs use the identical field structure and the same completeness standard.
 - D21: no evidence tags, rule numbers or builder labels appear in ① or ③; tags appear only inside ②'s decision trail, where the Master puts them.
-- Gate 1 (prevention-pack section C): (1) F3 blocks character-compared against the Master — each block in the F3 and Elements sections is a programmatic extract of the fresh Master export, so the comparison is exact by construction and was re-verified by substring containment after assembly; (2) self-check count: V1–V6 = 6 of 6, Part 13.1 checks = 5 of 5, none added, none dropped; (3) section list compared against the Master's prescribed parts — the skill's sections are the template's F1–F12 parts plus the carried Runtime and Provenance, no others; (4) exclusions scanned against the Master's exclusions by name (Part 1 boundary, Part 6.4 non-links, Part 9 limits, supplement case exclusions). Gate 1 result: PASS by the builder's self-check.
+- Gate 1 (prevention-pack section C): (1) F3 blocks character-compared against the Master - each block in the F3 and Elements sections is a programmatic extract of the fresh Master export, so the comparison is exact by construction and was re-verified by substring containment after assembly; (2) self-check count: V1–V6 = 6 of 6, Part 13.1 checks = 5 of 5, none added, none dropped; (3) section list compared against the Master's prescribed parts - the skill's sections are the template's F1–F12 parts plus the carried Runtime and Provenance, no others; (4) exclusions scanned against the Master's exclusions by name (Part 1 boundary, Part 6.4 non-links, Part 9 limits, supplement case exclusions). Gate 1 result: PASS by the builder's self-check.
 
 ## Custody (F12) and changelog
 - v0.5 is a new version saved as a new Doc beside v0.4; v0.4 and the Master are untouched; the Master Index is not edited.
 - What changed from v0.4: the Master settlement is recorded (E9 correction made explicit with its corrected locator); the Master's output specification (Part 2 and Part 13) and self-check list (Part 6.3 and Part 13.1) are carried verbatim in dedicated F3/F4 sections; the element rows and the E0/E6/E9 edges are carried verbatim; exclusions are named in F5; the reader-layer order, the internal self-check gate and the test hooks are stated as F8/F9/F10; the sweep log is added. The v0.4 Runtime, its Rule reference and provenance, and its plain-explanation rule and check are carried in full, word for word. Nothing was removed, condensed or rewritten.
 
-Plain-explanation output rule (AID) — added in v0.4, 2026-12-19
+Plain-explanation output rule (AID) - added in v0.4, 2026-12-19
 Every output of this skill ends with a plain-explanation block (AID), placed after the full framework output, never instead of it:
 - 結論 (one sentence): what to do.
 - なぜ (2 to 3 sentences): the real cause, in everyday words.
@@ -178,5 +179,27 @@ Every output of this skill ends with a plain-explanation block (AID), placed aft
 No unexplained jargon. If a term is needed, explain it once in plain words. The block must say the same thing as the framework output: no new claims, no softening of the result.
 
 
-Plain-explanation check (AID) — added in v0.4, 2026-12-19
+Plain-explanation check (AID) - added in v0.4, 2026-12-19
 Plain-explanation check (AID): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
+---
+
+## Version note (2026-12-27)
+- v0.7.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Five Forces as Strategy / 戦略としてのファイブフォース
+- **Subject:** Strategy
+- **Core question:** Would this move leave us with more money?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** before and after: a line for each of the five forces from today to after one planned move; the line that falls is red
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

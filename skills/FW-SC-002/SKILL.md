@@ -3,7 +3,7 @@ name: fw-sc-002-playing-to-win
 description: "Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a business must choose a market and a way to win in it."
 ---
 
-# SKILL: FW-SC-002 Playing to Win (戦略の5つの選択) v0.5.0
+# SKILL: FW-SC-002 Playing to Win (戦略の5つの選択) v0.5.1
 
 ## F1 Header block
 
@@ -123,6 +123,7 @@ Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, onl
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -170,3 +171,25 @@ Gaps fixed:
 The credit line still names FW-SC-002 Master v1.0, as the Master prescribes; it was left character exact.
 
 Status: self-run simulated smoke test only. Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.
+---
+
+## Version note (2026-12-27)
+- v0.5.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Playing to Win / Playing to Win（戦略の5つの選択）
+- **Subject:** Strategy
+- **Core question:** Where will we compete, and how will we win?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** five stairs going down, each hanging from the one above; where to play and how to win are one shape and hold the answer; a broken line leads back up
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,10 +3,10 @@ name: fw-pos-010-strategy-canvas
 description: "Draw the value curves of a market and design a different one, after W. Chan Kim and Renée Mauborgne. Use when all rivals compete on the same things. To design the four actions with costs and tests, use FW-SC-008."
 ---
 
-# SKILL: FW-POS-010 Strategy Canvas / Value Curve v0.1.2
+# SKILL: FW-POS-010 Strategy Canvas / Value Curve v0.1.3
 
 ## F1 Header block
-FW ID: FW-POS-010 | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-010 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-010 | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-010 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, the authors' own published material read first hand on 2026-12-20: Blue Ocean Toolkit 2025 (Strategy Canvas pages 8 to 9, Four Actions Framework page 10) and the authors' official site excerpts from Blue Ocean Strategy (2015) and Blue Ocean Shift (2017), including the [yellow tail] ERRC grid and canvas reading. The full book text is not held, and no book page number is claimed. SECONDARY cross-checks (Umbrex, CaseAtlas) agree with the held primary and are never a locator in a run.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a strategy canvas for one named market: the competing factors with their evidence states, the as-is value curves on a stated relative scale, the convergence reading, the four actions dispositions in an ERRC grid, the to-be value curve judged on focus, divergence, and a compelling tagline, and the cost and value check. It does not run the Six Paths Framework, the Buyer Utility Map, or the strategic sequence; it sets no price, budget, product specification, or launch plan; it never promises demand, growth, or profit. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence checks and the owner's own choice between judged curves. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the market as buyers see it, the buyer group including noncustomers, the user's own offer, and the major players. List the competing factors in buyers' words, price included, each with its buyer evidence or a 未確認 mark and a checking step. State the relative scale first (what low and high mean on this canvas), then plot each player's level per factor with its evidence state; gaps stay gaps and no line is drawn through an unevidenced point as if known. Read the as-is canvas only after the curves are drawn: where shapes coincide, where they part, and what buyers are left comparing on. Before designing, check the factor list and reading against alternatives and noncustomers, and record what that check changed or that it changed nothing. Run the four actions over every factor and fill the ERRC grid; created factors must be new to the industry; a missing action is named as a weakness, never filled with a token entry. Draw the to-be curve on the same factors and scale, adding created factors as new; judge focus, divergence, and the tagline honestly, and return a failed test to the four actions, not to the wording. Run the cost and value check: what eliminate and reduce save, what raise and create cost, what stays 未確認; value innovation is never written as achieved over an unexamined cost side. Branches: no rival levels can be evidenced at all, the output delivers the factor evidence list and the user's own curve labelled partial and states the diagnosis is not yet possible; the decider asks for a curve higher than rivals on every factor, the output records the request and reports its verdict under the three tests and the cost check rather than relabelling it.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Strategy canvas / 戦略キャンバス
+- **Subject:** Positioning
+- **Core question:** How are we different from other companies?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** three lines across seven things buyers compare; ours leaves the others; then four boxes, cut on the left, add on the right
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

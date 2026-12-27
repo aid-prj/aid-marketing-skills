@@ -3,10 +3,10 @@ name: fw-pos-011-repositioning-the-competition
 description: "Decide whether and how to change what people believe about a rival with one fact they can check, after Ries and Trout. Use when no open position is left. It keeps to true, checkable statements."
 ---
 
-# SKILL: FW-POS-011 Repositioning the Competition v0.1.2
+# SKILL: FW-POS-011 Repositioning the Competition v0.1.3
 
 ## F1 Header block
-FW ID: FW-POS-011 | Framework: Repositioning the Competition, the challenger move inside positioning for when no creneau is left | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-011 | Framework: Repositioning the Competition, the challenger move inside positioning for when no creneau is left | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Al Ries and Jack Trout, Positioning: The Battle for Your Mind, 20th Anniversary Edition (McGraw-Hill, 2001), Chapter 8 read first hand in full. No element of this skill rests on an unread chapter, no printed page number is claimed, and Trout and Rivkin's Repositioning (2009) is not a source of this skill.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a repositioning decision for one named competitor in one category, specified at F3. It checks whether an open hole exists, states the prospect's current belief about the competitor, selects one undercutting fact the prospect can check against the competitor's own material, states the new belief that fact leaves behind, and places the challenger's own product in the space created. It does not write a better-than campaign, does not use an unverified fact, does not set prices, and does not design the challenger's product. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the precondition check, the fact verification, the wording check, and the decider's own decision named as the decider's. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Run the creneau check first: list the category's occupied positions from the material supplied and state whether an open hole exists, or mark it 未確認 and write the check as the first step; if a hole exists, redirect to filling it and do not design a repositioning. Name the one competitor whose position blocks the challenger, and state the prospect's current belief about that competitor in one sentence, with what supports it, or わからない. Select the one undercutting fact: a fact about the competitor's product, checkable by the prospect against the competitor's own label, price list, or published terms; verify it against that material before any wording is drafted; a fact with no such material is 保留 and unused. State the new belief the fact alone leaves behind, in one sentence, cut back to what the fact supports. State the challenger's place in one sentence: the product, and the one claim that is the counterpart of the new belief. Draft in the framework's order, the competitor and the fact first, the challenger's product after, then delete any benchmark or better-than wording. Put the lasting effect and the return exposure to the decider and record the acceptance before the run is treated as decided. Branches: the owner asks for a better-than campaign, the output records the request and states the requested form is comparative advertising, the framework's failed form, and does not relabel it; the fact is disproved or its material does not say what was claimed, the run is withdrawn and recorded as withdrawn, never quietly edited into a weaker claim.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Repositioning the competition / リポジショニング
+- **Subject:** Positioning
+- **Core question:** A strong rival won't move. Where do we fit in?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** One bar the rival fills in customers' minds. A single checkable fact goes in as a wedge, the rival moves left, and we stand in the room that opens.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

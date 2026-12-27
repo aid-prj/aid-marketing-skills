@@ -3,10 +3,10 @@ name: fw-sc-004-morioka-4s
 description: "Test one stated strategy on Tsuyoshi Morioka's four points: selective, sufficient, sustainable and synchronized with the company's strengths. Use as a quick check before resources are committed."
 ---
 
-# SKILL: FW-SC-004 Morioka 4S v0.1.2
+# SKILL: FW-SC-004 Morioka 4S v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-004 | Framework: Morioka 4S, the four criteria for testing whether a strategy is a good one (Selective, Sufficient, Sustainable, Synchronized) | Author credit: Tsuyoshi Morioka, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-004 | Framework: Morioka 4S, the four criteria for testing whether a strategy is a good one (Selective, Sufficient, Sustainable, Synchronized) | Author credit: Tsuyoshi Morioka, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Morioka (2016) is held. The Master's basis is four cross-checked secondary sources, recorded in source-gate-v2.md; every framework element in this skill is marked SECONDARY in the Master, no wording is presented as Morioka's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a four criterion test of one stated strategy, specified at F3. It judges whether the strategy distinguishes doing from not doing, whether its committed resources are sufficient for the situation, whether it can be maintained over the medium to long term, and whether it uses the company's own characteristics to advantage, and it rules whether tactics may proceed. It does not write the strategy, set the objective, choose tactics, or score the strategy. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the fixes and fact checks the verdicts call for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Write the objective and the goal from the case facts; a goal with no number or deadline in the facts is 未設定. Write the strategy in one sentence (who, what, how, where the committed resources go) with its not doing on the same line, or 未決定 where the facts state none. Judge Selective from the doing and not doing lists as stated; an unstated not doing is 満たさない. Judge Sufficient from the committed resources against what the situation requires, facts only; where either side is missing the verdict is まだ分からない and the missing side becomes a next check item, and insufficiency is never asserted on one side alone. Judge Sustainable over the strategy's own period and beyond the short term, naming any breaking condition the facts show. Judge Synchronized from the company's stated characteristics only; where none are stated the verdict is まだ分からない, and no strength is invented. Write the overall ruling mechanically from the four verdicts: any 満たさない means revise the strategy first; any まだ分からない means the named facts are checked first; only four 満たす verdicts allow proceed to tactics. For every failed or unknown criterion write the fix or the fact to check, with an owner and a deadline. Branches: the owner asks for tactics on an unpassed strategy, the output records the request, gives the verdicts and the ruling, and proposes no tactic; a revised strategy is retested as a new run and the old verdicts are never edited.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Morioka's 4S / 戦略の4S（森岡毅）
+- **Subject:** Strategy
+- **Core question:** Is this strategy ready to go?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** one plan goes through four checks into one verdict
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

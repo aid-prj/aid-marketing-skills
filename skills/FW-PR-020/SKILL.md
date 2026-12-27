@@ -3,10 +3,10 @@ name: fw-pr-020-contrast-affinity-visual-progression
 description: "Plan how the pictures of a scene or series build and release intensity through contrast and affinity, after Bruce Block. Use for videos, slide shows or image series that feel flat."
 ---
 
-# SKILL: FW-PR-020 Contrast, Affinity and Visual Progression v0.1.2
+# SKILL: FW-PR-020 Contrast, Affinity and Visual Progression v0.1.3
 
 ## F1 Header block
-FW ID: FW-PR-020 | Framework: Contrast, Affinity and Visual Progression (the Principle of Contrast and Affinity, visual progressions, and the three choices per visual component) | Author credit: Bruce Block, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-PR-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-020 | Framework: Contrast, Affinity and Visual Progression (the Principle of Contrast and Affinity, visual progressions, and the three choices per visual component) | Author credit: Bruce Block, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Bruce Block, The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media (Routledge, third edition, 2021), Chapters 1, 2, and 9 read first hand. Chapters 3 to 8 and Chapter 10 are not held and no element of this skill rests on them. No page claim is made beyond the printed pagination of the chapters actually read.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a visual structure plan for one named picture or sequence of pictures, specified at F3. It decides the story's intensity shape, the treatment of each of the seven visual components (constant, progression, or contrast and affinity), the contrast and affinity placements, the visual exposition, the visual climax, and the resolution. It does not write the story or the offer, does not prescribe a palette, a type scale, or a layout grid, does not teach shooting or editing technique, and never promises an audience reaction or a business result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the story deciding, state listing, and graph drawing steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Write the story graph first from the case facts: exposition, conflict, climax, resolution, with the intensity of each part. If the story cannot be stated, the output is the story deciding step with an owner, and nothing is designed. List the seven components and each one's current state in the piece as it stands; a component that cannot be judged from the material is written as unjudged. Choose per component: constant, progression, or contrast and affinity, each tied to a story beat; a component with no story motivation stays constant and is listed. For each progression write the start state and the end state and check the end lands at the climax. For each contrast write the two states contrasted and the exact place the spike sits; contrast is gathered at the climax, never spread over the whole piece. Write the visual exposition: the rules the opening establishes; no component is given a meaning later that the opening never set up. Build the visual climax on the story climax with the fewest components that carry it, naming the components deliberately held constant at the peak. Build the resolution: which components return to affinity, and to which states. Draw the graphs, story on top, one graph per changing component below, constants as a list, and state the recheck of the finished piece against them. Branches: the client asks for maximum impact everywhere, the output records the request and states that contrast everywhere leaves no peak and contradicts the framework; the piece is a single still picture, the plan is written for one frame, with the build arranged inside the frame in the order the eye moves, and the output says so.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-PR-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Contrast and affinity / コントラストとアフィニティ（画面の強さ）
+- **Subject:** Making it
+- **Core question:** What should change on screen at the big moment?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** the story as a thin curve, seven lines under it on the same time line, the light row as four screens that go black at the big moment; then four pictures, one with strong contrast
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

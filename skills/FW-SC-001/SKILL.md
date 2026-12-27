@@ -2,7 +2,7 @@
 name: aid-ficc-strategy-quadrant
 description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
 metadata:
-  version: "1.3.3"
+  version: "1.3.4"
 ---
 
 ## Changelog
@@ -173,13 +173,13 @@ The following are strictly FORBIDDEN in every output of this skill:
 ### Step 6. Close the loop & execute mandatory audits (E1–E7, V1–V5, Per-Field Source-and-Claims)
 
 * Close the last arrow, T → C 「購入・検討する」 (E4): does this target in fact buy or consider the source chosen in Step 2? Keep purchase evidence, consideration evidence and assumption apart. If the target does not buy or consider that source, change Step 2 or Step 5.
-* Walk all four arrows forwards with FICC's labels and audit E1–E7 (status: holds / holds if [named condition] / broken, so [choice] was changed to [new choice] / unknown — [conditional answer + settling observation]):
+* Walk all four arrows forwards with FICC's labels and audit E1–E7 (status: holds / holds if [named condition] / broken, so [choice] was changed to [new choice] / unknown - [conditional answer + settling observation]):
    * E1 (C → R 「模倣できない」, constrains): If the relevant alternative set changes, non-imitation must be rechecked.
    * E2 (R → B 「提供可能にする」, enables): If a required capability changes, feasible benefit scope must be rechecked.
    * E3 (B → T 「欲求を刺激する」, must-match): If the proposed outcome changes, recipient desire must be rechecked.
    * E4 (T → C 「購入・検討する」, defines): If the chooser or purchase context changes, considered options and revenue sources must be reopened.
    * E5 (P → {C,R,B,T}, defines): If substantive purpose changes, review interpretation of all four elements without rewriting unchanged facts.
-   * E6 (enterprise context → business configuration, must-match): If parent strategy or portfolio meaning changes, recheck business-level alignment (or state not applicable — single autonomous layer).
+   * E6 (enterprise context → business configuration, must-match): If parent strategy or portfolio meaning changes, recheck business-level alignment (or state not applicable - single autonomous layer).
    * E7 (portfolio context → starting element, sequence): Confirm whether discovery starting point followed portfolio context and decisive uncertainty.
 * Evaluate V1–V5 Invariants (Yes / No / Hold):
    * V1: Does one explicit scope and horizon govern the whole map?
@@ -253,7 +253,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 | T |  |  |  |  |  |
 
 8. **Required Verdict Block (MANDATORY):**
-   * Overall Strategy Verdict: PROVISIONALLY COHERENT — COMMIT WITH CONDITIONS / COHERENT — READY TO EXECUTE / HOLD — DECISIVE GAP OR OWNER CONFLICT (choose one).
+   * Overall Strategy Verdict: PROVISIONALLY COHERENT - COMMIT WITH CONDITIONS / COHERENT - READY TO EXECUTE / HOLD - DECISIVE GAP OR OWNER CONFLICT (choose one).
    * Strongest Link: name edge ID + one-line reason.
    * Weakest / Most Likely to Break Link: name edge ID + condition + smallest settling observation.
    * Decision Confidence (plain words): High / Medium / Low + one-line reason.
@@ -276,7 +276,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
    * To Brand Holotype (by 音部大輔): P, T (by 欲求 & situation), B, R (+ non-imitation reason), C, each with status and conditions.
    * To Perception Flow Model (by 音部大輔：note explicitly that any PFM intake mapping is an unverified AID proposal): T & situation, starting state (what they buy/consider now), B & 欲求 to stimulate, desire evidence in hand, arrow most likely to break, sales objective & gap arithmetic.
    * To Objective Setting: the implied objective in the case's own units with arithmetic.
-13. **Plain-Explanation Block (AID) — ALWAYS LAST, NEVER INSTEAD OF SECTIONS 1–12:**
+13. **Plain-Explanation Block (AID) - ALWAYS LAST, NEVER INSTEAD OF SECTIONS 1–12:**
 Must have exactly these four parts, with zero unexplained jargon:
    * 結論 (1 sentence): what to do.
    * なぜ (2 to 3 sentences): the real cause, in everyday words.
@@ -284,14 +284,14 @@ Must have exactly these four parts, with zero unexplained jargon:
    * スタッフへの伝え方 (2 to 3 sentences the reader can say as is, to staff or a boss).
 (Translate or explain any needed term once in plain words using: パーパス／大義→何のためにやるか, 競合・収益源→売り上げは誰の財布から来るか, 独自機能・資源→ライバルにまねできない自分の店だけの強み, ベネフィット→お客さんが受け取る良いこと, ターゲット→その良いことがほしくてたまらない人, 欲求→ほしくなる気持ち, 模倣できない→ライバルが簡単にはまねできない, リンク監査→つながりの点検, ポートフォリオ→店や事業の集まり全体. Say the same thing as Sections 1–12: no new claims, no softening, and keep unknowns explicit in plain words.)
 
-## Internal Self-Check Gate (MANDATORY — Execute Before Presenting Output)
+## Internal Self-Check Gate (MANDATORY - Execute Before Presenting Output)
 
 Before returning any output, run this gate internally on your draft:
 
 1. Draft the complete output following all 13 Mandatory Sections in exact order.
 2. Check every fatal and checklist item one by one:
    * SC-1 (Stay in job): Commits to one strategy (no hedging/"could"); no unasked budgets, media plans, creative, schedules, or causal lift forecasts.
-   * SC-2 (Purpose & scope — SC001-OUT-01): Explicit layer/horizon; P is a condition in the world (not a slogan/number), marked authorised or proposed, tested with all 4 questions, distinct from B, shown to change market/competitor reading (E5).
+   * SC-2 (Purpose & scope - SC001-OUT-01): Explicit layer/horizon; P is a condition in the world (not a slogan/number), marked authorised or proposed, tested with all 4 questions, distinct from B, shown to change market/competitor reading (E5).
    * SC-3 (Four concrete choices：SC001-OUT-02): C names whose spend is taken (outside category checked); R is concrete and non-imitation argued against C; B is customer outcome (not function); T is defined by 欲求 and situation (not demographic alone; payer/user separated if different).
    * SC-4 (Mandatory Master Audits & Tables): Are ALL five previously missing elements physically present and completely filled?
       * [ ] E1–E7 Link Audit Table (Section 5)
@@ -299,9 +299,9 @@ Before returning any output, run this gate internally on your draft:
       * [ ] Per-Field Source-and-Claims Audit Table covering Scope, P, C, R, B, T (Section 7)
       * [ ] Required Verdict Block with verdict, strongest link, weakest link, confidence, reopening trigger (Section 8)
       * [ ] Final Summary Table covering P, C, R, B, T (Section 11)
-   * SC-5 (Numbers & provenance — SC001-OUT-04): Every case figure used or accounted for; arithmetic shown step-by-step; zero invented figures; needed numbers named for figureless links; plain-word provenance attached; no banned process codes in the strategic narrative.
-   * SC-6 (Gaps, option not chosen & hand-off — SC001-OUT-05): No bare "unresolved" / "needs research"; every gap has conditional choice + condition + smallest settling observation; weakest arrow named; option not chosen given; hand-off complete with PFM adapter labelled unverified.
-   * SC-7 (Plain-explanation check — AID): Read Section 13 alone as a small shop owner with zero marketing background: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match Sections 1–12 with zero new claims or softened unknowns? (4) Are all 4 parts present and jargon-free?
+   * SC-5 (Numbers & provenance - SC001-OUT-04): Every case figure used or accounted for; arithmetic shown step-by-step; zero invented figures; needed numbers named for figureless links; plain-word provenance attached; no banned process codes in the strategic narrative.
+   * SC-6 (Gaps, option not chosen & hand-off - SC001-OUT-05): No bare "unresolved" / "needs research"; every gap has conditional choice + condition + smallest settling observation; weakest arrow named; option not chosen given; hand-off complete with PFM adapter labelled unverified.
+   * SC-7 (Plain-explanation check - AID): Read Section 13 alone as a small shop owner with zero marketing background: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match Sections 1–12 with zero new claims or softened unknowns? (4) Are all 4 parts present and jargon-free?
 3. Rewrite any failing or missing part immediately.
 4. Re-check all items until every single item passes (Yes). Only then present the final output.
 
@@ -341,7 +341,7 @@ Corrected loop (abbreviated model showing all required blocks):
 * Arithmetic: Current sales = 20,000 × ¥1,000 × 12 = ¥240m (1.2% of ¥20.0bn). Decaf in 3 years = ¥20.0bn × 1.08³ = ¥25.19bn. Holding 1.2% = ¥302m. Gap = ¥480m − ¥302m = ¥178m (~14,800 net new subscribers beyond category growth at ¥12,000/yr).
 * E1–E7: E1 holds if exclusivity renewed / no 2nd plant opens (weakest); E2 holds (62% blind-test parity); E3 holds for base / holds if tea cohorts match 65% retention; E4 holds (55% tea + 30% foregone coffee = 85%); E5 holds (P shifts market to "evening cup"); E6 N/A (single autonomous layer); E7 holds (started at C to size ¥178m gap).
 * V1–V5: V1 Yes; V2 Yes; V3 Yes; V4 Yes; V5 Yes.
-* Verdict: PROVISIONALLY COHERENT — COMMIT WITH CONDITIONS. Strongest: E2 (62% blind test). Weakest: E1 (5-year exclusivity expiry). Confidence: Medium. Reopening trigger: contract renewal terms or evening-tea cohort month-3 retention.
+* Verdict: PROVISIONALLY COHERENT - COMMIT WITH CONDITIONS. Strongest: E2 (62% blind test). Weakest: E1 (5-year exclusivity expiry). Confidence: Medium. Reopening trigger: contract renewal terms or evening-tea cohort month-3 retention.
 * Final Summary Table: Summarizes P (proposed), C (evening hot drinks, 0.30% of ¥60.0bn), R (5-year water-process contract), B (real coffee taste at night, sleep intact), T (stopped drinking coffee after 8 pm due to sleep).
 * Plain-explanation block (AID):
    * 結論： 夜のコーヒーを我慢している人に向けて、「睡眠を邪魔しない本物のコーヒー」を、夜のお茶の市場から取りにいく。
@@ -366,3 +366,28 @@ Corrected loop (abbreviated model showing all required blocks):
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v1.3.3)
 Bumped from v1.3.2 to v1.3.3. Replaced 17 em dashes on lines containing Japanese text with a colon (：). Glossed the bare acronym K.P.I. on the one Japanese-containing line as 重要指標. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. The frontmatter version 1.3.2 and the final amendment note v1.3.2 agreed; older versions named in the changelog are history, not a mismatch. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
+---
+
+## Version note (2026-12-27)
+- v1.3.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** FICC Strategy Quadrant® / FICC戦略クアドラント®
+- **Subject:** Strategy
+- **Core question:** Whose wish do we answer, and why us?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** four boxes round a purpose, four arrows that go round
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

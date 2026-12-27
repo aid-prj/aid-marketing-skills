@@ -3,10 +3,10 @@ name: fw-pos-014-consumption-chain-differentiation
 description: "Look for ways to differ at every step a customer goes through, from noticing a need to throwing the product away, after MacMillan and McGrath. Use when the product itself is like everyone else's."
 ---
 
-# SKILL: FW-POS-014 Consumption-chain differentiation v0.1.2
+# SKILL: FW-POS-014 Consumption-chain differentiation v0.1.3
 
 ## F1 Header block
-FW ID: FW-POS-014 | Framework: Consumption-chain differentiation (the consumption chain), from "Discovering New Points of Differentiation" | Author credit: Ian C. MacMillan and Rita Gunther McGrath, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-POS-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-POS-014 | Framework: Consumption-chain differentiation (the consumption chain), from "Discovering New Points of Differentiation" | Author credit: Ian C. MacMillan and Rita Gunther McGrath, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Ian C. MacMillan and Rita Gunther McGrath, "Discovering New Points of Differentiation", Harvard Business Review, July to August 1997, Reprint 97408, read first hand in full on the publisher's own site; the Columbia Business School faculty research record used as a labelled cross-check [P] for the fifteen questions' order. No element of this skill rests on an unread source, and no per rule page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a consumption chain differentiation analysis for one named customer segment and one offering, specified at F3. It maps the segment's whole chain from awareness of need to disposal, records the experience at each link, runs the five questions (what, where, who, when, how) at the candidate links, builds the candidate inventory, assesses each candidate for fit with the company's skills, assets, and systems and for how quickly competitors can respond, and selects the few points that promise the strongest returns. It does not choose the segment, set prices, design the product, or plan promotion. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the mapping, observation, interview, and assessment steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the segment and the offering; the segment is an input, and where it is only assumed, state it as 要確認 and map conditionally. Assemble the mapping group from all areas, in particular staff who use marketing data and staff with face to face or phone contact with customers. Map the chain for that segment from first awareness to disposal or discontinuation, starting from the fifteen common activities and adding business specific activities as the customer's relationship with the product becomes clearer; mark non-applying activities 該当なし with reasons, and unknown experience 未確認 with evidence steps. Record each link's context: the people, places, occasions, and activities around the customer there. Choose the links to analyse (friction, competitor absence, or rich context), and at each run the five questions, starting down any path and brainstorming until the ideas dry up; record 実りなし honestly. Assemble the full candidate inventory before selecting anything. Assess each candidate: fit with the company's skills, assets, and systems, including whether it opens a new competence; and how quickly competitors can respond, on evidence only. Select only the candidates that can generate a competitive advantage and promise the strongest returns; record the main rejections with reasons; where the assessments leave the choice open, name it as the owner's decision. On building a selected point, redraw the map at that link and write the re-mapping triggers. Branches: the owner asks to start from a product improvement, the output runs the chain first and lets the improvement enter as a candidate at its link; a link's experience cannot be observed yet, the link stays 未確認 and its evidence step is written, with no candidate drawn from it.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-POS-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Consumption chain / 消費連鎖による差別化
+- **Subject:** Positioning
+- **Core question:** From first need to trash can, where do customers struggle?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** Fifteen stops on one long line, from noticing a need to throwing away, big dots where it hurts. Then five questions fan out from one stop, and the same numbers stand on a map: fits us, slow to copy.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

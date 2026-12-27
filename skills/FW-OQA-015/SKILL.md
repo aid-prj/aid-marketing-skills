@@ -3,10 +3,10 @@ name: fw-oqa-015-rollback
 description: "Prepare how to undo a change: last good state, trigger, who decides by when, steps and checks. Use before changing a website, price, menu or system."
 ---
 
-# SKILL: FW-OQA-015 Rollback (変更を元に戻す手順) v0.1.2
+# SKILL: FW-OQA-015 Rollback (変更を元に戻す手順) v0.1.3
 
 ## F1 Header block
-FW ID: FW-OQA-015 | Framework: Rollback (the prepared route back from a failed change) | Author credit: no single author; the credit line prescribed in the Master section 2, naming the three cross-checked secondary sources | Skill version: v0.1.2 | Master: FW-OQA-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-015 | Framework: Rollback (the prepared route back from a failed change) | Author credit: no single author; the credit line prescribed in the Master section 2, naming the three cross-checked secondary sources | Skill version: v0.1.3 | Master: FW-OQA-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. Rollback planning is a standard change and operations practice with no single framework author and no authored primary text. The basis is three secondary sources read first hand on 2026-12-20: ITserva, "What Is a Rollback Plan? Definition, Examples and How It Works" (2026); ITILigence, "Rollback Planning: Controls, Risks and Recovery"; Ovoco, "How to Configure Rollback Plans and Impact Reports in Any Change Management System". No element is presented as an author's verbatim words, no direct quotes are used, and no book or page numbers are claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a rollback arrangement for one named change, specified at F3. It records the known-good state, sets the measurable trigger, names the authority and the decision deadline, examines reversibility and the data statement per part, writes the ordered reversal steps, checks the prerequisites, states the rehearsal status, and defines verification and the record. It does not design or approve the change itself, does not run the incident or the root-cause investigation after a recovery, does not choose backup products, and does not design deployment methods. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the recording, checking, rehearsal, and verification steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the change and the system it touches. Record the known-good state exactly (version, configuration, data restore point, where each is kept), or write 未記録 and place the capturing step first; no arrangement is designed against an unrecorded state. Check the prerequisites: previous artifacts retained, backups restore-tested, access, tools, and the named people reachable in the window, each confirmed or written as a gap with its closing step and owner. Examine reversibility per part (system, configuration, data): what happens to records created after the change, which steps are irreversible, and what alternative route (containment or forward fix) each irreversible part gets, as the named authority's decision. Set the trigger: measurable condition, threshold from the change's own baseline, observation window, watcher, and where it is checked; rewrite any unmeasurable trigger. Name the people: decider, executor, communicator, backups, with data-loss acceptance held as its own power. Write the reversal steps in dependency order, each with its owner and expected result, at the detail a non-planner needs. Rehearse the steps as written, time them, check the data behaviour, and update the plan from the findings. Compute the decision deadline from the rehearsed duration and the window end; if it leaves no workable margin, say so and put the split, reschedule, or redesign to the authority. Define verification (a core transaction end to end, data reconciliation against the pre-change state, signals back at baseline, a named accepting person) and the record fields before the change starts. Branches: no previous state exists, the output states rollback does not exist for this change and names the alternative route for the authority before approval; the owner asks for no plan because the change cannot fail, the output records the request and states the plan is a condition of the change proceeding, and does not omit it.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Rollback plan / ロールバック（元に戻す手順）
+- **Subject:** Running and improving
+- **Core question:** If it fails, by when must we decide to switch back?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a time line with the change, the last moment to decide and the way back to the last good state; then what can't go back, and the steps back
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

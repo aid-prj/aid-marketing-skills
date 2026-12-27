@@ -1,4 +1,4 @@
-# SKILL: FW-OQA-028 Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し) v0.1.0 (WORKING DRAFT)
+# SKILL: FW-OQA-028 Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し) v0.1.1 (WORKING DRAFT)
 
 Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official FW ID: FW-OQA-028.
 
@@ -7,7 +7,7 @@ Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official FW ID: FW-
 - ID: FW-OQA-028
 - Working name: Profit per Owner Hour and Plowhorse Check. Japanese working name: オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し.
 - Author credit: AID only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
-- Skill version: v0.1.0 DRAFT (2026-12-26).
+- Skill version: v0.1.1 DRAFT (2026-12-26).
 - Companion to: FW-OQA-017 Theory of Constraints v0.2.0, addition M. When FW-OQA-017 finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
 - Job of this skill: for one owner who runs several products, menu items or sales channels, compare them by the money left per hour of the owner's own time, find the Plowhorse (busy, many owner hours, low money left per hour), check what would be lost by changing it, and give one recommendation per item with a small test first.
 - Scope statement: one business, the owner's own rough weekly figures. Not full bookkeeping, not tax, not price setting beyond a test, not a promise of any profit.
@@ -82,6 +82,7 @@ D6 unexplained jargon; D10 custom fields instead of the specified ones; D19 inve
 ## F9 Internal self-check gate
 
 Before an output is shared, it is checked against F3, F4, F5 and F8, and the result is kept with the build.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -93,7 +94,7 @@ Internal tags, rule numbers and builder notes never appear in reader output.
 
 ## F12 Custody
 
-Every change is a new version saved as a new file beside the old. This draft waits in AID / Working for Claude and Muse.
+Every change is a new version saved as a new file beside the old. This draft waits in AID / Working for internal review.
 
 ## Procedure
 
@@ -105,3 +106,19 @@ Every change is a new version saved as a new file beside the old. This draft wai
 6. Choose keep, reprice, trim or close, with the reason.
 7. Write one small test per recommendation, with a stop rule and a check-in date.
 8. Run the self-check.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OQA-028` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `FW-OQA-028` in the AID 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
