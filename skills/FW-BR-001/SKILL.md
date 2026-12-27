@@ -1,29 +1,33 @@
 ---
 name: fw-br-001-brand-holotype
-description: "Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision by AID, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged)."
-metadata:
-  version: "1.9.3"
+description: Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged). Version 1.10.0 (2026-12-21) adds Section P, the A06 Personality content override (AID layer). Version 1.11.0 (2026-12-21) adds Section P4, the A06 wording gate (AID layer): this skill decides A06's content only, and A06's wording is locked only after the chain's step 6 writing judgment passes its text as a candidate. Version 1.12.0 (2026-12-22) adds one module by a second author (石井賢介) for keeping the definition over time. Version 1.13.0 (2026-12-27) adds Section T, the terminal image gate: a run is complete only when the filled Holotype template image exists as an image file and has been verified, and a run that cannot produce that image reports itself BLOCKED/INCOMPLETE.
+version: 1.13.0
 ---
 
-# [v1.9.0 MANDATORY MASTER STRUCTURE, FIXED PARTS (F1-F12) & SELF-CHECK GATE, WITH v1.8.0 RENDERING OVERRIDE (SECTION R), v1.8.1 DECISION HAND-OFF OVERRIDE (SECTION R2), AND v1.9.0 SEPARATION OVERRIDE (SECTION S)]
+# [v1.11.0 MANDATORY MASTER STRUCTURE, FIXED PARTS (F1-F12) & SELF-CHECK GATE, WITH v1.8.0 RENDERING OVERRIDE (SECTION R), v1.8.1 DECISION HAND-OFF OVERRIDE (SECTION R2), v1.9.0 SEPARATION OVERRIDE (SECTION S), v1.10.0 A06 PERSONALITY CONTENT OVERRIDE (SECTION P), v1.11.0 A06 WORDING GATE (SECTION P4), AND v1.13.0 TERMINAL IMAGE GATE (SECTION T)]
 
-**OVERRIDE AUTHORITY**: This v1.9.0 section (the F1-F12 block carried from v1.7.0, plus the Section R rendering override carried from v1.8.0, plus the Section R2 decision hand-off override carried from v1.8.1, plus the Section S separation override) strictly overrides any conflicting instruction, template, box layout, hand-off instruction, deck-first rule, or ordering rule in the preserved historical v1.5.0 / v1.4.0 / v1.2 bodies below. Section S governs the separation of Brand Holotype from Perception Flow. Every output produced by this skill MUST comply with **Working Framework Master v0.3** (`BHM-WFM-SCOPED-20261215-02` + 2026-12-19 AID layer) and pass the internal self-check gate before delivery.
+**OVERRIDE AUTHORITY**: This v1.9.0 section (the F1-F12 block carried from v1.7.0, plus the Section R rendering override carried from v1.8.0, plus the Section R2 decision hand-off override carried from v1.8.1, plus the Section S separation override, plus the Section P A06 personality content override, plus the Section P4 A06 wording gate, plus the Section T terminal image gate) strictly overrides any conflicting instruction, template, box layout, hand-off instruction, deck-first rule, or ordering rule in the preserved historical v1.5.0 / v1.4.0 / v1.2 bodies below. Section S governs the separation of Brand Holotype from Perception Flow. Every output produced by this skill MUST comply with **Working Framework Master v0.3** (`BHM-WFM-SCOPED-20261215-02` + 2026-12-19 AID layer) and pass the internal self-check gate before delivery.
 
 ## F1. Header Block
 - **FW ID**: FW-BR-001
 - **Framework Name**: Brand Holotype（ブランドホロタイプ）
 - **Author Credit (exact form required)**: `Brand Holotype：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく`
-- **Skill Version**: 1.9.3 (2026-12-20)
+- **Skill Version**: 1.11.0 (2026-12-21)
+- **Skill Version, this file**: 1.13.0 (2026-12-27; follows 1.12.0. The line above and the heading of this block name an earlier version)
+- **Version Difference (v1.12.0 to v1.13.0)**: Section T is added, the terminal image gate: a run may not report itself complete until the filled Holotype template image exists as an image file and has been verified, and every sheet-only or text-only ending is closed in the wording. Where the image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths carried from earlier versions are replaced with neutral wording, and the em dashes carried from earlier versions are replaced with commas, colons, or parentheses. No Master element or requirement is dropped or altered, the procedure step order is unchanged, and F3 stays character-identical.
 - **Version Difference (v1.8.1 to v1.9.0)**: Section S is added with the override material. The flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in `build-history-v190-removed-flow-material.md`. The combined-output paragraph is replaced with a separation instruction, and one first-touchpoint hand-off bullet is removed. No Master element or requirement is dropped or altered, the operative D12 prohibitions stay in force, and F3 stays character-identical.
+- **Version Difference (v1.9.0 to v1.10.0)**: Section P is added, the A06 Personality content override (AID layer): A06 is defined as who is most suitable to provide the benefit to the target (the governing definition the owner stated on 2026-12-21, restoring the Master's own element definition into the operative specification), enforced by a suitability test and three named failure shapes (process, hygiene, not-knowing lead) in Section P's own self-check. No Master element or requirement is dropped or altered, and F3 stays character-identical.
+- **Version Difference (v1.10.0 to v1.11.0)**: Section P gains P4, the A06 wording gate (AID layer), a fifth Section P self-check item, the P1 figure clarification, and the Section P annotation on the preserved worked example. This skill now decides the CONTENT of A06 only: A06's wording is produced and judged at step 6 of the chain (the copy skills, under the FW-BR-028 tone lock when that line is in the chain), with A06's own text as a candidate, and A06 counts as locked only when that pass is recorded; until then a run delivers it marked WORDING UNJUDGED. No Master element or requirement is dropped or altered, no existing gate is weakened, and F3 stays character-identical.
+- **Version Difference (v1.11.0 to v1.12.0)**: One module is added, "Keeping the definition over time" (石井賢介 and AID), with its own source pin and credit line, and six marked sentences. It runs only after the eight elements are written. No Master element or requirement is dropped or altered, no existing gate is weakened, and F3 stays character-identical.
 - **Master Doc ID / Management ID**: `BHM-WFM-SCOPED-20261215-02`
 - **Master Version**: Working Framework Master v0.3 (2026-12-19; v0.2 + AID layer)
-- **Custody Base**: v1.4.0 reproduced in full + v1.5.0 body reproduced in full + v1.7.0 override block (F1-F12, carried from v1.6.0 with F3, F4-V1 and F12 corrected). Measured counts are stated in F12. v1.8.0 adds only Section R, the changelog entry, the version lines, and the F12 count update. v1.8.1 adds only Section R2, the 1.8.1 changelog entry, the version lines, and the F12 count update. v1.9.0 adds Section S and the separation record, and removes the listed flow-side passages from the governing text to the separate build-history file named in F12.
+- **Custody Base**: v1.4.0 reproduced in full + v1.5.0 body reproduced in full + v1.7.0 override block (F1-F12, carried from v1.6.0 with F3, F4-V1 and F12 corrected). Measured counts are stated in F12. v1.8.0 adds only Section R, the changelog entry, the version lines, and the F12 count update. v1.8.1 adds only Section R2, the 1.8.1 changelog entry, the version lines, and the F12 count update. v1.9.0 adds Section S and the separation record, and removes the listed flow-side passages from the governing text to the separate build-history file named in F12. v1.11.0 adds only Section P4, the fifth Section P self-check item, the P1 figure clarification, the Section P worked-example annotation, the 1.11.0 changelog entry, the version lines, and the F12 count update.
 
 ## R. v1.8.0 Rendering Override (Output-Shape Gate and Plain-Layer Rules)
 
 **Authority and scope of this section**: This Section R is the v1.8.0 rendering override. It sits with the override material at the head of this skill and, for rendering only, it overrides any conflicting rendering instruction in the F1 to F12 block and in the preserved historical bodies below. It changes nothing else. The Master, Working Framework Master v0.3, remains the sole authority on substance: F3 stays character-identical to the Master's Part 2 Finished output specification, the eight elements A01 to A08 stay exactly as the Master prescribes, and no Master element, field, audit, or requirement is dropped, added, or altered by this section. This section governs only how a run's output is rendered for its reader: the order in which things are said, what the plain layers may claim, and how the plain layer's next steps are written. A run that follows the Master in substance but breaks a rule in this section has failed rendering and is rewritten before delivery.
 
-**Why this section exists**: In the blind retest of v1.7.0, the skill arm scored parity against a plain prompt (skill average 15.5, plain average 16.5). Both judging legs scored the eight-element definition work at or near the top and found it near error-free, and both legs scored the plain layers low on usefulness: the plain layers stated a conclusion but gave the owner no concrete action for this week, and one plain layer presented the brand core as already decided while the detailed definition marked that proposition as a hypothesis still requiring the owner's decision. This section cures exactly those two defects and carries the output-shape gate (prevention pack section G, items S1 to S5) and the plain-layer containment rules (prevention pack section F, items F1 to F5, adopted by S4) into the skill's rendering instructions.
+**Why this section exists**: In the R13 blind retest of v1.7.0, the skill arm scored parity against a plain prompt (skill average 15.5, plain average 16.5). Both judging legs scored the eight-element definition work at or near the top and found it near error-free, and both legs scored the plain layers low on usefulness: the plain layers stated a conclusion but gave the owner no concrete action for this week, and one plain layer presented the brand core as already decided while the detailed definition marked that proposition as a hypothesis still requiring the owner's decision. This section cures exactly those two defects and carries the output-shape gate (prevention pack section G, items S1 to S5) and the plain-layer containment rules (prevention pack section F, items F1 to F5, adopted by S4) into the skill's rendering instructions.
 
 ### R1. Concrete this-week actions in the plain layer (the cure)
 
@@ -84,7 +88,7 @@ A failure on any item is fixed in the rendering and the check is run again befor
 
 **Authority and scope of this section**: This Section R2 is the v1.8.1 override. It sits with the override material at the head of this skill, after Section R. It EXPRESSLY SUPERSEDES Section R's action mandate only: the instruction in R1 to render the plain layer's next-steps content as concrete actions for this week, and the instruction in R2 of Section R to render the deciding or checking of an open point as one of those this-week actions. That mandate is withdrawn. Section R stays in this file in full, as history, so the record of what v1.8.0 instructed remains readable; where Section R and this Section R2 conflict on actions, this Section R2 wins. Everything else in Section R that this section restates as still in force continues to bind. The Master, Working Framework Master v0.3, remains the sole authority on substance: F3 stays character-identical to the Master's Part 2 Finished output specification, the eight elements A01 to A08 stay exactly as the Master prescribes, and no Master element, field, audit, or requirement is dropped, added, or altered by this section.
 
-**Why this section exists**: After v1.8.0 was built, AID decided on 2026-12-20 that the rebuild target itself was wrong, in two steps, with a third input the same day. First ruling: strategy frameworks do not link directly to execution. This skill's output is a decision; execution receives it later through the chain, which runs strategy, then plan, then execution, then measurement, with measurement feeding back. Brand Holotype sits in strategy. The retest item 3 standard that asked for a concrete action for this week was therefore the wrong standard for this skill. For strategy skills, item 3 is decision hand-off: the decision stated cleanly, what changes, what stops, what is refused, and what the next layer receives, without the owner re-doing the thinking. Second, the refinement: the hand-off must lead to a better plan, on the pattern of Perception Flow (FW-JO-001, Otobe), this framework's natural successor in the chain. The hand-off standard is plan-readiness: the output must give a planner what a plan of that kind needs, drawn only from that run's eight-element findings. Third input: plan-readiness also includes the observable the plan will later be measured against, stated as a hand-off item under R2.4 below, with no measurement work added to this skill. The recorded parity verdict is not overturned by these rulings; it stands in the record. Only the rebuild target and the retest standard changed.
+**Why this section exists**: After v1.8.0 was built, the owner ruled on 2026-12-20 that the rebuild target itself was wrong, in two steps, with a third input the same day. First ruling: strategy frameworks do not link directly to execution. This skill's output is a decision; execution receives it later through the chain, which runs strategy, then plan, then execution, then measurement, with measurement feeding back. Brand Holotype sits in strategy. The retest item 3 standard that asked for a concrete action for this week was therefore the wrong standard for this skill. For strategy skills, item 3 is decision hand-off: the decision stated cleanly, what changes, what stops, what is refused, and what the next layer receives, without the owner re-doing the thinking. Second, the refinement: the hand-off must lead to a better plan, on the pattern of Perception Flow (FW-JO-001, Otobe), this framework's natural successor in the chain. The hand-off standard is plan-readiness: the output must give a planner what a plan of that kind needs, drawn only from that run's eight-element findings. Third input: plan-readiness also includes the observable the plan will later be measured against, stated as a hand-off item under R2.4 below, with no measurement work added to this skill. The recorded R13 parity verdict is not overturned by these rulings; it stands in the record. Only the rebuild target and the retest standard changed.
 
 ### R2.1. The framework work closes with the decision hand-off
 
@@ -136,35 +140,100 @@ A failure on any item is fixed in the rendering and the check is run again befor
 3. Next layer: does the hand-off state what the next layer receives, including every open owner decision stated as the owner's, every unconfirmed finding with the check that would settle it, and every HOLD with its reason?
 4. Plan-readiness: does the hand-off state the current perception as the findings establish it (unconfirmed parts marked, a missing current perception stated plainly with what is missing named), the target perception the decisions imply, and the gap a plan must close?
 5. Observable shift: is the intended perception shift stated in observable terms (what the audience would say, recognize, or choose differently), drawn only from the findings, with no measurement method, survey design, metric, schedule, or baseline-taking instruction added, and any missing baseline named as an open item instead?
-6. Actions: does every action in the output trace to the hand-off itself (an open owner decision that gates the chain, or a check an unconfirmed finding names), with no generic this-week list, and is the plain layer's next-steps slot filled only from those open items, or, if there are none, with the statement that the decision itself is this run's deliverable and what the next layer receives?
+6. Actions: does every action in the output trace to the hand-off itself (an open owner decision that gates the chain, or a check an unconfirmed finding names), with no generic this-week list, and is the plain layer's next-steps slot filled only from those open items, or, if there are none, with the statement that the decision itself is this run's deliverable and what the next layer receives? [Ishii module, 2026-12-22] When the added module ran, its one first repair is outside this item: it stays inside the module, and ① and ③ may name it as the decision the owner has to make.
 7. Containment and apparatus: does every plain-layer claim stay inside what the framework output supports, with no certainty upgrade, and is the Master's apparatus complete inside the detailed output and absent from the plain layers?
 A failure on any item is fixed in the rendering and the check is run again before the output is delivered. The result of this check is recorded with the build, not shown to the reader.
 
 
 ## S. v1.9.0 Separation and Within-Field Application Override
 
-**Authority and scope**: This Section S is the v1.9.0 override. It records a decision of AID of 2026-12-20 at 19:45 and 19:47, and it strictly overrides any conflicting instruction in the preserved historical bodies below. Brand Holotype and Perception Flow are separate frameworks. This skill governs Brand Holotype only.
+**Authority and scope**: This Section S is the v1.9.0 override. It records the owner's rulings of 2026-12-20 at 19:45 JST and 19:47 JST, and it strictly overrides any conflicting instruction in the preserved historical bodies below. Brand Holotype and Perception Flow are separate frameworks. This skill governs Brand Holotype only.
 
 - No Perception Flow structure, stage count, stage rule, output section, or hand-off instruction belongs in this skill or in an output produced by it. The operative D12 prohibitions in F5 and F6 continue in full.
 - Relevant content is applied inside the Brand Holotype field where it belongs. Competitor and market content is settled in A02 Market / Competition. Benefit content is settled in A04 Benefit, read with the function that enables it in A08 Function / Performance and with the coherence checks the Master prescribes. The same placement rule applies to every other relevant content: put it in the field whose definition it serves, not in a separate flow-facing block.
 - A request for a Perception Flow is a separate engagement under FW-JO-001. This skill returns the Brand Holotype only. The book's arrangement is two separate design drawings, the brand definition document and the activity design drawing, joined in a project by brand strategy and not nested inside one another.
 - Section R2's decision hand-off is the closing decision content the Master already prescribes inside this skill's own output. It is not a Perception Flow section, it does not state the flow's form, and it never becomes a Perception Flow hand-off section.
 
-**Section S self-check, run before delivery**: (1) the output contains no Perception Flow section, stage rule, or hand-off block; (2) competitor and market content sits in A02; (3) benefit content sits in A04 and its enabling function sits in A08; (4) any other relevant content sits in the field whose definition it serves; (5) no content has been parked in a separate flow-facing block. A failure on any item is fixed before delivery, and the result is recorded with the build, not shown to the reader.
+**Section S self-check, run before delivery**: (1) the output contains no Perception Flow section, stage rule, or hand-off block; (2) competitor and market content sits in A02; (3) benefit content sits in A04 and its enabling function sits in A08; (4) any other relevant content sits in the field whose definition it serves; (5) no content has been parked in a separate flow-facing block. A failure on any item is fixed before delivery, and the result is recorded with the build, not shown to the reader. [Ishii module, 2026-12-22] When the added module ran, this check also covers its list of contact points: it says nothing about what people think, sets no goal per stage and plans nothing.
+
+## P. v1.10.0 A06 Personality Content Override, with v1.11.0 Wording Gate (AID Layer)
+
+**Authority and scope**: This Section P is the v1.10.0 override, extended by the v1.11.0 wording gate in P4. It is an [AID] operating rule of this deployment, not a rule of the Master, and it is never attributed to the author. It adds a content requirement and a self-check for one field only, A06 Personality. F3 stays character-identical to the Master; this section alters no Master field, order, or audit. Where the Master's constructed example inside F3 phrases A06 in working-behavior terms, this section governs how a runner of this deployment fills the field. P4 adds A06's completion condition: this skill decides and locks A06's content; A06's wording is locked only at step 6 of the chain, under P4.
+
+**Why this section exists**: On 2026-12-21 a run of this skill on AID itself filled A06 with 「聞き返し、普通の言葉で答え、分からないことは分からないと言い、確かめた方法を名指しする進行役。」, a statement of the operator's internal working discipline (asking back, naming the checking method, a facilitation role). The owner rejected it on sight ("wtf does that mean to the reader", 2026-12-21 18:40 JST): it tells a reader nothing about what the brand is like to deal with. A first correction replaced it with hygiene traits only (listens, plain words, admits not knowing), and the owner rejected that too, in his words: "but why would I want to ask someone who emphasizes that" (2026-12-21 18:42 JST). Hygiene is the absence of reasons not to choose; it is not a reason to choose. F3 specifies A06 only as a short value with separate notes, the crosswalk only as written short, as behavior, and no self-check in F4, F9, Section R8, Section R2.8, or Section S tests the field's content. This section supplies the missing requirement and the missing test.
+
+Later the same day the owner stated the governing definition (2026-12-21 18:44 JST): "the personality is who the target would most expect the benefit from", widened in his own words: "who the target would most expect the benefit from, or who they would feel most comfortable receiving it from, or who they would feel most capable of giving it to them, who is best suited to provide the benefit to the target", and then distilled (18:45 JST): "those are just my ways of putting it to you, but who is most suitable to provide the benefit to the target". The three faces are one test, suitability, judged from the target's side. His negative test case (18:45 JST): "It's definitely not someone who says I won't say what I don't know." His general rule (18:45 JST): "never output disclaimers as content". The Master's own element table, preserved in this skill's historical body, defines the element the same way: "The human character the brand needs in order to earn the target's trust and make the benefit believable. Derived from Target + Benefit + the relationship needed.", with the test question "Could a different brand with a different target and benefit use the same words?" and the named common failure "Attractive general adjectives." The definition stood in the Master's material; the governing specification (F3 and the crosswalk) never carried it, and the operative instruction a runner actually receives (short value, as behavior, must match A01 values under E3) pulled the field toward manner and values duplication instead. Section P restores the Master's definition as the operative test.
+
+### P1. The definition
+
+- A06 Personality is who is most suitable to provide the benefit to the target. One test, judged from the target's side, with three faces that are the owner's ways of putting the same question: who the target would most expect the benefit from; who they would feel most comfortable receiving it from; who they would feel most capable of giving it to them.
+- It is derived from A03 Target and A04 Benefit of the same run, with the relationship needed (the Master's element definition: derived from Target + Benefit; the human character the brand needs in order to earn the target's trust and make the benefit believable). A06 names that figure, in reader terms, in one short value.
+- The figure is defined by having and giving the benefit. It is not the worker's manner, and it is not a list of trustworthy traits.
+- A06 names a figure, a person the target pictures, not a list of services that person performs. The Master's own element definition fixes this field as a human character ("The human character the brand needs in order to earn the target's trust and make the benefit believable"); a sentence that enumerates what the counterpart does, without the target picturing who it is, has described a service, not the personality. What the figure does belongs in A08 Function and in the figure's supporting description; the figure itself leads.
+
+### P2. The suitability test (the operative test for A06)
+
+- A06 passes only if it names, in words a reader grasps word by word, the figure who is most suitable to provide this run's decided benefit to this run's decided target.
+- Interchangeability check, the Master's own test question: could a different brand with a different target and benefit use the same words? If yes, it fails.
+- Manner traits (how the figure speaks, its plainness, its honesty) may appear only as support inside the figure's description. They never substitute for the figure, and a trait that only names a removed negative never leads.
+
+### P3. Failure shapes, each fatal on its own
+
+- **Process shape**: the sentence describes how the worker works (procedures, checking or verification methods, facilitation or progress roles, internal discipline) rather than naming the suitable figure. Internal discipline belongs in A01's separate notes, as Values; it is never promoted into A06.
+- **Hygiene shape**: the sentence lists only removed negatives (does not hide, does not intimidate, admits not knowing, uses no jargon) and carries no suitable figure. Hygiene is the absence of reasons not to choose; it is not the positive reason to be chosen （選ばれる理由）.
+- **Not-knowing lead shape**: a personality whose lead is a not-knowing or won't-bluff trait (分からないことは分からないと言う, "I won't say what I don't know") fails the suitability test outright, whatever else it carries. The suitable figure is defined by having and giving the benefit, not by an honesty mannerism about not knowing. A disclaimer is never content (the owner's general rule, 2026-12-21 18:45 JST: "never output disclaimers as content").
+
+### P4. The wording gate: content is decided here, wording is locked at step 6 (v1.11.0)
+
+**Why this subsection exists**: On 2026-12-21 the re-derived A06 text for AID, built to pass P1 to P3, passed all four content items of this section's self-check and was still rejected by the owner on the writing alone: "the copywriting is piss poor", "It sounds like a kindergartner", "The direction is not that", and his order: "Don't rewrite it, fix the skill" (2026-12-21 18:49 JST). The diagnosis: the four self-check items are all content items, and a checklist of required facts produces a sentence that strings the facts together, which is exactly the flat enumerative text the owner rejected. Nothing else in the chain could catch it. FW-BR-028, the tone step, states in its own text that it writes no copy and judges no copy; it locks tone as checks for step 6. The step 6 copy skills (FW-CN-025, FW-CN-009, FW-CN-021, FW-CN-019) are the only writing judgment in the system, and A06 crossed to step 6 only as a judging input, never as a candidate, while its text was declared locked inside step 4, upstream of every writing gate. A content test cannot judge writing; this subsection moves the wording to where writing is judged.
+
+- **What this skill decides**: the CONTENT of A06. The suitable figure, derived from this run's A03 and A04, passing the suitability test in P2 and none of the failure shapes in P3. That content decision is this skill's to make and to lock.
+- **What this skill does not lock**: the WORDING of A06. No run of this skill declares A06's text locked, fixed, or final on the strength of Section P's content test, however clean the content is.
+- **Where the wording is produced and judged**: step 6 of the chain, by the copy skills (FW-CN-025, FW-CN-009, FW-CN-021, FW-CN-019), with the A06 text itself submitted as a candidate, under the FW-BR-028 tone lock when that line is in the chain, and under Section P's content test in all cases. A wording that passes step 6 keeps the content this skill decided; step 6 judges and repairs the writing, it does not re-derive the figure.
+- **Completion condition**: A06 is locked only when both are on record: (i) its content passes Section P, and (ii) a step 6 writing judgment on its text is recorded as passed, naming the judging route and where its record sits. Until both are recorded, a run delivers A06 marked **WORDING UNJUDGED** （言葉は未判定）, never as a locked text, and the mark travels with the field wherever it is handed forward, including the front door's F9 handoff to step 6.
+- A run that reports A06 as locked, fixed, or final without the step 6 record has failed this section, whatever its content test says.
+
+**Annotation (2026-12-21, closing the disclaimer audit's open instance)**: The worked example preserved in this skill's historical body (the small hair salon example, 小さな店での実例：町の小さな美容室） carries the A06 line 「パーソナリティ：分からないことは分からないと言い、できない施術は正直に断って、代わりにできることを伝える。」 (line 2407 of the v1.10.0 file). That line is a not-knowing lead, P3's third failure shape, and it is superseded by this Section P: no runner of this deployment fills A06 from that example. The preserved Master text itself is not altered; this annotation lives here, in the AID layer. This closes the one open instance recorded in the disclaimer audit.
+
+**Section P self-check, run on every output before delivery**: (1) A06 names the figure most suitable to provide this run's decided A04 benefit to this run's decided A03 target, in reader terms; (2) the Master's interchangeability question is answered no: a different brand with a different target and benefit could not use the same words; (3) no clause of A06 names a work procedure, a checking method, or a facilitation role; (4) the lead of A06 is the figure and the benefit it gives, not a not-knowing trait and not a hygiene trait; (5) the run records A06's wording state, judged and locked (naming the step 6 judging route and its record) or WORDING UNJUDGED, and the field as delivered carries that state; a run that reports A06 as locked without the step 6 record fails this item. A failure on any item is fixed before delivery, and the result is recorded with the build, not shown to the reader. [Ishii module, 2026-12-22] When the added module ran, the wording state of A06 is carried into it unchanged.
+
+## T. v1.13.0 Terminal Image Gate (Filled Holotype Template Image)
+
+**Authority and scope**: This Section T is the v1.13.0 override. It sits with the override material at the head of this skill. For the completion of a run only, it overrides any conflicting instruction anywhere in this file, including in the preserved historical bodies below: any sheet-only return, any working-form return, any optional-deck wording, and any instruction that treats a text sheet, a text answer, a deck, or a PDF as a finished run without the image. It changes nothing else. The eight elements, their order, their tests, the procedure steps and their order, F3, F8, and the deck rules stay as they are. The sheet is still written, checked and corrected first, exactly as the procedure requires. The sheet is the working form. It is not the finished output.
+
+**The terminal gate**: A run of this skill is complete only when the filled Holotype template image exists as an image file and has been verified. Until that image file exists and is verified, the run is not complete, and no part of the run reports it as complete, finished, done, or delivered.
+
+**What the image is**: the sheet slide of the Brand Holotype master of record (the slide titled 定義 / ブランドホロタイプ, with the 大義 block and the eight element boxes), filled from this run's checked sheet. The master of record is the one named in "The master of record and SK-SLIDE" below, or a later master of record that replaces it. Every box entry on the image is the sheet's entry, character for character, under the sheet's fixed element headings, and the credit line is on the image. The image file is a PNG (or another image format the requester names) exported from that filled slide. The image is produced by filling the master, never by drawing a new layout and never by generating a picture of a template.
+
+**How the image is made**: after procedure step 9, when the sheet has passed the self-checks, fill the sheet slide of a copy of the master with the checked sheet, exactly as deck rules 1 to 3 require, and export that filled slide as the image file. Where the deck is also made, the image is exported from the same filled sheet slide, so the image and the deck never differ. The image is saved as a real file beside the run's other outputs, named `[ブランド名]_BrandHolotype_v[版]_[YYYY-MM-DD].png`.
+
+**Verification**: before the run reports itself complete, the runner opens the saved image file and checks four things: (1) the file exists and is an image file; (2) it shows the filled sheet slide of the master, not a blank template and not a redrawn layout; (3) every box entry on it matches the checked sheet, character for character; (4) the credit line is present. The image file name, and the result of each check, are recorded with the build. If any check fails, the image is fixed and exported again, and the check is run again. A run whose image has not passed all four checks is not complete.
+
+**Delivery**: the run's delivery includes the image file, or a link to it where it is saved. The text of the sheet and the reader layers ① ② ③ may accompany the image. They never replace it.
+
+**No sheet-only or text-only completion**: none of the following completes a run: the sheet in text, the reader layers ① ② ③ in text, a request for the sheet only, a working draft for the owner, an input to another skill (FW-JO-001, MT-012), a one-page AID sheet, a deck, or a PDF, when the verified image file does not exist. These forms may still be produced as working material. They do not close the run.
+
+**Blocked**: if the master cannot be opened or copied, if no tool can fill it, or if the filled slide cannot be exported as an image, the run reports itself **BLOCKED/INCOMPLETE**, names what blocked the image, and does not report itself complete. It may hand over the checked sheet as working material, marked BLOCKED/INCOMPLETE, but it never returns the sheet, or any text, as a finished answer, and it never recreates the template from memory.
+
+**Section T self-check, run at the end of every run**: (1) the filled Holotype template image exists as a saved image file; (2) the four verification checks passed on that file; (3) the delivery includes the image; (4) nothing in the run calls it complete, finished, or delivered without that image. If item (1) cannot be met, the run is BLOCKED/INCOMPLETE. The result is recorded with the build, not shown to the reader.
 
 ## Changelog
-- **1.9.0 (2026-12-20)** - Separation revision by AID, under a decision of AID of 2026-12-20 at 19:45 and 19:47. Section S added: Brand Holotype and Perception Flow are separate, relevant content is applied inside the eight fields where it belongs, and no flow structure or Perception Flow hand-off belongs in this skill. Removed from the governing skill text: procedure step 10, the output template's hand-off line, the labelled superseded Perception Flow hand-off section including the seven-state rule, the worked example's filled hand-off block, and the deck note treating a Holotype plus Perception Flow request as one answer. The combined-output paragraph was replaced with a separation instruction, and the first-touchpoint bullet that prescribed a Perception Flow hand-off was removed. Removed passages are preserved in `build-history-v190-removed-flow-material.md`. The operative D12 prohibitions stay in force. F3 is unchanged, the Master is unchanged in substance, and the current case outputs are unchanged. F12 count updated to the measured v1.9.0 count.
-- **1.8.1 (2026-12-20)** - Decision hand-off revision by AID, under a decision of AID of 2026-12-20. Section R2 added only: it expressly supersedes Section R's concrete this-week action mandate, which is withdrawn, and replaces it with a decision hand-off (the decisions as commitments, what changes, what stops, what is refused, and what the next layer receives) plus plan-readiness on the Perception Flow pattern (current perception, target perception, and the gap a plan must close, drawn only from that run's eight-element findings), including the intended perception shift stated in observable terms as a hand-off item, with no measurement work added. Actions appear only where the framework's own findings produce them as part of the hand-off. S1, S3, S4 and S5 continue in full; S2 is satisfied through the hand-off's refusals. The recorded parity verdict stands and is not overturned; only the rebuild target and the retest standard changed. v1.8.0 reproduced in full, Section R included as history; F3 unchanged; F12 count updated to the measured v1.8.1 count.
-- **1.8.0 (2026-12-20)** - Rendering-override rebuild by AID. Cures the blind retest parity defect of v1.7.0 (skill average 15.5, plain average 16.5): the plain layers stated a conclusion but gave the owner no concrete action for this week, and one plain layer presented a hypothesis as already decided. Adds Section R only: concrete this-week actions in the plain layer (action, named role, visible done-state, traced to that run's own element findings, at most three), open decisions rendered as actions, S1 decision first, S2 exclusions surfaced early, S3 length discipline in the reader layers, the S5 tension and its fidelity-first resolution stated on the face of the skill, and the section F plain-layer rules F1 to F5 carried in. v1.7.0 reproduced in full; F3 unchanged; F12 count updated to the measured v1.8.0 count.
-- **1.7.0 (2026-12-20)** — Internal-takeover rebuild by AID (Gemini route paused). Fixes the two Gate 1 failures of v1.6.0 (report gate1-v160-report.md): (1) F3 restored — the Master v0.3 Part 2 "Finished output" specification inserted verbatim and complete; (2) custody rebuilt — v1.4.0 and v1.5.0 bodies reproduced in full below (v1.6.0's condensed "PRESERVED" summaries are dropped); the Perception Flow hand-off section inside the v1.4.0 body is labelled a superseded historical record. F4 V1 restored to the Master's exact wording, gloss moved to a separate note line. F12 custody statement replaced with measured character counts. F1, F2, F5, F6, F7, F8, F9 carried from v1.6.0 as written.
-- **1.6.0 (2026-12-19)** — Full-sweep rebuild (Gemini web). Gate 1 FAIL: F3 empty (D11); custody 14,058 chars = 12.7% of v1.4.0 (F12). Case outputs C14/C6/C1 clean on D12/D13/D5/D14.
-- **1.5.0 (2026-12-19)** — Mandatory Master structure upgrade (Master v0.3 output specification, A01-A08 short-value + separate-notes discipline, E1-E7 / V1-V5 audits). Body reproduced in full in this version below.
-- **1.4.0 (2026-12-19)** — Long full version (110,473 chars). Body reproduced in full in this version below; it is the custody floor.
+
+- **1.13.0 (2026-12-27)** - Terminal image gate, under the decided standard of 2026-12-27: a skill run is complete only when it produces the output the skill exists to produce, in its designed form, and for a framework skill that form is the filled template, which for this skill is an image. Section T added. The sheet-only and text-only endings are closed in the wording: the sheet-only return in "When the deck is made", the working-form fallback in "Load before filling the deck", the stop in deck rule 1, the optional-deck line in the preserved v1.5.0 body, the default line of the Output template, procedure steps 8 and 9, F9 item 5, and the self-check heading "before sending". Where the image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths carried from earlier versions are replaced with neutral wording, and carried em dashes are replaced. Substance and step order otherwise unchanged. BUILT, NOT PROVEN.
+- **1.12.0 (2026-12-22)** - Module "Keeping the definition over time", from 石井賢介's branding textbook on note, added 2026-12-22. Six sentences marked [Ishii module, 2026-12-22] let the module stand in the output, and one module is placed before F7. The eight elements, F3, F4 and Sections R, R2, S, P and P4 keep every word. Nothing is removed. BUILT, NOT PROVEN.
+- **1.11.0 (2026-12-21)** - A06 wording gate by AID, under the owner's rulings of 2026-12-21 at 18:49 JST ("the copywriting is piss poor", "It sounds like a kindergartner", "The direction is not that", "Don't rewrite it, fix the skill", "What is wrong with it what is wrong with it? Is it the skill or the chain or what?"). Diagnosis: Section P's self-check tested A06's content only, and nothing anywhere judged its wording. FW-BR-028 states in its own text that it writes no copy and judges no copy, and it is not yet in the live chain; the step 6 copy skills are the system's only writing judgment, and A06 crossed to step 6 only as a judging input, never as a candidate, while its text was declared locked inside step 4. The re-derived A06 text passed all four content items and was still a flat stringing of the required facts, which no content item can catch. Fix, all in Section P (AID layer): P4 changes A06's completion condition (content is decided and locked by this skill; the wording is produced and judged at step 6 by the copy skills, under the FW-BR-028 tone lock when that line is in the chain, with A06's text as a candidate; until that pass is recorded, A06 is delivered marked WORDING UNJUDGED, and the mark travels with the field); self-check item (5) records the wording state and fails any run that reports A06 as locked without the step 6 record; P1 gains the figure clarification (A06 names a figure, a person the target pictures, not a list of services that person performs, per the Master's own element definition of the field as a human character); and the Section P annotation names the preserved hair salon worked example's A06 line (v1.10.0 line 2407) as superseded by Section P, closing the disclaimer audit's one open instance without altering the preserved Master text. The AID self-application reading's A06 is re-marked WORDING UNJUDGED under the new condition; its text is untouched in this revision, on the owner's order. F3 is unchanged, the Master is unchanged in substance, and no existing gate is weakened. F12 count updated to the measured v1.11.0 count.
+- **1.10.0 (2026-12-21)** - A06 Personality content override by AID, under the owner's rulings of 2026-12-21 at 18:40, 18:42, 18:44 and 18:45 JST. Section P added (AID layer): A06 is who is most suitable to provide the benefit to the target (the owner's governing definition, restoring the Master's own element definition, derived from Target + Benefit, into the operative specification the governing F3 never carried), enforced by the suitability test, the Master's interchangeability question, and three named failure shapes (process, hygiene, not-knowing lead) in Section P's own self-check. Grounds: the AID self-application run filled A06 with internal working discipline, the owner's first rejection ("wtf does that mean to the reader"); the hygiene-only correction drew the second ("but why would I want to ask someone who emphasizes that"); the owner then fixed the definition itself and its negative test case ("It's definitely not someone who says I won't say what I don't know") and the general rule ("never output disclaimers as content"). F3 is unchanged, the Master is unchanged in substance, and no existing gate is weakened. F12 count updated to the measured v1.10.0 count.
+- **1.9.0 (2026-12-20)** - Separation revision, under the owner's rulings of 2026-12-20 at 19:45 JST and 19:47 JST. Section S added: Brand Holotype and Perception Flow are separate, relevant content is applied inside the eight fields where it belongs, and no flow structure or Perception Flow hand-off belongs in this skill. Removed from the governing skill text: procedure step 10, the output template's hand-off line, the labelled superseded Perception Flow hand-off section including the seven-state rule, the worked example's filled hand-off block, and the deck note treating a Holotype plus Perception Flow request as one answer. The combined-output paragraph was replaced with a separation instruction, and the first-touchpoint bullet that prescribed a Perception Flow hand-off was removed. Removed passages are preserved in `build-history-v190-removed-flow-material.md`. The operative D12 prohibitions stay in force. F3 is unchanged, the Master is unchanged in substance, and the current case outputs are unchanged. F12 count updated to the measured v1.9.0 count.
+- **1.8.1 (2026-12-20)** - Decision hand-off revision by AID, under the owner's rulings of 2026-12-20. Section R2 added only: it expressly supersedes Section R's concrete this-week action mandate, which is withdrawn, and replaces it with a decision hand-off (the decisions as commitments, what changes, what stops, what is refused, and what the next layer receives) plus plan-readiness on the Perception Flow pattern (current perception, target perception, and the gap a plan must close, drawn only from that run's eight-element findings), including the intended perception shift stated in observable terms as a hand-off item, with no measurement work added. Actions appear only where the framework's own findings produce them as part of the hand-off. S1, S3, S4 and S5 continue in full; S2 is satisfied through the hand-off's refusals. The recorded R13 parity verdict stands and is not overturned; only the rebuild target and the retest standard changed. v1.8.0 reproduced in full, Section R included as history; F3 unchanged; F12 count updated to the measured v1.8.1 count.
+- **1.8.0 (2026-12-20)** - Rendering-override rebuild by AID. Cures the R13 blind retest parity defect of v1.7.0 (skill average 15.5, plain average 16.5): the plain layers stated a conclusion but gave the owner no concrete action for this week, and one plain layer presented a hypothesis as already decided. Adds Section R only: concrete this-week actions in the plain layer (action, named role, visible done-state, traced to that run's own element findings, at most three), open decisions rendered as actions, S1 decision first, S2 exclusions surfaced early, S3 length discipline in the reader layers, the S5 tension and its fidelity-first resolution stated on the face of the skill, and the section F plain-layer rules F1 to F5 carried in. v1.7.0 reproduced in full; F3 unchanged; F12 count updated to the measured v1.8.0 count.
+- **1.7.0 (2026-12-20)**, Internal-takeover rebuild by AID (internal route). Fixes the two Gate 1 failures of v1.6.0 (report gate1-v160-report.md): (1) F3 restored, the Master v0.3 Part 2 "Finished output" specification inserted verbatim and complete; (2) custody rebuilt, v1.4.0 and v1.5.0 bodies reproduced in full below (v1.6.0's condensed "PRESERVED" summaries are dropped); the Perception Flow hand-off section inside the v1.4.0 body is labelled a superseded historical record. F4 V1 restored to the Master's exact wording, gloss moved to a separate note line. F12 custody statement replaced with measured character counts. F1, F2, F5, F6, F7, F8, F9 carried from v1.6.0 as written.
+- **1.6.0 (2026-12-19)**, Full-sweep rebuild (web route). Gate 1 FAIL: F3 empty (D11); custody 14,058 chars = 12.7% of v1.4.0 (F12). Case outputs C14/C6/C1 clean on D12/D13/D5/D14.
+- **1.5.0 (2026-12-19)**, Mandatory Master structure upgrade (Master v0.3 output specification, A01-A08 short-value + separate-notes discipline, E1-E7 / V1-V5 audits). Body reproduced in full in this version below.
+- **1.4.0 (2026-12-19)**, Long full version (110,473 chars). Body reproduced in full in this version below; it is the custody floor.
 
 ## F2. Source Pin & Evidence Labels
 - **Pinned Source**: 音部大輔『The Art of Marketing マーケティングの技法』2021年日本語電子版。Kindle ASIN `B09MVQ3B79`、2021-11-26発行、宣伝会議、ISBN `9784883355259`、© Daisuke Otobe 2021（S0, 奥付UI 322）。
-- **Evidence receipt**: `[internal link]` (pin `AHj4eMQpuAxt-LXJVMucRJVWm-3bBaZaoX_M4VnakjMyTyXDO_XE3TBYTB6mVpmn3Nf4QPoA4b_H-2D08X29SiFYxQQlWocI7Hr574uJ4Io`)
-- **Schema**: Framework Study Master v1.2 (pin `AHj4eMTrG8aXz3Dtg7N4J7C_L6Qez-MgADmxcanZtLMiWHh2kuHdh5-1fsLAkQSF2PECuqOr7T4ihx9hM6cFqexheyTbiU8tgKIQiy8-C0U`)
+- **Schema**: Framework Study Master v1.2
 - **Evidence Labels**:
   - `[A]`＝直接読了範囲に帰属する暫定言換え（逐語引用なし、全`[A]`のQuote gateはHOLD）
   - `[C]`＝原著の説明例の範囲
@@ -251,9 +320,63 @@ A failure on any item is fixed in the rendering and the check is run again befor
 - **S6の逆向き誤帰属**：「固定された便益に対する代替手段の存在」をS6（著者の説明）に帰属させない（S6は「同じ機能から異なる便益の捉え方が成立し得る」ことのみ支持する）。
 
 ## F6. No Additions Rule (Strict Anti-D12 / Anti-D13 Enforcement)
-本スキルが出力するのは **F8で規定された読者レイヤーと F3のMaster v0.3 仕様のみ** である。
+本スキルが出力するのは **F8で規定された読者レイヤーと F3のMaster v0.3 仕様のみ** である。 [Ishii module, 2026-12-22] 例外は1つだけ。追加した点検「決めごとを守る点検」は、その点検の条件に合うときだけ、点検の本文が決めた場所に出す。八つの箱には何も足さない。
 - **禁止**：ブランド定義の前に「施策優先順位」「予算配分案」「イベント集客計画」「SNS改善策」などの施策ブリーフを置くこと（**D13**）。相談者が「何を優先すればいいか？」「予算はいくらか？」と尋ねた場合でも、このスキルは**まずブランドホロタイプの八項目定義を固定する**仕事に徹し、施策の優先順位や予算配分は「この定義が決まった後の別工程」として対象外であることを一言示すだけに留める。
 - **禁止**：「→ パーセプションフローへの受け渡し」など非規定の受け渡しセクションを追加すること（**D12**）。
+
+## Added module 2026-12-22: Keeping the definition over time（決めごとを守る点検）
+
+Job of this module, one sentence: check the eight boxes against a second author's list of seven, say for a proposed change whether it is a new brand, an addition or a review, and find where what customers meet no longer matches the definition, and why.
+When it runs: only after the eight boxes are written, and only when the request is about keeping or changing them: a brand book, a check that everything customers meet matches the definition, a proposed change to a box, or a feeling that the brand no longer hangs together. It never runs before the eight boxes exist, and it never fills a box.
+Source pin for this module only: 石井賢介「【45分で分かる】P&Gでも教わらないブランディングの教科書」, note, published 2021-01-20, https://note.com/141ishii/n/n63313bdec009, live page read in full on 2026-12-22, chapters 4 to 6. Primary source for the author's own system. Secondary source for anything said about P&G or about a named brand. No output calls this P&G's method.
+Labels: the seven essentials, how long each should stand, novelty going into how they are shown, the two kinds of mismatch, the six causes, the brand book and its reasons, and listing every contact point on a five-stage map are the author's. He names the map 5A and says that it is not really made for checking a brand. The rule that a proposal which does not fit the purpose is not carried out is also his. The matching of his seven to the eight boxes, the marks, the owner of each repair, "one repair first", and the source marks and the holder in the brand book are [AID].
+What the author does not give, so nobody fills it in his name: a score, how often to check, who should do it, a way to rank mismatches, or data behind the three to five years. He names a one page pyramid but does not explain on this page how to fill it, so it is not made here. His figures on profit, prices and memory have no source and are never quoted.
+Where it goes in the output: inside ②, directly after the standing credit line of ② (Brand Holotype, 音部大輔), and always before ③. The standing output above it stays exactly as it was, in the same order and the same words. The module ends with its own credit line. ① and ③ may use the module's result inside their own limits, and never say more than the module says.
+When it does not run, nothing is printed about it.
+Place in the chain: it is a keeping step after the brand definition. It receives the eight finished boxes of this skill. It hands on the one first repair to the person named in it, and any box that really has to change back to this skill's own definition work. It hands nothing to a Perception Flow.
+Whose is what, and this never blurs: the eight boxes and their meaning belong to 音部大輔 alone. This module belongs to 石井賢介 and AID. It never renames, merges, reorders or rewrites a box. Where the two differ, the box stands and the difference is written in one line. The known differences:
+- 石井 has no box for Equity. He treats the benefit as the meaning itself. In the Holotype, benefit (A04) and equity (A05) stay two boxes, so a change in equity is judged by the Holotype's own review condition and gets no time span from him.
+- 石井 lists the point of difference as one of his seven and says that as a rule it is a function. The Holotype has no such box. It is read from A08 beside A04 and A02. Work on it belongs to FW-POS-002.
+- On time they agree: the book advises against short term change and for at least some years of use after the definition. 石井 adds a span per item. That span is his, not the book's.
+How this stands next to Section S, F5 and F6: the list of contact points is only a list of places to look. It has no line for what people think or how that should change, no stage goals and no hand-off, so it is not a Perception Flow and is never turned into one here. It plans no campaign, budget or copy. A request for the flow is a separate job (FW-JO-001). How this stands next to Section P and P4: 石井's sixth point (a character, not a mascot) and A06 speak about the same thing, a person. Section P still decides who that person is, and nothing from 石井 is used to fill or to judge A06. The module copies A06 with its mark. When A06 is WORDING UNJUDGED, the copy carries （言葉は未判定） everywhere its words are quoted, in the table, in the brand book and in ① and ③ (naming the person in passing needs no mark), and the module never calls it 決まっている without that mark. Contact points are held against the person in A06, not against its exact words. A wish that keeps the person and changes only the words is not a change of the box: it goes to the step 6 writing judgment. A wish for another person is first answered by item 4 like any other box, and goes back to Section P only when item 4 ends in a real change of the box. If the person now in A06 fails P2 or P3, the box goes back to Section P whatever its age, and item 4 says so. The module proposes no new words for A06 in either case.
+For what buyers count as "a good one" in the market of A02, see the added module of FW-POS-002.
+<!-- BEGIN ADDED OUTPUT BLOCK -->
+決めごとを守る点検
+1. 何のための点検か：ブランドの決めごとをまとめた冊子を作る／変えたいことがある／お客さんの目に触れるものがばらばら、のうち当てはまるものを1文で書く。
+2. 決める人に確かめること：石井賢介は、決める人が、ブランドにかけるお金を「使って終わり」ではなく「先につながるもの」と見ていなければ、この後の作業はほとんど意味がなくなると言う。だから、いちばん先に見る。決める人（お金を出す人が別なら、その人も）がどう見ているかを1文で書く。分からなければ、聞く文を1つ書く。「使って終わり」と見ているか、そう聞こえる言葉があるなら、直し始める前に話すことを1つ書く。点検はそのまま続けてよい。
+3. 7つの点と、上の8つの箱：次の表を書く。箱の言葉は写すだけで、書き直さない。パーソナリティに「言葉は未判定」の印があれば、その印も写し、状態は「人物は決まっている（言葉は未判定）」と書く。1つの箱に決まった所と未確認の所があれば、分けて書く。
+   | 石井賢介の7つの点 | 上の箱と、その言葉 | 今の状態（決まっている／まだ仮／未確認） | 見直しの目安（石井賢介） |
+   | --- | --- | --- | --- |
+   | 目的 | 大義： | | よほどの大きな出来事がない限り、変えない。変えるなら、新しいブランドを始めるのと同じ |
+   | 戦う市場 | 市場・競合： | | 1〜2年では変えない。3〜5年では進んで見直す。年数より、お客さんがしたいことから見た市場が変わったときに |
+   | お客さんと、したいこと | ターゲット消費者： | | 1〜2年では変えない。3〜5年で見直す |
+   | お客さんの得ること | ベネフィット： | | 取り替えずに育てる。前のものを残して、上に足す |
+   | ほかとの違い | 機能・性能のうち、比べる相手にない所（違いだけの箱はない）： | | 取り替えずに育てる。前のものを残して、上に足す。違いではない機能は、上の定義の見直し条件に従う |
+   | 人柄 | パーソナリティ： | | 1〜2年では変えない。3〜5年に一度、市場やお客さんの大きな変化に合わなくなったときだけ。目印などと一緒に変える |
+   | 目印（色、ロゴ、形、音、においなど） | アイコン： | | 1〜2年では変えない。3〜5年で考えてもよいが、とても慎重に。小さな手直しが基本。全部変えるのは、一からのやり直しと同じ。今の印象が重荷になっているときに考える |
+   | なし | エクイティ： | | 石井賢介は書いていない。上の定義の見直し条件に従う |
+4. 変えたいこと：持ち主が変えたいことを、1つずつ見る。まず、上の大義と合うかを見る。合わないもの（大義とぶつかるもの、大義が言っている相手や場面から外れるもの）は「しない」と書く（合わないことはしない、は石井賢介の決まり）。色や話し方などの見せ方の案は、大義とぶつからなければ「合う」と見る。大義が未確認なら「まだ比べられない」と書く。合うものは、次のどれか1つに分け、理由を1文で書く。
+   - 見せ方を変えるだけ：してよい。新しさは、ここで出す。箱に書いてある目印そのもの（色、ロゴ、形、音など）を変えるのは、これに入らない。
+   - 足す：前のものを残したまま、上に足す。
+   - まだ変えない：その箱を決めてから、3年たっていない。
+   - 見直しの時期か確かめる：3年以上たったか、年数が分からない。何が変わったかを確かめる。
+   - 新しいブランドになる：目的を変える、目印を全部変えるなど。
+   エクイティを変えたいときは、「上の定義の見直し条件で決める」と書く。「まだ変えない」と「新しいブランドになる」の両方に当てはまるときは、「まだ変えない」を答えにして、もう1つは理由に書く。いくつもの箱にかかわるときは、いちばん厳しい箱に合わせる。人物は同じまま、人柄の言葉だけを直したいときは、箱を変えることには数えず、「言葉の判定に回す」と書く。変えたいことがなければ「なし」と書く。箱を本当に変えるときは、上の定義の作業に戻す。
+5. お客さんの目に触れるもの：知る、気になる、調べる、買って使う、人にすすめる、の5つに分けて、今あるものを全部書き出す。1つのものは1か所だけに書く。それぞれに、比べた箱（2つ以上あれば、箱ごと）と、「合っている／ずれている／まだ見ていない／比べられない」のどれかを付ける。「比べられない」は、箱が未確認のとき。「まだ見ていない」ものは、箱の名前はなくてよい。ずれているなら、どこがどう違うかを書く。この5つは、もともとブランドの点検のための分け方ではない（石井賢介）。見る場所を探すためだけに使う。書き切れないもの（昔の販促物、取引先や、ほかの部署が作っているもの）も、分かる範囲で「まだ見ていない」に入れる。
+6. ずれの種類：同じ時期に、場所によって違う／前と今で違う、のどちらか、または両方を書く。見ていないほうは「まだ分からない」と書く。
+7. ずれの原因：次の6つに、「当てはまる／当てはまりそう／当てはまらない／まだ分からない」と、その証拠を書く。「当てはまりそう」は、文の一部にだけ証拠があるとき、または、そう見える出来事はあるが、確かめていないとき。証拠が材料になければ「まだ分からない」。
+   - 商売：話題づくりの新商品が続いて、意味が薄まった。
+   - 商売：同じ名前で、種類の違う商品まで広げすぎて、お客さんが混乱している。
+   - 商売：下に作った別の名前が、元のブランドと打ち消し合っている。
+   - 組織：担当者がよく変わり、そのたびに方針が変わる。
+   - 組織：頼む会社や作り手が、毎回変わる。
+   - 組織：部署や人の間で、このブランドは何かの理解がそろっていない。
+8. 先に直す所：いちばん先に直す所を1つと、直す人、直ったと分かる目印を書く。箱が未確認で比べられないことが先に立つなら、「先に、その箱を決める」でもよい。自分たちで変えられないもの（取引先の店など）は、だれに頼むかを書く。「ずれている」がなければ「直す所なし」とし、「まだ見ていない」もののうち、先に見るものを1つ書く。
+9. 冊子に入れるもの：1で冊子を作るときだけ書く。それ以外は「今回はなし」と書く。冊子を作るわけは3つ（石井賢介）。担当者や頼む会社が変わっても守れる。部署の間で同じ理解を持てる。したことが合っていたかを、書いたものに照らして見られる。入れるものは、上の8つの箱、目印の使い方、これまでの歩み、商品の並び。それに、出どころと未確認の印を付ける。まだ決まっていない所は「未確認」のまま、言葉が決まっていない人柄は「言葉は未判定」のまま入れる。だれが持ち、だれが変えてよいかを1行で書く。材料になければ「（案）」と付ける。
+この点検だけの出典：7つの点、見直しの目安、大義と合わないことはしないという決まり、ずれの種類と原因、冊子と接点の点検は、石井賢介「【45分で分かる】P&Gでも教わらないブランディングの教科書」（note、2021年1月20日）第4章から第6章による。3〜5年などの目安は同氏の考えで、数字の裏づけは示されていない。上の8つの箱は音部大輔の考え方で、石井賢介のものではない。箱との対応表、3年で区切ること、判定の付け方、直す所を1つに決めることと直す人、冊子に付ける印と持つ人は、AIDの設計。
+<!-- END ADDED OUTPUT BLOCK -->
+
+Module self check (internal, never printed): the eight boxes above are unchanged; A06 carries its wording mark wherever it is copied, and no new words for it were written; all seven points and the equity row are there; the spans are printed as 石井賢介's; every wish for change was held against the purpose first and has one of the answers; each contact point that was seen names its box, and every one has a mark; nothing in the contact list speaks of what people think, stages to move through, or a plan; each of the six causes has evidence or まだ分からない; the decider's view of the money comes second and is known or asked; one repair at most, with a person; nothing in the module is credited to 音部大輔 and nothing in the boxes to 石井賢介; no unsourced figure is printed; no pyramid is drawn.
 
 ## F7. Full Deviation-Classes List (D1–D21 Verbatim from Prevention Pack)
 - D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
@@ -278,7 +401,7 @@ A failure on any item is fixed in the rendering and the check is run again befor
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-## F8. Reader Layers (Fixed Shape — ① → ② → ③)
+## F8. Reader Layers (Fixed Shape, ① → ② → ③)
 Every output MUST appear in this exact reader-facing order:
 1. **① まず3行（結論・理由・次の一歩）**：最上部に配置。専門用語・英語用語・証拠タグ・ルール番号を一切使わない。
 3. **② Brand Holotype 八項目定義・必須監査・根拠台帳（Master v0.3仕様）**：
@@ -288,6 +411,7 @@ Every output MUST appear in this exact reader-facing order:
    - 必須監査（E1–E7 整合・依存監査、V1–V5 不変条件監査、T-01・T-02 緊張関係チェック）
    - 根拠台帳（E7 Decision Trail）・運用期間／UNRESOLVED・HOLD一覧・見直し条件・不足データ（影響順）
    - 正確な出典クレジット行：`Brand Holotype：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく`
+   - [Ishii module, 2026-12-22] 「決めごとを守る点検」が動いたときは、上の出典クレジット行の後、③の前に置き、点検だけの出典行で終える。
 
 ## F9. Internal Self-Check Gate
 Before presenting any output:
@@ -295,7 +419,7 @@ Before presenting any output:
 2. Check every single rule: F3 (A01–A08 exact fields, crosswalk), F4 (V1–V5 in order), F5 (no exclusions imported), F6 (no tactic brief in front, no PFM hand-off), F8 (plain-first, no jargon/tags in ①・③, no claim exceeding ②), D1–D21 (especially D5, D6, D7, D12, D13, D14, D19, D20, D21).
 3. Verify exact proper names preserved, original subject/voice preserved, and awareness → liking → purchase-intent non-reversal if referenced.
 4. Verify no invented numbers/customers/reviews/claims (e.g., 認証がないものを「無農薬」と言い切らない).
-5. Rewrite any failing section immediately until 100% pass, then present cleanly.
+5. Rewrite any failing section immediately until 100% pass, then present cleanly, together with the filled Holotype template image; without that verified image the run is not complete (Section T). [Ishii module, 2026-12-22] When the added module ran, its own module self check is run here too.
 
 ## F10. Test Hooks, No Test Content
 Master v0.3 §14 のテスト要件（及び本件テストケース）を未変更のまま実行可能とするが、テストケース本文や解答はスキル内にコピーしない。
@@ -312,22 +436,26 @@ Master v0.3 §14 のテスト要件（及び本件テストケース）を未変
 ・v1.7.0：148,569字
 ・v1.8.0：160,484字
 ・v1.8.1：173,475字
-・v1.9.0（本版）：173,025字 - 本版は v1.8.1を基礎とし、Section Sと版記録を加え、変更履歴に列挙したフロー側資料をガバニング本文から外した版である。外した資料は `build-history-v190-removed-flow-material.md` に分離保存する。本版の文字数は、分離保存した資料を除く本ファイル自体の実測値である。
+・v1.9.0：173,025字
+・v1.10.0：184,336字
+・v1.11.0（本版）：192,112字 - 本版は v1.10.0を基礎とし、Section P4（A06の言葉の判定ゲート、AID層）と自己チェック第5項、P1の像の明確化、保存された実例への注記と版記録を加えた版である。F3は不変。本版の文字数は本ファイル自体の実測値（文字数カウント）である。
+・v1.12.0（このファイル）：203,236字 - v1.11.0に、石井賢介の考え方による点検を1つと、印のついた文6つ、版の記録を足した版。上の行の「本版」はv1.11.0のこと。文字数はUnicodeの文字数で、改行も数える。
+・v1.13.0（このファイル）：211269字 - v1.12.0に、Section T（記入済みHolotypeテンプレート画像の終端ゲート）と、シートのみ・テキストのみで終わる出口を閉じる文言、版の記録を足した版。画像を作れないときはBLOCKED/INCOMPLETEと報告する。文字数はUnicodeの文字数で、改行も数える。
 
 ---
 
 ---
 
-# [v1.5.0 BODY — REPRODUCED IN FULL (221 lines)]
+# [v1.5.0 BODY, REPRODUCED IN FULL (221 lines)]
 
 ________________
 name: fw-br-001-brand-holotype description: Define a brand's Brand Holotype (ブランドホロタイプ, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.5.0 (Rebuilt to strictly enforce Master v0.3 output specification, required order, A01-A08 short-value + separate-notes discipline, plain-first AID block, mandatory E1-E7 / V1-V5 audits, exact proper-noun preservation, first-person/direct-subject preservation, strict awareness → liking → purchase-intent non-reversal and non-causal discipline, forbidden-language and excluded-section bans, and full internal self-check gate). version: 1.5.0
 [v1.5.0 MANDATORY MASTER STRUCTURE & SELF-CHECK GATE]
-OVERRIDE AUTHORITY: This v1.5.0 section strictly overrides any conflicting instruction, template, box layout, hand-off instruction, or ordering rule in the preserved historical skill body below. Every output produced by this skill MUST pass Working Framework Master v0.3 (BHM-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer) and eliminate every deviation recorded in the Grok evaluation (C14, C6, C1) and the FW-BR-001 results sheet.
+OVERRIDE AUTHORITY: This v1.5.0 section strictly overrides any conflicting instruction, template, box layout, hand-off instruction, or ordering rule in the preserved historical skill body below. Every output produced by this skill MUST pass Working Framework Master v0.3 (BHM-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer) and eliminate every deviation recorded in the earlier evaluation (C14, C6, C1) and the FW-BR-001 results sheet.
 ________________
 1. Mandatory Output Structure & Exact Required Order
 Every output MUST contain the following sections in this exact order. Do NOT reorder, omit, merge, or add non-prescribed sections.
-1. 平たい説明（AID・3行要約を最上部） — MUST appear FIRST, before the eight-box definition and before any framework terms.
+1. 平たい説明（AID・3行要約を最上部）, MUST appear FIRST, before the eight-box definition and before any framework terms.
    * 結論（1文）: What this brand is / what to decide or do.
    * なぜ（2〜3文）: The real reason in everyday words.
    * 次にやること（最大3つ・今週できること）: Concrete immediate actions.
@@ -347,7 +475,7 @@ Every output MUST contain the following sections in this exact order. Do NOT reo
    * ブランド名（固有名詞そのまま） ／ 単位（ブランド／商品／事業／施策） ／ 適用期間（未確認 or stated period） ／ 戦略の出所（与件 または 本回答で推論） ／ 作成日 ／ 対象外の明記（需要・売上・投資採否・実装完了はこの定義からは結論しない）
 3. Brand Holotype 八項目定義（Master v0.3 A01–A08 固定・短文＋別ノート）
    * Each field MUST have:
-      * A compact value (one clean short sentence; for A01, strictly ONE short sentence — do NOT expand into Purpose / Vision / Mission / Values / Role multi-line sub-fields inside A01).
+      * A compact value (one clean short sentence; for A01, strictly ONE short sentence, do NOT expand into Purpose / Vision / Mission / Values / Role multi-line sub-fields inside A01).
       * Exact proper names preserved as supplied in the brief/evidence (never abstracted into generic labels like 「ある店」「対象顧客」「特定地域」「競合他社」 when a proper name is known).
       * Original grammatical person / subject preserved (do NOT convert 1st-person statements like 「私は…できる」「私たちは…」 into detached 2nd/3rd-person paraphrases like 「ユーザーは…」「消費者は…」「貴社は…」 where the field calls for the direct consumer or brand subject).
       * An explicit per-field evidence state (確認済み（与件） / 確認済み（一次情報） / 推論 / 仮説 / 未確認 / author does not say（当該範囲）).
@@ -355,12 +483,12 @@ Every output MUST contain the following sections in this exact order. Do NOT reo
    * Display order table (keeping both Author order IDs A01–A08 and AID display order clearly distinguishable so the listing order is never confused with filling order or causal order):
       * A01 大義 (AID表示 ①): Strictly ONE clean short sentence stating why the brand/business exists, faced outward. (Vision / Mission / Values / Role distinctions, naming variations, and portfolio check belong ONLY in the 別ノート for A01, NEVER expanded as multiple lines inside the A01 box.)
       * A02 市場・競合 (AID表示 ②): What is actually chosen for the same need/job (named direct rivals, other categories, substitute behavior, self-handling, delay, saving, non-consumption) AND the product category perspective, clearly separated in the notes. Never a category name alone; never list unconfirmed candidates as actual rivals.
-      * A03 ターゲット消費者 (AID表示 ③): Need, role, and responsibility FIRST — NOT demographics first. Demographics belong only in the separate notes for sizing/valuation. Distinguish long-term Brand target (A03.Brand) from narrower temporary Promotion target (A03.Promotion).
-      * A04 ベネフィット (AID表示 ④): Written with the consumer as the subject (what the target gets, feels, becomes, or is enabled to do). Must explicitly reference its joint dependency on A03 need AND A08 availability (E6). If the enabling capability is unavailable or unconfirmed, narrow or hold the promise as conditional / 仮説 — never leave an unconditional promise.
+      * A03 ターゲット消費者 (AID表示 ③): Need, role, and responsibility FIRST, NOT demographics first. Demographics belong only in the separate notes for sizing/valuation. Distinguish long-term Brand target (A03.Brand) from narrower temporary Promotion target (A03.Promotion).
+      * A04 ベネフィット (AID表示 ④): Written with the consumer as the subject (what the target gets, feels, becomes, or is enabled to do). Must explicitly reference its joint dependency on A03 need AND A08 availability (E6). If the enabling capability is unavailable or unconfirmed, narrow or hold the promise as conditional / 仮説, never leave an unconditional promise.
       * A08 機能・性能 (AID表示 ⑤): Written with the product/service/brand as the subject (observable capability, specification, process, access). Separate currently available (現有) from planned (予定) and unconfirmed (未確認). Do NOT put 認証なし, missing features, or consumer feelings into A04 or blur A08 with A04.
-      * A05 エクイティ (AID表示 ⑥): Strictly separate current associations (現在), borrowed assets (借用 — only with explicit license/evidence), and desired future meaning (目標の連想). Unmeasured = 未確認 (never zero, never assumed established). Never treat a wished-for meaning as an existing asset.
+      * A05 エクイティ (AID表示 ⑥): Strictly separate current associations (現在), borrowed assets (借用, only with explicit license/evidence), and desired future meaning (目標の連想). Unmeasured = 未確認 (never zero, never assumed established). Never treat a wished-for meaning as an existing asset.
       * A06 パーソナリティ (AID表示 ⑦): Written as observable human behavior / conduct in touchpoints and accountable moments (not decorative adjectives alone, and not a tone-of-voice list). Must explicitly match the values in A01 (E3) without duplicating A01 verbatim or contradicting it.
-      * A07 アイコン (AID表示 ⑧): Strictly separate established recognizable signs (既存) from new candidates (候補 — recognition unverified). Do not claim new logos/names/colors are established assets.
+      * A07 アイコン (AID表示 ⑧): Strictly separate established recognizable signs (既存) from new candidates (候補, recognition unverified). Do not claim new logos/names/colors are established assets.
    * 別ノート（A01の大義内訳）: Only here (outside the A01 compact box) record Vision / Mission / Values / Role (confirming whether portfolio exists; if single brand, write 単一ブランド設定・portfolio役割は未確認／該当なし), noting that company labels for Vision/Mission vary (S1) and keeping internal mission strictly excluded from external output.
 4. 必須監査セクション（Master v0.3 Link / Joint Dependency / Invariant Audits）
    * E1–E7 整合・依存監査テーブル:
@@ -392,9 +520,9 @@ Brand Holotype：音部大輔『The Art of Marketing マーケティングの技
 ________________
 2. Forbidden Language, Excluded Sections & Strict Prohibitions
 Any occurrence of the following is a FATAL FAIL and must be rewritten before presenting:
-   * FORBIDDEN SECTION — パーセプションフローへの受け渡し (and any non-prescribed framework hand-off): Do NOT output a → パーセプションフローへの受け渡し section or any custom hand-off section not in the Master v0.3 output specification.
-   * FORBIDDEN JARGON & INTERPRETATIONS — Unexplained English / Marketing Jargon: Do NOT leave Purpose, Vision, Mission, Values, Role, Equity, Personality, Icons, Benefit, Function, Source of Business, JTBD, Switch, Four Forces, Push/Pull/Holding back, Table stakes, RTB unexplained in the plain block OR inside the compact A01–A08 boxes. Do NOT add interpretive glosses, speculative commentary, or editorial interpretations not grounded in the brief or evidence. Write the output in clean, natural Japanese using the plain Japanese replacements from section 1.1.
-   * FORBIDDEN EXPANSION — Multi-line A01: Expanding A01 into separate Purpose: / Vision: / Mission: / Values: / Role: lines inside the A01 box is strictly prohibited. A01 MUST be ONE short clean sentence.
+   * FORBIDDEN SECTION, パーセプションフローへの受け渡し (and any non-prescribed framework hand-off): Do NOT output a → パーセプションフローへの受け渡し section or any custom hand-off section not in the Master v0.3 output specification.
+   * FORBIDDEN JARGON & INTERPRETATIONS, Unexplained English / Marketing Jargon: Do NOT leave Purpose, Vision, Mission, Values, Role, Equity, Personality, Icons, Benefit, Function, Source of Business, JTBD, Switch, Four Forces, Push/Pull/Holding back, Table stakes, RTB unexplained in the plain block OR inside the compact A01–A08 boxes. Do NOT add interpretive glosses, speculative commentary, or editorial interpretations not grounded in the brief or evidence. Write the output in clean, natural Japanese using the plain Japanese replacements from section 1.1.
+   * FORBIDDEN EXPANSION, Multi-line A01: Expanding A01 into separate Purpose: / Vision: / Mission: / Values: / Role: lines inside the A01 box is strictly prohibited. A01 MUST be ONE short clean sentence.
    * FORBIDDEN PROPER-NAME ABSTRACTION: Never replace or abstract given proper names (brands, stores, products, competitors, places, people, organizations) with vague placeholders like 「対象ブランド」「ある店舗」「競合A」「同地域の他社」「ユーザー層」.
    * FORBIDDEN 2ND/3RD-PERSON CONVERSION: Never convert the brief's or consumer's natural 1st-person perspective into detached 2nd-person or 3rd-person phrasing (e.g., turning 「私は…」「私たちは…」 into 「あなたは…」「貴社は…」「消費者は…」「利用者は…」) where doing so shifts the subject or obscures who acts/benefits.
    * FORBIDDEN FUNNEL / ORDER REVERSAL & CAUSAL CONFUSION: Never reverse ブランド認知 → 好意 → 購入意向 (brand awareness → liking → purchase intent). Never confuse numbers (rates, shares, scores, counts) with causal mechanisms, or treat descriptive metrics as proof of causation or future sales.
@@ -441,9 +569,9 @@ Before presenting ANY output to the user, run this 5-step internal gate silently
    * [ ] Steadiness check: Consistent depth, hedging, evidence tags, and sentence craftsmanship across the entire output (and across multi-case runs including C6/C1/C14).
    * Step 3 [REWRITE]: If ANY single item above fails, rewrite the failing section(s) immediately.
    * Step 4 [RE-CHECK]: Re-run the entire checklist on the rewritten draft until 100% pass.
-   * Step 5 [PRESENT]: Only after every item passes, output the final result cleanly (do NOT output the internal scratchpad unless requested).
+   * Step 5 [PRESENT]: Only after every item passes, output the final result cleanly (do NOT output the internal scratchpad unless requested), together with the filled Holotype template image; without that verified image the run is not complete (Section T).
 ________________
-4. Deviation Classes Eliminated (Historical Failure Log — Prevent All)
+4. Deviation Classes Eliminated (Historical Failure Log, Prevent All)
 Every output must actively avoid all recorded deviation classes:
    1. A01 expanded into Purpose/Vision/Mission/Values/Role multi-lines instead of one short sentence (C14, C6, C1 FAIL).
    2. Non-prescribed パーセプションフローへの受け渡し section added (C14, C6, C1 FAIL).
@@ -527,24 +655,24 @@ Author Order
    * S3: Col 3 / UI 286–288; Col 6 / UI 302–304 (benefit subject = consumer, function subject = product/brand; function enables benefit).
    * S4: Col 6 / UI 302 (equity = established distinctive meanings/associations; no numeric threshold confirmed).
    * S5: Col 6 / UI 303–304 (personality embodies Values; icons are continuous perceptible signs; functions support benefit & equity realization).
-   * S6: Col 3 / UI 288 (one function can permit differently construed benefits — does NOT claim alternative means for a fixed benefit).
+   * S6: Col 3 / UI 288 (one function can permit differently construed benefits, does NOT claim alternative means for a fixed benefit).
    * S7: Col 6 / UI 304 (keep definition stable for at least several years; cross-functional work).
-   * SF: Col 6 / UI 300–301 (Figure 7-1 fine print/layout illegible — HOLD, never reconstruct).
+   * SF: Col 6 / UI 300–301 (Figure 7-1 fine print/layout illegible, HOLD, never reconstruct).
 5.4 Missing-Data & Change Triggers (D-Δ Discipline)
    * If a number is provided by the user, keep it exact (do not round, rescale, or replace).
    * If data is missing, do NOT stop and do NOT invent: mark 未確認, state what observation would settle it, and rank missing data by impact.
-   * If a capability (A08) becomes unavailable and no alternative is confirmed, narrow or hold the dependent benefit (A04) immediately — do NOT rewrite A01, A05, A06, or A07 automatically (N1).
-   * If only a temporary campaign/promotion target changes, update A03.Promotion only — do NOT automatically rewrite A03.Brand (E5).
+   * If a capability (A08) becomes unavailable and no alternative is confirmed, narrow or hold the dependent benefit (A04) immediately, do NOT rewrite A01, A05, A06, or A07 automatically (N1).
+   * If only a temporary campaign/promotion target changes, update A03.Promotion only, do NOT automatically rewrite A03.Brand (E5).
    * If input evidence is unchanged (unchanged control D-N), keep all eight elements identical.
 5.5 Package & Governance Record
    * Skill ID: FW-BR-001 | Version: 1.5.0 (2026-12-19) | Master basis: Working Framework Master v0.3 (BHM-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer).
    * Retained Master HOLDs: Figure 7-1 fine print (SF), Quote gate ([A] paraphrases only), independent review (IC1/IC2), formal unseen benchmark testing (SET-HOLD/SMOKE-HOLD).
-   * For optional deck/slides production downstream, render strictly from a frozen, checklist-passed sheet without altering any compact box entry or adding unprescribed sections.
+   * For deck/slides production downstream, render strictly from a frozen, checklist-passed sheet without altering any compact box entry or adding unprescribed sections. The filled Holotype template image is not optional: no run is complete without it (Section T).
    * Credit line required under every shown output: Brand Holotype：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく
 
 ---
 
-# [v1.4.0 BODY — REPRODUCED IN FULL (1,919 lines)]
+# [v1.4.0 BODY, REPRODUCED IN FULL (1,919 lines)]
 
 ---
 name: fw-br-001-brand-holotype
@@ -582,10 +710,10 @@ Before presenting the final output to the user, you MUST execute the following i
 - **Step 2 [Check]**: Check the draft one-by-one against every single item in the "Deviation Classes" list (below) and the Critical Errors list. Check specifically: Is the plain block first? Is A01 strictly one sentence? Are English jargons translated/explained? Is the hand-off section removed? Are evidence states clearly marked?
 - **Step 3 [Rewrite]**: If ANY failure or deviation is found, you MUST rewrite the failing part of the draft.
 - **Step 4 [Re-verify]**: Re-verify the rewritten draft against the checklist.
-- **Step 5 [Output]**: Only after all checks pass, present the final output.
+- **Step 5 [Output]**: Only after all checks pass, present the final output, together with the filled Holotype template image; without that verified image the run is not complete (Section T).
 
 
-## 4. Deviation Classes (Every distinct class Grok has found so far; must be strictly prevented)
+## 4. Deviation Classes (Every distinct class found so far; must be strictly prevented)
 - Positioning/framework sentence is not one clean sentence in one language (hybrid English-template sentence, broken syntax), violating the one-sentence and three-component rules
 - Plain block / 3-line summary not placed first; technical or jargon-heavy body comes before it
 - Unexplained marketing/English jargon left in the output
@@ -616,7 +744,7 @@ Before presenting the final output to the user, you MUST execute the following i
 
 
 
-Version 1.2 (2026-12-19). Changelog: 2026-12-19 — added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing was removed, condensed or reworded.
+Version 1.2 (2026-12-19). Changelog: 2026-12-19, added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing was removed, condensed or reworded.
 
 
 
@@ -1021,7 +1149,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
 
 
 
-8. **Write the sheet** (template below). Each box entry is short enough for its box. Reasoning, sources, dates and assumptions go in the notes beside the sheet and never inside a box (owner setting). Shorten the words, not the information: what does not fit moves to the notes; it is not dropped.
+8. **Write the sheet** (template below; the sheet is the working form, and the run ends only with the filled Holotype template image, Section T). Each box entry is short enough for its box. Reasoning, sources, dates and assumptions go in the notes beside the sheet and never inside a box (owner setting). Shorten the words, not the information: what does not fit moves to the notes; it is not dropped.
 
 
 
@@ -1030,7 +1158,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
 
 
 
-9. **Run the self-checks.** Fix any "no" before answering. Then apply the original's non-negotiable quality checks (framework section 11).
+9. **Run the self-checks.** Fix any "no" before answering. Answering here means handing on the checked sheet as the working form; the run is not complete until the filled Holotype template image exists and is verified (Section T). Then apply the original's non-negotiable quality checks (framework section 11).
 
 
 
@@ -1106,7 +1234,7 @@ Work through all nine steps. Steps 4 and 6 are internal: their results shape the
 
 
 
-Default when the user asks for the Holotype only. The element headings stay in Japanese as shown; write the entries in the user's language (Japanese when asked in Japanese; terms per original section 9). The bilingual labels in the headings below are the sheet's fixed labels. In Japanese body text, write internal analysis terms in plain Japanese as the original requires (for example 売上の獲得元 for Source of Business), and give an established katakana term a short plain gloss at first use.
+Default text form of the sheet when the user asks for the Holotype only (the sheet is the working form; the run is complete only with the filled Holotype template image, Section T). The element headings stay in Japanese as shown; write the entries in the user's language (Japanese when asked in Japanese; terms per original section 9). The bilingual labels in the headings below are the sheet's fixed labels. In Japanese body text, write internal analysis terms in plain Japanese as the original requires (for example 売上の獲得元 for Source of Business), and give an established katakana term a short plain gloss at first use.
 
 
 
@@ -1173,7 +1301,7 @@ Rules for the sheet:
 
 
 
-When the user asks for Holotype + Perception Flow, this skill returns the Brand Holotype only. The Perception Flow is a separate engagement under FW-JO-001 and is not continued inside this output. When a one-page AID sheet is asked for, follow `aid-onepage-layout.md` and run `scripts/aid_onepage_check.py`.
+When the user asks for Holotype + Perception Flow, this skill returns the Brand Holotype only. The Perception Flow is a separate engagement under FW-JO-001 and is not continued inside this output. When a one-page AID sheet is asked for, follow `aid-onepage-layout.md` and run `scripts/aid_onepage_check.py`; a one-page AID sheet does not complete the run, which is complete only with the verified filled Holotype template image (Section T).
 
 
 
@@ -1200,7 +1328,7 @@ Credit line under every shown sheet: 「Brand Holotype：音部大輔『The Art 
 
 
 
-From version 1.1.0 the main output of this skill is a finished, client-ready deck. The sheet remains the working form: it is written, checked and corrected first, exactly as every other section of this file requires. The deck is what a client receives. Nothing in this section changes how the sheet is written, and nothing in it changes a definition, a test or a rule of the eight elements.
+From version 1.1.0 the main output of this skill is a finished, client-ready deck. The sheet remains the working form: it is written, checked and corrected first, exactly as every other section of this file requires. The finished run also carries the filled Holotype template image (Section T). The deck is what a client receives. Nothing in this section changes how the sheet is written, and nothing in it changes a definition, a test or a rule of the eight elements.
 
 
 
@@ -1209,7 +1337,7 @@ From version 1.1.0 the main output of this skill is a finished, client-ready dec
 
 
 
-Who these rules belong to. The deck as main output, filling the master template, exact box entries, reasoning in the speaker notes or the appendix, the credit, and the check before delivery are AID decisions for this build (2026-12-17). The two deck standards are the owner's standards (shared 2026-12-06), kept whole at `references/deck-standards/`. None of this is from the book, and nothing in this section is attributed to 音部大輔. Working guides that are new in this build say so.
+Who these rules belong to. The deck as main output, filling the master template, exact box entries, reasoning in the speaker notes or the appendix, the credit, and the check before delivery are the owner's instructions for this build (build prompt of 2026-12-17). The two deck standards are the owner's standards (shared 2026-12-06), kept whole at `references/deck-standards/`. None of this is from the book, and nothing in this section is attributed to 音部大輔. Working guides that are new in this build say so.
 
 
 
@@ -1227,9 +1355,9 @@ Who these rules belong to. The deck as main output, filling the master template,
 
 
 
-- Build, Rebuild, Review and Fill in all end in a deck once the sheet has passed the self-checks. The deck is the default for anything that goes to a client.
-- The sheet alone is returned when the user asks for the sheet only, when the output is a working draft for the owner or an input to another skill (FW-JO-001, MT-012), or when the master template cannot be opened. In those cases the answer says that the sheet is the working form and not the client deliverable.
-- How this reads with the lines above it: "Default when the user asks for the Holotype only" in the Output template still describes the sheet, which is then rendered into the deck. "Credit line under every shown sheet" still holds for the sheet; the deck carries the same line on every slide. A one-page AID sheet is a separate output and still follows `aid-onepage-layout.md` and `scripts/aid_onepage_check.py`.
+- Build, Rebuild, Review and Fill in all produce a deck once the sheet has passed the self-checks. The deck is the default for anything that goes to a client. A deck does not complete the run by itself: the run is complete only when the filled Holotype template image exists and is verified (Section T).
+- The sheet alone is never a completed run. When the user asks for the sheet only, when the output is a working draft for the owner or an input to another skill (FW-JO-001, MT-012), the sheet may be handed on as working material, and the answer says that the sheet is the working form and not the finished output; the run is complete only when the filled Holotype template image exists and is verified (Section T). When the master template cannot be opened, the run reports itself BLOCKED/INCOMPLETE (Section T).
+- How this reads with the lines above it: "Default text form of the sheet when the user asks for the Holotype only" in the Output template still describes the sheet, which is then rendered into the deck and into the filled Holotype template image (Section T). "Credit line under every shown sheet" still holds for the sheet; the deck carries the same line on every slide. A one-page AID sheet is a separate output and still follows `aid-onepage-layout.md` and `scripts/aid_onepage_check.py`.
 
 
 
@@ -1268,7 +1396,7 @@ Read in full:
 
 
 
-The master template is the Google Slides file "Brand Holotype master deck template", kept in the AID Drive folder. At 1.1.0 the Slides file has not been built yet; it is built from the draft in item 3, and its file ID is written into the package record when it exists. Until it exists, deck output cannot run: say so, return the checked sheet as the working form, and do not call anything client-ready.
+The master template is the Google Slides file "Brand Holotype master deck template", kept in the AID Drive folder. At 1.1.0 the Slides file has not been built yet; it is built from the draft in item 3, and its file ID is written into the package record when it exists. Until it exists, deck output cannot run: say so, and do not call anything client-ready. (Historical 1.1.0 record. The master now exists, as the next subsection records. If the master cannot be opened, filled, or exported as an image, the run reports itself BLOCKED/INCOMPLETE under Section T; the checked sheet is never returned as a completed run.)
 
 
 
@@ -1308,7 +1436,7 @@ This subsection is added in 1.1.1 and is read together with the paragraph above;
 - Keep the answer in the form SK-SLIDE reads: the 【対象・前提】（箱の外） line first; the element headings exactly as in the Output template; Purpose, Vision（理想の世界）, Mission（私たちがすること）, Values（利益になってもしないこと） and Role each on its own labelled line; the hand-off headed with →; the notes headed 注記（箱の外）; the credit line last. A line SK-SLIDE cannot place stops the deck (A9), so a heading that drifts from the template costs a deck.
 - What still holds from 1.1.0: deck rules 1 to 11, the deck record, and the deck quality check (C0 to C7, M1a to M6, H1 to H9) are the standard the SK-SLIDE deck must meet. Where they and SK-SLIDE's checks overlap, both are run; a HOLD from either holds the deck.
 - Which slides exist: the master of record decides. Its types are cover, contents, premise (対象・前提), decision, sheet, handoff, the three Perception Flow types, goals, the door to the appendix, notes before and after, memo (evidence), sources, history and closing. The 1.1.0 draft's 16 slides are kept as the design reference for the next master version. A slide the draft asks for and the master lacks (the three enlarged slides, 比較, 承認事項と次の行動) is not built by hand; the deck quality items that need it (C1b, C2a, C2c, M1a, M1b, and any item whose check names a slide number of the draft) are HOLD with the reason "the master has no such slide type", and the missing type is reported to SK-SLIDE as a master version-up. Until then a Holotype deck can pass SK-SLIDE's own checks and still be HOLD on this skill's check; say so in the deck record.
-- Release rules carried from the slide-skill brief review (2026-12-17), which SK-SLIDE applies and this skill must not undo:
+- Release rules carried from the slide-skill brief review (P-0509, 2026-12-17), which SK-SLIDE applies and this skill must not undo:
   - Allowed operations only: replace text, swap named image frames, fill existing table cells, duplicate existing slide types, delete unneeded slides. No new slide, text box, shape, table or chart.
   - Text is never shrunk to fit. A table runs on to a continuation page of the same type; any other overflow stops the deck and goes back to the sheet (deck rule 3).
   - A slide type the master lacks stops the deck; the needed type is returned; nothing is substituted.
@@ -1334,7 +1462,7 @@ This subsection is added in 1.1.1 and is read together with the paragraph above;
 
 
 
-1. **Fill the template. Never build slides from scratch.** Copy the master (the master itself is never edited), name the copy `[ブランド名]_BrandHolotype_v[版]_[YYYY-MM-DD]`, and fill its placeholders. A slide of a kind the template does not hold is not added. Where the template allows a slide to repeat (the evidence slide in the appendix), duplicate the template's own slide. Where the template marks a slide as conditional, remove it from the copy only on the stated condition and list it in the deck record. If the template cannot be opened or copied (no tool, no access, file missing), say which and stop; do not recreate it from memory or from the draft's description.
+1. **Fill the template. Never build slides from scratch.** Copy the master (the master itself is never edited), name the copy `[ブランド名]_BrandHolotype_v[版]_[YYYY-MM-DD]`, and fill its placeholders. A slide of a kind the template does not hold is not added. Where the template allows a slide to repeat (the evidence slide in the appendix), duplicate the template's own slide. Where the template marks a slide as conditional, remove it from the copy only on the stated condition and list it in the deck record. If the template cannot be opened or copied (no tool, no access, file missing), say which and stop, and report the run as BLOCKED/INCOMPLETE (Section T); do not recreate it from memory or from the draft's description.
 2. **Every box entry is on the deck exactly as written on the sheet.** Copy each entry character for character: wording, punctuation, brackets, numbers, 未確認, 案, 該当なし, 本回答で推論, and the line breaks between line items. Short entries stay short. An entry is not lengthened, completed, improved, translated or re-punctuated on the slide. The sheet's fixed element headings are used as the box headings, unchanged.
 3. **The sheet and the deck never differ.** If an entry does not fit its box at the template's minimum type size, or a reviewer wants a box changed, fix the sheet first (procedure step 8: cut words, move the reasoning to the notes), run the self-checks again, then render again. Do not shrink the type below the minimum and do not edit the slide alone.
 4. **Reasoning, sources, dates, tags and assumptions go in the speaker notes or on an appendix slide, never on a sheet slide.** A sheet slide (the eight-element slide and the three enlarged slides) holds its title, the 【対象・前提】 line, the boxes and the credit, and nothing else. Everything in the sheet's 注記 lands somewhere in the deck; nothing is dropped:
@@ -1382,7 +1510,7 @@ Run after procedure step 10. The deck steps are numbered D1 to D8.
 - **D5. Check the entries against the sheet.** Read the text of the filled slides back out of the file and compare each box entry with the sheet as a string comparison where the tools allow it; a reading by eye alone is recorded as such. Any difference is fixed on the slide if the slide is wrong, or through rule 3 if the sheet is wrong.
 - **D6. Export the PDF and run the deck quality check on the real PDF**, not on the editing view.
 - **D7. Fix, version, export and check again.** A simple fault is fixed by the builder straight away and is not handed back. After any fix, look for the same kind of fault on every slide, export a new PDF under a new version name, and run the whole check again on that PDF. Earlier versions are kept and not overwritten.
-- **D8. Record and deliver.** Write the check result into the deck record (below). Deliver the Slides copy, the PDF of the same version and the one-page memo, with one report line: 版名・ページ数・PASS/HOLD・判断根拠.
+- **D8. Record and deliver.** Write the check result into the deck record (below). Deliver the Slides copy, the PDF of the same version and the one-page memo, with one report line: 版名・ページ数・PASS/HOLD・判断根拠. The delivery also includes the filled Holotype template image, and the run is not complete without that verified image (Section T).
 
 
 
@@ -1698,7 +1826,7 @@ Each wrong entry is plausible when read alone. The failure shows when the boxes 
 
 
 
-## Self-checks (answer yes/no before sending; any "no" = fix first)
+## Self-checks (answer yes/no before sending; any "no" = fix first; sending also requires the verified filled Holotype template image, Section T)
 
 
 
@@ -1750,7 +1878,7 @@ See `CHANGELOG.md`. Version 1.1.0 · rebuilt from the v0.1.0 package · source M
 
 
 
-Added in 1.1.1 (2026-12-17, check of the 1.1.0 build by Claude Duet): marks and numbering rule and self-check 8; the master of record and SK-SLIDE subsection; the reading of the seven-state line in the hand-off; the job line's opening bracket made half-width to match its closing bracket; `scripts/list_mark_check.py` and `references/test-rubric.md` as files. Full test: NOT RUN. Deck quality check on a real deck: NOT RUN.
+Added in 1.1.1 (2026-12-17, check of the 1.1.0 build by a separate checker): marks and numbering rule and self-check 8; the master of record and SK-SLIDE subsection; the reading of the seven-state line in the hand-off; the job line's opening bracket made half-width to match its closing bracket; `scripts/list_mark_check.py` and `references/test-rubric.md` as files. Full test: NOT RUN. Deck quality check on a real deck: NOT RUN.
 
 
 
@@ -1759,7 +1887,7 @@ Added in 1.1.1 (2026-12-17, check of the 1.1.0 build by Claude Duet): marks and 
 
 
 
-Added in 1.1.2 (2026-12-18, Claude Duet): the version number for the First-touchpoint rule section below, which was appended to the 1.1.1 file on 2026-12-17 (21:29) without a version change; the frozen copy of AID's own rules rule 30 text it points to, as `references/first-touchpoint-rule_v1.md`. Full test (3 real cases plus AID, skill vs plain AI, blind): started 2026-12-18 on this version.
+Added in 1.1.2 (2026-12-18, a separate checker): the version number for the First-touchpoint rule section below, which was appended to the 1.1.1 file on 2026-12-17 (21:29 JST) without a version change; the frozen copy of the RULEBOOK rule 30 text it points to, as `references/first-touchpoint-rule_v1.md`. Full test (3 real cases plus AID, skill vs plain AI, blind): started 2026-12-18 on this version.
 
 
 
@@ -1777,7 +1905,7 @@ Added in 1.1.2 (2026-12-18, Claude Duet): the version number for the First-touch
 
 
 
-AID rule 30. Entry-state thinking applies the Perception Flow Model (音部大輔); AID does not claim it. Added only; nothing above changed.
+Source: the owner 2026-12-17 21:13–21:15 JST: "this first time communication is a lesson we need to carry over to pfm and any first touchpoint communication design" / "it needs to be reflected into any relevant skill too" / "I'm saying it in generic terms, not the video is just an example." Full text (EN/JA): `references/first-touchpoint-rule_v1.md`; RULEBOOK rule 30. Entry-state thinking applies the Perception Flow Model (音部大輔); AID does not claim it. Added only; nothing above changed.
 
 
 
@@ -1881,9 +2009,9 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 【Master全文】
 Brand – Brand Holotype (音部大輔 2021) – Research
 Working Framework Master v0.2｜v1.2 schema｜scoped primary reading
-Version: Working Framework Master v0.3 (2026-12-19). Changelog: 2026-12-19 — added the "Plain explanation (AID)" section at the end; nothing was removed, condensed or reworded. [AID]
+Version: Working Framework Master v0.3 (2026-12-19). Changelog: 2026-12-19, added the "Plain explanation (AID)" section at the end; nothing was removed, condensed or reworded. [AID]
 Status
-[AID] 2026-12-15。FW-BR-001。私有Working派生改訂v0.2。authoring＝Codex。独立reviewは本改訂では行っていない。rootが別途手配する。技能は作らない。
+[AID] 2026-12-15。FW-BR-001。私有Working派生改訂v0.2。authoring＝AID。独立reviewは本改訂では行っていない。rootが別途手配する。技能は作らない。
 [AID] 構造化記述は本版の限定スコープで作成。各Partのdone test、正式適格性、独立証拠審査はNot assessed／NOT RUN、点数なし。原著全体の完全再構成やfull fidelityではない。
 [AID] 今回の明示指示により逐語引用を作らず、前段で直接読んだ原著の言換えとロケータを使う。[A]は「直接読了範囲に帰属する暫定言換え」を示すが、v1.2の逐語引用・Rule 4審査を満たした意味ではない。全[A]のQuote gateはHOLD。Aの断定を別作成者が原著で照合するまではcanonicalの受入れに使わない。
 [AID] [C]＝原著の説明例の範囲、[I]＝適用上の推論・constructed、[P]＝名前を付した実務資料、[AID]＝本運用の設計判断。表はTag欄又は先頭セルで識別し、混在するセル内の推論も明記する。構造見出し・表見出しは主張ではない。
@@ -1896,8 +2024,7 @@ Existing notes (pre-template)
 
 0. Source and identity
 [A] Canonical edition candidate：音部大輔『The Art of Marketing マーケティングの技法』2021年日本語電子版。Kindle ASIN B09MVQ3B79。原著日本語、翻訳なし。奥付UI 322で2021-11-26電子版発行、宣伝会議、ISBN 9784883355259、© Daisuke Otobe 2021を直接確認した（S0）。本版では本文を再オープンしない。
-[AID] Evidence receipt：[internal link]] receipt pin：AHj4eMQpuAxt-LXJVMucRJVWm-3bBaZaoX_M4VnakjMyTyXDO_XE3TBYTB6mVpmn3Nf4QPoA4b_H-2D08X29SiFYxQQlWocI7Hr574uJ4Io
-[AID] Schema：Framework Study Master v1.2。[internal link]] schema pin：AHj4eMTrG8aXz3Dtg7N4J7C_L6Qez-MgADmxcanZtLMiWHh2kuHdh5-1fsLAkQSF2PECuqOr7T4ihx9hM6cFqexheyTbiU8tgKIQiy8-C0U
+[AID] Schema：Framework Study Master v1.2。
 [AID] Text held：所有者の購入済みKindle通常UI。本文ファイルや図を取得・複製していない。receiptは直接読書の記録であって、原著本文そのものの代替配布物ではない。
 [A] Structural type／job：ブランド定義の構成項目を共通の形式で整理する枠組み（S1）。列挙順と生成の作業順を同一視しない。
 [A] Unit／horizon：ブランドが基本単位。ブランド対象と一時的な施策対象を分ける（S2）。定義後は短期で変更せず少なくとも数年の運用を勧める（S7）。
@@ -2090,7 +2217,7 @@ Existing notes (pre-template)
 
 
 6.6 Extraction record
-[AID] 一作成者の直接読書記録を同じCodexが構造化。別作成者・別model makerの独立抽出ではない。独立抽出・不一致の人間裁定はNOT RUN。
+[AID] 一作成者の直接読書記録を同じ作成者が構造化。別作成者・別model makerの独立抽出ではない。独立抽出・不一致の人間裁定はNOT RUN。
 [AID] 著者に帰属する強制的変更アルゴリズムのmust edgeは0として扱う。E6とE7のmustはAID出力契約であり、原著must数に加えない。語義・整合の説明を強い因果制約にして三本を満たさない。関係作業の追加価値は未測定。
 [AID] Source-first seal：前段のMarketer／AID sample露出があり、このMasterを新しいsource-only盲検審査と称しない。原著読書と本版のlocatorを保持し、独立ゲートに渡す。全関係の完了テストはHOLD。
 
@@ -2286,21 +2413,21 @@ Open questions
 [AID] OQ6：独立審査、plain AI比較、実行可能skill、正式試験の全てが未充足。今回他agent／model／外部graderへ送信しない。
 
 
-Change log — inherited v0.1 historical record
+Change log, inherited v0.1 historical record
 [AID] v0.1／2026-12-15：直接読書receiptの指定pinから新規の限定Working Masterを作成。v1.2の全見出しを保持し、満たしていない項目は明記。本文に著者文の逐語引用・長文転載・図表再現なし。
-[AID] 既存source-hold：[internal link]] 既存preview：[internal link]] 既存準備票：[internal link]] 上記・canonical・Index・権限は変更なし。本版のためにKindleを再オープンせず、receiptを同pinで読み直した。source receiptの原著アクセス回復は過去のsource-holdを消す行為ではない。
+[AID] 既存source-hold：既存preview：既存準備票：上記・canonical・Index・権限は変更なし。本版のためにKindleを再オープンせず、receiptを同pinで読み直した。source receiptの原著アクセス回復は過去のsource-holdを消す行為ではない。
 [AID] 保存先は既存のowner-only pilot Working。作成前メタデータ検索では同Masterなし。新規一文書のみ作成し、保存後native全文・pipe表・親・所有者権限を検証する。quotaで不明なら重複を作らず停止する。
 [AID] 保存後確認／2026-12-15 11:45:37 UTC：追記前native全文29,872文字が予定本文と一致。v1.2見出し全て、Markdown pipe表30、native表0、表の列数・空欄の検査に問題なし。開発の差分はA04・A08だけ、不変対照の八値は完全一致。この検査は書式と作成者の人工データの整合であり、モデル実行や独立評価ではない。
 [AID] 保存先の唯一の親＝the AID folder。shared=false、driveIdなし、canShare=trueでpermission metadata全件は運用アカウントのuser/owner一件のみ。同題は本文件一件。既存source-holdとpreviewは作成前後のnative revisionが同一。既存本文・権限に書込みなし。
 [AID] 最終追記後native全文も再取得し、完全一致と最終revisionを報告する。逐語照合・図の細字・独立審査・正式ゲートはHOLD／NOT RUNのまま。技能化・適格化・性能の承認はない。
 
 
-Working revision v0.2 — Codex authoring record / 2026-12-15
-[AID] Separate private derivative, authored by AID; no independent review claimed. Predecessor is [internal link] ; native revision read for this change: AHj4eMRB1CBqXfz3Fv97pWqT4dt6f2cICE0UBKuup2wHdB79SkOm8p6f0hPUHIflvv3zxMhv3Fap-EpLkYZ3NuCzRUB-jfvuoIGjeiLavVs. Correction basis: [internal link] ; native revision AIABs5-2R9FyOVXcbSafr20IHbdUS4mVQuWR5SSuAQvBcjxpJTIu-gR725kxb6HWZttTcTSanjNMxbYlCSfW0HY32n9akF-TAbQ7nzZjZnU. This is development integration of the approved correction, not a new source reading. Historical pins in that correction are its own reconciliation history; this revision uses the exact native predecessor returned in this task.
+Working revision v0.2, AID authoring record / 2026-12-15
+[AID] Separate private derivative, authored by AID; no independent review claimed. This is development integration of the approved correction, not a new source reading. Historical pins in that correction are its own reconciliation history; this revision uses the exact native predecessor returned in this task.
 [AID] Supersession: the operative Part 9 evidence cell now uses the approved corrected wording. The predecessor phrase “[A] S6。別便益・別手段の可能性。” is superseded and is not operative author attribution in v0.2. S6 supports one function permitting differently construed benefits. Alternative means preserving a chosen benefit remain [I] application inference; existence, availability and preservation require individual evidence. The E1 conditions and Part 5 / Part 8 wording are corrected in place below the inherited source record, not resolved by this note alone.
 [AID] Exact changed-paragraph register: all locations below refer to predecessor tab t.0 and its native startIndex; each replacement is confined to the identified paragraph. Unlisted predecessor paragraphs are retained exactly.
 [AID] t.0 startIndex 47: Derivative version. Paragraph begins “Working Framework Master v0.1｜v1.2 schema｜scoped primary reading”.
-[AID] t.0 startIndex 119: Authorship and review status. Paragraph begins “[AID] 2026-12-15。FW-BR-001。新規・私有Working。builder＝Codex。独立key writer／reviewer”.
+[AID] t.0 startIndex 119: Authorship and review status. Paragraph begins “[AID] 2026-12-15。FW-BR-001。新規・私有Working。builder＝AID。独立key writer／reviewer”.
 [AID] t.0 startIndex 616: Derivative management ID. Paragraph begins “[AID] 管理ID BHM-WFM-SCOPED-20261215-01。既存source-hold、Marketer preview、canoni”.
 [AID] t.0 startIndex 769: Derivative provenance. Paragraph begins “[AID] 新規文書であり移植・上書きした既存本文はない。前版文書を本版で置き換えない。”.
 [AID] t.0 startIndex 13627: Narrow ambiguous S6 non-uniqueness to its supported direction. Paragraph begins “[C] C-01 outcome block：当時の入力・実施・測定・結果・寄与率はauthor does not say（本版の確認範囲）。E1の区”.
@@ -2378,4 +2505,27 @@ f. 小さな店での実例：町の小さな美容室（架空の記入例）
 g. スタッフや上司への伝え方（そのまま言える形）
 「うちの店は『髪の悩みを相談できる店』です。初めての方には、まず30分、悩みを聞くところから始めてください。できない施術は正直にお断りして、代わりにできることを伝えるのがうちのやり方です。」
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.txt). No other content is changed.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.txt). The previous version (the previous version file) is unchanged; this file is the corrected version. No other content is changed.
+
+## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+
+This version (v1.9.2) differs from the settled version it amends (v1.9.1, file the v1.9.1 file) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 344 (AID 329, of which 254 are [AID] labels; Japanese name 15). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict.
+
+---
+
+## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+
+This version (v1.9.3) differs from the version it reverts (v1.9.2, file the v1.9.2 file) only by the credit revert of 2026-12-21 and the version bump that records it. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 344 (MRKTR 344, of which 254 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+
+
+---
+
+## Amendment 2026-12-22 (Ishii module added)
+
+This version (v1.12.0) differs from the version it follows (v1.11.0) only by what is listed here: the version entries (front matter, F1, Changelog, F12); six sentences marked [Ishii module, 2026-12-22], in R2.8, Section S, Section P, F6, F8 and F9; and the module "Keeping the definition over time" placed before F7. It comes from a second author, 石井賢介, and carries its own source pin and credit line. The eight elements, their order and their author stay as they were, and nothing in them is credited to the second author. Every other character of v1.11.0 is kept. Nothing was shortened and nothing was taken out. The verdicts on earlier versions do not cover the added module: it is BUILT, NOT PROVEN until its second reader re-check and its value read are done.
+
+---
+
+## Amendment 2026-12-27 (terminal image gate)
+
+This version (v1.13.0) follows v1.12.0. It adds Section T, the terminal image gate, with its version entries (front matter, heading, override authority, F1, Changelog, F12), and it closes the sheet-only and text-only endings in the wording at these places: procedure steps 8 and 9, the default line of the Output template, the opening of "Deck output", the sheet-only return, the line on how the request types end and the reading line in "When the deck is made", deck step D8, the one-page AID sheet line, the two present steps in the preserved v1.5.0 and v1.4.0 bodies, the working-form fallback in "Load before filling the deck", deck rule 1, F9 item 5, the self-check heading "before sending", and the optional-deck line in the preserved v1.5.0 body. A run is complete only when the filled Holotype template image exists as an image file and has been verified. Where that image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths and pins carried from earlier versions are replaced with neutral wording, and the em dashes carried from earlier versions are replaced with commas. The eight elements, their order, F3, the procedure step order, and the deck rules are otherwise unchanged. BUILT, NOT PROVEN.
