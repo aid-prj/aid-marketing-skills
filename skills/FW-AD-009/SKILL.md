@@ -3,7 +3,7 @@ name: fw-ad-009-idea-led-craft
 description: "Give craft direction for one piece or set so every visual and verbal choice serves one idea: message, insight, central idea, craft table, what to cut, and whether it travels to other formats. Use when a design looks good but its idea is unclear, or before briefing a designer."
 ---
 
-# SKILL: FW-AD-009 Idea-Led Craft v0.1.0
+# SKILL: FW-AD-009 Idea-Led Craft v0.1.1
 
 ## F1 Header block
 FW ID: FW-AD-009 | Framework: Idea-Led Craft | Author credit: no single author; a standard art direction method built from secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-AD-009 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
@@ -52,6 +52,7 @@ Limits: at most 2 numbers in the first box and at most 3 in the plain block, onl
 
 ## F9 Internal self-check gate
 Before any output goes to judging it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 Element questions, decision policy (admit, cut, or owner kept), missing data behaviour (not supplied, affected field held), and routing (no message routes back upstream; finished artwork routes to production) are as stated in Master section 11, which this skill follows without paraphrasing its output specification.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-AD-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Idea-led craft / アイデア主導のクラフト
+- **Subject:** Making it
+- **Core question:** Does the way it looks help us say one thing?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** One idea in the middle: the message and the fact lead into it, four choices are tied to it with lines, two are not tied and are cut; then the idea on a poster, a label and a lid at falling size
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

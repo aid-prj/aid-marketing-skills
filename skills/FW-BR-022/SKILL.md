@@ -3,13 +3,13 @@ name: fw-br-022-brand-extension-fit
 description: "Evaluate one proposed brand extension with Aaker and Keller's fit questions: quality of the original, transfer of skill, complement, substitute and difficulty. Use when a known name is about to be put on a new product category."
 ---
 
-# SKILL: FW-BR-022 Brand-extension fit (Aaker and Keller) v0.1.4
+# SKILL: FW-BR-022 Brand-extension fit (Aaker and Keller) v0.1.5
 
 ## F1 Header block
 - FW ID: FW-BR-022
 - Framework name: Brand-extension fit (consumer evaluations of brand extensions)
 - Author credit: David A. Aaker and Kevin Lane Keller, in the exact form of the credit line prescribed in F3.
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: FW-BR-022 Master v1.0 (settled 2026-12-20), local file master.md in this lane's work folder. Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
 - Scope statement, on the skill's face: this skill produces only the Master's own output, an evaluation of one proposed brand extension (one original brand, one new product category, one consumer group), specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence gathering steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -65,6 +65,7 @@ D1 to D21 as listed in the prevention pack, carried in full in the build record 
 
 ## F9 Internal self-check gate
 Before any output from this skill goes to judging, it is checked against F3 (item order and completeness, credit line character exact), F4 (all eight invariants answered), F5 (no excluded material), F6 (nothing beyond the specified output) and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -96,3 +97,25 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) and header version to v0.1.4, added a 4-question Solo-Owner Minimum Intake so informal shop requests do not stall at item 1, and added an explicit Unverified & Honesty Gate forbidding invented consumer survey ratings while routing gaps to a 5-customer check. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.
+---
+
+## Version note (2026-12-27)
+- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-BR-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Brand extension fit / ブランド拡張の相性
+- **Subject:** Brand
+- **Core question:** Will people accept a new product with our name on it?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** two products joined by three links, whole where people see a fit and broken where they do not, and an arrow that carries a bad impression across; then five checks that lead to a verdict
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

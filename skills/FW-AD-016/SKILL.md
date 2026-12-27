@@ -3,11 +3,11 @@ name: fw-ad-016-semiotics-in-advertising
 description: "Read what one ad piece means to its audience through signs: what is shown, what it stands for, and which cultural codes it uses, in seven fields. Use when a picture, colour or symbol may be sending the wrong meaning, or when comparing the codes of a category."
 ---
 
-# SKILL: FW-AD-016 Semiotics in advertising (signifier, signified, codes) v0.1.4
+# SKILL: FW-AD-016 Semiotics in advertising (signifier, signified, codes) v0.1.5
 
 ## F1 Header block
 
-FW ID: FW-AD-016 | Framework: Semiotics in advertising (signifier, signified, codes) | Author credit: no single author; a standard method family on a marked secondary basis (Chandler; Rose on Williamson 1978), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.4 | Master: FW-AD-016 Master v1.2 (settled 2026-12-20, amended 2026-12-21), Drive Doc ID recorded in the lane record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: FW-AD-016 | Framework: Semiotics in advertising (signifier, signified, codes) | Author credit: no single author; a standard method family on a marked secondary basis (Chandler; Rose on Williamson 1978), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 | Master: FW-AD-016 Master v1.2 (settled 2026-12-20, amended 2026-12-21), Drive Doc ID recorded in the lane record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the seven field reading of one advertising piece specified at F3, plus the chartered plain layer at F8. The Master limits the framework to that scope. The plain explanation layer is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as sign checking and reader checking steps. There is no other addition layer in this skill.
 
@@ -66,6 +66,7 @@ Order in every output: first the ① まず3行 box, then ② the full framework
 ## F9 Internal self check gate
 
 Before any output goes to judging, it is checked against F3 (fields, order, credit line), the F4 self check (INV1 to INV8, run and recorded in the build records, never printed), F5 (no excluded import), F6 (no additions), F8 (layer order, limits, claim containment), and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -103,3 +104,25 @@ Case AD16-1 of this lane (the bakery flyer), reproduced in full in the case outp
 - v0.1.1 (2026-12-21): follows Master v1.1 (self-application fix). The procedure gains the supply step and the pre-publication mode. F8 reader order corrected to the Master's governing order (box, framework output, plain block); v0.1.0's F8 stated the superseded order. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion.
 
 - v0.1.2 (2026-12-21): follows Master v1.2 (re-run fix). The mode rules gain the three-state supply rule (state 1 no piece exists yet; state 2 exists-not-supplied, with the from-record rule and the person asking for the run named as supplier; state 3 piece supplied, full mode), carried into the procedure's supply and mode fields. Line-specific application: A words-only supply form is added: where a piece consists only of words and its exact wording is settled on record, the recorded wording counts as supplied and the sign inventory is taken from the words themselves. Reader-sharing evidence stays a separate input, and its absence still holds the code-fit check even when the wording is supplied in this form. State 2 applies to non-word pieces that exist but were not supplied. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion. The guard is unchanged: an unsupplied piece is never judged on its merits and is never fetched, photographed, or reconstructed.
+---
+
+## Version note (2026-12-27)
+- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-AD-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Reading the signs in an ad / 記号論（広告の意味を読む）
+- **Subject:** What to say
+- **Core question:** What do people think of when they see our flyer?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a flyer with numbered signs, each read in two steps (what it shows, what people think of); then a coloured decision for each sign
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
