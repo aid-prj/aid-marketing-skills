@@ -2,17 +2,17 @@
 name: perception-flow
 legacy_id: FW-JO-001
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.10"
+version: "0.2.11"
 ---
 
-# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.10
+# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.11
 
 ## F1 Header block
 
 - FW ID: FW-JO-001
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Previous: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: FW-JO-001 Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
@@ -320,6 +320,7 @@ EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 per
 
 ## Changelog
 
+- v0.2.11 (2026-12-28): heading of `template-spec.md` corrected from v1.3 to v1.4 (owner nit, 2026-12-28 04:43 JST). No other change; template v1.4 and its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3` unchanged.
 - v0.2.10 (2026-12-27 20:23 JST): owner correction on top-right 枠外 box (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`). Reduced 枠外 field value font size from 9.0 pt to 8.5 pt (exact AQ8d A4 legibility floor, line leading 9.2 pt) and set 枠外 sub-labels to 7.0 pt (exact AQ8d A4 sub-label floor, up from 6.8 pt), shrinking the 枠外 box from 524 x 103 pt (2183 x 429 px) to 468 x 90.5 pt (1950 x 377 px; 21.5% smaller area) while keeping all 8 枠外 fields and content intact. Adjusted grid top from y 138 to y 128 and state row height from 50.0 pt to 51.25 pt.
 
 - v0.2.9 (2026-12-27): AQ2 template cleanup. Removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields on the delivered sheet), the band footnote, and the top-left colour key from `template/perception-flow-sheet.html` (template v1.3, SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59`), `template-spec.md`, `sheet-data.example.json`, and `SKILL.md`. Freed vertical space is given to the 8 state rows (50.0 pt high, 4 pt gap), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy contract items stay required in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25).

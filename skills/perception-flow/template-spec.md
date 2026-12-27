@@ -1,4 +1,4 @@
-# Perception Flow sheet: locked template specification v1.3
+# Perception Flow sheet: locked template specification v1.4
 
 For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.9. Date: 2026-12-27.
 Template v1.4 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25). Template v1.2 (skill v0.2.8, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`) is kept unchanged beside it.
