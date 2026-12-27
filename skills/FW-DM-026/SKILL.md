@@ -3,7 +3,7 @@ name: fw-dm-026-boss-agreement-kit
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
 
-# FW-DM-026 Boss-Agreement Kit （上司の合意キット）, skill v0.3.0
+# FW-DM-026 Boss-Agreement Kit （上司の合意キット）, skill v0.3.1
 
 - ID: FW-DM-026
 - Version: v0.3.0 (2026-12-26, working draft)
@@ -168,3 +168,22 @@ Gaps fixed:
 Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy FW-DM-026 skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2.
 
 Status: self-run simulated smoke test only (see the handoff note). Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.
+---
+
+## Version note (2026-12-27)
+- v0.3.1 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DM-026` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `FW-DM-026` in the AID 249-framework slide index (Four memo formats that already have a deck: one-page memo, pyramid and SCQA are in the 36 earlier decks, the proposal in the 14 presentations). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

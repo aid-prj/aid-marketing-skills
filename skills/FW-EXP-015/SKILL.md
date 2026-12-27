@@ -1,7 +1,7 @@
-# SKILL: FW-EXP-015 Sequential Testing and Always-Valid P-Values (mSPRT) v0.1.4
+# SKILL: FW-EXP-015 Sequential Testing and Always-Valid P-Values (mSPRT) v0.1.5
 
 ## F1 Header block
-FW ID: FW-EXP-015 | Framework: Sequential Testing and Always-Valid P-Values (mSPRT) | Author credit: Johari, Koomen, Pekelis and Walsh, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-EXP-015 Master v1.0 (2026-12-20), local ~/workspace/fidelity-queue/expansion-work/FW-EXP-015/master.md | Template: Framework Study Master v1.4.
+FW ID: FW-EXP-015 | Framework: Sequential Testing and Always-Valid P-Values (mSPRT) | Author credit: Johari, Koomen, Pekelis and Walsh, in the exact credit line at F3 | Skill version: v0.1.5 | Master: FW-EXP-015 Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field sequential testing design, look-by-look computation, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
@@ -41,6 +41,7 @@ Order ①, ②, ③. ① three lines, at most 2 numbers. ③ plain block: 結論
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -78,3 +79,25 @@ This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0
 
 ## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.1.4)
 Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, added a 4-question Solo-Owner Minimum Intake, and added an Unverified & Honesty Gate forbidding invented p-values when A/B counts are missing. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.
+---
+
+## Version note (2026-12-27)
+- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-EXP-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Sequential testing (always-valid p-values) / 逐次検定（いつ見てもよいp値）
+- **Subject:** Testing by comparing
+- **Core question:** Can we check a test every day and not get fooled?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** days across, strength of evidence up, a line at 20 to 1 set before the start and a last day; a sample line shows an early high that is not enough and the day the test ends; then the real 25 days in the same frame
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

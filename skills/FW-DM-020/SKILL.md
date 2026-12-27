@@ -3,13 +3,13 @@ name: fw-dm-020-wardley-mapping
 description: "Draw a map of the parts a service depends on, how visible each is to the user and how mature it is, after Simon Wardley. Use when deciding what to build, buy or outsource. It produces only the map."
 ---
 
-# FW-DM-020 Skill v0.1.3: Wardley Mapping (Simon Wardley)
+# FW-DM-020 Skill v0.1.4: Wardley Mapping (Simon Wardley)
 
 ## F1. Header block
 
 - FW ID: FW-DM-020
 - Framework: Wardley Mapping, Simon Wardley, "Wardley Maps: Topographical Intelligence in Business" (author published, CC BY-SA 4.0).
-- Skill version: v0.1.3 (2026-12-20)
+- Skill version: v0.1.4 (2026-12-20)
 - Master: FW-DM-020 Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
@@ -79,3 +79,28 @@ Anchor: the user and their need, the fixed point. Value chain: components by vis
 - v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows FW-DM-020 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DM-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Wardley Map / ウォードリーマップ
+- **Subject:** Deciding
+- **Core question:** What do we make ourselves, and what do we buy?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** the author's map: the customer's need on top, parts under it by how visible they are, left to right from brand new to everyday, lines for what rests on what, a red arrow for movement
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
