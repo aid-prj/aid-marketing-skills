@@ -5,17 +5,9 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.0 (AQ4 settled 2026-12-27 against original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r; skill v1.19.0).
-// Author's meaning colours preserved per AQ8c. No Purpose row, no arrows, no added glosses, no disclaimers.
-const W=842,H=595,S=3508/842,INK="#111111",PAPER="#FFFFFF",MUTE="#666666";
-const PAL={
-  taigi:{fill:"#F7F7F7",stroke:"#777777"},
-  market:{fill:"#EBF2E0",stroke:"#A3AF7F"},
-  target:{fill:"#FFF1CE",stroke:"#DFC056"},
-  benefit:{fill:"#F9E6E2",stroke:"#7A1B1F"},
-  equity:{fill:"#FEEBDA",stroke:"#D4A06E"},
-  blue:{fill:"#DCE6F2",stroke:"#485063"}
-};
+// LOCKED TEMPLATE v1.1 (Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; AID template design governs visual design; skill v1.20.0).
+// Palette: #111111, #C62128, #FFFFFF + AQ8c structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, no Purpose row, no arrows, no added glosses, no disclaimers.
+const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
 const PLACE=/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i;
@@ -95,20 +87,24 @@ function wrap(t,w,z,b){
   }
   return out;
 }
-function drawBox(x,y,w,h,pal){
-  g.fillStyle=pal.fill;g.fillRect(x,y,w,h);
-  g.strokeStyle=pal.stroke;g.lineWidth=1.8;g.strokeRect(x+0.9,y+0.9,w-1.8,h-1.8);
+function drawCard(x,y,w,h,opts){
+  const fill=opts&&opts.fill?opts.fill:PAPER;
+  const stroke=opts&&opts.stroke?opts.stroke:LINE;
+  const lw=opts&&opts.lw?opts.lw:1.0;
+  g.fillStyle=fill;g.fillRect(x,y,w,h);
+  g.strokeStyle=stroke;g.lineWidth=lw;g.strokeRect(x+lw/2,y+lw/2,w-lw,h-lw);
+  if(opts&&opts.topAccent){
+    g.fillStyle=opts.topAccent;g.fillRect(x,y,w,2.8);
+  }
 }
-function drawHeading(text,x,y){
-  font(12.5,true);g.fillStyle=INK;g.fillText(text,x,y);
-  const tw=g.measureText(text).width;
-  g.strokeStyle=INK;g.lineWidth=1.1;g.beginPath();g.moveTo(x,y+2.5);g.lineTo(x+tw,y+2.5);g.stroke();
+function drawHeading(text,x,y,color){
+  font(11.5,true);g.fillStyle=color||INK;g.fillText(text,x,y);
 }
 function drawParas(path,blocks,x,y,w,maxY,z,ld,color){
   let cy=y;
   for(const blk of blocks){
     if(blk.label){
-      font(z,true);g.fillStyle=color;g.fillText(blk.label,x,cy);cy+=ld;
+      font(8.5,true);g.fillStyle=MUTE;g.fillText(blk.label,x,cy);cy+=12.5;
     }
     const lines=wrap(blk.text,w,z,false);
     font(z,false);g.fillStyle=color;
@@ -124,29 +120,28 @@ function drawParas(path,blocks,x,y,w,maxY,z,ld,color){
 function draw(d){
   const E=!d;SG=typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter("ja",{granularity:"word"}):null;
   g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
-  const M=24,G=9;
-  // Top slim header
-  font(13,true);g.fillStyle=INK;g.fillText("ブランドホロタイプ",M,24);
-  font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype",M+126,24);
+  const M=28,G=10;
+  // Top header (AID editorial typography)
+  font(15,true);g.fillStyle=INK;g.fillText("ブランドホロタイプ",M,28);
+  font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype",M+146,28);
   const metaRight=E?"ブランド名：＿＿＿＿＿＿＿＿　作成日：　　年　月　日":d.brand+"　｜　"+d.date;
-  font(9,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,9,false),24);
+  font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),28);
   const col=E?MUTE:INK;
-  // Tier 1: 大義 (full width)
-  const y1=34,h1=128,w1=W-2*M;
-  drawBox(M,y1,w1,h1,PAL.taigi);
-  drawHeading("大義：",M+12,y1+22);
+  // Tier 1: 大義 (full width, AID soft fill + #111111 border + #C62128 top accent rule)
+  const y1=38,h1=126,w1=W-2*M;
+  drawCard(M,y1,w1,h1,{fill:SOFT,stroke:INK,lw:1.2,topAccent:RED});
+  drawHeading("大義",M+14,y1+24,RED);
   const tRows=[
     ["Vision","taigi.vision",E?HINTS.vision:d.taigi.vision],
     ["Mission","taigi.mission",E?HINTS.mission:d.taigi.mission],
     ["Value","taigi.value",E?HINTS.value:d.taigi.value],
     ["Role","taigi.role",E?HINTS.role:(d.taigi.role||"")]
   ];
-  let ty=y1+42;
-  const labelW=58,colonW=14,textX=M+12+labelW+colonW,textW=w1-24-labelW-colonW;
+  let ty=y1+44;
+  const labelW=56,textX=M+14+labelW+10,textW=w1-28-labelW-10;
   for(const [lbl,pth,val] of tRows){
     if(!E&&lbl==="Role"&&!val)continue;
-    font(9.5,true);g.fillStyle=INK;g.fillText(lbl,M+12,ty);
-    font(9.5,false);g.fillStyle=INK;g.fillText("：",M+12+labelW,ty);
+    font(9.5,true);g.fillStyle=INK;g.fillText(lbl,M+14,ty);
     const lines=wrap(val,textW,9.5,false);
     font(9.5,false);g.fillStyle=col;
     for(let i=0;i<lines.length;i++){
@@ -157,39 +152,37 @@ function draw(d){
     if(!E)drawn[pth]=val;
     ty+=17;
   }
-  // Tier 2: 3 equal boxes
-  const y2=y1+h1+G,h2=190,w2=(w1-2*G)/3;
+  // Tier 2: 3 equal boxes (AID white ground + #BDBDBD structural frame, no tints, no underlines)
+  const y2=y1+h1+G,h2=188,w2=(w1-2*G)/3;
   // 市場・競合
-  drawBox(M,y2,w2,h2,PAL.market);
-  drawHeading("市場・競合：",M+12,y2+22);
-  drawParas(E?null:"market.category_market",[{label:"製品カテゴリー市場：",text:E?HINTS.category_market:d.market.category_market,gap:10}],M+12,y2+42,w2-24,y2+h2-10,9.5,13.5,col);
-  const cyM=y2+42+13.5*(1+wrap(E?HINTS.category_market:d.market.category_market,w2-24,9.5,false).length)+10;
-  drawParas(E?null:"market.benefit_market",[{label:"ベネフィット市場：",text:E?HINTS.benefit_market:d.market.benefit_market,gap:4}],M+12,cyM,w2-24,y2+h2-10,9.5,13.5,col);
+  drawCard(M,y2,w2,h2);
+  drawHeading("市場・競合",M+14,y2+24);
+  const cyM=drawParas(E?null:"market.category_market",[{label:"製品カテゴリー市場",text:E?HINTS.category_market:d.market.category_market,gap:10}],M+14,y2+44,w2-28,y2+h2-10,9.5,13.5,col);
+  drawParas(E?null:"market.benefit_market",[{label:"ベネフィット市場",text:E?HINTS.benefit_market:d.market.benefit_market,gap:4}],M+14,cyM,w2-28,y2+h2-10,9.5,13.5,col);
   // ターゲット消費者
   const x2b=M+w2+G;
-  drawBox(x2b,y2,w2,h2,PAL.target);
-  drawHeading("ターゲット消費者：",x2b+12,y2+22);
-  drawParas(E?null:"target.brand_target",[{label:"ブランド・ターゲット：",text:E?HINTS.brand_target:d.target.brand_target,gap:10}],x2b+12,y2+42,w2-24,y2+h2-10,9.5,13.5,col);
-  const cyT=y2+42+13.5*(1+wrap(E?HINTS.brand_target:d.target.brand_target,w2-24,9.5,false).length)+10;
-  drawParas(E?null:"target.promotion_target",[{label:"プロモーション・ターゲット：",text:E?HINTS.promotion_target:d.target.promotion_target,gap:4}],x2b+12,cyT,w2-24,y2+h2-10,9.5,13.5,col);
+  drawCard(x2b,y2,w2,h2);
+  drawHeading("ターゲット消費者",x2b+14,y2+24);
+  const cyT=drawParas(E?null:"target.brand_target",[{label:"ブランド・ターゲット",text:E?HINTS.brand_target:d.target.brand_target,gap:10}],x2b+14,y2+44,w2-28,y2+h2-10,9.5,13.5,col);
+  drawParas(E?null:"target.promotion_target",[{label:"プロモーション・ターゲット",text:E?HINTS.promotion_target:d.target.promotion_target,gap:4}],x2b+14,cyT,w2-28,y2+h2-10,9.5,13.5,col);
   // ベネフィット
   const x2c=M+2*(w2+G);
-  drawBox(x2c,y2,w2,h2,PAL.benefit);
-  drawHeading("ベネフィット：",x2c+12,y2+22);
-  drawParas(E?null:"benefit",[{text:E?HINTS.benefit:d.benefit,gap:4}],x2c+12,y2+42,w2-24,y2+h2-10,9.5,14,col);
-  // Tier 3: 4 equal boxes
-  const y3=y2+h2+G,h3=190,w3=(w1-3*G)/4;
+  drawCard(x2c,y2,w2,h2);
+  drawHeading("ベネフィット",x2c+14,y2+24);
+  drawParas(E?null:"benefit",[{text:E?HINTS.benefit:d.benefit,gap:4}],x2c+14,y2+44,w2-28,y2+h2-10,9.5,14,col);
+  // Tier 3: 4 equal boxes (エクイティ, パーソナリティ, アイコン, 機能・性能)
+  const y3=y2+h2+G,h3=188,w3=(w1-3*G)/4;
   const botSpec=[
-    ["エクイティ：","equity",PAL.equity,E?HINTS.equity:d.equity],
-    ["パーソナリティ：","personality",PAL.blue,E?HINTS.personality:d.personality],
-    ["アイコン：","icon",PAL.blue,E?HINTS.icon:d.icon],
-    ["機能・性能：","function_performance",PAL.blue,E?HINTS.function_performance:d.function_performance]
+    ["エクイティ","equity",E?HINTS.equity:d.equity],
+    ["パーソナリティ","personality",E?HINTS.personality:d.personality],
+    ["アイコン","icon",E?HINTS.icon:d.icon],
+    ["機能・性能","function_performance",E?HINTS.function_performance:d.function_performance]
   ];
-  botSpec.forEach(([hd,pth,pal,txt],idx)=>{
+  botSpec.forEach(([hd,pth,txt],idx)=>{
     const bx=M+idx*(w3+G);
-    drawBox(bx,y3,w3,h3,pal);
-    drawHeading(hd,bx+11,y3+22);
-    drawParas(E?null:pth,[{text:txt,gap:4}],bx+11,y3+42,w3-22,y3+h3-10,9.2,13.4,col);
+    drawCard(bx,y3,w3,h3);
+    drawHeading(hd,bx+12,y3+24);
+    drawParas(E?null:pth,[{text:txt,gap:4}],bx+12,y3+44,w3-24,y3+h3-10,9.2,13.4,col);
   });
   // Credit line
   font(7,false);g.fillStyle=MUTE;g.fillText(CREDIT,M,580);
