@@ -3,11 +3,11 @@ name: fw-op-006-van-westendorp-price-sensitivity
 description: "Find an acceptable price range by asking four questions about too cheap, cheap, expensive and too expensive (Van Westendorp). Use for a new product whose price nobody knows yet."
 ---
 
-# FW-OP-006 skill v0.1.2: Van Westendorp Price Sensitivity Meter (PSM)
+# FW-OP-006 skill v0.1.3: Van Westendorp Price Sensitivity Meter (PSM)
 
 - Framework: Van Westendorp Price Sensitivity Meter (PSM), FW-OP-006
 - Author: Peter H. van Westendorp, in the exact form the Master prescribes: Peter H. van Westendorp『NSS-Price Sensitivity Meter (PSM)』(1976年)
-- Skill version: v0.1.2
+- Skill version: v0.1.3
 - Master: FW-OP-006 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the complete paper "NSS-Price Sensitivity Meter (PSM) – A new approach to study consumer perception of price" (Proceedings of the 29th ESOMAR Congress, 1976), as republished in full by ESOMAR's Research World, read end to end and verified by its citation line, section order, author byline, and reference list [A]; secondary only for the proceedings page range [S1], and for naming the Newton, Miller and Smith extension [S2] and the practitioner variant of the marginal definitions [S3] as exclusions. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
@@ -69,3 +69,28 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the governing principles, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
 Signed: AID.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OP-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Price Sensitivity Meter / 価格感度測定（PSM）
+- **Subject:** Offer and price
+- **Core question:** What price feels neither cheap nor expensive?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** four answer lines over a price scale with their numbers in a table right below; then the lines turned round and the accepted range shaded
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

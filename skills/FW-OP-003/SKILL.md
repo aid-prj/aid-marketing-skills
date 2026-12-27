@@ -3,11 +3,11 @@ name: fw-op-003-kano-model
 description: "Sort features into must-have, more-is-better and delightful with Kano's paired questions. Use when deciding which parts of a product or service to keep, improve or add."
 ---
 
-# FW-OP-003 skill v0.1.2: Kano Model
+# FW-OP-003 skill v0.1.3: Kano Model
 
 - Framework: Kano Model (the theory of Attractive Quality), FW-OP-003
 - Authors: Noriaki Kano, Nobuhiko Seraku, Fumio Takahashi and Shin-ichi Tsuji, in the exact form the Master prescribes: 狩野紀昭ほか『魅力的品質と当り前品質』(1984年)
-- Skill version: v0.1.2
+- Skill version: v0.1.3
 - Master: FW-OP-003 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, Kano, "Life Cycle and Creation of Attractive Quality", retrieved in full as a PDF, for the theory, the six patterns, the questionnaire style, the Others rules, the life cycle, and the documented cases [A]; the 1984 paper's abstract held via CiNii (DOI 10.20684/quality.14.2_147) [A]; cross-checked secondary for the paired question wording, the 5 by 5 evaluation table, the mode and tie rule, the Better and Worse coefficients, and the priority reading, from Berger and colleagues (Center for Quality of Management Journal, 1993) and independent method guides [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
@@ -79,3 +79,28 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the category definitions, the evaluation table, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
 Signed: AID.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OP-003` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Kano model / 狩野モデル
+- **Subject:** Offer and price
+- **Core question:** What should we fix, and what will delight people?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** three curves on happy and unhappy by how well it is done, each tied to its box
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

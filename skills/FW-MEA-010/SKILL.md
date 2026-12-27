@@ -3,7 +3,7 @@ name: fw-mea-010-product-market-fit-survey
 description: "Ask users how they would feel if they could no longer use the product, after Sean Ellis, and read the share who would be very disappointed. Use to judge whether a product is ready for more marketing."
 ---
 
-# SKILL: FW-MEA-010 Product-Market Fit Survey v0.1.0
+# SKILL: FW-MEA-010 Product-Market Fit Survey v0.1.1
 
 ## F1 Header block
 FW ID: FW-MEA-010 | Framework: Product-Market Fit Survey | Author credit: Sean Ellis (primary) and Rahul Vohra (marked secondary), in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MEA-010 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -46,6 +46,7 @@ Order ①, ②, ③. ① three lines, at most 2 numbers. ③ plain block: 結論
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -60,3 +61,25 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: fix eligibility, ask the question exactly, compute the score and reading, segment if follow-ups exist (SECONDARY), check validity, decide.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-MEA-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Product-market fit survey / PMF調査（なくなったら困る？）
+- **Subject:** Measuring
+- **Core question:** How many people would really miss us?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** one bar cut in three by answer, held against a line at 40 percent, and under it the same bar for the people who would miss it most
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

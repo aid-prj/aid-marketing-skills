@@ -3,14 +3,14 @@ name: fw-mb-001-marketing-myopia
 description: "Redefine a business by the customer need it serves rather than the product it makes, after Theodore Levitt. Use when a business describes itself only by its product and may miss what will replace it."
 ---
 
-# FW-MB-001 Marketing Myopia — skill v0.6.3 (Quality Cure Rebuild: Master's Output Contract Only, AID Build)
+# FW-MB-001 Marketing Myopia - skill v0.6.4 (Quality Cure Rebuild: Master's Output Contract Only, AID Build)
 
 ## Header Block (F1)
 - **FW ID**: FW-MB-001
 - **Framework Name**: Marketing Myopia
 - **Author Credit (exact prescribed form)**: Theodore Levitt
-- **Skill Version**: v0.6.3 (rebuilt 2026-12-20; Quality cure rebuild by AID after the second checker's FAIL on v0.6.0; supersedes v0.6.0; the operative outputs now carry ONLY the Master's output contract (D0–D6 plus the Section 8 audit of exactly CL1–CL8 and INV1–INV7); the F1–F5 failure-mode audit and the R1.1–R1.3 / Boundary probes are internal procedure that never prints — see the v0.6.1 Change Note below. Custody: never shorter than v0.6.0 except for the removed print blocks, accounted in the Change Note.)
-- **Master Doc ID & Master Version**: `an internal record` — FW-MB-001 Marketing Myopia — Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16; Plain explanation （AID） layer added 2026-12-19 as Master v1.4).
+- **Skill Version**: v0.6.3 (rebuilt 2026-12-20; Quality cure rebuild by AID after the second checker's FAIL on v0.6.0; supersedes v0.6.0; the operative outputs now carry ONLY the Master's output contract (D0–D6 plus the Section 8 audit of exactly CL1–CL8 and INV1–INV7); the F1–F5 failure-mode audit and the R1.1–R1.3 / Boundary probes are internal procedure that never prints - see the v0.6.1 Change Note below. Custody: never shorter than v0.6.0 except for the removed print blocks, accounted in the Change Note.)
+- **Master Doc ID & Master Version**: `an internal record` - FW-MB-001 Marketing Myopia - Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16; Plain explanation （AID） layer added 2026-12-19 as Master v1.4).
 - **Status**: BUILT; Fidelity self-check run at build and recorded with this build (see the v0.6.1 Change Note). NOT JUDGED (v0.6.1 awaits Gate 3 re-judging; v0.6.0 was judged: internal leg PASS, outside leg FAIL on the print-contract points cured here). The Master's open gaps G1–G5 (independent quote/locator audit, author-edge extraction and cold build, full case grids, comparative/smoke runs, inline worked-pair variance CF1) remain open / NOT RUN exactly as the Master records them; nothing in this skill claims them closed.
 - **Framework job (rule 27), one sentence**: Test whether a business defines itself by its product or by the customer need it serves, and state the need-based definition and the substitutes and threats that definition reveals. Diagnosis of business definition.
 
@@ -21,9 +21,9 @@ description: "Redefine a business by the customer need it serves rather than the
   - **S60**: Levitt, "Marketing Myopia", Harvard Business Review, July–August 1960. Author text as reproduced in *Marketing Classics*, 7th ed., Enis/Cox, Allyn and Bacon, 1991; anthology printed pp.3–18. Canonical article; full-text reading recorded in the Master.
   - **S75**: Levitt, 1975 retrospective commentary, Harvard Business Review, September–October 1975; same identified reproduction, anthology printed pp.18–21. Later restatement and qualification; neither text erases the other.
   - **S60U**: UNT/Rosenberg 1960-text pamphlet; original printed pp.45–56. Corroborating original-page locator map only; no silent pagination equivalence with S60.
-  - **B13**: Core-20 framework briefs v1.0, rank 13 — the supplied job and six required outputs (a)–(f); operational source map, not a substitute for author text.
-  - **T13**: Framework Study Master v1.3, rules 12–18 and Parts 0–13.1 — compilation, packaging and evidence-check requirements.
-- **Evidence labels**: **[A]** Levitt's own words, 15 words or fewer, with HBR page — the Master admits no A quotation until its G1 independent quote/locator audit closes, so every [A] line in the preserved source layer below is provisional pending G1. **[I]** interpretation of Levitt in own words. **[C]** commentary by others. **[P]** the owner's own practice. **[AID]** AID's operating design, never a recovered Levitt algorithm.
+  - **B13**: Core-20 framework briefs v1.0, rank 13 - the supplied job and six required outputs (a)–(f); operational source map, not a substitute for author text.
+  - **T13**: Framework Study Master v1.3, rules 12–18 and Parts 0–13.1 - compilation, packaging and evidence-check requirements.
+- **Evidence labels**: **[A]** Levitt's own words, 15 words or fewer, with HBR page - the Master admits no A quotation until its G1 independent quote/locator audit closes, so every [A] line in the preserved source layer below is provisional pending G1. **[I]** interpretation of Levitt in own words. **[C]** commentary by others. **[P]** the owner's own practice. **[AID]** AID's operating design, never a recovered Levitt algorithm.
 - **Locator rule**: every sourced rule in the runtime carries its source-layer ID (S0a–S10, L1–L8) or its Master part; absent evidence is written "not supplied", never filled in.
 
 ---
@@ -32,11 +32,11 @@ description: "Redefine a business by the customer need it serves rather than the
 Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 8. Named failures first, then the cold check of every remaining class.
 
 **Named failures from the v0.5.0 review round (cases C12/C6/C3), and their fixes:**
-- **D16 — FOUND in v0.5.0 and FIXED.** The base skill itself carried an invented ninth checklist item, "CL9 (v0.3.0)", inside its runtime self-check table, its Section 8 heading, its procedure, its exclusions and its internal gate. The Master's list is CL1–CL8 and nothing else (Master Part 13.1, CL-0.2.0-dev.1). CL9 is removed from every operative part of v0.6.0. It survives only inside the preserved v0.5.0 history layer below, as a record of what v0.5.0 said; the F4 list in this skill governs. The underlying attribution discipline CL9 pointed at is not lost: it is already imposed by the F2 evidence labels and the Master's trace convention (no A quotation is admitted until G1 closes), which are source rules, not a ninth check.
-- **D15 — FOUND in the v0.5.0 case round and KILLED at the gate.** The C6 output omitted the runtime self-check section entirely, which also failed steadiness (c) across all three cases. The v0.6.0 runtime keeps the audit as a mandatory, non-omissible Section 8, and the F9 gate in this skill now carries the refusal rule from the brief: a case set is never submitted while any case lacks the complete CL1–CL8 self-check or carries any extra item. The three case outputs delivered with this build were each checked against that rule before packaging.
-- **D20 — addressed by construction.** One locked template, one build pass, identical section order, headings, field labels and table columns in all three outputs; no case is shorter, hedged or prose-substituted relative to the others.
-- **D5 — FOUND in v0.5.0 and FIXED.** The v0.5.0 locked template had no まず3行 box; the reader-layer shape (Master template §16) requires ① first. v0.6.0 adds the ① まず3行 box as template Section 0, written from the finished diagnosis and presented first in every output, under the §16 limits (3 short plain sentences; no evidence tags, no rule numbers, no jargon; never claims more than ②).
-- **D6 — cold-checked, guarded.** The plain-explanation translation table （マーケティング・マイオピア → 商品しか見えていない状態, etc.) is carried in the runtime's exclusions and in the Master's plain section, preserved below; the internal gate's plain-explanation check (restate / this-week action / matches ②) is unchanged.
+- **D16 - FOUND in v0.5.0 and FIXED.** The base skill itself carried an invented ninth checklist item, "CL9 (v0.3.0)", inside its runtime self-check table, its Section 8 heading, its procedure, its exclusions and its internal gate. The Master's list is CL1–CL8 and nothing else (Master Part 13.1, CL-0.2.0-dev.1). CL9 is removed from every operative part of v0.6.0. It survives only inside the preserved v0.5.0 history layer below, as a record of what v0.5.0 said; the F4 list in this skill governs. The underlying attribution discipline CL9 pointed at is not lost: it is already imposed by the F2 evidence labels and the Master's trace convention (no A quotation is admitted until G1 closes), which are source rules, not a ninth check.
+- **D15 - FOUND in the v0.5.0 case round and KILLED at the gate.** The C6 output omitted the runtime self-check section entirely, which also failed steadiness (c) across all three cases. The v0.6.0 runtime keeps the audit as a mandatory, non-omissible Section 8, and the F9 gate in this skill now carries the refusal rule from the brief: a case set is never submitted while any case lacks the complete CL1–CL8 self-check or carries any extra item. The three case outputs delivered with this build were each checked against that rule before packaging.
+- **D20 - addressed by construction.** One locked template, one build pass, identical section order, headings, field labels and table columns in all three outputs; no case is shorter, hedged or prose-substituted relative to the others.
+- **D5 - FOUND in v0.5.0 and FIXED.** The v0.5.0 locked template had no まず3行 box; the reader-layer shape (Master template §16) requires ① first. v0.6.0 adds the ① まず3行 box as template Section 0, written from the finished diagnosis and presented first in every output, under the §16 limits (3 short plain sentences; no evidence tags, no rule numbers, no jargon; never claims more than ②).
+- **D6 - cold-checked, guarded.** The plain-explanation translation table （マーケティング・マイオピア → 商品しか見えていない状態, etc.) is carried in the runtime's exclusions and in the Master's plain section, preserved below; the internal gate's plain-explanation check (restate / this-week action / matches ②) is unchanged.
 
 **Cold check of the remaining classes against the v0.6.0 text:**
 - D1: the framework job sentence above is one clean sentence plus its prescribed short form ("Diagnosis of business definition"), as the Master states it. Not found.
@@ -48,18 +48,18 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 8. Name
 - D11: the full output specification is carried verbatim in F3, including the decision-trail (claim ledger) requirement; no audit, hold or evidence trail is skipped.
 - D12: no section beyond the Master's contract and the template's fixed parts exists in the runtime output structure.
 - D13: the runtime's activation contract routes strategy choice, investment, positioning and implementation away; the output ends at the D6 hand-off.
-- D14: compact fields stay compact — D3 is one formulated definition sentence built from its four named components; the ① box is exactly 3 sentences.
+- D14: compact fields stay compact - D3 is one formulated definition sentence built from its four named components; the ① box is exactly 3 sentences.
 - D17: the runtime forbids declaring a definition or claim settled without its evidence status; provisional and unassessable are first-class dispositions in D1–D6.
 - D18: D0 separates business/unit, customer/user/buyer, occasion and constraints; the claim ledger separates observation, statement, analyst inference and unknown.
 - D19: invented or unmarked facts are a named fatal fault in the internal gate; hypotheses and 要確認 items are labelled in place.
 - D21: reader-facing output (①, Sections 1–9) carries no builder commentary; evidence labels and fact IDs appear only inside ②, where the Master's contract requires them, and never in ① or ③.
 
 **Gate 1 record (run at build, before the case outputs were produced):**
-1. F3 character comparison: the MANDATORY OUTPUT RULES block below was extracted from the Master Doc export and compared character by character with the Master's Part 2 (method: programmatic extraction of both blocks from the two files, diff; result recorded with the build report). PASS — identical apart from line-ending normalization (the Doc export uses CRLF; this file uses LF) and the export's leading BOM, neither of which is content.
-2. Self-check count: F4 items counted against the Master Part 13.1 table — 8 items, CL1–CL8, same order, same wording (method: programmatic extraction and diff of the table block). PASS. No CL9 item exists in the runtime or in the F4 list (method: full-text search of the built skill between BEGIN_RUNTIME and END_RUNTIME, and of the F4 block — zero occurrences). The string "CL9" appears elsewhere only where this build record names the removed item (the F1 version line, this sweep log, the F4 header note, the D16 line of F7) and inside the preserved v0.5.0 history layer, labelled as history.
-3. Section comparison: the runtime's output sections (① box + Sections 1–9) compared against the Master's contract (D0–D6 + decision trail) and the template's fixed parts — no extra output section. PASS.
+1. F3 character comparison: the MANDATORY OUTPUT RULES block below was extracted from the Master Doc export and compared character by character with the Master's Part 2 (method: programmatic extraction of both blocks from the two files, diff; result recorded with the build report). PASS - identical apart from line-ending normalization (the Doc export uses CRLF; this file uses LF) and the export's leading BOM, neither of which is content.
+2. Self-check count: F4 items counted against the Master Part 13.1 table - 8 items, CL1–CL8, same order, same wording (method: programmatic extraction and diff of the table block). PASS. No CL9 item exists in the runtime or in the F4 list (method: full-text search of the built skill between BEGIN_RUNTIME and END_RUNTIME, and of the F4 block - zero occurrences). The string "CL9" appears elsewhere only where this build record names the removed item (the F1 version line, this sweep log, the F4 header note, the D16 line of F7) and inside the preserved v0.5.0 history layer, labelled as history.
+3. Section comparison: the runtime's output sections (① box + Sections 1–9) compared against the Master's contract (D0–D6 + decision trail) and the template's fixed parts - no extra output section. PASS.
 4. Custody: v0.6.0 is longer than v0.5.0 (sizes recorded with the build report; method: byte count of the two Drive Doc exports). PASS.
-5. Exclusions scan: F5 names checked against Master Part 3 (illegal moves), Part 6.4 (non-links) and Part 9 (limits) — every named exclusion in the Master appears in F5 or in the runtime's Forbidden Language & Illegal Moves section, which is carried in full. PASS.
+5. Exclusions scan: F5 names checked against Master Part 3 (illegal moves), Part 6.4 (non-links) and Part 9 (limits) - every named exclusion in the Master appears in F5 or in the runtime's Forbidden Language & Illegal Moves section, which is carried in full. PASS.
 
 ---
 
@@ -77,7 +77,7 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 8. Name
 ---
 
 ## MANDATORY OUTPUT RULES, verbatim (F3)
-*Copied word for word from FW-MB-001 Marketing Myopia — Research Master v1.4, Part 2 "Finished output". Do not paraphrase, summarize, or reorder. The [AID] tags are part of the Master's text and are reproduced as written.*
+*Copied word for word from FW-MB-001 Marketing Myopia - Research Master v1.4, Part 2 "Finished output". Do not paraphrase, summarize, or reorder. The [AID] tags are part of the Master's text and are reproduced as written.*
 
 2. Finished output
 | Field | Type / allowed unknown | Dependencies | Downstream use |
@@ -97,9 +97,9 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 8. Name
 
 ## Reader Layers & Fixed Shape (F8)
 Every reader-facing output produced by this skill obeys the Master template §16 order:
-1. **① まず3行** (first, at the very top): exactly 3 short plain-Japanese sentences — the situation, the main finding, the one concrete action for this week. Zero evidence tags, zero rule numbers, zero jargon; never claims more than ②.
+1. **① まず3行** (first, at the very top): exactly 3 short plain-Japanese sentences - the situation, the main finding, the one concrete action for this week. Zero evidence tags, zero rule numbers, zero jargon; never claims more than ②.
 2. **② Full framework output** (the runtime's Locked Output Template, Sections 1–9, unchanged in substance): D0–D6 with the claim ledger and the Pre-Answer Audit, exactly as F3 prescribes.
-3. **③ Plain-explanation block （AID）**: the labeled final section (Section 9 of the locked template), sourced from the Master's plain-explanation section (Master v1.4, the template's §15; preserved in full in the reference layer below), in the four required sub-parts — 結論 (one sentence), なぜ (2–3 sentences), 次にやること (up to 3 concrete actions this week), スタッフへの伝え方 (2–3 sentences that can be said as-is). Limits: at most 3 jargon terms, each explained at first use; one running example; one analogy at most; no evidence tags or rule numbers in ① and ③; ① and ③ never claim more than ②.
+3. **③ Plain-explanation block （AID）**: the labeled final section (Section 9 of the locked template), sourced from the Master's plain-explanation section (Master v1.4, the template's §15; preserved in full in the reference layer below), in the four required sub-parts - 結論 (one sentence), なぜ (2–3 sentences), 次にやること (up to 3 concrete actions this week), スタッフへの伝え方 (2–3 sentences that can be said as-is). Limits: at most 3 jargon terms, each explained at first use; one running example; one analogy at most; no evidence tags or rule numbers in ① and ③; ① and ③ never claim more than ②.
 
 ---
 
@@ -113,7 +113,7 @@ The following are excluded by the Master and prohibited in any output of this sk
 6. **Promoted hypotheses**: a prospective technology, watch item, stated consideration, or aggregate population shift presented as an established substitute, actual adoption, or individual motive. (Master Parts 3, 6.3 INV3, 6.4.)
 7. **Relevance leaps**: treating customer relevance as proof of adoption, capability, cost feasibility or profit; treating a broader definition as an investment thesis. (Master Parts 6.2, 9.)
 8. **Numerical inventions**: any universal myopia score, diagnostic cutoff, or useful-width threshold; any derived figure without compatible dates, units, populations and denominators and shown arithmetic. (Master Part 3 quantitative spine; CL8.)
-9. **Unverified author wording**: any [A] quotation presented as settled Levitt authority before the Master's G1 audit closes; AID procedure presented as Levitt's own algorithm; any official Japanese term for the elements (none is verified — the working Japanese terms are AID operational equivalents). (Master Parts 0, 3.)
+9. **Unverified author wording**: any [A] quotation presented as settled Levitt authority before the Master's G1 audit closes; AID procedure presented as Levitt's own algorithm; any official Japanese term for the elements (none is verified - the working Japanese terms are AID operational equivalents). (Master Parts 0, 3.)
 
 ---
 
@@ -170,12 +170,12 @@ Procedure, Elements, Mechanisms and Dependencies
 (13) present the final output matching the Locked Output Template verbatim.
 [AID] R1 (ELEM1 Current definition / 現在の事業定義 -> ELEM3 Orientation / 志向の診断).
 Fix D0 scope and recover D1, the actual current definition: quote supplied wording with provenance or label an inference and its basis. State the practical inclusion/exclusion boundary; if it is unrecoverable, keep D1 provisional. Diagnose D2 as product-led, need-led, mixed or unassessable from evidence of what the business frames, investigates or omits in this scope. A product noun, technical specialization, research spending, success or silence alone proves neither ignored needs nor customer orientation. Preferences among offered variants do not by themselves establish the underlying need.
-[AID] R1.1 (INTERNAL PROCEDURE — never prints; its findings enter D2's evidence prose only) Levitt's warning signs as places to look for D2 evidence. While assessing D2, look in the supplied evidence for each of the four conditions Levitt names as leading a growth business into decline (S1). For each, record present, absent or unknown, with the fact ID. A sign that is present is a reason to look harder at D3 and D4. It is not by itself a product-led verdict (R1 still holds).
+[AID] R1.1 (INTERNAL PROCEDURE - never prints; its findings enter D2's evidence prose only) Levitt's warning signs as places to look for D2 evidence. While assessing D2, look in the supplied evidence for each of the four conditions Levitt names as leading a growth business into decline (S1). For each, record present, absent or unknown, with the fact ID. A sign that is present is a reason to look harder at D3 and D4. It is not by itself a product-led verdict (R1 still holds).
    * [I] Faith that a growing and richer population assures growth (S1a, S2).
    * [I] Belief that the industry's main product has no competitive substitute (S1b, S3).
    * [I] Too much faith in mass production and falling unit cost (S1c, S4).
    * [I] Preoccupation with the product's technical improvement and cost-cutting R&D (S5; the fourth condition's line in the S1 list is still to be quoted by G1).
-[AID] R1.2 (INTERNAL PROCEDURE — never prints as a probe block; its answer is stated inside D2's evidence prose, with the S6 citation) Selling versus marketing probe. For D2, ask which of these the evidence shows the business organising around: converting its product into cash, or satisfying the buyer's need (S6). Quote or cite the evidence for the answer. If both, say mixed.
+[AID] R1.2 (INTERNAL PROCEDURE - never prints as a probe block; its answer is stated inside D2's evidence prose, with the S6 citation) Selling versus marketing probe. For D2, ask which of these the evidence shows the business organising around: converting its product into cash, or satisfying the buyer's need (S6). Quote or cite the evidence for the answer. If both, say mixed.
 [AID] R2 (ELEM2 Need and circumstance / ニーズと状況 -> ELEM4 Useful-width definition / 有用な幅の定義).
 Form D3 as customer + circumstance + desired outcome + material limits, using evidence or a labelled need hypothesis. Keep buying, delivery, access, use and adoption conditions when material. State what the definition includes and excludes. Seek useful width, not maximal breadth; preserve an adequate definition. Do not erase a constraint merely to admit an alternative. Reopen the need itself if evidence indicates it has changed or diminished.
 [AID] R3 (ELEM2 + ELEM4 -> ELEM5 Alternatives and threats / 代替手段と脅威).
@@ -185,8 +185,8 @@ Inspect D4: concrete means, substitutes, new rivals and threat mechanisms inside
    * consequence for this diagnosis, with timing and contrary evidence;
    * status: existing represented option, supported addition/exclusion, or research/watch hypothesis.
 Availability is not universal interchangeability; aggregate behavior is not an individual's motive; stated consideration is not adoption. Missing observed switching, consequence, capability or profit proof must not prevent inspection. Unknowns do prevent the corresponding established-membership, displacement or viable-response claim. No alternative quota applies.
-[AID] R1.3 (INTERNAL PROCEDURE — never prints as a probe block; its result is stated inside D4's inspection, in prose) Obsolescence probe. For D4, include at least one check of whether any supplied evidence shows a substitute that could make the product itself obsolete, not just take share (S7, S8). If none is supported, say so; do not invent one (the no-quota rule in R3 holds).
-[AID] Boundary comparison within R2/R3 (INTERNAL PROCEDURE — never prints as a block; only its result enters the output, as D6's Boundary Comparison & Test Result field). Make the most consequential supported boundary change inspectable: under D1, how was a particular means or threat treated; under D3, how is it treated; which scoped evidence warrants that difference; what comparison, diagnosis, belief or downstream question changes? Distinguish an option newly recognized by this analysis from one demonstrably ignored by the business. If D1 is inferred or its exclusions unknown, label the omission claim accordingly.
+[AID] R1.3 (INTERNAL PROCEDURE - never prints as a probe block; its result is stated inside D4's inspection, in prose) Obsolescence probe. For D4, include at least one check of whether any supplied evidence shows a substitute that could make the product itself obsolete, not just take share (S7, S8). If none is supported, say so; do not invent one (the no-quota rule in R3 holds).
+[AID] Boundary comparison within R2/R3 (INTERNAL PROCEDURE - never prints as a block; only its result enters the output, as D6's Boundary Comparison & Test Result field). Make the most consequential supported boundary change inspectable: under D1, how was a particular means or threat treated; under D3, how is it treated; which scoped evidence warrants that difference; what comparison, diagnosis, belief or downstream question changes? Distinguish an option newly recognized by this analysis from one demonstrably ignored by the business. If D1 is inferred or its exclusions unknown, label the omission claim accordingly.
 [AID] Test that boundary claim against the supplied evidence (internal procedure; see the note above). Explain the proposed mechanism from framing to omitted customer outcome/condition to a changed practical comparison. Identify the strongest rival explanation and check whether the alleged difference survives the same customer, occasion, period and material constraints. Name a specific observable finding that would reverse the addition/exclusion or diagnose no material change, and the next observation needed to distinguish the rival. A hypothesis may guide this test without becoming an established alternative. Report the evidence test as supported, contradicted or unresolved; do not imply an experiment or customer study occurred.
 [AID] If no consequential boundary change survives, explicitly say no supported change, explain retention or the evidence limit, and identify the decisive missing observation if any. A broader label or longer rival list is no added value by itself. Do not manufacture a change to complete this field.
 [AID] R4 (ELEM1 + ELEM3 + ELEM5 -> ELEM6 Belief changes / 前提の見直し).
@@ -228,8 +228,8 @@ Recheck the boundary test when any premise changes.
 Use relevant supplied figures: compute compatible comparisons, show arithmetic and preserve dates, units, populations, denominators and redaction bands. Label hypothetical scenarios as hypothetical. Explain any material figure that cannot support the needed inference. Ask for decisive missing numbers; invent no estimate or numerical myopia cutoff. If no figures are supplied, mark CL8 not applicable, not zero.
 [AID] Repair fabricated, mismatched, overconfident or scope-changing conclusions at their originating field. Stop when D1–D6 are supported or explicitly provisional with decisive gaps carried forward and the Internal Self-Check Gate passes.
 Mandatory Output Structure & Locked Template (Steady Format Rule)
-[AID] To guarantee steady, identical formatting across every case, every output MUST copy the exact Markdown heading numbers, heading titles, field labels, and table column headers below in exact order. Do NOT substitute free-form prose for any required table, do NOT rename headings, do NOT merge sections, and do NOT omit any row (write Unknown or N/A — [reason] when data is absent).
-0. まず3行 (Reader Layer ① — always first, before Section 1)
+[AID] To guarantee steady, identical formatting across every case, every output MUST copy the exact Markdown heading numbers, heading titles, field labels, and table column headers below in exact order. Do NOT substitute free-form prose for any required table, do NOT rename headings, do NOT merge sections, and do NOT omit any row (write Unknown or N/A - [reason] when data is absent).
+0. まず3行 (Reader Layer ① - always first, before Section 1)
          * Sentence 1: [the situation, in plain words]
          * Sentence 2: [the main finding of the diagnosis, in plain words]
          * Sentence 3: [the one concrete action for this week]
@@ -294,7 +294,7 @@ Stop / Start Assumption
 	...
 	...
 	7. D6 Strategy Hand-off (戦略への引継ぎ)
-         * Definition Disposition: [Retained / Revised / Provisional — concise D3 summary]
+         * Definition Disposition: [Retained / Revised / Provisional - concise D3 summary]
          * Orientation Verdict: [D2 verdict + limits]
          * Alternative Statuses Summary: [existing / supported addition or exclusion / watch hypotheses]
          * Boundary Comparison & Test Result: [Supported / Contradicted / Unresolved / No supported change]
@@ -409,9 +409,10 @@ END_RUNTIME
 | [AID] CL7 | The answer stays within business-definition diagnosis and keeps author interpretation distinct from AID procedure. | Remove investment, diversification, legal-market, causal guarantee or performance overclaims. | T13 rule 13 / source boundary |
 | [AID] CL8 | All relevant supplied numbers are used with compatible dates, units, populations and denominators; derived arithmetic is shown. | Repair basis/arithmetic; ask for decisive absent numbers. If none supplied, mark not applicable, not zero. | T13 rule 15 |
 
-**Internal Self-Check Gate (F9).** Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. The runtime's "Internal Self-Check Gate (Mandatory Before Presenting Output)" section, carried inside the runtime above, is the per-output loop. At case-set level the gate refuses submission — in line with the rebuild brief — when any single case lacks the complete CL1–CL8 self-check in its Section 8, or carries any extra item, or prints any internal-procedure material (probe tables or headings, the boundary-test block, F/NM/BR audit rows), or breaks the locked template's headings, labels or table columns. A failed or unrun gate never reaches a judge.
+**Internal Self-Check Gate (F9).** Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. The runtime's "Internal Self-Check Gate (Mandatory Before Presenting Output)" section, carried inside the runtime above, is the per-output loop. At case-set level the gate refuses submission - in line with the rebuild brief - when any single case lacks the complete CL1–CL8 self-check in its Section 8, or carries any extra item, or prints any internal-procedure material (probe tables or headings, the boundary-test block, F/NM/BR audit rows), or breaks the locked template's headings, labels or table columns. A failed or unrun gate never reaches a judge.
 
 ---
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## Deviation-Classes Checklist (F7, D1–D21)
 Checked in full on every build and every output of this skill:
@@ -451,8 +452,8 @@ Checked in full on every build and every output of this skill:
 
 ### v0.5.0 front matter and changelog (preserved verbatim)
 
-FW-MB-001 Marketing Myopia (Levitt) — skill v0.5.0 (Rebuilt against Research Master v1.4)
-Built: 2026-12-19. Base: v0.4.0 (Claude build 2026-12-17 + AID layer 2026-12-19) aligned strictly to FW-MB-001 Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16 + Plain explanation layer 2026-12-19).
+FW-MB-001 Marketing Myopia (Levitt) - skill v0.5.0 (Rebuilt against Research Master v1.4)
+Built: 2026-12-19. Base: v0.4.0 (internal build 2026-12-17 + AID layer 2026-12-19) aligned strictly to FW-MB-001 Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16 + Plain explanation layer 2026-12-19).
 Status: rebuilt with results-sheet deviations fixed. G1 quote/locator check, G2 author-edge extraction/cold build, G3 full case grids, and G4 comparative/smoke runs remain open / NOT RUN.
 Line tags: [A] Levitt's own words (15 words or fewer, with HBR page; note that Master v1.4 admits no A quotations until G1 closes, so any [A] line in the source layer below remains provisional pending G1). [I] interpretation of Levitt in own words. [C] commentary by others. [P] the owner's own practice. [AID] AID's operating design.
 Rule 27: what this framework is for
@@ -463,8 +464,8 @@ Changelog (v0.5.0)
 * Enforced exact required output order: D0 Scope & Fact/Claim Ledger -> D1 Current Definition -> D2 Orientation Diagnosis -> D3 Useful-Width Need Definition -> D4 Substitutes, Rivals & Threats (including Boundary Comparison, Evidence Test, Rival Explanation & Falsifier) -> D5 Beliefs to Reconsider (Stop/Start Assumptions) -> D6 Strategy Hand-off -> Pre-Answer Audit (CL1–CL9 + Invariants INV1–INV7 + Common Failure Modes F1–F5 / NM1–NM7 / BR1–BR5) -> Plain-Explanation Block (AID).
 * Added explicit Forbidden Language & Illegal Moves section naming all Master-excluded language and behaviors.
 * Added explicit Internal Self-Check Gate (Draft -> Item-by-Item Check against Fatal Faults, Invariants, CL1–CL9, F1–F5/NM1–NM7/BR1–BR5, and Plain-Explanation Check -> Rewrite Failing Parts -> Re-Check -> Present).
-* [Deviation Fix — C6 / CL1–CL8]: Made the CL1–CL8 (plus CL9) runtime self-check a mandatory, non-omissible visible section rendered as a fixed 9-row table (one row each for CL1, CL2, CL3, CL4, CL5, CL6, CL7, CL8, CL9) in every single output. Omitting, collapsing, or summarizing CL1–CL8 in any output (including C6 or any sparse/partial case) is a fatal error.
-* [Deviation Fix — c (Steady) Format Consistency]: Removed the "compact table or connected prose is acceptable" option. Every output across all cases MUST use the exact same locked Markdown headings, field labels, and table column headers specified in the Locked Output Template below—no free-form prose substitutions, no renamed headings, no merged sections, and no dropped columns.
+* [Deviation Fix - C6 / CL1–CL8]: Made the CL1–CL8 (plus CL9) runtime self-check a mandatory, non-omissible visible section rendered as a fixed 9-row table (one row each for CL1, CL2, CL3, CL4, CL5, CL6, CL7, CL8, CL9) in every single output. Omitting, collapsing, or summarizing CL1–CL8 in any output (including C6 or any sparse/partial case) is a fatal error.
+* [Deviation Fix - c (Steady) Format Consistency]: Removed the "compact table or connected prose is acceptable" option. Every output across all cases MUST use the exact same locked Markdown headings, field labels, and table column headers specified in the Locked Output Template below - no free-form prose substitutions, no renamed headings, no merged sections, and no dropped columns.
 * Preserved 100% of v0.4.0 runtime (carried from 0.2.0-dev.2-RETEST-1), v0.3.0 additions (R1.1–R1.3, F1–F5, CL9, 1960 source layer, earlier anthology ledger), and v0.4.0 AID layer, plus Master v1.4 elements (ELEM1–ELEM7), working Japanese terms, mechanisms (M1–M3), edges (R1–R5), tensions, invariants (INV1–INV7), and non-links. Nothing removed or shortened.
 
 ### Source layer (preserved verbatim from v0.5.0: v0.3.0 ledger + Master v1.4 register)
@@ -642,7 +643,7 @@ e. よくある誤解 (Common misunderstandings)
 - 「昔の鉄道の話で、今の自分には関係ない」 → 代わりの方法は今も業種の外からやって来ます。
 
 
-f. 小さな店での実例 (Worked mini-example) — 町の小さなパン屋
+f. 小さな店での実例 (Worked mini-example) - 町の小さなパン屋
 Framework output: D1（現在の事業定義）= 「食パンを売る店」。D2（志向の診断）= 商品主導。新商品の検討が食パンの改良ばかりで、お客さんの朝食の困りごとや代わりの方法を調べていない。D3（有用な幅の定義）= 「忙しい朝でも、家族が手軽にちゃんとした朝ごはんを食べられるようにすること」。D4（代替手段と脅威）= コンビニのサンドイッチ、冷凍食品、カフェのモーニング、朝食抜き。D5（見直す前提）= 「味を上げれば売れる」を止め、「朝の時間がないこと」こそ相手だと考える。D6（引継ぎ）= この定義を品ぞろえと売り場の検討へ渡す。
 Plain explanation: このパン屋さんは「パンを売る店」ではなく「朝ごはんに困る家族を助ける店」です。相手は隣のパン屋だけではなく、コンビニや冷凍食品です。だから味の改良だけではなく、朝にすぐ買えてすぐ食べられる形を考える必要があります。
 
@@ -656,3 +657,25 @@ g. スタッフ・上司への伝え方 (How to explain it in 2 to 3 sentences)
 | Schematic comparable input | Correct output pattern | Plausible incorrect pattern | Broken rule / consequence |
 | --- | --- | --- | --- |
 | [AID] Only a scoped need and incomplete option-fit evidence are supplied; no company, figures or historical facts. | State D1/D2 limits; give provisional D3; distinguish D4 hypotheses; tie D5 to evidence; hand D6 unknowns onward. | Rename the business broadly, list rivals and assert expansion will succeed. | R2/R3/R5; replaces the useful-width diagnosis with unsupported scope and strategic claims. |
+---
+
+## Version note (2026-12-27)
+- v0.6.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-MB-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Marketing Myopia / マーケティング近視眼
+- **Subject:** Market and rivals
+- **Core question:** What do we really get done for our customers?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** a small circle (what we say we sell) inside a large one (what customers need done); numbered dots show who else meets the need, outside the small circle
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

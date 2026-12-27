@@ -3,11 +3,11 @@ name: fw-op-012-inclusive-design
 description: "Review one interaction for people it shuts out, permanently, temporarily or in a situation, after Microsoft's inclusive design, and choose what to mend. Use for websites, shops, forms and packages."
 ---
 
-# FW-OP-012 Skill v0.1.3: Inclusive Design (Microsoft)
+# FW-OP-012 Skill v0.1.4: Inclusive Design (Microsoft)
 
 ## F1 Header block
 
-FW ID: FW-OP-012. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.3. Master: FW-OP-012 Master v1.0 (2026-12-20);
+FW ID: FW-OP-012. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.4. Master: FW-OP-012 Master v1.0 (2026-12-20);
 
 ## F2 Source pin
 
@@ -66,6 +66,7 @@ As stated in F3: ① 3-line box, ② full framework output ending with the credi
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and the result is recorded with the build (gate-records.md). A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -103,3 +104,25 @@ What changed: the twelve entries of the guidebook's Persona Spectrum table (EL6)
 Why: the guidebook is published under CC BY-NC-ND, a licence that doesn't let others share changed versions of its text. A method can be used and credited, but its table shouldn't be copied into a skill.
 
 What stayed: the method, its three principles and the names of its parts, every field of the output, the order, the self-check, and the credit line, letter for letter. Because of the changed row rule, F3 is no longer letter for letter the text of the Master's section 2S. Not run by any AI since this change.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OP-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Inclusive design / インクルーシブデザイン
+- **Subject:** Offer and price
+- **Core question:** Where does our product shut people out, and whom?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a bar cuts the straight way from a person to the product and the person goes round it; then one row of the ability table opened up, the fix widening from one person to many
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

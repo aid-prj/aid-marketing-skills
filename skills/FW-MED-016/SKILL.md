@@ -3,10 +3,10 @@ name: fw-med-016-share-of-search
 description: "Compare how often people search for a brand and its rivals as a sign of demand, after Les Binet and James Hankins. Use when market share figures are missing or come too late."
 ---
 
-# SKILL: FW-MED-016 Share of Search v0.1.2
+# SKILL: FW-MED-016 Share of Search v0.1.3
 
 ## F1 Header block
-FW ID: FW-MED-016 | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.2 | Master: FW-MED-016 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
+FW ID: FW-MED-016 | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MED-016 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
 Scope statement: this skill produces only the Master's six-field Share of Search output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the recounts, validity checks, and next measurements the framework itself calls for, never as budget, channel, or campaign decisions. Where a plain block names a decision only the owner can make (for example whether to commission the market share figure the reading needs), it names it as the owner's own open decision, with later steps gated on it.
 
 ## F2 Source pin
@@ -49,6 +49,7 @@ Order: ① まず3行 box first; ② Fields 1 to 6 in order, credit line exact a
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, the D sweep, and S1 to S5 before judging; record with the build; a failed gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -61,3 +62,25 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: fix the setup or hold, pull every brand in the set on the same basis, compute the smoothed shares with the arithmetic shown, read against market share only where supplied, record movement and drivers with their marks, run the six validity checks, and close in exactly one Field 6 state with the next measurement on the same setup.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-MED-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Share of search / シェア・オブ・サーチ
+- **Subject:** Measuring
+- **Core question:** Do people search for our name, or for our rivals?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** the share of name searches of four brands as lines over a year; then our share of searches beside our share of sales with the gap marked, and six checks
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

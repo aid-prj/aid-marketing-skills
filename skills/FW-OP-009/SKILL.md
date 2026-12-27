@@ -3,11 +3,11 @@ name: fw-op-009-monetizing-innovation
 description: "Design a new product around what customers will pay, with the price talk before development. Use when a product is being planned and price is left to the end."
 ---
 
-# FW-OP-009 skill v0.1.2: Monetizing Innovation
+# FW-OP-009 skill v0.1.3: Monetizing Innovation
 
 - Framework: Monetizing Innovation, FW-OP-009
 - Authors: Madhavan Ramanujam and Georg Tacke, in the exact form the Master prescribes: Madhavan Ramanujam and Georg Tacke『Monetizing Innovation』(2016年)
-- Skill version: v0.1.2
+- Skill version: v0.1.3
 - Master: FW-OP-009 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the front matter and the opening of Chapter 1 of Monetizing Innovation: How Smart Companies Design the Product Around the Price (John Wiley & Sons, 2016, ISBN 9781119240860), as retrieved from the Perlego hosted text of the book, for the price definition, the design around the price thesis, and the Porsche Cayenne and Dodge Dart cases [A]; cross-checked secondary for the four failure types, the nine rules, and each rule's handling, from two independent chapter by chapter reading note sets [SECONDARY], the author's own interview summary [P], an independent critical summary [SECONDARY], and two further summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
@@ -79,3 +79,28 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the governing principles, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
 Signed: AID.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (7 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OP-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Monetizing Innovation / マネタイジング・イノベーション
+- **Subject:** Offer and price
+- **Core question:** Before we build it: who would pay, and how much?
+- **Template slide count:** 7
+- **Visual layout and drawing structure:** what three groups would pay as bars on one price scale, the average where nobody stands; features sorted into two offers; how to charge, and a money bar to scale
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

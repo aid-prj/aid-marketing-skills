@@ -39,3 +39,28 @@ No additions rule: produce only the outputs above. No extra sections, no handoff
 
 ## Chain layer (confirmed from this skill text)
 Chain layer: strategy. Basis in the built text: the skill's decision output is a market boundary statement that fixes which products count as competitors and which usage situations count as openings (Master sections 2 and 10). That boundary is the input every later choice depends on: it selects the arena the business will compete in before any diagnosis of performance inside it or any execution. The skill sets no budget and prescribes no campaign, but the boundary itself is a strategy level commitment, and the inventory first pass (strategy) is confirmed from the built text on that basis. Confirmed: strategy layer.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-MB-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Substitution in use / 使う場面で見る代わりの品
+- **Subject:** Market and rivals
+- **Core question:** What would customers use instead of ours, and when?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** products by situations with bubbles for how many of 10 customers would use each; then two overlapping circles with what stays outside
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

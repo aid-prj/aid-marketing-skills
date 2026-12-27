@@ -3,10 +3,10 @@ name: fw-jo-025-choice-architecture-and-nudge
 description: "Audit how choices are laid out and design a fair nudge, after Thaler and Sunstein, with a check on people's welfare and freedom. Use for menus, forms, defaults and price lists."
 ---
 
-# SKILL: FW-JO-025 Choice Architecture and Nudge v0.1.3
+# SKILL: FW-JO-025 Choice Architecture and Nudge v0.1.4
 
 ## F1 Header block
-FW ID: FW-JO-025 | Framework: Choice Architecture and Nudge | Author credit: Thaler and Sunstein, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-JO-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-JO-025 | Framework: Choice Architecture and Nudge | Author credit: Thaler and Sunstein, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-JO-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field choice architecture audit, nudge test, principle work, and design decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as audit and checking steps.
 
 ## F2 Source pin
@@ -46,6 +46,7 @@ Order ①, ②, ③. ① three lines, at most 2 numbers. ② six fields in order
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -60,3 +61,25 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: fix the choosers' goal, audit the current architecture, run the nudge test per change, work the six principles, run the welfare and freedom check, decide with the check measure.
 
 Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-JO-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Choice architecture and nudge / 選択アーキテクチャとナッジ
+- **Subject:** How people come to buy
+- **Core question:** Does the way we offer the choice help people get what they want?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** one chooser, the ways open today and what each leads to; then one change through four conditions and six principles in NUDGES order
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

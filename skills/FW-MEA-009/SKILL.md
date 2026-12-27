@@ -3,11 +3,11 @@ name: fw-mea-009-north-star-metric
 description: "Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them guides daily work."
 ---
 
-# SKILL: FW-MEA-009 North Star Metric （ノーススター指標) v0.1.5
+# SKILL: FW-MEA-009 North Star Metric （ノーススター指標) v0.1.6
 
 ## F1 Header block
 
-FW ID: FW-MEA-009 | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.5 | Master: FW-MEA-009 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: FW-MEA-009 | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.6 | Master: FW-MEA-009 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
@@ -26,7 +26,7 @@ Exact source: Amplitude (2024), The North Star Playbook: The guide to discoverin
 
 | Example | Scope/value record | Metric/input specification | Work/leading hypothesis | Evidence/gate record |
 | --- | --- | --- | --- | --- |
-| [AID] Blank template | author does not say — supply,Not assessed or hold | author does not say — supply,Not assessed or hold | author does not say — supply,Not assessed or hold | author does not say — supply,Not assessed or hold; Routing line=carried as prescribed below, never omitted |
+| [AID] Blank template | author does not say - supply,Not assessed or hold | author does not say - supply,Not assessed or hold | author does not say - supply,Not assessed or hold | author does not say - supply,Not assessed or hold; Routing line=carried as prescribed below, never omitted |
 
 
 | Example | Value |
@@ -113,6 +113,7 @@ Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, onl
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -146,7 +147,7 @@ FACT-SOURCE: the pinned source is the 2024 revised 63-page Playbook at the URL i
 
 ## Annex: base supplement, carried in full (custody; FW-MEA-009 value-received gate for a rising metric, v0.1)
 
-FW-MEA-009 — value-received gate for a rising metric v0.1
+FW-MEA-009 - value-received gate for a rising metric v0.1
 OWNER-PRIVATE Working | Rank 29 | case-free source-scoped supplement | 2026-12-16
 Lineage and exact scope
 [AID] Latest Working found: Measurement – North Star Metric – Working draft v0.2, [internal link] ; tab t.0; revision AIABs5_ns5byZA9CYvWQtEeekvYpmQBC_igEcOXDDe-qICgto8nxT5VU516rJsW_LMME9mzR5gueJWqb6XJm7xz3xQVN7i8rVAenMLweRmA; modified 2026-12-15T06:30:13.777Z. Exact-ID/title discovery found v0.1, v0.2 and the review card; no later FW-MEA-009 artifact modified after 2026-12-16T02:00Z was found. This is bounded discovery, not a global ownership lock.
@@ -161,7 +162,7 @@ Primary implementation source and bounded notes
 | N3 | Short-term attractive counts can be vanity measures rather than informative evidence of enduring success. | Printed p.18; PDF page 18, vanity section |
 [AID] PDF page numbers here are one-based viewer pages; printed numbers coincide in this 63-page file, while zero-based PDF indexes are one lower. These notes are narrow practitioner prescriptions, not evidence that any actual AID metric predicts value or revenue.
 [AID] The specific counter-metric catalogue, discrepancy classifications, evidence maturity states and release/hold choices below are AID design. They are not a claimed Amplitude formula, prescribed observation lag, author-endorsed threshold, or proof that a single metric is a complete health system.
-Practical decision gate — AID proposal
+Practical decision gate - AID proposal
 [AID] Decision supported: whether an observed rise justifies a claim of improved value and a proposed continuation of the associated optimization. This gate does not select or rename AID's official North Star, choose a real target, implement tracking, or authorize rollout.
 | Gate | Required question and evidence record | If absent or contradicted |
 | --- | --- | --- |
@@ -195,3 +196,25 @@ Next gate and retained holds
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 - v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with FW-MEA-004 and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
 - v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after the evidence/gate record and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 AID self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
+---
+
+## Version note (2026-12-27)
+- v0.1.6 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-MEA-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** North Star Metric / ノーススター指標
+- **Subject:** Measuring
+- **Core question:** If we all watch one number each week, which one?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** Three pieces of daily work lead to three small numbers. They run into one circle, the one number, and a broken arrow leads to what should follow months later.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

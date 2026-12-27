@@ -3,10 +3,10 @@ name: fw-jo-027-front-door-triage
 description: "Take one worry about a business, check that there are enough facts, find the constraint and choose which skill to use and in what order. Use when someone does not know where to start with marketing."
 ---
 
-# SKILL: FW-JO-027 Front Door (triage and sequencing orchestration) v0.1.2
+# SKILL: FW-JO-027 Front Door (triage and sequencing orchestration) v0.1.3
 
 ## F1 Header block
-FW ID: FW-JO-027 | Framework: Front Door (triage and sequencing orchestration) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.1.2 | Master: FW-JO-027 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 595.
+FW ID: FW-JO-027 | Framework: Front Door (triage and sequencing orchestration) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-JO-027 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 595.
 Scope statement: this skill produces only the Master's eight-field front door output at F3 (pain and facts, thin-facts gate, MT-005 diagnosis, route decision, chain, carried result, what not to do, boss-ready line and next action). The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full framework output, this skill states here on its face that the Master limits the framework to the output at F3 and that the plain block is explanatory and not the Master's framework content, nothing in the plain block is presented as the Master's content, and the plain block does not distort the framework output; its next steps stay inside the Master's scope as the route's own first action, observations, and checks, with any owner or boss decision named as that person's and later steps gated on it. Open decision stated on the face of this skill: the run surface (copy-paste prompt, free chat link, hosted runner, or another form) is undecided and belongs to the plan revision gate; this skill assumes no surface and invents none.
 
 ## F2 Source pin
@@ -48,6 +48,7 @@ Order for this skill: ① まず3行 first, then ② the full framework output (
 
 ## F9 Internal self-check gate
 Before any output goes to judging, check it against F3, F4, F5, F6, F8, the D sweep, and shape S1 to S5, and record the result with the build. A failed or unrun gate never reaches a judge. The F4 self-check is run and recorded with the build; it is never part of a reader-facing output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master's section 14 pack runs against this skill unchanged; the pack itself is never copied into the skill or into any output.
@@ -60,3 +61,19 @@ Every change is a new version saved beside the old, never shorter than the versi
 
 ## Procedure
 Master section 7 order: record pain and facts, run the thin-facts gate, run MT-005 in full, decide exactly one route, on a chain pick the routing table row and run its skills in chain order carrying each output into the next, write the carried result, the exclusions, and the boss-ready line and first action, then deliver in the F8 layers.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-JO-027` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `FW-JO-027` in the AID 249-framework slide index (It chooses the skill and the order. The person gets the chosen framework's slide). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
