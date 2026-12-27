@@ -2,20 +2,20 @@
 name: perception-flow
 legacy_id: FW-JO-001
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.9"
+version: "0.2.10"
 ---
 
-# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.9
+# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.10
 
 ## F1 Header block
 
 - FW ID: FW-JO-001
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.9 (2026-12-27; AQ2: removed 発信の中身 band, band footnote, and top-left colour key from delivered sheet, template v1.3, 59 fields, freed space given to rows and type, eight State 8 advocacy items retained in F3 working record; see Section T4, T5, T8, T9 and the Changelog. 0.2.8: 2026-12-27; foreground near-black updated to #111111, template v1.2, T5 heading fixed to eight checks, and T9 working-record guard added; see Section T8, Section T9 and the Changelog. 0.2.7: 2026-12-27; the disclaimer marks removed from the delivered sheet and the locked template, template v1.1, see Section T9 and the Changelog. 0.2.6: 2026-12-27; the locked sheet and its completion condition added on the 0.2.3 text, see Section T and the Changelog. 0.2.3: 2026-12-20; reader-order patch on 0.2.0, built with Master v1.2; 0.2.0 was rebuilt onto the book's eight-stage standard form with Master v1.1, see the Changelog)
+- Skill version: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: FW-JO-001 Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
-- Locked sheet: `template/perception-flow-sheet.html`, template v1.3, specified in `template-spec.md`. Its use is fixed in Section T.
+- Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
 
 ## COMPLETION CONDITION (read this first)
 
@@ -286,7 +286,7 @@ The owner's ruling of 27 December 2026: no disclaimers on the Perception Flow sh
 3. Where a run does not know a value, the sheet is not stamped with that fact. The run either establishes the value from the work itself, or the field carries the plan's actual working value: a period is a period, an owner is an owner, written with no mark after it. If a value genuinely cannot be set, the run stops, draws no sheet, and reports the gap in its working record. It does not ship a sheet marked 未確認.
 3a. Working-value guard (added in v0.2.8, 2026-12-27): where a delivered sheet uses a plan's working value, the internal working record still records explicitly that the value is not established.
 4. The marks may live in the run's internal working record, where the F3 records, the Procedure and the record patterns keep actual and design apart and say what is not known. They never reach the delivered sheet.
-5. The sheet data carries no `mark` field. Template v1.3 (from v1.1/v1.2) refuses a `mark` field and refuses an `end` block and refuses any value that carries one of these marks, and saves no picture while one stands.
+5. The sheet data carries no `mark` field. Template v1.4 (from v1.1/v1.2/v1.3) refuses a `mark` field and refuses an `end` block and refuses any value that carries one of these marks, and saves no picture while one stands.
 6. Check 8 of T5 is run on the PNG itself: look over every cell, the head and the foot for any of these marks.
 
 Rule 5 record, lines that conflict with this section and are left as written, scoped to the working record:
@@ -319,6 +319,8 @@ These three patterns bind the prose records the Procedure produces. They state, 
 EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 perception/recognition （認識／パーセプション）; EL4 perceptual stimulus （知覚刺激）; EL5 media/carrier （メディア／媒体）; EL6 KPI/checks (KPI). The book's standard-form display （図表2-6): the 枠外 frame (brand, campaign, strategy; purpose, area, target population, learning purpose) over eight states, 1 現状， 2 認知， 3 興味， 4 購入， 5 試用， 6 満足， 7 再購入， 8 発信 (terminal advocacy), with stimuli ① to ⑦ between adjacent states only.
 
 ## Changelog
+
+- v0.2.10 (2026-12-27 20:23 JST): owner correction on top-right 枠外 box (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`). Reduced 枠外 field value font size from 9.0 pt to 8.5 pt (exact AQ8d A4 legibility floor, line leading 9.2 pt) and set 枠外 sub-labels to 7.0 pt (exact AQ8d A4 sub-label floor, up from 6.8 pt), shrinking the 枠外 box from 524 x 103 pt (2183 x 429 px) to 468 x 90.5 pt (1950 x 377 px; 21.5% smaller area) while keeping all 8 枠外 fields and content intact. Adjusted grid top from y 138 to y 128 and state row height from 50.0 pt to 51.25 pt.
 
 - v0.2.9 (2026-12-27): AQ2 template cleanup. Removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields on the delivered sheet), the band footnote, and the top-left colour key from `template/perception-flow-sheet.html` (template v1.3, SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59`), `template-spec.md`, `sheet-data.example.json`, and `SKILL.md`. Freed vertical space is given to the 8 state rows (50.0 pt high, 4 pt gap), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy contract items stay required in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25).
 

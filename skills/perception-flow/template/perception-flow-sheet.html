@@ -5,7 +5,7 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.3 (AQ2 2026-12-27: removed 発信の中身 band, band footnote, and top-left colour key; freed space given to 8 state rows, 7 stimulus rows, and type; 59 fields; skill v0.2.9). A run fills the data block above. It never changes anything below this line.
+// LOCKED TEMPLATE v1.4 (Owner correction 2026-12-27 20:23 JST: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5pt, sub-labels 7.0pt - shrinking 枠外 box from 524x103pt to 468x90.5pt; all 8 枠外 fields and 59 sheet fields preserved; skill v0.2.10). A run fills the data block above. It never changes anything below this line.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const ROLE={state:INK,behavior:LINE,perception:INK,stimulus:RED,kpi:SOFT,media:SOFT};
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
@@ -60,15 +60,15 @@ function cell(path,t,x,y,w,h,o={}){const px=o.px==null?6:o.px,z=o.z||BODY,ld=o.l
 const box=(x,y,w,h,f,s,lw)=>{if(f){g.fillStyle=f;g.fillRect(x,y,w,h)}if(s){g.strokeStyle=s;g.lineWidth=lw;g.strokeRect(x+lw/2,y+lw/2,w-lw,h-lw)}};
 const arrow=(x,y,X,Y,c)=>{const a=Math.atan2(Y-y,X-x),k=5;g.strokeStyle=g.fillStyle=c;g.lineWidth=1.25;g.beginPath();g.moveTo(x,y);g.lineTo(X-k*Math.cos(a),Y-k*Math.sin(a));g.stroke();g.beginPath();g.moveTo(X,Y);for(const q of[-1,1])g.lineTo(X-k*Math.cos(a)+q*2.6*Math.sin(a),Y-k*Math.sin(a)-q*2.6*Math.cos(a));g.closePath();g.fill()};
 const plain=(t,x,y,z,b,c)=>{font(z,b);g.fillStyle=c||INK;g.fillText(t,x,y)};
-const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=138,RH=50.0,RG=4,yr=i=>R0+i*(RH+RG);
+const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=128,RH=51.25,RG=4,yr=i=>R0+i*(RH+RG);
 function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang")=="en"?"en":"ja"):d.lang,T=L[lg],N=T.hint,hc=E?{c:MUTE}:{};SG=seg(lg);
  g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
  // left of the head: name, date, key
  plain(T.title,28,35,15.5,1);plain(T.sub,28,48,9);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,62,8.5);
  // outside the frame: top right, eight fields
- const fx=290,fy=18,fw=524,fh=103,lw=58,cw=204;box(fx,fy,fw,fh,null,INK,1);box(fx,fy,fw,11,INK);plain(T.frame,fx+6,fy+8.3,7,1,PAPER);
- KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?66:lw,y=fy+11+(i%4)*23;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+6,y);g.lineTo(x+w-6,y);g.stroke()}
-  const ls=T.f[k].split("\n");ls.forEach((t,j)=>plain(t,x+6,y+23/2+2.6+(j-(ls.length-1)/2)*8.4,6.8,0,MUTE));cell(E?null:"frame."+k,E?N[k]:d.frame[k],x+l+4,y,w-l-8,23,{px:2,ld:9.9,...hc})});
+ const fx=346,fy=18,fw=468,fh=90.5,lw=54,cw=186,frh=20.0;box(fx,fy,fw,fh,null,INK,1);box(fx,fy,fw,10.5,INK);plain(T.frame,fx+5,fy+8.0,7.0,1,PAPER);
+ KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?62:lw,y=fy+10.5+(i%4)*frh;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+5,y);g.lineTo(x+w-5,y);g.stroke()}
+  const ls=T.f[k].split("\n");ls.forEach((t,j)=>plain(t,x+5,y+frh/2+2.4+(j-(ls.length-1)/2)*8.0,7.0,0,MUTE));cell(E?null:"frame."+k,E?N[k]:d.frame[k],x+l+3,y,w-l-6,frh,{px:2,z:8.5,ld:9.2,...hc})});
  // column heads
  T.h.forEach((t,i)=>{if(!t)return;const[x,w]=C[i],c=i==4?RED:INK;plain(t,x,R0-6,8.5,1,c);box(x,R0-3.2,w,1.2,c)});
  for(let i=0;i<8;i++){const y=yr(i),s=E?{}:d.states[i];

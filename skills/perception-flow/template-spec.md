@@ -1,7 +1,7 @@
 # Perception Flow sheet: locked template specification v1.3
 
 For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.9. Date: 2026-12-27.
-Template v1.3 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25). Template v1.2 (skill v0.2.8, SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`) is kept unchanged beside it.
+Template v1.4 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25). Template v1.2 (skill v0.2.8, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`) is kept unchanged beside it.
 Template v1.2 (skill v0.2.8, 2026-12-27): foreground near-black updated to #111111 per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF across all framework sheets). Template v1.1 (skill v0.2.7, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`) is kept unchanged beside it.
 Template v1.1 (skill v0.2.7, 2026-12-27): the 実際／設計／未確認 mark system and its top-left legend are removed from the sheet. The delivered sheet carries finished values only. Template v1.0 (skill v0.2.6, SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f`) is kept unchanged beside it.
 Author of the framework: 音部大輔 (Daisuke Otobe), Coup Marketing Company.
@@ -16,11 +16,11 @@ A4 landscape, 842 x 595 pt, saved as a PNG of 3508 x 2480 pixels (300 dpi). Whit
 | Part | Place (x, y, width, height in pt) | What stands there |
 | --- | --- | --- |
 | Head, left | 28, 20, 250, 95 | name of the model and date. No legend of marks (removed v1.1) and no colour key (removed v1.3, AQ2) |
-| 枠外 block, top right | 290, 18, 524, 103 | heading bar and eight fields, two columns of four |
-| Column heads | y 127 to 136 | 状態, 行動, パーセプション（認識）, 知覚刺激, KPI（確認指標）, メディア／媒体 |
-| Eight state rows | from y 138, each 50.0 high, 4 apart | one row for each state |
+| 枠外 block, top right | 346, 18, 468, 90.5 | heading bar (10.5 pt, 7.0 pt bold) and eight fields (four 20.0 pt rows per column; values 8.5 pt, sub-labels 7.0 pt, AQ8d A4 floor) |
+| Column heads | y 117 to 126 | 状態, 行動, パーセプション（認識）, 知覚刺激, KPI（確認指標）, メディア／媒体 |
+| Eight state rows | from y 128, each 51.25 high, 4 apart | one row for each state |
 | Seven stimulus rows | half a row lower, same height | ① stands between rows 1 and 2, ⑦ between rows 7 and 8 |
-| Foot | y 581 | credit line only (発信の中身 band and its footnote removed in template v1.3, AQ2) |
+| Foot | y 581 | credit line only (発信の中身 band and its footnote removed in template v1.4, AQ2) |
 
 | Column | x | Width | Look |
 | --- | --- | --- | --- |
