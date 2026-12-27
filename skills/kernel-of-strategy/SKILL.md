@@ -1,0 +1,106 @@
+---
+name: kernel-of-strategy
+legacy_id: FW-DM-008
+description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding policy and coherent actions. Use when a plan is a list of goals or wishes and not yet a strategy."
+---
+
+# Rumelt's Kernel of Strategy
+
+## F1. Header block
+
+- FW ID: FW-DM-008
+- Framework: Rumelt's Kernel of Strategy, Richard P. Rumelt, Good Strategy Bad Strategy (Crown Business, 2011).
+- Skill version: v0.1.3 (2026-12-20)
+- Master: FW-DM-008 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
+
+## F2. Source pin
+
+- Exact sources: Good Strategy Bad Strategy (2011), Introduction p. 7 and Chapter 1, held publisher proof excerpt; and Richard Rumelt, "The perils of bad strategy", McKinsey Quarterly, June 2011, adapted from the book. Evidence labels: [A] a pinned source; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
+- Chapter 5 of the book is not held; its contents are not supplied and are never claimed.
+- Absent evidence is written "not supplied" in working notes and 「材料が足りない」 inside reader outputs, never filled in.
+
+## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+<!-- BEGIN OUTPUT SPEC -->
+出力は次の順序と項目で構成する。
+
+1. 対象行：状況の名前（店・会社）と、決める人の名前。
+2. 診断：いま起きていることの説明を書き、いちばん大事な障害を名前で挙げる。材料にある事実だけを根拠にし、障害ではないものを区別する。材料が足りず障害を特定できないときは、その旨と、足りない材料を書く。
+3. 基本方針：診断で挙げた障害にどう立ち向かうか、その全体の進め方を書く。目標や数字そのものを方針にしない。この方針ではやらない進め方も同じ項目に書く。
+4. 一貫した行動：基本方針を実行する手順を、互いに支え合う形で書く。各手順に、使う人・時間・お金と、ほかの手順とどう支え合うかを書く。実行できない手順は入れない。
+5. やらないこと：この状況で取り上げない候補を名前で挙げ、理由を一言添える。
+6. 不足の明示：診断・基本方針・一貫した行動のどれかが材料不足で作れないときは、足りない要素と必要な材料を書く。目標や標語で埋めない。
+7. 出典行：最後に次の行をそのまま置く。
+出典：Richard P. Rumelt『Good Strategy Bad Strategy』（Crown Business、2011年）。
+<!-- END OUTPUT SPEC -->
+
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
+
+## F4. Runtime self-check
+
+The Master's runtime self-check list (Master section 13.1, 10 items) is run at the end of every output run, item for item, in the Master's order. Its result is recorded with the build records. The self-check, its items, and its answers are never reproduced in any reader-facing output (prevention pack section G, S5, and the F4 amendment of 2026-12-20).
+
+## F5. Exclusions (named, from Master section 13.3)
+
+- Porter's five forces and generic SWOT analysis as methods.
+- Playing to Win's where to play and how to win cascade.
+- OKR and goal setting systems.
+- Vision, mission and values template planning.
+- Marketing tactic lists and channel plans.
+
+None of these may appear in an output as method.
+
+## F6. No additions rule
+
+The skill produces only the output in F3, in the reader-layer order F3 states. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the framework output. The plain-explanation block is the one chartered addition, bounded as F3 states.
+
+## Procedure (how a run is worked)
+
+1. Read the case facts. List the obstacles the facts support and the facts that are missing.
+2. Write the diagnosis: name the one critical obstacle, separate it from symptoms, and cite only case facts.
+3. Choose the guiding policy against that obstacle. Check it is an approach, not a goal or a number. Write what it rules out in the same item.
+4. List only actions that carry the policy out. For each, state who, time, money, and how it supports the other actions. Drop any action the stated resources cannot carry.
+5. Name the exclusions for this case with a one line reason each.
+6. If an element cannot be formed, write output item 6 instead of filling the gap.
+7. Build ① and ③ from ② only, under the limits in F3. Run the F4 self-check and record it with the build. Run the shape check S1 to S5 and record it per case.
+
+## Elements (working summary; the Master governs)
+
+Diagnosis: an explanation of the nature of the challenge that identifies the critical aspects. Guiding policy: the overall approach chosen to cope with or overcome the diagnosed obstacles; a signpost, not a route map and not a goal. Coherent actions: feasible, coordinated steps, with resource commitments, that carry the policy out. A goal is never a policy. A list is never coherence.
+
+## Conflicts register
+
+- C-1: Chapter 5 text HOLD; the Master is bounded to the Introduction and the author's article, recorded in source-gate.md.
+- C-2: the inventory's first pass layer "execution" is corrected to strategy, recorded in Master section 13.2.
+- C-3: independent extraction of the Master's edges is NOT RUN; the Master is a single-extraction record.
+
+## Changelog
+
+- v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DM-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** The kernel of strategy / 戦略の核（カーネル）
+- **Subject:** Strategy
+- **Core question:** How do we get past our biggest obstacle?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** facts and obstacle lead into one big pointer, which leads to three linked actions
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
