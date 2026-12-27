@@ -5,7 +5,7 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.1 (Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; AID template design governs visual design; skill v1.20.0).
+// LOCKED TEMPLATE v1.2 (Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; AID template design governs visual design; skill v1.21.0).
 // Palette: #111111, #C62128, #FFFFFF + AQ8c structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, no Purpose row, no arrows, no added glosses, no disclaimers.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
@@ -48,7 +48,8 @@ function check(d){
     chkStr("taigi.vision",d.taigi.vision,false);
     chkStr("taigi.mission",d.taigi.mission,false);
     chkStr("taigi.value",d.taigi.value,false);
-    chkStr("taigi.role",d.taigi.role,true);
+    chkStr("taigi.role",d.taigi.role,false);
+    if(typeof d.taigi.role=="string"&&/該当\s*(なし|無し|ない)|非該当|N\/?A/i.test(d.taigi.role))say("taigi.role","該当なし-style placeholder not allowed; write the finished Role value");
   }
   if(!isObj(d.market))say("market","missing");
   else{
@@ -135,12 +136,11 @@ function draw(d){
     ["Vision","taigi.vision",E?HINTS.vision:d.taigi.vision],
     ["Mission","taigi.mission",E?HINTS.mission:d.taigi.mission],
     ["Value","taigi.value",E?HINTS.value:d.taigi.value],
-    ["Role","taigi.role",E?HINTS.role:(d.taigi.role||"")]
+    ["Role","taigi.role",E?HINTS.role:d.taigi.role]
   ];
   let ty=y1+44;
   const labelW=56,textX=M+14+labelW+10,textW=w1-28-labelW-10;
   for(const [lbl,pth,val] of tRows){
-    if(!E&&lbl==="Role"&&!val)continue;
     font(9.5,true);g.fillStyle=INK;g.fillText(lbl,M+14,ty);
     const lines=wrap(val,textW,9.5,false);
     font(9.5,false);g.fillStyle=col;
