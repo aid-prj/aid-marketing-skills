@@ -1,0 +1,85 @@
+---
+name: concept-testing
+legacy_id: FW-OP-004
+description: "Test a product idea with possible buyers before making it, after Ulrich and Eppinger: who to ask, how to show it, how to measure and forecast. Use when there is a concept but no product yet."
+---
+
+# Concept Testing
+
+## F1 Header block
+FW ID: FW-OP-004 | Framework: Concept Testing | Author credit: Ulrich and Eppinger, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-OP-004 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's seven field concept test design, reading, forecast, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design, checking, and evidence gathering steps.
+
+## F2 Source pin
+Pin: Ulrich and Eppinger, Product Design and Development, sixth edition, McGraw-Hill Education, 2016, Chapter 9 "Concept Testing", pp. 167 to 183, verified first hand (source-gate-v2.md). Labels: [A] primary, [I] interpretation, [AID] local design. Absent evidence: "not supplied".
+
+## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Purpose and decision: the questions the test must answer, written before any fieldwork, chosen from: which of several alternative concepts should be pursued; how the concept can be improved to better meet customer needs; approximately how many units are likely to be sold; whether development should be continued. The decision each answer feeds is named. A test with no written purpose is not run.
+Field 2. Survey population and sample: the target market segments the population must mirror, the screener questions that verify each respondent fits the target market, which segments are surveyed and which are not (with the bias that follows from any segment left out), and the sample size with its basis in the test's stage, its qualitative or quantitative intent, survey cost, project budget, and the size of the investment at stake. Early qualitative tests may use a dozen or so respondents; a purchase intent survey behind a financing or launch decision is sized in the hundreds to about one thousand.
+Field 3. Survey format: one or more of face to face interaction, telephone, postal mail, electronic mail, or Internet, chosen against the purpose, with the format's bias risk stated. Face to face formats are used when presenting multiple alternatives or soliciting improvement ideas, and the developers themselves interview where rich observation matters; structured formats fit focused questions; where the data will feed a demand forecast, a third party collects face to face data so respondents do not answer to please an anxious developer.
+Field 4. Concept communication: the means used, from the richness order (verbal description, sketch, photos and renderings, storyboard, video, simulation, interactive multimedia, physical appearance model, working prototype), matched to the survey format. Every alternative concept is presented in an identical manner, the same media and the same level of detail. The description mirrors the information the user is likely to consider when making a purchase decision; promotional material, if used, is labelled as a sample advertisement. Price is omitted unless the expected price is unusually high or low for the category, in which case price is part of the concept; where price is omitted, respondents are asked what price they expect, and if expectations differ substantially from the team's pricing plans the concept is modified or the test is repeated with price included. Where a working prototype is used, the output records the risk that respondents equate the prototype with the finished product.
+Field 5. Customer response measures: the responses actually collected, in the survey's own parts: screener answers; the concept as presented; preference among alternative concepts where the purpose asks for a choice; purchase intent on the five category scale (definitely would buy, probably would buy, might or might not buy, probably would not buy, definitely would not buy) with the price basis and purchase window the question names; and comments, covering expected price, concerns, and suggestions for improving the concept. The output reports the definitely fraction (top box) and the probably fraction (second box) as fractions of respondents, and records why respondents reacted as they did where the format allows.
+Field 6. Interpretation and forecast: for a choice among concepts, which concept the responses support and whether the result is conclusive; where costs differ sharply between concepts and no price was communicated, the bias toward the most costly alternative is named before any choice is read from the scores. For a demand estimate for a durable, the model Q = N x A x P, where N is the number of potential customers expected to purchase in the period (for a new category, the number of customers in the target market), A is the fraction of those customers for whom the product is available and who are aware of it, and P = Cdefinitely x Fdefinitely + Cprobably x Fprobably, with Fdefinitely the top box fraction and Fprobably the second box fraction from Field 5. Calibration constants are the team's own from experience with similar products where they exist; otherwise Cdefinitely is set within 0.10 to 0.50 and Cprobably within 0 to 0.25, and the commonly used default pair 0.4 and 0.2 is stated when used. The top box fraction is never used as P itself. Every input is shown with its source or marked not supplied, and a forecast with a missing input is reported as not computable, never completed by assumption.
+Field 7. Reflection and decision: the qualitative insights from open ended responses, which the authors call possibly the most important result, especially early; a sensitivity reading across N, A, and P; the two diagnostic answers (was the concept communicated in a way likely to elicit responses that reflect true intent; is the forecast consistent with observed sales rates of similar products); the decision (pursue the concept, improve it and test again, offer multiple versions, or stop), with what the result does not show; and the record kept so this test's results can later be reconciled with observed product success.
+Credit line, written exactly as the last line of every output: Source: Ulrich and Eppinger, "Product Design and Development", Sixth Edition, McGraw-Hill Education, 2016, Chapter 9 "Concept Testing", pp. 167-183.
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- CT1. Are the purpose questions written, from the author's four, with the decision each feeds named?
+- CT2. Does the population mirror the target market, with the screener applied, unsurveyed segments and their bias named, and the sample size basis stated?
+- CT3. Is the format chosen against the purpose with its bias risk stated, and third party collection used where a forecast is the purpose and face to face collection is used?
+- CT4. Were all alternatives presented identically, with the price treatment following the rule, promotional material labelled if used, and the working prototype risk recorded where a prototype was used?
+- CT5. Is purchase intent reported on the five category scale with its price basis and window, as top box and second box fractions, with reasons and improvement comments where the format allows?
+- CT6. Is P computed only through the calibration constants (sourced, or defaults 0.4 and 0.2 stated, ranges respected), and is Q = N x A x P shown with every input sourced or marked not supplied, never assumed?
+- CT7. Are the forecast error sources and both reflection diagnostics addressed, does the decision match the evidence, and does the output state what the result does not show?
+
+## F5 Exclusions
+Concept selection matrices and scoring; monadic, sequential monadic, comparative, and proto-monadic design families and norms databases; BASES and other proprietary forecasting systems; conjoint analysis; diffusion models; usability and product performance testing; advertising, brand, and packaging testing as the object of the test; the top box fraction used as a purchase probability; any forecast completed with an assumed N, A, or calibration constant presented as sourced.
+
+## F6 No additions rule
+Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
+
+## F7 Deviation classes
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line specific: D9 binds on F5, D10 and D11 on the seven fields, D17 on any pursue decision, D19 on every number (must trace to the case sheet or a shown derivation).
+
+## F8 Reader layers
+Order: (1) the 3 line box, (2) the full framework output, (3) the plain block. Layer 1: three lines, at most 2 numbers. Layer 3 plain block: conclusion / why / next steps (up to 3, this week, in scope) / how to tell the staff. Layer 2: seven fields in order, credit line exact and last. At most 3 jargon terms in layers 1 and 3, explained at first use. Plain wording: 作る前に説明だけ見せて聞くこと, 買いたいと思う度合い, 言った通りには買わない分の割り引き.
+
+## F9 Internal self-check gate
+Check F3, F4, F5, F6, F8, the D sweep, and S1 to S5 before judging; record with the build; a failed gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+
+## F10 Test hooks
+Master section 14 pack runs unchanged; never copied into outputs.
+
+## F11 No leakage
+No tags, IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+New version beside old, never shorter. Master Index not edited.
+
+## Procedure
+Master section 7 order: write the purpose, define segments and screener and sample, choose the format, prepare one identical presentation per alternative with the price treatment decided, collect responses in the survey's parts, interpret and forecast only through calibrated P with N and A supplied, reflect with both diagnostics and decide.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-OP-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Concept testing / コンセプトテスト
+- **Subject:** Offer and price
+- **Core question:** Before we make it, what do we show buyers and ask them?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** people, one card, the questions; then the five answers as bars, the top two cut down and multiplied out to a sales number
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
