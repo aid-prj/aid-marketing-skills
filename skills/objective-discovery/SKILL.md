@@ -1,0 +1,109 @@
+---
+name: objective-discovery
+legacy_id: MT-004
+description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
+---
+
+# Objective Discovery (SMART/SMAC)
+
+## F1 Header block
+FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.5 | Master: MT-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+
+Scope statement (on the skill's face): this skill produces only the Master's own output, the objective discovery output specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, counting, and owner choice steps. There is no other addition layer in this skill.
+
+## F2 Source pin and evidence discipline
+Pin: Brand Holotype & Perception Flow Operating Framework section 6, held local file references/originals/native/brand_holotype_perception_flow_framework.md, indexed as row TT-04 in Methods Index.
+Evidence labels: [A] verified source statement, [C] source case, [P] named secondary, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator. Absent evidence is written not supplied, in Japanese reader text as まだ分からない or 材料なし, never filled in. The source does not expand SMART or SMAC, so no expansion is ever written.
+
+## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+<!-- BEGIN OUTPUT SPEC -->
+Field 1 Diagnosis before objectives: what research and diagnosis found, each fact labelled observed, inference, hypothesis, or not supplied. No objective is proposed before this field.
+Field 2 Candidate objectives: a small number, each written in the basic form Increase X by Y within Z months, and each carrying all five items: (a) measured object X, (b) width Y with baseline, target, and unit or denominator, (c) period Z in months with start point, (d) causal hypothesis naming the customer behaviour or perception change that would drive X, (e) measurability naming how X is counted, from what record, and whether that counting can start now.
+Field 3 First draft objective: one candidate named as the first draft, with every assumption it rests on stated explicitly. It is complete even though the owner has not yet chosen.
+Field 4 Not objectives: wishes, tactics, or awareness phrases considered and refused as objectives, each with the reason it fails one of the five items in Field 2.
+Field 5 Owner choice: the owner is asked only to choose, rank, or correct the candidates. No blank for the owner to write an objective from zero.
+Field 6 Measurement check: for the first draft, baseline source, counting owner, counting interval, and the evidence that would show the causal hypothesis is wrong.
+Credit line: the last line of the output, character exact:
+出典：Brand Holotype & Perception Flow Operating Framework §6 Objective Discovery（Marketer所収 native ファイル）。
+<!-- END OUTPUT SPEC -->
+The six fields are produced in this order, and the credit line is the output's last element, character exact.
+
+## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in output)
+<!-- BEGIN SELFCHECK -->
+SC1 Is diagnosis stated before any candidate, with facts labelled?
+SC2 Is every candidate written in the form Increase X by Y within Z months?
+SC3 Does every candidate carry all five items: measured object, width with baseline and unit, period, causal hypothesis, measurability?
+SC4 Is one first draft named, complete, with every assumption explicit?
+SC5 Are tactics and wishes refused as objectives in Field 4, each with its failed item named?
+SC6 Is the owner asked only to choose, rank, or correct, with no from zero writing blank?
+SC7 Does the measurement check name baseline source, counting owner, interval, and the evidence that would show the hypothesis is wrong?
+SC8 Is any uncountable or baseline missing candidate kept provisional, with nothing invented?
+<!-- END SELFCHECK -->
+
+## F5 Exclusions (named, from the Master section 13.3)
+SMART or SMAC acronym expansions from outside this source. OKRs and KPI setting methods as frameworks. Perception Flow stage design. Brand Holotype eight element analysis. Tactic lists, channel plans, and posting plans. Awareness as a default objective with no measured object. Vanity counts as final objectives.
+
+## F6 No additions rule
+The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no handoffs, no tactic or execution brief in front of or instead of the framework output.
+
+## F7 Deviation classes (checked on every build and output)
+D1 to D21 from the prevention pack, carried in the build record. Line specific notes: D9 binds on OKR and acronym imports. D10 and D11 bind on the six fields and the five items per candidate. D17 binds on any candidate declared settled without its baseline and counting. D19 binds on invented baselines.
+
+## F8 Reader layers (fixed shape, Master sections 15 and 16)
+Order: first the 3 line box, then the full framework output unchanged in substance, ending with the prescribed credit line, then the plain explanation block.
+3 line box: three lines only, at most 2 numbers, no evidence tags or rule numbers, never claims more than the framework output.
+Plain block: fixed form with conclusion, why, next steps up to 3 for this week, and a staff wording line. It is explanatory and is not the Master's framework content. Next steps stay inside the method's scope: checking a diagnosis fact, starting or confirming the counting, and asking the owner to choose, rank, or correct.
+Framework output: the six F3 fields in order.
+
+## F9 Internal self check gate
+Before judging, every output is checked against F3, F4, F5, F6, F8 and the result recorded with the build. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+
+## F10 Test hooks
+The Master section 14 pack runs against this skill unchanged. The pack is never copied into outputs.
+
+## F11 No leakage
+Internal tags, rule numbers, other skill IDs, and builder commentary never appear in reader facing output.
+
+## F12 Custody
+Every change is a new version saved as a new Doc beside the old. A new version is never shorter than the version it replaces.
+
+## Procedure
+Follow Master section 7 steps 1 to 7, then run F4, then F9, then the shape gate S1 to S5.
+
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
+
+## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
+[AID] 小規模事業者が「今年の目標を決めたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+1. お店の名前と、目標を決めたい期間（例：これから3か月）。
+2. 今の数字（例：1か月の来店数、注文数）と、その数え方。分からなければ「未確認」。
+3. これまでに分かっていること（診断や聞き取りの結果）。なければ「未確認」。
+4. 店主が望んでいること（例：「もっと知られたい」）。これは目標の候補ではなく、出発点として聞く。
+
+## Unverified & Honesty Gate（未確認データの扱い）
+[AID] 基準となる今の数字がない場合、目標の幅（どれだけ増やすか）を推測で置いてはならない。その場合は基準を「未確認」とし、先に数える方法を示す。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+
+## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.4)
+Bumped from v0.1.3 to v0.1.4. Aligned the title version (it read v0.1.0) with the header Skill version v0.1.3, then bumped both to v0.1.4. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
+---
+
+## Version note (2026-12-27)
+- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `MT-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Objective discovery (SMART / SMAC) / 目標の見つけ方（SMART／SMAC）
+- **Subject:** Strategy
+- **Core question:** What should our goal be?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a finding leads to three goals written as lines, one framed; then that goal goes through four checks to a corrected goal
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
