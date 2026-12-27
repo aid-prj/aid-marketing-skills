@@ -3,11 +3,11 @@ name: mt-018-media-choice-reach-efficiency-effectiveness
 description: "Choose among media or touchpoints for one objective by reach times efficiency times effectiveness. Use when comparing flyers, search ads, social media, events and others. It sets no goal and makes no material."
 ---
 
-# SKILL: MT-018 Media choice, Reach × Efficiency × Effectiveness v0.1.2
+# SKILL: MT-018 Media choice, Reach × Efficiency × Effectiveness v0.1.3
 
 ## F1 Header block
 
-FW ID: MT-018 | Framework: Media choice, Reach × Efficiency × Effectiveness (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-018 | Framework: Media choice, Reach × Efficiency × Effectiveness (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 | Master: MT-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the media and touchpoint selection record specified at F3. It chooses among candidate media or touchpoints for one stated objective, on the product of Reach, Efficiency, and Effectiveness, with Propagation where relevant. It sets no objective, no KPI, and no material. The plain-explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as factor checks and evidence gathering.
 
@@ -100,6 +100,7 @@ Order: ① the 3-line box first; ② the full framework output, exactly in the F
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3 (item order, one count each, credit line character-exact), F4 (all ten self-check items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -127,3 +128,25 @@ Working rules: no objective stated means no selection; the output states what is
 ## Changelog
 
 - v0.1.0 (2026-12-20): first compiled skill for MT-018, built against Master v1.0. F3 is the Master's section 2S block, verified by extraction comparison at Gate 1; F4 is the Master's section 13.1 list in full.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `MT-018` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Media choice / 媒体・接点の選定
+- **Subject:** Media and budget
+- **Core question:** Where do we advertise? Pick what passes all three
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** for each place a stream that has to get through three gates; it stops at the first weak or unknown one
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

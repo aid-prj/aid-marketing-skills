@@ -3,10 +3,10 @@ name: fw-sc-012-who-what-how
 description: "Settle who the brand is for, what it promises and how it delivers, in P&G's order, and name every item that does not follow the promise. Use for a one-page brand plan or before a product or package change."
 ---
 
-# SKILL: FW-SC-012 P&G Who, What, and How v0.1.2
+# SKILL: FW-SC-012 P&G Who, What, and How v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-012 | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.2 | Master: FW-SC-012 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-012 | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.3 | Master: FW-SC-012 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The triad is settled from three independent published accounts read in full (Japan Inc; AlleyWatch, 2016, a former P&G brand manager; a report of Marc Pritchard, P&G Chief Brand Officer, on the WARC podcast The Effective CMO). A held primary (Lafley and Charan, The Game-Changer, 2008, Chapter 3) supports the Who element's depth rules only, labelled [A] in the Master. No element is presented as P&G's verbatim internal wording, and no single author is claimed for the framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a settled Who, What, How set for one named brand, specified at F3. It settles the target consumer first, then the equity and benefit, then the delivery across product, packaging, communication, and retail experience, and it names every delivery item that does not trace to the promise. It does not choose media before the Who and What are settled; it does not set price, portfolio, or company strategy; it never imports the Playing to Win cascade or OGSM. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions and matching checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ The plain-explanation block: fixed form, conclusion, why, next steps (up to 3, t
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the brand and its owner. Write the Who from the case facts (who buys and uses it, in what situation, with what need, identifiable and reachable); if it cannot be written in that form, mark it undefined and write the defining step first, and design no What or How. Write the What (what the brand represents, and the benefit provided, tied to the Who's stated need); a benefit with no ground in the case facts is written as unconfirmed with its checking step. Write the How in four routes (product, packaging, communication, retail experience), each item stating which Who it reaches and which What it delivers. Run the matching check in order (Who to What, then What to How); list every mismatch and unlinked item with an owner and a deadline. Write the exclusions by name and the next checks for every undefined and unconfirmed item. Branches: a How already running that conflicts with the settled Who or What is recorded as a mismatch with an owner, and the Who and What are never rewritten to fit it; a second Who is carried only as its own separate set with its own matching check.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Who, What, How / Who・What・How
+- **Subject:** Brand
+- **Core question:** Who is it for, what do we promise, and how do we deliver it?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** three columns read left to right, the trouble leads to the promise, four ways to deliver it, and a strip for what doesn't fit
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

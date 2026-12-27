@@ -3,10 +3,10 @@ name: fw-sc-017-mathematical-marketing
 description: "Work out where growth can come from through preference, awareness and distribution, after Tsuyoshi Morioka and Seiki Imanishi, with a demand forecast. Use when a business can estimate its market and wants numbers behind its strategy."
 ---
 
-# SKILL: FW-SC-017 Katana, Mathematical Marketing v0.1.2
+# SKILL: FW-SC-017 Katana, Mathematical Marketing v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-017 | Framework: Mathematical Marketing (Katana, Morioka Methods) | Author credit: Morioka Tsuyoshi and Imanishi Seiki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-017 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-017 | Framework: Mathematical Marketing (Katana, Morioka Methods) | Author credit: Morioka Tsuyoshi and Imanishi Seiki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-017 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text is held. This skill rests on cross-checked secondary sources recorded in source-gate-v2.md (Nikkei Business feature and interview; Nikkei BOOK Plus excerpt of Nakayama Reiko, Nikkei BP 2024; HONE and BookDrip accounts of Morioka and Imanishi 2016; a practitioner application). Nothing in this skill is presented as the authors' verbatim words, Katana's proprietary formulas are not held and are never reconstructed, and the makers' reported forecast accuracy figures are never promised to a reader.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a mathematical marketing strategy for one named business in one named market, specified at F3. It reads the market structure, separates preference, awareness, and distribution or distance, names one gravity point, sets a wide strategic target with a core target as spending order only, builds in the order WHO, WHAT, HOW, and states a demand forecast with its verification cycle. It does not produce advertising executions, pricing decisions, or product plans as its output; it does not teach Katana's undisclosed formulas; it never promises a forecast accuracy or a sales result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the counts, observations, and forecast checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Define the market as consumers buy it, and state the evoked set and the business's position in it; if the business is outside the set, the first strategy subject is the concept that could enter it, not product improvement. Separate the 3 elements (preference, awareness, distribution or distance): for each, state the current reading, its evidence, or unknown with the procedure to obtain it, and decide which element is the binding constraint. Read M from purchase counts where they exist; where they do not, write the counting procedure and treat every preference statement as provisional. Find the gravity point: list the problems, test candidates against the 3 circles (consumer value, company edge, competitive defence), keep the one point where all 3 overlap, or return the choice to the decider with grounds. Set the two layer target: strategic target wide, core target as spending order only. Build in the order WHO, WHAT, HOW; any inherited plan that starts at HOW is sent back to WHO. Forecast and verify: state the next period's demand forecast, its data basis, and the check date; on the check, factor analyse the gap, revise the model, and record whether the gravity point and the M reading still stand. Branches: the owner wants a narrow loyal core strategy, the output records the request, states the double jeopardy ground against it, and writes the narrow group as a core target under a wide strategic target; purchase counts cannot be obtained at all, the output states preference as unknown and builds the strategy on the market structure and the limiters only, saying so.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Mathematical marketing / 数学マーケティング
+- **Subject:** Strategy
+- **Core question:** People don't choose us. Which of three things is missing?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** three glasses filled to today's share: two with a lid (know us, can get to us), one open at the top (want us), with the first names that come to mind and the count per person; then three overlapping circles with the one point where they meet, and who, what, how, forecast down the right side
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

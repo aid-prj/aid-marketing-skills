@@ -3,10 +3,10 @@ name: fw-sc-019-probability-thinking
 description: "Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work."
 ---
 
-# SKILL: FW-SC-019 Probability Thinking in Strategy v0.1.2
+# SKILL: FW-SC-019 Probability Thinking in Strategy v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-019 | Framework: Probability Thinking in Strategy, the superforecasting method of Tetlock and Gardner applied to one named strategic decision | Author credit: Philip E. Tetlock and Dan Gardner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-019 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-019 | Framework: Probability Thinking in Strategy, the superforecasting method of Tetlock and Gardner applied to one named strategic decision | Author credit: Philip E. Tetlock and Dan Gardner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-019 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: PRIMARY APPENDIX HELD plus cross-checked SECONDARY. The spine is the authors' own appendix, the Ten Commandments for Aspiring Superforecasters, from Superforecasting: The Art and Science of Prediction (Crown, 2015), read first hand in full on the Good Judgment website on 2026-12-20. Book-body material (tournament facts, Brier score mechanics, the fox and hedgehog contrast, the dragonfly eye) rests on two independent secondary summaries that agree with each other and with the appendix, and is marked SECONDARY wherever the Master uses it; no element is presented as the authors' verbatim words beyond short quotes from the appendix actually read, and no page number is claimed. The strategy application is AID's: the authors wrote a forecasting method, and this skill applies it to a named strategic decision; that application is marked [AID] and is never presented as the authors' own strategy framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a probability estimate for one named strategic decision, specified at F3. It makes the question precise, sets the outside view base rate first, decomposes, weighs the case evidence with stated adjustments, states the rival explanation, gives one fine-grained probability with a range, sets update triggers, and records the estimate for scoring and postmortem. It does not choose the strategy itself, does not set targets or budgets, does not convert the probability into money terms, and never promises an outcome. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the question-sharpening, base-rate-finding, recording, sign-watching, and postmortem steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -62,6 +62,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -74,3 +75,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Triage the question first: clocklike questions are answered by the rule and stop; cloud-like questions are named as such and either stop or proceed only with the number labelled a guess; Goldilocks zone questions continue. Make the question precise: outcome, deadline, resolution criteria, and who judges; until that exists, the output is the work of making it precise and no estimate is issued. Take the outside view before weighing the case story: search for a comparison class, state its rate with numerator, denominator, and source, or write 基準割合なし and mark the number a guess with a widened range. Decompose into sub-questions, marking each knowable or unknowable and exposing the assumptions. Weigh the inside view: case evidence for and against, each with strength, direction, and size of shift; state the rival explanation and the signs that would nudge the estimate toward it; drop adjustments with no case fact behind them; give no weight to evidence the rival account predicts equally well. State the probability: one fine-grained number no finer than the evidence supports, plus a range, with the decisive evidence named; check the number equals the base rate carried through the stated adjustments. Set the update rule: triggers with move sizes, a review date, and an owner; record the estimate in the scoring record at once. After the deadline, score it and run the postmortem on hits and misses alike. Branches: the decider supplies a number first and asks for support, the estimate is rebuilt in the method's order and both numbers are reported with the gap named; the reference class is contested, both classes are stated with their rates and the estimate is given against the more conservative one with the disagreement recorded.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-019` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Probability thinking (superforecasting) / 確率で考える（超予測）
+- **Subject:** Deciding
+- **Core question:** How often has something like this worked before?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a row of dots for earlier cases, filled if they worked, beside three small questions; then a scale from 0 to 100 on which the chance starts at the usual rate and moves reason by reason to one number with a range
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

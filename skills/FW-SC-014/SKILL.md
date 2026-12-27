@@ -3,14 +3,14 @@ name: fw-sc-014-reason-to-believe-audit
 description: "Check whether the reasons a brand gives really support its promise, after Alice M. Tybout and Brian Sternthal. Use when a claim needs support customers will accept."
 ---
 
-# FW-SC-014 Skill v0.1.3: Reason to Believe (RTB) audit
+# FW-SC-014 Skill v0.1.4: Reason to Believe (RTB) audit
 
 ## F1 Header block
 
 - FW ID: FW-SC-014
 - Framework name: Reason to Believe (RTB)
 - Author credit, in the exact form the Master prescribes: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005)
-- Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists)
+- Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists)
 - Master: FW-SC-014 Master v1.1, settled 2026-12-20
 - What this skill is: an audit of the support (reason to believe) behind one defined brand claim. RTB is element 4 of the four positioning components in the pinned chapter (1 target, 2 frame of reference, 3 point of difference, 4 supporting evidence, "referred to as reasons to believe", printed pp. 12-13). It is not a standalone theory, and this skill never presents it as one.
 
@@ -101,6 +101,7 @@ The plain-explanation block (③), after the full framework output and never ins
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked inside this skill against F3 (every field of the specification present, in order, credit line character-exact as the last line), F4 (all five checks run, each answered yes or repaired/held), F5 (nothing excluded appears), F6 (no unchartered addition), and F8 (layer order, number caps, no tags or rule numbers in ①/③, plain block inside scope). The gate result is recorded with the build. The checks, their results, and all internal labels are never printed in the output. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks, no test content
 
@@ -172,3 +173,25 @@ Rank 1, exact assertion and scope. Rank 2, separate evidence lanes. Rank 3, prop
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
 Bumped from v0.1.2 to v0.1.3. Aligned the title version (it read v0.1.1) with the header Skill version v0.1.2, then bumped both to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate in solo-owner words. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Reason to believe / 信じる理由（Reason to Believe）
+- **Subject:** Positioning
+- **Core question:** Which reasons really hold up our promise?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** The promise is a beam and the reasons are posts under it. Two reach the beam; one with no source stands short, with a broken frame.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

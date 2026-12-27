@@ -3,11 +3,11 @@ name: mt-010-legitimate-no-changes-the-plan
 description: "Judge whether an objection to a plan is justified and change the plan itself if it is. Use when a boss, customer or partner says no. It never argues people out of a fair objection."
 ---
 
-# SKILL: MT-010 Legitimate NO changes the plan v0.1.2
+# SKILL: MT-010 Legitimate NO changes the plan v0.1.3
 
 ## F1 Header block
 
-FW ID: MT-010 | Framework: Legitimate NO changes the plan (正当なNOがあれば企画そのものを変える), Logic Checks | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-010 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-010 | Framework: Legitimate NO changes the plan (正当なNOがあれば企画そのものを変える), Logic Checks | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 | Master: MT-010 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 Basis, on the skill's face: the held basis is the Marketer method index row TT-10 plus the full rule text in the original file that row names, references/originals/kikaku/Instructions.md, section 6 (lines 41 to 45), read in full locally. The index extract's Notes field is truncated to the heading; the coordinator's truncated-extract workaround of 2026-12-20 governs this basis, and source-gate.md records both records. The classification, the changeable parts, the evidence standard for promises, the re-check, and the stop rule are the source's own [A]. Only the legitimacy grounds kinds are AID operationalisation, marked [AID] in the Master.
 Scope statement (on the skill's face): this skill produces only the Master's own output, a per-NO legitimacy judgment and the resulting change to the plan itself, specified at F3. It does not persuade anyone out of a NO, does not answer a legitimate NO with wording, does not generate the plan, and does not decide the plan's fate; the plan's owner decides. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and owner decisions. There is no other addition layer in this skill.
 
@@ -105,6 +105,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3 (item order, every NO judged, credit line character-exact), F4 (all eleven self-check items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -133,3 +134,25 @@ Working rules: no plan statement means no run; the output states that the plan a
 ## Changelog
 
 - v0.1.0 (2026-12-20): first compiled skill for MT-010, built against Master v1.0. F3 spliced programmatically from the Master's section 2S block and re-verified by extraction comparison; F4 is the Master's section 13.1 list in full.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `MT-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** A fair "no" changes the plan / 正当なNOがあれば企画そのものを変える
+- **Subject:** Deciding
+- **Core question:** Which objections to our plan are fair?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** every no in a row with what is behind it; only the fair ones reach the plan with an arrow; second drawing: the old plan runs straight into two blocks, the new one goes round them
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

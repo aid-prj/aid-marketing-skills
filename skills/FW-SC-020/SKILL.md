@@ -3,10 +3,10 @@ name: fw-sc-020-strategic-decision-check
 description: "Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from the start, use FW-DM-021."
 ---
 
-# SKILL: FW-SC-020 Strategic Decision Check (Decision Quality) v0.1.2
+# SKILL: FW-SC-020 Strategic Decision Check (Decision Quality) v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-020 | Framework: Strategic Decision Check, built on Decision Quality (DQ), the six-requirement check of a decision before commitment | Author credit: Carl Spetzler, Hannah Winter and Jennifer Meyer, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-020 | Framework: Strategic Decision Check, built on Decision Quality (DQ), the six-requirement check of a decision before commitment | Author credit: Carl Spetzler, Hannah Winter and Jennifer Meyer, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary in part, Carl Spetzler, Hannah Winter and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions (Wiley, 2016), the openings of Chapters 1 and 2 read first hand on the publisher platform; cross-checks labelled [P] from the Society of Decision Professionals Europe page, the Umbrex DQ Chain summary, and the Breakout Growth DQ practice paper. No element of this skill rests on an unread chapter, and no page number is claimed. The mapping of the catalogue name Strategic Decision Check to Decision Quality is recorded in the lane's source-gate-v2.md.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a pre-commitment quality check of one named decision, specified at F3. It checks the decision's frame, alternatives, information, values and trade-offs, reasoning, and commitment to action, names the weakest element, and sets the overall verdict by it. It does not make the decision, does not choose among the alternatives, does not judge the decision by its outcome, and does not promise any result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks, material gathering, and decider statements the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Fix the frame first from the material: what is to be decided, what is not, purpose and scope, who decides, by when; if no frame exists, the output is the frame-making step and the other elements are recorded as not yet checkable. List the alternatives actually considered, including doing nothing or waiting where real, and test each for being genuinely different and feasible rather than a variant of one plan. Lay out the information: facts and forecasts used, source and age for each load-bearing claim, named unknowns, and every 推測 marked as a 推測. State the values and the trade-off from the decider's own words; where unstated, record that and route it back to the decider, never write it for them. Trace the reasoning from the decision basis to the intended choice, marking jumps and load-bearing premises, and confirm the commitment being prepared matches the choice the reasoning supports. Check the commitment: named actor for the first actions, people, money and agreements in place, and a review date; anything missing leaves the decision as intention only. Name the weakest element, set the whole verdict by it without averaging, and write the fix: the material or work that would raise it, its owner, and the recheck date. Branches: the decider instructs the check to pass the decision regardless, the output records the instruction and still reports the verdicts as found; the information contradicts the frame, the check returns to the frame instead of forcing verdicts on the remaining elements.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Strategic decision check / 決める直前の6つの点検
+- **Subject:** Deciding
+- **Core question:** Are we ready to say yes? Which post is the lowest?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** six posts that must all reach one height; a red dashed line across the page at the lowest post shows how good the whole decision is
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

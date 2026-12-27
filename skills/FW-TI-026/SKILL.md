@@ -3,10 +3,10 @@ name: fw-ti-026-cultural-branding
 description: "Write a cultural brief for a brand from a tension in society, after Douglas B. Holt. Use when a brand wants to stand for something in its culture rather than for a benefit."
 ---
 
-# SKILL: FW-TI-026 Cultural Branding v0.1.2
+# SKILL: FW-TI-026 Cultural Branding v0.1.3
 
 ## F1 Header block
-FW ID: FW-TI-026 | Framework: Cultural Branding | Author credit: Douglas B. Holt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-026 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-026 | Framework: Cultural Branding | Author credit: Douglas B. Holt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-026 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Douglas B. Holt is held in this line. The basis is the secondary record in source-gate.md: Holt's 2003 article-form statements of the argument as reported in secondary copies, a review of "How Brands Become Icons" (2004), a chapter summary of that book, a critical review article on Holt 2004 and Holt and Cameron 2010, and practitioner cross-checks marked [P]. Every framework element in this skill is [secondary], no element is presented as Holt's verbatim words, and no run contains a quotation attributed to Holt's books.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a cultural brief for one business, one named group, and one cultural contradiction in one place and period: the evidenced tension, the myth market, the identity myth as a story, the populist world with the business's evidenced real connection, the cultural codes, the three-part cultural brief, and the next checks. It does not do mind-share positioning, does not write brand essence or personality lists, does not borrow a populist world the business has not lived in, does not use the 2010 cultural strategy model, and does not promise icon status, popularity, uptake, or sales; those are excluded or are other work. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the material gathering, uptake checks, and tension re-readings the framework itself calls for. There is no other addition layer in this skill.
 
@@ -62,6 +62,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -74,3 +75,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Gather material about the named group (their own words about the ideal and about their actual lives, the category's public claims, local events, the business's records); if there is no material, the output names what to gather first and no tension is stated. State the cultural contradiction: the stated ideal on one side, the lived reality on the other, each side evidenced from the material. Name the myth market: who is looking for a story about this tension, and what in the material shows they feel it. Write the identity myth as a story (protagonist, conflict, resolution posture) and check it addresses that tension. Choose the populist world and evidence the business's real connection to it; a world with no evidenced connection is excluded with its reason recorded. Draw the cultural codes from the myth and the world: words used and refused, visual forms, behaviour in the shop and the product, and the ritual action people can repeat and share. Compose the cultural brief in its three parts (myth treatment, populist authenticity, charismatic aesthetic). Re-read the tension on the rhythm stated in the output and record uptake signs from co-authors as they appear in material, never as the business's claim. Branches: the decider supplies a preferred story or a fashionable world first, the output records it, tests it against the material and the connection rule, and keeps it only if both hold; the material is thin, the run proceeds on what exists and writes the limit into the output.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-026` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Cultural branding / カルチュラル・ブランディング
+- **Subject:** Brand
+- **Core question:** What story do we give people who are tired of "should"?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** two halves torn apart with people in the gap, a story that answers it, resting on a real world; then the story in the middle of four ways it shows
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,10 +3,10 @@ name: fw-ti-017-means-end-laddering
 description: "Trace from a product's features to what people value in life by asking why it matters, after Jonathan Gutman. Use with interviews, to find the deeper reason behind a preference."
 ---
 
-# SKILL: FW-TI-017 Means-End Chain and Laddering v0.1.3
+# SKILL: FW-TI-017 Means-End Chain and Laddering v0.1.4
 
 ## F1 Header block
-FW ID: FW-TI-017 | Framework: Means-End Chain and Laddering | Author credit: Jonathan Gutman, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-017 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-017 | Framework: Means-End Chain and Laddering | Author credit: Jonathan Gutman, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-017 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Jonathan Gutman, "A Means-End Chain Model Based on Consumer Categorization Processes", Journal of Marketing, Vol. 46, No. 2 (Spring 1982), pp. 60-72, pp. 60 to 65 read first hand. The laddering method detail and the five-level coding grid rest on the companion paper's held abstract plus two cross-checked published secondary guides and are marked SECONDARY in the Master; the full text of Reynolds and Gutman (1988) is not held, and no element of this skill presents secondary material as the authors' verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a laddering study record for one named offer and one defined buyer group, specified at F3: the attributes respondents distinguish, their ladders in their own words, the coded elements, the counted links, the value map reading, and the judgment material for a positioning decision. It does not write advertising copy, does not decide product changes or prices, does not claim that a chain causes purchases, and never writes a chain that no respondent stated. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the interviews, coding checks, and link recounts the framework itself calls for. Master section 7.1 adds one AID extension, the small-operation mode, marked [AID] there and in the Procedure below: it scales the respondent count to customers the decider can reach in ordinary business and keeps every check in this skill unchanged. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 Name the offer, the buyer group, and the product-use situations to be covered; fix who will be interviewed and how many, as the study design (the number is the owner's working choice, not an author rule). Elicit the distinguishing attributes first: triadic sorting (three alternatives; how are two alike and different from the third), preference or consumption differences, or differences between occasions; record attributes in the respondents' words and mark each concrete or abstract; keep the seller's own expected attributes in a separate list, never coded. Ladder each important attribute: ask why that is important to you, repeat on each answer one step at a time, until the respondent repeats themselves or reaches an answer that is an end in itself; use recovery probes when a respondent stalls (the negative form, a third-person form, going back to when they first cared); never supply the next level inside the question. Record each ladder whole, with its situation, including where it stopped and why. Code every ladder into the five levels, keeping the respondent's wording beside each code; where the level is contested, mark the element 未確認. Count the links: direct links (adjacent levels) and indirect links (across levels) separately, in respondent counts. Choose the cut-off, state it and what it drops, and write the map reading: dominant chains in order of respondent counts, minority chains in words. Write the judgment material and stop there. Branches: no interviews run yet, the output is the study design only, chains marked 未実施; the owner supplies expected chains in advance, they are recorded as the seller's expectations and never coded; a category where ladders honestly stop at functional consequences, the stopped ladders are the finding and no values are manufactured.
 
 Small-operation mode (Master section 7.1, [AID] extension): where the decider cannot staff a full study, name the mode and the respondent count in output item 1 and run the Procedure above unchanged at that scale: respondents reached in ordinary business with their knowledge, five to ten as the working guide, every ladder whole, coding, separate direct and indirect counts, stated cut-off and minority chains all as specified. The map reading carries the sample size on its face and calls a chain dominant only within these respondents. Fewer than five respondents, the output is the study design plus the ladders collected, marked preliminary, with no dominance claim.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Laddering (means-end chain) / ラダリング（手段と目的の連鎖）
+- **Subject:** Know your customers
+- **Core question:** What does this customer really want from it?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a ladder with five rungs; then all ladders on one map with counts
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

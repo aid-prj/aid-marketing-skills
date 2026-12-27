@@ -3,10 +3,10 @@ name: fw-sc-030-miles-and-snow-typology
 description: "Read which type an organisation is (defender, prospector, analyzer or reactor) from how it solves three problems, after Miles and Snow. Use when strategy and the way of working do not match."
 ---
 
-# SKILL: FW-SC-030 Miles and Snow Typology v0.1.2
+# SKILL: FW-SC-030 Miles and Snow Typology v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-030 | Framework: Miles and Snow typology (Defender, Prospector, Analyzer, Reactor), read through the adaptive cycle | Author credit: Raymond E. Miles and Charles C. Snow, with Alan D. Meyer and Henry J. Coleman, Jr., in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-030 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-030 | Framework: Miles and Snow typology (Defender, Prospector, Analyzer, Reactor), read through the adaptive cycle | Author credit: Raymond E. Miles and Charles C. Snow, with Alan D. Meyer and Henry J. Coleman, Jr., in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-030 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Miles, Snow, Meyer and Coleman, "Organizational Strategy, Structure, and Process", The Academy of Management Review, Vol. 3, No. 3 (July 1978), pp. 546-562, read first hand in full on 2026-12-20. The 1978 book of the same title is NOT held and nothing in this skill rests on it. Secondary summaries were used only as consistency checks and are labelled [P] in the Master.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a type reading for one named organization or unit, specified at F3. It states the organization's answers to the three problems of adaptation (entrepreneurial, engineering, administrative), judges whether those answers form one consistent pattern, names the type or the mismatch, and states the case-fitted strengths, risks, and missing evidence. It does not choose a type for the firm, issue tactics, import another framework's categories, score or rank firms, or judge people or departments. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observations, evidence checks, and the naming of the owner's own open decisions. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the unit and the industry grouping it is compared within. Answer the entrepreneurial problem from facts: domain width and stability, growth mode, attention outside the domain; resource commitment is the evidence of acceptance, never announcements alone. Answer the engineering problem from facts: the core technology or technologies, their efficiency or flexibility, their degree of routinization. Answer the administrative problem from facts: dominant coalition, planning, structure, control, information flow, performance measures and rewards. Judge consistency across the three answers: where they form one configuration, name the type; where inconsistency is positively evidenced, name Reactor and state which of the three causes the evidence fits, or that the cause is not yet identified; where evidence is missing, mark the problem 未判定 with its check (owner, what, when) and keep the type provisional. State the strengths and risks of the read type that fit this case's facts, including what a major environmental shift would do. Branches: the decider's self-image conflicts with the facts, the output records both, judges from the facts, and names the conflict; a change in one problem is recorded as reopening the other two at the next run.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-030` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Miles and Snow typology / マイルズとスノーの戦略タイプ
+- **Subject:** Strategy
+- **Core question:** Do what we sell, how we work and how we decide fit together?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** three questions in a loop, each with a dot on one scale from defender to prospector; dots in one column mean one type, a bent line means it doesn't fit together (reactor)
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

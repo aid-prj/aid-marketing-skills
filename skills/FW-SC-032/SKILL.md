@@ -3,10 +3,10 @@ name: fw-sc-032-five-ps-for-strategy
 description: "Read an organisation's strategy in five senses (plan, ploy, pattern, position and perspective), after Henry Mintzberg. Use when what is said and what is done differ."
 ---
 
-# SKILL: FW-SC-032 Five Ps for Strategy v0.1.2
+# SKILL: FW-SC-032 Five Ps for Strategy v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-032 | Framework: Five Ps for Strategy (Plan, Ploy, Pattern, Position, Perspective) | Author credit: Henry Mintzberg, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-032 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-032 | Framework: Five Ps for Strategy (Plan, Ploy, Pattern, Position, Perspective) | Author credit: Henry Mintzberg, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-032 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The basis is the secondary record listed in source-gate-v2.md (University of Cambridge Institute for Manufacturing page read in full; MindTools; eCampusOntario open textbook chapter 1.3; FourWeekMBA and Rework guides), all agreeing on the author, the article, and the five definitions. Nothing in this skill is presented as the author's verbatim words, and no run uses a direct quote from the article.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a five-sense reading of one named organisation's strategy over a stated period, specified at F3. It separates what was planned, what manoeuvre was aimed at a rival, what was actually done consistently, where the organisation stands, and what way of seeing is shared, and it names the mismatches between those senses as the owner's decisions. It does not choose the next strategy, does not judge performance, does not score the organisation, and does not import any other framework. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence gathering and the owner's own decisions named as the owner's. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Fix the organisation and the period. Collect the evidence sense by sense: plan documents or dated intentions; specific manoeuvres and their targets; the action record across the period; customers, offers, and rivals; statements and decisions showing a shared way of seeing. Write the Plan reading from intention evidence only, never from behaviour. Write each Ploy as a specific manoeuvre with its rival and intended effect, or write that no ploy is confirmed. Write the Pattern reading from the action record only, then classify it against the Plan reading part by part: realised as intended, formed without intention, or unrealised. Write the Position reading from the customers, offers, and rivals in the facts. Write the Perspective reading only where sharing is evidenced, otherwise write that no shared perspective is confirmed. Write the mismatch list: plan against pattern, position against perspective, ploy against the whole direction, and any sense the case's own words claim beyond its evidence; each mismatch is the owner's decision to accept or to fix. Branches: a sense with no evidence is written as not evidenced with the settling evidence named, and never blocks the output; a case document that calls something its strategy in a sense the evidence contradicts keeps its claim labelled as a claim, with the evidenced reading beside it; no period or no organisation blocks the output entirely.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-032` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Five Ps for Strategy / 戦略の5つのP
+- **Subject:** Strategy
+- **Core question:** Did we do what we said we would do?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** what was planned runs along a broad arrow into what was really done; what was dropped falls out below, what nobody planned comes in from below; a frame of shared belief round it; the single move against a rival and the place held stand at the right
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,10 +3,10 @@ name: fw-ti-022-lead-user-method
 description: "Find people who are ahead of a trend and already solve the problem for themselves, after Eric von Hippel, and develop ideas with them. Use when looking for new product ideas outside the company."
 ---
 
-# SKILL: FW-TI-022 Lead-user research / Lead User Method v0.1.2
+# SKILL: FW-TI-022 Lead-user research / Lead User Method v0.1.3
 
 ## F1 Header block
-FW ID: FW-TI-022 | Framework: Lead User Method, developed by Eric von Hippel | Author credit: Eric von Hippel, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-022 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-022 | Framework: Lead User Method, developed by Eric von Hippel | Author credit: Eric von Hippel, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-022 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: PRIMARY method paper held and read [A]: Herstatt and von Hippel (1992), "Developing New Product Concepts Via the Lead User Method: A Case Study in a 'Low Tech' Field", Journal of Product Innovation Management 1992;9: 213-221, read first hand in full on 2026-12-20 and recorded in source-gate.md. Cross-checks: Wikipedia "Lead user" and a 2022 systematic review, both read 2026-12-20. Elements resting only on the secondary records (the handbook phase names, pyramiding as a named search technique, analogue markets) are marked [secondary] in the Master and are never presented as the [A] paper's words. Von Hippel (1986) and (1988) are lineage only: neither was read first hand, and no run quotes them or claims a page in them.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a lead user study record for one named field and named trend: the trend with its basis, the two lead user characteristics made judgeable, the screening record with per-person evidence, the need and solution data, the concepts developed jointly, and the typical-user test result or its honest 未実施 mark. It does not certify users on enthusiasm or expertise, does not forecast sales, does not set prices, and does not decide a launch; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the trend naming, screening, data collection, and typical-user testing the framework itself calls for. There is no other addition layer in this skill.
 
@@ -63,6 +63,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the search field and the goal with the decider, and form the project team from the firm's technical and marketing people. Identify the important trends by surveying experts or from records and observation, and turn the two characteristics into judgeable screening questions for this field; if no trend can be named, stop and record it. Build the candidate list (a user sample, referrals, pyramiding chains), interview, and test each candidate against both characteristics, using innovation activity as the benefit proxy where direct evidence is unavailable; record counts and per-person evidence, including who was not reached and who failed which characteristic. Collect the need and solution data from the identified lead users in their own words; consult analogue fields where a stronger form of the same problem exists, labelled as such. Develop concepts jointly: lead users with the firm's engineering and marketing personnel, working by problem areas, evaluating ideas on originality, feasibility, and comprehensiveness of solution, and merging the most promising into concepts; record any workshop suitability tests and any refusals. Test the concepts on typical users screened as not lead users, and record the result exactly, including a negative one. Branches: the decider supplies favourite customers as lead users, the output records the request, screens the list like any other candidates, and reports who meets both characteristics; a lead user declines to share, the refusal and its stated reason are recorded and the pool is widened; the typical-user test cannot be run yet, item 8 states 未実施 and every wider-market claim is withheld.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Lead user method / リードユーザー法
+- **Subject:** Ideas
+- **Core question:** Who has already solved this for themselves?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** people as dots on two axes (early with the problem, big gain), then two people's own fixes joining into one idea and a test
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

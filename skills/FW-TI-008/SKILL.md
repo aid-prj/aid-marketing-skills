@@ -3,10 +3,10 @@ name: fw-ti-008-personas
 description: "Build personas from observed behaviour and choose one primary persona, after Alan Cooper and Robert Reimann. Use when designing a website, app or service. For a single person in one situation, use FW-TI-020."
 ---
 
-# SKILL: FW-TI-008 Personas v0.1.3
+# SKILL: FW-TI-008 Personas v0.1.4
 
 ## F1 Header block
-FW ID: FW-TI-008 | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-008 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-008 | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-008 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Alan Cooper and Robert Reimann, About Face 2.0: The Essentials of Interaction Design (Sams Publishing, 2003), Chapter 5 read first hand (the sections "Personas", "Goals", and "Constructing Personas" in full); Pruitt and Grudin and Dubberly used as labelled cross-checks [P]. No element of this skill rests on an unread chapter, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a designated cast of personas for one named product or service, specified at F3. It builds the cast from observed behavior (variables, mapping, patterns), synthesizes personas with goals, and designates one primary persona per interface. It does not produce feature lists, screen designs, prices, or campaigns; it does not segment a market by demographics; it never presents an average, a stereotype, or an invented cast as personas. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observation, checking, and designation steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 Revisit the persona hypothesis against the data; add, subtract, or modify roles and behaviors, and list the complete set of behavioral variables observed per role, behavior first. Map each interview subject against each variable range, relative placement only. Identify significant behavior patterns: clusters across multiple variables (six to eight marks a likely pattern), each with a logical or causative connection between the behaviors; a cluster without one is rejected and recorded as rejected. Synthesize characteristics and goals per pattern: environment, typical day, current solutions and frustrations, relationships, in brief bullets stuck to observed behavior; give the persona a first and last name; infer goals from the behaviors' logical connections, inside the counts (end three to five, experience zero to two, life zero or one), each goal relating to this product. Check completeness and distinctiveness: fill gaps with directed research; mark stakeholder requested personas as political, expected supplemental; merge or rebuild any persona differing from another only in demographics. Develop narratives of one or two pages at most, detail never beyond the research depth. Designate types by comparing goals: the primary is the persona no other persona's design would satisfy, one per interface; a secondary's one or two additional needs are checked against the primary's design and must not obstruct it; supplemental, customer, served, and negative are designated where they apply, with reasons. Branches: no direct observation exists, the output states the gap and puts the observation step first, delivering the hypothesis and suggested variables only, nothing presented as a finished persona; the elimination test cannot be run, the output states the primary is undecided and why, and names the comparison as the next step.
 
 v1.1 mode, the From-record provisional mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when no interviews or observation have been done yet, so the research base the full run requires does not exist in that form. The mode is declared in the target line of the output, and the full run's order is unchanged: research base declared, behaviour variables per role, patterns clustered across several variables with their internal logic checked, one persona per pattern, type designation with one primary persona per interface; nothing is dropped, and personas differing only in attributes are still merged or rebuilt. The research base is the behaviour already recorded in the business's own material: sales and inquiry logs, support and complaint records, reviews and messages in customers' own words, and behaviour notes staff have written down; every behaviour variable carries the record it came from, and a variable no record supports is written as not observed, never filled in from imagination, a stock description, or what people like this are usually like. Every persona built in this mode is labelled provisional in the output, and the research base line states that it is record-based and names what direct observation would add; the primary persona is designated provisionally and may carry only decisions that are cheap to reverse (draft wording, layout drafts, the order things are shown in). Any decision that is costly or hard to reverse is held, named as held, until the observation and interview procedure the output names (who will be observed or interviewed, doing what, by when, with an owner) has been run and the cast rebuilt from it; the held list appears in the output where the full run places its checks. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Personas / ペルソナ
+- **Subject:** Know your customers
+- **Core question:** What do the people who use it really do?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** numbered people as dots on seven lines, four of them always close together; then one person made from them
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

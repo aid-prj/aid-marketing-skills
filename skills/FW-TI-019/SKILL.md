@@ -3,10 +3,10 @@ name: fw-ti-019-diffusion-and-crossing-the-chasm
 description: "Judge which adopter group a new offer has reached and what stops the next one, after Everett M. Rogers and Geoffrey A. Moore. Use when early customers came and growth then stopped."
 ---
 
-# SKILL: FW-TI-019 Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm v0.1.3
+# SKILL: FW-TI-019 Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm v0.1.4
 
 ## F1 Header block
-FW ID: FW-TI-019 | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-019 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-019 | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-019 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: graded. Rogers's definitions, five perceived attributes, five-step decision process and five adopter categories rest on a published document reproducing Rogers's own text (sourced within it to Rogers 1995), read first hand and cross-checked against independent records; the book itself is not held and no page is claimed. Moore's chasm, whole product and beachhead rest on three independent secondary records that agree and are marked SECONDARY in the Master; Crossing the Chasm is not held, and no element of this skill presents secondary material as Moore's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an adoption position judgement for one named offer in one named market, specified at F3: the continuity judgement, the category placements of the buyers so far from their recorded timing and reasons, the five perceived attributes as buyers receive them, the next group's stopping stage, the chasm judgement, the missing whole product pieces by name, and one narrow beachhead segment with the checks that would make a crossing honest. It does not forecast or schedule adoption, does not classify any person by character, does not use the category percentages as arithmetic on a headcount, does not design campaigns, prices, or copy, and does not attribute Moore's additions to Rogers or Rogers's research basis to Moore. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the record keeping, group asking, and reference and piece checks the framework itself calls for. Master section 7.1 adds one AID extension, the triage for continuous and local offers, marked [AID] there and in the Procedure below: a continuous offer runs the short form centred on the five attributes, the stopping stage and the missing whole-product pieces, with the chasm apparatus recorded as not applicable, and a discontinuous offer runs the full form. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 Fix the frame with the decider: the offer, the market boundary (who counts as the system), and the judgement date; assemble the adoption record (who bought or started, when, and the reasons and objections recorded at the time, including enquiries and trials that did not complete). Judge the continuity from the buyers' side: does adopting change the buyer's behaviour, tools, or habits, or is it an improvement inside their current way? Place the buyers so far by adoption order and recorded reasons; write 分からない where the record is silent; never place by percentage. Rate the five attributes from the buyers' recorded perceptions, known and unknown separated, and rate the next group's perceptions separately where they have stated them. Locate the next group's stopping stage in the decision process from what they have actually done and said. Judge the chasm: if the innovation is continuous, record that the chasm argument does not apply and read the position on Rogers's curve alone; if discontinuous, state which side of the joint current sales sit on and itemise the next group's whole product requirements against what exists, naming each missing piece. Name one narrow beachhead segment, the reference or support it would accept as decisive, and whether that can be produced; the next steps are checks (asking the segment, earning the reference, confirming a piece can be supplied), never a broader launch. Write the exclusions and unknowns and record the judgement with its date. Branches: no adoption record at all, the output is the record-keeping design with every judgement marked まだ分からない; the decider supplies a firmographic segmentation and asks for categories to be mapped onto it, the output records the request, states that categories classify adoption behaviour toward this offer, and places buyers from the adoption record only; recorded majority buyers adopt on visionary-style evidence, the placements or the chasm reading are re-judged from the reasons and the revision recorded.
 
 Triage for continuous and local offers (Master section 7.1, [AID] extension): decide continuity first, from the buyers' side. Continuous, run the short form: all ten F3 items in order, item 6 recording in one line that the chasm argument does not apply, item 7 naming one narrow next group and its decisive missing piece as checks, and the working weight on the five attributes, the stopping stage and the missing-pieces list. Discontinuous, run the full Procedure above. Continuity undecided on the record, say so, run the short form, and name the deciding record as the next check.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-019` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Diffusion and crossing the chasm / 普及の5グループとキャズム（溝）
+- **Subject:** Market and rivals
+- **Core question:** It sold at first. Why did it stop?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a bell curve with a gap after the second group and a tag for where we are
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,10 +3,10 @@ name: fw-ti-006-benefit-segmentation
 description: "Group buyers by the benefits they seek, after Russell I. Haley, and describe the groups afterwards. Use when age and income do not explain what people choose."
 ---
 
-# SKILL: FW-TI-006 Benefit Segmentation v0.1.3
+# SKILL: FW-TI-006 Benefit Segmentation v0.1.4
 
 ## F1 Header block
-FW ID: FW-TI-006 | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-006 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-006 | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-006 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Russell I. Haley, "Benefit Segmentation: A Decision-Oriented Research Tool", Journal of Marketing, Vol. 32, No. 3 (July 1968), pp. 30 to 35, read first hand in full on 2026-12-20 through the article's JSTOR scan text layer; a MarketingProfs reproduction of the article's Table 1 used as a labelled cross-check [P]. No element of this skill rests on an unread source, and no segment, size, or score is supplied by the skill itself.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a benefit segment map for one named product category, specified at F3. It lists the benefits buyers seek with their evidence, measures relative importance, groups buyers by the configuration of benefits sought, profiles each segment with descriptors afterwards, states fit per segment, names the decider's target choice, and gives per target directions for copy, media, packaging and product change. It does not segment by age, income, geography, or purchase volume; it does not write the advertisement, design the package, set the price, or develop the product; it never promises a sales effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the benefit evidence gathering, re-measurement, descriptor and fit checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 Name the category and the market scope. List the benefits buyers seek in it, each with its buyer evidence; a benefit with no evidence is left out and the gap recorded. Measure the relative importance of each benefit per buyer, together with what buyers think about the brands in the category; where a formal survey is beyond the business, use the Master's small scale equivalent (the same benefit list, the same ranking task, a stated number of buyers) and name the method and its limits in the output. Cluster buyers by similarity of their importance patterns and read the segments off the clusters; the article's likely range of three to seven segments is a likelihood, never a quota. Name each segment by its principal benefit and record its configuration and its size from the clustering counts, or 大きさ未確認. Profile each segment with descriptors, contrasted segment against segment, in the descriptor table, marked as description, never as basis. For each segment state the fit: which sought benefits this product can deliver, with evidence, and which it cannot, or 適合未確認. The decider chooses the target; the output names the choice as the decider's, names the non-targets, and states the exclusion of aiming at all segments at once. Write the directions per chosen target (copy and tone, media, packaging, product change or new product), then run the cannibalization check on the firm's own brands and the competitor entry assessment. Branches: benefit evidence missing, the output becomes the evidence gathering step with its owner and method, and no segments are drawn; the owner asks for segments by age, income, or volume, the output records the request, places those groupings in the descriptor table only, and states they are not benefit segments.
 
 v1.1 mode, the Counter-record mode (no survey yet) (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when no survey with benefit importance ratings exists, so the full run's measuring step cannot be run on survey data. The mode is declared in the target line of the output, and the full run's order is unchanged: the benefit list first with its evidence, grouping by similarity of importance patterns, descriptors only afterwards, fit per segment, cannibalisation and competitor-aim checks, and the target choice; nothing is dropped, and no segment is ever formed from demographics, usage, or attitudes. Importance is read from what the reader already holds: order and receipt records, inquiry and complaint logs, and a short counter tally the reader runs over a named period, asking buyers at the point of purchase to name or rank the benefit that decided them; every importance reading carries its source and the count it rests on, and a reading with no record behind it is written as unmeasured, never estimated. Groups formed on counter-record importance are labelled provisional in the output, with the label carried into the fit judgments and the target choice; decisions that provisional groups can carry (what to ask, display, test, and say first) are made, and decisions that rest on segment size or share (price changes, product changes, dropping a line) are held, named as held, until a survey confirms or replaces the groups. The output names the confirming survey step as a dated next check with an owner: the benefit list and the ranking task the counter tally used, put to a stated set of buyers, so the provisional map is replaced by a measured one rather than hardening into fact. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Benefit segmentation / ベネフィット・セグメンテーション
+- **Subject:** Know your customers
+- **Core question:** What are people really after when they choose?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** wants down, three groups across, circles show each group's pattern
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

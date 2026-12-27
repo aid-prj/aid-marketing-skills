@@ -3,10 +3,10 @@ name: fw-ti-009-value-proposition-canvas
 description: "Match one customer group's jobs, pains and gains with what an offer does for them, after Osterwalder, Pigneur, Bernarda and Smith. Use to check whether an offer fits before writing about it."
 ---
 
-# SKILL: FW-TI-009 Value Proposition Canvas v0.1.2
+# SKILL: FW-TI-009 Value Proposition Canvas v0.1.3
 
 ## F1 Header block
-FW ID: FW-TI-009 | Framework: Value Proposition Canvas | Author credit: Alexander Osterwalder, Yves Pigneur, Greg Bernarda, and Alan Smith, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-TI-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-009 | Framework: Value Proposition Canvas | Author credit: Alexander Osterwalder, Yves Pigneur, Greg Bernarda, and Alan Smith, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Osterwalder et al., Value Proposition Design: How to Create Products and Services Customers Want (Wiley, 2014), Introduction and Canvas part (printed pp. 6 to 51) read first hand; Strategyzer AG, The Value Proposition Canvas Instruction Manual, used as a labelled cross-check [P]. No element of this skill rests on the book's Design, Test, or Evolve parts, which were not read in this lane.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a focused Value Proposition Canvas for one named customer segment and one offer, specified at F3. It ranks the segment's jobs, pains, and gains, maps the offer's products and services, pain relievers, and gain creators against them item by item, states which top items are addressed and which are forgone, states the fit stage at the level its evidence supports, and names the customer tests still owed. It does not design a whole business model, write a slogan or positioning statement, set a price, or promise sales, revenue, or adoption. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the profile writing, ranking checks, fit checks, and customer tests the framework itself calls for. There is no other addition layer in this skill.
 
@@ -60,6 +60,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -72,3 +73,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the one segment and the one offer; if the brief mixes segments or, in B2B, stakeholders with different profiles, split first and state which canvas this output is. Build the customer profile before looking at the offer: jobs first (functional, social, and personal or emotional kinds, plus supporting buyer, cocreator, and transferrer jobs where they exist, with context), then pains around the jobs (before, during, and after; concrete, in the customer's own measure), then gains (required, expected, desired, and unexpected). Rank jobs by importance, pains by severity, and gains by relevance, from the customer's perspective; a rank resting on assumption is marked 未確認 and enters the test list. Build the value map for this segment only: products and services ranked essential to nice to have, present and future marked apart; then one pain reliever per addressed pain and one gain creator per addressed gain, each naming its target; products and services themselves never appear inside the reliever or creator fields. Choose the forgo list from the top items the map will not address and write it plainly. Check fit item by item with check marks; list the unaddressed top pains and gains; state the fit stage honestly (paper fit only, unless the stage's own market or business model evidence is named in the output). Write the test list: each unconfirmed or weakly evidenced top item, its method (ask, observe, or let customers try), the evidence that would confirm or refute it, and the canvas item that changes if refuted. Branches: the owner asks for every pain and gain to be addressed, the output records the request, keeps the focus, and writes the rest to the forgo list; the segment cannot be named as one group, the output is the segment split and no canvas is drawn.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Value Proposition Canvas / バリュー・プロポジション・キャンバス
+- **Subject:** Know your customers
+- **Core question:** Does what we sell fit what the customer struggles with?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a square (what we offer) facing a round shape (the customer), each in three; then a table of what is still a guess
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

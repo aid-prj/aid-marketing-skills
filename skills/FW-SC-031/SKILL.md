@@ -3,10 +3,10 @@ name: fw-sc-031-hypercompetition-new-7s
 description: "Plan a series of short-lived advantages in a fast-moving market, after Richard A. D'Aveni's new 7S. Use when rivals copy everything within months."
 ---
 
-# SKILL: FW-SC-031 Hypercompetition (new 7S) v0.1.3
+# SKILL: FW-SC-031 Hypercompetition (new 7S) v0.1.4
 
 ## F1 Header block
-FW ID: FW-SC-031 | Framework: Hypercompetition (new 7S), Richard A. D'Aveni | Author credit: Richard A. D'Aveni, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-031 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-031 | Framework: Hypercompetition (new 7S), Richard A. D'Aveni | Author credit: Richard A. D'Aveni, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-SC-031 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary is held. The basis is the publisher record of Richard A. D'Aveni, Hypercompetition: Managing the Dynamics of Strategic Maneuvering (Free Press, 1994; ISBN 9780029069387), cross-checked against independent secondary sources (the Encyclopedia of Abstractions entry on D'Aveni's New 7S Framework; Think Insights, Sridharan 2017; Zufan and Chladkova, MPRA Paper No. 33653, 2011), all read 2026-12-20 and recorded in source-gate-v2.md. Every framework element in this skill is secondary in basis; nothing is presented as the author's verbatim words, no quotation is used, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a hypercompetition diagnosis and disruption sequence design for one firm in one named market, specified at F3. It diagnoses the four arenas on evidence, designs moves using the New 7S elements on capabilities the firm actually holds, and chains each advantage to its next seed. It does not produce a defence plan for the current advantage as the strategy, does not diagnose the firm's internal organisation, does not execute alliances, acquisitions, or product launches, and never designs an unlawful or deceptive move. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the diagnosis checks, observations, and sequence steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 Diagnose first: for each of the four arenas (price and quality; timing and know-how; strongholds; deep pockets), write the erosion and response evidence from the case facts, or 未確認; then state the diagnosis verdict with its basis. If the verdict is that the market is not hypercompetitive, stop after the diagnosis, state what would have to change for the framework to fire, and name the checks that would settle the open arenas; design no move. If the verdict is 分からない, state which arenas are open and design only what the confirmed arenas support, marking the rest. Set the vision: name the stakeholders (S1) with priority where their hopes conflict; list foresight items (S2) split into firm outlook and weak signal, each with what breaks if wrong. Audit the capabilities from case facts (S3 speed lead times; S4 unannounced repertoire), or 備えなし. Design tactics only on capabilities that exist: rule shifts (S5) naming the current rule being changed; signals (S6) naming content, audience, expected response, and the real commitment backing them; thrusts (S7) naming whether moves gain from arriving together or in order, and why. Close the sequence: per designed advantage, erosion signs, review trigger, review owner and timing, and next seeds; an advantage with no seed is recorded as a gap. Branches: the owner asks for a defence plan as the whole strategy, the output records the request and states defence alone is outside this framework, offering the diagnosis instead; a designed move would need an unlawful or deceptive step, the move is removed and the exclusion is named; a signal and a surprise conflict on the same move, the output states which effect the move buys and drops the other claim.
 
 v1.1 mode, the Slow-market mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when the speed diagnosis, run first and in full across all four arenas, shows advantages eroding over years rather than collapsing quickly, and no arena shows a rival answering moves fast. The mode is declared in the target line of the output, and the full run is still produced: the four-arena diagnosis, the seven elements, the decay signs, and the next-move seed all appear; no element is dropped. Where the diagnosis is slow, thrust elements (changing the rules, simultaneous or sequential thrusts, and any move whose only reason is tempo) are answered as no candidate by default; a thrust is proposed only where a named decay sign has actually been observed, and the observation is cited in the run. The run centres instead on the decay-sign watch: each current advantage carries its decay signs named in advance, a named owner who watches for them, and a review rhythm matched to the erosion speed the diagnosis found; the seeds of one next move are kept on the page, unspent, so the firm is ready without moving early. The decision line states plainly that no move is made only to keep pace with a tempo this market does not have, and the plain block's next steps are the watch assignments and the one seed to prepare, nothing more. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-031` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Hypercompetition (the new 7S) / ハイパーコンペティション（新しい7S）
+- **Subject:** Strategy
+- **Core question:** When we're first with something, how soon do others catch up?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** four fields, each with a hill that shows how long a lead lasted on one time line; then three overlapping hills, one move each, with the sign that it fades and what comes next
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

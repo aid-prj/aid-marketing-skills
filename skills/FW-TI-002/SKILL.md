@@ -3,10 +3,10 @@ name: fw-ti-002-outcome-driven-innovation
 description: "Rate the outcomes customers want from a job by importance and satisfaction, after Anthony W. Ulwick, and find the unmet ones. Use when choosing what to improve from survey ratings."
 ---
 
-# SKILL: FW-TI-002 Outcome-Driven Innovation (ODI) v0.1.3
+# SKILL: FW-TI-002 Outcome-Driven Innovation (ODI) v0.1.4
 
 ## F1 Header block
-FW ID: FW-TI-002 | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-002 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-002 | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-002 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, read first hand in full; Strategyn's own published ODI process page used as a labelled cross-check [P] for the current five-step formalisation and the exact opportunity formula; practitioner score bands and rating conversions are SECONDARY and are not used as the author's rules. The 2005 book What Customers Want is not held and nothing in this skill rests on it.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an innovation targeting decision for one named job, specified at F3. It defines the market around the job, captures and formats desired outcomes, rates them where rating material exists, computes opportunity values, segments by unmet outcomes, and judges concepts against the targeted outcomes. It does not design solutions or features, does not ask customers for solutions, does not segment by demographics, geography, price, or company size, and never promises a sales or success effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the capture, formatting, rating, and checking steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -86,3 +87,25 @@ Define the market as a group of people and the job they are trying to get done, 
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
 Bumped from v0.1.2 to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate (the scanner found no unverified-data wording). Version lines updated (2). All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Outcome-Driven Innovation (ODI) / アウトカム・ドリブン・イノベーション（ODI）
+- **Subject:** Know your customers
+- **Core question:** What would have to happen for customers to say it went well?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** wishes rewritten step by step, then a map of importance and satisfaction
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

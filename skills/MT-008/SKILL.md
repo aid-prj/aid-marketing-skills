@@ -3,10 +3,10 @@ name: mt-008-insight-definition
 description: "Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no insight has been put into words."
 ---
 
-# SKILL: MT-008 Insight definition (tension, friction, contradiction) v0.1.2
+# SKILL: MT-008 Insight definition (tension, friction, contradiction) v0.1.3
 
 ## F1 Header block
-FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：AID) | Skill version: v0.1.2 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：AID) | Skill version: v0.1.3 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A] held primary. The method's name, group, and question are held in Methods Index row TT-08; the definition of insight is held in 08_Marketing_Foundation.md section 2, final paragraph, bounded by its section 1 discipline. Row TT-08 carries no Notes text and names no original file; that gap is recorded in the lane's source-gate.md and on the Master's face, and no rule in this skill rests on text that is not held.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an explanation of one continuing behaviour: the material separated into observed fact, interpretation, and unconfirmed; the seven elements examined in order; the three questions answered; an insight statement or competing hypotheses at their true strength; the rejected readings; and the next material to gather. It does not write empathy copy, does not state how common a motive is, does not invent a pre-purchase problem, and does not decide a strategy, product, price, or campaign; those are later acts outside this skill. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and material gathering the framework itself calls for. There is no other addition layer in this skill.
 
@@ -59,6 +59,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -71,3 +72,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the continuing behaviour in one sentence (a repeated choice or a maintained non-choice, by whom, in what situation); a hoped-for future behaviour stops the run, and the output says so. Lay out the material and separate it into observed fact, interpretation, and unconfirmed, naming its source and count; material that does not exist is named as the first thing to gather. Examine the seven elements in the source's order （未充足欲求、憧れ、機会、緊張、矛盾、習慣、摩擦）, each grounded in named material or written 材料にない. Answer the three questions （何に心が動くか、何が自分らしいか、なぜ今選ぶか） from the material, or write 分からない. Draft the insight statement, test it against the two rejected readings (a general empathy sentence; everything translated into problems or anxiety), and rewrite or reject it if either test bites, recording the rejected reading. Set the strength: a finding where the grounding supports it; competing hypotheses in parallel where more than one strong explanation stands. Name the next material that would settle a hypothesis or break the statement. Branches: the material contradicts itself, both sides are recorded and the contradiction element is examined before any statement is drafted; the business supplies its own believed explanation, it is recorded as a claim to be tested against the material, never adopted as the finding; the material is about the product only, with nothing from the people, the run issues no finding and names the people's material as what to gather first.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `MT-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Insight definition / インサイトの定義
+- **Subject:** Know your customers
+- **Core question:** Why do customers keep doing what they do?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** the behaviour in the middle, seven views round it, one answer below; then facts, questions, reasons
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

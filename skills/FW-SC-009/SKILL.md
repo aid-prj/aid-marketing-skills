@@ -3,10 +3,10 @@ name: fw-sc-009-generic-strategies
 description: "Choose one of Michael E. Porter's generic strategies (cost leadership, differentiation or focus) from evidence and see the signs of being stuck in the middle. Use when a business tries to be both cheap and special."
 ---
 
-# SKILL: FW-SC-009 Generic Strategies (Porter) v0.1.2
+# SKILL: FW-SC-009 Generic Strategies (Porter) v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-009 | Framework: Generic Strategies (overall cost leadership, differentiation, focus), Michael E. Porter | Author credit: Michael E. Porter, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-009 | Framework: Generic Strategies (overall cost leadership, differentiation, focus), Michael E. Porter | Author credit: Michael E. Porter, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors (The Free Press, 1980), Chapter 2, "Generic Competitive Strategies", printed pages 34 to 46, read first hand in full in the retrieved full text on 2026-12-20. One marked exception: the 1985 restatement in Competitive Advantage (advantage type by scope, with the named cells cost focus and differentiation focus) is SECONDARY, cross-checked in secondary sources only; it is never a required output field and is never presented as read from Porter. No element of this skill rests on an unread chapter.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a position diagnosis and a single generic strategy choice for one named business in one named industry, specified at F3. It diagnoses the cost position, the uniqueness buyers perceive, and the scope, each on evidence; it chooses exactly one primary target (for focus: the target and the advantage type inside it); it checks the business's activities and arrangements against that choice; it names refusals and the chosen strategy's risks. It does not analyse the industry's structure, does not produce a five forces verdict, does not plan pricing, product, or organizational implementation, and never promises returns. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, evidence gathering, consistency checks, and the owner's own choice named as the owner's. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the business, its industry, and its competitors from the case facts; fix the scope as actually practised. Diagnose the cost position against named competitors on the evidence supplied, writing unknown where no evidence exists, with the step that would settle it. Diagnose perceived uniqueness on buyer-side evidence; an internal quality claim without buyer evidence is written as unproven. Judge the present state: if neither a cost advantage nor a paid-for uniqueness is achieved in the practised scope, the diagnosis is stuck in the middle, stated as such. Choose exactly one strategy as the primary target, resting the choice on the firm's capabilities and limitations and on which position competitors can least replicate; for focus, name the target and the advantage type inside it. Run the consistency check: list the activities and arrangements that fit another strategy, as inconsistencies with owners to resolve. Name the refusals. Write the chosen strategy's risks in the Master's listed forms and the observations that reopen the choice. Branches: cost or buyer evidence missing, the output delivers the diagnosis with the unknowns named and records the choice as not yet made, with its owner; the owner claims two primary targets, the output records the claim, states the framework's position, and diagnoses on the evidence; evidence shows a genuinely held dual advantage, both facts are recorded and the diagnosis is not forced.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Porter's generic strategies / 3つの基本戦略（ポーター）
+- **Subject:** Strategy
+- **Core question:** Win on low cost, on being different, or with one group?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** two strengths across, wide or narrow down, focus as one wide box, stuck oval in the middle
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

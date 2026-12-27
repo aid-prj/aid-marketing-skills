@@ -3,10 +3,10 @@ name: fw-sc-022-seven-ps-of-services
 description: "Audit a service on product, price, place, promotion, people, process and physical evidence, after Booms and Bitner, and find where they contradict each other. Use for shops, clinics, schools and other services."
 ---
 
-# SKILL: FW-SC-022 7Ps (extended marketing mix for services) v0.1.2
+# SKILL: FW-SC-022 7Ps (extended marketing mix for services) v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-022 | Framework: 7Ps, the extended marketing mix for services (Booms and Bitner, 1981) | Author credit: Bernard H. Booms and Mary Jo Bitner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-022 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-022 | Framework: 7Ps, the extended marketing mix for services (Booms and Bitner, 1981) | Author credit: Bernard H. Booms and Mary Jo Bitner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-022 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The primary chapter (Booms and Bitner, "Marketing Strategies and Organization Structures for Service Firms", in Donnelly and George (eds), Marketing of Services, American Marketing Association, 1981, pp. 47-51) is not held and was not lawfully retrievable in full. This skill rests on the cross-checked secondary record pinned in the Master (Goi 2009 and 2005 reviews; Ophthalmology Times 2005; Zeithaml, Bitner and Gremler textbook lineage; corroborating summaries). No element is presented as the authors' verbatim words, and no direct quote from the chapter is used.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a seven element audit of one named service offer, specified at F3. It states each element as the customer meets it, finds where elements contradict each other, checks every promise against the people, the delivery sequence, and the tangible clues, and names at most 3 evidenced priority changes. It does not choose target customers or a position; it does not write advertising copy or set prices by formula; it does not design HR policy, a servicescape study, a service blueprint, or a satisfaction survey; it adds no eighth P. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the element checks, observations, and contradiction decisions the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,3 +74,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the service offer and the decider; confirm the offer is a service (an encounter, delivered by people, judged partly from clues); if it is a pure good, stop and say so. For each element in the order Product, Price, Place, Promotion, People, Process, Physical Evidence, write the current decision, the customer-visible fact, and the evidence state from the case facts; mark 未確認 honestly and never infer one element from another. Lay the elements side by side and list the contradictions across the five recorded pairs (promise against delivery; content against deliverers; access against sequence; price against clues; customers among themselves), each marked decided or 未決. Run the promise backing check for every promise in Promotion and every quality suggestion in Price. Choose at most 3 priority elements, each with its evidence reason, what changes, and what does not change; where a contradiction is 未決, name the decision owed and its owner. For each change set the check and the review date, using only numbers the case facts supply. Branches: an element nobody can describe stays 未確認 with its confirming step named; the owner asks to keep an unbacked promise, the output records the request and the 裏付けなし mark together; no decider is named, the output stops at the contradiction list and states that priorities are owed.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** 7 Ps of services / サービスの7P
+- **Subject:** Offer and price
+- **Core question:** Do the seven things customers meet all tell the same story?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** one service in the middle, four elements above, three below, the clashing two framed
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

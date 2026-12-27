@@ -3,10 +3,10 @@ name: fw-ti-025-netnography
 description: "Interpret the culture of one online community for a research question, after Robert V. Kozinets, with ethics and member types recorded. Use for forums, groups and hashtags where customers talk."
 ---
 
-# SKILL: FW-TI-025 Netnography v0.1.3
+# SKILL: FW-TI-025 Netnography v0.1.4
 
 ## F1 Header block
-FW ID: FW-TI-025 | Framework: Netnography, devised by Robert V. Kozinets | Author credit: Robert V. Kozinets, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-TI-025 | Framework: Netnography, devised by Robert V. Kozinets | Author credit: Robert V. Kozinets, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Robert V. Kozinets is held in this line. The basis is five independent secondary sources that agree on the core (the Kozinets 2002 procedure and ethics rules as reported in two methods records; Kozinets' "Marketer's Secret Weapon" white paper's six steps; Jeacle 2021 on netnography in qualitative research; the community selection criteria and member types as reported by Dyer and the Koji methods guide; the Edgepedia and Evidano reference records), read first hand on 2026-12-20 and recorded in source-gate.md. Every framework element in this skill is SECONDARY, and no run contains a quotation attributed to Kozinets. The custody research Doc for this line was a blank study template with an empty Sources folder, recorded in source-gate.md.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a cultural interpretation of one named online community for one research question: the criteria-checked community choice and stance, the ethics record, the three data types with counts and period, themes traced to material with member types distinguished, the interpretation with observation and interpretation separated, member check results or their recorded absence, and the next checks. It does not enter a community covertly or under a false identity, does not quote a member without permission, does not generalise from the community to a market, and does not choose a product, a price, or a campaign; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the period extension, missing data gathering, and member checking the framework itself calls for. Master section 7.1 adds one AID extension, the own-community small mode, marked [AID] there and in the Procedure below: it scopes the study to a community the reader already legitimately reads or belongs to and a stated short period, and keeps the ethics core and every other check in this skill unchanged. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 State the research question in one sentence with the decider, and the decision it will inform. Survey candidate communities and check the chosen one against the six criteria on the record; choose a stance the ethics core permits; enter a closed community only through its own admission route with disclosure, and stop if that is refused. Immerse from the first day: read the archive, rules, and pinned material, and keep dated fieldnotes across the whole period. Collect archival data under a stated period and selection rule. Where the question requires it, elicit openly as a disclosed researcher, recording elicited material separately. Run the ethics check as its own step: disclosure in place, anonymity handling defined, quotation permission sought for every posting the representation may quote, and the platform terms check named and run. Code and interpret against the fieldnotes and the community's context, distinguishing member types, separating observation from interpretation. Run member checks across member types and incorporate or answer the comments. Write the representation in the F3 form with its ethics record, member check results, unknowns, and next checks. Branches: the decider asks for covert entry, unpermitted named quotation, or market percentages, the output records the request, states that each is excluded by the method, and offers the honest form of the same study; a data type is missing, the output bounds the interpretation and states the gap, and a study with no fieldnotes is reported as content analysis, not netnography; a member withdraws a quotation permission, the quotation is removed and the representation rechecked before it is handed over.
 
 Own-community small mode (Master section 7.1, [AID] extension): where the decider reads a community they already legitimately read or belong to, name the mode in output item 1 and run the Procedure above at that scope: one community, one question, one stated short period; the six criteria checked in short form on the record; the ethics step in full with no exception; archive material and dated fieldnotes both required, elicited material only under a disclosed stance that is already normal there and otherwise recorded as not collected; themes tied to material kind and member type; the member check run with reachable members or its absence reported with its effect on certainty.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-TI-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Netnography / ネットノグラフィー
+- **Subject:** Know your customers
+- **Core question:** Which online group do we read, and by what rules?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** one online group with six circles, bars of material and three promises; then members on two axes beside the reading
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,10 +3,10 @@ name: fw-sc-025-value-net-co-opetition
 description: "Map customers, suppliers, competitors and complementors and look for ways to change the game (PARTS), after Brandenburger and Nalebuff. Use when others could make your offer worth more. It proposes no agreement with rivals on price or markets."
 ---
 
-# SKILL: FW-SC-025 Value Net / Co-opetition (PARTS) v0.1.3
+# SKILL: FW-SC-025 Value Net / Co-opetition (PARTS) v0.1.4
 
 ## F1 Header block
-FW ID: FW-SC-025 | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-025 | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-SC-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The framework elements in this skill are paraphrased from two secondary sources read first hand on 2026-12-20: the eCampusOntario Pressbooks Strategic Management chapter 6.8 on cooperation and co-opetition, and Ram Shivakumar, How Management and Game Theory Understand Strategy, California Management Review, 31 July 2020. Nothing in this skill is presented as the authors' verbatim words, and no page number of the primary book is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a value net map, added value readings, a create-versus-capture split, and a PARTS change shortlist for one named business and offer, specified at F3. It does not propose any agreement with a competitor on price, customers, markets, or output; it does not import any other framework as its output form; it does not draft contracts or run partnerships. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the mapping, evidence checks, and candidate tests the framework itself calls for. There is no other addition layer in this skill.
 
@@ -61,6 +61,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -75,3 +76,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 Name the business, the offer, the decider, and the period; if the offer or its customers cannot be named, the output stops at that naming gap. Draw the value net from case facts only: four groups, role evidence per player, dual roles marked, an unsupported group written 材料では見つからない. Read added value as the with-minus-without difference for the firm and each key player, numeric only from case facts, otherwise in words marked 未確認. Split creation and capture for every material relationship. Work PARTS in order P, A, R, T, S: candidate with target player, expected change, and risk, or 候補なし; apply the protection rule to any candidate sharing knowledge with a rival, and the legal boundary to every candidate. Put the one element worth changing first, or the honest statement that no change is supported yet, in the decision line, naming the choice as the owner's where the evidence leaves it open. Write the evidence gaps with owners and dates, and redraw the net after any accepted change. Branches: the owner asks for an excluded agreement, the output records the request and states this skill does not produce it; a complementor cannot be evidenced, the group is written not found and a search step is written in its place.
 
 v1.1 mode, the Small-net mode (Master v1.1 amendment, an AID extension [AID], not the author's text): the mode applies when the named players across the four groups are few (a handful of suppliers, one landlord or premises holder, a small set of regular customers), so the full net is drawn quickly and the PARTS machinery would otherwise idle or tempt the run to invent players to fill it. The mode is declared in the target line of the output, and all ten output items are still produced in full and in order; no item, group, or PARTS element is dropped or merged. An element with no candidate is written as no candidate and treated as a complete answer for a small net, never as a gap to be filled by inventing a player, a role, or an effect the facts do not show. The decision line names the one counterparty whose removal would change the whole the most (the largest added value, read in words and marked unconfirmed where no number exists) and the one check, with owner and date, that would confirm or overturn that reading; the cooperation and competition split is then worked in depth for that counterparty first, and for the rest at the depth the evidence supports. The plain block's next steps are limited to that one counterparty check and to the search step for any group written as not found; no step proposes a game-changing move against a player the net does not contain. The mode changes no F3 item, no F4 check, and no F5 exclusion.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Value Net (co-opetition) / バリューネット（コーペティション）
+- **Subject:** Market and rivals
+- **Core question:** Who makes our product worth more?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** the value net: us in a white oval in the middle, customers above, suppliers below, rivals left, helpers right, each with what is lost without them; then the five PARTS letters as rows beside a pie that grows and a pie that is shared
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

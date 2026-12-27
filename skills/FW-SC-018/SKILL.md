@@ -3,10 +3,10 @@ name: fw-sc-018-strategy-as-a-story
 description: "Check whether the parts of a strategy cause one another and lead to lasting profit, after Ken Kusunoki, including the critical core that rivals find foolish. Use when a plan is a list of separate good ideas."
 ---
 
-# SKILL: FW-SC-018 Competitive Strategy as a Story v0.1.2
+# SKILL: FW-SC-018 Competitive Strategy as a Story v0.1.3
 
 ## F1 Header block
-FW ID: FW-SC-018 | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-SC-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-SC-018 | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The book itself is not held and was not read. The framework reaches this skill through the pinned secondary sources at F2, and no element is presented as the author's verbatim words. The book's closing ten articles (骨法10ヶ条) are not held and are never listed, quoted, or paraphrased as the author's in any output.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an audited strategy story for one named business, specified at F3. It states the concept, inventories and classifies the differences, lists the components in order, draws the causal connections toward long-term profit, names the critical core or records it as not yet found, runs the 5C audit, and names the refusals and the confirming observations. It does not write execution plans, budgets, roadmaps, or channel tactics; it does not do corporate-level portfolio strategy; it does not import any other framework's tools. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, concept work, and finding steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -62,6 +62,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -74,3 +75,25 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 State the business and its buyer from the facts, then write the concept in one sentence: who is really being sold what. If the facts cannot support a concept, stop the story build and deliver the concept work (what to observe or ask, and who does it) as the output's core, with the inventory of what is known. Inventory the differences from the facts and classify each as SP (doing different things, protected by a refusal), OC (having different things, routines built over years), or a degree difference (better on an axis rivals can match), each with its evidence state; a bought tool, a new hire, or an intention is never OC. List the components in the order they act, each marked running or planned. Draw the connections: for each pair that must connect, and from the last components to long-term profit, write the arrow and its causal why; mark arrows whose order cannot be swapped without changing the meaning; mark an arrow with no why as つながり未確認. Hunt the critical core: the component that looks irrational alone and carries the story's consistency; argue both sides from the facts, or record 未確定 with the finding step (what to ask, observe, or check, and who does it); never manufacture a core. Run the 5C audit: competitive advantage, concept, components, critical core, consistency, each marked present, weak, or absent, with evidence. Name the refusals, including any current activity the story says to stop. Write the observations that would confirm or break each load-bearing arrow, and the open points. Branches: the decider's instructions conflict inside themselves, the output names the conflict as the decider's own decision to make and does not pick a side; the decider asks for the book's ten articles, the output states their text is not held and delivers the 5C audit instead, without presenting any substitute list as the author's; a rival's strength is asserted with no facts, it enters the inventory as 根拠なし and carries no durability claim.
+---
+
+## Version note (2026-12-27)
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-SC-018` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Strategy as a story / ストーリーとしての競争戦略
+- **Subject:** Strategy
+- **Core question:** Do our moves add up to profit that lasts?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a chain of moves to lasting profit, held up from below by one part that looks foolish
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
