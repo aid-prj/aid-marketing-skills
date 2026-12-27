@@ -1,9 +1,10 @@
-# Perception Flow sheet: locked template specification v1.1
+# Perception Flow sheet: locked template specification v1.2
 
-For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.7. Date: 2026-12-27.
+For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.8. Date: 2026-12-27.
+Template v1.2 (skill v0.2.8, 2026-12-27): foreground near-black updated to #111111 per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF across all framework sheets). Template v1.1 (skill v0.2.7, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`) is kept unchanged beside it.
 Template v1.1 (skill v0.2.7, 2026-12-27): the 実際／設計／未確認 mark system and its top-left legend are removed from the sheet. The delivered sheet carries finished values only. Template v1.0 (skill v0.2.6, SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f`) is kept unchanged beside it.
 Author of the framework: 音部大輔 (Daisuke Otobe), Coup Marketing Company.
-Template file: `template/perception-flow-sheet.html`, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`.
+Template file: `template/perception-flow-sheet.html`, SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`.
 
 This page describes the template. It does not replace it. A sheet is drawn by the file, never from this description.
 
@@ -38,7 +39,7 @@ The band, first row: 何を伝える？, 誰に？, なぜ伝えたくなる？,
 
 | Use | Value |
 | --- | --- |
-| Text, state boxes, perception frames, 枠外 frame | #141414 |
+| Text, state boxes, perception frames, 枠外 frame | #111111 |
 | The stimuli, and nothing else | #C62128 |
 | Ground | #FFFFFF |
 | Thin frames and rules / soft ground / small printed names | #BDBDBD / #F2F2F2 / #666666 |

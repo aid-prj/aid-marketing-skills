@@ -2,20 +2,20 @@
 name: perception-flow
 legacy_id: FW-JO-001
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.7"
+version: "0.2.8"
 ---
 
-# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.7
+# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.8
 
 ## F1 Header block
 
 - FW ID: FW-JO-001
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.7 (2026-12-27; the disclaimer marks removed from the delivered sheet and the locked template, template v1.1, see Section T9 and the Changelog. 0.2.6: 2026-12-27; the locked sheet and its completion condition added on the 0.2.3 text, see Section T and the Changelog. 0.2.3: 2026-12-20; reader-order patch on 0.2.0, built with Master v1.2; 0.2.0 was rebuilt onto the book's eight-stage standard form with Master v1.1, see the Changelog)
+- Skill version: 0.2.8 (2026-12-27; foreground near-black updated to #111111, template v1.2, T5 heading fixed to eight checks, and T9 working-record guard added; see Section T8, Section T9 and the Changelog. 0.2.7: 2026-12-27; the disclaimer marks removed from the delivered sheet and the locked template, template v1.1, see Section T9 and the Changelog. 0.2.6: 2026-12-27; the locked sheet and its completion condition added on the 0.2.3 text, see Section T and the Changelog. 0.2.3: 2026-12-20; reader-order patch on 0.2.0, built with Master v1.2; 0.2.0 was rebuilt onto the book's eight-stage standard form with Master v1.1, see the Changelog)
 - Master: FW-JO-001 Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
-- Locked sheet: `template/perception-flow-sheet.html`, template v1.1, specified in `template-spec.md`. Its use is fixed in Section T.
+- Locked sheet: `template/perception-flow-sheet.html`, template v1.2, specified in `template-spec.md`. Its use is fixed in Section T.
 
 ## COMPLETION CONDITION (read this first)
 
@@ -172,7 +172,7 @@ How layer ② is delivered (v0.2.6): layer ② is the filled sheet image of Sect
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 - Locked sheet gate (v0.2.6): the PNG was drawn by the locked template of Section T, unchanged, and passed all checks of T5 (seven, and the eighth added in v0.2.7). A picture of the same content drawn any other way fails this gate.
 
 ## F10 Test hooks
@@ -252,7 +252,7 @@ Rules for the words:
 - A KPI on the sheet names what is counted, out of whom and over what period. How it is measured, the source, the owner and any target stay in the F3 record, which keeps the full KPI cell pattern.
 - Too long means: say it shorter. The template never shrinks the type and never cuts a word by itself.
 
-### T5. The seven checks, on the PNG itself
+### T5. The eight checks, on the PNG itself
 
 1. The file exists, opens, and is 3508 x 2480 pixels.
 2. The 枠外 block stands at the top right with all eight fields filled.
@@ -275,7 +275,7 @@ The eight states, the seven stimuli between them, the frame-outside fields and t
 
 ### T8. Changing the template
 
-A run never changes it. A change is a new template version with a new skill version. Template v1.1 (skill v0.2.7) has the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
+A run never changes it. A change is a new template version with a new skill version. Template v1.2 (skill v0.2.8) has the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
 
 ### T9. The delivered sheet carries finished values only (added in v0.2.7, 27 December 2026)
 
@@ -284,8 +284,9 @@ The owner's ruling of 27 December 2026: no disclaimers on the Perception Flow sh
 1. No mark system on the delivered sheet. No 実際／設計／未確認 label in the perception cells, and no legend explaining those marks at the top left. The colour key at the top left stays.
 2. No 未確認, 設計 or 実際 label, （案）, （仮説） or 未判定 anywhere on the delivered sheet, in any cell, header or footnote. Not assessed is not written on the sheet either.
 3. Where a run does not know a value, the sheet is not stamped with that fact. The run either establishes the value from the work itself, or the field carries the plan's actual working value: a period is a period, an owner is an owner, written with no mark after it. If a value genuinely cannot be set, the run stops, draws no sheet, and reports the gap in its working record. It does not ship a sheet marked 未確認.
+3a. Working-value guard (added in v0.2.8, 2026-12-27): where a delivered sheet uses a plan's working value, the internal working record still records explicitly that the value is not established.
 4. The marks may live in the run's internal working record, where the F3 records, the Procedure and the record patterns keep actual and design apart and say what is not known. They never reach the delivered sheet.
-5. The sheet data carries no `mark` field. Template v1.1 refuses a `mark` field and refuses any value that carries one of these marks, and saves no picture while one stands.
+5. The sheet data carries no `mark` field. Template v1.2 (from v1.1) refuses a `mark` field and refuses any value that carries one of these marks, and saves no picture while one stands.
 6. Check 8 of T5 is run on the PNG itself: look over every cell, the head and the foot for any of these marks.
 
 Rule 5 record, lines that conflict with this section and are left as written, scoped to the working record:
@@ -318,6 +319,8 @@ These three patterns bind the prose records the Procedure produces. They state, 
 EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 perception/recognition （認識／パーセプション）; EL4 perceptual stimulus （知覚刺激）; EL5 media/carrier （メディア／媒体）; EL6 KPI/checks (KPI). The book's standard-form display （図表2-6): the 枠外 frame (brand, campaign, strategy; purpose, area, target population, learning purpose) over eight states, 1 現状， 2 認知， 3 興味， 4 購入， 5 試用， 6 満足， 7 再購入， 8 発信 (terminal advocacy), with stimuli ① to ⑦ between adjacent states only.
 
 ## Changelog
+
+- v0.2.8 (2026-12-27): palette alignment and working-record guard. Updated foreground near-black to #111111 across the locked template (template v1.2, SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`), template-spec.md, and SKILL.md per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF). Fixed Section T5 heading from seven to eight checks. Added Section T9 item 3a guard: where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established. Left Q2 items (発信の中身 band, foot note, top-left colour key) unchanged while open.
 
 - v0.2.7 (2026-12-27): disclaimer marks removed from the delivered sheet. The owner ruled on 2026-12-27 that the Perception Flow sheet carries no disclaimers, after a run of v0.2.6 delivered a sheet with 未確認 in the 枠外 block and in perception (a), 設計 in perceptions (b) to (h), （案） after a KPI period and an owner, and the 実際／設計／未確認 legend at the top left. Template v1.1 removes the marks and the legend, drops the `mark` field from the sheet data, and refuses any value that carries a disclaimer mark. Section T9 is added; T4, T5, T7 and T8, the completion condition, the F1 locked-sheet line and the F9 gate line are updated as marked. The locked layout, the colours, the credit lines and the framework content are unchanged. The marks stay allowed in the working record only.
 
@@ -377,6 +380,6 @@ A run of `FW-JO-001` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
