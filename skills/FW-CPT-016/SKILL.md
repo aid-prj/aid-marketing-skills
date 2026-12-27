@@ -3,7 +3,7 @@ name: fw-cpt-016-neurophysiological-measures
 description: "Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one person's feeling or of sales. For brain scans, use FW-CPT-009."
 ---
 
-# FW-CPT-016 Skill v0.1.3: Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)
+# FW-CPT-016 Skill v0.1.4: Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)
 
 Header: FW-CPT-016, Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG), framework, Creative Pre-Test stage. Credit: Venkatraman et al. (2015); Bell et al. (2018, marked secondary, facial EMG only), as pinned in the Master. Skill version v0.1.3. Master: FW-CPT-016 Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).
 
@@ -51,3 +51,28 @@ Run the Master's self-check list at the end of every run and record the result i
 10. Credit line exact and last.
 11. Plain block present in the settled reader order, no new claims, no unexplained jargon.
 12. No em dash anywhere in the output.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CPT-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Body signals ad test check (EDA, EEG, facial EMG) / 汗・脳波・顔の筋肉を使った広告テストの点検
+- **Subject:** Measuring
+- **Core question:** What can body signals tell us about an ad?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a map of four sensors and five meanings with a dot where a sensor can speak and nothing where it can't, the report's claim as a ring, crossed out where the sensor can't say it; then each claim as a full line as far as the facts go and a dashed line beyond
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

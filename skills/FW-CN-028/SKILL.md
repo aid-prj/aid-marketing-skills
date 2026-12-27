@@ -3,7 +3,7 @@ name: fw-cn-028-ogilvy-on-advertising-print
 description: "Specify or audit one print ad by David Ogilvy's reported evidence on headline, picture, body copy, layout and type, after the homework, positioning and promise are settled. Use for newspaper, magazine, poster or flyer ads."
 ---
 
-# SKILL: FW-CN-028 Ogilvy on Advertising, copy and layout evidence (David Ogilvy) v0.1.3
+# SKILL: FW-CN-028 Ogilvy on Advertising, copy and layout evidence (David Ogilvy) v0.1.4
 
 ## F1 Header block
 
@@ -99,6 +99,7 @@ Every run's output is delivered in this order: ① the まず3行 box (the one d
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4 (run in full; the result is recorded with the build records and never shown to the reader), F5, F6, F8 and the shape gate (decision first; exclusions surfaced early; every section changing a decision, a number or a next action; plain-layer containment; no apparatus leakage). The result is recorded with the build. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -149,3 +150,25 @@ Confusables: readership is not recall is not sales; chapter 7's five-times/90 pe
 - v0.1, 2026-12-20: first compiled skill for FW-CN-028, built against Master v0.2 in the same lane as the chapter 2 and 15 fold-in, under brief a working file and the prevention pack. F3 and F4 spliced verbatim from Master Part 2S and Part 13.2 and character-compared at Gate 1. Full D1 to D21 sweep at build: the classes this line is most exposed to were checked first (D9 source-class blending across the book, Confessions, the house advertisement and the secondary sets; D13 scope drift toward SNS or execution advice; D19 invented facts in case outputs; D21 identifier leakage into reader layers; D7 credit line exactness), then the full list; findings and fixes are recorded.
 
 - v0.1.1, 2026-12-20: reader-order patch only, matching Master v0.3. The F8 delivery order is corrected from ②, ①, ③ (the unreasoned cure cycle 1 variant) to the governing order ①, ②, ③; because the two reader layers are no longer adjacent, each now sits in its own bounded container stated as not the Master's framework content. F3 and F4 are unchanged. Gate 1 re-run recorded in gate-record-reader-order-2026-12-20.md.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CN-028` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Ogilvy on Advertising: the print ad / Ogilvy on Advertising（印刷広告）
+- **Subject:** What to say
+- **Core question:** Does our print ad follow the way people look?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** The printed ad itself, numbered in the order people look: picture, headline, words in three columns, with the line under the picture. Promise and proof at the left, checks and broken rules at the right.
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

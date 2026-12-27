@@ -3,7 +3,7 @@ name: marketing-reality-check
 description: Diagnose the credibility of a proposed marketing decision from observed behavior, real available choices, necessary roles, access and economics. Produce a bounded decision before tactics.
 ---
 
-# Marketing Reality Check - skill v0.13.1
+# Marketing Reality Check - skill v0.13.2
 
 Version note (2026-12-20): v0.10 to v0.11. First fidelity-pass rebuild under the queue brief (brief Doc 1hJBZau9PsSiRex0fL_g1bIF5aWg-kCNAi3XwAxu_5y8). The v0.10 file described itself as "a newly paraphrased case-free implementation"; this version replaces the paraphrase with the Master's own rules: the MANDATORY OUTPUT RULES below carry the Master's output specification word for word (F3), the runtime procedure compiles the Master's Part 13 candidate rules (R01–R08) against Parts 0–12 with the Master's own later amendments applied (v0.8 F1/F2, v0.8.1 A1–A3), and every conflict found in that compilation is flagged in the Conflicts register at the end of this file instead of being resolved silently. Nothing from v0.10 is carried where it conflicts with the Master; the plain-explanation rule and check from v0.10 are retained unchanged because they restate the Master's plain-explanation section. This is a candidate build for fidelity judging, not an installed skill, complete Master acceptance or demonstrated improvement; the Master's own acceptance gates (independent extraction, keys, matched runs) remain pending on the Master's record.
 
@@ -12,12 +12,12 @@ Version note (2026-12-20): v0.10 to v0.11. First fidelity-pass rebuild under the
 - FW ID: FW-DIA-010
 - Framework name: Marketing Reality Check
 - Author credit: AID internal skill (the owner's internal skill; canonical source is the pinned internal AID source snapshot, not an external author). External grounding only, not authorship: Rumelt 2011, "The Perils of Bad Strategy" (bad strategy and the strategy kernel); Dunford 2020, "Positioning and Competition" (actual competitive alternatives). No blended attribution.
-- Skill version: v0.13.1 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
+- Skill version: v0.13.2 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
 - Master: Diagnosis – Marketing Reality Check – Framework Master v0.6 (with v0.5 claim contract, v0.6 dependency contract, v0.7 continuation, v0.8 operative corrections and v0.8.1 clarity amendment as additive tabs), Doc 1xDwG4UV4cyfRAiskPcgNd-FyaCL_uAfiXvQEgr2XPLA.
 
 ## F2. Source pin
 
-- Canonical source: complete 55-line AID internal Marketing Reality Check source snapshot. English; no translation. SHA-256 ab3e48f9b66463427cd5d05fb0a5a026e132d48cc2c3e6d30866083d964ea9f1. Snapshot date 2026-12-15 (modified 2026-12-15T00:38:30.391Z); original publication date not asserted. Drive: https://drive.google.com/file/d/1JajTog6MljOgDPF_T4sPN8f9zOQX0lmu/view
+- Canonical source: complete 55-line AID internal Marketing Reality Check source snapshot. English; no translation. SHA-256 ab3e48f9b66463427cd5d05fb0a5a026e132d48cc2c3e6d30866083d964ea9f1. Snapshot date 2026-12-15 (modified 2026-12-15T00:38:30.391Z); original publication date not asserted. Drive: [internal archive reference]
 - Locators: S1 = L12–14 (scoped bet); S2 = L18–27 (roles, alternatives, value, switch); S3 = L31–35 (observations and their scope); S4 = L39–41 (access and economics); S5 = L45–49 (decision and test); recipient/authority = L53–55.
 - Evidence labels: [A] external author (this framework has zero canonical [A] lines); [AID] AID-tagged rule or record; [I] inference or constructed material; [P] practitioner/external grounding reference. Absent evidence is written "not supplied" or "unknown", never filled in.
 - Evidence status: internal practitioner heuristic; no independent superiority or validated causal effect demonstrated. Structural QA is not a mastery score.
@@ -228,6 +228,7 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 ## F9. Internal self-check gate
 
 Before any output of this skill goes to judging, it is checked against F3 (output form and fields), F4 (Q1–Q5 and INV1–INV6, run in full), F5 (no excluded content), F6 (nothing added) and F8 (plain block present, after the framework output, saying the same thing), plus the plain-explanation check above and a full D1–D21 sweep. The result is recorded with the build. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10. Test hooks
 
@@ -277,3 +278,25 @@ This version (v0.13) differs from the version it reverts (v0.12, file skill_v012
 
 ## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.13.1)
 Aligned title and F1 header monotonically to semver v0.13.1 (following settled v0.13 from the 2026-12-21 credit revert, correcting the earlier v0.11.1 title mismatch), replaced all em dashes (U+2014) across both Japanese and English lines with clean punctuation, and added a 4-question Solo-Owner Minimum Intake plus an Unverified & Honesty Gate. All Master rules, exclusions, and earlier amendment notes are preserved untouched.
+---
+
+## Version note (2026-12-27)
+- v0.13.2 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DIA-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Marketing Reality Check / 本当に売れるかの点検
+- **Subject:** Deciding
+- **Core question:** Who pays, and why would they switch to us?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** one line for each person with a say; then three steps into one verdict
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

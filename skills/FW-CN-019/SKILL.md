@@ -3,11 +3,11 @@ name: fw-cn-019-stop-ai-slop-jp
 description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use FW-CN-010."
 ---
 
-# SKILL: FW-CN-019 stop-ai-slop-jp v0.1.4
+# SKILL: FW-CN-019 stop-ai-slop-jp v0.1.5
 
 ## F1 Header block
 
-FW ID: FW-CN-019 | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-019 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
+FW ID: FW-CN-019 | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-019 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the review of one Japanese draft specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -96,6 +96,7 @@ Order: ① まず3行 first; ② the full framework output, unchanged in substan
 ## F9 Internal self-check gate
 
 Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character-exact), F4 (all eight items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 
@@ -128,7 +129,23 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 1. 直したい日本語の原稿（そのまま貼り付け）。
 2. 公開する場所（note、X、メルマガ、LP、店頭POPなど）。
 3. 読む相手と普段の話し方（例：丁寧なです・ます、親しみやすい口調、専門語は避けたい）。
-Rule: never use em dashes (—) in Japanese output, and never invent new facts or numbers while removing AI-slop phrasing.
+Rule: never use em dashes ( - ) in Japanese output, and never invent new facts or numbers while removing AI-slop phrasing.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item Solo-Owner Minimum Intake (raw draft, channel, reader/tone) plus an explicit no-fact-invention and no-em-dash guard for Japanese rewrites. All Master F3 scoring/rewrite rules and prior amendments are preserved untouched.
+---
+
+## Version note (2026-12-27)
+- v0.1.5 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CN-019` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `FW-CN-019` in the AID 249-framework slide index (A text tool: the result is the repaired text). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

@@ -3,7 +3,7 @@ name: fw-dia-016-scenario-planning
 description: Scenario Planning (Schwartz, The Art of the Long View). Builds a small set of plausible futures from a focal decision, splits forces into predetermined elements and critical uncertainties, and tests the decision against every scenario. Use when a decision with a long horizon must be made under genuine uncertainty.
 ---
 
-# FW-DIA-016 Scenario Planning, Skill v1.0
+# FW-DIA-016 Scenario Planning, Skill v1.0.1
 
 Header: FW ID FW-DIA-016. Framework name: Scenario Planning. Author credit: Framework: Scenario Planning (Schwartz, The Art of the Long View, 1991; Shell tradition after Wack). Skill version: v1.2. Master: FW-DIA-016 Master v1.0 (local file master.md in this line; Master Doc ID not supplied, local build only).
 
@@ -51,3 +51,28 @@ Single point forecasting and probability ranking of scenarios; PEST or PESTEL as
 The skill produces only the outputs in the MANDATORY OUTPUT RULES, in the reader order above. No extra sections, no strategy selection, no implementation plan, no tactic brief in front of or in place of the frameworks own output. The plain block is the only chartered addition, under the conditions stated in its section.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v1.0.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DIA-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** Scenario planning / シナリオ・プランニング
+- **Subject:** Deciding
+- **Core question:** What makes our future so hard to read?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** a map of how open and how important each outside change is, then one stem that splits into three futures with the first sign on each branch
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

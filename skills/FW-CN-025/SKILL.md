@@ -3,7 +3,7 @@ name: fw-cn-025-smile-and-scratch-name-test
 description: "Test candidate names with Alexandra Watkins's SMILE and SCRATCH: five qualities a good name has and seven faults that rule it out. Use when a shortlist of names exists and you must choose or drop."
 ---
 
-# FW-CN-025 Skill v0.1.3: SMILE and SCRATCH name tests (AID)
+# FW-CN-025 Skill v0.1.4: SMILE and SCRATCH name tests (AID)
 
 Header block: FW ID FW-CN-025. Framework name: SMILE and SCRATCH name tests. Author credit, exact form: 出典：Alexandra Watkins, SMILE & SCRATCH Test (Eat My Words, eatmywords.com/free-name-evaluation-test, retrieved 2026-12-20) and Hello, My Name Is Awesome, 2nd edition, chapter 1. This test is not an Igor International framework. Skill version v0.1.3. Master: FW-CN-025 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
 
@@ -79,3 +79,28 @@ Runtime self-check (run at the end of every run; the result is recorded with the
 Before any output goes to judging, it is checked against the output specification, the self-check list, the exclusions, the no additions rule, and the reader-layer rules, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CN-025 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CN-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** SMILE and SCRATCH / SMILEとSCRATCHの名前テスト
+- **Subject:** What to say
+- **Core question:** Which name do we keep, fix or drop?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** twelve tests in the author's order, letter by letter, with marks for three names and a decision under each; then one name in full with the proof beside each letter
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

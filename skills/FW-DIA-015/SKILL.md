@@ -3,7 +3,7 @@ name: fw-dia-015-resource-based-view-vrin
 description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use FW-DIA-005."
 ---
 
-# SKILL: FW-DIA-015 Resource-Based View (RBV / VRIN) v0.1.0
+# SKILL: FW-DIA-015 Resource-Based View (RBV / VRIN) v0.1.1
 
 ## F1 Header block
 FW ID: FW-DIA-015. Framework: Resource-Based View (RBV / VRIN). Author credit: Birger Wernerfelt, "A Resource-Based View of the Firm", Strategic Management Journal 5(2), 1984, pp. 171-180; Jay B. Barney, "Firm Resources and Sustained Competitive Advantage", Journal of Management 17(1), 1991, pp. 99-120. Skill version: v0.1.3. Master: FW-DIA-015 Master v1.0 (settled 2026-12-20).
@@ -54,6 +54,7 @@ First the plain conclusion box, second the plain-explanation block, third the fu
 
 ## F9 Internal self-check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 test pack runs against this skill unchanged; the pack is never copied into an output.
@@ -83,3 +84,25 @@ VRIN versus VRIO: kept separate on the Master's face; this skill runs VRIN only 
 - v0.1.0, 2026-12-20: built under the prevention pack from Master v1.0.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DIA-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** VRIN (resource-based view) / VRIN（資源ベースの見方）
+- **Subject:** Know where you stand
+- **Core question:** Can what we have keep us ahead for years?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** a stair of four tests on two ground stones; every yes lifts you one step and a flag says how far that takes you
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

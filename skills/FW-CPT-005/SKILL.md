@@ -3,9 +3,9 @@ name: fw-cpt-005-pact-copy-testing
 description: "Check a planned ad test against PACT, the nine principles for copy testing issued by US agencies in 1982. Use when buying or designing ad research and asking whether the test itself is sound."
 ---
 
-# FW-CPT-005 Skill v1.2.1: PACT (Positioning Advertising Copy Testing, 1982)
+# FW-CPT-005 Skill v1.2.2: PACT (Positioning Advertising Copy Testing, 1982)
 
-Header: FW ID FW-CPT-005. Skill version: v1.2.1. Framework name: PACT. Author credit: PACT (1982), the nine principles issued by 21 United States advertising agencies, reported as Yuspeh (1982), Journal of Advertising 11(4), pp. 3-29, as prescribed by the Master. Master: FW-CPT-005 Master v1.0, settled 2026-12-20 (local master.md in this lane).
+Header: FW ID FW-CPT-005. Skill version: v1.2.2. Framework name: PACT. Author credit: PACT (1982), the nine principles issued by 21 United States advertising agencies, reported as Yuspeh (1982), Journal of Advertising 11(4), pp. 3-29, as prescribed by the Master. Master: FW-CPT-005 Master v1.0, settled 2026-12-20 (local master.md in this lane).
 Source pin: secondary basis only, as pinned in the Master settlement record: S1 Pechmann and Andrews (2010) chapter proof hosted by the FTC, listing the nine principles at PACT (1982, p. 10-27) and adding a tenth separately; S2 Southern Illinois University Office of Scale Research reports TR-93-03 and TR-95-01; S3 Belch and Belch Figure 15.6 as reproduced in course material; S4 publisher and JSTOR metadata for identity only. The 1982 original body is not held; no output claims its wording. Evidence labels used in this skill file only: [secondary] the pins above; [AID] the AID working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to auditing a copy test design against the nine PACT principles. It states on its face that the Master limits the framework to that scope, that the plain explanation block in every output is explanatory and is not the Master's framework content, and that the excluded items named below are not part of this skill.
 
@@ -49,3 +49,28 @@ Solo-owner bridge: if the owner has no formal agency protocol, still audit P1 to
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v1.2.1)
 Normalized skill version to semver v1.2.1 in title and header, and added a 4-item Solo-Owner Minimum Intake plus a plain-language bridge showing solo owners how to write a 2-line advance decision rule (P1/P2) before spending small ad budgets without fabricating vendor protocols. All P1 to P9 audit rules and prior amendments are preserved untouched.
+---
+
+## Version note (2026-12-27)
+- v1.2.2 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CPT-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** PACT (nine rules for ad tests) / PACT（広告テストの9原則）
+- **Subject:** Measuring
+- **Core question:** Can we trust this ad test to decide?
+- **Template slide count:** 5
+- **Visual layout and drawing structure:** nine checks in rows with a dot in one of three columns, so that the bad ones step out of line; then a short table of what to fix
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

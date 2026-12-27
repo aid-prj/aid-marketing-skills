@@ -3,13 +3,13 @@ name: fw-cn-020-doc-coauthoring
 description: "Write a document together with the user in three stages, after Anthropic's doc-coauthoring workflow: gather context, build section by section, test it on a fresh reader. Use for proposals, plans and specifications that others must understand."
 ---
 
-# FW-CN-020 Skill v0.1.3: Anthropic Doc-Coauthoring Workflow (Anthropic)
+# FW-CN-020 Skill v0.1.4: Anthropic Doc-Coauthoring Workflow (Anthropic)
 
 ## F1. Header block
 
 - FW ID: FW-CN-020
 - Framework: Anthropic Doc-Coauthoring Workflow. Originator: Anthropic. A three stage guided workflow for co-authoring a document: context gathering; refinement and structure, section by section; reader testing with a fresh-context reader.
-- Skill version: v0.1.3 (2026-12-20)
+- Skill version: v0.1.4 (2026-12-20)
 - Master: FW-CN-020 Master v1.0 (settled 2026-12-20). Local only;
 
 ## F2. Source pin
@@ -81,3 +81,22 @@ Offer and choice (E1). Meta-context questions, five (E2). Info dumping with cont
 - v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
 Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CN-020` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `FW-CN-020` in the AID 249-framework slide index (A way of working on a document. The result is the document). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+**Self-check gate (terminal PNG verification):**
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.

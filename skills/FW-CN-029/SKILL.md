@@ -3,10 +3,10 @@ name: fw-cn-029-clear-useful-essay
 description: "Audit and revise one essay or article by Paul Graham's advice: is it true, important, new and stated as strongly as it can be, in plain spoken language. Use when a piece is vague, padded or says little."
 ---
 
-# SKILL: FW-CN-029 Writing a Clear, Useful Essay (Paul Graham's published writing advice) v0.1.3
+# SKILL: FW-CN-029 Writing a Clear, Useful Essay (Paul Graham's published writing advice) v0.1.4
 
 ## F1 Header block
-FW ID: FW-CN-029 | Framework: Writing a Clear, Useful Essay, Paul Graham's published writing advice | Author credit: Paul Graham, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-CN-029 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-CN-029 | Framework: Writing a Clear, Useful Essay, Paul Graham's published writing advice | Author credit: Paul Graham, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-CN-029 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Hard rule, on the skill's face: no imitation of Paul Graham's voice or style is required or performed by this skill, ever, including at the user's direct request. This skill teaches his published advice about writing. It does not write in his style, and it judges no piece by its resemblance to his writing.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a useful essay audit and revision record for one draft, specified at F3. The Master limits the framework to auditing and revising one piece against Graham's published advice: the four factor audit, the claim and qualification record, the correctness filter, the spoken language pass, and the simplicity pass, ending in a publish, revise, or do not publish verdict. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and revision steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -56,6 +56,7 @@ Exclusions are surfaced early: what the framework says not to do for this case a
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -81,3 +82,19 @@ Record Field 1 (reader, topic, point, material supplied); if imitation of a name
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.3)
 Bumped version to v0.1.3, added a 4-item Solo-Owner Minimum Intake for rough notes/voice-memo drafts, and added an explicit Unverified & Honesty Gate so unverified stats or claims in rough notes are flagged 未確認 instead of smoothed into authoritative prose. All Master F3 fields, refusal rules, and prior amendments are preserved untouched.
+---
+
+## Version note (2026-12-27)
+- v0.1.4 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-CN-029` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `FW-CN-029` in the AID 249-framework slide index (A text tool: the result is the revised article). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.

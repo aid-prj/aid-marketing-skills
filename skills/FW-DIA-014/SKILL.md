@@ -3,7 +3,7 @@ name: fw-dia-014-5c-analysis
 description: "Describe the situation of one business and one offer on the 5Cs: customer, company, competitor, channel and context, each with evidence. Use as a first overview before a strategy."
 ---
 
-# SKILL: FW-DIA-014 5C Analysis v0.1.0
+# SKILL: FW-DIA-014 5C Analysis v0.1.1
 
 ## F1 Header block
 FW ID: FW-DIA-014 | Framework: 5C Analysis (Customer, Competitor, Company, Channel, Context) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Dolan, Harvard Business School note 9-598-061, 1997, revised 2000) | Skill version: v0.1.3 | Master: FW-DIA-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
@@ -57,6 +57,7 @@ Exclusions are surfaced early: what the framework says not to do for this case a
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
+- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #141414 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -71,3 +72,25 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 Fix the scope: business or offer, the strategy question this analysis feeds, period. Work the customer area first, at a disaggregate level: needs, buying roles, decision process, each with its evidence state. Work the company area against those needs: special competence and the weaknesses bearing on it. Work the competitor area: current and potential rivals for the same needs, with objectives where a reaction is considered. Work the channel area: the partners to enlist for each customer group, their motivation terms as supplied, supplier reliability and lead time against the delivery commitment. Work the context area: dated or sourced factors limiting or opening what is possible, each linked to this business. Move every unevidenced, misplaced, or decision shaped entry to Field 7 with its reason. Write the synthesis from established entries only, then the unresolved items and excluded decisions. No named offer or market means entries stay held and the gap is named. Conflicting facts on one entry hold that entry with the conflict named.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
+---
+
+## Version note (2026-12-27)
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `FW-DIA-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Designed template specification (AID 249-framework slide library):**
+- **Framework:** 5C analysis / 5C分析
+- **Subject:** Know where you stand
+- **Core question:** What's going on around us before we decide?
+- **Template slide count:** 3
+- **Visual layout and drawing structure:** company reaches the customer through partners, a rival reaches for the same customer, the world is a frame around them
+
+**Visual rendering and verification rules:**
+1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
+4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
