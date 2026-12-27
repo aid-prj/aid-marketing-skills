@@ -1,10 +1,11 @@
-# Perception Flow sheet: locked template specification v1.2
+# Perception Flow sheet: locked template specification v1.3
 
-For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.8. Date: 2026-12-27.
+For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.9. Date: 2026-12-27.
+Template v1.3 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25). Template v1.2 (skill v0.2.8, SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`) is kept unchanged beside it.
 Template v1.2 (skill v0.2.8, 2026-12-27): foreground near-black updated to #111111 per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF across all framework sheets). Template v1.1 (skill v0.2.7, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`) is kept unchanged beside it.
 Template v1.1 (skill v0.2.7, 2026-12-27): the 実際／設計／未確認 mark system and its top-left legend are removed from the sheet. The delivered sheet carries finished values only. Template v1.0 (skill v0.2.6, SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f`) is kept unchanged beside it.
 Author of the framework: 音部大輔 (Daisuke Otobe), Coup Marketing Company.
-Template file: `template/perception-flow-sheet.html`, SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`.
+Template file: `template/perception-flow-sheet.html`, SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59`.
 
 This page describes the template. It does not replace it. A sheet is drawn by the file, never from this description.
 
@@ -14,13 +15,12 @@ A4 landscape, 842 x 595 pt, saved as a PNG of 3508 x 2480 pixels (300 dpi). Whit
 
 | Part | Place (x, y, width, height in pt) | What stands there |
 | --- | --- | --- |
-| Head, left | 28, 20, 250, 95 | name of the model, date, colour key. No legend of marks (removed in template v1.1) |
+| Head, left | 28, 20, 250, 95 | name of the model and date. No legend of marks (removed v1.1) and no colour key (removed v1.3, AQ2) |
 | 枠外 block, top right | 290, 18, 524, 103 | heading bar and eight fields, two columns of four |
-| Column heads | y 129 to 138 | 状態, 行動, パーセプション（認識）, 知覚刺激, KPI（確認指標）, メディア／媒体 |
-| Eight state rows | from y 140, each 41.2 high, 3 apart | one row for each state |
+| Column heads | y 127 to 136 | 状態, 行動, パーセプション（認識）, 知覚刺激, KPI（確認指標）, メディア／媒体 |
+| Eight state rows | from y 138, each 50.0 high, 4 apart | one row for each state |
 | Seven stimulus rows | half a row lower, same height | ① stands between rows 1 and 2, ⑦ between rows 7 and 8 |
-| Band 発信の中身 | under the last row, 64 high | eight places in two rows of four |
-| Foot | y 573 and 582 | credit line, and one line that names the band as this plan's own |
+| Foot | y 581 | credit line only (発信の中身 band and its footnote removed in template v1.3, AQ2) |
 
 | Column | x | Width | Look |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ A4 landscape, 842 x 595 pt, saved as a PNG of 3508 x 2480 pixels (300 dpi). Whit
 | メディア／媒体 | 736 | 78 | light grey |
 
 The 枠外 block, left column from the top: ブランド名（ID／版）, キャンペーン名（期間）, 戦略, 地域. Right column: 目的, 目的（人数、回数などの単位で）, 対象となる人たち, 学習の目的.
-The band, first row: 何を伝える？, 誰に？, なぜ伝えたくなる？, いつ、どこで、何をきっかけに？ Second row: 実際にする行動, 伝える手段, KPIと根拠, 確かめる担当.
+The 発信の中身 band was removed from the delivered sheet in template v1.3 (AQ2); all eight State 8 advocacy items remain required in the F3 working record.
 
 ## 2. Colour
 
@@ -48,17 +48,17 @@ Red has one meaning on this page: what the brand does to move the person on. The
 
 ## 3. Type
 
-Noto Sans JP (Noto Sans CJK JP, Hiragino Sans or Yu Gothic where it is missing). Field text 8.5 pt; KPI and band 8 pt; 分母 and 期間 7 pt; printed names 6.8 to 7 pt; foot 6.5 pt; title 15.5 pt. Bold only for the title, column heads, state names, numerals and marks. The type never shrinks to fit.
+Noto Sans JP (Noto Sans CJK JP, Hiragino Sans or Yu Gothic where it is missing). Field text 9.0 pt (AQ8d A4 minimum 8.5 pt); KPI 8.5 pt (minimum 8.0 pt); 分母 and 期間 7.4 pt (minimum 7.0 pt); printed names 6.8 to 7.4 pt; foot 6.8 pt (minimum 6.5 pt); title 15.5 pt. Bold only for the title, column heads, state names, numerals and marks. The type never shrinks to fit.
 
 ## 4. Fields
 
-67 places on the page, all of them filled. The data shape, what goes into each field and its length stand in Section T4 of SKILL.md. Sources of each group:
+59 places on the page (8 frame + 16 state + 35 stimulus), all of them filled. The data shape, what goes into each field and its length stand in Section T4 of SKILL.md. Sources of each group:
 
 | Group | Where it comes from |
 | --- | --- |
 | 枠外 fields, state names, numbering, seven stimuli between eight states | F3 and the Elements list of the skill （B1, §2-2 and 図表2-6) |
 | 枠外 at the top right, over the states | the build order for this template |
-| 発信の中身 | F3, terminal State 8 contract. This project's rule, not the standard form's |
+| 発信の中身 | Removed from the delivered sheet in template v1.3 (AQ2); retained in the F3 working record under the State 8 advocacy contract |
 | 実際／設計／未確認 | not on the sheet from template v1.1. In template v1.0 this came from the state-record pattern of the skill: actual and design kept apart, unknown said openly. That pattern still governs the working record only |
 | Left out of the page, kept in the F3 record | evidence and owner of each state, owner and method of each stimulus KPI, targets, reversal, claim trail |
 
@@ -80,7 +80,7 @@ A change is a new template version, a new SHA-256 here and in Section T8 of SKIL
 
 The delivered sheet is a finished sheet. It states finished values and never the state of the maker's knowledge.
 
-- No 実際／設計／未確認 label stands in any perception cell, and the legend that explained those marks is gone from the top left. The colour key stays.
+- No 実際／設計／未確認 label stands in any perception cell, and the legend that explained those marks is gone from the top left. In template v1.3 (AQ2), the colour key, the 発信の中身 band, and its footnote are also removed from the delivered sheet.
 - No 未確認, 設計 or 実際 label, （案）, （仮説）, 未判定, or Not assessed stands anywhere on the sheet, in any cell, header or footnote.
 - Where a run does not know a value, the sheet is not stamped with that fact. The run establishes the value from the work itself, or the field carries the plan's actual working value (a period is a period, an owner is an owner), with no mark after it. If a value genuinely cannot be set, the template draws nothing, and the run stops and reports the gap in its working record. It does not ship a sheet marked 未確認.
 - The marks may live in the run's internal working record (the F3 records). They never reach the delivered sheet.

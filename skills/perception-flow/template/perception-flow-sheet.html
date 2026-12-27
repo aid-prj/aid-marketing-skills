@@ -5,31 +5,27 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.2 (v1.1 with foreground near-black updated to #111111 per 2026-12-27 palette ruling; skill v0.2.8). A run fills the data block above. It never changes anything below this line.
+// LOCKED TEMPLATE v1.3 (AQ2 2026-12-27: removed 発信の中身 band, band footnote, and top-left colour key; freed space given to 8 state rows, 7 stimulus rows, and type; 59 fields; skill v0.2.9). A run fills the data block above. It never changes anything below this line.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const ROLE={state:INK,behavior:LINE,perception:INK,stimulus:RED,kpi:SOFT,media:SOFT};
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
-const BODY=8.5,LEAD=10.6,SMALL=7,SLEAD=8.8;
+const BODY=9.0,LEAD=11.4,SMALL=7.4,SLEAD=9.2;
 const NUM="①②③④⑤⑥⑦",ABC="abcdefgh",ROM=["i","ii","iii","iv","v","vi","vii"];
 const L={ja:{title:"パーセプションフロー・モデル",sub:"Perception Flow® Model",date:"作成日",
- key:[["その人の状態、行動、受け取り方",INK],["次の状態へ動かすための刺激",RED]],
  frame:"枠外（この計画の目的と範囲）",f:{brand:"ブランド名\n（ID／版）",campaign:"キャンペーン名\n（期間）",strategy:"戦略",area:"地域",purpose:"目的",objective:"目的（人数、回数\nなどの単位で）",target:"対象となる\n人たち",learning:"学習の目的"},
  h:["状態","行動","パーセプション（認識）","","知覚刺激","KPI（確認指標）","メディア／媒体"],s:["現状","認知","興味","購入","試用","満足","再購入","発信"],base:"分母：",win:"期間：",unk:"未確認",
- end:"発信の\n中身",t:{content:"何を伝える？",recipient:"誰に？",motive:"なぜ伝えたくなる？",occasion:"いつ、どこで、何をきっかけに？",behavior:"実際にする行動",channel:"伝える手段",kpi:"KPIと根拠",owner:"確かめる担当"},ev:"根拠：",
- credit:"パーセプションフロー・モデル（標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）§2-2、図表2-6",add:"いちばん下の「発信の中身」は、標準型にはない、この計画書の欄。",
+ credit:"パーセプションフロー・モデル（標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）§2-2、図表2-6",
  hint:{brand:"何のブランド？ 番号と版は？",campaign:"施策の名前と、いつからいつまで？",strategy:"どの戦略にもとづく？",area:"どこで？",purpose:"誰が、何から何へ変わればよい？",objective:"売上の額だけにしない。何人が、何回？",target:"どんな場面の、どんな人たち？",learning:"この計画で何を確かめたい？",
   b:["今は何をしている？","自分の課題に気づいて、何をする？","解き方をどう調べる？","買う、申しこむとは、どの行動？","最初にどう使う？","使ってみて、何をする？","また買うのは、どんな時？","誰に、どう勧める？"],p:["今、どう思っている？ 本人の言葉で","自分の課題だと、どう気づく？ 商品名を知ることではない","何がよさそうで、何が心配？","なぜ、これを選んだ？ 何を期待？","期待とくらべて、どうだった？","期待を超えたのは、どこ？","続ける価値を、どう感じる？","勧めたくなるのは、なぜ？"],
-  st:["何を見せると、自分の課題だと気づく？ 媒体の名前だけは不可","何を見せると、自分の毎日がよくなると分かる？","何を見せると、値段や選び方の心配が消える？","最初に使う時、何を体験してもらう？","何があると、期待より良かったと分かる？","何があると、続ける価値に気づく？","何があると、勧める理由と機会に気づく？"],k:"何が、何人・何回？",m:"どこで届ける？",e:["本当のよさ、体験","どんな相手？","本人にとっての理由","作り話のきっかけは書かない","自分から勧める行動","本人が使う場","数えるもの。根拠は？","役割か名前"]}},
+  st:["何を見せると、自分の課題だと気づく？ 媒体の名前だけは不可","何を見せると、自分の毎日がよくなると分かる？","何を見せると、値段や選び方の心配が消える？","最初に使う時、何を体験してもらう？","何があると、期待より良かったと分かる？","何があると、続ける価値に気づく？","何があると、勧める理由と機会に気づく？"],k:"何が、何人・何回？",m:"どこで届ける？"}},
 en:{title:"Perception Flow® Model",sub:"パーセプションフロー・モデル",date:"Made on",
- key:[["The person: state, action, perception",INK],["The stimulus that moves them on",RED]],
  frame:"Outside the frame: purpose and scope of this plan",f:{brand:"Brand name\n(ID / version)",campaign:"Campaign\n(period)",strategy:"Strategy",area:"Area",purpose:"Purpose",objective:"Objective, in\npeople or counts",target:"Target\npopulation",learning:"Learning\npurpose"},
  h:["State","Behavior","Perception","","Perceptual stimulus","KPI","Media"],s:["Current\nstate","Recognition","Interest","Purchase","Trial","Satisfaction","Repeat\npurchase","Advocacy"],base:"Out of: ",win:"Period: ",unk:"Not assessed",
- end:"What is\npassed on",t:{content:"What do they say?",recipient:"To whom?",motive:"Why would they?",occasion:"When, where, what sets it off?",behavior:"What they actually do",channel:"How it is passed on",kpi:"KPI and evidence",owner:"Who checks it"},ev:"Evidence: ",
- credit:"Perception Flow® Model (standard form): 音部大輔 (Daisuke Otobe), Coup Marketing Company. The Art of Marketing マーケティングの技法 (宣伝会議, 2021), section 2-2 and chart 2-6",add:"The bottom band is this plan's own addition, not part of the standard form.",
+ credit:"Perception Flow® Model (standard form): 音部大輔 (Daisuke Otobe), Coup Marketing Company. The Art of Marketing マーケティングの技法 (宣伝会議, 2021), section 2-2 and chart 2-6",
  hint:{brand:"Which brand? ID, version?",campaign:"Name, from when to when?",strategy:"Based on which strategy?",area:"Where?",purpose:"Who should change, from what to what?",objective:"Not sales alone. How many people, how often?",target:"Which people, in which situation?",learning:"What do we want to find out?",
   b:["What do they do today?","What do they do on noticing it?","How do they look for a way?","Which act counts as buying?","How do they first use it?","What do they do after trying?","When do they buy again?","Whom do they tell, and how?"],p:["What do they think now, in their words?","How do they see it as their own problem?","What looks good? What worries them?","Why this one? What do they expect?","How was it against that?","Where did it beat it?","Why keep going?","What makes them want to tell?"],
-  st:["What shows them the problem is theirs? A channel name alone is no answer","What shows them their own day could be better?","What settles the doubt about price, choice or risk?","What do they go through on first use?","What shows them it beat what they expected?","What shows them it is worth going on?","What gives them a true reason and a moment to tell?"],k:"What, how many?",m:"Where?",e:["A true benefit or experience","What kind of person?","Their own reason","No made-up occasion","A voluntary act","Their own channel","What is counted? Evidence?","Role or name"]}}};
-const KEYS={frame:["brand","campaign","strategy","area","purpose","objective","target","learning"],state:["behavior","perception"],stim:["stimulus","kpi","base","window","media"],end:["content","recipient","motive","occasion","behavior","channel","kpi","evidence","owner"]};
+  st:["What shows them the problem is theirs? A channel name alone is no answer","What shows them their own day could be better?","What settles the doubt about price, choice or risk?","What do they go through on first use?","What shows them it beat what they expected?","What shows them it is worth going on?","What gives them a true reason and a moment to tell?"],k:"What, how many?",m:"Where?"}}};
+const KEYS={frame:["brand","campaign","strategy","area","purpose","objective","target","learning"],state:["behavior","perception"],stim:["stimulus","kpi","base","window","media"]};
 const errs=[];
 // v1.1: the delivered sheet carries finished values only. These marks never stand on it, in any cell, header or footnote.
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
@@ -40,12 +36,11 @@ function check(d){
  const T=L[d.lang];if(!T){say("lang",'must be "ja" or "en"');return}
  const only=(o,ks,p)=>{if(!isObj(o)){say(p,"missing");return false}for(const k of Object.keys(o))if(!ks.includes(k))say(p+"."+k,"this field does not exist on the sheet");
   for(const k of ks){const v=o[k];if(typeof v!="string"||!v.trim())say(p+"."+k,'empty. Write the finished value. The sheet is not drawn with a gap or a mark in its place');else if(/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i.test(v.trim()))say(p+"."+k,"placeholder left in");else if(MARK.test(v))say(p+"."+k,"a disclaimer mark ("+v.match(MARK)[0].trim()+"). The delivered sheet states finished values only: establish the value, or write the plan's working value with no mark; if it cannot be set, no sheet is made and the gap goes in the working record");else if(/\n/.test(v))say(p+"."+k,"line break. The sheet breaks lines itself")}return true};
- for(const k of Object.keys(d))if(!["lang","date","frame","states","stimuli","end"].includes(k))say(k,"this part does not exist on the sheet");
+ for(const k of Object.keys(d))if(!["lang","date","frame","states","stimuli"].includes(k))say(k,"this part does not exist on the sheet");
  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
  if(only(d.frame,KEYS.frame,"frame"))for(const k of ["brand","purpose","objective","target"])if((d.frame[k]||"").trim().match(UNK))say("frame."+k,"this one decides the plan. Without it the plan is held, no sheet is made");
  if(!Array.isArray(d.states)||d.states.length!=8)say("states","exactly 8 states");else d.states.forEach((s,i)=>{only(s,KEYS.state,"states["+(i+1)+"]")});
  if(!Array.isArray(d.stimuli)||d.stimuli.length!=7)say("stimuli","exactly 7 stimuli. Nothing stands after the last state");else d.stimuli.forEach((s,i)=>{if(only(s,KEYS.stim,"stimuli["+(i+1)+"]")&&s.stimulus&&s.stimulus.trim()==(s.media||"").trim()&&!UNK.test(s.stimulus.trim()))say("stimuli["+(i+1)+"].stimulus","only the name of a channel. Write what the person sees or experiences")});
- only(d.end,KEYS.end,"end");
 }
 let g;const font=(z,b)=>{g.font=(b?"700 ":"400 ")+z+"px "+FF},wid=(t,z,b)=>{font(z,b);return g.measureText(t).width};
 const seg=lg=>typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter(lg,{granularity:"word"}):null;
@@ -65,12 +60,11 @@ function cell(path,t,x,y,w,h,o={}){const px=o.px==null?6:o.px,z=o.z||BODY,ld=o.l
 const box=(x,y,w,h,f,s,lw)=>{if(f){g.fillStyle=f;g.fillRect(x,y,w,h)}if(s){g.strokeStyle=s;g.lineWidth=lw;g.strokeRect(x+lw/2,y+lw/2,w-lw,h-lw)}};
 const arrow=(x,y,X,Y,c)=>{const a=Math.atan2(Y-y,X-x),k=5;g.strokeStyle=g.fillStyle=c;g.lineWidth=1.25;g.beginPath();g.moveTo(x,y);g.lineTo(X-k*Math.cos(a),Y-k*Math.sin(a));g.stroke();g.beginPath();g.moveTo(X,Y);for(const q of[-1,1])g.lineTo(X-k*Math.cos(a)+q*2.6*Math.sin(a),Y-k*Math.sin(a)-q*2.6*Math.cos(a));g.closePath();g.fill()};
 const plain=(t,x,y,z,b,c)=>{font(z,b);g.fillStyle=c||INK;g.fillText(t,x,y)};
-const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=140,RH=41.2,RG=3,yr=i=>R0+i*(RH+RG);
+const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=138,RH=50.0,RG=4,yr=i=>R0+i*(RH+RG);
 function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang")=="en"?"en":"ja"):d.lang,T=L[lg],N=T.hint,hc=E?{c:MUTE}:{};SG=seg(lg);
  g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
  // left of the head: name, date, key
  plain(T.title,28,35,15.5,1);plain(T.sub,28,48,9);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,62,8.5);
- T.key.forEach(([t,c],i)=>{box(28,71+i*11.5,8,8,c);plain(t,41,78.3+i*11.5,8)});
  // outside the frame: top right, eight fields
  const fx=290,fy=18,fw=524,fh=103,lw=58,cw=204;box(fx,fy,fw,fh,null,INK,1);box(fx,fy,fw,11,INK);plain(T.frame,fx+6,fy+8.3,7,1,PAPER);
  KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?66:lw,y=fy+11+(i%4)*23;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+6,y);g.lineTo(x+w-6,y);g.stroke()}
@@ -84,13 +78,10 @@ function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang
  for(let i=0;i<7;i++){const y=yr(i)+(RH+RG)/2,m=y+RH/2,s=E?{}:d.stimuli[i];
   arrow(C[3][0]+9,m-16,C[3][0]+9,m+16,INK);plain("("+ABC[i]+")→("+ABC[i+1]+")",C[3][0]+13.5,m-6,7);arrow(C[4][0]-2,m+3,C[3][0]+13,m+3,RED);
   box(C[4][0],y,C[4][1],RH,PAPER,ROLE.stimulus,1.5);cell(E?null:"stimuli["+(i+1)+"].stimulus",E?N.st[i]:s.stimulus,C[4][0],y,C[4][1],RH,{pre:NUM[i],pc:RED,...hc});
-  box(C[5][0],y,C[5][1],RH,ROLE.kpi);cell(E?null:"stimuli["+(i+1)+"].kpi",E?N.k:s.kpi,C[5][0],y,C[5][1],RH,{pre:"("+ROM[i]+").",z:8,ld:9.8,gap:lg=="ja"?"　":"   ",tail:E?[T.base+"　　",T.win]:[T.base+s.base,T.win+s.window],...hc});if(!E){drawn["stimuli["+(i+1)+"].base"]=s.base;drawn["stimuli["+(i+1)+"].window"]=s.window}
+  box(C[5][0],y,C[5][1],RH,ROLE.kpi);cell(E?null:"stimuli["+(i+1)+"].kpi",E?N.k:s.kpi,C[5][0],y,C[5][1],RH,{pre:"("+ROM[i]+").",z:8.5,ld:10.4,gap:lg=="ja"?"　":"   ",tail:E?[T.base+"　　",T.win]:[T.base+s.base,T.win+s.window],...hc});if(!E){drawn["stimuli["+(i+1)+"].base"]=s.base;drawn["stimuli["+(i+1)+"].window"]=s.window}
   box(C[6][0],y,C[6][1],RH,ROLE.media);cell(E?null:"stimuli["+(i+1)+"].media",E?N.m:s.media,C[6][0],y,C[6][1],RH,{...hc})}
- // the last state: what is passed on
- const ty=yr(8)+4,th=30.5,tk=["content","recipient","motive","occasion","behavior","channel","kpi","owner"];box(C[0][0],ty,C[0][1],2*th+3,INK);T.end.split("\n").forEach((t,j,a)=>plain(t,C[0][0]+8,ty+th+5+(j-(a.length-1)/2)*12,9.5,1,PAPER));
- tk.forEach((k,i)=>{const w=177,x=106+(i%4)*w,y=ty+Math.floor(i/4)*(th+3);box(x,y,w-(i%4==3?0:3),th,PAPER,LINE,1);plain(T.t[k],x+6,y+8.6,6.8,0,MUTE);const v=E?N.e[i]:k=="kpi"?d.end.kpi+(lg=="ja"?"　":"  ")+T.ev+d.end.evidence:d.end[k];cell(E?null:"end."+k,v,x,y+9,w-3,th-9,{z:8,ld:9.7,...hc})});
- plain(T.credit,28,573.5,6.5,0,MUTE);plain(T.add,28,582.5,6.5,0,MUTE);
- if(E)return;if(wid(T.credit,6.5)>786)say("credit","font problem: the credit does not fit");
+ plain(T.credit,28,581,6.8,0,MUTE);
+ if(E)return;if(wid(T.credit,6.8)>786)say("credit","font problem: the credit does not fit");
 }
 (async()=>{let d=null,bad=0;try{d=JSON.parse(document.getElementById("data").textContent)}catch(x){say("data","not valid JSON: "+x.message);bad=1}
  try{await document.fonts.ready}catch(x){}

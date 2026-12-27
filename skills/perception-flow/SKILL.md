@@ -2,20 +2,20 @@
 name: perception-flow
 legacy_id: FW-JO-001
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.8"
+version: "0.2.9"
 ---
 
-# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.8
+# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.9
 
 ## F1 Header block
 
 - FW ID: FW-JO-001
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.8 (2026-12-27; foreground near-black updated to #111111, template v1.2, T5 heading fixed to eight checks, and T9 working-record guard added; see Section T8, Section T9 and the Changelog. 0.2.7: 2026-12-27; the disclaimer marks removed from the delivered sheet and the locked template, template v1.1, see Section T9 and the Changelog. 0.2.6: 2026-12-27; the locked sheet and its completion condition added on the 0.2.3 text, see Section T and the Changelog. 0.2.3: 2026-12-20; reader-order patch on 0.2.0, built with Master v1.2; 0.2.0 was rebuilt onto the book's eight-stage standard form with Master v1.1, see the Changelog)
+- Skill version: 0.2.9 (2026-12-27; AQ2: removed 発信の中身 band, band footnote, and top-left colour key from delivered sheet, template v1.3, 59 fields, freed space given to rows and type, eight State 8 advocacy items retained in F3 working record; see Section T4, T5, T8, T9 and the Changelog. 0.2.8: 2026-12-27; foreground near-black updated to #111111, template v1.2, T5 heading fixed to eight checks, and T9 working-record guard added; see Section T8, Section T9 and the Changelog. 0.2.7: 2026-12-27; the disclaimer marks removed from the delivered sheet and the locked template, template v1.1, see Section T9 and the Changelog. 0.2.6: 2026-12-27; the locked sheet and its completion condition added on the 0.2.3 text, see Section T and the Changelog. 0.2.3: 2026-12-20; reader-order patch on 0.2.0, built with Master v1.2; 0.2.0 was rebuilt onto the book's eight-stage standard form with Master v1.1, see the Changelog)
 - Master: FW-JO-001 Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
-- Locked sheet: `template/perception-flow-sheet.html`, template v1.2, specified in `template-spec.md`. Its use is fixed in Section T.
+- Locked sheet: `template/perception-flow-sheet.html`, template v1.3, specified in `template-spec.md`. Its use is fixed in Section T.
 
 ## COMPLETION CONDITION (read this first)
 
@@ -242,7 +242,7 @@ The book's standard form （標準型， 図表2-6) as one landscape page: the �
 | `stimuli[].kpi` | (i). to (vii)., what is counted, with its unit | 26 |
 | `stimuli[].base`, `stimuli[].window` | 分母 （out of whom) and 期間 （over what period) | 12 each |
 | `stimuli[].media` | media／carrier, chosen after the stimulus | 18 |
-| `end.*` | the terminal contract of State 8: what is passed on, to whom, why, when and where and what sets it off, the actual behavior, the channel, the KPI, its evidence, the owner | 38 each; `kpi` and `evidence` share one place |
+| `end.*` | Removed from the delivered sheet in v0.2.9 / template v1.3 (AQ2; 59 fields on sheet). The eight State 8 advocacy contract items stay required in the F3 working record only. | Working record only |
 
 Rules for the words:
 
@@ -257,7 +257,7 @@ Rules for the words:
 1. The file exists, opens, and is 3508 x 2480 pixels.
 2. The 枠外 block stands at the top right with all eight fields filled.
 3. Eight states and seven stimuli are there, each stimulus between its two states, and none after 発信.
-4. The band 発信の中身 has all eight places filled.
+4. Updated in v0.2.9 (AQ2): no 発信の中身 band, no band footnote, and no top-left colour key stand on the delivered sheet; all 59 remaining places are filled (the eight State 8 advocacy items stay in the F3 working record).
 5. Every field says what its record says. Read them one by one against the records.
 6. Nothing is cut, laid over something else or unreadable, and the only colour is the red of the stimuli.
 7. The credit line at the foot is whole.
@@ -271,22 +271,22 @@ Report `BLOCKED/INCOMPLETE` and name the reason when the template file is not th
 
 ### T7. What is the book's and what is not
 
-The eight states, the seven stimuli between them, the frame-outside fields and the numbering 1. to 8., (a). to (h)., ① to ⑦ and (i). to (vii). are the standard form's. The band 発信の中身, the marks 実際／設計／未確認, the colours, the measures and the short prompts on the empty sheet are this project's, and the sheet itself says so for the band. Never present them as the author's. [v0.2.7: the marks 実際／設計／未確認 named here are no longer on the sheet (Section T9).]
+The eight states, the seven stimuli between them, the frame-outside fields and the numbering 1. to 8., (a). to (h)., ① to ⑦ and (i). to (vii). are the standard form's. The band 発信の中身, the marks 実際／設計／未確認, the colours, the measures and the short prompts on the empty sheet are this project's, and the sheet itself says so for the band. Never present them as the author's. [v0.2.7: the marks 実際／設計／未確認 named here are no longer on the sheet (Section T9).] [v0.2.9 (AQ2): the band 発信の中身, its footnote, and the top-left colour key are removed from the delivered sheet; the eight State 8 advocacy items stay in the F3 working record.]
 
 ### T8. Changing the template
 
-A run never changes it. A change is a new template version with a new skill version. Template v1.2 (skill v0.2.8) has the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
+A run never changes it. A change is a new template version with a new skill version. Template v1.3 (skill v0.2.9, AQ2) has the SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59` (pending check against the official Perception Flow template from 『The Art of Branding』, released 2026-12-25). Template v1.2 (skill v0.2.8) had the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e` and is kept unchanged in its own archive. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
 
 ### T9. The delivered sheet carries finished values only (added in v0.2.7, 27 December 2026)
 
 The owner's ruling of 27 December 2026: no disclaimers on the Perception Flow sheet. A delivered sheet states finished values, never the state of the maker's knowledge. This section governs the delivered sheet: the PNG drawn by the locked template, and every delivered copy of it. It is a marks fix at the template and output layer only. The locked layout, the colours, the credit lines and the framework content are unchanged.
 
-1. No mark system on the delivered sheet. No 実際／設計／未確認 label in the perception cells, and no legend explaining those marks at the top left. The colour key at the top left stays.
+1. No mark system on the delivered sheet. No 実際／設計／未確認 label in the perception cells, and no legend explaining those marks at the top left. In v0.2.9 / template v1.3 (AQ2), the colour key at the top left, the 発信の中身 band, and its footnote are also removed from the delivered sheet.
 2. No 未確認, 設計 or 実際 label, （案）, （仮説） or 未判定 anywhere on the delivered sheet, in any cell, header or footnote. Not assessed is not written on the sheet either.
 3. Where a run does not know a value, the sheet is not stamped with that fact. The run either establishes the value from the work itself, or the field carries the plan's actual working value: a period is a period, an owner is an owner, written with no mark after it. If a value genuinely cannot be set, the run stops, draws no sheet, and reports the gap in its working record. It does not ship a sheet marked 未確認.
 3a. Working-value guard (added in v0.2.8, 2026-12-27): where a delivered sheet uses a plan's working value, the internal working record still records explicitly that the value is not established.
 4. The marks may live in the run's internal working record, where the F3 records, the Procedure and the record patterns keep actual and design apart and say what is not known. They never reach the delivered sheet.
-5. The sheet data carries no `mark` field. Template v1.2 (from v1.1) refuses a `mark` field and refuses any value that carries one of these marks, and saves no picture while one stands.
+5. The sheet data carries no `mark` field. Template v1.3 (from v1.1/v1.2) refuses a `mark` field and refuses an `end` block and refuses any value that carries one of these marks, and saves no picture while one stands.
 6. Check 8 of T5 is run on the PNG itself: look over every cell, the head and the foot for any of these marks.
 
 Rule 5 record, lines that conflict with this section and are left as written, scoped to the working record:
@@ -319,6 +319,8 @@ These three patterns bind the prose records the Procedure produces. They state, 
 EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 perception/recognition （認識／パーセプション）; EL4 perceptual stimulus （知覚刺激）; EL5 media/carrier （メディア／媒体）; EL6 KPI/checks (KPI). The book's standard-form display （図表2-6): the 枠外 frame (brand, campaign, strategy; purpose, area, target population, learning purpose) over eight states, 1 現状， 2 認知， 3 興味， 4 購入， 5 試用， 6 満足， 7 再購入， 8 発信 (terminal advocacy), with stimuli ① to ⑦ between adjacent states only.
 
 ## Changelog
+
+- v0.2.9 (2026-12-27): AQ2 template cleanup. Removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields on the delivered sheet), the band footnote, and the top-left colour key from `template/perception-flow-sheet.html` (template v1.3, SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59`), `template-spec.md`, `sheet-data.example.json`, and `SKILL.md`. Freed vertical space is given to the 8 state rows (50.0 pt high, 4 pt gap), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy contract items stay required in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25).
 
 - v0.2.8 (2026-12-27): palette alignment and working-record guard. Updated foreground near-black to #111111 across the locked template (template v1.2, SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e`), template-spec.md, and SKILL.md per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF). Fixed Section T5 heading from seven to eight checks. Added Section T9 item 3a guard: where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established. Left Q2 items (発信の中身 band, foot note, top-left colour key) unchanged while open.
 
