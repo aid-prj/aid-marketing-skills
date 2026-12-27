@@ -3,14 +3,14 @@ name: positioning-statement
 legacy_id: FW-POS-003
 description: "Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, \"what are we, in one sentence\", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged)."
 metadata:
-  version: "1.5.4"
+  version: "1.5.5"
 ---
 
 # Positioning Statement (Calder 2010)
 
 name: fw-pos-003-positioning-statement
 description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
-version: 1.5.3
+version: 1.5.5
 master_doc: FW-POS-003 | Positioning Statement (Calder 2010) | Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 FW-POS-003 Positioning Statement (AID)
 
@@ -284,9 +284,18 @@ A run of `FW-POS-003` is **NOT complete** until the filled framework template be
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#141414`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#141414` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
