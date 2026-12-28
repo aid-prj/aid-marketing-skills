@@ -1,14 +1,14 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.4.0"
+version: "0.7.0"
 description: "Write the full text of a long Japanese article for note (framework-backed or non-framework corporate owned-media), consuming editorial-narrative-arc-ja (selectable Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative governing order) and japanese-note-channel Mode 1 spec, verifying the two-tier title gate (28 to 32 full-width SEO front-load / <=45 Note display), and handing off to japanese-note-channel Mode 2 plus the locked C6 editorial chain (geo-writing-for-ai-answers -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja -> publishing-qa)."
 ---
 
 # note Long-Form Articles (JA)
 
 ## F1 Header block
-Skill slug: note-long-form-article-ja | Skill: note long-form articles, Japanese | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.4.0 (2026-12-29; wired the generic Brand Voice & House Style input and the universal Note editorial standards, Sections A to J; 2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 selectable prose story modes Arc A 4-beat Framework and Arc B 5-beat Case Study while preserving Non-narrative governing order, supplied Mode 1 headings, single-case causal ceiling, and prose-first boundary with business-manga-explainer-ja) | Master: note-long-form-article-ja Master v1.0 (2026-12-20) + v0.2.0 voice-contract alignment (2026-12-28).
+Skill slug: note-long-form-article-ja | Skill: note long-form articles, Japanese | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.7.0 (2026-12-29; added the Rich-Media 7-Point Asset Check, Note editor constraints, Editorial Checks EC1 to EC5, the Optional Book Recommendation Card Module, and the explicit agentic checks, with QC items QN14 to QN18; 2026-12-29;2026-12-29; added Strategy- and Framework-Driven Visual Architecture with the mandatory Objective-Driven Visual Decision Plan, Visual Objective, alt text, and Markdown twin per included visual, the generic Brand Palette / Visual Style input, a broadened media menu, the 3-Part Dual-Audience Quality Bar, and QC items QN10 to QN13, with no numeric media quota; 2026-12-29; added mandatory verbatim starter cold-run proof with HOLD: Cold Run Required, starter structural integrity, single 3-line starter preview, and starter-linked closing CTA, with QC items QN7 to QN9; 2026-12-29; wired the generic Brand Voice & House Style input and the universal Note editorial standards, Sections A to J; 2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 selectable prose story modes Arc A 4-beat Framework and Arc B 5-beat Case Study while preserving Non-narrative governing order, supplied Mode 1 headings, single-case causal ceiling, and prose-first boundary with business-manga-explainer-ja) | Master: note-long-form-article-ja Master v1.0 (2026-12-20) + v0.2.0 voice-contract alignment (2026-12-28).
 Scope statement: this skill produces only the seven-field long-form article craft output at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as writing and checking steps. Boundary: `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec) supplies the locked article form, evidence grounding, final title, opening 120-character lock, and headings outline BEFORE this skill drafts the body; this skill takes those Mode 1 inputs unchanged and never silently re-decides them, while verifying the reconciled two-tier Japanese title-length gate (SEO search title primary query front-loaded within 28 to 32 full-width characters; Note display headline <=45 Japanese characters). After drafting, this skill hands the finished body to `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record) and into the locked downstream C6 editorial sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `output-quality-reader-simulator-ja` -> `publishing-qa`. Voice and formatting guardrails (register, pronoun, bolding, list limits, punctuation, and CTA permission or ban) defer strictly to the active brand voice contract built with `voice-system-builder`. This skill owns the governing order, section building, phone-width rhythm and re-entry, one running example, evidence lanes inside the body, figure callouts and plain-line tables in the body, the contract-compliant written ending, and the explicit Field 6 value-test gate on every article.
 
 ## F2 Source pin
@@ -30,7 +30,7 @@ Field 6. Value-test gate, explicit for this article: what this written body give
 
 Field 7. Craft handoff: what is handed downstream and its state: (1) to `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist), the finished body in Field 2 ready for Fields 5 to 7 (eyecatch/figures, magazine and hashtag plan under publication hold, and value/verification record), with the Mode 1 specification inputs used unchanged listed (final title plus two-tier title check note: 28 to 32 full-width SEO front-load and <=45 Note display headline, article form, opening 120-character lock, headings outline) and any input that was not supplied named; (2) to downstream C6 Japanese editorial and QA skills in strict locked sequence matching `seo-writing-ja` Field 5: `geo-writing-for-ai-answers` (AI-answer citation readiness) -> `stop-ai-slop-jp` (AI-tell review, MUST run before line editing) -> `line-editing-ja` (native Japanese line edit against the active brand voice contract) -> `fact-checking-ja` (primary-source, numeric, quotation, and Japan regulatory check) -> `publishing-qa` (final release decision); (3) to the article production waterfall, the remaining gates this body is ready for, with no waterfall verdict claimed by this skill; every gap, unconfirmed source, and framework point left open, named with its owner and next check; and one sentence on what this run does not do (it does not silently rewrite a supplied Mode 1 title or specification field, does not run `geo-writing-for-ai-answers`, `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, or `publishing-qa` as separate passes, does not produce a figure, and does not publish, post, reserve, or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「note-long-form-article-ja note Long-Form Articles (JA)」v0.4.0、2026-12-29。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「note-long-form-article-ja note Long-Form Articles (JA)」v0.7.0、2026-12-29。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -81,8 +81,11 @@ Before drafting the full Japanese Note article body, verify the following inputs
 2. **Primary-source evidence dossier:** completed framework run with certainty label OR verified primary-source citations with dates, sample/scope limits, and exact figures (any unverified figure marked `未確認` in the working record and excluded from settled claims).
 3. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints), supplied and dated.
 4. **Active brand voice contract and editorial arc selection:** locked register, bold/CTA rules, corporate Japanese marketer audience (zero bakery/local-shop/SMB drift), and `editorial-narrative-arc-ja` mode selection.
+5. **For an article that teaches a prompt, starter, or workflow: the cold-run record of this article's own starter,** with the exact starter text that was run and its verbatim output. If this record is missing, stop and return **`HOLD: Cold Run Required`** and do not draft. Never fill the gap with invented, narrated, or hypothetical output (A5, F7).
 
-If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing source or Mode 1 input before writing Field 2.
+6. **Strategy, Deliverable Objective, and Target CTA for the Objective-Driven Visual Decision Plan:** the supplied strategy record, and the locked deliverable objective and target CTA from the upstream deliverable objective and CTA definition step. Also the **Brand Palette / Visual Style** input when the plan includes any in-body visual. If Strategy, Deliverable Objective, or Target CTA is missing, stop and return **`HOLD: Research Required`** naming it before building the plan.
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing source or Mode 1 input before writing Field 2. For input 5, the hold is **`HOLD: Cold Run Required`**.
 
 ## Must-Follow Task-First Structure, Verifiability, Zero-Pipe-Table, and Book Commentary Rules (v0.3.2, 2026-12-28)
 1. **Task-First Title and Opening Structure:**
@@ -101,6 +104,9 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
 ## Changelog (v0.4.0)
 - v0.3.2 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded task-first title pairing, first-3-lines conclusion above Note native TOC, explicit Fact vs. Reconstruction disclosure, dated primary-source citation box, plain-text copyable appendix under every visual, zero-pipe-table rule for decision matrices and filled Brand Holotype Model reconstructions, cross-surface companion worksheet handoff, and Kind 8 selector-viewpoint book commentary standard; normalized body skill IDs to canonical kebab-case slugs.
 - v0.4.0 (2026-12-29): Wired the generic Brand Voice & House Style specification as a mandatory upstream Tone & Manner input alongside the japanese-note-channel Mode 1 specification; folded the universal, brand-agnostic Note editorial standards, Sections A to J, into the Mandatory Output Rules and QC Gate, with STOP: FAIL on a single FAIL in Section A, B, F, or G; set precedence so captions, alt text, created-scene labels, and disclosure sentences stay out of the reader-facing body; closing line taken only from the Brand Voice & House Style specification when supplied.
+- v0.5.0 (2026-12-29): Added F7, requiring at least one verbatim excerpt of the article's own starter cold-run output for any article that teaches a prompt, starter, or workflow, with `HOLD: Cold Run Required` when the cold-run record is missing; extended G3 with starter structural integrity (count parity, zero undefined external references inside the block, missing-data fallback hints, parity with the tested run); de-duplicated C2 and G4 so the 3-line starter preview appears exactly once per article; extended H1 and I4 so the closing first action is copying and running the starter block; added QC items QN7 to QN9.
+- v0.7.0 (2026-12-29): Added the Rich-Media 7-Point Asset Check to the Objective-Driven Visual Decision Plan (why needed, primary source, video timestamp, rights and attribution, placement, 390px readability, PC readability) and the Note editor constraints (no Markdown tables in the editor, blank line under the cover image, no body text in caption fields); made the agentic part of the 3-Part Dual-Audience Quality Bar explicit (PNG plus SHA-256-bound Markdown twin, fresh-AI image-alone readability check, executable starter prompt); added Editorial Checks EC1 to EC5 (lead with the problem, outline testable from headings alone, big-idea 3-sentence gate, primary live links plus framework author credit, 24h and 72h post-publish checks); added the Optional Book Recommendation Card Module with generic [AFFILIATE_TAG] and [BRAND_DISPLAY_NAME] slots, full URL format, fixed placement and order, hard bans, and post-save, 375px, and desktop checks; added QC items QN14 to QN18. No numeric media quota. Restructured the standard into Objective-Based Principles under six pillars (Immediate Comprehension and Structural Clarity; Earned Proof and Visual Understanding; Dual-Audience Utility; Trust and Intellectual Honesty; Deepening the Journey Without Friction; Platform-Fit Delivery and Independent Verification), each stating Reader/Agent Objective, Why it exists, and Derived Execution, with QC items mapped to pillars.
+- v0.6.0 (2026-12-29): Added Strategy- and Framework-Driven Visual Architecture: a mandatory Objective-Driven Visual Decision Plan derived top-down from Strategy, Framework, Deliverable Objective, and Target CTA, recording a yes or no decision with its reason for every key framework concept and CTA friction point; every included visual declares its Visual Objective, placement anchor, alt text, and clean Markdown twin, styled only from the generic Brand Palette / Visual Style input; decorative and quota-filling visuals are forbidden; QC items QN10 to QN12 fail on a missing plan or an unrendered or incomplete planned visual, never on a raw numeric count, so a justified zero-visual plan passes; Field 7 handoff carries the plan to packaging and to publishing-qa; broadened the media menu to custom diagrams and charts, slide outputs that passed a slide quality review, verified and attributed web reference images (HOLD: Research Required when provenance is unverified), and platform-supported video embeds with a text summary; added the 3-Part Dual-Audience Quality Bar (aesthetically pleasing, intellectually pleasing, agentically functional) as QC item QN13.
 
 
 ## Brand Voice & House Style Input (v0.4.0, 2026-12-29)
@@ -137,7 +143,7 @@ These rules govern the reader-facing Note body in Field 2. They are universal an
 
 ### C. Opening
 - C1 The first 300 characters contain, in this order: the reader's concrete problem in a work scene, and what the reader will be able to do by the end. Brand self-introduction, definitions, and framework names do not appear in the first 300 characters. FAIL: opening with the product, a definition, a framework name, or a general statement about AI.
-- C2 The starter is previewed in the opening section: at most 3 short lines naming what to paste, what comes back first, and what the final output is. The preview matches the starter block in substance (collation check). FAIL: no preview, or a preview promising a return the starter does not produce.
+- C2 The starter is previewed in the opening section: at most 3 short lines naming what to paste, what comes back first, and what the final output is. The preview matches the starter block in substance (collation check). FAIL: no preview, or a preview promising a return the starter does not produce. Single-preview rule (v0.5.0): the 3-line starter preview (what to paste, what comes back first, final output) appears exactly once per article. If the starter block begins within the first 40 percent of the article, the preview is the 3 lines immediately before the block (G4), and the opening preview (C2) is omitted or replaced by one jump sentence that does not repeat the 3 lines. If the starter block begins after the first 40 percent, the opening preview (C2) is the one preview, and the lines immediately before the block point back to it without repeating the 3 lines. Check: count preview triplets; more than 1 FAILS, and 0 FAILS for an article with a starter block.
 - C3 No textbook connectors and no lecture openers, zero hits by grep: "なぜなら", "したがって", "言い換えれば", "いかがでしたでしょうか", "ではないでしょうか" as a paragraph opener more than once, "皆さん", "今回は". PASS: 0 hits for the first five; at most 1 rhetorical question in the opening section.
 
 ### D. Headings, bolding, emphasis
@@ -157,16 +163,21 @@ These rules govern the reader-facing Note body in Field 2. They are universal an
 - F4 No time or speed claims without a measurement in the source index: zero hits for patterns such as "5分で", "3分で", "30秒で" used as a promise about the reader's work. PASS: durations appear only as measured facts inside quoted outputs. FAIL: a duration used as a selling point.
 - F5 Percentages compare like with like: the same item set, the same denominator, before and after. FAIL: a changed denominator, or a shortening percentage presented as a quality result.
 - F6 No outcome promises: zero hits for result-guarantee phrasing in the writer's voice (伸びます, 改善します, 取り戻せます as assertions about the reader's business). Hopes are written as the reader's aim. FAIL: 1 or more unqualified outcome assertions.
+- F7 Verbatim output proof (v0.5.0): an article that teaches a prompt, starter, or workflow MUST include at least one verbatim excerpt of that starter's own cold-run output, shown as a blockquote and collated under F3. Narrated, hypothetical (もし...場合), or internal QA-record descriptions do not satisfy this rule. The cold run must be real; never fill the gap with invented output (A5). If the cold-run record of this article's own starter is missing, return `HOLD: Cold Run Required` and do not draft. FAIL: a prompt-teaching article with zero verbatim cold-run excerpts, or an excerpt that is narrated, hypothetical, or not collated.
 
 ### G. The starter (the copy-paste block)
 - G1 Exactly one starter block per article, in a single code block, at most 15 lines, with at most 2 fill-in placeholders.
 - G2 The starter appears in full no later than the 40 percent point of the article, or the opening preview (C2) plus a jump line in the opening section points to it. FAIL: the only usable asset sits after the 70 percent point.
-- G3 The starter is self-contained: pasted alone into the reader's usual AI tool, it runs without any other part of the article. It contains the input the reader writes (3 to 5 lines, placeholders for confidential values), a stop condition (what must come back first when facts are missing), and the named final output.
-- G4 The 3 lines immediately before the block state what to paste, what comes back first, and what the final output is, matching what the block actually produces (collation against a cold run log kept in the quality record). FAIL: a described return that a cold run does not produce first.
-- G5 A sample return may be shown only as a verbatim cold-run output collated under F3. Invented sample returns FAIL, with or without a label.
+- G3 The starter is self-contained: pasted alone into the reader's usual AI tool, it runs without any other part of the article. It contains the input the reader writes (3 to 5 lines, placeholders for confidential values), a stop condition (what must come back first when facts are missing), and the named final output. Starter structural integrity (v0.5.0), each checked inside the block:
+  - Count parity: if the block declares a number of outputs or steps (次の3点, 3ステップ), the number of listed items that follow equals that number. FAIL: a declared count that differs from the listed items.
+  - Zero undefined references: every named procedure, step list, or framework invoked inside the block is defined inside the block. A reference defined only elsewhere in the article FAILS.
+  - Missing-data fallback hint: every reader-filled placeholder carries, inside the block, what to write when the data is not at hand (for example 未確認可, 不明, 不明でよい, 未確認は「未確認」と記入), or the block states one such rule covering all placeholders. FAIL: a placeholder with no fallback hint and no block-level fallback rule.
+  - Parity with the tested run: the starter shown to readers is the starter that produced the quoted cold-run output (F7), or differences are listed in the quality record. FAIL: a shown starter that differs from the cold-run starter with no listed differences.
+- G4 The 3 lines immediately before the block state what to paste, what comes back first, and what the final output is, matching what the block actually produces (collation against a cold run log kept in the quality record). FAIL: a described return that a cold run does not produce first. Single-preview rule (v0.5.0): these 3 lines are the one preview when the starter block begins within the first 40 percent of the article; otherwise they point back to the opening preview without repeating the 3 lines (C2). The 3-line preview appears exactly once per article.
+- G5 A sample return may be shown only as a verbatim cold-run output collated under F3. Invented sample returns FAIL, with or without a label. For an article that teaches a prompt, starter, or workflow, F7 makes at least one such verbatim excerpt mandatory.
 
 ### H. Closing
-- H1 The closing section adds no new claim, number, case, or framework. It restates the one action the reader takes first, and why it matters, in at most 5 sentences.
+- H1 The closing section adds no new claim, number, case, or framework. It restates the one action the reader takes first, and why it matters, in at most 5 sentences. Closing returns to the starter (v0.5.0): for any article with a starter block, the closing section's one first action is copying and running that starter block, named by its position (for example 前半の開始ブロック, 上の手順ブロック). A closing whose first action is writing by hand, reflecting, or a general principle, without pointing to the starter, FAILS.
 - H2 If the Brand Voice & House Style specification supplies the brand's closing line, that line appears exactly once, character for character, as the final line. If no closing line is supplied, the closing ends on its last restatement sentence and no closing line is invented. Any retired closing line, any variant of a supplied closing line, and any free or for-everyone introduction FAIL on sight.
 - H3 No engagement asks in the body or closing: no requests for likes, follows, comments, or clicks. The locked closing line, when supplied, remains the final line of the body; internal cross-links or footers are packaging handled in Mode 2 and never follow it inside the body.
 
@@ -174,7 +185,7 @@ These rules govern the reader-facing Note body in Field 2. They are universal an
 - I1 Verbatim overlap: no sentence of 30 or more characters appears in two articles of the set, except a supplied closing line and shared core lines of a starter that two articles intentionally share by design and name as shared in the quality record. Check: sentence-level diff. FAIL: a reused evidence quote, conclusion paragraph, or case narrative.
 - I2 One main case per article, and cases do not repeat across the set. The same verification case is the main case of only one article; others may reference its conclusion in at most 1 sentence.
 - I3 A master story article may preview later articles' topics in at most 150 characters each, with no figures, no full procedure, and no evidence sections for those topics. A master story that fully treats a later slot's topic FAILS both articles.
-- I4 Series articles that are not about the brand's own procedure must still end with the same starter discipline (Section G) applied to their own topic, and may not rely on a closing line alone as their connection to the set.
+- I4 Series articles that are not about the brand's own procedure must still end with the same starter discipline (Section G) applied to their own topic, and may not rely on a closing line alone as their connection to the set. The H1 closing rule applies here too: the closing first action is copying and running that article's own starter block.
 
 ### J. Length and Ship gate
 - J1 Body length inside the brief's range; default 3,500 to 5,500 Japanese characters excluding the starter block and headings. An article over the range FAILS regardless of quality scores. A shorter depth floor set elsewhere in this skill applies only when the brief explicitly selects that range.
@@ -183,9 +194,180 @@ These rules govern the reader-facing Note body in Field 2. They are universal an
 - Ship verdict line recorded in Field 7: `SHIP: PASS` only when J2 is met; otherwise `STOP: FAIL` with every failed rule ID.
 
 ### QC Gate additions (recorded with the build, never shown in output)
-- QN1. Brand Voice & House Style specification and Mode 1 specification supplied, dated, and recorded in Field 1, or `HOLD: Research Required` returned.
-- QN2. Sections A and B: grep counts for A1 and A2 are 0, no inline caption or alt text, paragraph, blank-line, heading, list, table, and quote counts within B1 to B7.
-- QN3. Section C: first 300 characters carry problem, payoff, and starter preview in order.
-- QN4. Section D and E: bold count at most 5, dash, exclamation, emoji, and hashtag counts 0, voice unified.
-- QN5. Sections F and G: numeral index and verbatim collation signed, exactly one starter of at most 15 lines and at most 2 placeholders by the 40 percent mark.
-- QN6. Sections H, I, and J: closing at most 5 sentences with no new ideas and the supplied closing line only if provided, series checks run when a set exists, length within range, and the Ship verdict line recorded.
+- QN1. [All pillars (input gate)] Brand Voice & House Style specification and Mode 1 specification supplied, dated, and recorded in Field 1, or `HOLD: Research Required` returned.
+- QN2. [Pillar 1 (Section B rhythm and empty blocks), Pillar 4 (Section A disclaimers and production talk)] Sections A and B: grep counts for A1 and A2 are 0, no inline caption or alt text, paragraph, blank-line, heading, list, table, and quote counts within B1 to B7.
+- QN3. [Pillar 1] Section C: first 300 characters carry problem, payoff, and starter preview in order. When the single-preview rule places the one preview immediately before the starter block (C2, G4), the opening carries problem and payoff, plus at most one jump sentence that does not repeat the 3 lines.
+- QN4. [Pillar 1] Section D and E: bold count at most 5, dash, exclamation, emoji, and hashtag counts 0, voice unified.
+- QN5. [Pillar 4 (Section F evidence), Pillar 3 (Section G starter)] Sections F and G: numeral index and verbatim collation signed, exactly one starter of at most 15 lines and at most 2 placeholders by the 40 percent mark.
+- QN6. [Pillar 1] Sections H, I, and J: closing at most 5 sentences with no new ideas and the supplied closing line only if provided, series checks run when a set exists, length within range, and the Ship verdict line recorded.
+- QN7. [Pillar 2 (real output proof), Pillar 3 (executable starter)] Verbatim proof (F7): for an article that teaches a prompt, starter, or workflow, at least one verbatim excerpt of that starter's own cold-run output is present as a blockquote and collated under F3 against the cold-run record; a missing cold-run record returns `HOLD: Cold Run Required`.
+- QN8. [Pillar 3] Starter integrity (G3): count parity between any declared number of outputs or steps and the listed items, zero undefined external references inside the starter block, a missing-data fallback hint (未確認可, 不明) on each placeholder or one block-level fallback rule, and parity between the shown starter and the cold-run starter.
+- QN9. [Pillar 1] Single preview and starter-linked closing (C2, G4, H1): exactly one 3-line preview triplet per article with a starter block, and the closing first action is copying and running the starter block, named by its position.
+- Any FAIL in QN7 to QN9 records `STOP: FAIL` with the rule ID.
+- QN10. [Pillar 2] Visual Decision Plan: the Objective-Driven Visual Decision Plan is present, derived top-down from Strategy, Framework, Deliverable Objective, and Target CTA, and records a yes or no decision with its reason for every key framework concept and CTA friction point, including "no visual" decisions. A missing plan records `STOP: FAIL` with QN10.
+- QN11. [Pillar 2] Included assets: every planned asset is rendered or embedded (or, at draft handoff, specified with its render or embed state recorded), and carries its Visual Objective, placement anchor, Markdown twin or text summary, and alt text for every visual. A slide output carries a passed slide quality review record; a reference image carries its source URL, rights check, and attribution, and unverified provenance returns `HOLD: Research Required`. A planned asset that is unrendered or not embedded at release, or lacks any of these, records `STOP: FAIL` with QN11.
+- QN12. [Pillar 2] No decorative or quota-filling media: every included asset records its media type and why it beats the alternatives, and advances the Deliverable Objective or the Target CTA. QN10 to QN13 never fail on a raw numeric count of media assets; a plan that justifiably decides zero media passes.
+- QN13. [Pillar 3] 3-Part Dual-Audience Quality Bar: record PASS, FIX, or the judgment grade for each part. Aesthetically pleasing: rhythm within B2 to B4, placement anchor on every asset, Brand Palette / Visual Style followed (checkable); overall hierarchy (judgment). Intellectually pleasing: every asset traces to a plan candidate and to Strategy, Framework, Deliverable Objective, or Target CTA, numerals indexed (F1), reference image provenance recorded (checkable); argument rigor (judgment). Agentically functional: Markdown twin present per asset and embed, and for a prompt-teaching article the starter states inputs, stop condition, and named final output and is executable as shown (checkable); twin clarity for agents (judgment). A failed checkable item records `STOP: FAIL` with QN13.
+- QN14. [Pillar 2] 7-Point Asset Check: every included asset, including the header, records why needed, primary source, video timestamp (or "not video"), rights and attribution, placement checked in the final version, 390px readability, and PC readability. A missing or failed point records `STOP: FAIL` with QN14.
+- QN15. [Pillar 6] Note editor constraints: no Markdown table in the editor, a blank line under the cover image, no body text in caption fields, and the phone-width and PC preview read recorded.
+- QN16. [Pillar 1 (EC1 to EC3), Pillar 4 (EC4), Pillar 6 (EC5)] Editorial Checks EC1 to EC4: lead with the problem, headings-alone outline test, big-idea 3-sentence gate, and primary live links plus framework author credit, each recorded PASS or FAIL. EC5: the 24h and 72h post-publish check plan is in the Field 7 handoff.
+- QN17. [Pillar 3] Agentic checks: PNG plus SHA-256-bound Markdown twin per visual, fresh-AI image-alone readability check per diagram or sheet, and executable starter prompt where the article teaches one.
+- QN18. [Pillar 5] Optional Book Recommendation Card Module: if a card is present, it sits after the body, exercises, and sources, follows the module order, uses the full URL format with no short link, breaks none of the hard bans, and passes the post-save href check and the 375px and desktop render checks. If no card is present, record "no card" and pass; never fail because a card is absent.
+
+## Objective-Based Principles: Six Pillars (v0.7.0, restructured 2026-12-29)
+The standard for a long-form Note article is organized as Objective-Based Principles that flow top-down from Strategy, to Framework, to Deliverable Objective, to Target CTA. Every principle states three things: (1) **Reader/Agent Objective**, the concrete outcome for the human reader or the AI agent; (2) **Why it exists**, what breaks without it; (3) **Derived Execution**, the mechanics that follow from the objective. The principles are grouped into exactly six pillars. Older sections of this skill (F1 to F12, Sections A to J, and the Must-Follow rules) stay in force; where a pillar cites them, the cited rule is the execution. Each QC item and each release check cites its pillar.
+
+### Pillar 1. Immediate Comprehension and Structural Clarity
+- **Reader/Agent Objective:** a busy marketer decides within about 10 seconds whether to read, and can grasp the whole argument from the title, opening, and headings alone; an AI agent can extract the article's structure and claim from its headings.
+- **Why it exists:** without it, the reader leaves before the payoff, the headings hide the argument, a big title sits over small-technique substance, and broken paragraph rhythm or empty blocks make the article hard to scan on a phone.
+- **Derived Execution:**
+  - **EC1. Lead with the problem:** the article opens with the reader's issue, then positions the proposal as the solution. It never opens with the product, the brand, or a definition (C1). The body returns the promise made by the title and opening.
+  - **EC2. Outline testable from headings alone:** before the body is judged, submit the headings alone as a numbered outline. The headings by themselves tell the whole story in order, one point per heading, with steps placed under their parent heading. A draft whose headings do not carry the claim is sent back before the body is read. The article also carries a surprising discovery, an interesting concrete detail, and one conclusion that remains at the end.
+  - EC2 also covers short sections: a section shorter than two paragraphs is merged into the one before it, unless it is a deliberate closing or asset block.
+  - **EC3. Big-idea 3-sentence gate:** before approval, state one sentence each: (1) what premise changes, (2) whose which decision changes, (3) what changes more broadly than that example. The headline, opening, evidence, and conclusion carry that change. A big title over small-technique substance fails. Short procedures, symptoms, and tool checks are entry, practice, or appendix only.
+  - **Concept-named title:** the title names the concept term that connects the article's ideas, not only the effect or the shape, and pairs the reader's task with a tangible deliverable (Must-Follow Task-First Title pairing; the Mode 1 title-only test in `japanese-note-channel`).
+  - **Phone-width paragraph rhythm:** one paragraph is one block, 2 to 5 sentences and at most 200 Japanese characters, headings that breathe (B1 to B5). A source document's line breaks are storage, not paragraphs: join split lines into paragraphs with the words unchanged, and accept the result by reading the preview at phone width.
+  - **Zero empty blocks:** exactly one empty line between blocks, no run of empty paragraph blocks, and no unnecessary manual line breaks (B3).
+  - QC: QN2, QN3, QN4, QN6, QN16 (Pillar 1 items).
+
+### Pillar 2. Earned Proof and Visual Understanding
+- **Reader/Agent Objective:** the reader sees complex systems, frameworks, and real outputs in a form that prose alone cannot make click, and every asset visibly earns its place by removing a comprehension or action bottleneck.
+- **Why it exists:** without it, articles ship with only a header image, or collect decorative, stock, or quota-filling images that add no understanding, and real outputs are described instead of shown.
+- **Derived Execution:**
+  Long-form Note articles shipped with only a header image and text formatting, and QA checked only the header. This section closes that gap by deciding in-body media from the article's strategy, never from a count. Diagrams and other media are never added to fill a quota. Every asset earns its place from Strategy, then Framework, then Deliverable Objective, then Target CTA. This skill plans and specifies in-body media and records the decisions; it does not render images (F5). Rendering, placement, embeds, and Note image-field entry happen downstream in `japanese-note-channel` Mode 2 packaging.
+
+#### Generic input slot: Brand Palette / Visual Style
+- **Brand Palette / Visual Style** is a generic, brand-supplied input: the brand's own colors, type, layout conventions, and illustration or diagram style for in-body media. This skill hard-codes no color, palette, brand, or rendering tool, and stays model-agnostic and tool-agnostic.
+- If the plan includes any brand-styled visual (a custom diagram, chart, or slide output) and the Brand Palette / Visual Style input is missing, undated, or stale, stop and return **`HOLD: Research Required`** naming it. A plan that decides zero media does not need this input.
+
+#### Objective-Driven Visual Decision Plan (mandatory, recorded with the build, never shown in the reader-facing body)
+Before drafting Field 2, build an **Objective-Driven Visual Decision Plan** derived top-down:
+1. **Strategy:** the strategic goal and positioning the article serves, as supplied in the brief or strategy record.
+2. **Framework:** the framework or governing structure the article teaches or applies (for a non-framework piece, its governing order and core argument).
+3. **Deliverable Objective:** the locked objective of this article, taken from the upstream deliverable objective and CTA definition step.
+4. **Target CTA:** the one action the reader should be able to take, from that same upstream definition, or the contract-compliant closing first action when the Brand Voice & House Style specification bans calls to action.
+
+Then, for **each key framework concept and each CTA friction point** (a point where the reader may not understand, believe, or be able to act), decide whether a media asset removes that comprehension or action bottleneck materially better than prose. Record the yes or no decision and its reason for every candidate, including every "no media" decision. For every yes, choose the media type and record why it beats the alternatives, including prose.
+
+#### Media menu (choose only what the decision justifies)
+- **(a) Custom diagrams and charts:** framework structure, causal flow, step-by-step workflow or chain, decision tree, before/after transformation, data or comparison charts, or a visual summary of a decided structure. Data in a chart traces to the frozen facts (Section F).
+- **(b) Finished slide outputs from a slide-authoring skill:** allowed only after a slide quality review passes and its passed record is attached to the plan. A slide output without a passed slide quality review record is not planned.
+- **(c) Verified, properly attributed reference images from the web:** only when they help readers visualize a real concept or case. Each requires the source URL, a rights, license, or permission check, an attribution line placed in the packaging record or Note's caption field (never as a production label in the body, A2), and no misleading use (no image presented as a different case, time, or result). If provenance or rights are unverified, return **`HOLD: Research Required`** naming the image, and do not plan it.
+- **(d) Embedded video:** only through embed types the publishing platform supports, and only when video communicates a mechanism faster than text or stills. Each embed needs a text summary as its Markdown twin and its Visual Objective.
+
+Plan table (working record, outside the publish copy):
+
+| Candidate (framework concept or CTA friction point) | Traced to (Strategy / Framework / Deliverable Objective / Target CTA) | Media better than prose? (yes / no) | Reason | Media type (a / b / c / d) and why it beats alternatives | Visual Objective (included assets only) | Placement anchor | Alt text (for Note's alt field) | Markdown twin or text summary | Provenance record (c: source URL, rights check, attribution; b: passed slide quality review) | Render or embed state | Why needed | Primary source | Video timestamp (or "not video") | Rights and attribution | Placement checked in final version | 390px readability | PC readability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+#### Rules for included assets
+- Every included asset declares its exact **Visual Objective**: which strategic or framework point it proves, and which CTA bottleneck it removes.
+- Every included asset declares its **placement anchor**: the heading or paragraph it sits beside, chosen where the reader meets that bottleneck. Placement is a layout instruction kept outside the publish copy (A2).
+- Every included visual has explicit **alt text**, entered only in Note's own alt field, never printed in the body (A2).
+- Every included visual and every embed has a clean **Markdown twin**: a text equivalent or text summary (structured headings and bullet lists, never a Markdown pipe table, B6) that carries the same structure and content for accessibility and AI-vision legibility. The twin is kept in the packaging record or the companion worksheet handoff, outside the reader-facing body, and never becomes a caption, an alt-text label, or a second code block (G1).
+- Every brand-styled asset follows the supplied Brand Palette / Visual Style input.
+- **Real outputs:** real slide outputs and filled framework sheets are shown as produced, never redrawn; procedure figures use the real screen or real output (see 7-Point Asset Check notes). A finished slide that is the article's centerpiece may be shown in its empty, story-filled, and applied states, with a link that opens the filled slide where the platform supports it.
+- **Primary-source reference images and videos:** reference images come from primary sources with rights checked; embedded videos state the reason to watch and the relevant timestamp (media menu (c) and (d), 7-Point Asset Check points 2 and 3).
+
+#### Rich-Media 7-Point Asset Check (v0.7.0, 2026-12-29)
+Every included asset in the Objective-Driven Visual Decision Plan, including the article-specific header (eyecatch), records all seven points. An asset with any point missing or failed is not planned, or is returned for a fix.
+1. **Why needed:** what the reader would not understand without this asset (the comprehension or action bottleneck it removes). An asset that only turns a paragraph into an image, or is generic stock imagery, fails this point.
+2. **Primary source:** the primary source of the asset's content, traced to the completed run, the verified primary sources, or the reference image's source URL.
+3. **Video timestamp:** for an embedded video only, the reason to watch and the relevant timestamp. For other media types, record "not video".
+4. **Rights and attribution:** the rights, license, or permission check, and the attribution line where one is required.
+5. **Placement:** the placement anchor, checked in the final version of the article through its image and video placement.
+6. **390px readability:** the real rendered asset is legible at 390px phone width, checked on the image or embed itself, not on a description of it.
+7. **PC readability:** the real rendered asset is legible on PC, checked the same way.
+
+Asset production notes (brand-agnostic): explanatory figures show a readable relationship; procedure figures use the real screen or real output, not a redrawn mock; each image comes from one production route, never two routes on the same image; framework sheets follow the supplied Brand Palette / Visual Style input and are compared against the framework's original structure before use.
+
+7-point record columns, added to the plan table: Why needed | Primary source | Video timestamp (or "not video") | Rights and attribution | Placement checked in final version | 390px readability | PC readability.
+
+#### Forbidden
+- Decorative media, and media added only to fill a count or to make an article look richer.
+- Any asset that does not advance the Deliverable Objective or the Target CTA. Cut it, and record the cut with its reason in the plan.
+- **Zero decorative padding or stock:** no asset added to hit a count, no paragraph turned into an image, no generic stock imagery.
+- QC: QN10, QN11, QN12, QN14.
+
+### Pillar 3. Dual-Audience Utility (Human and AI Agent)
+- **Reader/Agent Objective:** the human reader finds the article pleasant to look at and intellectually rigorous, and an AI agent can read every visual, embed, and prompt from structured text or from the image alone.
+- **Why it exists:** without it, visuals are illegible or decorative for people, and agents cannot recover the content locked inside images or run the starter as shown.
+- **Derived Execution:**
+
+#### 3-Part Dual-Audience Quality Bar (applied to every deliverable)
+Every deliverable this skill produces is checked against three parts, for the human reader and for AI agents that read the article or its records:
+1. **Aesthetically pleasing:** clean visual hierarchy, breathing room, and intentional media. Checkable: paragraph, blank-line, and heading rhythm within B2 to B4; every included asset has a placement anchor and follows the Brand Palette / Visual Style input. Judgment-graded: overall hierarchy and whether each asset looks intentional.
+2. **Intellectually pleasing:** rigorous framework, strategy, and evidence for the human reader. Checkable: every included asset traces to a candidate in the plan and to Strategy, Framework, Deliverable Objective, or Target CTA; every numeral is in the source index (F1); every reference image has its provenance record. Judgment-graded: rigor of the argument and fit of each asset to its bottleneck.
+3. **Agentically functional:** structured machine-readable facts, a clean Markdown twin for every visual and embed, and unambiguous inputs, outputs, and executable prompts for AI agents. Checkable: every visual ships as a pair, the PNG plus a Markdown twin whose wording matches the image exactly, with alt text, and the twin's header carries the PNG's SHA-256, which must match the actual file (verified by a SHA-256 checksum of the file); the twin and the SHA-256 stay in the packaging record, never in the body (A2). Every embed has its text summary twin. Every diagram or framework sheet passes a fresh-AI image-alone readability check: a fresh AI session, given only the image, can read its structure, reading order, and elements. For an article that teaches a prompt, starter, or workflow, the starter block is an executable starter prompt that states its inputs, its stop condition, and its named final output (G3), and is executable as shown (F7). Factual information the reader or an agent needs (target, conditions, exclusions, inputs, outputs) is written in structured, machine-readable form. Judgment-graded: whether the twins and structured facts are unambiguous to an agent.
+- QC: QN13, QN17.
+
+### Pillar 4. Trust and Intellectual Honesty
+- **Reader/Agent Objective:** the reader can trace every claim to a live primary source and see who authored each framework; an agent can follow the same sources.
+- **Why it exists:** without it, citations sit as plain text, frameworks are presented without their authors, AI disclaimer boilerplate clutters the body, and exaggerated claims erode trust.
+- **Derived Execution:**
+  - **EC4. Primary live links and framework author credit:** source citations are live links to the primary text, not plain text. Quotes and claims rest on the primary text; secondary sources are marked secondary. Every framework is credited to its author or organisation at first mention, and framework names are written in full (D4).
+  - **Zero AI disclaimer boilerplate:** no disclaimers, meta-notes, production talk, or verification narration as content (Section A). Limits of sources and necessary disclosures, where unavoidable, go in place, naturally and briefly, never as boilerplate.
+  - **Zero exaggerated claims:** no outcome promises, no time or speed claims without measurement, percentages compare like with like, and no claim above the evidence's certainty (F4 to F6, CL7).
+  - **Fact versus reconstruction:** public primary facts stay separate from framework reconstruction, and unverified figures are never printed as settled fact.
+  - QC: QN2 (A1, A2), QN5, QN7, QN16 (EC4).
+
+### Pillar 5. Deepening the Journey Without Friction (Optional Further Reading)
+- **Reader/Agent Objective:** a reader who wants to go deeper finds one relevant book after the article is complete, with a clear reason, without the reading flow being interrupted or the article's own sources being displaced.
+- **Why it exists:** without it, further reading is either missing or pushed into the opening or mid-flow, cards carry generic copy, and affiliate links can lose their tag or show banned commercial claims.
+
+#### Optional Book Recommendation Card Module (v0.7.0, 2026-12-29)
+Optional, with zero quota: include a book recommendation card only when a relevant book genuinely extends the article. An article without a card is complete. Generic slots: `[AFFILIATE_TAG]` (the brand's own affiliate tracking tag) and `[BRAND_DISPLAY_NAME]` (the brand's display name used in the disclosure). This skill hard-codes no tag, account, or brand.
+
+#### Link format
+- Full URL only: `https://www.amazon.co.jp/dp/<ASIN>?tag=[AFFILIATE_TAG]`. No short links.
+- If `[AFFILIATE_TAG]` or the ASIN is not supplied, do not invent one: omit the card, or return **`HOLD: Research Required`** naming the missing slot.
+
+#### Placement and order (after the body, exercises, and sources; never in the opening or mid-flow)
+1. One H2 for the module.
+2. A 2-line plain-text disclosure placed BEFORE the card. The disclosure wording comes from the Brand Voice & House Style specification or the brand overlay. If no disclosure wording is supplied, return **`HOLD: Research Required`** naming it; never reconstruct disclosure wording.
+3. Custom copy written for this article, not a generic card line.
+4. The book's title and author.
+5. The platform's native retailer card: the full URL on a standalone line, then Enter.
+6. An explicit text link `Amazonで『書名』を見る` (with the actual book title) carrying the identical full URL.
+
+#### Hard bans
+- The book is extra reading only. It never replaces the article's primary sources.
+- No prices, star ratings, sales counts, or conversion guarantees.
+- No test purchases.
+
+#### Verification
+- Post-save reload check: after saving, reload the draft and confirm each card and text-link `href` still contains `<ASIN>` and `tag=[AFFILIATE_TAG]`, and was not overwritten by the platform.
+- Render checks at 375px mobile width and on desktop: the card, disclosure, and text link render correctly, and the body text, images, and links are unchanged.
+
+#### Book card record (working record, outside the publish copy)
+| Book title and author | Why it extends the article | ASIN | Full URL | Placement (after body, exercises, sources) | Disclosure wording source | Article-specific copy | Native card present | Text link present with identical URL | Post-save href check | 375px check | Desktop check |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+- **Legal and compliance invariants:** the 2-line disclosure before the card, the full `https://www.amazon.co.jp/dp/<ASIN>?tag=[AFFILIATE_TAG]` URL with no short links, no prices, star ratings, or sales counts, and the post-save href reload check are explicit legal and compliance invariants. A card that breaks any of them is removed or fixed before release.
+- QC: QN18.
+
+### Pillar 6. Platform-Fit Delivery and Independent Verification
+- **Reader/Agent Objective:** the article reaches the reader exactly as intended on the Note platform, on phone and desktop, checked by someone other than its maker, and results after publication feed the next article.
+- **Why it exists:** without it, Note editor quirks break captions and tables, the maker misses its own defects, and post-publish learning is lost or over-claimed.
+- **Derived Execution:**
+
+#### Note editor constraints (v0.7.0, 2026-12-29)
+- The Note editor has no table block, and pasted Markdown tables do not convert. Tables go in as figures or plain text lines, never raw pipe rows (B6).
+- Leave a blank line under the cover image (eyecatch). Without it, Note absorbs the following text into the image caption.
+- Never put body text in caption fields. Body text inside a caption field renders centred and underlined. Captions stand as their own caption-field entries, and the check is made on the surface the reader sees.
+- After packaging, read the preview at phone width and on PC from top to bottom: no unnecessary manual line breaks, no empty paragraph blocks, no sentence-by-sentence splits, and no instruction marks in 【 】 left in the article.
+- **Phone-width and desktop preview:** read the packaged preview at 375px and 390px phone width and on desktop, top to bottom, on the surface the reader sees.
+- **Independent maker/checker QA:** the checker is not the maker. A different checker inspects the same edited version, including the images, and records PASS or FAIL per pillar. The maker never signs off its own work.
+  - **EC5. 24h and 72h post-publish checks:** Field 7 hands off a post-publish check plan for 24 hours and 72 hours after publication, with ages aligned. Unreadable numbers are recorded as unconfirmed. Real episodes, objections, action reports, and profile follows are measured separately from raw numbers. No causal claim rests on cross-platform raw views or a single viral post, and a pattern becomes a rule only after reproduction. This skill publishes nothing.
+- QC: QN15, QN16 (EC5).
+
+#### Visual architecture gate (QC items QN10 to QN13)
+- **FAIL** if the Objective-Driven Visual Decision Plan is missing.
+- **FAIL** if a planned (included) asset is unrendered or not embedded, lacks alt text (visuals), lacks a Markdown twin or text summary, or lacks a Visual Objective.
+- **FAIL** if a candidate framework concept or CTA friction point has no recorded yes or no decision with its reason, if an included asset has no recorded media type and reason it beats alternatives, or if a decorative or quota-filling asset remains.
+- **FAIL** if a slide output lacks a passed slide quality review record, or a reference image lacks its source URL, rights check, or attribution. Unverified provenance returns **`HOLD: Research Required`**.
+- **NEVER fail on a raw numeric count of media assets.** A plan that justifiably decides zero media, with every candidate decision and reason recorded, passes.
+- If Strategy, Deliverable Objective, or Target CTA is not supplied, return **`HOLD: Research Required`** naming the missing upstream input before building the plan.
+
+#### Deliverable and handoff wiring
+- The deliverable template carries the plan table above and the 3-Part Dual-Audience Quality Bar record as working records beside the seven fields, never inside the reader-facing body.
+- Field 7 handoff adds: (4) to `japanese-note-channel` Mode 2, the Objective-Driven Visual Decision Plan with each included asset's media type, Visual Objective, placement anchor, alt text, Markdown twin or text summary, provenance record, and the Brand Palette / Visual Style input used; (5) to `publishing-qa`, the same plan plus the render or embed state of each included asset and the 3-Part Dual-Audience Quality Bar record, so the release check can confirm every planned asset is rendered or embedded with its alt text and twin.
