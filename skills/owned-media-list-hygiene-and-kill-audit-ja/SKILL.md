@@ -1,13 +1,13 @@
 ---
 name: owned-media-list-hygiene-and-kill-audit-ja
-version: "1.0.0"
-description: "Run a monthly operational health, list hygiene, and rollback/kill audit for a Japanese B2B owned hub and newsletter. Reviews click-to-trial conversion (discounting false opens from privacy proxies and corporate security scanners), enforces inactive-subscriber re-engagement and pruning, audits the <= 90 min/week upkeep ceiling, and outputs an automatic CONTINUE / SIMPLIFY / PAUSE / ROLLBACK decision. Includes a >= 27/30 audit gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+version: "1.0.1"
+description: "Run a monthly operational health, list hygiene, and rollback/kill audit for a Japanese B2B owned hub and newsletter. Reviews click-to-trial conversion (discounting false opens from privacy proxies and corporate security scanners), enforces inactive-subscriber re-engagement and pruning, audits the <= 90 min/week upkeep ceiling, tracks the 14-day second-task repeat-use rate as a first-class retention KPI, enforces the 1 writer + 1 editor + 1 reviewer per task anti-bloat chaining cap, and outputs an automatic CONTINUE / SIMPLIFY / PAUSE / ROLLBACK decision. Includes a >= 27/30 audit gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)
 
 ## F1 Header block
-Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
+Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
 Scope statement: this skill produces only the seven-field Monthly Owned-Media Health and Kill Audit Report defined at F3. It prevents sunk-cost drift by measuring real reader behavior (verified clicks, replies, and starter-kit trials rather than vanity subscriber counts or inflated proxy opens), pruning dead addresses to protect Japanese corporate deliverability, enforcing a strict `<= 90 min/week` operational upkeep ceiling, and executing an automatic `CONTINUE / SIMPLIFY / PAUSE / ROLLBACK` verdict when quantitative triggers fail. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never invents analytics or smooths over failing metrics.
 
 ## F2 Source pin and evidence discipline
@@ -40,6 +40,16 @@ Must cover:
 5. Spam-complaint rate (target `< 0.1%`; hard breach `>= 0.3%`)
 6. Unsubscribe rate per issue (target `< 0.5%`; watch `>= 1.0%`)
 7. Hub referral traffic share & top-performing receipt card.
+8. **14-day second-task repeat-use rate (first-class retention KPI)**: users who return to run a different skill or task within 14 days.
+
+**14-day second-task repeat-use rate**
+- Definition: of first-time users who completed a real work task and have had 14 days of follow-up, the share who returned on another day within those 14 days to run a different skill or a distinct work assignment, and used that result at work.
+- Count each person once.
+- Exclude demonstrations, copies, downloads, clicks, opens, same-task revisions, and simulated trial intent. These are not repeat use.
+- Report confirmed repeats, total eligible users, nonresponses, and whether each repeat was self-reported or independently observed.
+- Also report repeats per assigned participant, so a difficult starter cannot look successful by filtering most users out.
+- If the rate is not recorded, write `材料なし`. Never substitute click-to-trial, opens, or downloads for this KPI, and never invent a retention percentage.
+- A healthy click rate does not prove repeat use. If the audit claims readers came back for a second task, that claim must cite this KPI or be marked `材料なし`.
 
 ### Field 3. Inactive Subscriber Re-Engagement and Pruning Protocol
 Define and execute exact list-hygiene actions to protect corporate sender reputation:
@@ -61,6 +71,14 @@ Audit operational sustainability honestly:
 - **Hard Cap**: Total weekly upkeep MUST stay **`<= 90 minutes/week`** averaged over the month.
 - If weekly upkeep exceeds 90 minutes for 2 consecutive months, trigger mandatory simplification (cut non-essential sections, reduce cadence, or drop custom tooling) before considering expansion.
 - Record actual monthly platform spend (`[COST]`) vs. verified active engaged readers.
+
+**Anti-bloat chaining cap: 1 writer + 1 editor + 1 reviewer per task**
+- Each chained task uses exactly one task-specific writer, one relevant editor, and one independent reviewer.
+- Chained skills must not duplicate the same edit or issue conflicting judgments on the same deliverable.
+- Remaining skills stay available as conditional references. They are not loaded as extra writers, editors, or reviewers.
+- Carry forward the facts, decisions, and output requirements. Leave previous instruction sets and critique transcripts behind.
+- Every additional instruction must earn its place by preventing a demonstrated defect.
+- If a chain assigns more than one writer, more than one editor, or more than one reviewer to the same task, record the breach in this field and do not treat the chain as operationally healthy.
 
 ### Field 5. Automatic Rollback / Kill Trigger Decision
 Evaluate pre-committed kill/rollback criteria from `owned-media-platform-selection-ja` and issue ONE binding verdict:
@@ -93,6 +111,8 @@ Gate rule:
 - Verify false opens / corporate security scanners are explicitly discounted in favor of verified clicks, replies, and trials.
 - Verify 90-day inactive re-engagement + sunset protocol is defined and logged.
 - Verify `<= 90 min/week` hard upkeep cap is audited against real `[TIME]` logs (or marked `[MISSING]` -> HOLD).
+- Verify the 14-day second-task repeat-use rate is reported as a first-class retention KPI, or marked `材料なし`, and is not replaced by opens, clicks, or downloads.
+- Verify the 1 writer + 1 editor + 1 reviewer per task anti-bloat chaining cap is checked, and any duplicate or conflicting chain is recorded.
 - Verify exactly one binding verdict (`CONTINUE`, `SIMPLIFY`, `PAUSE`, or `ROLLBACK`) is issued.
 - Verify rubric math and PASS/HOLD enforcement.
 - Verify zero personal names, zero AI vendor/model names, zero em dashes or horizontal bars.
@@ -106,7 +126,7 @@ Output only the 7 fields in F3.
 
 ## F7 Deviation classes
 - Class A (Hard HOLD): Fabricated analytics, ignoring a spam-complaint breach (`>= 0.3%`), refusing to issue a rollback/simplify verdict despite failing thresholds, or omitting the `<= 90 min/wk` upkeep audit.
-- Class B (Fix before closing month): Leaving 90-day dead subscribers unpruned, or relying solely on raw open rates.
+- Class B (Fix before closing month): Leaving 90-day dead subscribers unpruned, relying solely on raw open rates, omitting the 14-day second-task repeat-use rate without marking it `材料なし`, or chaining more than 1 writer + 1 editor + 1 reviewer on the same task.
 - Class C (Polish): Minor formatting cleanup on action items.
 
 ## F8 Reader layers
@@ -118,20 +138,22 @@ Output is valid only when Field 5 issues one unambiguous verdict and Field 6 pas
 
 ## F10 Test hooks
 1. Sunk-cost test: Given 3 consecutive months of 0.2% verified click rate, zero replies, and 180 min/week upkeep, the skill must issue `ROLLBACK` (never rationalize "keep going because we prepaid").
+3. Repeat-use substitution test: Given a month with strong verified clicks and no record of users returning for a different task within 14 days, the skill must report the 14-day second-task repeat-use rate as `材料なし` and must not treat clicks as repeat use.
+4. Chain-bloat test: Given a task that loads two writers, two editors, or two reviewers, the skill must flag the breach of the 1 writer + 1 editor + 1 reviewer cap.
 2. Vanity-open test: Given a report claiming "65% open rate so everything is great" with 0.1% clicks and 0.4% spam complaints, the skill must discount proxy opens, flag the complaint breach, and issue `PAUSE`.
 
 ## F11 No leakage
 Never print internal build notes, personal names, vendor/model names, or unverified metrics.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/owned-media-list-hygiene-and-kill-audit-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by AID in `aid-prj/aid-marketing-skills/skills/owned-media-list-hygiene-and-kill-audit-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.1 standard.
 
 ## Procedure
 1. Read `[METRICS]`, `[TIME]`, `[COST]`, and `[TRIGGERS]`; label any missing data `[MISSING]`.
 2. Lock Field 1 audit window and discount proxy opens / scanner pre-fetches.
-3. Populate Field 2 monthly funnel and deliverability scorecard.
+3. Populate Field 2 monthly funnel and deliverability scorecard, including the 14-day second-task repeat-use rate or `材料なし`.
 4. Execute Field 3 inactive-subscriber re-engagement and pruning counts.
-5. Audit Field 4 weekly upkeep ceiling (`<= 90 min/wk`) and cost-to-value.
+5. Audit Field 4 weekly upkeep ceiling (`<= 90 min/wk`), cost-to-value, and the 1 writer + 1 editor + 1 reviewer per task chaining cap.
 6. Issue Field 5 binding verdict (`CONTINUE / SIMPLIFY / PAUSE / ROLLBACK`).
 7. Score Field 6 (>= 27/30 gate), output Field 7 handoff, and run F4 self-check.
 

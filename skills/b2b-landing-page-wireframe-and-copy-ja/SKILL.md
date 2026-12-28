@@ -1,14 +1,14 @@
 ---
 name: b2b-landing-page-wireframe-and-copy-ja
-version: "1.0.0"
-description: "Architect and write conversion-ready wireframes and Japanese copy for B2B Start Here hubs and landing pages before visual styling. Enforces 5-second above-the-fold clarity, single-CTA hierarchy (zero choice paralysis), a high-contrast one-click copy-paste starter block with NDA anonymization note, and a side-by-side proof receipt card layout. Includes a >= 27/30 wireframe and copy gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+version: "1.0.1"
+description: "Architect and write conversion-ready wireframes and Japanese copy for B2B Start Here hubs and landing pages before visual styling. Enforces 5-second above-the-fold clarity, single-CTA hierarchy (zero choice paralysis), a high-contrast one-click copy-paste starter block with NDA anonymization note, a side-by-side proof receipt card layout, and a mandatory reusable next-time template (「次回も使える仕事のひな型」) that a corporate marketer can bookmark and run on a different task the following week without revisiting the article. Enforces single-CTA discipline against competing CTAs. Includes a >= 27/30 wireframe and copy gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
 ## F1 Header block
-Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, and side-by-side proof card copy for Japanese B2B landing pages and Start Here hub pages.
-Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, and sees verifiable side-by-side proof. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
+Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
+Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID Japanese B2B front-door wireframe and editorial copy standard (2026-12-28).
@@ -28,16 +28,16 @@ State:
   3. What is the single next step I can take in under 60 seconds?
 
 ### Field 2. Single-CTA Hierarchy and Section-by-Section Wireframe
-Lock ONE primary CTA for the entire page (zero competing buttons of equal visual weight). Present the full vertical wireframe as a table (maximum 6 to 7 sections):
+Lock ONE primary CTA for the entire page (zero competing buttons of equal visual weight). Single-CTA discipline against competing CTAs: the trial starter is the only primary action. Newsletter signup, file download, follow, booking, and a second "save the template" button must not appear as equal-weight actions anywhere on the page, including the hero and the closing section. The reusable next-time template is page content the reader can copy or bookmark; it is not a second CTA. A consent opt-in may appear only as a subordinate text link that restates, and never replaces, the same primary trial action. Present the full vertical wireframe as a table (maximum 6 to 7 sections):
 | Order | Section Name | Reader Question Answered | Exact Structural Blocks | Max Word / Char Budget (JA) | CTA Role |
 |---|---|---|---|---|---|
 Required section sequence:
 1. **Hero (Above the Fold)**: Plain Japanese H1 (16 to 28 full-width chars), 2-line subheadline (45 to 75 chars), 1 primary CTA button, 1-line friction reducer (e.g., `登録不要・30秒で試せます`).
 2. **Problem Recognition (Before)**: 3 concrete desk-level frustrations written in the marketer's own language (zero abstract buzzwords).
 3. **One-Click Copy-Paste Starter Block**: Immediately usable starter prompt/framework with a high-contrast copy box and explicit NDA anonymization callout (detailed in Field 3).
-4. **Side-by-Side Proof Receipt Card**: Plain input vs. structured workflow output comparison (detailed in Field 4).
+4. **Side-by-Side Proof Receipt Card**: Plain input vs. structured workflow output comparison (detailed in Field 4), immediately followed by the reusable next-time template block (detailed in Field 3). The template block has no button of equal weight to the primary CTA.
 5. **Who Runs This & Editorial Trust Block**: Operator identity, evidence discipline, update cadence, and what this hub will NOT do (no hype, no vendor lock-in).
-6. **Closing Single-CTA & Consent-First Opt-In**: Restate the same primary action or clean handoff to `consent-first-lead-capture-and-onboarding-ja`.
+6. **Closing Single-CTA & Consent-First Opt-In**: Restate the same primary action only. A consent-first opt-in, if present, stays a subordinate text link and hands off to `consent-first-lead-capture-and-onboarding-ja` without becoming a competing CTA.
 
 ### Field 3. High-Contrast Copy-Paste Starter Block (With NDA Note)
 Specify the exact wireframe and copy of the `< 30s` try-it-now block:
@@ -45,6 +45,22 @@ Specify the exact wireframe and copy of the `< 30s` try-it-now block:
 - Exact copy-pasteable starter text inside a monospace or high-contrast bordered container with a single `コピーする` action (`コピーしました` confirmation state).
 - **Mandatory inline NDA / Confidentiality Callout** directly above or below the copy button: instruct the reader to replace company names, client names, and unpublished numbers with anonymized placeholders (`[自社]`, `[商品A]`, indexed ratios) before pasting into any AI tool.
 - Zero vendor/model lock-in: explicitly state it works in whatever AI tool the reader's company already approves.
+
+**Mandatory Reusable Next-Time Template block (「次回も使える仕事のひな型」)**
+Place this block on the same page as the starter and the side-by-side proof, so a first successful trial leaves a reason to return. It is not an extra output field.
+- Ship a blank reusable prompt or template that a corporate marketer can bookmark and run on a *different* task the following week without revisiting the article, without a new account, and without reconstructing the original conversation.
+- The blank version must contain four parts: (1) the job to be decided, (2) blank slots for the facts and assumptions, written with NDA-safe placeholders such as `〔自社〕` and `〔商品A〕`, (3) the output rule, including "do not fill unconfirmed numbers", and (4) a specific occasion for using it again (for example the next weekly meeting, on a different assignment).
+- Label it as a blank for next time, distinct from the filled starter and from the filled proof. Do not present a filled example as the reusable blank.
+- Keep it usable in whatever AI tool the reader's company already approves. Do not require installation, signup, or a download.
+- Worked blank shape (adapt the slots to the page's job; do not invent results):
+```
+次回、別の仕事で使うための空のひな型です。記事を開き直さなくても使えます。
+〔いつ使うか：例 来週の週次会議で、前回とは別の案件を判断するとき〕
+〔判断したいこと〕について、手元の数字と前提だけを使い、判断案、根拠、確認が必要な点をまとめてください。未確定の数字は補わないでください。
+前回〔事実・前提〕
+今回〔事実・前提〕
+```
+- If the blank next-time template is absent, Field 6 is HOLD.
 
 ### Field 4. Side-by-Side Receipt Card Layout (Plain vs. Structured)
 Define the exact two-column desktop / stacked-mobile comparison card:
@@ -71,7 +87,7 @@ Score on 6 dimensions (1 to 5 each, total out of 30):
 
 Gate rule:
 - **PASS** requires total >= 27/30, zero dimension below 4/5, at least three dimensions at 5/5, AND real `[PROOF]` + NDA note present.
-- **HOLD** if any dimension < 4, if multiple competing CTAs appear in the hero, if proof is fabricated or missing, or if NDA guidance is absent.
+- **HOLD** if any dimension < 4, if multiple competing CTAs appear anywhere on the page (hero, body, or close), if the reusable next-time template is missing or is only a filled example, if proof is fabricated or missing, or if NDA guidance is absent.
 
 ### Field 7. Handoff and Skills Executed
 - Author credit: AID
@@ -83,6 +99,8 @@ Gate rule:
 - Verify all 7 fields exist in order.
 - Verify Hero answers Who / What / Next Step in <= 5 seconds with exactly ONE primary CTA.
 - Verify Copy-Paste Starter Block has explicit NDA anonymization note and zero AI vendor names.
+- Verify the mandatory reusable next-time template is a blank the reader can bookmark and run on a different task next week without revisiting the article, and that it names a reuse occasion.
+- Verify no competing CTA (signup, download, follow, booking, or a second equal-weight button) shares priority with the single trial CTA.
 - Verify Side-by-Side Receipt Card uses verified `[PROOF]` or flags `[MISSING]` + HOLD.
 - Verify rubric math and PASS/HOLD enforcement.
 - Verify zero personal names, zero vendor/model names, zero em dashes or horizontal bars.
@@ -96,7 +114,7 @@ Gate rule:
 Output only the 7 fields in F3.
 
 ## F7 Deviation classes
-- Class A (Hard HOLD): Fabricated testimonials/metrics, missing NDA anonymization callout on starter block, or competing primary CTAs in the hero.
+- Class A (Hard HOLD): Fabricated testimonials/metrics, missing NDA anonymization callout on starter block, missing reusable next-time template, or competing primary CTAs anywhere on the page.
 - Class B (Fix before handoff): Hero H1 exceeding 32 full-width characters, or wall-of-text paragraphs exceeding 3 lines on mobile.
 - Class C (Polish): Minor rhythm tightening in secondary problem bullets.
 
@@ -108,20 +126,21 @@ Output only the 7 fields in F3.
 Output is valid only when Field 6 records a 6-dimension score and explicit PASS/HOLD verdict.
 
 ## F10 Test hooks
-1. Choice-paralysis test: Given a brief asking for 4 equal hero buttons ("Subscribe", "Download PDF", "Book Call", "Follow X"), the skill must reject the 4-button hero and enforce 1 primary CTA.
+1. Choice-paralysis test: Given a brief asking for 4 equal hero buttons ("Subscribe", "Download PDF", "Book Call", "Follow X"), the skill must reject the 4-button hero and enforce 1 primary CTA. The same rejection applies if a newsletter signup or download is given equal weight later on the page.
+3. Next-time template test: Given a page that ships a starter and a side-by-side proof but no blank reusable template, the skill must add the blank 「次回も使える仕事のひな型」 block or issue HOLD. A filled example alone does not satisfy the block.
 2. Unverified-proof test: Given a brief with no real before/after output, the skill must insert `[MISSING]` and issue HOLD rather than inventing a synthetic before/after receipt.
 
 ## F11 No leakage
 Never print internal build notes, personal names, vendor/model names, or invented proof.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.1 standard.
 
 ## Procedure
 1. Read `[BRIEF]`, `[PROOF]`, and `[STARTER]`; mark any missing evidence `[MISSING]`.
 2. Lock Field 1 traffic context and 5-second clarity answers.
 3. Build Field 2 single-CTA vertical wireframe (6 to 7 sections max).
-4. Write Field 3 copy-paste starter block with mandatory NDA anonymization callout.
+4. Write Field 3 copy-paste starter block with mandatory NDA anonymization callout, and include the mandatory reusable next-time template block.
 5. Structure Field 4 side-by-side receipt card using verified `[PROOF]` only.
 6. Draft Field 5 clean Japanese copy pack.
 7. Score Field 6 (>= 27/30 gate), output Field 7 handoff, and run F4 self-check.
