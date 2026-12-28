@@ -1,13 +1,13 @@
 ---
 name: one-page-memo
-version: "1.0.8"
+version: "1.0.9"
 description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval, Chain C9 agency/budget ringi gates, the Chain C11 budget defense gate, C1 Stage 0S solo-marketer capacity triage, and sales-marketing alignment sign-off. Strictly model-agnostic and tool-agnostic."
 ---
 
 # One-Page Memo (FICC Persuasion Architecture)
 
 ## F1 Header block
-Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.8 (2026-12-28, integration of v1.0.7 Round 2 UX 90%-bar patch: single copy-ready 1-screen memo with Option A/B trade-off and on-demand 10-field working record; v1.0.7 cross-link to executive-memo-critical-review-ja approver QA gate; wired slide-quality-review-simulator-ja pre-delivery gate) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.9 (2026-12-29, Required Evidence Inputs and research-readiness gate added; retains v1.0.8, integration of v1.0.7 Round 2 UX 90%-bar patch: single copy-ready 1-screen memo with Option A/B trade-off and on-demand 10-field working record; v1.0.7 cross-link to executive-memo-critical-review-ja approver QA gate; wired slide-quality-review-simulator-ja pre-delivery gate) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the ten-field One-Page Memo Record specified at F3 (recipient understanding profile, curiosity-calibrated title, proposal purpose distinct from downstream campaign goals, three-beat problem framing, action-before-result one-phrase solution, concern neutralization inside the tolerable range, making refusal irrational, concrete on-the-spot agreement mechanism, standalone one-page text memo with the Text-First Slide Gate, and Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It replaces generic five-section memo templates with the 2016 FICC persuasion sequence. It does not perform upstream root-problem diagnosis (Chain C1), audit external vendor claims or quotes (Chain C9 `quote-and-proposal-audit`), replace the named decider, or generate slide decks before the one-page text memo is locked. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -16,6 +16,19 @@ Scope statement: this skill produces only the ten-field One-Page Memo Record spe
 - Tool and model neutrality rule: every writing, structuring, and verification rule applies to the persuasion logic and supplied business facts, never to a named AI model or vendor.
 - Evidence labels: [SUPPLIED] verified internal facts, approved strategy records, audited vendor numbers, or prior recipient statements/briefs from `corporate-marketing-intake` or upstream chain outputs with source and date; [SOURCE] FICC (2016) persuasion sequence and rules; [AID] corporate chain wiring and quality gates.
 - Absent evidence is written "not supplied" (in Japanese working-record text: 材料なし), never invented. Inside the Field 9 memo, a missing figure is omitted or written as a plain business phrase agreed with the requester; 材料なし and other evidence status labels stay in the Field 1 to 8 working record and the HOLD list. Never fabricate WOW Facts, cost-of-inaction projections, ROI simulations, precedents, or prior quotes from the decision-maker.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **One-Page Memo (FICC Persuasion Architecture)** (`one-page-memo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: framing the recommendation a one-page memo argues for, including the decision asked and the figures behind the ask, C16 Stage 1 memo build or lock):
+
+1. **The decision asked and the approver role**: what the recipient is asked to approve, and the approver's role and decision rights, from the C16 Stage 0 entry facts or the requester brief (latest version for this submission).
+2. **Figures behind the ask `[SUPPLIED]`**: every WOW Fact, cost-of-inaction figure, ROI figure, precedent, or prior recipient statement the memo relies on, each with its source and date (dated within 60 days).
+3. **Upstream decision record the memo argues for**: the locked StrategyDecisionRecord, approved strategy record, or owning-chain exit that the recommendation rests on (current cycle).
+4. **Recipient context**: the recipient's known concerns, constraints, or prior statements relevant to the ask, from `corporate-marketing-intake` or upstream chain outputs (latest version for this submission).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (decision and approver confirmation, dated source check for each figure behind the ask, upstream decision-record lookup, and recipient-context intake). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Existing HOLD contract preserved:** this gate runs before the memo is locked. When it returns `HOLD: Research Required` because figures behind the ask are missing or stale, the existing Field 9 Provisional 1-Page Preview and Field 10 `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` rules still apply unchanged for internal discussion; formal ringi sign-off and slide production stay held until the gate returns GO.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -205,6 +218,7 @@ Every change is saved as a new version beside the old, never shorter than the ve
 
 
 ## Changelog
+- v1.0.9 (2026-12-29): Added `## Required Evidence Inputs` (decision asked and approver role, dated figures behind the ask, upstream decision record, recipient context) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X3 for the C16 Stage 1 memo build or lock. Existing Field 9 Provisional 1-Page Preview and Field 10 HOLD rules are unchanged.
 - v1.0.8 (2026-12-28): Wired the slide-quality-review-simulator-ja pre-delivery gate into the Field 9 Text-First Slide Gate: any slide deck or provisional slide skeleton built from this memo must pass slide-quality-review-simulator-ja and readable-slide-design-check before delivery. Carries forward both v1.0.7 changes.
 - v1.0.7 (2026-12-28): Cross-linked the executive-memo-critical-review-ja approver QA gate (adversarial approver-perspective check, >= 27/30 bar) into the Field 9 gate before the locked memo goes to a Japanese corporate approver.
 - v1.0.7 (2026-12-28): Round 2 UX 90%-bar patch: upgraded ① into the single copy-ready 1-screen executive memo (550 to 650 non-space chars) with mandatory 2-option trade-off comparison (`案A` vs. `案B`), capacity trade-off, and clean boss sign-off close; moved the 10-field working record (②/③) to on-demand expansion (`詳細記録を表示`) to eliminate Field 9 duplication and cut default scroll length by half.
