@@ -1,12 +1,10 @@
 ---
 name: marketplace-offer-portfolio-and-pricing-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Decide which verified AID chains and skills become fixed service packages on Japanese skill marketplaces (Coconala, CrowdWorks fixed packages, and similar), enforce a no-bidding / fixed-package-only policy when configured, score each candidate into a safety tier (end-to-end safe, needs human review, hold), and set explicitly low, AI-transparent prices that clear platform fee floors and category minimums with a stated rationale. Outputs an offer portfolio table with safety tier, fee-floor math, price band, backing skill chain, and a Hold/Launch gate. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketplace Offer Portfolio and Pricing (JA) (マーケットプレイス出品ポートフォリオと価格設計)
-
-「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
 Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified AID chains for Japanese skill marketplaces, before any listing copy is written.
@@ -19,7 +17,7 @@ Before any portfolio or price decision, run `decision-research-readiness-gate` w
 |---|---|---|---|
 | E1 | Owner marketplace policy: fixed-package-only / no-bidding setting, which marketplaces are in scope, strategy-first or other priority, low-price AI-transparent stance, approval gates | Latest recorded owner decision | Latest recorded decision; a later decision supersedes an earlier one |
 | E2 | Verified chain catalog: chain IDs, names, Japanese trigger needs, ordered stages, exit artifacts, verification status | Current Marketer Problem-Spectrum Chain Router (latest version on the branch or main in use), with commit | Current repository state, commit recorded |
-| E3 | Skill custody: every skill on each candidate chain exists in `aid-prj/aid-skills` or `aid-prj/aid-marketing-skills`, with version | Repository tree | Current repository state |
+| E3 | Skill custody: every skill on each candidate chain exists in the active skill repository (`aid-prj/aid-marketing-skills` or the operator's approved skill library), with version | Repository tree | Current repository state |
 | E4 | Platform fee rates and payout fees for each marketplace in scope | Official platform fee page or dated record of it | Read or re-confirmed within 30 days |
 | E5 | Category minimum prices for each candidate category on each marketplace | Official category minimum table or dated record of it | Read or re-confirmed within 30 days |
 | E6 | Comparable listings and their sales records for each offer class, where held | Dated market check | Checked within 90 days |
@@ -180,5 +178,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered and wired to the listing skill and the research gate.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

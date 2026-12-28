@@ -1,6 +1,6 @@
 ---
 name: executive-memo-critical-review-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Adversarial approver-perspective review for Japanese corporate decision memos (ringi, budget requests, proposals, strategy plans, executive reports). Audits internal logic consistency and external premise validity (counterfactuals, unstated assumptions, kill/reversal conditions) using line-numbered questions grounded strictly in supplied document facts, enforcing a >= 27/30 approver-readiness bar. Pairs with one-page-memo and line-editing-ja. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -119,5 +119,4 @@ New version beside old, never shorter. Initial release v1.0.0 (2026-12-28).
 - `coji/natural-japanese` (`critical-thinking`, MIT): adapted the approver-perspective review lens (`決裁者の目`), `logic` vs. `somosomo` two-track separation, strict "questions, not rewrites" rule, line-number anchoring, zero-invention evidence-category discipline, 3-question author escalation cap, and multi-mode workflow (`full`, `logic`, `somosomo`, `fix`, `short`, `detail`, `rebuild`), extended with AID's 30-point Approver Readiness Rubric and `one-page-memo` handoff contract.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

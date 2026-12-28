@@ -1,7 +1,7 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-version: "0.1.7"
+version: "0.1.8"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
@@ -88,7 +88,6 @@ If the simulation record is missing or failed, `publishing-qa` must issue `STOP`
 - v0.1.6 (2026-12-28): Added symmetric Mandatory Reader Simulation Pre-Publish Gate body block for `output-quality-reader-simulator-ja` alongside the social feed skepticism gate (`C19-V2-002`).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required Evidence Inputs

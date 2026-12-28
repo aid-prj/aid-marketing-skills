@@ -6,8 +6,6 @@ description: "Write Japanese fixed-package service listings for both Coconala an
 
 # Marketplace Listing and Sample Case Study (JA) (マーケットプレイス出品文と実例ケーススタディ作成)
 
-「作業をAIに、時間を戦略に。」
-
 ## F1 Header block
 Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: AID | Skill version: v1.1.0 (2026-12-29) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
 Scope statement: the existing Coconala listing package skill covers Coconala only and excludes CrowdWorks. This skill closes that gap by defining a shared listing core plus platform adapters for Coconala and for CrowdWorks fixed packages. It mandates upfront AI-involvement disclosure in the settled neutral sense: a structured AI marketing process enables low pricing, fast turnaround, and transparent review before delivery. It mandates a real sample case study built from a verified chain output, showing the actual problem-to-framework or before-and-after transformation. A blank template alone never satisfies the sample requirement. It produces drafts for owner review. It publishes, posts, edits, and messages nothing. It is strictly model-agnostic and tool-agnostic: disclosure refers to "a structured AI marketing process" and never names an AI model, vendor, or tool.
@@ -233,5 +231,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered and wired downstream of the portfolio skill and upstream of the intake skill.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
