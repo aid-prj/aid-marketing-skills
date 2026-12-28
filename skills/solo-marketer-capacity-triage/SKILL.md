@@ -1,13 +1,13 @@
 ---
 name: solo-marketer-capacity-triage
-version: "1.0.2"
+version: "1.0.3"
 description: "Run Solo-Marketer Mode (conditional Stage 0S in Chain C1, with a narrow entry check from Chain C9) to triage workload for solo, dual-role (兼務), or 1-2 person Japanese corporate marketing teams. Produces a ten-field SoloMarketerCapacityRecord covering full Capacity Inventory and single binding bottleneck, explicit Stop-Doing / Defer List with pull-based new-request rule, Core-in-house vs. Context split with Chain C9 handoff packet, one-page Minimum-Viable Reporting Cadence, and structured Solo Decision Sanity-Check (assumption check plus pre-mortem). Strictly model-agnostic and tool-agnostic."
 ---
 
 # Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ)
 
 ## F1 Header block
-Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28, Chain C1 V4 UX polish on v1.0.1) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
+Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Chain C1 V4 Round 2 polish on v1.0.2) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
 
 Placement:
 - Primary home: Chain C1, as conditional Stage 0S placed after Stage 0 root-problem diagnosis and before the Market Reality Bridge. Runs only when (1) the requester is a solo marketer, a dual-role (兼務) marketer, or a 1-2 person marketing team as stated in the RouteRecord or `corporate-marketing-intake` fact sheet, AND (2) Stage 0 finds that the binding constraint is operating capacity, request intake, internal reporting load, or the absence of a reviewer for the marketer's own decisions (or the requester asks what to stop, how to cope alone, or whether to outsource without naming an external vendor proposal).
@@ -143,6 +143,13 @@ Field 10. Chain C1 / Chain C9 Handoff Contract and Verdict (チェーン連携�
   4. `HANDOFF C9` only when outsourcing is chosen, its budget is approved or not required, and the quote/RFP handoff is ready (the quote, proposal, or RFP response has been received).
   5. Otherwise `TRIAGED`.
   Precedence order: `RETURN TO STAGE 0` > `DECIDER CONFIRMATION NEEDED` > `CAPACITY STILL OVER` > `HANDOFF C9` > `TRIAGED`. When a quote is requested but not yet received, record "awaiting vendor quote" in Field 9 and emit `DECIDER CONFIRMATION NEEDED` or `TRIAGED` according to this precedence; enter Chain C9 Stage 1 only when the quote arrives.
+- **Executive Artifact Picker (deterministic 3-row selection rule):** at Stage 0S exit, when the verdict sends the marketer to a decider or executive conversation, choose exactly one executive artifact with this rule, the same rule used by `one-page-memo`, `boss-agreement-kit`, and `corporate-managing-up-and-alignment`. An informal pre-meeting consultation is not routed to `corporate-managing-up-and-alignment` by default; row (a) selects `boss-agreement-kit`.
+  | Decision / Communication Context | Primary Artifact | Supporting Skill (only when needed) |
+  | :--- | :--- | :--- |
+  | (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
+  | (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock; `rapid-daci-decision-roles` upstream if authority is disputed |
+  | (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
+  In ① and ③, name the chosen artifact in plain Japanese (上司への短い相談メモ, 1枚の決裁メモ, 上司とのすり合わせメモ) and keep the skill slugs in ② only.
 - **Plain-Japanese verdict labels (user-facing):** in ①, ②, and ③, write the single verdict with its plain-Japanese label, never the bare English token:
   - `TRIAGED` = 整理完了
   - `DECIDER CONFIRMATION NEEDED` = 決裁者の確認が必要
