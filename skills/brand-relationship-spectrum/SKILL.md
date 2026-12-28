@@ -1,26 +1,37 @@
 ---
 name: brand-relationship-spectrum
-legacy_id: FW-BR-005
-version: "0.1.4"
+version: "0.1.5"
 description: "Decide how two or more brand names in one business should relate, with Aaker and Joachimsthaler's brand relationship spectrum: one master brand, sub-brands, endorsed brands or separate brands. Use when naming a new line, shop or acquired business and deciding how visible the main name should be."
 ---
 
 # Brand Relationship Spectrum
 
 ## F1 Header block
-- Framework ID: FW-BR-005
+- Framework ID: brand-relationship-spectrum
 - Framework name: Brand Relationship Spectrum
 - Author credit: 出典：Aaker and Joachimsthaler「The Brand Relationship Spectrum: The Key to the Brand Architecture Challenge」（California Management Review、第42巻第4号、2000年）および Brand Leadership（Free Press、2000年）の方法に基づく。
 - Skill version: v0.1.4
-- Master: FW-BR-005 Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
+- Master: brand-relationship-spectrum Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: P1, Aaker and Joachimsthaler, "The Brand Relationship Spectrum: The Key to the Brand Architecture Challenge", California Management Review, Vol 42, No 4, Summer 2000, pages 8 to 23, adapted from Brand Leadership (Free Press, 2000). Full text read 2026-12-20. The book itself is not held; book only material is HOLD and never reconstructed.
 - Evidence labels: rules from P1 are the framework. Secondary summaries (Vivaldi Group; Umbrex; Wepushers) were cross-checks only and supply no rule. Local design choices are [AID].
 - Absent evidence is written "not supplied" or "unconfirmed", never filled in. Customer evidence for a driver role is never invented.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Relationship Spectrum** (`brand-relationship-spectrum`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide how two or more brand names in one business should relate, with Aaker and Joachimsthaler's brand relationship spectrum: one master brand, sub-brands, endorsed brands or...):
+
+1. **Parent brand equity and association baseline**: Verified brand-tracking, customer survey, or qualitative association data showing what the parent brand credibly stands for today (dated within 12 months).
+2. **Target extension category and buyer-fit evidence**: Category demand data, buyer overlap evidence, and competitive intensity in the target extension or sub-brand space (dated within 6 months).
+3. **Portfolio revenue, margin, and cannibalization data**: Current SKU/brand-line sales, margin contribution, and cross-purchase overlap from internal sales records (last 4 quarters).
+4. **Operational and trademark/naming constraints**: Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-MANDATORY OUTPUT RULES, FW-BR-005 Brand Relationship Spectrum. Every run produces exactly these fields, in this order, for one pairing of an owning brand and one offering (a new offering, an acquired brand, or an existing brand under review):
+MANDATORY OUTPUT RULES, brand-relationship-spectrum Brand Relationship Spectrum. Every run produces exactly these fields, in this order, for one pairing of an owning brand and one offering (a new offering, an acquired brand, or an existing brand under review):
 1. 対象の組み合わせ: the owning or master brand, the offering and its market context, and which of the two names customers meet first today. Facts only from the case material; anything not supplied is written not supplied.
 2. ドライバー役割の判定: for each name, the driver role, judged by the answer to the question "what brand did you buy or use". Each name is rated dominant driver, shared driver, minor driver (reassurance only), or no driver role, with the case fact or customer evidence behind the rating. A rating with no evidence in the material is written unconfirmed, never guessed.
 3. 4つの問いへの答え: the four selection questions, answered one by one from the case material, each answer yes, no, or unconfirmed, with its basis. Q1 Does the master brand contribute to the offering: associations that strengthen the value proposition, credibility from organizational associations, visibility, communication efficiencies (answer each of the four parts). Q2 Will the master brand be strengthened by the association, or is dilution the risk. Q3 Is there a compelling need for a separate brand: to create and own an association, to represent a new and different offering, to avoid an association, to retain or capture a customer and brand bond, to deal with channel conflict (answer each of the five parts; a separate brand needs at least one part answered yes on evidence, and the need must be compelling, not a preference). Q4 Will the business support a new brand name: its size, expected life, and the budget and will to build and maintain a name.
@@ -121,7 +132,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-relationship-spectrum` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand relationship spectrum / ブランド関係のスペクトラム

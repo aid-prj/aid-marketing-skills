@@ -1,26 +1,37 @@
 ---
 name: brand-value-chain
-legacy_id: FW-BR-021
-version: "0.1.4"
+version: "0.1.5"
 description: "Trace how marketing spending becomes brand value with Keller and Lehmann's brand value chain: programme, customer mindset, market results, shareholder value. Use when money is spent on marketing but results do not follow, to find where the chain breaks."
 ---
 
 # Brand Value Chain
 
 ## F1 Header block
-- Framework ID: FW-BR-021
+- Framework ID: brand-value-chain
 - Framework name: Brand Value Chain
 - Author credit: 出典：Keller and Lehmann「Brands and Branding: Research Findings and Future Priorities」（Marketing Science、第25巻第6号、2006年）および Keller and Lehmann（2003年）のブランド・バリュー・チェーンの方法に基づく。
 - Skill version: v0.1.4
-- Master: FW-BR-021 Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
+- Master: brand-value-chain Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: P1, Keller and Lehmann, "Brands and Branding: Research Findings and Future Priorities", Marketing Science, Vol 25, No 6, 2006, pages 740 to 759, full text read 2026-12-20. The brand value chain material is at pages 753 to 754 (Systems Model, Figure 1) and pages 745 to 747 (mindset measures). Keller and Lehmann 2003 itself is not held; its multiplier sublists and market performance list are carried on marked secondary agreement only, never as author verbatim wording.
 - Evidence labels: rules from P1 are the framework. Secondary summaries supply only the 2003 lists recorded in the Master. Local design choices are [AID].
 - Absent evidence is written "not supplied", "unconfirmed" or "not applicable", never filled in. No stage figure is ever invented or inferred from a neighbouring stage.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Value Chain** (`brand-value-chain`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Trace how marketing spending becomes brand value with Keller and Lehmann's brand value chain: programme, customer mindset, market results, shareholder value. Use when money is...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-MANDATORY OUTPUT RULES, FW-BR-021 Brand Value Chain. Every run produces exactly these fields, in this order, for one brand, one market and one stated period:
+MANDATORY OUTPUT RULES, brand-value-chain Brand Value Chain. Every run produces exactly these fields, in this order, for one brand, one market and one stated period:
 1. 対象と期間: the brand, the market or customer group, and the period the diagnosis covers. Facts only from the case material; anything not supplied is written not supplied.
 2. 段階1 マーケティングプログラム投資: what was invested, by type (product research, development and design; trade or intermediary support; marketing communications; employee selection, training and support; other), with amounts or counts only where the case material supplies them. No amount is estimated.
 3. プログラム品質乗数: the transfer from investment to customer mindset, rated through four factors, each rated strong, weak, mixed or unconfirmed with its basis in the case material: clarity, relevance, distinctiveness, and consistency over time and across activities. A factor with no basis is unconfirmed, never guessed.
@@ -44,8 +55,8 @@ Credit line, printed exactly, as the last line of every framework output: 出典
 - Designing a marketing program, campaign, creative or media plan.
 - Positioning, messaging or naming work.
 - A money valuation of a brand, a firm, or a future cash flow.
-- Keller's CBBE pyramid or brand resonance model used as this chain's stages or measures (FW-BR-003 territory).
-- The brand mantra (FW-BR-018) as a stage or a multiplier.
+- Keller's CBBE pyramid or brand resonance model used as this chain's stages or measures (brand-value-chain territory).
+- The brand mantra (brand-value-chain) as a stage or a multiplier.
 - Porter's value chain or any operations value chain.
 - Predicting a later stage from an earlier one, or promising that fixing a break point will raise sales, profit or share price.
 - 2003 only wording presented as the authors' verbatim text.
@@ -123,7 +134,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-021` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-value-chain` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand value chain / ブランド・バリュー・チェーン

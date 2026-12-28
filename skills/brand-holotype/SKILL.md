@@ -2,14 +2,14 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.9.0 (Separation revision, 2026-12-20: Section S added; the flow-side passages listed in the 1.9.0 changelog are removed from the governing skill text and preserved in a separate build-history file; Section R and Section R2 continue subject to Section S; F3 verbatim output specification unchanged). Version 1.10.0 (2026-12-21) adds Section P, the A06 Personality content override (AID layer). Version 1.11.0 (2026-12-21) adds Section P4, the A06 wording gate (AID layer): this skill decides A06's content only, and A06's wording is locked only after the chain's step 6 writing judgment passes its text as a candidate. Version 1.12.0 (2026-12-22) adds one module by a second author (石井賢介) for keeping the definition over time. Version 1.13.0 (2026-12-27) adds Section T, the terminal image gate: a run is complete only when the filled Holotype template image exists as an image file and has been verified, and a run that cannot produce that image reports itself BLOCKED/INCOMPLETE. Version 1.14.0 (2026-12-27) locks the rendered Holotype image to AID's fixed palette (red #C62128, near-black #111111, white #FFFFFF) and removes the markers （案）, （仮説）, 未確認 and 未判定 from the delivered Holotype; those annotations may stay only in the working record of a run. Version 1.15.0 (2026-12-27) replaces the retired tagline in the first-contact rule with AID's locked tagline 「作業をAIに、時間を戦略に。」. Version 1.16.0 (2026-12-27) adds Section T2, the delivered-sheet structure gate: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area (Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST by the owner decision recorded in v1.21.0: the delivered sheet always renders four named rows inside 大義: Vision, Mission, Value (singular), Role]), and no part of the framework's structure is moved to a notes file, a companion PDF or any second document. Version 1.19.0 (2026-12-27, AQ4 settled) locked template/brand-holotype-sheet.html v1.0 to the owner-supplied original Brand Holotype Model figure (source file ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r). Version 1.20.0 (2026-12-27 20:22 JST, owner template-design correction) locks template/brand-holotype-sheet.html (v1.1, SHA-256 b327e5f36daab9f9933a93bd2a510e7984ec44902f2b507ae059c7a5c5097e6e): original figure governs structure and content only (exact 1-3-4 eight-box layout, Vision/Mission/Value singular/Role inside 大義 with no Purpose row, bottom row ending with 機能・性能 eighth, bare labels, no glosses or arrows), while AID template design governs visual design (#111111, #C62128, #FFFFFF and the structural greys only; zero author per-box colour tints; zero underlined headings). Version 1.21.0 (2026-12-28 04:43 JST, owner Role-row fix) locks template/brand-holotype-sheet.html (v1.2, SHA-256 ac9940f6372af245d3c3ebcc141891ba7cc78707ef7414d4e15767d9ac1a9997): the delivered sheet always renders four named rows inside 大義: Vision, Mission, Value (singular), Role; the Role row is a permanent field and is never omitted; Role is filled with the brand's own role where a portfolio exists; where the brand stands alone, the Role row states the role the brand itself carries in the owner's work, written as a finished value from the run inputs, with no marker and no 該当なし-style placeholder. Everything else from v1.20.0 stands. Version 1.21.1 (2026-12-28) writes the framework name in full, Brand Holotype Model, per the owner naming rule of 2026-12-28 10:04 JST, and locks template/brand-holotype-sheet.html (v1.3, SHA-256 beeca91cb1b04fb7e02f9ebf19ab799350a79df48217d09c5b130494db1766cc)."
-version: "1.21.3"
+version: "1.21.4"
 ---
 
 # Brand Holotype Model (ブランド・ホロタイプ・モデル)
 
 ## [v1.11.0 MANDATORY MASTER STRUCTURE, FIXED PARTS (F1-F12) & SELF-CHECK GATE, WITH v1.8.0 RENDERING OVERRIDE (SECTION R), v1.8.1 DECISION HAND-OFF OVERRIDE (SECTION R2), v1.9.0 SEPARATION OVERRIDE (SECTION S), v1.10.0 A06 PERSONALITY CONTENT OVERRIDE (SECTION P), v1.11.0 A06 WORDING GATE (SECTION P4), v1.13.0 TERMINAL IMAGE GATE (SECTION T), v1.14.0 PALETTE LOCK AND DELIVERED-HOLOTYPE MARKER REMOVAL (SECTION T1), AND v1.16.0 DELIVERED-SHEET STRUCTURE GATE (SECTION T2)]
 
-**OVERRIDE AUTHORITY**: This v1.9.0 section (the F1-F12 block carried from v1.7.0, plus the Section R rendering override carried from v1.8.0, plus the Section R2 decision hand-off override carried from v1.8.1, plus the Section S separation override, plus the Section P A06 personality content override, plus the Section P4 A06 wording gate, plus the Section T terminal image gate, plus the Section T1 palette lock and delivered-Holotype marker removal, plus the Section T2 delivered-sheet structure gate) strictly overrides any conflicting instruction, template, box layout, hand-off instruction, deck-first rule, or ordering rule in the preserved historical v1.5.0 / v1.4.0 / v1.2 bodies below. Section S governs the separation of Brand Holotype Model from Perception Flow. Every output produced by this skill MUST comply with **Working Framework Master v0.3** (`BHM-WFM-SCOPED-20261215-02` + 2026-12-19 AID layer) and pass the internal self-check gate before delivery.
+**OVERRIDE AUTHORITY**: This v1.9.0 section (the F1-F12 block carried from v1.7.0, plus the Section R rendering override carried from v1.8.0, plus the Section R2 decision hand-off override carried from v1.8.1, plus the Section S separation override, plus the Section P A06 personality content override, plus the Section P4 A06 wording gate, plus the Section T terminal image gate, plus the Section T1 palette lock and delivered-Holotype marker removal, plus the Section T2 delivered-sheet structure gate) strictly overrides any conflicting instruction, template, box layout, hand-off instruction, deck-first rule, or ordering rule in the preserved historical v1.5.0 / v1.4.0 / v1.2 bodies below. Section S governs the separation of Brand Holotype Model from Perception Flow. Every output produced by this skill MUST comply with **Working Framework Master v0.3** (`Brand Holotype Model-WFM-SCOPED-20261215-02` + 2026-12-19 AID layer) and pass the internal self-check gate before delivery.
 
 ## F1. Header Block
 - **Skill slug**: brand-holotype
@@ -25,7 +25,7 @@ version: "1.21.3"
 - **Version Difference (v1.9.0 to v1.10.0)**: Section P is added, the A06 Personality content override (AID layer): A06 is defined as who is most suitable to provide the benefit to the target (the governing definition the owner stated on 2026-12-21, restoring the Master's own element definition into the operative specification), enforced by a suitability test and three named failure shapes (process, hygiene, not-knowing lead) in Section P's own self-check. No Master element or requirement is dropped or altered, and F3 stays character-identical.
 - **Version Difference (v1.10.0 to v1.11.0)**: Section P gains P4, the A06 wording gate (AID layer), a fifth Section P self-check item, the P1 figure clarification, and the Section P annotation on the preserved worked example. This skill now decides the CONTENT of A06 only: A06's wording is produced and judged at step 6 of the chain (the copy skills, under the tone-lock step when that line is in the chain), with A06's own text as a candidate, and A06 counts as locked only when that pass is recorded; until then a run delivers it marked WORDING UNJUDGED. No Master element or requirement is dropped or altered, no existing gate is weakened, and F3 stays character-identical.
 - **Version Difference (v1.11.0 to v1.12.0)**: One module is added, "Keeping the definition over time" (石井賢介 and AID), with its own source pin and credit line, and six marked sentences. It runs only after the eight elements are written. No Master element or requirement is dropped or altered, no existing gate is weakened, and F3 stays character-identical.
-- **Master Doc ID / Management ID**: `BHM-WFM-SCOPED-20261215-02`
+- **Master Doc ID / Management ID**: `Brand Holotype Model-WFM-SCOPED-20261215-02`
 - **Master Version**: Working Framework Master v0.3 (2026-12-19; v0.2 + AID layer)
 - **Custody Base**: v1.4.0 reproduced in full + v1.5.0 body reproduced in full + v1.7.0 override block (F1-F12, carried from v1.6.0 with F3, F4-V1 and F12 corrected). Measured counts are stated in F12. v1.8.0 adds only Section R, the changelog entry, the version lines, and the F12 count update. v1.8.1 adds only Section R2, the 1.8.1 changelog entry, the version lines, and the F12 count update. v1.9.0 adds Section S and the separation record, and removes the listed flow-side passages from the governing text to the separate build-history file named in F12. v1.11.0 adds only Section P4, the fifth Section P self-check item, the P1 figure clarification, the Section P worked-example annotation, the 1.11.0 changelog entry, the version lines, and the F12 count update.
 
@@ -321,6 +321,18 @@ This is the skill's own AID display rule: 大義の中にVision／Mission／Valu
 - **Locators**: S0（奥付UI 322）、S1（Col 6／UI 298）、S2（Col 6／UI 302）、S3（Col 3／UI 286–288、Col 6／UI 302–304）、S4（Col 6／UI 302）、S5（Col 6／UI 303–304）、S6（Col 3／UI 288終盤）、S7（Col 6／UI 304終盤）、SF（Col 6／UI 300–301図表示・判読未了HOLD）。
 - **Absent Evidence Rule**: 証拠がない・未確認の項目は、作業記録（内部の注記・根拠台帳）に「未確認」または「not supplied」と明記し、決して推測や架空の事実で埋めない。届けるホロタイプ（PNG画像と、届けるホロタイプの写し）には「未確認」を書かない（Section T1）。
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Holotype Model (ブランド・ホロタイプ・モデル)** (`brand-holotype`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged...):
+
+1. **Parent brand equity and association baseline**: Verified brand-tracking, customer survey, or qualitative association data showing what the parent brand credibly stands for today (dated within 12 months).
+2. **Target extension category and buyer-fit evidence**: Category demand data, buyer overlap evidence, and competitive intensity in the target extension or sub-brand space (dated within 6 months).
+3. **Portfolio revenue, margin, and cannibalization data**: Current SKU/brand-line sales, margin contribution, and cross-purchase overlap from internal sales records (last 4 quarters).
+4. **Operational and trademark/naming constraints**: Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3. MANDATORY OUTPUT RULES (Verbatim from Working Framework Master v0.3, Part 2 Finished output)
 以下は Master v0.3 の Finished output 仕様の逐語コピーである（要約・言い換え・並べ替え禁止）。
 
@@ -362,7 +374,7 @@ This is the skill's own AID display rule: 大義の中にVision／Mission／Valu
 | [AID] A08 Function / Performance／機能・性能 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
 [AID] Author's full worked Brand Holotype Model：HOLD。読了したColumn 3の対比は八箱完成例ではなく、図の細字も未判読。原著の全欄を埋めた体裁を記憶や別資料から作らない。
 [AID] Minimal scoped output：八欄と全ての状態・出所を明記し、不明を残す。これはWorking内部での最小書式で、原著の完成判定を満たすと主張しない。
-[I] Constructed full development example＝返路ノート、BHM-DEV-20261215-R1-MASTER。前段の開発例R1を構造化した露出済みfamilyで、新規の未見評価ではない。次の全ては架空与件・設計候補である。
+[I] Constructed full development example＝返路ノート、Brand Holotype Model-DEV-20261215-R1-MASTER。前段の開発例R1を構造化した露出済みfamilyで、新規の未見評価ではない。次の全ては架空与件・設計候補である。
 | Field | Constructed base value | Evidence / scope |
 | --- | --- | --- |
 | [I] A01 | 作品を託す人が返却経緯を確かめられる関係を支える。 | 人工与件又は設計仮説。実顧客・実装・認識の実測なし。 |
@@ -536,7 +548,7 @@ Master v0.3 §14 のテスト要件（及び本件テストケース）を未変
 ________________
 name: brand-holotype-brand-holotype description: Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.5.0 (Rebuilt to strictly enforce Master v0.3 output specification, required order, A01-A08 short-value + separate-notes discipline, plain-first AID block, mandatory E1-E7 / V1-V5 audits, exact proper-noun preservation, first-person/direct-subject preservation, strict awareness → liking → purchase-intent non-reversal and non-causal discipline, forbidden-language and excluded-section bans, and full internal self-check gate). version: 1.5.0
 [v1.5.0 MANDATORY MASTER STRUCTURE & SELF-CHECK GATE]
-OVERRIDE AUTHORITY: This v1.5.0 section strictly overrides any conflicting instruction, template, box layout, hand-off instruction, or ordering rule in the preserved historical skill body below. Every output produced by this skill MUST pass Working Framework Master v0.3 (BHM-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer) and eliminate every deviation recorded in the earlier evaluation (C14, C6, C1) and the brand-holotype results sheet.
+OVERRIDE AUTHORITY: This v1.5.0 section strictly overrides any conflicting instruction, template, box layout, hand-off instruction, or ordering rule in the preserved historical skill body below. Every output produced by this skill MUST pass Working Framework Master v0.3 (Brand Holotype Model-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer) and eliminate every deviation recorded in the earlier evaluation (C14, C6, C1) and the brand-holotype results sheet.
 ________________
 1. Mandatory Output Structure & Exact Required Order
 Every output MUST contain the following sections in this exact order. Do NOT reorder, omit, merge, or add non-prescribed sections.
@@ -750,7 +762,7 @@ Author Order
    * If only a temporary campaign/promotion target changes, update A03.Promotion only, do NOT automatically rewrite A03.Brand (E5).
    * If input evidence is unchanged (unchanged control D-N), keep all eight elements identical.
 5.5 Package & Governance Record
-   * Skill ID: brand-holotype | Version: 1.5.0 (2026-12-19) | Master basis: Working Framework Master v0.3 (BHM-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer).
+   * Skill ID: brand-holotype | Version: 1.5.0 (2026-12-19) | Master basis: Working Framework Master v0.3 (Brand Holotype Model-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer).
    * Retained Master HOLDs: Figure 7-1 fine print (SF), Quote gate ([A] paraphrases only), independent review (IC1/IC2), formal unseen benchmark testing (SET-HOLD/SMOKE-HOLD).
    * For deck/slides production downstream, render strictly from a frozen, checklist-passed sheet without altering any compact box entry or adding unprescribed sections. The filled Holotype template image is not optional: no run is complete without it (Section T).
    * Credit line required under every shown output: Brand Holotype Model：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく
@@ -2101,7 +2113,7 @@ Status
 [AID] 構造化記述は本版の限定スコープで作成。各Partのdone test、正式適格性、独立証拠審査はNot assessed／NOT RUN、点数なし。原著全体の完全再構成やfull fidelityではない。
 [AID] 今回の明示指示により逐語引用を作らず、前段で直接読んだ原著の言換えとロケータを使う。[A]は「直接読了範囲に帰属する暫定言換え」を示すが、v1.2の逐語引用・Rule 4審査を満たした意味ではない。全[A]のQuote gateはHOLD。Aの断定を別作成者が原著で照合するまではcanonicalの受入れに使わない。
 [AID] [C]＝原著の説明例の範囲、[I]＝適用上の推論・constructed、[P]＝名前を付した実務資料、[AID]＝本運用の設計判断。表はTag欄又は先頭セルで識別し、混在するセル内の推論も明記する。構造見出し・表見出しは主張ではない。
-[AID] 管理ID BHM-WFM-SCOPED-20261215-02。既存source-hold、Marketer preview、canonical Researchは変更しない。今ある開発例は露出済みで、正式・未見ケースにはしない。
+[AID] 管理ID Brand Holotype Model-WFM-SCOPED-20261215-02。既存source-hold、Marketer preview、canonical Researchは変更しない。今ある開発例は露出済みで、正式・未見ケースにはしない。
 
 
 Existing notes (pre-template)
@@ -2185,7 +2197,7 @@ Existing notes (pre-template)
 | [AID] A08 Function / Performance／機能・性能 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
 [AID] Author's full worked Brand Holotype Model：HOLD。読了したColumn 3の対比は八箱完成例ではなく、図の細字も未判読。原著の全欄を埋めた体裁を記憶や別資料から作らない。
 [AID] Minimal scoped output：八欄と全ての状態・出所を明記し、不明を残す。これはWorking内部での最小書式で、原著の完成判定を満たすと主張しない。
-[I] Constructed full development example＝返路ノート、BHM-DEV-20261215-R1-MASTER。前段の開発例R1を構造化した露出済みfamilyで、新規の未見評価ではない。次の全ては架空与件・設計候補である。
+[I] Constructed full development example＝返路ノート、Brand Holotype Model-DEV-20261215-R1-MASTER。前段の開発例R1を構造化した露出済みfamilyで、新規の未見評価ではない。次の全ては架空与件・設計候補である。
 | Field | Constructed base value | Evidence / scope |
 | --- | --- | --- |
 | [I] A01 | 作品を託す人が返却経緯を確かめられる関係を支える。 | 人工与件又は設計仮説。実顧客・実装・認識の実測なし。 |
@@ -2514,7 +2526,7 @@ Working revision v0.2, AID authoring record / 2026-12-15
 [AID] Exact changed-paragraph register: all locations below refer to predecessor tab t.0 and its native startIndex; each replacement is confined to the identified paragraph. Unlisted predecessor paragraphs are retained exactly.
 [AID] t.0 startIndex 47: Derivative version. Paragraph begins “Working Framework Master v0.1｜v1.2 schema｜scoped primary reading”.
 [AID] t.0 startIndex 119: Authorship and review status. Paragraph begins “[AID] 2026-12-15。brand-holotype。新規・私有Working。builder＝AID。独立key writer／reviewer”.
-[AID] t.0 startIndex 616: Derivative management ID. Paragraph begins “[AID] 管理ID BHM-WFM-SCOPED-20261215-01。既存source-hold、Marketer preview、canoni”.
+[AID] t.0 startIndex 616: Derivative management ID. Paragraph begins “[AID] 管理ID Brand Holotype Model-WFM-SCOPED-20261215-01。既存source-hold、Marketer preview、canoni”.
 [AID] t.0 startIndex 769: Derivative provenance. Paragraph begins “[AID] 新規文書であり移植・上書きした既存本文はない。前版文書を本版で置き換えない。”.
 [AID] t.0 startIndex 13627: Narrow ambiguous S6 non-uniqueness to its supported direction. Paragraph begins “[C] C-01 outcome block：当時の入力・実施・測定・結果・寄与率はauthor does not say（本版の確認範囲）。E1の区”.
 [AID] t.0 startIndex 14311: Make inferred alternative-means condition explicit inside author-tagged E1. Paragraph begins “| [A] E1 | A08 → A04 | enables | 手段→便益。探索は[I]照合の往復可 | [A] 製品側機能は便益を体験する手段。 ”.

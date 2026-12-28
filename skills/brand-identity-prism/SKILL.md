@@ -1,26 +1,37 @@
 ---
 name: brand-identity-prism
-legacy_id: FW-BR-006
-version: "0.1.5"
+version: "0.1.6"
 description: "Describe one brand on the six sides of Jean-Noël Kapferer's identity prism (physique, personality, culture, relationship, reflection, self-image) and find where they do not fit together. Use when a brand's look, voice and values seem inconsistent."
 ---
 
 # Brand Identity Prism
 
 ## F1 Header block
-- Framework ID: FW-BR-006
+- Framework ID: brand-identity-prism
 - Framework name: Brand Identity Prism
 - Author credit: ブランド・アイデンティティ・プリズム（ジャン＝ノエル・カプフェラー、『Strategic Brand Management』）の枠組みに基づく。本書の本文は未所持であり、この内容は二次資料による。
 - Skill version: v0.1.4
-- Master: FW-BR-006 Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
+- Master: brand-identity-prism Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only. The author's books (Strategic Brand Management, Kogan Page, 1992; The New Strategic Brand Management, 3rd ed., 2004) are not held. Pins: S1 EURIB "Kapferer's Brand-Identity Prism model" (© 2009 EURIB, PDF hosted on an Aalto University course page, downloaded and extracted in full); S2 WARC "Brand identity prism" entry attributed to Jean-Noël Kapferer, 2006; S3 Umbrex framework page. All retrieved 2026-12-20.
 - Evidence labels: [A] is not used in this skill, because no primary text is held. Rules carried from S1 to S3 are secondary. Umbrex's application apparatus is [P] and is never used as a framework rule. Local procedure choices are [AID].
 - Absent evidence is written "not supplied" in the facet row it belongs to, never filled in. Book level wording and page locators are HOLD and never reconstructed.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Identity Prism** (`brand-identity-prism`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Describe one brand on the six sides of Jean-Noël Kapferer's identity prism (physique, personality, culture, relationship, reflection, self-image) and find where they do not fit...):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-MANDATORY OUTPUT RULES, FW-BR-006 Brand Identity Prism. Every run produces exactly these fields, in this order, for one brand:
+MANDATORY OUTPUT RULES, brand-identity-prism Brand Identity Prism. Every run produces exactly these fields, in this order, for one brand:
 1. ブランドと範囲: the brand, what it sells, and the scope of this run (the whole brand, or one product line or one service named).
 2. 6つの面の現在の姿: one row per facet, in this order: 外見（フィジーク）, 人柄（パーソナリティ）, 文化（カルチャー）, 関係（リレーションシップ）, 映し出される顧客像（リフレクション）, 顧客の自己イメージ（セルフイメージ）. Each row states the facet in one or two sentences from the case evidence, and its evidence state: 根拠あり (the case fact it rests on is named) or 未確認 (not supplied in the case). No facet row is filled from general knowledge about the trade.
 3. 軸の確認: the two axes checked for this brand: (a) 送り手と受け手: the sender side (physique and personality, with culture as the link to the organisation) against the receiver side (reflection and self-image), with relationship between them; (b) 外側と内側: the externalised facets (physique, relationship, reflection) against the internalised facets (personality, culture, self-image). State whether the two sides tell the same story or different stories, naming the facets involved.
@@ -121,7 +132,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-identity-prism` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand identity prism / ブランド・アイデンティティ・プリズム
