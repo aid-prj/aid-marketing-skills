@@ -2,7 +2,7 @@
 name: amazon-six-pager-and-pr-faq
 legacy_id: amazon-six-pager-and-pr-faq
 description: "Write an Amazon-style Six-Pager narrative memo and PR-FAQ to align strategy, customer value, and decision-making before building."
-version: "0.1.7"
+version: "0.1.8"
 ---
 
 # Amazon Six-Pager and PR-FAQ
@@ -19,6 +19,18 @@ Evidence labels: [A] author or Amazon statement in a pinned source, [C] author's
 ### Stage 1 -> Stage 7 PR/FAQ Carryover Rule (UX-C4-02)
 - When running inside Chain C4 (Stage 7) after `working-backwards` (Stage 1), **import the Stage 1 `working-backwards` PR/FAQ verbatim** as the baseline draft.
 - **Append Evidence Deltas Only:** Update and append only the Stage 3 to Stage 6 evidence deltas (validated customer pain, willingness-to-pay from `monetizing-innovation`, commitment test results from `validate-before-building`, and unit economics/LTV/CAC from `unit-economics-and-ltv`). Never force the marketer to re-enter the press release or customer problem statement from scratch.
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Amazon Six-Pager and PR-FAQ** (`amazon-six-pager-and-pr-faq`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write an Amazon-style Six-Pager narrative memo and PR-FAQ to align strategy, customer value, and decision-making before building):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
 Field 1 Mode and decision line: which form is used (PR-FAQ for a new product or initiative not yet built, or six-pager narrative memo for a proposal, plan, or review), the decision asked, the named decision maker, and the date of the review. One form is primary; the other is named only if it is also attached.

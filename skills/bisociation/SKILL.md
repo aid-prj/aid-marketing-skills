@@ -1,19 +1,30 @@
 ---
 name: bisociation
-legacy_id: FW-BI-016
-version: "0.1.4"
+version: "0.1.5"
 description: "Find a big idea by joining the product's own world with a distant one, after Arthur Koestler's bisociation: candidate worlds, trials, the chosen link and fit checks. Use when an ad for one product and one message needs a surprising but fitting combination."
 ---
 
 # Bisociation
 
 ## F1 Header block
-FW ID: FW-BI-016 | Framework: Bisociation | Author credit: Arthur Koestler, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-BI-016 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: bisociation | Framework: Bisociation | Author credit: Arthur Koestler, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: bisociation Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bisociation based big idea selection for one product or service and one message specified at F3. The Master limits the framework to that scope, and the Master itself is built on a marked secondary basis with no held primary. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Arthur Koestler, The Act of Creation (1964), as established by the agreeing secondary set in the Master settlement record (Wikipedia summary; The Marginalian 2013 quoting the book; Purcell 2018, Shakespeare Bulletin 36(1), quoting with page locators; LibreTexts 11.3; Stark 2016). No held primary exists for this lane; the book full text is HOLD. Framework content is [S] secondary or [AID] local design. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No author verbatim wording is claimed in outputs; the Master's section 14 quotations as reproduced in secondary sources stay in the Master.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Bisociation** (`bisociation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find a big idea by joining the product's own world with a distant one, after Arthur Koestler's bisociation: candidate worlds, trials, the chosen link and fit checks. Use when...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -25,7 +36,7 @@ Field 5 Fit checks: four checks on the selected bisociation, each stated pass or
 Field 6 Refusals: every tempting move refused for this case, named with its reason. This field always names, where they were tempting in the case, mere association inside the home matrix presented as a big idea, a random pairing with no link L, and any import from a named excluded system. If none was tempting, the field states the standing refusals that apply to this case.
 Field 7 Retained alternative and next evidence: the strongest non selected trial, its M2 and L, and the one condition under which it would replace the selected bisociation; and what is unknown, what would change the selection, and the one check that resolves it. If no second trial exists, this field states that and why. No creativity, sales, response, or recall claim is made in any field.
 Credit line: last, exactly as follows.
-出典：Bisociation（FW-BI-016）は Arthur Koestler『The Act of Creation』（1964）に基づきます。本スキルは二次資料で確認できる範囲で構築されており、著者の原文を直接所持して引用するものではありません。
+出典：Bisociation（bisociation）は Arthur Koestler『The Act of Creation』（1964）に基づきます。本スキルは二次資料で確認できる範囲で構築されており、著者の原文を直接所持して引用するものではありません。
 <!-- END OUTPUT SPEC -->
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
@@ -74,7 +85,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `bisociation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Bisociation / 二元結合（バイソシエーション）

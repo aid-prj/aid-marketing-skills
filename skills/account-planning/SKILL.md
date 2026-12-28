@@ -1,7 +1,7 @@
 ---
 name: account-planning
 legacy_id: account-planning
-version: "0.1.5"
+version: "0.1.6"
 description: "Turn customer understanding into a one-page communication brief with account planning, after Stephen King and Stanley Pollitt: task, insight, current and desired response, brief core. Use when an ad needs a real insight before creative work."
 ---
 
@@ -25,6 +25,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - **C5-Lite (Solo / SMB 4-Skill Path):** For solo marketers or tight-deadline tactical campaigns, run the streamlined 4-skill path (`get-who-to-by` -> `workflow-creative` -> `unit-economics-cac-roas-backwards` -> `weekly-creative-review-loop`) instead of all 18+ enterprise stages.
 - **C5-Full (Enterprise Multi-Channel Path):** Use the full multi-stage brief, creative pre-test, budgeting, and multi-channel media sequence when cross-functional or agency orchestration is required.
 - **3-to-4 Plain-Japanese Questions/Turn Cap:** Ask at most 3 to 4 plain-Japanese questions per turn, offering `わからない・未調査（仮置きで進む）` on every turn so rough estimates (e.g., 粗利45%前後) can advance immediately with an Assumption Ledger.
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Account Planning** (`account-planning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Turn customer understanding into a one-page communication brief with account planning, after Stephen King and Stanley Pollitt: task, insight, current and desired response,...):
+
+1. **Verified ideal-customer fit and disqualification criteria**: Historical CRM win-loss and delivery-margin records showing which account profiles succeed versus churn or overrun scope (last 4 quarters).
+2. **Actual buyer inquiry, RFP, or negotiation facts**: Documented buyer requirements, stated budget/timeline, decision-maker roles, and written objections from the active deal or recent deals (current deal / last 90 days).
+3. **Confirmed delivery capacity, scope boundaries, and floor terms**: Verified team bandwidth, minimum acceptable price/margin, and non-negotiable legal or SLA terms (dated within 60 days).
+4. **Sales-to-marketing handoff and SLA baseline**: Measured lead response time, qualification conversion rate, and pipeline-stage definitions across teams (last 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM win-loss fit review, deal/objection fact-base check, and internal capacity/floor-terms confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 <!-- BEGIN OUTPUT SPEC -->

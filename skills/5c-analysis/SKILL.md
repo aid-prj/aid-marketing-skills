@@ -1,19 +1,30 @@
 ---
 name: 5c-analysis
-legacy_id: FW-DIA-014
-version: "0.1.4"
+version: "0.1.5"
 description: "Describe the situation of one business and one offer on the 5Cs: customer, company, competitor, channel and context, each with evidence. Use as a first overview before a strategy."
 ---
 
 # 5C Analysis
 
 ## F1 Header block
-FW ID: FW-DIA-014 | Framework: 5C Analysis (Customer, Competitor, Company, Channel, Context) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Dolan, Harvard Business School note 9-598-061, 1997, revised 2000) | Skill version: v0.1.3 | Master: FW-DIA-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: 5c-analysis | Framework: 5C Analysis (Customer, Competitor, Company, Channel, Context) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Dolan, Harvard Business School note 9-598-061, 1997, revised 2000) | Skill version: v0.1.3 | Master: 5c-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, an evidence stated five area situational analysis of one business and one offer, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence checks the framework itself calls for. There is no other addition layer in this skill. Target market selection and positioning are not part of this skill: where a reader wants them, they are a separate later step, named as such in Field 8 only.
 
 ## F2 Source pin and evidence discipline
 Pin, primary and held: Robert J. Dolan, "Note on Marketing Strategy", Harvard Business School Background Note 9-598-061, copyright 1997, Rev. November 1, 2000, whole note read 2026-12-20 (local files dolan-1997.pdf and dolan-1997.txt; verification in source-gate.md). Agreeing secondaries, marked as such: Umbrex "5Cs Analysis"; Dotwork "The 5 Cs of Marketing"; MavenShift "5C Analysis". Harvard's own copy of the note is not held: HOLD for any wording difference. Ohmae's book text is not held and no procedure or wording is taken from it.
 Evidence labels: [A] author statement in the pinned source, [C] source case, [I] interpretation, [P] named secondary material, [AID] local design choice. Every sourced rule carries its locator. Absent evidence is written "not supplied", never filled in. The fourth area is named Channel per the inventory and defined as Dolan's Collaborators (channel partners and suppliers, note page 15); no content is taken from any other Channel framework. No inventor beyond the documentary record is credited for the 5C list, and neither Ohmae nor Kotler is credited with it.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **5C Analysis** (`5c-analysis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Describe the situation of one business and one offer on the 5Cs: customer, company, competitor, channel and context, each with evidence. Use as a first overview before a strategy):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -82,7 +93,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `5c-analysis` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** 5C analysis / 5C分析

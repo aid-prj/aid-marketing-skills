@@ -1,23 +1,23 @@
 ---
 name: batch-ad-hit-rate-calculation
-legacy_id: SK-EX-AD-HIT-RATE
+legacy_id: this skill
 description: "Count how many ads in a test batch really worked, with minimum spend, goal and seven-day window fixed first. Use after a batch of test ads. Draft."
 ---
 
 # Batch Ad Hit-Rate Calculation
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-02 (one technique merged from two posts by the same author, as the discovery record merges them). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-HIT-RATE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill launches no ad itself; it produces the judgement record of F3 from the reader's own ad account figures.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-02 (one technique merged from two posts by the same author, as the discovery record merges them). Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill launches no ad itself; it produces the judgement record of F3 from the reader's own ad account figures.
 
 ## F1 Header block
 
-- FW ID: SK-EX-AD-HIT-RATE
+- FW ID: this skill
 - Framework name: Batch Ad Hit-Rate Calculation (4x Target CPA Minimum Spend + 7-Day Window). Japanese working name: 広告の当たり率の数え方.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are two X posts by one practitioner, merged as one technique in the discovery record, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given a batch of test ads and the reader's target new customer CPA, fix the source's three benchmarks before judging anything (a minimum spend of 4x the target CPA, one North Star KPI goal, and a 7-day testing window), then count the hits and produce the hit-rate record of F3.
-- Scope statement: the batch judgement of test ads over one testing period. The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the weekly creative review (that is SK-EX-CREATIVE-REVIEW, built from Q12-01), not the target CPA's own derivation from unit economics (SK-EX-UNIT-ECONOMICS, built from Q12-05; this skill takes the reader's target CPA as given), and not the launching or editing of any ad.
+- Scope statement: the batch judgement of test ads over one testing period. The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the weekly creative review (that is this skill, built from Q12-01), not the target CPA's own derivation from unit economics (this skill, built from Q12-05; this skill takes the reader's target CPA as given), and not the launching or editing of any ad.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-01 (weekly creative review), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite), Q12-05 (unit economics) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -46,6 +46,18 @@ Evidence discipline: the reader's target CPA, spend figures, and KPI results ent
 
 Drops, with reasons: nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Batch Ad Hit-Rate Calculation** (`batch-ad-hit-rate-calculation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Count how many ads in a test batch really worked, with minimum spend, goal and seven-day window fixed first. Use after a batch of test ads. Draft):
+
+1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
+2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
+3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
+4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -60,7 +72,7 @@ Field 3. Hit-rate record. The count of hits, the count of total qualifying ads l
 Field 4. Hold and open line. Every ad not yet qualified, every benchmark not fixed, and the period's furthest point (for example: window still open, day 4 of 7). No result is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-AD-HIT-RATE 広告の当たり率の数え方」v0.1、2026-12-21。土台はXの実務投稿2件（DTC Midas @DTCMidas、2025-07-16と2025-08-10、保存231件と228件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 広告の当たり率の数え方」v0.1、2026-12-21。土台はXの実務投稿2件（DTC Midas @DTCMidas、2025-07-16と2025-08-10、保存231件と228件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

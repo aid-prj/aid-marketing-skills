@@ -1,19 +1,30 @@
 ---
 name: best-worst-scaling-maxdiff
-legacy_id: FW-OP-020
-version: "0.1.4"
+version: "0.1.5"
 description: "Rank a list by asking people for the best and worst of small sets, after Louviere, Flynn and Marley. Use when everything gets high scores in a survey and you need real priorities."
 ---
 
 # Best-Worst Scaling (MaxDiff)
 
 ## F1 Header block
-FW ID: FW-OP-020 | Framework: Best-Worst Scaling (MaxDiff), object case | Author credit: Louviere, Flynn and Marley, "Best-Worst Scaling: Theory, Methods and Applications", Cambridge University Press, 2015, Chapter 1 held; counting and design practice from cross-checked secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-OP-020 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4
+Canonical slug: best-worst-scaling-maxdiff | Framework: Best-Worst Scaling (MaxDiff), object case | Author credit: Louviere, Flynn and Marley, "Best-Worst Scaling: Theory, Methods and Applications", Cambridge University Press, 2015, Chapter 1 held; counting and design practice from cross-checked secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: best-worst-scaling-maxdiff Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4
 
 Scope statement (on the skill face): this skill produces only the Master own output, the eight field object case measurement specified at F3. The Master limits the framework to that scope: a ranking of one item list on one named scale for one respondent group. The plain explanation block at F8 is a chartered explanatory layer: it sits after the full framework output in its own bounded container, it is not the Master framework content, it presents nothing as the Master content, it does not distort the framework output, and its next steps stay inside the Master scope as observations and checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: held primary, Louviere, Flynn and Marley (2015), frontmatter and Chapter 1 (book pages 3 to 10), read 2026-12-20; Chapters 2 to 6 not held and never quoted. Secondary, cross-checked 2026-12-20 (CRAN support.BWS manual; Wikipedia best-worst scaling article; Cloud4Feed and mTab practitioner guides): the count score formula, its -1 to +1 range, the zero sum check, the balanced design routes and practice rules. Evidence labels: [A] held primary with page locator, [P] secondary, [I] interpretation, [AID] local design. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No author verbatim wording is used beyond the short quotes recorded in the Master.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Best-Worst Scaling (MaxDiff)** (`best-worst-scaling-maxdiff`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Rank a list by asking people for the best and worst of small sets, after Louviere, Flynn and Marley. Use when everything gets high scores in a survey and you need real priorities):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -26,7 +37,7 @@ Field 6 Model check: whether a choice model (multinomial logit, or hierarchical 
 Field 7 Ranking and decision: the items in score order, highest first. Ties and near ties are named as not separated by this study; no order is invented inside a tie. The decision the ranking feeds is then recorded as the owner's decision, in the owner's name: which top items are taken forward and which bottom items are dropped or left last. This field never states that a high item will be bought, chosen in the market, or accepted; it states position on the named scale only.
 Field 8 Hold and next evidence: what is unknown or unbalanced, what would change the ranking, and the one next check that resolves it (usually: rerun balanced sets for the items named in Field 3, or add the missing counts). No sales, visit, order, or market share claim is made in any field.
 Credit line: last, exactly as follows.
-出典：Best-Worst Scaling（MaxDiff）（FW-OP-020）は Louviere、Flynn、Marley『Best-Worst Scaling: Theory, Methods and Applications』（Cambridge University Press、2015年）第1章に基づきます。集計と設計の実務部分は二次資料に基づきます。
+出典：Best-Worst Scaling（MaxDiff）（best-worst-scaling-maxdiff）は Louviere、Flynn、Marley『Best-Worst Scaling: Theory, Methods and Applications』（Cambridge University Press、2015年）第1章に基づきます。集計と設計の実務部分は二次資料に基づきます。
 <!-- END OUTPUT SPEC -->
 The eight fields are produced in this order, and the credit line is the output last element, character exact.
 
@@ -77,7 +88,7 @@ Element questions, missing data behaviour (not supplied rows carry no score; une
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `best-worst-scaling-maxdiff` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Best-worst scaling (MaxDiff) / ベスト・ワースト法（MaxDiff）
