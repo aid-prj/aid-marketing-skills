@@ -1,6 +1,6 @@
 ---
 name: founder-led-first-customers
-legacy_id: this skill
+legacy_id: SK-EX-FIRST-CUSTOMERS
 description: "Win the first 100 customers through the founder's own messages, then up to 1,000 through communities, while watching first use. Use for a business that has just opened. Draft."
 ---
 

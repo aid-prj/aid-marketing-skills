@@ -1,6 +1,6 @@
 ---
 name: landing-page-conversion-diagnosis
-legacy_id: this skill
+legacy_id: SK-EX-LP-DIAGNOSIS
 description: "Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step competitor offer comparison table with form-friction and post-submit sales-handoff bottleneck checks."
 version: "1.0.3"
 ---

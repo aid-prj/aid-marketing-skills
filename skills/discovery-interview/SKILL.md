@@ -1,6 +1,6 @@
 ---
 name: discovery-interview
-legacy_id: this skill
+legacy_id: SK-B04
 description: "Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job."
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: decision-journal-and-kill-criteria
-legacy_id: this skill
+legacy_id: SK-RP-005
 version: "1.0.1"
 description: "Record pre-commitment predictions, load-bearing governing assumptions, confidence levels, leading indicators, review dates, and pre-agreed kill/rollback criteria right after strategic-decision-check and Owner approval, then compare actual outcomes against predictions at review and route broken governing assumptions straight back into Stage 0 double-loop-learning."
 ---
