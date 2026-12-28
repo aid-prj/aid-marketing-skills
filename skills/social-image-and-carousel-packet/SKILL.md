@@ -1,6 +1,6 @@
 ---
 name: social-image-and-carousel-packet
-version: "1.0.2"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic vendor-neutral Execution Packet builder for social banners, single images, multi-slide carousels and swipe sequences, Story and Reel covers, and short-video thumbnails. Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift."
 ---
 
@@ -155,7 +155,7 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
    - Card 1 MUST carry a **6-to-12 full-width character bold Japanese headline** paired with a **1-line concrete asset subtitle** naming the exact deliverable (checklist, teardown, matrix, or worksheet) rather than an abstract essay title.
 2. **Uniform Card Anatomy and Dual-Coded Spatial Layout:**
    - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the locked `#FFFFFF` / `#111111` / `#C62128` palette.
-   - **Recurring series stamps (from Card 2 onward):** stamp account handle (`@aid_prj` or locked brand handle) top-left, series code top-right, and page number (`1 / N`, `2 / N`, ...) bottom-right inside consistent template margins.
+   - **Recurring series stamps (from Card 2 onward):** stamp account handle (locked brand handle from the Brand Voice & House Style slot) top-left, series code top-right, and page number (`1 / N`, `2 / N`, ...) bottom-right inside consistent template margins.
    - **Corporate-marketer audience lock:** restrict all specimen examples and visual comparisons strictly to corporate B2B/B2C marketing craft (headlines, LP hero blocks, Brand Holotype Model sheets); zero bakery, local-shop, or SMB examples.
 3. **4-Card `1536 x 2048` Teardown Specimen Blueprint:**
    - Standardize 4-card vertical teardown packets (`1536 x 2048`, 3:4 portrait) to:

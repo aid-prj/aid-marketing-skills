@@ -1,13 +1,13 @@
 ---
 name: receipt-library-curation-and-packaging-ja
-version: "1.0.2"
+version: "1.0.3"
 description: "Curate, structure, and package a public Japanese B2B Proof / Receipt Library supporting dual-track proof packaging: (Track A) verifiable side-by-side plain-prompt vs. structured-skill workflow run receipts and (Track B) Customer Case Study Proof Mode using verified before/after customer evidence and reproducible method checklists, plus downloadable NDA-safe templates/sheets, a reusable blank next-time template shipped with every packaged receipt card alongside the side-by-side proof, and problem-spectrum taxonomy tags so corporate marketers find a usable receipt in under 30 seconds. Enforces verbatim evidence discipline (zero fabricated diffs or metrics) and a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # Public Proof and Receipt Library Curation and Packaging (JA)
 
 ## F1 Header block
-Skill: Public Proof and Receipt Library Curation and Packaging (JA) | Canonical slug: receipt-library-curation-and-packaging-ja | Author credit: AID | Skill version: v1.0.2 (2026-12-28) | Scope: structuring, verifying, tagging, and packaging dual-track before/after proof cards (Track A: workflow run receipts; Track B: Customer Case Study Proof Mode) and downloadable worksheets for a Japanese B2B owned hub.
+Skill: Public Proof and Receipt Library Curation and Packaging (JA) | Canonical slug: receipt-library-curation-and-packaging-ja | Author credit: AID | Skill version: v1.0.3 (2026-12-29) | Scope: structuring, verifying, tagging, and packaging dual-track before/after proof cards (Track A: workflow run receipts; Track B: Customer Case Study Proof Mode) and downloadable worksheets for a Japanese B2B owned hub.
 Scope statement: this skill produces only the seven-field Receipt Library Card and Packaging Specification defined at F3. It operates in two explicit proof tracks: (Track A) Workflow Run Receipt Mode, turning raw verified runs into trustworthy side-by-side plain-baseline vs. structured-skill receipt cards with exact run conditions, verbatim excerpts, and observable diff markers; and (Track B) Customer Case Study Proof Mode, turning verified before/after customer case records (with explicit permission, anonymization clearance, and a reproducible method checklist) into non-boastful, try-worthy proof cards without requiring AI run logs, NDA-safe downloadable templates, a reusable blank next-time template beside the side-by-side proof, and problem-spectrum tags so a skeptical corporate marketer can judge real utility in under 30 seconds. Strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names specific AI models or vendor tools in public receipt cards (referring only to "generic single-prompt baseline" vs. "structured skill workflow") and never fabricates, edits, or cherry-picks synthetic proof.
 
 ## F2 Source pin and evidence discipline
@@ -16,6 +16,20 @@ Scope statement: this skill produces only the seven-field Receipt Library Card a
 - Evidence labels (Track B: Customer Case Study Proof Mode): [CASE-BEFORE] verified customer baseline state/record before intervention; [CASE-AFTER] verified customer post-change outcome record; [CASE-PERM] explicit customer publication permission and anonymization clearance; [CASE-METHOD] reproducible step-by-step method checklist a reader can apply.
 - Shared evidence labels: [META] verified date, input scenario, and constraints; [TEMPLATE] NDA-safe downloadable sheet or starter text; [MISSING] required evidence absent for the selected track (automatic HOLD).
 - Absent evidence is written "not supplied" (材料なし). Never invent a baseline output, polish a verbatim quote silently, or exaggerate a diff.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Public Proof and Receipt Library Curation and Packaging (JA)** (`receipt-library-curation-and-packaging-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: selecting the proof track and deciding whether a receipt card can be packaged as verified proof, C20 Stage 1 receipt curation and packaging):
+
+1. **Track evidence for the selected proof track**: Track A, the verbatim unedited baseline log `[RUN-BASE]` and structured run log `[RUN-SKILL]`; or Track B, the verified customer baseline record `[CASE-BEFORE]` and post-change outcome record `[CASE-AFTER]`, from the C20 Stage 0 entry facts (dated run or case record).
+2. **Track B only: publication permission and anonymization clearance `[CASE-PERM]`**: the customer's explicit permission record and anonymization clearance (current for this case).
+3. **Track B only: reproducible method `[CASE-METHOD]`**: the step-by-step method checklist a reader can apply, as recorded for the case (dated case record).
+4. **Proof metadata `[META]`**: the date, input scenario, and constraints of the run or case (dated record).
+5. **Reusable blank next-time template source `[TEMPLATE]`**: the NDA-safe sheet or starter text the blank template is built from (current version for this case).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (verbatim run-log retrieval for Track A, verified before and after record retrieval for Track B, customer permission and anonymization check, and dated metadata check). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Track rule preserved:** the gate checks only the evidence of the track that applies. A verified Track B customer case study is never held for missing Track A `[RUN-BASE]` or `[RUN-SKILL]` logs, and a Track A receipt is never held for missing Track B case records. The existing track-specific `[MISSING]` HOLD rules stay unchanged.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -130,9 +144,10 @@ Never issue PASS when required evidence for the active track is `[MISSING]` (Tra
 Never print internal build notes, personal names, AI vendor/model names, or unverified metrics.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/receipt-library-curation-and-packaging-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
+Owned by AID in `aid-prj/aid-marketing-skills/skills/receipt-library-curation-and-packaging-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.3 standard.
 
 ## Changelog
+- v1.0.3 (2026-12-29): Added `## Required Evidence Inputs` (track evidence for Track A or Track B, Track B permission and anonymization clearance, reproducible method, proof metadata, next-time template source) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X4 for the C20 Stage 1 proof track decision. Track B Customer Case Study Proof Mode is never held for missing Track A logs.
 - v1.0.2 (2026-12-28): Added Track B Customer Case Study Proof Mode (`[CASE-BEFORE]`, `[CASE-AFTER]`, `[CASE-PERM]`, `[CASE-METHOD]`) alongside Track A Workflow Run Receipt Mode so verified customer case studies package cleanly without hard-HOLDing on missing AI run logs (`C20-V2-001`).
 - v1.0.1 (2026-12-28): Added mandatory reusable blank next-time template requirement.
 

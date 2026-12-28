@@ -1,14 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-version: "0.1.7"
+version: "0.1.9"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.7 (2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.9 (2026-12-29; wired the recommended pre-draft objective and CTA definition gate and the CTA Achievement Gate of at least 9 of 10 ACHIEVED for conversion-oriented deliverables; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
@@ -88,7 +88,6 @@ If the simulation record is missing or failed, `publishing-qa` must issue `STOP`
 - v0.1.6 (2026-12-28): Added symmetric Mandatory Reader Simulation Pre-Publish Gate body block for `output-quality-reader-simulator-ja` alongside the social feed skepticism gate (`C19-V2-002`).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required Evidence Inputs
@@ -99,6 +98,13 @@ Before issuing a `READY` or `STOP` decision, verify the following pre-publish re
 
 If any required upstream verification record is missing or stale relative to the latest draft edit, issue **`HOLD: Research Required`** (mapped to `STOP` in Field 7) and name the missing gate.
 
+## Recommended CTA Objective and Achievement Gates (v0.1.9, 2026-12-29)
+For every conversion-oriented or action-oriented deliverable (a piece whose purpose is to move the reader to one concrete action, such as copying and trying a starter prompt or skill, booking a demo, downloading a template, subscribing, purchasing, or replying), the paired CTA gates are recommended before `READY`:
+1. **Pre-draft gate:** `deliverable-objective-and-cta-definition` (v1.0.0) locks one Deliverable Objective, exactly one Target CTA, the Value Exchange, the success criterion, and the Anti-Goals before outlining or drafting. `HOLD: Research Required` when the Target Reader from the Brand Holotype Model or the business context is missing, generic, or unconfirmed.
+2. **Post-draft CTA Achievement Gate:** `cta-achievement-reader-test` (v1.0.0) runs 10 distinct skeptical variations of the Brand Holotype Model Target Reader cold through the finished draft and records a binary `ACHIEVED` or `NOT_ACHIEVED` verdict per reader. PASS requires at least 9 of 10 `ACHIEVED` (90% or more). FAIL returns `STOP: FAIL: CTA Achievement Below 90%` with a Root-Cause Friction Map traced to the upstream process or skill gap, and requires revision plus a fresh cold re-test across all 10 personas.
+
+When the deliverable is conversion-oriented and the CTA Achievement record is missing, stale relative to the latest draft edit, or FAIL, `publishing-qa` should issue `STOP` and route the draft back to `cta-achievement-reader-test` (or to `deliverable-objective-and-cta-definition` when the Target CTA was never locked). These gates complement, and do not replace, the mandatory reader simulation and social feed gates above. Deliverables with no intended reader action record this gate as not applicable with its reason.
+
 ## Must-Follow Pre-Publish Hygiene and Epistemic Gate (v0.1.7, 2026-12-28)
 Every candidate piece MUST pass all five deterministic checks below before `READY` may be issued; any failure triggers an immediate `STOP`:
 1. **9-13 Zero Bare Note Link Gate (X):** Confirm ZERO bare Note URLs appear in the main X post OR in the first self-reply.
@@ -108,4 +114,5 @@ Every candidate piece MUST pass all five deterministic checks below before `READ
 5. **Corporate-Marketer Audience and AID Hygiene Lock:** Confirm examples target Japanese corporate marketers exclusively (zero cake, bakery, local-shop, or SMB drift), `Brand Holotype Model` is written in full, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
 
 ## Changelog (v0.1.7)
+- v0.1.9 (2026-12-29): Wired the paired `deliverable-objective-and-cta-definition` pre-draft gate and `cta-achievement-reader-test` post-draft CTA Achievement Gate (at least 9 of 10 `ACHIEVED`, 90% or more) as recommended gates for conversion-oriented deliverables; carried the public boundary cleanup of the Skills Executed record.
 - v0.1.7 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Must-Follow 100 five-point pre-publish STOP gate (9-13 zero bare Note link in main X post or first self-reply, zero Markdown pipe tables in Note, zero off-platform funnel gates in Note, Fact vs. Reconstruction disclosure and 確認済み/仮説/未確認 epistemic discipline, and corporate-marketer-only + AID hygiene lock).

@@ -1,12 +1,10 @@
 ---
 name: skill-to-chain-expansion-audit
-version: "1.0.0"
+version: "1.0.1"
 description: "Periodically (daily scan, pull-request merge trigger, or weekly deep review) audit newly added or upgraded skills across the AID skill repositories to decide whether they unlock new Japanese corporate marketer user-need chains or upgrade existing chains in the Marketer Problem-Spectrum Chain Router. Applies strict inclusion criteria: real corporate marketer job-to-be-done, non-overlapping with existing chains, verified stage-to-stage handoff contracts, zero bloat, and explicit Stop/Hold gates. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Skill-to-Chain Expansion Audit (スキル追加に伴うチェーン拡張監査)
-
-「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
 Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded AID skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
@@ -18,7 +16,7 @@ Before any expansion decision, run `decision-research-readiness-gate` with this 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
 | E1 | Current router: latest version, chain library overview, chain IDs in use, routing rows, contracts, verification matrix | `docs/` in `aid-prj/aid-marketing-skills`, on main and on open router branches | Current repository state, commit recorded |
-| E2 | Skill inventory of `aid-prj/aid-marketing-skills` and `aid-prj/aid-skills`: slugs, versions, descriptions | Repository trees on main and on merged or open integration branches | Current repository state |
+| E2 | Skill inventory of the target skill repository (`aid-prj/aid-marketing-skills` and any operator-supplied skill catalog): slugs, versions, descriptions | Repository trees on main and on merged or open integration branches | Current repository state |
 | E3 | Change set since the last audit: added, upgraded, renamed, or retired skills | Commit history or pull requests since the last audit commit | Since last audit |
 | E4 | Last audit record: date, commit, decisions | Previous audit output | Latest record |
 | E5 | Research batches that landed since the last audit (user-need research, complaint mining, keyword clusters) | Research folders or records | Since last audit |
@@ -173,5 +171,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered and wired to the recurring chain expansion audit and the router.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

@@ -1,23 +1,23 @@
 ---
 name: front-door-triage
-version: "0.3.5"
+version: "0.3.7"
 description: "Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or little-data-intake, diagnose the binding constraint via constraint-closest-to-sales, and deterministically route into one of 21 pre-built Problem-Spectrum Chains (C1 to C21, including Row 2A for Solo Overload, Row 6A for Marketing AI Adoption, Rows 10A to 10C for Internal Brand/Purpose, Marketing Org/Leader Advisory, and Capability Building, and Rows 10D to 10I for Executive Memo/Deck QA, LP Trust Redesign, Owned Hub/Newsletter Launch, Anti-Slop Pre-Flight, Proof Packaging, and Visual/Manga QA) with a complete RouteRecord."
 ---
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
 ## F1 Header block
-Skill: front-door-triage | Framework: Front Door (triage and problem-spectrum chain routing orchestration) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.3.5 (2026-12-28, synced with Marketer Problem-Spectrum Chain Router v6 adding Rows 10D to 10I for C16 to C21 and escalation rules E16 to E17; retains slide-quality-review-simulator-ja gate and Rows 10A to 10C) | Master lineage: Front Door Master v1.0 (2026-12-20) extended by Marketer Problem-Spectrum Chain Router v6 (2026-12-28) | Template: Framework Study Master v1.4 | Catalogue entry: 595.
+Skill: front-door-triage | Framework: Front Door (triage and problem-spectrum chain routing orchestration) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v0.3.7 (2026-12-29, cross-chain Layer 0 skills wired; retains v0.3.6, Rows 10A to 10C C13 to C15 slugs synced to Router v6 canonical slugs; retains v0.3.5 sync with Marketer Problem-Spectrum Chain Router v6 adding Rows 10D to 10I for C16 to C21 and escalation rules E16 to E17; retains slide-quality-review-simulator-ja gate and Rows 10A to 10C) | Master lineage: Front Door Master v1.0 (2026-12-20) extended by Marketer Problem-Spectrum Chain Router v6 (2026-12-28) | Template: Framework Study Master v1.4 | Catalogue entry: 595.
 Scope statement: this skill produces only the eight-field Front Door and RouteRecord output specified at F3 (pain and facts, crisis screen and Cynefin domain lens, thin-facts gate, constraint-closest-to-sales diagnosis and problem scope, route decision, deterministic pre-built chain selection C1 to C21 with RouteRecord, carried result and exclusions, boss-ready line and next action). It removes the legacy 2 to 4 skill chain cap so multi-stage pre-built chains (C1 to C21) can be routed intact without forcing marketers to assemble chains from scratch. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full framework output, this skill states here on its face that the plain block is explanatory and not the formal specification content, nothing in the plain block is presented as the formal specification content, and the plain block does not distort the output; its next steps stay inside this skill's scope as the route's own first action, observations, and checks, with any owner or boss decision named as that person's and later steps gated on it. Open decision stated on the face of this skill: the run surface (copy-paste prompt, free chat link, hosted runner, or another form) is undecided and belongs to the plan revision gate; this skill assumes no surface and invents none.
 
 ## F2 Source pin
-Pin: AID-original method. Bases:
+Pin: original method of the shared skill library. Bases:
 - (a) Audit reconciliation 2026-12-20, section 3, proposal P1, and Front Door Master v1.0.
 - (b) `constraint-closest-to-sales` (settled Master v1.0, skill v0.4.5), retained as the mandatory evidence-based diagnostic core for setting routing signals from facts rather than from requester wording.
 - (c) `cynefin-problem-routing` (v1.0.0, Dave Snowden and Mary E. Boone, Harvard Business Review, November 2007), integrated at R2 for five-domain classification (Clear, Complicated, Complex, Chaotic, Confused).
 - (d) `corporate-marketing-intake` (v1.0.2) for corporate in-house thin-facts cases, and `little-data-intake` strictly for local small-business thin-facts cases.
 - (e) Marketer Problem-Spectrum Chain Router v5 (2026-12-28) and the 2026-12-28 Front-Door Router V1/V2/V3 meta-audits, which established the R0 to R8 router order (crisis check first, Cynefin second, thin-facts gate third, constraint diagnosis fourth, harm and measurement checks fifth and sixth, deterministic C1 to C12 routing with Row 6A seventh, RouteRecord eighth).
-Labels: [AID] throughout for local routing design; [A] for pinned Cynefin domain definitions; [SUPPLIED] for case facts. Absent evidence: "not supplied".
+Labels: [ORIGINAL] throughout for local routing design; [A] for pinned Cynefin domain definitions; [SUPPLIED] for case facts. Absent evidence: "not supplied".
 
 - **Entry Step Roadmap (directors, 1 line):** in the same Turn 1 opening, directly after the value pitch, show busy directors the remaining path in one plain-Japanese line: 「このあと、3問の確認、戦略の整理、1枚メモの仮ドラフトの順で進めます。」 Do not add steps, codes, or skill names to that line.
 
@@ -89,9 +89,9 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
   8. Binding constraint at L5 (churn, renewal drop, flat repeat, weak expansion) -> **C7: Retention, Churn and Customer Expansion**
   9. New product, new category, or new market entry launch -> **C4: New Product, Category and Market Entry Launch**
   10. Brand undifferentiated, positioning broken, portfolio/architecture overlap, or Brand Holotype Model rebuild required -> **C2: Brand Positioning, Architecture and Differentiation Rebuild**
-  10A. Internal brand, purpose, vision, or credo is not reaching employees; departments describe the brand differently; inner and outer branding are inconsistent; internal purpose penetration is the problem (not external market positioning, which stays in Row 10 / C2) -> **C13: Internal Brand, Purpose Alignment and Organizational Penetration** (`vision-and-purpose-architecture` -> `purpose-penetration-program-design` -> `inner-outer-brand-alignment-check`)
-  10B. Marketing organization setup or redesign, marketing operating model, brand management system or brand manager role, or leader advisory and second opinion for a marketing head (not a team training program, which is Row 10C / C15) -> **C14: Marketing Organization, Brand Management System and Leader Advisory** (shared Stage 1 entry `marketing-capability-maturity-assessment` with C15 -> `marketing-organization-blueprint` / `brand-management-system-design` / `marketing-leader-advisory-brief`)
-  10C. Marketing capability building, team training program, curriculum and practice design, employer brand or recruiting story for marketing talent, SNS PR program as a capability pilot, upstream briefing capability, or training subsidy document preparation -> **C15: Marketing Capability Building and Training Program Design** (shared Stage 1 entry `marketing-capability-maturity-assessment` with C14 -> `capability-curriculum-design` -> `team-practice-and-coaching-plan`)
+  10A. Internal brand, purpose, vision, or credo is not reaching employees; departments describe the brand differently; inner and outer branding are inconsistent; internal purpose penetration is the problem (not external market positioning, which stays in Row 10 / C2) -> **C13: Internal Brand, Purpose Alignment and Organizational Penetration** (`brand-purpose-and-vision-design` -> `purpose-penetration-program-design` -> `internal-brand-alignment-diagnosis`)
+  10B. Marketing organization setup or redesign, marketing operating model, brand management system or brand manager role, or leader advisory and second opinion for a marketing head (not a team training program, which is Row 10C / C15) -> **C14: Marketing Organization, Brand Management System and Leader Advisory** (shared Stage 1 entry `marketing-capability-maturity-assessment` with C15 -> `marketing-organization-operating-model-design` / `brand-management-role-and-process-design` / `marketing-leader-advisory-brief`)
+  10C. Marketing capability building, team training program, curriculum and practice design, employer brand or recruiting story for marketing talent, SNS PR program as a capability pilot, upstream briefing capability, or training subsidy document preparation -> **C15: Marketing Capability Building and Training Program Design** (shared Stage 1 entry `marketing-capability-maturity-assessment` with C14 -> `capability-curriculum-design` -> `practice-exercise-and-feedback-kit`)
   10D. An internal ringi, proposal memo, or executive/proposal deck already exists or is being drafted, and the request is to stress-test and fix it from the approver's or executive's view before submission (not an external vendor proposal to audit, which stays Row 6 / C9, and not an undecided strategy, which stays Row 14 / C1) -> **C16: Executive Memo and Deck Bulletproofing** (`one-page-memo` -> `executive-memo-critical-review-ja` -> `slide-quality-review-simulator-ja` -> `slide-visual-qa-loop-ja`)
   10E. A landing page, Start Here page, or owned-hub page already receives traffic, but inquiries, signups, or trials do not grow, and the request is to diagnose and redesign that page for clarity and trust (not a multi-step funnel drop, which stays Row 12 / C3) -> **C17: B2B Landing Page Diagnosis and Trust Redesign** (`landing-page-cro-and-design-qa-ja` -> `b2b-landing-page-wireframe-and-copy-ja` -> `jp-owned-media-design-system` -> `web-page-ux-and-trust-simulator-ja` -> `responsive-theme-customization-and-a11y-ja`)
   10F. The team wants to reduce social-platform dependence by launching a new owned hub and consent-based B2B newsletter that do not exist yet (not running an existing owned content engine, which stays Row 11 / C6) -> **C18: Owned Media and B2B Newsletter Launch** (`owned-media-platform-selection-ja` -> `owned-hub-architecture-and-ja-localization` -> `consent-first-lead-capture-and-onboarding-ja` -> `b2b-newsletter-sequence-ja` -> `b2b-newsletter-deliverability-and-compliance-ja` -> `owned-media-list-hygiene-and-kill-audit-ja`)
@@ -117,6 +117,39 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
   - E15 Organization and capability to measurement (C13, C14, C15 -> C11): once the approved internal program, operating model, or capability curriculum is running and its result must be read, hand off the exit pack to **C11**.
   - E16 Deliverable check handoffs (C1, C3, C6, C9, C11 -> C16, C17, C19, C20, C21): when a locked memo or deck needs an approver-view check (**C16**), a bottleneck report names one landing page (**C17**), a finished Japanese piece needs pre-publish anti-slop QA (**C19**), a proof asset needs packaging (**C20**), or rendered diagram/manga pages need visual QA (**C21**), hand off the deliverable and return the checked pack to the owning chain.
   - E17 Launch to content engine (C18 -> C6, C11): once the owned hub and newsletter are launched in **C18**, hand ongoing content production to **C6** and monthly health measurement to **C11**.
+- **Cross-chain Layer 0 skills (active during any routed chain):** These Layer 0 skills apply across C1 to C21. The selected chain calls the skill when its trigger occurs, and the skill returns control to the same chain stage unless that skill requires a hold or a rebuild. They do not change the first-matching routing rows or select a different chain. Crisis handling at R1 still comes first. Record any Layer 0 skill needed at chain entry in `entry_handoff`.
+
+  **Start and prepare**
+
+  | Skill | When to route there |
+  |---|---|
+  | `pre-flight-skill-discovery` | Before building, revising, or delegating any non-trivial deliverable, or proposing a new skill or rule. |
+  | `reuse-freshness-gate` | Before applying or reusing anything decided or made in the past, including locked or approved items. |
+  | `friction-seed-stage-zero` | Before outlining or drafting any article, slide deck, social post, thread, or carousel. |
+  | `insight-first-content-gate` | After the friction seed is recorded and before creating the content's structure, outline, or visual plan. |
+
+  **Write and maintain skills and rules**
+
+  | Skill | When to route there |
+  |---|---|
+  | `native-language-skill-authoring` | When choosing or changing the language used to write and maintain reusable skills or templates. |
+  | `objective-first-rule-refactoring` | When drafting, importing, or finding a rule or checklist item that does not state its objective. |
+
+  **Delegate and review**
+
+  | Skill | When to route there |
+  |---|---|
+  | `delegation-contract-enforcer` | Before handing work to another person or worker, and again when the delegated work comes back. |
+  | `plain-language-as-intelligence-test` | Before presenting or handing on a claim, strategy, plan, or explanation, or when a reader finds it hard to follow. |
+  | `first-glance-taste-and-craft-critique` | Before showing any rendered visual, slide, diagram, chart, or long-form deliverable, and after every rebuild. |
+
+  **Handle failures and feedback**
+
+  | Skill | When to route there |
+  |---|---|
+  | `root-cause-before-action` | When a quality gate fails, a flaw is flagged, or someone proposes a new rule or skill to prevent a repeat. |
+  | `delete-and-rebuild-rule` | When a deliverable fails a quality gate or receives substantive feedback and must be rebuilt. |
+  | `feedback-to-system-loop` | When feedback or a flaw should become a lasting improvement to the production process. |
 - **Mandatory RouteRecord (R8):** emit all fields explicitly:
   - `route_decision`: `STOP` | `MEASUREMENT ONLY` | `INTAKE FIRST` | `DECOMPOSE` | `CHAIN`
   - `chain_id`: `C1` to `C21` | `DECOMPOSE` | `NONE`
@@ -138,7 +171,7 @@ Field 7. What not to do: the exclusions that apply to this case, named early in 
 Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output.
 
 Credit line, written exactly as the last line of the framework output:
-出典：front-door-triage「フロントドア（痛みの言葉から始める振り分けとチェーン選定）」はAIDの独自メソッドです。
+出典：front-door-triage「フロントドア（痛みの言葉から始める振り分けとチェーン選定）」は共有スキルライブラリの独自メソッドです。
 === OUTPUT SPECIFICATION ENDS ===
 
 ## F4 Mandatory self-check (run at the end of every output, recorded with the build, never shown in the output)
@@ -198,6 +231,8 @@ Execute strictly in v0.2.1 router order (R0 to R8):
 9. R8 RouteRecord & close: emit the complete RouteRecord, carried result, exclusions, boss-ready line, and first action; run F4 self-check; deliver dual-mode output (copy-pasteable Markdown default; optional verified PNG when requested) in F8 layers.
 
 ## Version note / Changelog
+- v0.3.7 (2026-12-29): Wired twelve Layer 0 skills as grouped cross-chain triggers in Field 5, matching Section 2.7 of Marketer Problem-Spectrum Chain Router v6.0.1, and replaced brand-specific wording with generic wording. Routing rows are unchanged.
+- v0.3.6 (2026-12-29): Synced Rows 10A (C13), 10B (C14), and 10C (C15) with the canonical skill slugs in Marketer Problem-Spectrum Chain Router v6 (`docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`): `brand-purpose-and-vision-design`, `internal-brand-alignment-diagnosis`, `marketing-organization-operating-model-design`, `brand-management-role-and-process-design`, and `practice-exercise-and-feedback-kit` replace 5 stale placeholder slugs. Routing conditions, row numbers, and chain order are unchanged (`EXT-FDT-C13-C15`).
 - v0.3.5 (2026-12-28): Synced with Marketer Problem-Spectrum Chain Router v6 (`docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`): added deterministic **Rows 10D (C16), 10E (C17), 10F (C18), 10G (C19), 10H (C20), and 10I (C21)** directly after Row 10C and before Row 11, added cross-chain escalation rules **E16 to E17**, and updated `chain_id` (`C1` to `C21`) and `matched_row` (`10A` to `10I`) (`R6-FDT-001`).
 - v0.3.4 (2026-12-28): Wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery slide quality gate in F9 so every chain that outputs slides or presentation outlines automatically invokes it before shipping.
 - v0.3.3 (2026-12-28): Synced with Marketer Problem-Spectrum Chain Router v5 (`docs/Marketer_Problem_Spectrum_Chain_Router_v5.md`): added deterministic **Rows 10A (C13), 10B (C14), and 10C (C15)** directly after Row 10 (C2) with shared Stage 1 `marketing-capability-maturity-assessment`, added cross-chain escalation rules **E12 to E15**, and updated `chain_id` (`C1` to `C15`) and `matched_row` (`10A` | `10B` | `10C`).
@@ -211,17 +246,16 @@ Execute strictly in v0.2.1 router order (R0 to R8):
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `front-door-triage` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked house palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[ORIGINAL]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
