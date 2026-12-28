@@ -1,14 +1,14 @@
 ---
 name: boss-agreement-kit
 legacy_id: SK-DM-026
-version: "1.0.0"
+version: "1.0.1"
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
 
 # Boss-Agreement Kit （上司の合意キット）, skill
 
 - ID: boss-agreement-kit
-- Version: v1.0.0 (2026-12-28, production; upgraded from v0.3.3 working draft)
+- Version: v1.0.1 (2026-12-28, production; V4 UX pilot polish on v1.0.0)
 - Master: boss-agreement-kit Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
 - Chain layer: execution
 - Job, one sentence: turn one completed framework result (or one front door result) into the internal case for agreement, carried in one of four formats, always with one page the reader can hand to the decider as it is, without changing the result.
@@ -140,7 +140,7 @@ The intake never invents a figure, a result, or a concern the owner did not give
 
 ## Reader layers (output rule)
 
-Every output is delivered in this order: ① まず3行 box first (the conclusion in one sentence; one action this week, who does what; what is to be decided, and by whom, if anything). Then ② the full framework output, exactly the output specification above, ending with the credit line. Then ③ the plain-explanation block in its standard shape （結論 / なぜ / 次にやること / スタッフへの伝え方）, closing the output. Limits: at most 2 numbers in ①, at most 3 in ③, only from the run; at most 3 jargon terms, each explained in everyday words at first use; one running example, the reader's own case; ① and ③ claim no more than ②; the plain block's next steps stay inside the carried run's scope, or name the decider's open decision as the decider's with later steps gated on it. No evidence tags, rule numbers, or other frameworks appear in ① and ③. When the reader is the one asking for agreement, スタッフへの伝え方 gives the words to say to the decider while handing over the paper; they never say that something is being checked or done unless the reader said so. The ① box ends with one line that says where the paper is: 「渡す用紙は、下の【ここから用紙】から【ここまで用紙】までです。」
+Every output is delivered in this order: ① まず3行 box first (the conclusion in one sentence; one action this week, who does what; what is to be decided, and by whom, if anything). Then ② the full framework output, exactly the output specification above, ending with the credit line. Then ③ the plain-explanation block in its standard shape （結論 / なぜ / 次にやること / スタッフへの伝え方）, closing the output. Limits: at most 2 numbers in ①, at most 3 in ③, only from the run; at most 3 jargon terms, each explained in everyday words at first use; one running example, the reader's own case; ① and ③ claim no more than ②; the plain block's next steps stay inside the carried run's scope, or name the decider's open decision as the decider's with later steps gated on it. No evidence tags, rule numbers, or other frameworks appear in ① and ③. When the reader is the one asking for agreement, スタッフへの伝え方 gives the words to say to the decider while handing over the paper; they never say that something is being checked or done unless the reader said so. The ① box ends with one line that says where the paper is: 「渡す用紙は、下の【ここから用紙】から【ここまで用紙】までです。」 **Dual-Layer Display Rule**: any upstream machine tokens (`RouteRecord`, `Cynefin`, `E1-E7`, `HOLD`, `WOW Fact`) are kept out of user-facing Japanese dialogue, ①/③, and the handed-over paper (placed only in an optional internal custody footer if carried from upstream), preserving consistent plain Japanese throughout.
 
 ## Runtime self-check (run at the end of every output; recorded with the build, never shown to the reader)
 
@@ -232,7 +232,7 @@ This self-contained design specification governs every visual deliverable (frame
 This production upgrade closes the Chain 9 (Agency, Vendor, Budget, and Proposal Audit) governance defects identified in the C7–C11 meta-audit while preserving 100% of the solo-owner intake, blocker-concern check, and bounded-trial rules above.
 
 ### Mandatory Intake & Role Pairing (Before `negotiation` or Vendor Signing)
-1. **Corporate Strategy Intake:** For in-house corporate teams, ground Field 1–3 strategy context in `corporate-marketing-intake` (`SK-RT-001`) rather than small-business `little-data-intake` (retain `little-data-intake` only for small-business cases).
+1. **Corporate Strategy Intake:** For in-house corporate teams, ground Field 1-3 strategy context in `corporate-marketing-intake` rather than small-business `little-data-intake` (retain `little-data-intake` only for small-business cases).
 2. **Mandate Lock BEFORE `negotiation`:** Run `rapid-daci-decision-roles` TOGETHER WITH `boss-agreement-kit` strictly BEFORE entering `negotiation` with an agency, vendor, or partner. The agreement sheet MUST record the explicit **Owner Mandate**:
    - Approved budget ceiling and payment/scope red lines.
    - Named Approver (A) and Driver (D) for vendor negotiation.
@@ -241,3 +241,11 @@ This production upgrade closes the Chain 9 (Agency, Vendor, Budget, and Proposal
    - For any material budget, multi-month retainer, or irreversible vendor commitment, run `strategic-decision-check` BEFORE final signature so the weakest of the 6 Decision Quality elements sets readiness.
    - Immediately AFTER Owner approval and contract sign-off, log promised vendor outcomes, review date, and termination/kill criteria in `decision-journal-and-kill-criteria` so Chain 11 (`workflow-reporting`, `corporate-small-n-measurement`) can audit vendor delivery objectively at review time.
    - Record the agreed baseline scope so any later vendor upsell or extra fee routes cleanly into `change-requests-and-scope-creep`.
+
+### Executive Artifact Picker (v1.0.1, deterministic 3-row selection rule)
+Use this deterministic rule across `boss-agreement-kit`, `one-page-memo`, and `corporate-managing-up-and-alignment` so marketers never face an ambiguous 3-way exit:
+| Decision / Communication Context | Primary Artifact | Supporting Skill (only when needed) |
+| :--- | :--- | :--- |
+| (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
+| (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock (never reordering the 8 FICC beats); `rapid-daci-decision-roles` upstream if authority is disputed |
+| (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
