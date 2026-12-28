@@ -1,11 +1,7 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-<<<<<<< HEAD
 version: "0.1.8"
-=======
-version: "0.1.8"
->>>>>>> gh/main
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
