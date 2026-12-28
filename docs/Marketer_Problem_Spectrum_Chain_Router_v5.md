@@ -514,9 +514,10 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 | social-image-and-carousel-packet | Track B: banners, single images, carousels, covers, thumbnails; text-free plate plus real-text layer | C5 Stage 6, C6 Stage 9 |
 | short-form-vertical-video-packet | Track C: 6 to 30 second 9:16 video packet; upstream inputs communication-design-for-video, product-video-plan, storyboard-and-shot-list | C5 Stages 4 to 6, C6 Stage 9 |
 | generated-asset-acceptance-check | Acceptance gate for Tracks B and C (HOLD > FIX > PASS) | C5 Stage 6 and Stage 8, C6 Stage 9 |
+| social-feed-skepticism-simulator-ja | Mandatory X and Threads adversarial feed-skepticism and trial-intent pre-publish gate (SK-SS-001, v1.0.0; >= 27/30, >= 3/4 試す, zero 試さない) | C5 Stage 6, C6 Stage 9, pre-publishing-qa |
 
 - **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model), C5 Stages 4 and 5, C6 Stage 8.
-- **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
+- **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> social-feed-skepticism-simulator-ja (mandatory X/Threads pre-publish gate: >= 27/30, zero dimensions < 4/5, zero fatal dunk vectors, >= 3/4 試す with zero 試さない) -> publishing-qa -> owner approval.
 - **Tracks B and C QA:** builder -> generated-asset-acceptance-check -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
 - **C6 Stage 9 queue:** weekly-social-content-loop supplies the weekly slot plan before packet assembly; after owner approval, cleared items go to scheduled-queue-qa.
 - **Language rule:** native Japanese copy QA uses line-editing-ja and fact-checking-ja (Japanese writing branch, merge before or with the suite). The English-scoped pair is reserved for English written by Japanese writers.
