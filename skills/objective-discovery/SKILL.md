@@ -1,7 +1,7 @@
 ---
 name: objective-discovery
 legacy_id: MT-004
-version: "0.1.6"
+version: "0.1.7"
 description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
 ---
 
@@ -42,7 +42,7 @@ SC8 Is any uncountable or baseline missing candidate kept provisional, with noth
 <!-- END SELFCHECK -->
 
 ## F5 Exclusions (named, from the Master section 13.3)
-SMART or SMAC acronym expansions from outside this source. OKRs and KPI setting methods as frameworks. Perception Flow stage design. Brand Holotype eight element analysis. Tactic lists, channel plans, and posting plans. Awareness as a default objective with no measured object. Vanity counts as final objectives.
+SMART or SMAC acronym expansions from outside this source. OKRs and KPI setting methods as frameworks. Perception Flow stage design. Brand Holotype Model eight element analysis. Tactic lists, channel plans, and posting plans. Awareness as a default objective with no measured object. Vanity counts as final objectives.
 
 ## F6 No additions rule
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no handoffs, no tactic or execution brief in front of or instead of the framework output.
@@ -117,3 +117,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Version note (2026-12-28)
+- v0.1.7 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.

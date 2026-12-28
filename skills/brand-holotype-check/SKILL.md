@@ -1,19 +1,19 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.4"
-description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype and list what to mend. Use to review a finished definition. To write one, use FW-BR-001."
+version: "0.1.5"
+description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use FW-BR-001."
 ---
 
-# Brand Holotype 8-element check
+# Brand Holotype Model 8-element check
 
 ## F1 Header block
 
-- Framework: MT-012, Brand Holotype 8-element check (method). The check companion to FW-BR-001 Brand Holotype.
-- Author credit: Brand Holotype is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled FW-BR-001 Master.
+- Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to FW-BR-001 Brand Holotype Model.
+- Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled FW-BR-001 Master.
 - Skill version: v0.1.4 (2026-12-20).
 Master version: v1.0.
-- Job: given a drafted set of eight Brand Holotype elements for one brand, check each element against its definition, check the causal fit and contradictions between elements, and return a verdict per element plus a fix list. This skill checks a draft. It does not author one.
+- Job: given a drafted set of eight Brand Holotype Model elements for one brand, check each element against its definition, check the causal fit and contradictions between elements, and return a verdict per element plus a fix list. This skill checks a draft. It does not author one.
 
 ## F2 Source pin and evidence discipline
 
@@ -40,7 +40,7 @@ Master version: v1.0.
 5. 決めること: 店や会社の側が決めることと、未確認のまま残すことを分けて書く。
 
 最後に次の出典行をそのまま置く。
-出典：Brand Holotype（音部大輔）の8要素にもとづく点検。要素の定義は「Brand Holotype & Perception Flow Operating Framework」第1節による。
+出典：Brand Holotype Model（音部大輔）の8要素にもとづく点検。要素の定義は「Brand Holotype & Perception Flow Operating Framework」第1節による。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check list (verbatim from the Master, §13.1; run at the end of every output, recorded with the build, never shown in the output)
@@ -136,6 +136,8 @@ Every change is a new version saved as a new file and a new Doc beside the old. 
 
 ## Changelog
 
+
+- v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: first build from MT-012 Master v1.0, under the prevention pack (F rules, section F plain-layer rules, section G shape gate, F4 amendment).
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
@@ -150,7 +152,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 A run of `MT-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
-- **Framework:** Brand Holotype check / ブランドホロタイプの点検
+- **Framework:** Brand Holotype Model check / ブランド・ホロタイプ・モデルの点検
 - **Subject:** Brand
 - **Core question:** Is our brand definition complete, all eight parts?
 - **Template slide count:** 5

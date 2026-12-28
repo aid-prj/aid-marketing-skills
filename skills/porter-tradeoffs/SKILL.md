@@ -3,7 +3,7 @@ name: porter-tradeoffs
 legacy_id: FW-SC-005
 description: "Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense (\"What Is Strategy?\", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is \"really a strategy\", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics."
 metadata:
-  version: "0.6.7"
+  version: "0.6.8"
 ---
 
 Part 1 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Header through Procedure Step 4)
@@ -11,7 +11,7 @@ Part 1 of 4 - FW-SC-005 v0.6.5 (SKILL.md, Header through Procedure Step 4)
 ---
 name: fw-sc-005-porter-tradeoffs
 description: Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense ("What Is Strategy?", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is "really a strategy", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics.
-version: 0.6.7
+version: 0.6.8
 ---
 # Porter trade-offs / What Is Strategy? (v0.6.5)
 
@@ -123,7 +123,7 @@ If a file cannot be loaded, say which one and continue only with what was read. 
 ## Where it sits in the chain (internal; never name these in an answer)
 - Upstream: Five Forces (FW-DIA-001) and Five Forces as Strategy (FW-SC-006) describe the industry. This skill can use their output as context but does not need it.
 - This skill: is the company's current strategy a real one, where is it weak, and what should be fixed first?
-- Downstream: the FICC Strategy Quadrant (FW-SC-001) builds or rebuilds strategy using this diagnosis. Brand Holotype (FW-BR-001) comes after strategy.
+- Downstream: the FICC Strategy Quadrant (FW-SC-001) builds or rebuilds strategy using this diagnosis. Brand Holotype Model (FW-BR-001) comes after strategy.
 
 ## Inputs
 **What the skill needs** (AID):
@@ -540,3 +540,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Version note (2026-12-28)
+- v0.6.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.

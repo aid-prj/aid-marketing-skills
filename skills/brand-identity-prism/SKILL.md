@@ -1,7 +1,7 @@
 ---
 name: brand-identity-prism
 legacy_id: FW-BR-006
-version: "0.1.4"
+version: "0.1.5"
 description: "Describe one brand on the six sides of Jean-Noël Kapferer's identity prism (physique, personality, culture, relationship, reflection, self-image) and find where they do not fit together. Use when a brand's look, voice and values seem inconsistent."
 ---
 
@@ -42,7 +42,7 @@ Credit line, printed exactly, as the last line of every framework output: 出典
 - Brand image and perception measurement presented as identity.
 - Aaker's brand personality scale or any five trait personality taxonomy.
 - Keller's brand equity pyramid (CBBE) and resonance model.
-- Brand Holotype and Perception Flow (Otobe).
+- Brand Holotype Model and Perception Flow (Otobe).
 - Positioning statement construction, segment selection, pricing and media choice.
 - Logo design, naming and visual identity production.
 - Any claim that a coherent prism raises sales, inquiries or prices.
@@ -109,6 +109,7 @@ Physique (the physical features and the flagship product); personality (the char
 - No other conflict between the secondary pins is open.
 
 ## Changelog
+- v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.

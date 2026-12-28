@@ -1,7 +1,7 @@
 ---
 name: lovemarks
 legacy_id: FW-BR-010
-version: "0.1.4"
+version: "0.1.5"
 description: "Check how much respect and love a brand has with Kevin Roberts's Lovemarks: mystery, sensuality and intimacy on a base of respect. Use when customers are satisfied but not attached, and the owner asks how to become loved."
 ---
 
@@ -42,7 +42,7 @@ Credit line, printed exactly, as the last line of every framework output: 出典
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 - Keller's customer based brand equity pyramid and resonance model.
-- Brand Holotype and Perception Flow (Otobe).
+- Brand Holotype Model and Perception Flow (Otobe).
 - Aaker brand personality and any personality trait list.
 - Numeric scores, star ratings or percentage Love scores for the axis or the ingredients.
 - Inventing stories, myths, icons or user quotes to fill Mystery or Intimacy.
@@ -112,6 +112,7 @@ Respect foundation (Performance, Trust, Reputation); Love; axis position (Produc
 - Any conflict between user evidence and the owner's claim: user evidence governs, the conflict is named in field 9.
 
 ## Changelog
+- v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.

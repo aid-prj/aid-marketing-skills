@@ -21,7 +21,7 @@
 | Schwartz's Five Levels of Awareness | シュワルツの5段階 | FW-CN-021 (`levels-of-awareness-and-sophistication`) | Eugene M. Schwartz | skills/levels-of-awareness-and-sophistication/SKILL.md:L31 |
 | FICC Strategy Quadrant | 戦略クアドラント | FW-SC-001 (`ficc-strategy-quadrant`) | FICC (Keiko Mori / 森 啓子) | skills/ficc-strategy-quadrant/SKILL.md:L35 |
 | Jobs to Be Done | ジョブ理論 | FW-TI-001 (`jobs-to-be-done-demand`) | Clayton M. Christensen, Scott Cook, Taddy Hall, Karen Dillon, and David S. Duncan | skills/jobs-to-be-done-demand/SKILL.md:L12 |
-| Brand Holotype | ブランドホロタイプ | FW-BR-001 (`brand-holotype`) | Daisuke Otobe (音部大輔, Coup Marketing) | skills/brand-holotype/SKILL.md:L17 |
+| Brand Holotype Model | ブランド・ホロタイプ・モデル | FW-BR-001 (`brand-holotype`) | Daisuke Otobe (音部大輔, Coup Marketing) | skills/brand-holotype/SKILL.md:L17 |
 | Service Blueprint | サービスブループリント | FW-JO-016 (`service-blueprinting`) | Bitner, Ostrom and Morgan | skills/service-blueprinting/SKILL.md:L10 |
 | Perception Flow Model | パーセプションフロー | FW-JO-001 (`perception-flow`) | Daisuke Otobe (音部大輔), Coup Marketing Company | skills/perception-flow/SKILL.md:L14 |
 | Strategy Canvas | 戦略キャンバス | FW-POS-010 (`strategy-canvas`) | W. Chan Kim and Renée Mauborgne | skills/strategy-canvas/SKILL.md:L10 |
@@ -113,7 +113,7 @@
 | A/B Testing | A/Bテスト | FW-EXP-001 (`ab-testing`) | not recorded | not recorded |
 | Story Spine | ストーリー・スパイン | FW-PR-014 (`story-spine`) | Kenn Adams | skills/story-spine/SKILL.md:L10 |
 | Brand Boost Method | ブランドブースト | FW-BR-016 (`brand-boost-method`) | ADK Marketing Solutions, 2024 | skills/brand-boost-method/SKILL.md:L11 |
-| Brand Holotype Eight-Element Check | ブランドホロタイプ点検 | MT-012 (`brand-holotype-check`) | Daisuke Otobe (音部大輔) | skills/brand-holotype-check/SKILL.md:L12 |
+| Brand Holotype Model Eight-Element Check | ブランド・ホロタイプ・モデル点検 | MT-012 (`brand-holotype-check`) | Daisuke Otobe (音部大輔) | skills/brand-holotype-check/SKILL.md:L12 |
 | Brand Extension Fit | ブランド拡張 | FW-BR-022 (`brand-extension-fit`) | David A. Aaker and Kevin Lane Keller | skills/brand-extension-fit/SKILL.md:L12 |
 | Brand Ideals | ブランド・アイデアル | FW-BR-009 (`brand-ideals`) | Jim Stengel (ジム・ステンゲル) | skills/brand-ideals/SKILL.md:L12 |
 | Brand Identity and Reputation Gap | アイデンティティと評判のずれ | FW-BR-025 (`identity-reputation-gap`) | Leslie de Chernatony | skills/identity-reputation-gap/SKILL.md:L11 |

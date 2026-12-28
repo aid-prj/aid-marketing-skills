@@ -3,14 +3,14 @@ name: positioning-statement
 legacy_id: FW-POS-003
 description: "Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, \"what are we, in one sentence\", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged)."
 metadata:
-  version: "1.5.7"
+  version: "1.5.8"
 ---
 
 # Positioning Statement (Calder 2010)
 
 name: fw-pos-003-positioning-statement
 description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
-version: "1.5.7"
+version: "1.5.8"
 master_doc: FW-POS-003 | Positioning Statement (Calder 2010) | Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 FW-POS-003 Positioning Statement (AID)
 
@@ -55,7 +55,7 @@ MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sw
   * Moore's positioning template
   * Push / Pull / Holding back / Inertia / Anxiety (Switch / Four Forces)
   * Source of business
-  * Brand Holotype / multi-line concept expansion violating compact single-sentence rules
+  * Brand Holotype Model / multi-line concept expansion violating compact single-sentence rules
   * Non-prescribed sections or hand-offs to other frameworks not in the Master's output specification
   * Unexplained marketing/English jargon in ① and ③ (ターゲット, カテゴリー, ポイント・オブ・ディファレンス, インサイト, サポート・ステートメント, エンゲージメント)
 - NO CUSTOM STRUCTURE & BOUNDARIES (F6 / D10/D12/D13/D14/D18): Use only the exact output fields prescribed. Keep actor/job and field boundaries strict (do not collapse actor and job, borrowed vs owned assets, or support vs point of difference). Keep short-sentence fields compact - never expand a one-sentence field into multiple lines or concepts. Do not let the output drift into a tactic/execution brief that displaces the positioning statement.
@@ -319,3 +319,6 @@ This self-contained design specification governs every visual deliverable (frame
 ## Version note (2026-12-28)
 - v1.5.6 (2026-12-28): Astra batch 1 class fix applied: Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
 - v1.5.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+
+## Version note (2026-12-28)
+- v1.5.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.

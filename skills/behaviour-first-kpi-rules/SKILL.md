@@ -1,7 +1,7 @@
 ---
 name: behaviour-first-kpi-rules
 legacy_id: MT-019
-version: "0.1.4"
+version: "0.1.5"
 description: "Choose a final measure that counts what people do, not how often something was shown, and say how to count it. Use when a report is full of views and likes."
 ---
 
@@ -30,7 +30,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 測り方：最終KPIを、誰が、いつ、何の記録から数えるかを書く。記録がケースにない場合は「材料なし」と書き、足りない記録を名指しする。
 まだ決めないこと：この設定で決めていないことと、足りない材料を書く。
 出典行：最後に次の1行をそのまま書く。
-出典：Marketer originals（Brand Holotype / Perception Flow）「メディア／媒体・接点とKPI：行動指標を優先するKPI規則」、Methods Index TT-19。
+出典：Marketer originals（Brand Holotype Model / Perception Flow）「メディア／媒体・接点とKPI：行動指標を優先するKPI規則」、Methods Index TT-19。
 <!-- END OUTPUT SPEC -->
 
 The items are produced in the block's order, each exactly once, and the credit line (出典行) is the framework output's last element, character-exact.
@@ -125,6 +125,8 @@ Working rules: no desired behaviour stated means no KPI is set; the output state
 
 ## Changelog
 
+
+- v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0 (2026-12-20): first compiled skill for MT-019, built against Master v1.0. F3 is the Master's section 2S block, verified by extraction comparison at Gate 1; F4 is the Master's section 13.1 list in full.
 ---
 

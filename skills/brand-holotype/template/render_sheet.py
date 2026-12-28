@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fill the locked Brand Holotype sheet (v1.2) and save it as a PNG (3508 x 2480).
+"""Fill the locked Brand Holotype Model sheet (v1.2) and save it as a PNG (3508 x 2480).
 
   python3 render_sheet.py run.json out.png
   python3 render_sheet.py --blank out.png

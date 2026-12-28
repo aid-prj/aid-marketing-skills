@@ -1,7 +1,7 @@
 ---
 name: media-choice-reach-efficiency-effectiveness
 legacy_id: MT-018
-version: "0.1.4"
+version: "0.1.5"
 description: "Choose among media or touchpoints for one objective by reach times efficiency times effectiveness. Use when comparing flyers, search ads, social media, events and others. It sets no goal and makes no material."
 ---
 
@@ -30,7 +30,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 役割：使う候補ごとに、この目的のための役割を1文で書く。役割は目的ごとに変わるものとして書き、別の目的での役割をそのまま持ち込まない。
 まだ決めないこと：この選定で決めていないことと、足りない材料を書く。
 出典行：最後に次の1行をそのまま書く。
-出典：Marketer originals（Brand Holotype / Perception Flow）「Channel Selection：Reach × Efficiency × Effectiveness」、Methods Index TT-18。
+出典：Marketer originals（Brand Holotype Model / Perception Flow）「Channel Selection：Reach × Efficiency × Effectiveness」、Methods Index TT-18。
 <!-- END OUTPUT SPEC -->
 
 The items are produced in the block's order, each exactly once, and the credit line (出典行) is the framework output's last element, character-exact.
@@ -129,6 +129,8 @@ Working rules: no objective stated means no selection; the output states what is
 
 ## Changelog
 
+
+- v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0 (2026-12-20): first compiled skill for MT-018, built against Master v1.0. F3 is the Master's section 2S block, verified by extraction comparison at Gate 1; F4 is the Master's section 13.1 list in full.
 ---
 

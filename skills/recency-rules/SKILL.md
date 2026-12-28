@@ -9,8 +9,8 @@ description: "Check whether the material behind a decision is too old (18 and 36
 ## F1. Header block
 - FW ID: MT-003
 - Framework name: Recency rules (18/36 months, ±20% sensitivity)
-- Author credit, exact form: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
-- Skill version: v0.1.3
+- Author credit, exact form: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype Model and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
+- Skill version: v0.1.4
 - Master: MT-003 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
@@ -32,7 +32,7 @@ Field 5, Missing data and conservative assumption: what is missing, the conserva
 Field 6, Recommendation and whether it holds: the recommendation in one or two sentences; the inventory items and estimates it rests on; whether it holds when the over 36 month and undated items are removed, and whether it holds across the whole ±20% range of each estimate it rests on. Where it does not hold, the recommendation is the check or refresh that would settle it, not the original decision.
 Field 7, Minimal data request: the smallest set of additional data that would most change the decision, in impact order, each item naming what it would settle. This field comes last among the working fields, after the recommendation.
 Field 8, What this method says not to do here: the exclusions from the Master's section 13.3 that apply to this case, named as guidance for this case.
-Credit line, printed once at the end of Part 2, exactly: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
+Credit line, printed once at the end of Part 2, exactly: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype Model and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
 Part 3, the plain-explanation block (reader layer): five headed parts in this order, with these Japanese headings: 結論. なぜ. 次にやること, at most 3 steps, each an observation, a check, or an evidence-gathering step this method itself calls for, naming who, when, and what. スタッフへの伝え方. よくある心配と答え, the reader's most likely worry in the reader's words, and the answer. This block is explanatory only. It is not the framework's own content, and it claims nothing Part 2 does not state.
 <!-- END OUTPUT SPEC -->
 
@@ -50,7 +50,7 @@ Part 3, the plain-explanation block (reader layer): five headed parts in this or
 
 ## F5. Exclusions (named, from the Master, section 13.3)
 1. The standalone four-class classification method (MT-001, TT-01) and the full research protocol (MT-002, TT-02): this method ages material and tests estimates under a decision; it does not replace either output.
-2. Objective discovery, category adaptation, and every other part of the Brand Holotype and Perception Flow framework outside section 5.
+2. Objective discovery, category adaptation, and every other part of the Brand Holotype Model and Perception Flow framework outside section 5.
 3. Any growth move that damages the brand, excessive discounting, or a careless category misfit move, presented without the evidence and brand-layer consistency the source requires for an exception.
 4. A single exact figure for an estimate, with no label, formula, or range.
 5. Treating stated intent as equal to observed behaviour where behaviour data exists in the case.
@@ -115,6 +115,7 @@ Time-dependence; the 18 month preference; the 36 month limit with a reason; beyo
 - The source requires the ±20% sensitivity "where needed"; this Master treats it as needed wherever an estimate carries a decision, recorded in Master section 13.2.
 
 ## Changelog
+- v0.1.4 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: built from Master v1.0.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）

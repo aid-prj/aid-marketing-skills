@@ -1,7 +1,7 @@
 ---
 name: brand-sense
 legacy_id: FW-BR-027
-version: "0.1.4"
+version: "0.1.5"
 description: "Check a brand's touchpoints on all five senses after Martin Lindstrom's Brand Sense, including the smash test: is it recognisable without the logo? Use for shops, packages and services where sound, smell, touch or taste could be used."
 ---
 
@@ -42,7 +42,7 @@ Credit line, printed exactly, as the last line of every framework output: 出典
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 - Lovemarks (Roberts) and its Love/Respect axis.
-- Brand Holotype and Perception Flow (Otobe).
+- Brand Holotype Model and Perception Flow (Otobe).
 - Keller's brand equity pyramid and Aaker brand personality.
 - Numeric sensory scores, star ratings, or percentage scores for senses or levels.
 - The book's six step process beyond step 1 (staging, dramatisation, signature design, implementation and evaluation as deliverables).
@@ -112,6 +112,7 @@ The five senses (sight, sound, smell, touch, taste); sensory touchpoints; smasha
 - Any conflict between what customers report experiencing and what the owner intends: the customers' reported experience governs, the conflict is named in field 8.
 
 ## Changelog
+- v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.

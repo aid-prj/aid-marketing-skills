@@ -1,7 +1,7 @@
 ---
 name: jobs-to-be-done-demand
 legacy_id: FW-TI-001
-version: "0.9.7"
+version: "0.9.8"
 description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use FW-TI-003."
 ---
 
@@ -11,12 +11,12 @@ description: "Diagnose why people would take on a product, as the progress they 
 - **FW ID**: FW-TI-001
 - **Framework Name**: Jobs to Be Done (JTBD) - demand diagnosis
 - **Author Credit (exact prescribed form)**: Christensen, Cook and Hall (2005) and Christensen, Hall, Dillon and Duncan (2016).
-  - *Additional component credits*: a 2017 article on Jobs to Be Done is cited in Part A, R2. Brand Holotype and Perception Flow are credited to 音部大輔. The evidence rules added in v0.4.0 come from AID's v0.3.0 build and are credited to AID line by line. Master patch amendments (v1.3-patch.1, 16 December 2026) are credited to AID. FICC is not credited here (FICC is credited only for the strategy quadrant).
+  - *Additional component credits*: a 2017 article on Jobs to Be Done is cited in Part A, R2. Brand Holotype Model and Perception Flow are credited to 音部大輔. The evidence rules added in v0.4.0 come from AID's v0.3.0 build and are credited to AID line by line. Master patch amendments (v1.3-patch.1, 16 December 2026) are credited to AID. FICC is not credited here (FICC is credited only for the strategy quadrant).
 - **Skill Version**: v0.9.4 (built 2026-12-20 by AID rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
 - **Header note (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) was added to this version under a decision of AID of 2026-12-20, recorded in the changelog below; no framework substance changed. Rule G was extended in this same version, on 2026-12-20, under a decision of AID of 2026-12-20, to add the intended progress signal to the hand-off; no framework substance changed, and no measurement work was added.
 - **Master Doc ID & Master Version**: `FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, AID).
 - **Status**: BUILT, UNTESTED. Source-backed additive Master patch (`v1.3-patch.1`) applied. Full Core three-source contract (B16, *Competing Against Luck*) remains **HOLD** (unread exact edition). Quote and source checks (G1, G2) queued. Test arms held: tester pending reliability result.
-- **Chain place**: 2 of 7 (FICC quadrant, JTBD, Levitt, Brand Holotype, PFM, one-page memo, then Marketer).
+- **Chain place**: 2 of 7 (FICC quadrant, JTBD, Levitt, Brand Holotype Model, PFM, one-page memo, then Marketer).
 - **Framework job (rule 27), one sentence**: Diagnose demand by finding the progress a customer seeks in a particular circumstance, its functional, social and emotional sides, the present hire or nonconsumption, and supported implications for switching, targeting and positioning.
 
 ---
@@ -232,6 +232,7 @@ Run **every** item below in exact order at the end of every output. Nothing adde
 *Note: All earlier versions are preserved below for audit continuity. Wherever historical Part A prose contains superseded labels, the Mandatory Output Rules (F3) and Exclusions (F5) above strictly govern runtime output.*
 
 ### Changelog
+- v0.9.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - **v0.9.4 (2026-12-27)**: Enforced the rendered filled-slide image file (PNG) as a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9; removed carried em dashes and seat names for public-standard compliance.
 - **v0.9.0 Rule G chain extension (2026-12-20)**: Rendering rule G extended, with the F9 gate prose scan extended to match, under a decision of AID of 2026-12-20 (the operating chain is strategy -> plan -> execution -> measurement, with measurement feeding back; JTBD sits in strategy as demand diagnosis). The Section 11 hand-off and ③'s 結論 now also state the intended progress signal alongside the three parts, drawn only from the evidenced job and ②'s findings, stated conditionally, and marked unknown where the evidence does not support one. The skill performs no measurement work, sets no KPI, and fixes no target value; it states the intended signal only. No framework substance changed, and the Section 11 stop-point binds unchanged.
 - **v0.9.0 Rule G addition (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) added to the rendering rules, with one line added to the F9 gate prose, under a decision of AID of 2026-12-20 (strategy output as decision hand-off, refined to plan-readiness on the Perception Flow pattern); rendering only, no framework substance changed.

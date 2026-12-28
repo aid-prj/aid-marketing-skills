@@ -1,7 +1,7 @@
 ---
 name: visual-rhetoric
 legacy_id: FW-AD-006
-version: "0.1.6"
+version: "0.1.7"
 description: "Judge one finished picture or ad for one named lay audience with Sonja K. Foss's visual rhetoric: does it qualify, what is presented and suggested, what function it has, and how well it serves it. Use when asking what an existing image communicates and whether it does its job."
 ---
 
@@ -55,7 +55,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 - Peirce's icon, index, symbol taxonomy: secondary summaries only, not in the pinned chapters.
 - Gestalt principle checklists, universal color-psychology claims ("red always means urgency"), and any numeric design score or ten-point grade.
 - AIDA and funnel models, trend and fashion advice, and platform format advice.
-- Any other AID framework's fields or terms, including Brand Holotype and Perception Flow: separate queue lines with their own Masters.
+- Any other AID framework's fields or terms, including Brand Holotype Model and Perception Flow: separate queue lines with their own Masters.
 - The maker's stated purpose used as the function, and aesthetic praise (beauty, professional finish) used as an evaluation verdict.
 
 ## F6 No additions rule
@@ -149,6 +149,8 @@ Working rules that bind every run:
 
 ## Changelog
 
+
+- v0.1.7 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0 (2026-12-20): first compiled skill for FW-AD-006, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's §2S block and re-verified by extraction comparison at Gate 1; F4 is INV1 to INV7 verbatim from Master §6.3.
 - v0.1.1 (2026-12-21): follows Master v1.1 (self-application fix). The procedure gains the supply step and the pre-publication mode. F8 reader order corrected to the Master's governing order (box, framework output, plain block); v0.1.0's F8 stated the superseded order. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion.
 

@@ -3,13 +3,15 @@ name: ficc-strategy-quadrant
 legacy_id: FW-SC-001
 description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
 metadata:
-  version: "1.3.5"
+  version: "1.3.6"
 ---
 
 # FICC Strategy Quadrant (戦略クアドラント)
 
 ## Changelog
 
+
+- v1.3.6 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Gate 1 fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT：COMMIT WITH CONDITIONS / COHERENT：READY TO EXECUTE / HOLD：DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
 
 From a brand's diagnosis, build its marketing strategy as one connected set of choices (where its sales growth will come from, what lets the brand deliver better than those alternatives and cannot be copied by them, what the brand offers customers, and which customers to win, defined by the 欲求 (desire) that offer stimulates), with each choice following from the last and the whole checked for gaps: a strategy-building job (decision), not a diagnosis.
@@ -33,7 +35,7 @@ From a brand's diagnosis, build its marketing strategy as one connected set of c
 ### Credit
 
 * [AID] Credit: FICC (戦略クアドラント® is FICC's registered trademark and framework; 森 啓子 / Keiko Mori, 2025-06-23 article).
-* [AID] Brand Holotype and the Perception Flow Model, named in Hand-off, are by 音部大輔. He is credited for those two only.
+* [AID] Brand Holotype Model and the Perception Flow Model, named in Hand-off, are by 音部大輔. He is credited for those two only.
 
 ### Sources and locators (used in the tags below)
 
@@ -276,7 +278,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 | T (ターゲット) |  |  |  |  |
 
 12. **Hand-off (with provenance, dates, and unverified adapter notice):**
-   * To Brand Holotype (by 音部大輔): P, T (by 欲求 & situation), B, R (+ non-imitation reason), C, each with status and conditions.
+   * To Brand Holotype Model (by 音部大輔): P, T (by 欲求 & situation), B, R (+ non-imitation reason), C, each with status and conditions.
    * To Perception Flow Model (by 音部大輔：note explicitly that any PFM intake mapping is an unverified AID proposal): T & situation, starting state (what they buy/consider now), B & 欲求 to stimulate, desire evidence in hand, arrow most likely to break, sales objective & gap arithmetic.
    * To Objective Setting: the implied objective in the case's own units with arithmetic.
 13. **Plain-Explanation Block (AID) - ALWAYS LAST, NEVER INSTEAD OF SECTIONS 1–12:**
@@ -354,7 +356,7 @@ Corrected loop (abbreviated model showing all required blocks):
 
 ## Hand-off Contract
 
-* [AID] This skill hands the chosen loop to Brand Holotype (音部大輔), Perception Flow Model (音部大輔：proposed intake adapter is an unverified AID design, not an official PFM specification), and Objective Setting.
+* [AID] This skill hands the chosen loop to Brand Holotype Model (音部大輔), Perception Flow Model (音部大輔：proposed intake adapter is an unverified AID design, not an official PFM specification), and Objective Setting.
 * [AID] What travels with every handed field: exact statement, source, date, scope, uncertainty/condition, and original units. Downstream edits to any field reopen the touching edges (E1–E6) here.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）

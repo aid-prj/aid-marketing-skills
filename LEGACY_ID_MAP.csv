@@ -20,7 +20,7 @@ FW-BI-016,bisociation,Bisociation,skills/FW-BI-016/SKILL.md,skills/bisociation/S
 FW-BI-018,structure-mapping,Structure-Mapping,skills/FW-BI-018/SKILL.md,skills/structure-mapping/SKILL.md,framework
 FW-BI-019,design-thinking,Design Thinking (d.school five-mode model),skills/FW-BI-019/SKILL.md,skills/design-thinking/SKILL.md,framework
 FW-BI-020,morphological-analysis,Morphological Analysis,skills/FW-BI-020/SKILL.md,skills/morphological-analysis/SKILL.md,framework
-FW-BR-001,brand-holotype,Brand Holotype (ブランドホロタイプ),skills/FW-BR-001/SKILL.md,skills/brand-holotype/SKILL.md,framework
+FW-BR-001,brand-holotype,Brand Holotype Model (ブランド・ホロタイプ・モデル),skills/FW-BR-001/SKILL.md,skills/brand-holotype/SKILL.md,framework
 FW-BR-003,keller-customer-based-brand-equity,"Keller, Customer-Based Brand Equity (CBBE)",skills/FW-BR-003/SKILL.md,skills/keller-customer-based-brand-equity/SKILL.md,framework
 FW-BR-004,aaker-brand-equity,Aaker Brand Equity Model,skills/FW-BR-004/SKILL.md,skills/aaker-brand-equity/SKILL.md,framework
 FW-BR-005,brand-relationship-spectrum,Brand Relationship Spectrum,skills/FW-BR-005/SKILL.md,skills/brand-relationship-spectrum/SKILL.md,framework
@@ -246,7 +246,7 @@ MT-007,causal-chain,Causal chain （因果チェーン）,skills/MT-007/SKILL.md
 MT-008,insight-definition,"Insight definition (tension, friction, contradiction)",skills/MT-008/SKILL.md,skills/insight-definition/SKILL.md,method
 MT-009,customer-value-five-way-split,Customer value 5-way split,skills/MT-009/SKILL.md,skills/customer-value-five-way-split/SKILL.md,method
 MT-010,legitimate-no-changes-the-plan,Legitimate NO changes the plan,skills/MT-010/SKILL.md,skills/legitimate-no-changes-the-plan/SKILL.md,method
-MT-012,brand-holotype-check,Brand Holotype 8-element check,skills/MT-012/SKILL.md,skills/brand-holotype-check/SKILL.md,method
+MT-012,brand-holotype-check,Brand Holotype Model 8-element check,skills/MT-012/SKILL.md,skills/brand-holotype-check/SKILL.md,method
 MT-018,media-choice-reach-efficiency-effectiveness,"Media choice, Reach × Efficiency × Effectiveness",skills/MT-018/SKILL.md,skills/media-choice-reach-efficiency-effectiveness/SKILL.md,method
 MT-019,behaviour-first-kpi-rules,Behaviour-first KPI rules,skills/MT-019/SKILL.md,skills/behaviour-first-kpi-rules/SKILL.md,method
 MT-025,output-and-evidence-rules,Output and evidence rules (K06),skills/MT-025/SKILL.md,skills/output-and-evidence-rules/SKILL.md,method
