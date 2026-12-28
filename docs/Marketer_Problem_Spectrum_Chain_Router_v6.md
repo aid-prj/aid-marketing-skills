@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.1 (previous version: 6.0.0)
+**Version:** 6.0.2 (previous version: 6.0.1)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -50,8 +50,23 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.2 (2026-12-29): Added the written brand sheet entry precondition wherever a chain reaches a creative skill that now holds without that sheet. Drafts made without a defined brand drift off-brand and get thrown away. The sheet is produced at C2 Stage 5 by brand-holotype and must pass brand-holotype-check. On HOLD, the case returns to C2 Stage 5 and then resumes. creativity-templates may still brainstorm without a sheet; promotion to a draft stays gated. See Section 4B.
 - v6.0.1 (2026-12-29): Added Section 2.7, grouping twelve Layer 0 skills by when any chain routes to them: starting and preparing work, writing skills and rules, delegating and reviewing, and handling failures and feedback. Routing rows and chain stages are unchanged.
 - v6.0.0 (2026-12-28): Router v6 baseline, including the post-v6 wiring recorded in 0V6.4.
+
+### 0V6.6 Brand sheet entry wiring (2026-12-29)
+
+This subsection records a post-v6.0.1 wiring on the same v6 file. It does not create a v7 file. Chain IDs, routing rows, and front-door-triage routing stay as they are.
+
+| Change | v6.0.1 state | This wiring | Where |
+|---|---|---|---|
+| Why the gate exists | Creative skills on main now return HOLD and generate no drafts unless a written brand sheet passes brand-holotype-check | The router states the objective first: drafts made without a defined brand drift off-brand and get thrown away. The sheet definition stays in brand-holotype and is not copied here | Section 4B |
+| C5 Stage 1 | Entry check required only an approved workflow-strategy hand | Entry check also requires the written brand sheet that passed brand-holotype-check | Section 4 (C5), 4B, 7.2 |
+| Other chains that reach the same skills | C3 Stage 7 calls copywriting. C6 Stage 9 and C15 Stage 4b call social-image-and-carousel-packet. C5 Stage 4 and Stage 6 call workflow-creative, copywriting, and social-image-and-carousel-packet | Each of those stages now carries the same precondition and HOLD return | Sections 4 (C3, C5, C6, C15), 4A.1, 4B, 7.2 |
+| Skills not named in any chain | eighteen-beat-ad-script, reference-swap-ai-ugc-video-test, and creativity-templates are not listed in any v6 chain stage | If a later stage calls one of them, the same Section 4B gate applies. creativity-templates may brainstorm without a sheet; promotion to a draft is gated | Section 4B |
+| HOLD handoff | A missing sheet would have sent the case into a skill that now holds | HOLD returns to C2 Stage 5 brand definition. After the sheet passes brand-holotype-check, the paused chain and stage resume | Section 4B |
+| front-door-triage | Routes to chains C3, C5, C6, and C15, and does not name the gated creative skills | No routing-row change. The chain stage that would call the creative skill now holds and returns to C2 Stage 5 | Sections 2.3, 4B |
+| Time and cost label | This file does not name the Time and cost field | No label change in this file | none |
 
 ## 0V5. What changed from v4
 
@@ -416,7 +431,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 6. **Architecture (conditional, two or more names):** brand-relationship-spectrum, naming-process-eat-my-words or naming-scout (conditional), brand-extension-fit (conditional, proposed extension only).
 7. **Memory entry points:** category-entry-points.
 8. **Decision and commitment:** proact-decision-making -> rapid-daci-decision-roles -> pre-mortem -> strategic-decision-check -> boss-agreement-kit v1.0.0 -> owner approval -> decision-journal-and-kill-criteria.
-9. **Plan bridge and exit:** perception-flow, then BrandDefinitionPack to C5 and C6; category entry point measures and share-of-search to C11.
+9. **Plan bridge and exit:** perception-flow, then BrandDefinitionPack to C5 and C6; category entry point measures and share-of-search to C11. The BrandDefinitionPack carries the written brand sheet from Stage 5 and the brand-holotype-check result. Downstream creative stages that need that sheet follow Section 4B.
 
 ### Chain 3: Funnel, Growth and Conversion Bottleneck Fix (v3 sequence: v2 sequence with built skills named and the C1-to-C3 return rule)
 
@@ -426,7 +441,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 4. **Confirm the bottleneck:** compare step conversion evidence; theory-of-constraints only when the constraint is operational capacity.
 5. **Branch by binding level:** page or message: landing-page-conversion-diagnosis v1.0.1 (branches A page and offer, B form friction, C post-submit inquiry follow-up; prior-failed-fix guard with Post-C1 Re-Entry Clause), levels-of-awareness-and-sophistication, zmot (conditional), com-b (conditional). Inquiry handling: lead-qualification, pre-purchase-questions-and-quotes. Price: C8. Awareness or brand: E1 to C1 or E4 to C2.
 6. **Measure first:** behaviour-first-kpi-rules.
-7. **Fix design:** fix specification for the binding step (landing-page-section-blueprint v1.0.1, Mode A surgical single-constraint fix with non-touch list), copywriting, east (conditional).
+7. **Fix design:** fix specification for the binding step (landing-page-section-blueprint v1.0.1, Mode A surgical single-constraint fix with non-touch list), copywriting, east (conditional). **Brand sheet entry (Section 4B):** before copywriting writes or revises any copy, a written brand sheet from C2 Stage 5 (brand-holotype) must be present and must have passed brand-holotype-check. If the sheet is missing or the check does not pass, return HOLD, route to C2 Stage 5, then resume this stage. Stages 1 to 6 may run without the sheet because they diagnose the bottleneck and do not draft reader-facing copy.
 8. **Risk and release:** pre-mortem, rollback, publishing-qa, owner approval.
 9. **Test design:** ab-testing, or sequential-testing-msprt, cuped, or small-n-measurement when traffic is low.
 10. **Commitment and exit:** decision-journal-and-kill-criteria, BottleneckReport to C11.
@@ -445,12 +460,12 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 
 ### Chain 5: Campaign, Creative and Media Execution (v3 sequence: Brief Reconciliation Rule written, economics skill wired)
 
-1. **Entry check:** approved workflow-strategy hand with recorded owner approval; return if missing.
+1. **Entry check:** approved workflow-strategy hand with recorded owner approval; return if missing. **Brand sheet entry (Section 4B):** a written brand sheet from C2 Stage 5 (brand-holotype) that has passed brand-holotype-check. Drafts made without a defined brand drift off-brand and get thrown away, so Stage 4 and Stage 6 do not start without that sheet. If the sheet is missing or the check does not pass, return HOLD, route to C2 Stage 5 brand definition, then resume this chain at Stage 1.
 2. **Brief:** account-planning (governing communication brief), get-who-to-by (one-line form), gacc-marketing-brief (conditional, per content piece), ipa-effectiveness-brief (conditional), under the **Brief Reconciliation Rule**: account-planning is the governing communication brief, get-who-to-by is its one-line form, and gacc-marketing-brief governs only one content piece. When briefs conflict, the conflict resolves strictly in this priority order: (1) Locked Strategy / Brand Holotype Model, (2) Unit Economics Payback Guardrail, (3) Channel Platform Constraints, (4) Creative Preference. A lower-priority brief never overrides a higher-priority one; the losing line is rewritten to match, and an unresolved conflict at level 1 returns to the strategy owner.
 3. **Plan layer:** perception-flow sets channel intent and perception moves.
-4. **Creative:** insight-definition -> product-truth-big-idea -> workflow-creative -> copywriting.
+4. **Creative:** insight-definition -> product-truth-big-idea -> workflow-creative -> copywriting. **Brand sheet entry (Section 4B):** workflow-creative and copywriting generate no drafts unless the written brand sheet from C2 Stage 5 is present and has passed brand-holotype-check. If either skill returns HOLD, route to C2 Stage 5, then resume this stage. If this stage later calls eighteen-beat-ad-script or reference-swap-ai-ugc-video-test, the same gate applies before any draft. If this stage calls creativity-templates, brainstorming may proceed without a sheet; promoting an idea to a draft still requires the passed sheet.
 5. **Creative pre-test:** system1-creative-pre-test, google-abcd (conditional, video), reason-to-believe-audit, pact-copy-testing (conditional), then owner approval of the creative.
-6. **Production:** workflow-production, then publishing-qa (articles and pages) or the production finished-form check (ads and video). **Social execution output suite (when the campaign includes social posts, images, carousels, or short vertical video):** social-execution-packet-spec assembles the shared packet from the C5 Stage 4 and 5 brief and the C2 Stage 5 Brand Holotype Model, then social-native-post-and-caption-writing (Track A copy), social-image-and-carousel-packet (Track B images and carousels), and short-form-vertical-video-packet (Track C short vertical video, after its upstream inputs communication-design-for-video, product-video-plan, and storyboard-and-shot-list). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check (PASS / FIX / HOLD) as the finished-form check, and again at the stage 8 pre-launch gate.
+6. **Production:** workflow-production, then publishing-qa (articles and pages) or the production finished-form check (ads and video). **Social execution output suite (when the campaign includes social posts, images, carousels, or short vertical video):** social-execution-packet-spec assembles the shared packet from the C5 Stage 4 and 5 brief and the C2 Stage 5 Brand Holotype Model, then social-native-post-and-caption-writing (Track A copy), social-image-and-carousel-packet (Track B images and carousels), and short-form-vertical-video-packet (Track C short vertical video, after its upstream inputs communication-design-for-video, product-video-plan, and storyboard-and-shot-list). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check (PASS / FIX / HOLD) as the finished-form check, and again at the stage 8 pre-launch gate. **Brand sheet entry (Section 4B):** social-image-and-carousel-packet generates no visual packet unless the written brand sheet from C2 Stage 5 is present and has passed brand-holotype-check. If Track B returns HOLD, route to C2 Stage 5, then resume this stage.
 7. **Budget, then media:** objective-and-task-budgeting -> unit-economics-cac-roas-backwards v1.0.0 (Mode 4 Brand Campaign payback guardrail for awareness campaigns; Mode 2 B2B pipeline or Mode 3 subscription where they fit), with unit-economics-and-ltv alongside for subscription or repeat businesses -> media-choice-reach-efficiency-effectiveness -> reach-and-recency -> workflow-media -> owner approval of placements.
 8. **Pre-launch gate:** pre-mortem, strategic-decision-check, platform-disclosure-rules and honesty-and-ai-disclosure (conditional), rollback.
 9. **Launch and commitment:** workflow-launch -> decision-journal-and-kill-criteria -> CampaignPack to C11. weekly-creative-review-loop v1.0.0 for the in-run weekly loop, anchored to the stage 7 economic ceiling.
@@ -465,7 +480,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 6. **Writing:** note-long-form-article-ja v0.2.0, content-production-set or framework-explainer-ja (conditional).
 7. **AI answer readiness:** geo-writing-for-ai-answers.
 8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> cta-achievement-reader-test v1.0.0 (post-draft CTA Achievement Gate for conversion-oriented or action-oriented pieces: 10 skeptical Brand Holotype Model reader variations, binary ACHIEVED or NOT_ACHIEVED against the locked Target CTA, PASS at 9 of 10 or more; FAIL returns a Root-Cause Friction Map to the upstream skill and requires a fresh cold re-test across all 10 personas) -> publishing-qa.
-9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa.
+9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa. **Brand sheet entry (Section 4B):** before Track B runs social-image-and-carousel-packet, a written brand sheet from C2 Stage 5 (brand-holotype) must be present and must have passed brand-holotype-check. If the sheet is missing or the check does not pass, return HOLD, route to C2 Stage 5, then resume this stage. Stages 1 to 8 may continue their owned-content work; only the Track B visual packet is gated.
 10. **Measures and commitment:** behaviour-first-kpi-rules, decision-journal-and-kill-criteria, ContentEnginePack to C11 on a 2 to 4 week loop.
 
 ### Chain 7: Retention, Churn and Customer Expansion (v2 sequence from the C7 to C11 audit)
@@ -598,7 +613,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
   2. **Stage 2, curriculum:** capability-curriculum-design sets outcomes, phases, sessions, and practice tasks on the company's own brand themes.
   3. **Stage 3, practice materials:** practice-exercise-and-feedback-kit builds exercises, model answers, and feedback rubrics. Revision loop stop rule with Stage 2: at most 2 passes, then escalate to the program owner.
   3L. **Stage 3L, template language (optional):** runs when the practice kit includes reusable prompt or skill templates for trainees. native-language-skill-authoring v1.0.0 decides the language of those templates and produces the Native-Language Skill Authoring Decision Record. If C12 Stage 4L already locked a Decision Record for the same library, Stage 3L reuses that record when its inputs are still current. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, HOLD: Research Required returns to Stage 0 intake. Skip Stage 3L when the practice kit has no reusable prompt or skill templates.
-  4. **Stage 4, topic modules (conditional, as needed):** employer-brand-and-recruiting-story (Stage 4a), sns-pr-program-design (Stage 4b, which hands SNS PR packets to the social execution output suite), agency-upstream-capability-curriculum (Stage 4c), brief-response-proposal-practice (Stage 4d).
+  4. **Stage 4, topic modules (conditional, as needed):** employer-brand-and-recruiting-story (Stage 4a), sns-pr-program-design (Stage 4b, which hands SNS PR packets to the social execution output suite), agency-upstream-capability-curriculum (Stage 4c), brief-response-proposal-practice (Stage 4d). **Brand sheet entry (Section 4B):** when Stage 4b hands a packet to social-image-and-carousel-packet, a written brand sheet from C2 Stage 5 (brand-holotype) must be present and must have passed brand-holotype-check. If the sheet is missing or the check does not pass, return HOLD, route to C2 Stage 5, then resume Stage 4b. Curriculum and practice stages may run without the sheet.
   5. **Stage 5, administration support and commitment:** training-subsidy-document-checklist prepares the document list only; official eligibility checks and filing stay human. Owner approval; decision-journal-and-kill-criteria.
 - **Live instruction boundary:** live teaching, coaching, and feedback on participant work stay human-led.
 - **Exit gate:** CapabilityProgramPack: maturity record, curriculum, practice kit, Native-Language Skill Authoring Decision Record when Stage 3L ran, selected topic modules, subsidy document checklist, owner approval, journal entry.
@@ -733,11 +748,11 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 |---|---|---|
 | social-execution-packet-spec | Shared packet specification: packet ID, chain and stage, platform, track (copy, image_carousel, short_video), brand-lock invariants | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
 | social-native-post-and-caption-writing | Track A: native Japanese social posts and captions, series variation audit | C5 Stage 4 and 6, C6 Stage 9 |
-| social-image-and-carousel-packet | Track B: banners, single images, carousels, covers, thumbnails; text-free plate plus real-text layer | C5 Stage 6, C6 Stage 9 |
+| social-image-and-carousel-packet | Track B: banners, single images, carousels, covers, thumbnails; text-free plate plus real-text layer. Requires the Section 4B written brand sheet that passed brand-holotype-check | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
 | short-form-vertical-video-packet | Track C: 6 to 30 second 9:16 video packet; upstream inputs communication-design-for-video, product-video-plan, storyboard-and-shot-list | C5 Stages 4 to 6, C6 Stage 9 |
 | generated-asset-acceptance-check | Acceptance gate for Tracks B and C (HOLD > FIX > PASS) | C5 Stage 6 and Stage 8, C6 Stage 9 |
 
-- **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model), C5 Stages 4 and 5, C6 Stage 8.
+- **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model, plus the brand-holotype-check result), C5 Stages 4 and 5, C6 Stage 8. Track B does not start without the Section 4B sheet. On HOLD, return to C2 Stage 5, then resume the calling stage.
 - **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
 - **Tracks B and C QA:** builder -> generated-asset-acceptance-check -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
 - **C6 Stage 9 queue:** weekly-social-content-loop supplies the weekly slot plan before packet assembly; after owner approval, cleared items go to scheduled-queue-qa.
@@ -754,6 +769,35 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 - **Order:** locked source -> corporate-slide-deck-architecture-and-design -> readable-slide-design-check -> executive or ringi distribution.
 - **Readiness rule:** only a locked one-page-memo whose readiness verdict is READY FOR DECISION MEETING or READY FOR BOSS-AGREEMENT-KIT ATTACHMENT becomes a formal deck. A provisional preview or HOLD memo yields only a bannered provisional deck skeleton, and formal ringi use waits for memo lock.
 - **Chain placement:** C1 decision exit (post-approval), C9 approval and negotiation gate, C11 results and budget defense. C13, C14, and C15 use the same pair whenever their exit packs go to an executive meeting as slides.
+
+## 4B. Written brand sheet entry for creative drafts (v6.0.2)
+
+**Objective:** Every reader-facing creative draft starts from a defined brand, so the first version is usable and is not thrown away as off-brand.
+
+**Why this gate exists:** Drafts made without a defined brand drift off-brand and get thrown away. After the creative skills on main added a written brand sheet entry check, a chain that still sends work into those skills without the sheet will stop at HOLD and produce no draft.
+
+**Sheet definition:** The written brand sheet is the Brand Holotype Model sheet defined by brand-holotype. This router does not copy that definition. The sheet must pass brand-holotype-check before any gated creative skill generates a draft.
+
+**Who produces it:** C2 Stage 5 runs brand-holotype to write the sheet, then brand-holotype-check on the drafted sheet. The BrandDefinitionPack from C2 carries the sheet and the check result.
+
+**What is passed:** the written brand sheet, the brand-holotype-check result, and the date of the current cycle. An equivalent written brand sheet supplied by the brand owner may be used only when it still passes brand-holotype-check. A blank field, a placeholder, or an oral description counts as missing.
+
+**Gated skills:** workflow-creative, copywriting, eighteen-beat-ad-script, social-image-and-carousel-packet, and reference-swap-ai-ugc-video-test return HOLD and generate no drafts unless the sheet is present and has passed the check.
+
+**creativity-templates exception:** brainstorming and template trials may proceed without a written brand sheet. Before an idea is promoted to a draft, the same sheet and check are required. If the sheet is missing or the check does not pass, promotion stops at HOLD and follows the HOLD route below.
+
+**HOLD route:** return HOLD: Research Required, name the missing sheet or failed check, route back to C2 Stage 5 brand definition, then resume the paused chain at the stage that needed the sheet. Do not invent brand decisions to keep the chain moving.
+
+**Where the gate sits:**
+
+| Chain and stage | Skills that need the sheet | What may run before the sheet |
+|---|---|---|
+| C5 Stage 1 entry, then Stage 4 Creative and Stage 6 Production | workflow-creative, copywriting, social-image-and-carousel-packet; also eighteen-beat-ad-script or reference-swap-ai-ugc-video-test if called | none of the gated draft skills |
+| C3 Stage 7 Fix design | copywriting | C3 Stages 1 to 6 diagnosis and measurement |
+| C6 Stage 9 Distribution, Track B | social-image-and-carousel-packet | C6 Stages 1 to 8 owned-content work, and Track A copy |
+| C15 Stage 4b | social-image-and-carousel-packet when the SNS PR packet includes images or carousels | C15 curriculum, practice, and the other topic modules |
+
+**Chains checked and not gated here:** C1, C2, C4, C7, C8, C9, C10, C11, C12, C13, C14, C16, C17, C18, C19, C20, and C21 do not list the gated creative skills in their stage text. C17 writes page copy with b2b-landing-page-wireframe-and-copy-ja, which is outside this gate. eighteen-beat-ad-script, reference-swap-ai-ugc-video-test, and creativity-templates are not named in any current chain stage; if a later run calls one of them, this section still applies.
 
 ## 5. Coverage check
 
@@ -821,11 +865,11 @@ HandoffContract
 | Chain | Entry artifact (required fields) | Exit artifact (required fields) | Hands to |
 |---|---|---|---|
 | C1 | RouteRecord (problem_as_stated, facts, cynefin_domain, confused_components, binding_level, signals, matched_row, stage_0s_required), plus intake fact sheet when R3 ran, plus SoloMarketerCapacityRecord when Stage 0S ran | StrategyDecisionRecord (root_problem, governing_assumption, leverage_level, market_diagnosis, strategy_kernel, decision_roles, risk_economics_record, dq_verdict, owner_approval, journal_entry, kill_criteria) | C2 to C8 or C13 to C15 by intervention area, or C11; executive deck through Section 4A.2 |
-| C2 | StrategyDecisionRecord or RouteRecord with brand problem known, buyer and reputation evidence | BrandDefinitionPack (holotype_sheet, holotype_check, positioning_statement, mantra, parity_difference, architecture, entry_points, journal_entry) | C5, C6, C11 |
-| C3 | RouteRecord with funnel problem known, trusted step numbers | BottleneckReport (binding_step, evidence, fix_spec, test_plan, measure, kill_criteria) | C11, C8 |
+| C2 | StrategyDecisionRecord or RouteRecord with brand problem known, buyer and reputation evidence | BrandDefinitionPack (holotype_sheet, holotype_check, positioning_statement, mantra, parity_difference, architecture, entry_points, journal_entry). The holotype_sheet and holotype_check are the Section 4B inbound for later creative drafts | C5, C6, C11 |
+| C3 | RouteRecord with funnel problem known, trusted step numbers. Stage 7 copywriting also needs the Section 4B written brand sheet that passed brand-holotype-check | BottleneckReport (binding_step, evidence, fix_spec, test_plan, measure, kill_criteria) | C11, C8 |
 | C4 | RouteRecord with new offer, adjacency facts | LaunchDecisionMemo (demand_evidence, validation_result, economics, pr_faq, dq_verdict, owner_approval, rollback_plan, kill_criteria) | C5, C6, C11 |
-| C5 | Approved strategy hand (decision line, perceptions, gap, approval) | CampaignPack (brief, plan_layer, tested_creative, finished_assets, budget, media_plan, launch_record, journal_entry) | C11 |
-| C6 | Approved strategy, audience, voice inputs, baseline demand | ContentEnginePack (content_types, voice_system, calendar, checked_articles, distribution_set, measures, journal_entry) | C11 |
+| C5 | Approved strategy hand (decision line, perceptions, gap, approval), plus the Section 4B written brand sheet from C2 Stage 5 that passed brand-holotype-check | CampaignPack (brief, plan_layer, tested_creative, finished_assets, budget, media_plan, launch_record, journal_entry) | C11 |
+| C6 | Approved strategy, audience, voice inputs, baseline demand. Stage 9 Track B also needs the Section 4B written brand sheet that passed brand-holotype-check | ContentEnginePack (content_types, voice_system, calendar, checked_articles, distribution_set, measures, journal_entry) | C11 |
 | C7 | Customer and renewal records, L5 confirmed | RetentionPlan (segments, churn_causes, cohort_payback, loop_design, renewal_pack, dq_verdict, owner_approval, journal_entry) | C11, C8 |
 | C8 | Price and discount data, cost data, L2 confirmed | PricingDecisionRecord (leakage_map, price_range, tier_design, economics, dq_verdict, rollback_plan, owner_approval, kill_criteria) | C5, C6, C11 |
 | C9 | Proposal or quote, owner's strategy statement | AuditVerdict (verdict, question_list, budget_reading, mandate, dq_verdict, internal_case, owner_decision, journal_entry) | C5, C1, C11 |
@@ -834,7 +878,7 @@ HandoffContract
 | C12 | RouteRecord with matched_row 6A, current AI use and rules facts (intake fact sheet when Stage 0 ran) | AIAdoptionGovernancePack (readiness_record, approved_guideline, disclosure_rules, governance_mandate, owner_approval, native_language_decision_record when Stage 4L ran, output_quality_standard, checked_sample_set, journal_entry, kill_criteria, refresh_log_ref) | C11, C6, C1 |
 | C13 | RouteRecord with matched_row 10A, purpose, department mission, and employee understanding facts (intake fact sheet when thin) | InternalBrandAlignmentPack (alignment_gap_map, checked_purpose_statement, workshop_kit, narrative_credo_record, penetration_program, measurement_grid, owner_approval, journal_entry) | C11, C2, C5 |
 | C14 | RouteRecord with matched_row 10B, team, role, and budget facts (intake fact sheet when thin) | MarketingOrganizationPack (maturity_record, operating_model, brand_management_system, leader_advisory_brief, development_plan, skill_transfer_plan, owner_approval, journal_entry) | C15, C11, C1 Stage 0S |
-| C15 | RouteRecord with matched_row 10C or E13 from C14, learner, goal, and schedule facts, maturity record when already run | CapabilityProgramPack (maturity_record, curriculum, practice_kit, native_language_decision_record when Stage 3L ran, topic_modules, subsidy_document_checklist, owner_approval, journal_entry) | C11, C14, social execution output suite |
+| C15 | RouteRecord with matched_row 10C or E13 from C14, learner, goal, and schedule facts, maturity record when already run. Stage 4b Track B also needs the Section 4B written brand sheet that passed brand-holotype-check | CapabilityProgramPack (maturity_record, curriculum, practice_kit, native_language_decision_record when Stage 3L ran, topic_modules, subsidy_document_checklist, owner_approval, journal_entry) | C11, C14, social execution output suite |
 | C16 | RouteRecord with matched_row 10D or E16, memo or deck draft, approver role, decision asked, deadline, sourced figures | ExecutiveBulletproofPack (locked_memo, approver_review_record, deck_blueprint_if_built, slide_review_record, visual_qa_record, diagram_gate_records, owner_approval) | Owning chain (C1, C9, C11) for submission by the owner; C11 at the decision review date |
 | C17 | RouteRecord with matched_row 10E or E16, current page, desktop and mobile views, traffic source, conversion job, inquiry numbers | LandingTrustRedesignPack (baseline_diagnosis, wireframe_copy_spec, design_tokens, redesign_qa_record, trust_simulation_report, theme_a11y_record, confirmation_pass, owner_approval) | C11, C3 |
 | C18 | RouteRecord with matched_row 10F, current channels, owned assets, reader relationship, weekly operator time, budget, send approver | OwnedHubNewsletterLaunchPack (platform_decision_sheet, kill_criteria, hub_architecture, capture_onboarding_design, deliverability_record, newsletter_sequence, owner_approval, journal_entry, monthly_audit_plan) | C6, C17, C11 |
@@ -1119,3 +1163,4 @@ The eleven v1 scenarios are unchanged. Expected router results are restated agai
 
 - front-door-triage v0.3.5, aid-marketing-skills: PASS: routing order, row numbering, RouteRecord fields, and escalation rules synced for Rows 10D to 10I and E16 to E17.
 - publishing-qa v0.1.6, aid-marketing-skills: PASS: hygiene and release gate checks run on this document.
+- brand-holotype and brand-holotype-check: Section 4B points to those skills for the written brand sheet definition and the check. The sheet definition is not copied into this router.
