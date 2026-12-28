@@ -1,6 +1,6 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
@@ -147,7 +147,7 @@ Credit: AID
 ## 7. 再チェック・合格ゲート＆次工程ハンドオフ
 - **今回のアクション**: <`差し戻し` -> 構成再設計 / `要修正` -> Top 3と赤入れ表を反映して再シミュレーション / `合格` -> 最終視覚確認へ>
 - **再実行条件**: <修正後にもう一度本スキルを実行し、全観点4点以上・5点満点4観点以上・合計32点以上（91%以上）・赤旗0件を確認>
-- **下流ゲート**: 描画済みスライドは `readable-slide-design-check`（およびテンプレート整備時は `output-template-design-qa`）で最終視覚検収を完了してから配布する。
+- **下流ゲート**: 描画済みスライドは `readable-slide-design-check`（およびテンプレート整備時は各ブランドのテンプレート視覚検収ゲート）で最終視覚検収を完了してから配布する。
 ```
 
 ### 6. Inbound and Outbound Wiring Contract
@@ -160,7 +160,7 @@ Credit: AID
   - `pyramid-principle` (mandatory gate whenever Step 9 produces presentation slides)
   - `front-door-triage` and Chain Router v5 Section 4A.2 (Universal Executive Slide Deck Trio)
 - **Downstream Handoff**:
-  - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `readable-slide-design-check` for final deterministic visual/layout acceptance and (when auditing reusable templates) `output-template-design-qa`.
+  - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `readable-slide-design-check` for final deterministic visual/layout acceptance and (when auditing reusable templates) the brand's template visual QA gate.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did the output include `Credit: AID` once?
@@ -215,5 +215,4 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - **Optional visual summary**: only when explicitly requested in a rendering-capable runtime, optionally export a compact 1-page scorecard card using `#FFFFFF` canvas, `#111111` primary ink, and a single `#C62128` accent.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
