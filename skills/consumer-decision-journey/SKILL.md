@@ -1,7 +1,7 @@
 ---
 name: consumer-decision-journey
 legacy_id: FW-JO-002
-version: "0.1.8"
+version: "0.1.9"
 description: "Map how customers choose, buy and come back with the consumer decision journey: trigger, first candidates, active comparison, purchase, after purchase and loyalty loop. Use to see where a business drops out of consideration."
 ---
 
@@ -18,7 +18,7 @@ description: "Map how customers choose, buy and come back with the consumer deci
 
 - Exact source: Court, Elzinga, Mulder and Vetvik, The consumer decision journey, McKinsey Quarterly 2009 No. 3, held as the publisher's own PDF (printed pages 2 to 11), fetched in full 2026-12-21 and verified against the line's secondary record on every element (primary-fetch-record-2026-12-21.md; Master v1.1 comparison register). Evidence labels: [A] the pinned source record; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line. Framework elements are primary-verified paraphrase; the skill does not present paraphrase as the article's verbatim text.
 - Locators: the held article as printed in the publisher PDF, McKinsey Quarterly 2009 Number 3, printed pages 2 to 11; governing Master v1.1 sections 2 to 4 and the v1.1 comparison register.
-- Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
+- Absent evidence is written "not supplied" in working notes, never filled in. It is never written as a knowledge-state word inside reader outputs: on a delivered sheet, a field the facts do not support carries only what the facts do support, in plain reader language, or is left clean if it is optional, and the gap is recorded in the internal working record only (Delivered-Sheet Gate below, Condition 4).
 - Author-side flag: the 2010 Edelman restatement in the record is author-side, not independent; it is never the sole support for an element, and its wording is never merged into the 2009 phase list.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
@@ -28,13 +28,13 @@ description: "Map how customers choose, buy and come back with the consumer deci
 
 1. 対象行：店・会社、商品・サービス、お客さんが買う場面を書く。
 2. 決めること：今回の買い物で、いちばんの勝負どころはどの段階か（最初の候補、比べている途中、買う瞬間、買った後のどれか）を一文で書く。やらないことも同じ行に書く。
-3. きっかけ：買い物が始まるきっかけを、材料にあるものだけ書く。材料にないものは「未確認」と書く。
+3. きっかけ：買い物が始まるきっかけを、材料にあるものだけ書く。材料にないきっかけは作らず、そのことは内部の作業記録にだけ記す。届けるシートには、材料が支えるきっかけだけを平易な文で書き、知識状態を示す語は書かない。
 4. 最初の候補（initial consideration）：お客さんが最初に思い出す顔ぶれを書く。自社がその中に入っているか、入っていないかを、材料の事実で書く。入っていない場合は、その根拠を書く。最初の候補に入ったブランドは、入らなかったブランドより最終的に買われやすい（最大で約3倍）ことを、この場面に当てはめて書く。数字は材料にある場合だけ使う。
 5. 比べている途中（active evaluation）：お客さんが候補を増やしたり減らしたりする様子を書く。誰の声や情報で比べているか（口コミ、ネットの評判、店での体験など、材料にあるもの）を書く。この段階では候補が増えることもあること、後から入ったブランドが先の候補を押し出すこともあることを、この場面に当てはめて書く。
 6. 買う瞬間（closure）：お客さんが最終的に1つを選ぶ場面を書く。材料にない購入条件や価格は作らない。
-7. 買った後（postpurchase）：買った後の体験と、次の買い物へのつながりを書く。体験が材料にない場合は「未確認」と書き、確かめる手順を置く。
-8. リピートの輪（loyalty loop）の判定：買った後の体験が強い結びつきになっている場合は、次の買い物で最初の候補と比較を飛ばして買う輪に入る、と書く。判定は「輪に入っている」「惰性で続いているだけの可能性がある」「まだ分からない」の3つから選び、根拠を材料の事実で書く。
-9. 固定客の2つの型の判定：進んで選び、人にも勧める固定客（active loyalists）か、なんとなく続いているだけで、他社に理由を示されれば移る固定客（passive loyalists）か、材料の事実で判定する。両方が混ざる場合は分けて書く。材料がなければ「未確認」と書く。
+7. 買った後（postpurchase）：買った後の体験と、次の買い物へのつながりを書く。体験が材料にない場合は、そのことと確かめる手順を内部の作業記録にだけ記す。届けるシートには、材料が支える体験だけを平易な文で書き、知識状態を示す語は書かない。
+8. リピートの輪（loyalty loop）の判定：買った後の体験が強い結びつきになっている場合は、次の買い物で最初の候補と比較を飛ばして買う輪に入る、と書く。判定は「輪に入っている」「惰性で続いているだけの可能性がある」「まだ分からない」の3つから選び、根拠を材料の事実で書く。選んだ判定が「まだ分からない」になる場合は、その判定を内部の作業記録にだけ記す。届けるシートには、買った後の体験について材料が支える事実だけを平易な文で書き、知識状態を示す語は書かない。
+9. 固定客の2つの型の判定：進んで選び、人にも勧める固定客（active loyalists）か、なんとなく続いているだけで、他社に理由を示されれば移る固定客（passive loyalists）か、材料の事実で判定する。両方が混ざる場合は分けて書く。材料がなければ、そのことは内部の作業記録にだけ記す。届けるシートには、材料が支える事実だけを平易な文で書き、知識状態を示す語は書かない。
 10. やらないこと：この枠組みで見て、今回やらないことを名前で挙げ、理由を一言添える。特に、勝負どころでない段階への投資と、惰性の固定客を強い結びつきとみなす読み違いを、該当する場合はここで止める。
 11. 出典行：最後に次の行をそのまま置く。
 出典：Court、Elzinga、Mulder、Vetvik「The consumer decision journey」McKinsey Quarterly、2009年。
@@ -61,11 +61,11 @@ The skill produces only the output in F3, in the reader-layer order F3 states. N
 
 ## Procedure (how a run is worked)
 
-1. Read the case facts. List, phase by phase, only what the facts support; mark every unsupported phase as a gap to be written unconfirmed.
-2. Identify the trigger from the facts; if none is supported, the output writes it unconfirmed and places an observation step.
+1. Read the case facts. List, phase by phase, only what the facts support; record every unsupported phase as a gap in the internal working record, never as a knowledge-state word on the delivered sheet.
+2. Identify the trigger from the facts; if none is supported, record the gap and the observation step in the internal working record; the delivered sheet writes only the trigger the facts support, with no knowledge-state word.
 3. Map the initial consideration set on case facts: who is first recalled, and whether this business is in it. Never assume entry or exclusion.
 4. Map active evaluation: additions, subtractions, and the consumer-driven touch points the facts support (reviews, word of mouth, store experience). Apply the expansion and interruption rule to this case.
-5. State closure on the facts only. State postpurchase on the facts only, or unconfirmed with a checking step.
+5. State closure on the facts only. State postpurchase on the facts only; if the facts do not support it, record the gap and the checking step in the internal working record, and the delivered sheet carries no knowledge-state word.
 6. Judge the loyalty loop from the 3 named options, then judge active against passive loyalty separately. Repeat purchase alone never settles either judgment.
 7. Decide the one battleground phase from the phase map (earlier phase first where two compete), write the exclusions by name, add the credit line exactly as F3 prescribes.
 8. Build ① and ③ from ② only, under the limits in F3. Run the F4 self-check and record it with the build. Run the shape check S1 to S5 and record it per case.
@@ -123,6 +123,8 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
+5. **Condition 4 pre-output check (2026-12-28, required before delivery):** After the filled sheet is rendered and before it is delivered, read every word on the sheet face, including headings, field entries, the ① 3-line box, the plain-explanation block, captions, and the credit line. The run FAILS and the sheet is not delivered if the sheet face carries any knowledge-state word or disclaimer mark, including `未確認`, `未判定`, `未評価`, `（案）`, `（仮説）`, `要確認`, `まだ分からない`, `Not assessed`, `not checked`, `hypothesis`, `unverified`, `inferred`, `provisional`, a confidence badge, or a caveat footnote. Record the check result (pass or fail, with each word found) in the internal working record. A failed check is corrected by re-running the fill under this gate; the sheet image is never hand-edited. All knowledge-state, hypothesis, and verification tracking stays in the separate working record outside the sheet face.
+
 ## Working Verification Material (Self-Contained; Never Printed in Reader Output)
 
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
@@ -140,7 +142,7 @@ Source: FW-JO-002 Master v1.0 (Drive ID `124lz1TkCevtFJ1rnjfSmK-uVDpXoMjLLZwmJ53
 
 4. 比べている途中で、候補が増えることと、後から入ったブランドが押し出すことが、この場面に当てはめて書けているか。
 
-5. 買った後の体験が、材料にない場合は「未確認」と書けているか。
+5. 買った後の体験が、材料にない場合は、内部の作業記録にだけ記され、届けるシートに知識状態を示す語が書かれていないか。
 
 6. リピートの輪の判定が、指定の3つから選ばれ、根拠が書けているか。
 
@@ -177,6 +179,7 @@ Source: FW-JO-002 Master v1.0 (Drive ID `124lz1TkCevtFJ1rnjfSmK-uVDpXoMjLLZwmJ53
 - D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
 - D18. Actor/job or field boundaries blurred.
 - D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認）.
+  - Delivered-sheet note (2026-12-28): any provisional or 要確認 marking for D19 lives in the internal working record only and is never printed on a delivered sheet.
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
@@ -199,3 +202,4 @@ This self-contained design specification governs every visual deliverable (frame
 ## Version note (2026-12-28)
 - v0.1.7 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
 - v0.1.8 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.9 (2026-12-28): delivered-sheet knowledge-state fault (Run 8 sheet carried the knowledge-state word on the sheet face): the honest-fill sentences in F2, F3 items 3, 7, 8 and 9, Procedure steps 1, 2 and 5, and Master self-check item 5 reworded so a gap is recorded in the internal working record only and no knowledge-state wording prints on the delivered sheet face; D19 delivered-sheet note added; Condition 4 pre-output check added to the Delivered-Sheet Gate. No other change.
