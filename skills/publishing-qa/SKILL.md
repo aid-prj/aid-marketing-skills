@@ -1,13 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
+version: "0.1.4"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.4 (2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
