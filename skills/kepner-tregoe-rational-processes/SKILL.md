@@ -1,7 +1,6 @@
 ---
 name: kepner-tregoe-rational-processes
-legacy_id: FW-DM-023
-version: "0.1.4"
+version: "0.1.5"
 description: "Sort several worries and handle each with the Kepner-Tregoe processes: find the cause, choose, or protect a plan. Use when a manager faces many problems at once and does not know which kind each one is."
 ---
 
@@ -9,10 +8,10 @@ description: "Sort several worries and handle each with the Kepner-Tregoe proces
 
 ## F1. Header block
 
-- FW ID: FW-DM-023
+- Canonical slug: kepner-tregoe-rational-processes
 - Framework: Rational Manager, the Kepner-Tregoe Rational Processes (Situation Appraisal, Problem Analysis, Decision Analysis, Potential Problem Analysis), Charles H. Kepner and Benjamin B. Tregoe, The Rational Manager (1965) and The New Rational Manager (1981), with Kepner-Tregoe, Inc.'s published process descriptions.
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-DM-023 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
+- Master: kepner-tregoe-rational-processes Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
@@ -20,6 +19,18 @@ description: "Sort several worries and handle each with the Kepner-Tregoe proces
 - Locators: printed book pages for Chapters One and Two; process card document marks (E/PDA40-HD101c to HD106d) for the cards.
 - Chapters Three to Nine fine detail is HOLD as recorded in Master section 13.2. No numeric weighting scale for WANTs is used.
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Rational Manager, the Kepner-Tregoe Rational Processes** (`kepner-tregoe-rational-processes`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Sort several worries and handle each with the Kepner-Tregoe processes: find the cause, choose, or protect a plan. Use when a manager faces many problems at once and does not...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -43,8 +54,8 @@ The Master's runtime self-check list (Master section 13.1, 9 items) is run at th
 
 ## F5. Exclusions (named, from Master section 13.3)
 
-- PrOACT (FW-DM-017): its fundamental versus means objectives split, consequences table, and no-scoring tradeoff rule are never imported. This skill's choice work keeps the MUST and WANT structure.
-- Decision Quality (FW-DM-021): its quality elements and grading are never imported.
+- PrOACT (kepner-tregoe-rational-processes): its fundamental versus means objectives split, consequences table, and no-scoring tradeoff rule are never imported. This skill's choice work keeps the MUST and WANT structure.
+- Decision Quality (kepner-tregoe-rational-processes): its quality elements and grading are never imported.
 - 5 Whys, fishbone diagrams, 8D, and generic root cause checklists: never imported as method.
 - Weighted scoring software, decision trees, expected value calculation, and any numeric weighting scale for WANTs: never used.
 - Brainstorming rules, facilitation technique, and Kepner-Tregoe training or certification content beyond what Kepner-Tregoe, Inc. publishes: outside this skill.
@@ -86,7 +97,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-023` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `kepner-tregoe-rational-processes` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Kepner-Tregoe method / ケプナー・トリゴーの4つの進め方

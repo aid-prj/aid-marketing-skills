@@ -1,7 +1,7 @@
 ---
 name: legitimate-no-changes-the-plan
 legacy_id: MT-010
-version: "0.1.4"
+version: "0.1.5"
 description: "Judge whether an objection to a plan is justified and change the plan itself if it is. Use when a boss, customer or partner says no. It never argues people out of a fair objection."
 ---
 
@@ -18,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: Marketer method spreadsheet (Methods Index), row TT-10; held extraction a working file (Notes field truncated to the heading), cross-checked against MT-SHEET/Index.tsv row TT-10; full rule text in the named original, a working file, section 6, lines 41 to 45, read in full. Record in source-gate.md.
 - Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 分からない), never filled in. Grounds claimed but not checkable are written 要確認 with the deciding check named, never upgraded.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Legitimate NO changes the plan** (`legitimate-no-changes-the-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge whether an objection to a plan is justified and change the plan itself if it is. Use when a boss, customer or partner says no. It never argues people out of a fair objection):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

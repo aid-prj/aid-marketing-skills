@@ -1,22 +1,33 @@
 ---
 name: levels-of-awareness-and-sophistication
-legacy_id: FW-CN-021
-version: "0.2.4"
+version: "0.2.5"
 description: "Diagnose how aware the market is and how many similar claims it has heard, in the five levels and stages of awareness and sophistication, and set what the headline must do. Use before writing ads or landing pages."
 ---
 
 # Five Levels of Awareness and Market Sophistication
 
 ## F1 Header block
-- FW ID: FW-CN-021
+- Canonical slug: levels-of-awareness-and-sophistication
 - Framework: Five Levels of Awareness and Market Sophistication (Breakthrough Advertising), Eugene M. Schwartz. SECONDARY basis only; no primary is held and nothing in this skill is a Schwartz quotation.
 - Skill version: v0.2.4
-- Master: FW-CN-021 Master v2.0; template v1.4)
+- Master: levels-of-awareness-and-sophistication Master v2.0; template v1.4)
 
 ## F2 Source pin and evidence discipline
 - Source pin: the secondary hunt for queue line 141. Every framework element is SECONDARY paraphrase, cross-checked across at least two independent secondaries in that file. No Schwartz-authored text is held. Purported quotations inside secondaries are unverified and are never used as quotes.
 - Evidence labels: SECONDARY for framework content; [AID] local safeguard or apparatus. Absent evidence is written "not supplied", never filled in.
 - Excluded evidence: schwartz.pdf, ch3.txt, and chapters23.txt are unauthorized reproduction material, recorded as excluded in the Master's holds, and are never used.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Five Levels of Awareness and Market Sophistication** (`levels-of-awareness-and-sophistication`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose how aware the market is and how many similar claims it has heard, in the five levels and stages of awareness and sophistication, and set what the headline must do. Use...):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -113,7 +124,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CN-021` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `levels-of-awareness-and-sophistication` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Schwartz's five levels / シュワルツの5段階

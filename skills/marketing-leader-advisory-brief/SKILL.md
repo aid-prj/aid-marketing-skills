@@ -1,7 +1,7 @@
 ---
 name: marketing-leader-advisory-brief
 legacy_id: marketing-leader-advisory-brief
-version: "1.0.0"
+version: "1.0.1"
 description: "Prepares a structured executive sounding-board and second-opinion brief for newly appointed or stretched marketing leaders, framing tough decisions, options with trade-offs, blind-spot checklists, and confidential dialogue questions in Japanese Markdown."
 ---
 
@@ -20,6 +20,18 @@ description: "Prepares a structured executive sounding-board and second-opinion 
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Confidential executive mentoring, political judgment, and trusted peer/advisor dialogue rely on human experience and interpersonal trust; this skill prepares the structured decision memo, option trade-offs, blind-spot checks, and discussion questions.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)** (`marketing-leader-advisory-brief`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Prepares a structured executive sounding-board and second-opinion brief for newly appointed or stretched marketing leaders, framing tough decisions, options with trade-offs,...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 
