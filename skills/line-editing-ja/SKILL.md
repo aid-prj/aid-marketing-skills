@@ -1,14 +1,14 @@
 ---
 name: line-editing-ja
 legacy_id: SK-W13-JA
-version: "1.0.0"
+version: "1.0.1"
 description: "Line-edit native Japanese drafts for Japanese readers: rhythm, register consistency, cutting redundant modifiers and textbook filler, removing banned jargon, and checking formatting compliance. Pairs with stop-ai-slop-jp. Distinct from line-editing-je (English by Japanese writers) and line-editing-en (native English)."
 ---
 
 # Line Editing (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W13-JA | Skill: Line Editing for Native Japanese Drafts | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: sentence-level line editing of Japanese drafts written for Japanese readers across long-form articles, social posts, and marketing materials.
+Skill ID: SK-W13-JA | Skill: Line Editing for Native Japanese Drafts | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: sentence-level line editing of Japanese drafts written for Japanese readers across long-form articles, social posts, and marketing materials.
 Scope statement: this skill produces only the six-field Japanese line-editing output at F3. It edits native Japanese prose for Japanese readers and is explicitly distinct from line-editing-je (which edits English drafts written by Japanese writers) and line-editing-en (which edits native English drafts). This skill never changes factual meaning, never invents evidence or writer stance, and never replaces fact-checking (use fact-checking-ja) or structural editing (use structural-editing). It pairs directly with stop-ai-slop-jp (run stop-ai-slop-jp first to score and strip AI writing tells, then run line-editing-ja to lock register, rhythm, jargon removal, and brand voice contract compliance).
 
 ## F2 Source pin and evidence discipline
@@ -36,7 +36,7 @@ Field 5. Compliance and Pairing Checklist Summary: pass/fail summary for (a) reg
 
 Field 6. Handoff and Release Readiness: one readiness verdict (READY FOR FACT-CHECK / READY FOR RELEASE GATE / RETURN TO WRITER), the exact remaining 【要確認：書き手の判断】 markers if any, and one sentence stating what this pass did not do (it did not verify factual accuracy, did not rewrite the article structure, and did not publish or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：AID「SK-W13-JA Line Editing (Native Japanese)」v1.0.0、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：AID「line-editing-ja Line Editing (Native Japanese)」v1.0.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
