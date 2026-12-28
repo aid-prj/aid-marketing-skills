@@ -1,19 +1,30 @@
 ---
 name: neurophysiological-measures
-legacy_id: FW-CPT-016
-version: "0.1.4"
-description: "Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one person's feeling or of sales. For brain scans, use FW-CPT-009."
+version: "0.1.5"
+description: "Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one person's feeling or of sales. For brain scans, use neurophysiological-measures."
 ---
 
 # Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)
 
-Header: FW-CPT-016, Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG), framework, Creative Pre-Test stage. Credit: Venkatraman et al. (2015); Bell et al. (2018, marked secondary, facial EMG only), as pinned in the Master. Skill version v0.1.3. Master: FW-CPT-016 Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).
+Header: neurophysiological-measures, Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG), framework, Creative Pre-Test stage. Credit: Venkatraman et al. (2015); Bell et al. (2018, marked secondary, facial EMG only), as pinned in the Master. Skill version v0.1.3. Master: neurophysiological-measures Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).
 
 ## Purpose
 Audit a study design, report, or vendor claim that uses EDA, EEG, or facial EMG on advertising: decide, per claim, whether it may be carried as a bounded group-level signal finding, must be downgraded to exploratory, or must be rejected. This skill does not run measurements, does not diagnose anyone, and never presents a physiological signal as proof of an emotion or of sales. These measures are group-level signals with contested predictive value for sales, not per-person mind reading.
 
 ## Source pin
-A1 Venkatraman et al. (2015), Journal of Marketing Research 52(4), 436-452, DOI 10.1509/jmr.13.0593, full published text held in the lane (Stanford-hosted author copy, verified 2026-12-20). EDA enters A1 as skin conductance response within biometrics (p. 439, Table 1 p. 440, Phase 2 p. 442); EEG as occipital alpha and frontal asymmetry (p. 440, Phase 4 p. 442); the validation standard and its null incremental result for EEG and biometrics are Table 4 (p. 448). S1 Bell et al. (2018), Frontiers in Psychology 9:1655, DOI 10.3389/fpsyg.2018.01655, marked secondary, used only for the standard facial EMG account (corrugator supercilii and zygomaticus major) and standard confound lists; A1 explicitly did not study facial EMG (p. 449). HOLD: A1 online supplement, numerical reproduction of A1 models, all proprietary vendor protocols, pipelines, thresholds, norms and emotion scores, fMRI content (FW-CPT-009). Absent evidence is written not supplied, never filled in.
+A1 Venkatraman et al. (2015), Journal of Marketing Research 52(4), 436-452, DOI 10.1509/jmr.13.0593, full published text held in the lane (Stanford-hosted author copy, verified 2026-12-20). EDA enters A1 as skin conductance response within biometrics (p. 439, Table 1 p. 440, Phase 2 p. 442); EEG as occipital alpha and frontal asymmetry (p. 440, Phase 4 p. 442); the validation standard and its null incremental result for EEG and biometrics are Table 4 (p. 448). S1 Bell et al. (2018), Frontiers in Psychology 9:1655, DOI 10.3389/fpsyg.2018.01655, marked secondary, used only for the standard facial EMG account (corrugator supercilii and zygomaticus major) and standard confound lists; A1 explicitly did not study facial EMG (p. 449). HOLD: A1 online supplement, numerical reproduction of A1 models, all proprietary vendor protocols, pipelines, thresholds, norms and emotion scores, fMRI content (neurophysiological-measures). Absent evidence is written not supplied, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)** (`neurophysiological-measures`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one...):
+
+1. **Verified creative brief, target audience, and single business objective**: Approved communication objective, target buyer definition, and planned media placement/format (current campaign).
+2. **Historical creative or brand-lift benchmark data**: Category or account norm scores, past test-to-market validity records, and baseline brand/conversion metrics (dated within 12 months).
+3. **Test stimuli and sample-size feasibility**: Finished or rough test assets, realistic respondent recruitment pool, and budget/timeline for fielding (current cycle).
+4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 Present every output in the settled reader order: ① plain conclusion first, ③ plain next steps and plain block second, ② the full framework output last. The framework output itself follows this specification word for word:
@@ -34,7 +45,7 @@ Present every output in the settled reader order: ① plain conclusion first, �
 Measure identity (physical signal and derived measure), construct mapping (EDA arousal only, never valence; occipital alpha attention; frontal asymmetry affect with the approach-motivation rival reading; facial EMG valence by muscle on the secondary basis; no measure carries memory or desirability), signal quality and artefacts (baseline, aggregation window, preprocessing, confounds, exclusions), denominators per measure and phase (never merged or borrowed), validation (traditional baseline, incremental test, independent market criterion). Edges NP-E1 to NP-E6 and invariants INV-1 to INV-5 in the Master govern every disposition. Procedure: Master section 7, steps 1 to 7, in order.
 
 ## Exclusions, named
-No vendor proprietary protocol, recording pipeline, preprocessing recipe, threshold, norm database, or emotion score. No fMRI material (separate line FW-CPT-009). No eye tracking, IAT, heart rate, or respiration as standalone frameworks. No A1 online supplement material. No facial EMG claim presented as covered by Venkatraman et al. (2015). No individual diagnosis, lie detection, or per-person reading. No claim that a signal proves liking, emotion, intent, memory, desirability, or sales where the mapping or the validation row does not carry it.
+No vendor proprietary protocol, recording pipeline, preprocessing recipe, threshold, norm database, or emotion score. No fMRI material (separate line neurophysiological-measures). No eye tracking, IAT, heart rate, or respiration as standalone frameworks. No A1 online supplement material. No facial EMG claim presented as covered by Venkatraman et al. (2015). No individual diagnosis, lie detection, or per-person reading. No claim that a signal proves liking, emotion, intent, memory, desirability, or sales where the mapping or the validation row does not carry it.
 
 ## Plain layer rules
 The plain block form is fixed: 結論, なぜ, 次にやること (up to 3 this week), スタッフへの伝え方. No unexplained jargon, no new claims, and it never claims more than the framework output. Reader limits: at most 2 numbers in ①, at most 3 in ③, at most 3 jargon terms explained at first use, one running example, one analogy at most, no evidence tags or rule numbers in ① and ③. Actions name who, when, what, effort, and money; missing who or when is marked 【要確認】.
@@ -61,7 +72,7 @@ Run the Master's self-check list at the end of every run and record the result i
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CPT-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `neurophysiological-measures` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Body signals ad test check (EDA, EEG, facial EMG) / 汗・脳波・顔の筋肉を使った広告テストの点検

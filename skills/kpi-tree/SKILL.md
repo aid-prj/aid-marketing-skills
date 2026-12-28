@@ -1,7 +1,7 @@
 ---
 name: kpi-tree
 legacy_id: kpi-tree
-version: "0.1.12"
+version: "0.1.13"
 description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
 ---
 
@@ -14,6 +14,18 @@ FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth
 ## F2 Source pin and evidence discipline
 
 Exact source: Natalie Fitch, "KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics", App Growth Summit, May 23, 2023, English public author article, https://appgrowthsummit.com/mobile-app-growth-articles/kpi-trees-breaking-down-broad-north-star-metrics-into-focused-actionable-builder-metrics/ . Full prose archived locally (source-fitch-2023-ags.txt, retrieved 2026-12-20). Evidence labels: [A] author source, [C] source case, [I] interpretation, [AID] AID safeguard or audit. Quote register: exactly one verbatim quote is carried, KT-Q1 "holding the other three builder KPIs constant" (source: the paragraph beginning "Since all four builder KPIs"; claim scope: the source's hypothesized upstream effect is explicitly conditional on other builders staying fixed). Absent evidence is written "Not assessed" or "not supplied", never filled in. Bounds that bind every run: the article's diagrams were never transcribed, so no node or branch may be claimed from a diagram; generic KPI-tree origin is unverified, and this method is never assigned to Lean Analytics or to Ben Yoskovitz; the ProductMap guide's attribution is a curator mismatch, not authorship (Master section 0). Japanese element terms are unverified; element labels stay in the Master's English forms (R, D, L, I, H, J).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **KPI Tree (KPIツリー)** (`kpi-tree`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a...):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 

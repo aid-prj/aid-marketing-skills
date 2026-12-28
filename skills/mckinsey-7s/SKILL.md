@@ -1,19 +1,30 @@
 ---
 name: mckinsey-7s
-legacy_id: FW-DIA-009
-version: "0.1.5"
+version: "0.1.6"
 description: "Diagnose whether an organisation's strategy, structure, systems, style, staff, skills and shared values fit together, after Waterman, Peters and Phillips. Use when a plan is right on paper but the team cannot carry it out."
 ---
 
 # McKinsey 7S
 
 ## F1 Header block
-FW ID: FW-DIA-009 | Framework: McKinsey 7S | Author credit: Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-DIA-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: mckinsey-7s | Framework: McKinsey 7S | Author credit: Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: mckinsey-7s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a 7S fit diagnosis of one bounded organisation or unit, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Robert H. Waterman Jr., Thomas J. Peters, and Julien R. Phillips, "Structure Is Not Organization", Business Horizons 23(3), June 1980, printed pp.14-26, author hosted PDF at tompeters.com, downloaded and verified on 2026-12-20 (title page, readable text layer, printed pages 14 to 26). The 1980 centre label is Superordinate Goals. The later Shared Values label (McKinsey retrospective, 2008) is marked secondary wherever it is mentioned and is never presented as the 1980 wording.
 Evidence labels: [A] author statement in the pinned paper, [C] author's case, [I] interpretation, [P] named secondary material, [AID] local completion. Every sourced rule carries its locator. Absent evidence is written "not supplied", never filled in. Direct quotes need the pinned paper and stay under 15 words.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **McKinsey 7S** (`mckinsey-7s`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose whether an organisation's strategy, structure, systems, style, staff, skills and shared values fit together, after Waterman, Peters and Phillips. Use when a plan is...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -71,7 +82,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 ## Procedure (Master section 7 order, an AID procedure; the authors prescribe no order)
 Bound the unit and state the problem or change, horizon, and owner. Read the seven elements from case facts only, in the Field 2 order, with evidence states. Check the Master section 6 pairs and any pair the facts implicate, and write the fit map. Name the driving element from the facts or state that none can be determined. Write what not to do. State the decision for the owner, naming owner decisions as the owner's. List the unresolved. An element with no facts is written not supplied and its pairs are marked unchecked.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+Fix note, 2026-12-21 (fidelity fix track 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
 ---
 
 ## Version note (2026-12-27)
@@ -80,7 +91,7 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `mckinsey-7s` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** 7S framework / 7S

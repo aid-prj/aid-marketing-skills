@@ -6,19 +6,19 @@ description: "Merge many small Google Ads campaigns into one main campaign, then
 
 # Google Ads Campaign Consolidation and Two-Phase Scaling
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-CONSOLIDATE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the consolidation plan and the scaling record, and the reader (or the operating seat under the reader's approval) makes the account changes, including every pause and budget move the plan calls for.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-07. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the consolidation plan and the scaling record, and the reader (or the operating seat under the reader's approval) makes the account changes, including every pause and budget move the plan calls for.
 
 ## F1 Header block
 
-- FW ID: SK-EX-AD-CONSOLIDATE
+- FW ID: this skill
 - Framework name: Google Ads Campaign Consolidation and Two-Phase ROAS-Before-Scale Method. Japanese working name: Google広告 キャンペーン集約と2段階の拡大.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one Google Ads account whose budget is split across many campaigns, and the last 30 days of its campaign data as the reader supplies it, produce (a) the consolidation plan in the source's four steps (audit, pick the primary campaign, pause the fragmented set, concentrate the budget without raising total spend) and (b) the two-phase scaling record (hold flat to break-even, then raise in steps), with the source's review triggers carried.
-- Scope statement: Google Ads accounts that already run and are fragmented. Not a first setup (SK-EX-AD-GOOGLE-STARTER), not a Quality Score audit (SK-EX-AD-QS-AUDIT), and not Meta ads. The source is framed around e-commerce DTC accounts at $500 to $2,000 or more a day; for a small local business the skill carries the source's own transferable core, as the queue's caution states it: the 1 to 2 campaign cap and the 14-day stability rule, applied at the reader's figures. The source's dollar thresholds are applied as the source states them and are never silently rescaled; where the reader's account sits far below them, Field 2 records that and applies the cap and stability rules in the reader's numbers, saying so.
-- Disposition of the other Row 8 entries: Q08-07 is this skill. The queue records it as distinct from Q08-04 (the starter) and Q08-02 (the audit); all convert separately. Q08-01, Q08-03, Q08-05 (inside SK-EX-AD-META-TEST), and Q08-06 convert separately in this same batch.
+- Scope statement: Google Ads accounts that already run and are fragmented. Not a first setup (this skill), not a Quality Score audit (this skill), and not Meta ads. The source is framed around e-commerce DTC accounts at $500 to $2,000 or more a day; for a small local business the skill carries the source's own transferable core, as the queue's caution states it: the 1 to 2 campaign cap and the 14-day stability rule, applied at the reader's figures. The source's dollar thresholds are applied as the source states them and are never silently rescaled; where the reader's account sits far below them, Field 2 records that and applies the cap and stability rules in the reader's numbers, saying so.
+- Disposition of the other Row 8 entries: Q08-07 is this skill. The queue records it as distinct from Q08-04 (the starter) and Q08-02 (the audit); all convert separately. Q08-01, Q08-03, Q08-05 (inside this skill), and Q08-06 convert separately in this same batch.
 
 ## F2 Source pin and evidence discipline
 
@@ -46,6 +46,18 @@ Evidence discipline: a figure the reader does not supply (a campaign's spend, it
 
 Tool dependency judgment (the wide-acceptance rule): Google Ads only, the platform itself. No other tool is named or needed.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Google Ads Campaign Consolidation and Two-Phase Scaling** (`google-ads-campaign-consolidation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Merge many small Google Ads campaigns into one main campaign, then raise the budget in two phases. Use when a budget is split too thin across campaigns. Draft):
+
+1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
+2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
+3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
+4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -68,7 +80,7 @@ Field 7. Phase 2 record (scaling phase 2). Each budget increase: the date, the i
 Field 8. Review trigger record. The next structure review date on the source's 90-day cycle, and the standing triggers watched: budget doubling or halving, ROAS dropping 30 percent or more for 14 or more days. A trigger that fires is recorded here with its date and what review followed.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-AD-CONSOLIDATE Google広告 キャンペーン集約と2段階の拡大」v0.1、2026-12-21。土台はXの実務投稿1件（Shri Kanase @EcomShri、2026-11-27、保存110件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、小さなアカウントへの読み替えは[AID]の読みとして明記した。著者の極端な事例は成果の約束ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill Google広告 キャンペーン集約と2段階の拡大」v0.1、2026-12-21。土台はXの実務投稿1件（Shri Kanase @EcomShri、2026-11-27、保存110件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、小さなアカウントへの読み替えは[AID]の読みとして明記した。著者の極端な事例は成果の約束ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

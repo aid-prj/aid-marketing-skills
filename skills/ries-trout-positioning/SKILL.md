@@ -1,19 +1,30 @@
 ---
 name: ries-trout-positioning
-legacy_id: FW-POS-001
-version: "0.1.6"
+version: "0.1.7"
 description: "Decide which position in the customer's mind an offer should own, after Al Ries and Jack Trout: present position, ladder, target concept, route and name. Use when a business is not remembered for anything."
 ---
 
 # Ries and Trout, Positioning
 
 ## F1 Header block
-FW ID: FW-POS-001 | Framework: Positioning (Ries and Trout), deciding the one position an offering owns in the prospect's mind | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-001 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: ries-trout-positioning | Framework: Positioning (Ries and Trout), deciding the one position an offering owns in the prospect's mind | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: ries-trout-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Al Ries and Jack Trout, Positioning: The Battle for Your Mind (McGraw-Hill; 2001 edition carrying the 20th Anniversary Edition print text; print ISBN 978-0-07-137358-6, eBook ISBN 978-0-07-170587-5; first edition 1981), read first hand on 2026-12-20: Introduction, Chapters 1, 3, 4, 6, 7, 8, and 24 in the passages the Master cites, Chapters 2, 5, 9, 12, and 23 in part. No element of this skill rests on an unread chapter passage, and no printed page number is claimed except where the chapter's own printed page is visible in the retrieved text layer.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a positioning decision for one named offering, specified at F3. It reads the position the offering already owns from marketplace evidence, draws the category ladder, chooses one target concept and one route, names the competitor, checks the name, fits money to scope, and states the holding terms and refusals. It does not improve or redesign the product, does not set prices, distribution, or media, does not write advertising copy, and never recommends extending a successful name into a different category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the marketplace checks, ladder readings, and consistency checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Al Ries and Jack Trout, Positioning: The Battle for Your Mind, McGraw-Hill, 2001 edition as above; text layer read 2026-12-20 through the retrieved PDF record, verified by title page, copyright page, and contents against the edition's bibliographic record. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only number the pinned source supplies is a cited bound on recall (about seven brands in a high interest category, one or two in a low interest one, Chapter 4, citing Dr. George A. Miller); no run states a share, sales, or awareness target, and numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Ries and Trout, Positioning** (`ries-trout-positioning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide which position in the customer's mind an offer should own, after Al Ries and Jack Trout: present position, ladder, target concept, route and name. Use when a business is...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the offering and the prospect group. Read the current position from marketp
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ries-trout-positioning` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Positioning (Ries and Trout) / ポジショニング（ライズとトラウト）
@@ -143,7 +154,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-POS-001 Master v1.0.docx (Drive ID `1yAjNxHfVgdG8kx7cBneFJnlb6lDjLoD9`), reproduced verbatim in original wording and order:
+Source: ries-trout-positioning Master v1.0.docx (Drive ID `1yAjNxHfVgdG8kx7cBneFJnlb6lDjLoD9`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -169,7 +180,7 @@ P4. "We are better than the leader" comparative copy is presented as repositioni
 P5. A successful name is extended to a second, unrelated category as the growth plan. (Breaks F-i.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -179,8 +190,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -188,5 +199,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

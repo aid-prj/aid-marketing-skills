@@ -1,19 +1,30 @@
 ---
 name: blue-ocean-errc
-legacy_id: FW-SC-008
-version: "0.1.4"
-description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use FW-POS-010."
+version: "0.1.5"
+description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use blue-ocean-errc."
 ---
 
 # Blue Ocean Strategy and ERRC
 
 ## F1 Header block
-FW ID: FW-SC-008 | Framework: Blue Ocean Strategy and the ERRC grid (the four actions framework) | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: blue-ocean-errc | Framework: Blue Ocean Strategy and the ERRC grid (the four actions framework) | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: blue-ocean-errc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary excerpts, the authors' official site pages excerpting Blue Ocean Strategy (expanded edition 2015) and Blue Ocean Shift (2017), read first hand 2026-12-20, covering value innovation, the strategy canvas and value curve, the four questions verbatim, the ERRC grid, and the [yellow tail], citizenM, iPhone, and Marvel grids. The full book text is not held and no page number is claimed. Independent secondary summaries were used only as cross-checks, labelled [P] in the Master.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an ERRC design for one named offering, specified at F3. It lists the industry's competing factors with evidence states, fills all four ERRC cells with reasons, pairs the cost side with the value side, restates the new value curve, and answers the three tests (focus, divergence, compelling tagline) with honest verdicts. It does not set prices, write advertising, perform the commercial tests of an idea, or promise new demand, sales, or lasting freedom from competition. The six paths framework, the three tiers of noncustomers, and the strategic sequence are excluded as methods (Master section 13.3): they are SECONDARY in the Master's evidence state. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the factor evidence checks and grid revisions the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: W. Chan Kim and Renée Mauborgne, Blue Ocean Strategy (Harvard Business Review Press, 2005; expanded edition 2015) and Blue Ocean Shift (2017), as excerpted on the authors' official site blueoceanstrategy.com: the page "Four Actions Framework and ERRC Grid (Examples + Template)" and the official strategy canvas pages ("5 Compelling Strategy Canvas Examples"; the strategy versus tactics page), read first hand 2026-12-20. Cross-checks [P]: independent published summaries of the book (richard-brooks.com; categoryrecord.com; umbrex.com), read 2026-12-20. Evidence labels: [A] the pinned official excerpts, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 根拠なし or わからない, never filled in. No score, weighting, or threshold for the canvas or the grid is supplied by the pinned source, and no run states one; levels are high, medium, or low relative to the industry, and numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Blue Ocean Strategy and ERRC** (`blue-ocean-errc`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

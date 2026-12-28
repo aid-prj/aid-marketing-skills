@@ -7,11 +7,23 @@ description: "Decide whether a trend or news item may be used in a post: real co
 # Trend and News Use
 
 ## F1 Header block
-FW ID: SK-S13 | Skill: Trend and news use | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.2 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: SK-S13 Master v1.0 (2026-12-20) | Template: Framework Study Master v1.4.
+FW ID: this skill | Skill: Trend and news use | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.2 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: this skill Master v1.0 (2026-12-20) | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field trend record at F3, for one supplied trend or news item. THE GOVERNING RULES stand on the face of this skill: a trend or news item is used only when it genuinely meets the audience's problem (a real connection to a named pain door or a named passed skill's lesson, stated in the output); riding a trend with no real connection is refused by name; a news fact is carried only from a held source with its date, and an unverified claim about an event is marked unconfirmed, never repeated as fact; tragedies, disasters, and other people's misfortune are never used as reach material, refused by name, with no softened version; speed never outranks the check, so a trend that cannot be verified in time is let go, and the record says so. Nothing is posted by this skill; a human approves each use draft. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-keeping steps.
 
 ## F2 Source pin
 Pin: AID Skills Map v0.3 (2026-12-15), Part C, entry S-13 (job and reason), and the five governing rules recorded in the Master's basis block as [AID]. The Map's named entrants (newsjacking, David Meerman Scott; social listening tools) are flagged UNVERIFIED by the Map itself; no entrant text is held, quoted, or relied on. Labels: [A] Map-held entry text, [AID] local design. Absent evidence: "not supplied". Unverified claim about an event: "unconfirmed".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Trend and News Use** (`trend-and-news-use`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide whether a trend or news item may be used in a post: real connection, facts, possible harm. Use before reacting to something in the news):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

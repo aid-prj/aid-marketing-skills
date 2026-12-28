@@ -1,18 +1,29 @@
 ---
 name: hierarchy-of-effects
-legacy_id: FW-JO-004
 description: "Diagnose and plan marketing communication across the stages of the Hierarchy of Effects model."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # Hierarchy of Effects
 
 ## F1 Header block
-FW ID: FW-JO-004 | Framework: Hierarchy of Effects | Author credit: Lavidge and Steiner, in the exact credit line at F3 | Skill version: v0.1.5 | Master: FW-JO-004 Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: hierarchy-of-effects | Framework: Hierarchy of Effects | Author credit: Lavidge and Steiner, in the exact credit line at F3 | Skill version: v0.1.5 | Master: hierarchy-of-effects Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field stage placement, bottleneck, and stage-matched plan decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and checking steps.
 
 ## F2 Source pin
 Pin: Lavidge and Steiner 1961, Journal of Marketing 25(6), pp. 59 to 62, on the grade A secondary basis in Master source-gate (treatments S1 and S2 read in full, passage cross-checked). Labels: [Secondary] cross-checked published treatments, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Hierarchy of Effects** (`hierarchy-of-effects`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose and plan marketing communication across the stages of the Hierarchy of Effects model):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -63,7 +74,7 @@ New version beside old, never shorter. Master Index not edited. Local only in th
 ## Procedure
 Master section 7 order: fix scope, place all six stages from supplied evidence only, group and name the bottleneck, set the next-stage objective with its matched measure, run limits and exclusions, decide or hold.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-gemini-cure1.md). The previous version (skill-gemini-cure1.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-JO-004-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master-gemini-cure1.md). The previous version (skill-gemini-cure1.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/hierarchy-of-effects-muse-verdict-fix1.md.
 
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -77,7 +88,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 [AID] 認知・理解・好意・選好・確信・購入のどこで止まっているかを裏づける調査データがない場合、ボトルネック段階を断定せず「仮説（未確認）」と明記する。次の一手として、直近の問い合わせ客または見送り客3〜5人に聞く短い確認質問を提示する。
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-JO-004-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/hierarchy-of-effects-amendment-verdict.md.
 
 ---
 
@@ -95,7 +106,7 @@ Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, remo
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `hierarchy-of-effects` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Hierarchy of effects / 効果階層モデル

@@ -1,21 +1,32 @@
 ---
 name: pay-what-you-want
-legacy_id: FW-OP-024
-version: "0.1.4"
+version: "0.1.5"
 description: "Judge and set up a pay-what-you-want offer with its conditions and measurement. Use when an event, museum, café or creator thinks of letting people choose the price."
 ---
 
 # Pay What You Want
 
-- Framework: Pay What You Want (PWYW), FW-OP-024
+- Framework: Pay What You Want (PWYW), pay-what-you-want
 - Authors: Ju-Young Kim, Martin Natter and Martin Spann, in the exact form the Master prescribes: Ju-Young Kim、Martin Natter、Martin Spann「Pay What You Want: A New Participative Pricing Mechanism」(2009年)
 - Skill version: v0.1.4
-- Master: FW-OP-024 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
+- Master: pay-what-you-want Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full postprint of Kim, Natter and Spann, "Pay What You Want: A New Participative Pricing Mechanism", Journal of Marketing, Vol. 73 (January 2009), pages 44 to 58, postprint final version dated July 4, 2008, retrieved as a PDF and verified by its postprint notice, title, affiliations and body text [A]; cross-checked secondary for one neighbouring case only, Gneezy, Gneezy, Nelson and Brown (2010), Science 329, pages 325 to 327, via its PubMed abstract (PMID 20647467) and the Berkeley Haas newsroom report [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
 
 Given one named offering with its regular price and cost facts, it checks the four mechanism conditions that make an offer Pay What You Want at all, reads what buyers are likely to base their chosen price on (their internal reference price and the drivers, with the paper's evidence states kept), reads the seller's suitability and risk from the cost per sale, requires a baseline before any run, and judges a finished run only on its own measurements, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (checking the mechanism, recording the baseline, measuring the run).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Pay What You Want** (`pay-what-you-want`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge and set up a pay-what-you-want offer with its conditions and measurement. Use when an event, museum, café or creator thinks of letting people choose the price):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 
@@ -75,7 +86,7 @@ Signed: AID.
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-024` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `pay-what-you-want` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Pay what you want / 払う額はお客さまが決める（PWYW）

@@ -1,17 +1,28 @@
 ---
 name: resource-based-view-vrin
-legacy_id: FW-DIA-015
-version: "0.1.4"
-description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use FW-DIA-005."
+version: "0.1.5"
+description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use resource-based-view-vrin."
 ---
 
 # Resource-Based View (RBV / VRIN)
 
 ## F1 Header block
-FW ID: FW-DIA-015. Framework: Resource-Based View (RBV / VRIN). Author credit: Birger Wernerfelt, "A Resource-Based View of the Firm", Strategic Management Journal 5(2), 1984, pp. 171-180; Jay B. Barney, "Firm Resources and Sustained Competitive Advantage", Journal of Management 17(1), 1991, pp. 99-120. Skill version: v0.1.3. Master: FW-DIA-015 Master v1.0 (settled 2026-12-20).
+Canonical slug: resource-based-view-vrin. Framework: Resource-Based View (RBV / VRIN). Author credit: Birger Wernerfelt, "A Resource-Based View of the Firm", Strategic Management Journal 5(2), 1984, pp. 171-180; Jay B. Barney, "Firm Resources and Sustained Competitive Advantage", Journal of Management 17(1), 1991, pp. 99-120. Skill version: v0.1.3. Master: resource-based-view-vrin Master v1.0 (settled 2026-12-20).
 
 ## F2 Source pin and evidence discipline
-Pinned sources: Wernerfelt 1984 and Barney 1991 as above, each held by the lane through a verified full text PDF read in place (title page, readable text layer, printed page numbers checked at the source gate; no PDF archived or reposted). Evidence labels: [A] author statements in a pinned article, [C] author cases or discussion examples, [I] interpretation, [P] practitioner or secondary material, [AID] local design choices. Absent evidence is written "not supplied", never filled in. Barney textbook editions and lookup tables are HOLD and never used. Cross-reference: for a single-resource operational test including the Organization question, route to FW-DIA-005 (VRIO, Barney 1995); this skill never runs that question as its fourth condition. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
+Pinned sources: Wernerfelt 1984 and Barney 1991 as above, each held by the lane through a verified full text PDF read in place (title page, readable text layer, printed page numbers checked at the source gate; no PDF archived or reposted). Evidence labels: [A] author statements in a pinned article, [C] author cases or discussion examples, [I] interpretation, [P] practitioner or secondary material, [AID] local design choices. Absent evidence is written "not supplied", never filled in. Barney textbook editions and lookup tables are HOLD and never used. Cross-reference: for a single-resource operational test including the Organization question, route to resource-based-view-vrin (VRIO, Barney 1995); this skill never runs that question as its fourth condition. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Resource-Based View (RBV / VRIN)** (`resource-based-view-vrin`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -80,7 +91,7 @@ Every change is a new version saved as a new file beside the old; the Master Ind
 Resource and categories (Wernerfelt 1984, p. 172; Barney 1991, pp. 101-102), heterogeneity and immobility (Barney 1991, p. 101), sustained advantage defined by resistance to duplication (pp. 102-103), VRIN conditions (pp. 105-106), imitability sources (pp. 107-111), substitutability (p. 111), resource position barrier and resource-product balance (Wernerfelt 1984, pp. 172-173, 178-179).
 
 ## Conflicts register
-VRIN versus VRIO: kept separate on the Master's face; this skill runs VRIN only and routes the Organization-question test to FW-DIA-005. Later textbook tables: secondary only, never a rule source.
+VRIN versus VRIO: kept separate on the Master's face; this skill runs VRIN only and routes the Organization-question test to resource-based-view-vrin. Later textbook tables: secondary only, never a rule source.
 
 ## Changelog
 - v0.1.0, 2026-12-20: built under the prevention pack from Master v1.0.
@@ -94,7 +105,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `resource-based-view-vrin` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** VRIN (resource-based view) / VRIN（資源ベースの見方）

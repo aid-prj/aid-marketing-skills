@@ -1,20 +1,31 @@
 ---
 name: market-sensing-and-customer-linking
-legacy_id: FW-DIA-023
-version: "0.1.4"
+version: "0.1.5"
 description: "Audit how well an organisation notices changes in its market and keeps close ties with customers, after George S. Day. Use when a business is often surprised by customers or rivals."
 ---
 
 # Market-sensing and customer-linking capability audit
 
 ## F1 Header block
-FW ID: FW-DIA-023 | Framework: Market-sensing and customer-linking capability audit | Author credit: George S. Day, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-DIA-023 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: market-sensing-and-customer-linking | Framework: Market-sensing and customer-linking capability audit | Author credit: George S. Day, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: market-sensing-and-customer-linking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a per element audit of one organization's market sensing and customer linking capabilities on the processes named in the scope, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence checks the framework itself calls for. There is no other addition layer in this skill. The audit procedure (fields, evidence states, the four state words) is AID procedure built on Day's diagnosis stage; it is not a questionnaire Day published, and nothing in this skill presents it as one.
 
 ## F2 Source pin and evidence discipline
 Pin [A]: George S. Day, "The Capabilities of Market-Driven Organizations", Journal of Marketing, Vol. 58, No. 4 (October 1994), pp. 37-52. PDF retrieved 2026-12-20 from a Duke University faculty page, verified by file inspection: title metadata and JSTOR cover carry the title, author, journal, volume, issue and page range; readable text layer; printed journal page numbers 37 to 52. Whole article read.
 HOLD: Day, The Market Driven Organization (Free Press, 1999), not held and not inspected; its diagnostic questionnaire is never used or implied. Day (1990) and Day (1994) "Continuous Learning About Markets", not held.
 Evidence labels: [A] author statement in the pinned source, [C] source case, [I] interpretation, [P] named secondary material, [AID] local design choice. Every sourced rule carries its locator. Absent evidence is written "not supplied", never filled in. No quote in any output comes from secondary material.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Market-sensing and customer-linking capability audit** (`market-sensing-and-customer-linking`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit how well an organisation notices changes in its market and keeps close ties with customers, after George S. Day. Use when a business is often surprised by customers or rivals):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -81,7 +92,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-023` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `market-sensing-and-customer-linking` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Market sensing and customer linking / 変化に気づく力と、客とつながる力

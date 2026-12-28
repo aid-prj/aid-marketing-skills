@@ -2,7 +2,7 @@
 name: workflow-launch
 legacy_id: WF-06
 description: "Step 6 of the AID campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
-version: "0.2.3"
+version: "0.2.4"
 ---
 
 # Workflow: Launch
@@ -23,6 +23,18 @@ Absent evidence is written "not supplied" (in Japanese reader text: まだ決ま
 ### Plain-Japanese Corporate Lead & Collapsible Audit Footer (UX-C5-03)
 - Open every Japanese corporate output with a concise plain-Japanese executive lead (`ローンチ確認と公開前チェックの要点`) before structured hand fields.
 - Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Launch** (`workflow-launch`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 6 of the AID campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided):
+
+1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
+2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
+3. **Competitive launch-window and channel benchmarks**: Dated scan of rival offers, seasonal timing, and expected acquisition costs in the chosen launch channels (dated within 60 days).
+4. **Explicit launch success metrics and kill/pivot criteria**: Pre-agreed 30/60/90-day adoption, revenue, or retention thresholds agreed with decision owners (current launch cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->

@@ -1,19 +1,30 @@
 ---
 name: pact-copy-testing
-legacy_id: FW-CPT-005
-version: "1.2.3"
+version: "1.2.4"
 description: "Check a planned ad test against PACT, the nine principles for copy testing issued by US agencies in 1982. Use when buying or designing ad research and asking whether the test itself is sound."
 ---
 
 # PACT (Positioning Advertising Copy Testing, 1982)
 
-Header: FW ID FW-CPT-005. Skill version: v1.2.2. Framework name: PACT. Author credit: PACT (1982), the nine principles issued by 21 United States advertising agencies, reported as Yuspeh (1982), Journal of Advertising 11(4), pp. 3-29, as prescribed by the Master. Master: FW-CPT-005 Master v1.0, settled 2026-12-20 (local master.md in this lane).
+Header: FW ID pact-copy-testing. Skill version: v1.2.2. Framework name: PACT. Author credit: PACT (1982), the nine principles issued by 21 United States advertising agencies, reported as Yuspeh (1982), Journal of Advertising 11(4), pp. 3-29, as prescribed by the Master. Master: pact-copy-testing Master v1.0, settled 2026-12-20 (local master.md in this lane).
 Source pin: secondary basis only, as pinned in the Master settlement record: S1 Pechmann and Andrews (2010) chapter proof hosted by the FTC, listing the nine principles at PACT (1982, p. 10-27) and adding a tenth separately; S2 Southern Illinois University Office of Scale Research reports TR-93-03 and TR-95-01; S3 Belch and Belch Figure 15.6 as reproduced in course material; S4 publisher and JSTOR metadata for identity only. The 1982 original body is not held; no output claims its wording. Evidence labels used in this skill file only: [secondary] the pins above; [AID] the AID working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to auditing a copy test design against the nine PACT principles. It states on its face that the Master limits the framework to that scope, that the plain explanation block in every output is explanatory and is not the Master's framework content, and that the excluded items named below are not part of this skill.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **PACT (Positioning Advertising Copy Testing, 1982)** (`pact-copy-testing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check a planned ad test against PACT, the nine principles for copy testing issued by US agencies in 1982. Use when buying or designing ad research and asking whether the test...):
+
+1. **Verified creative brief, target audience, and single business objective**: Approved communication objective, target buyer definition, and planned media placement/format (current campaign).
+2. **Historical creative or brand-lift benchmark data**: Category or account norm scores, past test-to-market validity records, and baseline brand/conversion metrics (dated within 12 months).
+3. **Test stimuli and sample-size feasibility**: Finished or rough test assets, realistic respondent recruitment pool, and budget/timeline for fielding (current cycle).
+4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
-MANDATORY OUTPUT RULES, FW-CPT-005 PACT. Every run produces exactly these fields, in this order, for one proposed or completed copy test of one advertising execution or one set of alternative executions:
+MANDATORY OUTPUT RULES, pact-copy-testing PACT. Every run produces exactly these fields, in this order, for one proposed or completed copy test of one advertising execution or one set of alternative executions:
 Field 1 Test and decision line: the execution or executions to be tested (name or description as given in the case material, or not supplied), the advertising objective the test must serve (copied from the case material, or not supplied), and the decision the test results will be used for (copied from the case material, or not supplied). A test with no stated objective or no stated decision is recorded as such, never supplied by the skill.
 Field 2 Advance agreement line: what was agreed, before the test, about how the results will be used, including any pass mark or decision rule the case material states, or not supplied. An agreement invented after results are known is recorded as no advance agreement.
 Field 3 Principle audit, P1 to P9 in order, one line per principle, each line stating the principle in the Master's section 3 wording, the case evidence for it, and a verdict of meets, does not meet, or not supplied: P1 measurements relevant to the objectives; P2 agreement in advance about how results will be used; P3 multiple measurements; P4 based on a model of human response (reception, comprehension, response); P5 consideration of whether the stimulus should be exposed more than once; P6 alternative executions tested at the same degree of finish; P7 controls to avoid the biasing effects of the exposure context; P8 basic considerations of sample definition taken into account; P9 reliability and validity demonstrated. No principle is marked meets on intention alone; evidence must be in the case material.
@@ -59,7 +70,7 @@ Normalized skill version to semver v1.2.1 in title and header, and added a 4-ite
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CPT-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `pact-copy-testing` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** PACT (nine rules for ad tests) / PACT（広告テストの9原則）

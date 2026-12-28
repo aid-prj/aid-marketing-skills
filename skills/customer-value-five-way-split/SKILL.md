@@ -1,7 +1,7 @@
 ---
 name: customer-value-five-way-split
 legacy_id: MT-009
-version: "0.1.4"
+version: "0.1.5"
 description: "Separate what customers want, what the business can do, the support for it, the barriers and the company's own conditions. Use when a value statement mixes benefits with features and wishes."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: Methods Index row TT-09, and 08_Marketing_Foundation.md sections 1, 2, and 7 and the final check in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [AID] AID design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 根拠がない, never filled in. A maker's own claim supports only what the maker presents. One person's words support that person only. No number, share, or effect is invented to complete a category.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Customer value 5-way split** (`customer-value-five-way-split`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Separate what customers want, what the business can do, the support for it, the barriers and the company's own conditions. Use when a value statement mixes benefits with...):
+
+1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
+2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
+3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
+4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

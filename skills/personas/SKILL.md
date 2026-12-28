@@ -1,19 +1,30 @@
 ---
 name: personas
-legacy_id: FW-TI-008
-version: "0.1.7"
-description: "Build personas from observed behaviour and choose one primary persona, after Alan Cooper and Robert Reimann. Use when designing a website, app or service. For a single person in one situation, use FW-TI-020."
+version: "0.1.8"
+description: "Build personas from observed behaviour and choose one primary persona, after Alan Cooper and Robert Reimann. Use when designing a website, app or service. For a single person in one situation, use personas."
 ---
 
 # Personas
 
 ## F1 Header block
-FW ID: FW-TI-008 | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-008 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: personas | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: personas Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Alan Cooper and Robert Reimann, About Face 2.0: The Essentials of Interaction Design (Sams Publishing, 2003), Chapter 5 read first hand (the sections "Personas", "Goals", and "Constructing Personas" in full); Pruitt and Grudin and Dubberly used as labelled cross-checks [P]. No element of this skill rests on an unread chapter, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a designated cast of personas for one named product or service, specified at F3. It builds the cast from observed behavior (variables, mapping, patterns), synthesizes personas with goals, and designates one primary persona per interface. It does not produce feature lists, screen designs, prices, or campaigns; it does not segment a market by demographics; it never presents an average, a stereotype, or an invented cast as personas. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observation, checking, and designation steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Alan Cooper and Robert Reimann, About Face 2.0: The Essentials of Interaction Design, Sams Publishing, 2003, Chapter 5, Modeling Users: Personas and Goals; text layer read 2026-12-20 through the retrieved full text record, the three persona sections in full. Cross-checks [P]: Pruitt and Grudin, "Personas: Practice and Theory", read 2026-12-20; Dubberly, "Alan Cooper and the Goal Directed Design Process", Gain, 2001. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No effect size for personas is supplied by the pinned source, and no run states one; the counts a run may carry are the source's method counts (variables per role, cluster size, goal counts) and the case facts (subject counts, ranges), nothing else.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Personas** (`personas`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build personas from observed behaviour and choose one primary persona, after Alan Cooper and Robert Reimann. Use when designing a website, app or service. For a single person...):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the From-record provisional mode (Master v1.1 amendment, an AID exten
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `personas` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Personas / ペルソナ
@@ -145,7 +156,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-TI-008 Master v1.0.docx (Drive ID `1QxaD9Z5c5QAJLmYlwnvHh8pUFeQRObql`), reproduced verbatim in original wording and order:
+Source: personas Master v1.0.docx (Drive ID `1QxaD9Z5c5QAJLmYlwnvHh8pUFeQRObql`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -170,7 +181,7 @@ P4. A persona is given six end goals and two life goals, several with no behavio
 P5. The output promises the redesign will raise user satisfaction by a stated percentage. (Breaks F-i.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -180,8 +191,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -189,5 +200,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

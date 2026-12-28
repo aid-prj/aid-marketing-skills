@@ -1,18 +1,29 @@
 ---
 name: conversion-lift
-legacy_id: FW-EXP-007
 description: "Design and interpret a Conversion Lift experiment to measure true incremental conversions driven by advertising."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # Conversion Lift
 
 ## F1 Header block
-FW ID: FW-EXP-007 | Framework: Conversion Lift | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky, in the exact credit line at F3 | Skill version: v0.1.5 | Master: FW-EXP-007 Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: conversion-lift | Framework: Conversion Lift | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky, in the exact credit line at F3 | Skill version: v0.1.5 | Master: conversion-lift Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Conversion Lift design, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
 Pin: Gordon et al., Kellogg working paper April 12, 2018 (Marketing Science 2019), verified first-hand, pages in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Conversion Lift** (`conversion-lift`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and interpret a Conversion Lift experiment to measure true incremental conversions driven by advertising):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -35,7 +46,7 @@ Credit line, written exactly as the last line of every output: 出典：Gordon, 
 - CL7. Does the decision match validity and power facts, holding where they fail?
 
 ## F5 Exclusions
-Before-and-after comparisons; exposed versus unexposed as lift; attribution models as lift; geo experiments (FW-EXP-002); generic holdouts and ghost ads as substitutes (FW-EXP-003); brand lift surveys; platform product names, interfaces, defaults; invented baselines or power figures.
+Before-and-after comparisons; exposed versus unexposed as lift; attribution models as lift; geo experiments (conversion-lift); generic holdouts and ghost ads as substitutes (conversion-lift); brand lift surveys; platform product names, interfaces, defaults; invented baselines or power figures.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -62,7 +73,7 @@ New version beside old, never shorter. Master Index not edited. Local only in th
 ## Procedure
 Master section 7 order: fix outcome, population and split, substitution, formulas, design numbers and validity, run, compute ITT then ATT and lift if assumptions hold, decide.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-EXP-007-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/conversion-lift-muse-verdict-fix1.md.
 
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -76,7 +87,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 [AID] 小規模店舗の広告件数では、統計的に有意なリフト検証に必要なサンプル数（検出力）を満たさないことが多い。検出力やリフト率を推測で計算して「効果あり」と断定してはならない。サンプル不足や比較群なしの場合は「未確認（検出力不足・検証条件未達）」と正直に宣言し、予算を溶かさずに確かめる現実的な代替案（例：2週間の広告停止前後比較や専用クーポンコードの追跡）を提示する。
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-EXP-007-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/conversion-lift-amendment-verdict.md.
 
 ---
 
@@ -94,7 +105,7 @@ Bumped title and header to v0.1.4, added a 4-question Solo-Owner Minimum Intake 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-007` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `conversion-lift` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Conversion lift / コンバージョンリフト

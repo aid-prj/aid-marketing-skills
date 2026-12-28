@@ -1,19 +1,30 @@
 ---
 name: probability-thinking
-legacy_id: FW-SC-019
-version: "0.1.4"
+version: "0.1.5"
 description: "Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work."
 ---
 
 # Probability Thinking in Strategy
 
 ## F1 Header block
-FW ID: FW-SC-019 | Framework: Probability Thinking in Strategy, the superforecasting method of Tetlock and Gardner applied to one named strategic decision | Author credit: Philip E. Tetlock and Dan Gardner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-019 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: probability-thinking | Framework: Probability Thinking in Strategy, the superforecasting method of Tetlock and Gardner applied to one named strategic decision | Author credit: Philip E. Tetlock and Dan Gardner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: probability-thinking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: PRIMARY APPENDIX HELD plus cross-checked SECONDARY. The spine is the authors' own appendix, the Ten Commandments for Aspiring Superforecasters, from Superforecasting: The Art and Science of Prediction (Crown, 2015), read first hand in full on the Good Judgment website on 2026-12-20. Book-body material (tournament facts, Brier score mechanics, the fox and hedgehog contrast, the dragonfly eye) rests on two independent secondary summaries that agree with each other and with the appendix, and is marked SECONDARY wherever the Master uses it; no element is presented as the authors' verbatim words beyond short quotes from the appendix actually read, and no page number is claimed. The strategy application is AID's: the authors wrote a forecasting method, and this skill applies it to a named strategic decision; that application is marked [AID] and is never presented as the authors' own strategy framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a probability estimate for one named strategic decision, specified at F3. It makes the question precise, sets the outside view base rate first, decomposes, weighs the case evidence with stated adjustments, states the rival explanation, gives one fine-grained probability with a range, sets update triggers, and records the estimate for scoring and postmortem. It does not choose the strategy itself, does not set targets or budgets, does not convert the probability into money terms, and never promises an outcome. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the question-sharpening, base-rate-finding, recording, sign-watching, and postmortem steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Philip E. Tetlock and Dan Gardner, Superforecasting: The Art and Science of Prediction, Crown, 2015, ISBN 9780804136709; appendix text read 2026-12-20 on goodjudgment.com ("Ten Commandments for Aspiring Superforecasters", published 2019-02-20, updated 2026-12-07). Cross-checks, SECONDARY: Reading Ants chapter summary of the book, and the GitHub distillation "Superforecasting, Distilled", both read 2026-12-20. Evidence labels: [A] the pinned appendix, [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No base rate, probability threshold, or accuracy figure for any business question is supplied by the pinned source, and no run states one; every number in a run comes from its case facts or from the stated arithmetic on them.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Probability Thinking in Strategy** (`probability-thinking`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -85,7 +96,7 @@ Triage the question first: clocklike questions are answered by the rule and stop
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-019` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `probability-thinking` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Probability thinking (superforecasting) / 確率で考える（超予測）

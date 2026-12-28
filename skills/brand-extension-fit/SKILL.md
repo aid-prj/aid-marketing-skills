@@ -1,24 +1,35 @@
 ---
 name: brand-extension-fit
-legacy_id: FW-BR-022
-version: "0.1.6"
+version: "0.1.7"
 description: "Evaluate one proposed brand extension with Aaker and Keller's fit questions: quality of the original, transfer of skill, complement, substitute and difficulty. Use when a known name is about to be put on a new product category."
 ---
 
 # Brand-extension fit (Aaker and Keller)
 
 ## F1 Header block
-- FW ID: FW-BR-022
+- Canonical slug: brand-extension-fit
 - Framework name: Brand-extension fit (consumer evaluations of brand extensions)
 - Author credit: David A. Aaker and Kevin Lane Keller, in the exact form of the credit line prescribed in F3.
 - Skill version: v0.1.6
-- Master: FW-BR-022 Master v1.0 (settled 2026-12-20), local file master.md in this lane's work folder. Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
+- Master: brand-extension-fit Master v1.0 (settled 2026-12-20), local file master.md in this lane's work folder. Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
 - Scope statement, on the skill's face: this skill produces only the Master's own output, an evaluation of one proposed brand extension (one original brand, one new product category, one consumer group), specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence gathering steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 - Pin: Aaker, David A. and Keller, Kevin Lane Keller, "Consumer Evaluations of Brand Extensions", Journal of Marketing, Vol. 54, No. 1 (January 1990), pp. 27-41, held as the JSTOR scan (stable URL https://www.jstor.org/stable/1252171), PDF 818,291 bytes, journal pages 27 to 41 in full, readable text layer read in full on 2026-12-20. Local custody: aaker-keller-1990.pdf and aaker-keller-1990.txt in this lane's work folder.
 - Evidence labels: [A] held primary, with the paper's printed page as locator; [AID] local safeguard or output apparatus. Absent evidence is written "not supplied", never filled in.
 - HOLD, binding on every run: the Table 4 regression weights are never used to score a case; the extension's effect back on the original brand is never stated as a finding (an open question in the paper); prototypicality is never used as a measure. No author verbatim wording is claimed beyond the short quotes in the Master's section 14.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand-extension fit (Aaker and Keller)** (`brand-extension-fit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Evaluate one proposed brand extension with Aaker and Keller's fit questions: quality of the original, transfer of skill, complement, substitute and difficulty. Use when a known...):
+
+1. **Parent brand equity and association baseline**: Verified brand-tracking, customer survey, or qualitative association data showing what the parent brand credibly stands for today (dated within 12 months).
+2. **Target extension category and buyer-fit evidence**: Category demand data, buyer overlap evidence, and competitive intensity in the target extension or sub-brand space (dated within 6 months).
+3. **Portfolio revenue, margin, and cannibalization data**: Current SKU/brand-line sales, margin contribution, and cross-purchase overlap from internal sales records (last 4 quarters).
+4. **Operational and trademark/naming constraints**: Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -107,7 +118,7 @@ Aligned the title version (previously stale v0.1.0) and header version to v0.1.4
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-extension-fit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand extension fit / ブランド拡張の相性

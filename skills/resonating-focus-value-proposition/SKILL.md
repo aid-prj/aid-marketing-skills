@@ -1,7 +1,6 @@
 ---
 name: resonating-focus-value-proposition
-legacy_id: FW-CB-014
-version: "0.3.3"
+version: "0.3.4"
 description: "Build a business-to-business value proposition after Anderson, Narus and van Rossum: the customer's next best alternative, points of parity and difference, and the one or two that matter most. Use when selling to another company and listing every benefit does not work."
 ---
 
@@ -9,11 +8,11 @@ description: "Build a business-to-business value proposition after Anderson, Nar
 
 ## F1 Header block
 
-- FW ID: FW-CB-014
+- Canonical slug: resonating-focus-value-proposition
 - Framework name: Resonating-focus value proposition (B2B)
 - Author credit: James C. Anderson, James A. Narus and Wouter van Rossum, "Customer Value Propositions in Business Markets", Harvard Business Review 84(3), March 2006, pp. 90-99, reprint R0603F
 - Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
-- Master: FW-CB-014 Master v1.1 (settled 2026-12-20)
+- Master: resonating-focus-value-proposition Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one offering, its seller, and the facts available about the target business customer, produce the record of F3: research the customer's priorities, pin the real next-best alternative, classify the elements as parity, difference or contention with their evidence, select the resonating focus or hold it, and keep estimate, demonstration and delivered record separate, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
@@ -23,10 +22,22 @@ description: "Build a business-to-business value proposition after Anderson, Nar
 - Every sourced rule carries its locator (printed page). Evidence absent from the case facts or the Master is written "未評価" (not assessed) or "未確認" (unconfirmed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Status discipline: the article is management-practice research with selected best-practice cases, not a randomised general performance law (Master Part A, Part 0). Its 2006 case figures are historical attributed accounts, never current company claims, and never upgraded to verified realised savings.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Resonating-focus value proposition (B2B)** (`resonating-focus-value-proposition`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build a business-to-business value proposition after Anderson, Narus and van Rossum: the customer's next best alternative, points of parity and difference, and the one or two...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 === OUTPUT SPECIFICATION BEGINS ===
-## 出力仕様（FW-CB-014 共鳴する焦点のバリュー・プロポジション）
+## 出力仕様（resonating-focus-value-proposition 共鳴する焦点のバリュー・プロポジション）
 
 出力は、1つの商品・サービスについて、「お客さんが比べる相手と比べて、何が一番の価値か」を確かめる記録であり、次の項目をこの順でそろえる。書かれていない事実は作らず、「未評価」または「未確認」と書く。金額は、比べる計算の材料と条件がそろったときだけ書き、推定と実績を混ぜない。
 
@@ -144,7 +155,7 @@ Customer business priorities and research; next-best alternative; points of pari
 
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-CB-014, built fresh from Master v1.0 in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1 (2026-12-20): first compiled skill for resonating-focus-value-proposition, built fresh from Master v1.0 in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 ---
 
@@ -154,7 +165,7 @@ Customer business priorities and research; next-best alternative; points of pari
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `resonating-focus-value-proposition` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Resonating focus (business customers) / 共鳴する焦点（企業向けの価値提案）
@@ -183,10 +194,10 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `FW-CB-014`. Settling source: FW-CB-014 Master v1.0 (settled 2026-12-20). Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
+NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `resonating-focus-value-proposition`. Settling source: resonating-focus-value-proposition Master v1.0 (settled 2026-12-20). Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `FW-CB-014`. Settling source: FW-CB-014 Master v1.0 (settled 2026-12-20). Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `resonating-focus-value-proposition`. Settling source: resonating-focus-value-proposition Master v1.0 (settled 2026-12-20). Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -196,8 +207,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -205,5 +216,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.2 (2026-12-28): Astra batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.3.3 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.3.2 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.3.3 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

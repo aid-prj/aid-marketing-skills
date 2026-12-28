@@ -1,18 +1,29 @@
 ---
 name: customer-equity-cohort-payback
-legacy_id: FW-MEA-017
-version: "0.1.4"
+version: "0.1.5"
 description: "Work out how long one group of new customers takes to pay back its cost and what it is worth over time, after Blattberg and Deighton. Use when deciding how much to spend on winning customers or on keeping them."
 ---
 
 # Customer Equity (CLV-CAC cohort payback)
 
 ## F1 Header block
-FW ID: FW-MEA-017 | Framework: Customer Equity (the customer equity test) | Author credit: Robert C. Blattberg and John Deighton, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MEA-017 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: customer-equity-cohort-payback | Framework: Customer Equity (the customer equity test) | Author credit: Robert C. Blattberg and John Deighton, in the exact credit line at F3 | Skill version: v0.1.3 | Master: customer-equity-cohort-payback Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field customer equity and cohort payback reading at F3. The plain block at F8 is a chartered explanatory layer: separate container, stated on its face as explanatory and not the Master's framework content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as measurement and checking steps. The cohort payback computation is an AID derivation from the primary's contribution and retention structure, marked as such; the Rust, Zeithaml and Lemon three driver model is excluded, never imported.
 
 ## F2 Source pin
 Pin: Blattberg and Deighton, "Manage Marketing by the Customer Equity Test", Harvard Business Review, July-August 1996, Reprint 96402 (held primary: definition page 137, curves and closed form inserts pages 139 and 142, worked example pages 138 to 140, guidelines pages 140 to 144), held as recorded in source-gate-record.md; marked secondary: the aggregate sum of lifetime values definition and CAC payback practice points, each marked SECONDARY wherever used; the cohort payback computation marked [AID] derivation. Labels: [A] primary, [P] secondary, [I] inference, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Customer Equity (CLV-CAC cohort payback)** (`customer-equity-cohort-payback`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work out how long one group of new customers takes to pay back its cost and what it is worth over time, after Blattberg and Deighton. Use when deciding how much to spend on...):
+
+1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
+2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
+3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
+4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -23,7 +34,7 @@ Field 4. Cumulative payback (AID derivation from the primary's contribution and 
 Field 5. Discounted value and customer equity: the discount rate d, or "not supplied", in which case every discounted figure in this field is held and only Fields 1 to 4 are reported. With d supplied: the discounted cumulative contribution per acquired customer after each period (each period's expected contribution divided by (1 plus d) raised to that period's number, the first period counted as period 1), the discounted payback period on the same first crossing rule, the discounted lifetime value per acquired customer (for constant r, the net contribution divided by (1 plus d minus r)), the customer equity per acquired customer (discounted lifetime value minus the Field 1 acquisition cost), and the cohort customer equity (the per acquired figure multiplied by the number acquired, shown as a multiplication).
 Field 6. Balance reading and decision: which single lever, among lowering the acquisition cost, raising retention, and raising the net contribution, changes the payback period or the customer equity most on this case's own numbers, with the recomputation shown for at least two levers; then one decision (keep acquiring cohorts of this kind at this cost, hold acquisition of this kind and gather the named evidence, or stop acquiring this kind because it never pays back or its customer equity is negative); and the next evidence step. No spending level beyond the case's supplied figures is recommended as a number; a new spending level is the owner's decision, gated on this reading.
 Field 7. What this does not show: one or two sentences naming what this run cannot establish, drawn from the case: why customers stayed or left, the value of customers never acquired, proof that the acquisition program caused the contribution, or any figure for a period beyond the supplied retention evidence where retention was observed rather than assumed.
-Credit line, written exactly as the last line of every output: 出典：Robert C. Blattberg and John Deighton, "Manage Marketing by the Customer Equity Test", Harvard Business Review, July-August 1996, Reprint 96402 (primary: customer equity definition, the acquisition and retention curves, the closed form, and the worked example); cohort payback computation marked as an AID derivation, and the aggregate lifetime value definition marked secondary, as recorded in FW-MEA-017 Master v1.0.
+Credit line, written exactly as the last line of every output: 出典：Robert C. Blattberg and John Deighton, "Manage Marketing by the Customer Equity Test", Harvard Business Review, July-August 1996, Reprint 96402 (primary: customer equity definition, the acquisition and retention curves, the closed form, and the worked example); cohort payback computation marked as an AID derivation, and the aggregate lifetime value definition marked secondary, as recorded in customer-equity-cohort-payback Master v1.0.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -71,7 +82,7 @@ Master section 7 order: fix the cohort and cost per acquired customer, fix the c
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MEA-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `customer-equity-cohort-payback` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Customer equity / カスタマー・エクイティ

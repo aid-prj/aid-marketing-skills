@@ -1,7 +1,7 @@
 ---
 name: workflow-strategy
 legacy_id: WF-02
-version: "0.4.0"
+version: "0.4.1"
 description: "Step 2 of the AID campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
 
@@ -18,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 Pin: the approved WF-02 row (recorded approval with amendments, 2026-12-20; record wf-approval-claude-2026-12-20.md) and the drafted row it approved (workflow-map-rows-wf02-wf06-wf07-2026-12-20.md, WF-02 section). This step is AID-original. No book, no external author, and no published strategy framework is a source, and the content of the strategy skills this step routes into is not restated here; those skills keep their own Masters.
 Evidence labels: [A] the approved row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (the approved row, WF-02 section).
 Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap in the brief is returned to 01, never filled by guessing.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Strategy** (`workflow-strategy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 2 of the AID campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

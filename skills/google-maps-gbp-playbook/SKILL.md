@@ -10,7 +10,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 ## F1 Header block
 
-- FW ID: SK-GBP-PLAYBOOK
+- FW ID: this skill
 - Framework name: Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website. Japanese working name: Googleマップで見つけてもらう実行プレイブック.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
@@ -43,6 +43,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: the source's title claim ("#1 Ranking") and any promise of a top position are dropped. Reason: a ranking outcome is not a step the reader performs, and the claim is the author's framing; the queue's caution on the neighbouring Japanese entry (Q01-05) names the same shape of claim ("guaranteed top ranking") as exaggerated. The skill teaches the work and records the baseline so change can be seen; it promises no position.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website** (`google-maps-gbp-playbook`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Improve a shop's Google Business Profile in five parts: baseline, profile, reviews, weekly posts and website. Use when a local business wants to be found on Google Maps. Draft):
+
+1. **Verified local trade-area and buyer-presence data**: Foot-traffic, catchment demographics, local search volume, or GBP insights for the specific service area (dated within 90 days).
+2. **Baseline local conversion, call, and store-visit metrics**: Actual inquiry, booking, coupon-redemption, or walk-in conversion rates and average order value (last 90 days).
+3. **Local competitor and listing benchmark audit**: Dated review of top local rivals' Google Business Profiles, ratings/review counts, local landing pages, or flyer offers (dated within 60 days).
+4. **Operational fulfillment and local-budget limits**: Verified staff hours, distribution radius, print/media cost quotes, and local compliance rules (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (GBP/local-search data pull, local competitor benchmark audit, and baseline inquiry/fulfillment-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -61,7 +73,7 @@ Field 5. Website record (source Part 5). Served cities listed in plain text on t
 Field 6. Hold and open line. Every part not run, every setup item not set, every element not performed, and the run's furthest completed part (for example: run stands at Part 2, profile set, review system not yet set). Where a later run re-measures against Field 1, the comparison is recorded here in the reader's own numbers.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-GBP-PLAYBOOK Googleマップで見つけてもらう実行プレイブック」v0.1、2026-12-21。土台はXの実務記事1件（Sarvesh Shrivastava @bloggersarvesh、2026-11-23、保存1,464件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill Googleマップで見つけてもらう実行プレイブック」v0.1、2026-12-21。土台はXの実務記事1件（Sarvesh Shrivastava @bloggersarvesh、2026-11-23、保存1,464件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

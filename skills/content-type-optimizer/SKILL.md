@@ -1,7 +1,7 @@
 ---
 name: content-type-optimizer
 legacy_id: content-type-optimizer
-version: "1.0.4"
+version: "1.0.5"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring."
 ---
 
@@ -15,6 +15,18 @@ Scope statement: this skill produces only the seven-field content-type architect
 - Basis: [AID] AID 7-Step Mission-to-Asset Content-Type Optimizer workflow, promoted into the canonical `aid-marketing-skills` repository as `content-type-optimizer` to close the Chain 6 Stage 1 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit.
 - Evidence labels: [SUPPLIED] approved brand strategy, audience/CEP records, asset inventory, and baseline analytics; [LIVE-RESEARCH] current-year platform mechanics verified from primary documentation or empirical studies with date and URL; [AID] local scoring rubric, verdict taxonomy, and portfolio rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Never cite stale platform folklore without a verified current-year source, and never score a topic whose underlying asset is unready above 0 on asset readiness.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Content-Type Optimizer (7-Step Mission-to-Asset System)** (`content-type-optimizer`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop...):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

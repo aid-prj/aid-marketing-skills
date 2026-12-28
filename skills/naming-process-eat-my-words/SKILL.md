@@ -1,19 +1,18 @@
 ---
 name: naming-process-eat-my-words
-legacy_id: FW-CN-003
-version: "0.3.1"
-description: "Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a business, product or service from the beginning. To check names you already have, use FW-CN-025."
+version: "0.3.2"
+description: "Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a business, product or service from the beginning. To check names you already have, use naming-process-eat-my-words."
 ---
 
 # Naming Process (Alexandra Watkins, Eat My Words)
 
 ## F1 Header block
 
-- FW ID: FW-CN-003
+- Canonical slug: naming-process-eat-my-words
 - Framework name: Naming Process (Copy and Naming). The process is the five-stage naming process of the Eat My Words article; the Igor Naming Guide is a separate comparator framework, never part of this skill's process (see F2, F5).
 - Author credit: Alexandra Watkins (Eat My Words), "Coming Up with a Brand Name in Five Easy Steps" (2022). Attribution per the Master's settlement record item 2 (register R10; the article's retrieved metadata names a writer field "david" and displays no personal byline; the publisher identity page verifies Watkins as Eat My Words' founder and the book's author). Igor material, where the Master records it, carries Igor International's own credit, never Watkins's.
 - Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
-- Master: FW-CN-003 Master v1.1 (settled 2026-12-20)
+- Master: naming-process-eat-my-words Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one naming project (a brand, company, product or service) and its brief evidence, run the five stages in order and produce the output of F3: a brief, a creative territory, candidates with derivations, a twelve-criterion evaluation with honest unknowns, a scoped screening handoff (screening itself NOT RUN), and a status/fact sheet, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
@@ -25,10 +24,22 @@ description: "Run a naming project through Alexandra Watkins's five stages: brie
 - Legal ground STILL HOLD: neither source supplies validated legal authority. This skill performs no trademark, domain or availability searches, and no output claims clearance, eligibility, registrability or adoptability. Screening status is NOT RUN unless scoped qualified evidence is separately supplied and recorded.
 - Evidence absent from the case facts or the Master is written "未評価" (Not assessed, no score), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Naming Process (Alexandra Watkins, Eat My Words)** (`naming-process-eat-my-words`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a...):
+
+1. **Parent brand equity and association baseline**: Verified brand-tracking, customer survey, or qualitative association data showing what the parent brand credibly stands for today (dated within 12 months).
+2. **Target extension category and buyer-fit evidence**: Category demand data, buyer overlap evidence, and competitive intensity in the target extension or sub-brand space (dated within 6 months).
+3. **Portfolio revenue, margin, and cannibalization data**: Current SKU/brand-line sales, margin contribution, and cross-purchase overlap from internal sales records (last 4 quarters).
+4. **Operational and trademark/naming constraints**: Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 === OUTPUT SPECIFICATION BEGINS ===
-## 出力仕様（FW-CN-003 ネーミング・プロセス）
+## 出力仕様（naming-process-eat-my-words ネーミング・プロセス）
 
 出力は、1つのブランド・会社・商品・サービスについての「名前の候補と、その根拠の記録」であり、次の項目をこの順でそろえる。書かれていない事実は作らず、評価できない基準は「未評価（点数なし）」と書く。名前の良し悪しを、数字の合計点や平均で表さない。商標などの法的な確認は、この出力では行わない（「未実施」と書く）。
 
@@ -136,7 +147,7 @@ W1 Creative Brief; W2 Think Creatively (creative research lists); W3 Brainstorm 
 
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-CN-003, built fresh from Master v1.0 in the settlement run; no prior skill existed (the Working draft's Part 13 runtime was a proposal, not compiled, and is carried in Part A of the Master as record). F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1 (2026-12-20): first compiled skill for naming-process-eat-my-words, built fresh from Master v1.0 in the settlement run; no prior skill existed (the Working draft's Part 13 runtime was a proposal, not compiled, and is carried in Part A of the Master as record). F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 ---
 
@@ -146,7 +157,7 @@ W1 Creative Brief; W2 Think Creatively (creative research lists); W3 Brainstorm 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CN-003` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `naming-process-eat-my-words` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Twelve checks for a name / 名前の12の点検

@@ -1,26 +1,37 @@
 ---
 name: brand-ideals
-legacy_id: FW-BR-009
-version: "0.1.4"
+version: "0.1.5"
 description: "State a business's ideal, the way it improves people's lives, after Jim Stengel's Grow, and check how far daily work follows it. Use when a business wants a higher purpose tied to growth and to what it really does."
 ---
 
 # Brand Ideals
 
 ## F1 Header block
-- Framework ID: FW-BR-009
+- Framework ID: brand-ideals
 - Framework name: Brand Ideals
 - Author credit: Brand Ideals（ジム・ステンゲル『Grow』、2011年）の方法に基づく。本書の本文は未所持であり、この内容は二次資料による。
 - Skill version: v0.1.4
-- Master: FW-BR-009 Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
+- Master: brand-ideals Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only. The author's book (Grow, Crown Business, 2011) is not held and no verified genuine full PDF was retrieved on the title plus pdf route (2026-12-20). Pins: S1 Penguin Random House publisher page for Grow; S2 The Marketing Society, "Great brands and the role of ideals" (Millward Brown's account); S3 Leadership Now review and Actionable Books summary of Grow; S4 The Media Leader and Campaign criticism of the Stengel Study; S5 Advertising Age contemporary account. All retrieved 2026-12-20.
 - Evidence labels: [A] is not used in this skill, because no primary text is held. Rules carried from S1 to S5 are secondary. The category descriptor test's form is [AID]; the failure it guards against is documented in S4. The small business application is [AID] in setting; the framework's structure is secondary.
 - Absent evidence is written "not supplied", never filled in. Book level wording, page locators and each Stengel 50 brand's author stated ideal are HOLD and never reconstructed. The author's growth figures are his claims about his selected sample, always carried with their basis and the published criticism, never as a promise.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Ideals** (`brand-ideals`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: State a business's ideal, the way it improves people's lives, after Jim Stengel's Grow, and check how far daily work follows it. Use when a business wants a higher purpose tied...):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-MANDATORY OUTPUT RULES, FW-BR-009 Brand Ideals. Every run produces exactly these fields, in this order, for one business:
+MANDATORY OUTPUT RULES, brand-ideals Brand Ideals. Every run produces exactly these fields, in this order, for one business:
 1. 事業の事実: the business, what it sells, who it serves, and the facts the run rests on, each taken from the brief. A fact not in the brief is not stated here.
 2. 理想文: the brand ideal in one sentence, stating how this business improves the lives of the people it serves. One sentence only. If the evidence does not support a settled sentence, the field carries a provisional sentence and says so.
 3. 分野の判定: the one primary field of the five (eliciting joy, enabling connection, inspiring exploration, evoking pride, impacting society), with the field's gloss, the reason this field fits the ideal sentence, and the fields considered and rejected with the reason for each rejection.
@@ -45,7 +56,7 @@ Credit line, printed exactly, as the last line of every framework output: 出典
 - A slogan, tagline or advertising line produced as the framework's output.
 - A positioning statement (target, category frame, point of difference) produced as the framework's output.
 - Simon Sinek's Golden Circle or Start With Why, and generic purpose or mission drafting methods.
-- Ogilvy's Big IdeaL (a separate framework, FW-BI-004), and any merging of its terms into this framework.
+- Ogilvy's Big IdeaL (a separate framework, brand-ideals), and any merging of its terms into this framework.
 - Brand personality, archetype and values list frameworks used as substitutes for the five fields.
 - Any growth, sales or profit figure promised to the user of the framework, including the author's 400 percent figure used as an expectation.
 - An ideal written for a business whose insiders' beliefs and served people's values are both unevidenced, presented as settled.
@@ -121,7 +132,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-ideals` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand ideals / ブランド・アイデアル

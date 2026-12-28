@@ -1,14 +1,14 @@
 ---
 name: double-loop-learning
 legacy_id: SK-RP-002
-version: "1.0.0"
+version: "1.0.1"
 description: "Diagnose a recurring problem one layer up with Chris Argyris and Donald Schön's single-loop and double-loop learning: name the mismatch, surface the governing variables (policies, metrics, assumptions, incentives), test each assumption with primary evidence through evidence-verified Five Whys, and rewrite the rule or process that produced the error instead of patching the symptom. Use before strategy work when the same problem keeps returning after fixes, or when a governing assumption has not been verified. Stage 0 of the Root-Problem Strategy Skill Group, after current-reality-tree and before meadows-leverage-points."
 ---
 
 # Double-Loop Learning (Single-Loop vs. Double-Loop Learning)
 
 ## F1 Header block
-Skill ID: SK-RP-002 | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with meta-process-rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -16,6 +16,18 @@ Scope statement: this skill produces only the root-problem diagnosis and one-lay
 - Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
 - Primary evidence means a record, measurement, document, log, or direct observation that can be pointed to and dated. Opinion, recollection without a record, and common belief are not primary evidence.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred. An assumption without primary evidence stays marked as an untested assumption.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Double-Loop Learning (Single-Loop vs. Double-Loop Learning)** (`double-loop-learning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose a recurring problem one layer up with Chris Argyris and Donald Schön's single-loop and double-loop learning: name the mismatch, surface the governing variables...):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

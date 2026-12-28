@@ -1,7 +1,6 @@
 ---
 name: marketing-reality-check
-legacy_id: FW-DIA-010
-version: "0.13.3"
+version: "0.13.4"
 description: Diagnose the credibility of a proposed marketing decision from observed behavior, real available choices, necessary roles, access and economics. Produce a bounded decision before tactics.
 ---
 
@@ -11,7 +10,7 @@ Version note (2026-12-20): v0.10 to v0.11. First fidelity-pass rebuild under the
 
 ## F1. Header block
 
-- FW ID: FW-DIA-010
+- Canonical slug: marketing-reality-check
 - Framework name: Marketing Reality Check
 - Author credit: AID internal skill (the owner's internal skill; canonical source is the pinned internal AID source snapshot, not an external author). External grounding only, not authorship: Rumelt 2011, "The Perils of Bad Strategy" (bad strategy and the strategy kernel); Dunford 2020, "Positioning and Competition" (actual competitive alternatives). No blended attribution.
 - Skill version: v0.13.3 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
@@ -70,6 +69,18 @@ Confusable terms, kept distinct: liking / switching (positive preference cannot 
 - E8 (R, A, V, S, D, E feed back into B, G): new decisive counterevidence must reopen the bet or recommendation and name what would reverse the new judgment; cosmetic updates do not fire this edge.
 - Tensions: keep features fixed vs reframe: first search a different use for existing confirmed features; a product-change option stays separate, and silent substitution is inadmissible. Attractive user value vs payer veto: necessary-role joint viability has priority; do not average role preferences. Pilot learning vs scale economics: a bounded learning pilot may be proposed with an explicit loss cap and separate authority; it cannot be called viable scale or validated demand.
 - Non-links: reach does not imply demand. Liking does not imply paid choice. Sales do not identify profitability or the displaced alternative. An empty positioning region does not establish demand. Fame does not establish a working repeatable channel. A successful audit does not imply authorization to execute.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Marketing Reality Check - skill** (`marketing-reality-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose the credibility of a proposed marketing decision from observed behavior, real available choices, necessary roles, access and economics. Produce a bounded decision...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (Master's output specification, verbatim)
 
@@ -270,7 +281,7 @@ The brief requires the Master's Part 13 runtime specification to be compiled aga
 [AID] 切替の根拠（Switch evidence）や反復経路（Repeatable access）の裏づけがまだない場合、希望的観測を根拠扱いしない。未確認の項目は「未確認（not supplied）」と明記し、大きな投資の前に1週間以内で試せる最小の現実テスト（例：実際の価格で5人に提案して反応を記録する）で締める。
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.12) differs from the settled version it amends (v0.11, file skill_v011_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 30 (AID 25, of which 13 are [AID] labels; Japanese name 5). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DIA-010-amendment-verdict.md.
+This version (v0.12) differs from the settled version it amends (v0.11, file skill_v011_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 30 (AID 25, of which 13 are [AID] labels; Japanese name 5). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/marketing-reality-check-amendment-verdict.md.
 
 ---
 
@@ -288,7 +299,7 @@ Aligned title and F1 header monotonically to semver v0.13.1 (following settled v
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `marketing-reality-check` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Marketing Reality Check / 本当に売れるかの点検

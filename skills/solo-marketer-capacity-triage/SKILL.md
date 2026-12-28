@@ -1,6 +1,6 @@
 ---
 name: solo-marketer-capacity-triage
-version: "1.0.4"
+version: "1.0.5"
 description: "Run Solo-Marketer Mode (conditional Stage 0S in Chain C1, with a narrow entry check from Chain C9) to triage workload for solo, dual-role (兼務), or 1-2 person Japanese corporate marketing teams. Produces a ten-field SoloMarketerCapacityRecord covering full Capacity Inventory and single binding bottleneck, explicit Stop-Doing / Defer List with pull-based new-request rule, Core-in-house vs. Context split with Chain C9 handoff packet, one-page Minimum-Viable Reporting Cadence, and structured Solo Decision Sanity-Check (assumption check plus pre-mortem). Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -29,6 +29,18 @@ Scope statement: this skill produces only the ten-field SoloMarketerCapacityReco
 - Tool and model neutrality rule: every triage, classification, reporting, and sanity-check rule applies to supplied workload facts and business goals, never to a named AI model or software product.
 - Evidence labels: [SUPPLIED] verified internal task logs, calendar/mail/chat records, RouteRecord or `corporate-marketing-intake` fact sheet, standing report lists, or stated decider rules with date; [SOURCE] pinned framework or working-practice rule; [AID] corporate chain wiring and quality gates.
 - Anti-fabrication and anti-peer-review discipline: missing inputs are written "not supplied" (in Japanese reader text: 材料なし or 要確認). Never invent hours, task counts, requester motives, or campaign results. Never present an assistant's critique as a peer review or as evidence; every assumption's basis must be labeled explicitly.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ)** (`solo-marketer-capacity-triage`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run Solo-Marketer Mode (conditional Stage 0S in Chain C1, with a narrow entry check from Chain C9) to triage workload for solo, dual-role (兼務), or 1-2 person Japanese corporate...):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

@@ -1,7 +1,7 @@
 ---
 name: brand-management-role-and-process-design
 legacy_id: brand-management-role-and-process-design
-version: "1.0.1"
+version: "1.0.2"
 description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown."
 ---
 
@@ -20,6 +20,18 @@ description: "Defines the in-house Brand Manager role charter, annual brand plan
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Appointing brand managers, resolving cross-brand resource conflicts, and approving annual brand budgets remain human leadership decisions; this skill designs the role charter, calendar, and handover standards.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)** (`brand-management-role-and-process-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and...):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

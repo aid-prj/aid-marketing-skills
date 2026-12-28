@@ -1,7 +1,7 @@
 ---
 name: category-entry-points
 legacy_id: category-entry-points
-version: "0.1.5"
+version: "0.1.6"
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: Jenni Romaniuk, Category Entry Points in a B2B World: Linking Buying Situations to Brand Sales, The B2B Institute at LinkedIn, first published June 2022; the report's own PDF was downloaded on 2026-12-20 and its text layer extracted and read first hand in full. Foundation: Jenni Romaniuk and Byron Sharp, Conceptualizing and measuring brand salience, Marketing Theory 4(4), 2004, pp. 327 to 342, held locally in the expansion sources. Evidence labels: [A] the pinned report, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only prescribed numbers are the expected score formula, the plus or minus 5 percentage point deviation band, and the long-short list size of about 5 to 8; no run states a recall target or a sales effect, and counts in a run come only from the case facts or a measured survey the case supplies.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Category Entry Points** (`category-entry-points`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

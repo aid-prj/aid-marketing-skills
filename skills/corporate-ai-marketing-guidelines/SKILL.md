@@ -1,14 +1,14 @@
 ---
 name: corporate-ai-marketing-guidelines
 legacy_id: SK-AI-002
-version: "1.0.3"
+version: "1.0.4"
 description: "Corporate marketing AI governance and usage rules for Japanese in-house teams. Covers tool-agnostic data confidentiality tiers, copyright/IP guardrails, Japanese regulatory and platform disclosure rules (citing platform-disclosure-rules), enterprise privacy settings vs. public/consumer tiers, mandatory rapid-daci-decision-roles and boss-agreement-kit sign-off before rollout, and the standing weekly Living-Chain Refresh Protocol."
 ---
 
 # Corporate AI Marketing Guidelines (Governance and Usage Rules)
 
 ## F1 Header block
-Skill ID: SK-AI-002 | Skill: Corporate AI Marketing Guidelines (Governance and Usage Rules) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 2 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: this skill | Skill: Corporate AI Marketing Guidelines (Governance and Usage Rules) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 2 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field Draft AI Marketing Guideline and Governance Pack specified at F3 (scope and permitted/prohibited use tiers, data confidentiality and input classification, copyright/IP and commercial-use guardrails, Japanese regulatory and platform disclosure rules, tool-agnostic security vetting and incident handling, mandatory Stage 3 governance sign-off gate via `rapid-daci-decision-roles` and `boss-agreement-kit`, standing weekly Living-Chain Refresh Protocol, and Stage 2 to Stage 3/4 handoff contract with boss-ready line). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and governs privacy settings, contractual terms, and human review duties across whatever tool or model the organization uses. It does not replace legal counsel on binding contracts, does not audit external vendor quotes (Chain C9), and does not build text-drafting style standards (Stage 4 `ai-output-quality-and-voice-control`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -16,6 +16,18 @@ Scope statement: this skill produces only the eight-field Draft AI Marketing Gui
 - Tool and model neutrality rule: all governance rules are written as verifiable contractual, privacy-setting, and workflow requirements (for example, enterprise privacy-protected tier with training opt-out vs. public/consumer tier), never tied to a named AI model or vendor.
 - Evidence labels: [SUPPLIED] Stage 1 `AI Adoption Readiness Record`, existing company security/legal policies, and named approvers; [PUBLIC] verified Japanese statutory or platform policy requirements checked with date (for example, Act against Unjustifiable Premiums and Misleading Representations / 景品表示法 and stealth-marketing notice / ステルスマーケティング告示); [AID] local governance structure and refresh protocol.
 - Absent company policy inputs are written "not supplied" (材料なし) and flagged as mandatory legal/security review items before Stage 3 sign-off, never invented.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Corporate AI Marketing Guidelines (Governance and Usage Rules)** (`corporate-ai-marketing-guidelines`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Corporate marketing AI governance and usage rules for Japanese in-house teams. Covers tool-agnostic data confidentiality tiers, copyright/IP guardrails, Japanese regulatory and...):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -146,7 +158,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 - v1.0.3 (2026-12-28, BC-R3-001): Switched the operational shared-check slugs in the weekly Living-Chain Refresh Protocol (L69, L88) from `fact-checking-je` / `line-editing-je` to the canonical native Japanese QA slugs `fact-checking-ja` / `line-editing-ja`. `-je` stays scoped to English written by Japanese writers. Merge dependency: `feat/ja-writing-and-voice-skills-20261228` (`cd522970`), which carries `line-editing-ja` / `fact-checking-ja` v1.0.1, merges into main first. Earlier changelog entries below are kept as history.
 - v1.0.1 (2026-12-28, UX-C12-02): Converted terminal PNG hard gate to dual-mode (copy-pasteable Japanese Markdown default + optional PNG); aligned canonical Stage 5 slugs (`line-editing-je`, `fact-checking-je`); added 3-4 plain-Japanese questions/turn cap and Stage 1 Provisional Skeleton passthrough.
 - v1.0.2 (2026-12-28, BC-R2-003): Marked the terminal PNG optional in AG7 and Procedure step 8 (copy-pasteable Japanese Markdown record is the default).
-- v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 2 (`SK-AI-002`). Built strictly model-agnostic and tool-agnostic with Green/Amber/Red data tiers, Japanese statutory/platform disclosure wiring, mandatory Stage 3 Owner Mandate lock, and standing weekly Living-Chain Refresh Protocol.
+- v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 2 (`this skill`). Built strictly model-agnostic and tool-agnostic with Green/Amber/Red data tiers, Japanese statutory/platform disclosure wiring, mandatory Stage 3 Owner Mandate lock, and standing weekly Living-Chain Refresh Protocol.
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
 

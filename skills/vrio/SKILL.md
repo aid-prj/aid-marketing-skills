@@ -1,17 +1,28 @@
 ---
 name: vrio
-legacy_id: FW-DIA-005
-version: "0.1.6"
-description: "Test whether a strength gives a lasting advantage with Jay B. Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths of the business really matter. For the test without the organisation question, use FW-DIA-015."
+version: "0.1.7"
+description: "Test whether a strength gives a lasting advantage with Jay B. Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths of the business really matter. For the test without the organisation question, use vrio."
 ---
 
 # VRIO (Barney 1995)
 
 ## F1 Header block
-FW ID: FW-DIA-005. Framework: VRIO. Author credit: Jay B. Barney, "Looking Inside for Competitive Advantage", Academy of Management Executive 9(4), 1995, pp. 49-61. Skill version: v0.1.3. Master: FW-DIA-005 Master v1.0 (settled 2026-12-20).
+Canonical slug: vrio. Framework: VRIO. Author credit: Jay B. Barney, "Looking Inside for Competitive Advantage", Academy of Management Executive 9(4), 1995, pp. 49-61. Skill version: v0.1.3. Master: vrio Master v1.0 (settled 2026-12-20).
 
 ## F2 Source pin and evidence discipline
 Pinned source: Barney 1995 as above, held through the prior AID source record for this entry (read in full, 14 PDF pages, article page locators in the Master). Evidence labels: [A] author statements in the pinned article, [C] author cases, [I] interpretation, [P] practitioner or secondary material, [AID] local design choices. Absent evidence is written "not supplied", never filled in. Barney 1991 wording and textbook tables are HOLD and never used. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **VRIO (Barney 1995)** (`vrio`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test whether a strength gives a lasting advantage with Jay B. Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths of the...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -91,7 +102,7 @@ VRIN versus VRIO: kept separate on the Master's face; this skill runs VRIO only.
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `vrio` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** VRIO / VRIO
@@ -143,7 +154,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-DIA-005 Master v1.0 (Drive ID `14UoIK3g-tGC11ZCiPpUXxkmnUPOcEM9yvjtH0t-9HNY`), reproduced verbatim in original wording and order:
+Source: vrio Master v1.0 (Drive ID `14UoIK3g-tGC11ZCiPpUXxkmnUPOcEM9yvjtH0t-9HNY`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack**
 
@@ -199,7 +210,7 @@ Every 14.1 item present and correct on all 3 outputs; no planted error present; 
 
 ### **14.6 Who runs it**
 
-Grok API leg plus an internal leg recorded independently; Gemini leg owed, recorded in the state file, never blocking.
+Grok API leg plus an internal leg recorded independently; research AI assistant leg owed, recorded in the state file, never blocking.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -209,8 +220,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -218,5 +229,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

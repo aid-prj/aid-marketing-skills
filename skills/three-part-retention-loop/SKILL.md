@@ -44,6 +44,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none. Nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift** (`three-part-retention-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer,...):
+
+1. **Verified cohort retention and churn-rate baseline**: CRM or billing cohort curves showing renewal, repeat-purchase, and churn timing by segment (last 4 quarters).
+2. **Primary churn-cause and exit/win-back evidence**: Dated cancellation interviews, support tickets, NPS verbatims, or account-review notes explaining why customers stay or leave (dated within 6 months).
+3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
+4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->

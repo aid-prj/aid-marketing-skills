@@ -1,18 +1,29 @@
 ---
 name: see-think-do-care
-legacy_id: FW-JO-017
 description: "Structure audience targeting, content, and KPIs across the See-Think-Do-Care marketing framework."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # See-Think-Do-Care
 
 ## F1 Header block
-FW ID: FW-JO-017 | Framework: See-Think-Do-Care | Author credit: Avinash Kaushik, in the exact credit line at F3 | Skill version: v0.1.5 | Master: FW-JO-017 Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: see-think-do-care | Framework: See-Think-Do-Care | Author credit: Avinash Kaushik, in the exact credit line at F3 | Skill version: v0.1.5 | Master: see-think-do-care Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field See-Think-Do-Care plan reading at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and repair steps.
 
 ## F2 Source pin
 Pin: Kaushik, Occam's Razor posts 2013 (P1) and 2015 (P2), kaushik.net, read first-hand in full, sections in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **See-Think-Do-Care** (`see-think-do-care`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Structure audience targeting, content, and KPIs across the See-Think-Do-Care marketing framework):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -35,7 +46,7 @@ Credit line, written exactly as the last line of every output: 出典：Avinash 
 - ST7. Does the decision name the earliest genuine gap, or hold where cluster evidence is not supplied, with no movement or sales claim?
 
 ## F5 Exclusions
-Funnel stage models as the framework; AIDA; AISAS; Dual AISAS (FW-JO-010); SIPS; RACE; demographics-only segmentation; channel-first planning; all-cluster conversion judging; Care after one purchase; invented thresholds, splits, or movement rates.
+Funnel stage models as the framework; AIDA; AISAS; Dual AISAS (see-think-do-care); SIPS; RACE; demographics-only segmentation; channel-first planning; all-cluster conversion judging; Care after one purchase; invented thresholds, splits, or movement rates.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -62,7 +73,7 @@ New version beside old, never shorter. Master Index not edited. Local only in th
 ## Procedure
 Master section 7 order: fix Q, place clusters by behaviour, inventory content, inventory marketing, record measures, name earliest gap and decide.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed. Re-check verdict: work/judging/FW-JO-017-muse-verdict-fix1.md.
+Fix note, 2026-12-21 (fidelity fix track 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed. Re-check verdict: work/judging/see-think-do-care-muse-verdict-fix1.md.
 
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -76,7 +87,7 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 [AID] See / Think / Do / Care 各層の人数や反応率が未測定の場合、規模やコンバージョン率を推測で埋めない。未測定の層は「未確認（not supplied）」と明記し、いま手元で1週間以内に確かめられる最小の計測（例：予約時の「どこで知りましたか」1問追加）を次の一手に置く。
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-JO-017-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/see-think-do-care-amendment-verdict.md.
 
 ---
 
@@ -94,7 +105,7 @@ Bumped title and header to v0.1.4, removed three dead cross-references not prese
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `see-think-do-care` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** See, Think, Do, Care / See、Think、Do、Care

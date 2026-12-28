@@ -1,7 +1,7 @@
 ---
 name: insight-definition
 legacy_id: MT-008
-version: "0.1.5"
+version: "0.1.6"
 description: "Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no insight has been put into words."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: Methods Index row TT-08, and 08_Marketing_Foundation.md sections 1 and 2 in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [AID] AID design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. A claim whose support cannot be named is not an observed fact. One person's words support that person only. The business's own claim supports only what the business says, never what customers in general feel.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Insight definition (tension, friction, contradiction)** (`insight-definition`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

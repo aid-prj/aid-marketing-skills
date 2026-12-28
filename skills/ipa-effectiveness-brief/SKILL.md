@@ -1,19 +1,18 @@
 ---
 name: ipa-effectiveness-brief
-legacy_id: FW-CB-013
 description: "Build an IPA Effectiveness Brief grounded in Binet & Field's evidence on long-term brand building and short-term activation."
-version: "0.1.7"
+version: "0.1.8"
 ---
 
 # IPA Effectiveness Brief (Binet & Field)
 
 ## F1 Header block
 
-- FW ID: FW-CB-013
+- Canonical slug: ipa-effectiveness-brief
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
 - Skill version: 0.1.7 (fault fix of 2026-12-28; 0.1.6 was the template-wide pass of 2026-12-27; F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
-- Master: FW-CB-013 Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
+- Master: ipa-effectiveness-brief Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
@@ -23,10 +22,22 @@ version: "0.1.7"
 - Every sourced rule carries its locator (report page). Evidence absent from the case facts or the Master is written "未評価" (not assessed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Population discipline: the report's population is 996 IPA Effectiveness Awards campaign entries, 1980-2010, with smaller topic subsets (Master Part A, Part 0). Its findings are dated, observational associations, not current causal law; the skill carries that status into every output (F3 items 3, 10, 11). F12 output rule (Master section 14.1, item 12): every output states the evidence base with its limits in F3 item 3, at the evidence-scope element （根拠の範囲）, in this form: 「なお、この枠組みの根拠は、1980年から2010年までのIPA Effectiveness Awardsに応募されたキャンペーン996件であり、テーマごとの分析ではそれより小さい部分集合を用いているため、996件すべてに完全な財務記録がそろっているわけではない。」 The Master specifies the content but not a separate output position; item 3 is the output position chosen because it is where the output states the evidence base and its scope.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **IPA Effectiveness Brief (Binet & Field)** (`ipa-effectiveness-brief`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build an IPA Effectiveness Brief grounded in Binet & Field's evidence on long-term brand building and short-term activation):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 === OUTPUT SPECIFICATION BEGINS ===
-## 出力仕様（FW-CB-013 IPAエフェクティブネス・ブリーフ）
+## 出力仕様（ipa-effectiveness-brief IPAエフェクティブネス・ブリーフ）
 
 出力は、1つのブランド・会社・案件についての「効き方の設計図」（エフェクティブネス・ブリーフ）であり、次の項目をこの順でそろえる。書かれていない事実は作らず、「未評価」と書く。割合や効果の数字は、出典の条件を外して使わない。
 
@@ -141,7 +152,7 @@ Commercial objective and horizon; brand building; sales activation; prospect rea
 
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-CB-013, built fresh from Master v1.0 (Doc 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU) in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1 (2026-12-20): first compiled skill for ipa-effectiveness-brief, built fresh from Master v1.0 (Doc 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU) in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): F12 rebuild only. Added the Master section 14.1 item 12 evidence-base-with-limits statement to the F2 population/output discipline, prescribed for F3 item 3 at the evidence-scope element （根拠の範囲）; no other rule, field, exclusion or procedure changed. Gate 1 self-check for the added statement is recorded with the rebuild; the v0.1 files and Docs are unchanged.
 - v0.1.2 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
@@ -164,7 +175,7 @@ The plain-language guard of the solo-owner intake applies here too.
 
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-013-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/ipa-effectiveness-brief-amendment-verdict.md.
 
 ---
 
@@ -182,7 +193,7 @@ Aligned the title version (previously v0.1.2) and header version (0.1.3) to v0.1
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-013` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ipa-effectiveness-brief` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** IPA effectiveness brief / IPAエフェクティブネス・ブリーフ
@@ -199,7 +210,7 @@ A run of `FW-CB-013` is **NOT complete** until the filled framework template bel
 
 **Template and field list (added v0.1.7, 2026-12-28, so the PNG gate above can be finished):**
 
-The template is the held AID framework slide for this line, `FW-CB-013_IPA-effectiveness-brief_JA.pptx` (Japanese), in the AID framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
+The template is the held AID framework slide for this line, `ipa-effectiveness-brief_IPA-effectiveness-brief_JA.pptx` (Japanese), in the AID framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
 
 | Fill area on slide 1 (label on the slide) | What goes in | F3 item |
 |---|---|---|

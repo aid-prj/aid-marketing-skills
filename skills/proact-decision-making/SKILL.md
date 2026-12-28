@@ -1,7 +1,6 @@
 ---
 name: proact-decision-making
-legacy_id: FW-DM-017
-version: "0.1.4"
+version: "0.1.5"
 description: "Work through one hard choice with PrOACT: problem, objectives, alternatives, consequences and trade-offs, plus uncertainty and linked decisions. Use for a personal or business decision between several options."
 ---
 
@@ -9,16 +8,28 @@ description: "Work through one hard choice with PrOACT: problem, objectives, alt
 
 ## F1. Header block
 
-- FW ID: FW-DM-017
+- Canonical slug: proact-decision-making
 - Framework: PrOACT structured decision-making, John S. Hammond, Ralph L. Keeney, and Howard Raiffa, Smart Choices (Harvard Business School Press, 1999).
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-DM-017 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
+- Master: proact-decision-making Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
 - Exact source: Smart Choices: A Practical Guide to Making Better Decisions (Harvard Business School Press, 1999), Hammond, Keeney, and Raiffa. Evidence labels: [A] the pinned book; [C] an author's documented case in the book; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
 - Locators: printed book pages from the contents and read chapters. Chapters 7 to 9 fine detail is HOLD as recorded in Master section 13.2.
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **PrOACT structured decision-making** (`proact-decision-making`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work through one hard choice with PrOACT: problem, objectives, alternatives, consequences and trade-offs, plus uncertainty and linked decisions. Use for a personal or business...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -87,7 +98,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `proact-decision-making` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** PrOACT (Smart Choices) / PrOACT（賢い決め方）

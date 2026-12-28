@@ -1,7 +1,7 @@
 ---
 name: ab-testing
 legacy_id: ab-testing
-version: "0.1.7"
+version: "0.1.8"
 description: "Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or email can be shown to random visitors."
 ---
 
@@ -19,6 +19,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - No primary author text is held. No rule in this skill is marked as an author's own statement, and no author verbatim wording is quoted anywhere.
 - Evidence labels: [P] named secondary or practitioner material, [AID] local design choice. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in.
 - A verbatim quote is never used in this skill's operative text or outputs, so no quote rule binds on this run.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **A-B Testing and Randomized Controlled Trials (RCTs)** (`ab-testing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 

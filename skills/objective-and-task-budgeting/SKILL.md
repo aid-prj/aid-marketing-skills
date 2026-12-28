@@ -1,7 +1,7 @@
 ---
 name: objective-and-task-budgeting
 legacy_id: objective-and-task-budgeting
-version: "0.1.5"
+version: "0.1.6"
 description: "Set a promotion budget from a measurable goal, the tasks it needs and their cost, and name the gap if it is not affordable. Use when asking how much to spend on marketing."
 ---
 
@@ -16,6 +16,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: cross-checked secondary source set S1 to S4 in the lane source gate record (S1 Principles of Marketing chapter 11.6, open textbook; S2 WizePrep IMC textbook budgeting section; S3 textbook teaching material reporting the Belch and Belch form, secondary reporting only; S4 corroborating secondary summaries). All paraphrase level.
 - Evidence labels: [A] verified author statement, [C] source case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator in the Master.
 - Absent evidence is written "not supplied", never filled in. A cost with no evidence is a provisional estimate marked provisional. No sales, revenue, or result figure for a case is ever promised.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Objective-and-Task Budgeting** (`objective-and-task-budgeting`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Set a promotion budget from a measurable goal, the tasks it needs and their cost, and name the gap if it is not affordable. Use when asking how much to spend on marketing):
+
+1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
+2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
+3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
+4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->

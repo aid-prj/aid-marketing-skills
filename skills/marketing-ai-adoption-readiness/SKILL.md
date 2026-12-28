@@ -1,14 +1,14 @@
 ---
 name: marketing-ai-adoption-readiness
 legacy_id: SK-AI-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Corporate marketing AI adoption diagnostic and workflow scoping for Japanese in-house teams. Starts from corporate-marketing-intake and Stage 0 root problem, audits marketing workflows to separate high-leverage AI tasks from high-risk or low-fit tasks, sets human-in-the-loop checkpoints, and blocks AI-for-AI's-sake rollouts. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping)
 
 ## F1 Header block
-Skill ID: SK-AI-001 | Skill: Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Stage 1 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill ID: this skill | Skill: Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Stage 1 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the seven-field AI Adoption Readiness Record specified at F3 (Stage 0 root-problem and organizational context verification, marketing workflow inventory and AI-fit matrix, human-in-the-loop checkpoints and accountability map, adoption blockers and anti-AI-for-AI's-sake gate verdict, scope boundaries and exclusions, Stage 1 to Stage 2 handoff contract to `corporate-ai-marketing-guidelines`, and boss-ready line with immediate next action). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It does not draft internal governance rules (Stage 2 `corporate-ai-marketing-guidelines`), lock executive sign-off (Stage 3 `rapid-daci-decision-roles` and `boss-agreement-kit`), set text quality standards (Stage 4 `ai-output-quality-and-voice-control`), or audit external vendor contracts (Chain C9). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -16,6 +16,18 @@ Scope statement: this skill produces only the seven-field AI Adoption Readiness 
 - Tool and model neutrality rule: every assessment criterion evaluates the marketing task, its risk profile, and the team's human verification capacity, never a named AI vendor or model.
 - Evidence labels: [SUPPLIED] verified internal workflow logs, headcount, incident records, or stakeholder facts from `corporate-marketing-intake` / Stage 0 with source and date; [AID] local readiness scoring structure and gate rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never guessed or filled from industry benchmarks. An executive directive to "introduce AI" is recorded in Field 1 as a stakeholder request, never treated as proof of a verified workflow bottleneck.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping)** (`marketing-ai-adoption-readiness`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Corporate marketing AI adoption diagnostic and workflow scoping for Japanese in-house teams. Starts from corporate-marketing-intake and Stage 0 root problem, audits marketing...):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -141,7 +153,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 7. Boss-ready line and immediate next action
 
 ## Changelog
-- v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 1 (`SK-AI-001`). Built strictly model-agnostic and tool-agnostic with Stage 0 bottleneck verification, five-dimension workflow matrix, HITL accountability map, hard anti-"AI for AI's sake" gate, and clean handoff to `corporate-ai-marketing-guidelines`.
+- v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 1 (`this skill`). Built strictly model-agnostic and tool-agnostic with Stage 0 bottleneck verification, five-dimension workflow matrix, HITL accountability map, hard anti-"AI for AI's sake" gate, and clean handoff to `corporate-ai-marketing-guidelines`.
 - v1.0.1 (2026-12-28, UX-C12-01, UX-C12-02): Added Provisional Executive Draft Mode (`PROVISIONAL SKELETON (DO NOT ROLL OUT - PENDING REVIEWER APPOINTMENT)`) with Assumption Ledger and reviewer placeholder for executive-meeting prep; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; added 3-4 plain-Japanese questions/turn pacing cap.
 - v1.0.2 (2026-12-28, BC-R2-007, BC-R2-003): Added `PROVISIONAL SKELETON (DO NOT ROLL OUT - PENDING REVIEWER APPOINTMENT)` to the AR4 and Procedure step 4 verdict lists; allowed `[REVIEWER PLACEHOLDER - TO BE APPOINTED AT EXECUTIVE MEETING]` to satisfy the reviewer field in Provisional Executive Draft Mode (Field 2 `BLOCKED / HOLD` and AR3) for skeleton drafting only; marked the terminal PNG optional in AR7 and Procedure step 7.
 

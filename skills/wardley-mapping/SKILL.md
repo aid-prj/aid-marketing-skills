@@ -1,7 +1,6 @@
 ---
 name: wardley-mapping
-legacy_id: FW-DM-020
-version: "0.1.5"
+version: "0.1.6"
 description: "Draw a map of the parts a service depends on, how visible each is to the user and how mature it is, after Simon Wardley. Use when deciding what to build, buy or outsource. It produces only the map."
 ---
 
@@ -9,10 +8,10 @@ description: "Draw a map of the parts a service depends on, how visible each is 
 
 ## F1. Header block
 
-- FW ID: FW-DM-020
+- Canonical slug: wardley-mapping
 - Framework: Wardley Mapping, Simon Wardley, "Wardley Maps: Topographical Intelligence in Business" (author published, CC BY-SA 4.0).
 - Skill version: v0.1.5 (2026-12-20)
-- Master: FW-DM-020 Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
+- Master: wardley-mapping Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
@@ -20,6 +19,18 @@ description: "Draw a map of the parts a service depends on, how visible each is 
 - Locators: chapter and step locators in chapters 1 to 3. No rule rests on a secondary.
 - Absent evidence is written "not supplied" in working notes and as unconfirmed inside reader outputs, never filled in.
 - Held and never used: the doctrine catalogue (chapter 4), the gameplay catalogue (chapter 5 onward), scenario planning chapters, and any Wardley material outside the pinned book.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Wardley Mapping (Simon Wardley)** (`wardley-mapping`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Draw a map of the parts a service depends on, how visible each is to the user and how mature it is, after Simon Wardley. Use when deciding what to build, buy or outsource. It...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -80,7 +91,7 @@ Anchor: the user and their need, the fixed point. Value chain: components by vis
 
 - v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
-Fix note, 2026-12-21 (governing reader order pass): this version follows FW-DM-020 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+Fix note, 2026-12-21 (governing reader order pass): this version follows wardley-mapping Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
 ---
 
 ## Version note (2026-12-27)
@@ -89,7 +100,7 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows FW-DM-0
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `wardley-mapping` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Wardley Map / ウォードリーマップ

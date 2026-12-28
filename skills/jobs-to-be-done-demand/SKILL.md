@@ -1,20 +1,19 @@
 ---
 name: jobs-to-be-done-demand
-legacy_id: FW-TI-001
-version: "0.9.9"
-description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use FW-TI-003."
+version: "0.9.10"
+description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use jobs-to-be-done-demand."
 ---
 
 # Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.9 (Blind-test Rebuild)
 
 ## Header Block (F1)
-- **FW ID**: FW-TI-001
+- **FW ID**: jobs-to-be-done-demand
 - **Framework Name**: Jobs to Be Done (JTBD) - demand diagnosis
 - **Author Credit (exact prescribed form)**: Christensen, Cook and Hall (2005) and Christensen, Hall, Dillon and Duncan (2016).
   - *Additional component credits*: a 2017 article on Jobs to Be Done is cited in Part A, R2. Brand Holotype Model and Perception Flow are credited to 音部大輔. The evidence rules added in v0.4.0 come from AID's v0.3.0 build and are credited to AID line by line. Master patch amendments (v1.3-patch.1, 16 December 2026) are credited to AID. FICC is not credited here (FICC is credited only for the strategy quadrant).
 - **Skill Version**: v0.9.9 (aligned with frontmatter on 2026-12-28; originally built 2026-12-20 as v0.9.4 by AID rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
 - **Header note (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) was added to this version under a decision of AID of 2026-12-20, recorded in the changelog below; no framework substance changed. Rule G was extended in this same version, on 2026-12-20, under a decision of AID of 2026-12-20, to add the intended progress signal to the hand-off; no framework substance changed, and no measurement work was added.
-- **Master Doc ID & Master Version**: `FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, AID).
+- **Master Doc ID & Master Version**: `jobs-to-be-done-demand Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, AID).
 - **Status**: BUILT, UNTESTED. Source-backed additive Master patch (`v1.3-patch.1`) applied. Full Core three-source contract (B16, *Competing Against Luck*) remains **HOLD** (unread exact edition). Quote and source checks (G1, G2) queued. Test arms held: tester pending reliability result.
 - **Chain place**: 2 of 7 (FICC quadrant, JTBD, Levitt, Brand Holotype Model, PFM, one-page memo, then Marketer).
 - **Framework job (rule 27), one sentence**: Diagnose demand by finding the progress a customer seeks in a particular circumstance, its functional, social and emotional sides, the present hire or nonconsumption, and supported implications for switching, targeting and positioning.
@@ -69,8 +68,20 @@ Gate 3 (independent judging of the v0.7.0 case outputs, 2026-12-19) failed on ex
 
 ---
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.9 (Blind-test Rebuild)** (`jobs-to-be-done-demand`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## MANDATORY OUTPUT RULES, verbatim (F3)
-*Copied word for word from FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch (`v1.3-patch.1`, 16 December 2026), Section `# 2. Finished output`. Do not paraphrase, summarize, or reorder.*
+*Copied word for word from jobs-to-be-done-demand Rank 12 JTBD - additive v1.3 Working Master patch (`v1.3-patch.1`, 16 December 2026), Section `# 2. Finished output`. Do not paraphrase, summarize, or reorder.*
 
 # 2. Finished output
 [AID] Amend the existing output specification with the following fields. These are proposed documentary requirements, not an author questionnaire or validated instrument.
@@ -104,8 +115,8 @@ Every reader-facing output produced by this skill follows the Master template se
 The following frameworks, taxonomies, terms, and moves are **explicitly excluded** by the Master and prohibited in any runtime output (including headings, tables, prose, and plain-explanation layers):
 1. **Push / Pull / Holding back** - excluded because they belong to the separate Switch/Four Forces protocol, not Christensen's checked M05/S16 passages. Replace strictly with **trigger**, **anxieties**, **inertia**, **tradeoffs**, and **actual choice sequence** (`S16 p.58, p.61`).
 2. **Source of business / Sources of business / ソースオブビジネス** - excluded from JTBD diagnosis because it imports Switch/Four Forces or category-blended framing. Replace strictly with **Present hire**, **Alternatives**, and **Non-consumption / no-hire** (`INV4`).
-3. **Switch / Four Forces protocol (Bob Moesta / Chris Spiek, FW-TI-003)** - excluded (`Push + Pull > Habit + Anxiety` inequality, force weights/scores, `Big Hire / Little Hire`, four-forces diagrams). Master Part 1 explicitly states a separate Switch/Four Forces method stays outside this patch.
-4. **Outcome-Driven Innovation (ODI, Tony Ulwick, FW-TI-002)** - excluded (desired-outcome statements, importance/satisfaction scores, opportunity algorithm, Ulwick job stages). Master Part 1 explicitly excludes Ulwick/ODI.
+3. **Switch / Four Forces protocol (Bob Moesta / Chris Spiek, jobs-to-be-done-demand)** - excluded (`Push + Pull > Habit + Anxiety` inequality, force weights/scores, `Big Hire / Little Hire`, four-forces diagrams). Master Part 1 explicitly states a separate Switch/Four Forces method stays outside this patch.
+4. **Outcome-Driven Innovation (ODI, Tony Ulwick, jobs-to-be-done-demand)** - excluded (desired-outcome statements, importance/satisfaction scores, opportunity algorithm, Ulwick job stages). Master Part 1 explicitly excludes Ulwick/ODI.
 5. **Intercom Job Story template** - excluded (`"When [situation], I want to [motivation], so I can [expected outcome]"` credited to Christensen or used as the primary formula).
 6. **Custom Direct/Related grid** - excluded (D10). Must use only the Master's **functional / social / emotional** dimensions with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
 7. **Product features, benefits, category names, or vague filler inside job statements** - excluded (`使いやすい`, `便利`, `コスパ`, `"convenient"`, `"high quality"`, `"delicious"`, `"save time"`, `"be happy"`, or un-evidenced stock motives like `"wants to feel confident"`).
@@ -239,12 +250,12 @@ Run **every** item below in exact order at the end of every output. Nothing adde
 - **v0.9.0 (2026-12-20, AID rebuild under the blind-test protocol, rendering only)**: Rebuild-once after the blind-test loss for v0.8.0, answering the three failed items in the second checker. (A) Layer order, decision first: the delivered order is now ① まず3行 first, then the Section 12 plain-explanation block ③ directly after ①, then ② Sections 1 to 11 in their exact existing relative order; the Reader Layers section and the Mandatory Output Structure list are conformed to this order. (B) Identifier stripping: an explicit rendering rule bans internal identifiers from any delivered output, and the Mandatory Output Structure headings are conformed to it, with the dimensions tag column headed 根拠の確かさ, the 2005 versus 2016 wording stated in words with author-name citations, the unread-book boundary stated with the book's title, and claim trail source and locator columns in full source names and page numbers; the internal gate prose gains a pre-delivery scan for these patterns. (C) Plain-layer containment: the Reader Layers section now states on its face that ③ is an AID explanatory layer and not the Master's framework content, every delivered ③ opens under a plain-Japanese heading saying so, ③'s 次にやること is limited to in-scope observations, checks and evidence-gathering steps plus naming an open decision as the owner's, ③ and ① never prescribe what Section 11's stop-point excludes, the stop-point is stated in ③ in plain words as a conditional, and ①'s third line is an evidence-gathering step only. (D) Numbers rule enforcement: a rendering rule requires every figure to carry denominator, date (or 日付不明 disclosed) and status, with arithmetic shown inline for derived figures, and the gate prose gains this scan. (E) Exclusions surfaced early: a "not this job" finding is stated in plain words in ① and in ③'s なぜ. (F) Length discipline: each fact stated once in its home section, unknown-only sections render as one line with the stated exceptions, Section 3 episodes limited to episodes that change the diagnosis, a number, or the next action, and no prose paragraph restates a table. The verbatim output rules block, the 20-item self-check list, the exclusions, the deviation-classes list, the source pin and evidence labels, and the preserved reference and history layer are carried character-identical from v0.8.0. No framework substance changed.
 - **v0.9.0 Fidelity fix pass (2026-12-20, same version)**: Rule B and its F9 scan gain the verbatim-grid exception for the Section 2 grid, and Rule F's full-render exceptions extend to every separately-fielded section; no other text changed.
 - **v0.8.0 (2026-12-20, AID rebuild, Quality fixes only)**: (1) C14 job statement rewritten in the case outputs to remove the category name and the provider reference, with a Section 4 pre-finish check added to enforce the ban; (2) F9 self-check declared internal-only, its result never printed in a delivered output (Faithful fix); (3) delivered outputs end exactly at the Master's finished-output specification, Section 12 (Client-ready fix). No other substance changed; the F3 verbatim block and the F4 self-check list are carried character-identical from v0.7.0.
-- **v0.7.0 (2026-12-19, Full-Sweep Master-Aligned Rebuild)**: Applied Prevention Pack F1–F12 and full D1–D21 sweep against `FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch` (`v1.3-patch.1`). Copied Master `# 2. Finished output` word for word; explicitly banned `Push`, `Pull`, `Holding back`, `Source of business`, `Switch/Four Forces` in F5 and F9 scan; enforced strict `functional / social / emotional` dimensions table with per-dimension evidence states; enforced F8 reader-layer order (`① まず3行` first); prevented D17/D18/D19 errors.
+- **v0.7.0 (2026-12-19, Full-Sweep Master-Aligned Rebuild)**: Applied Prevention Pack F1–F12 and full D1–D21 sweep against `jobs-to-be-done-demand Rank 12 JTBD - additive v1.3 Working Master patch` (`v1.3-patch.1`). Copied Master `# 2. Finished output` word for word; explicitly banned `Push`, `Pull`, `Holding back`, `Source of business`, `Switch/Four Forces` in F5 and F9 scan; enforced strict `functional / social / emotional` dimensions table with per-dimension evidence states; enforced F8 reader-layer order (`① まず3行` first); prevented D17/D18/D19 errors.
 - **v0.6.0 (2026-12-19, Master-Aligned Rebuild & Deviations Fixed)**: Integrated `v1.3-patch.1` into runtime structure; removed Push/Pull/Holding back and Source of business; added Canonical Master Grid and Anti-Force-Fit Gate.
 - **v0.5.0 (2026-12-19)**: Added the AID plain-explanation layer.
 - **v0.4.0 (2026-12-17)**: Added AID v0.3.0 rules as Part A+, corrected A+6 attribution, recorded open points.
 
-### Earlier versions (unchanged, in AID / Working)
+### Earlier versions (unchanged, in working folder)
 - v0.1.0 build A: (carried as Part A)
 - v0.2.0 build B: empty shell (kept, not edited)
 - v0.3.0 another reader: (carried as Part B)
@@ -318,7 +329,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `FW-TI-001`. Settling source: FW-TI-001 Rank 12 JTBD  -  additive v1.3 Working Master patch  -  PRIVATE  -  HOLD Core book. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `jobs-to-be-done-demand`. Settling source: jobs-to-be-done-demand Rank 12 JTBD  -  additive v1.3 Working Master patch  -  PRIVATE  -  HOLD Core book. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -328,8 +339,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -337,8 +348,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.9.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.9.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.9.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.9.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
 - v0.9.5 (2026-12-27): Version number skipped/unrecorded in repo history between v0.9.4 and v0.9.6 (noted for continuity; v0.9.6 settlement is not reopened).
 - v0.9.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.9.9 (2026-12-28): Cosmetic patch only (Grok Board item 22): aligned title line and F1 Skill Version line with frontmatter version (v0.9.9) and recorded missing version notes (v0.9.5 continuity note and v0.9.8 entry). No framework content changed. The v0.9.6 settlement is not reopened; Run 29 should stage on this repo-current file (v0.9.9).

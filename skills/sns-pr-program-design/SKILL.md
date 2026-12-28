@@ -1,7 +1,7 @@
 ---
 name: sns-pr-program-design
 legacy_id: sns-pr-program-design
-version: "1.0.1"
+version: "1.0.2"
 description: "Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week test-marketing playbook in tool-agnostic Japanese Markdown."
 ---
 
@@ -20,6 +20,18 @@ description: "Guides corporate teams to design results-oriented SNS and PR progr
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Publishing live posts, community replies, crisis escalation decisions, and executive approvals remain human responsibilities; this skill designs the strategy, KPI tree, and 4-week test-marketing playbook.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)** (`sns-pr-program-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week...):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

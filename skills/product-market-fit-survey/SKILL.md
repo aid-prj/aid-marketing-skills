@@ -1,18 +1,29 @@
 ---
 name: product-market-fit-survey
-legacy_id: FW-MEA-010
-version: "0.1.4"
+version: "0.1.5"
 description: "Ask users how they would feel if they could no longer use the product, after Sean Ellis, and read the share who would be very disappointed. Use to judge whether a product is ready for more marketing."
 ---
 
 # Product-Market Fit Survey
 
 ## F1 Header block
-FW ID: FW-MEA-010 | Framework: Product-Market Fit Survey | Author credit: Sean Ellis (primary) and Rahul Vohra (marked secondary), in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MEA-010 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: product-market-fit-survey | Framework: Product-Market Fit Survey | Author credit: Sean Ellis (primary) and Rahul Vohra (marked secondary), in the exact credit line at F3 | Skill version: v0.1.3 | Master: product-market-fit-survey Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field PMF Survey measurement at F3. Fields 4 to 6 contain the marked secondary engine layer (Vohra): it sits inside the Master's own fields as the Master prescribes, is labelled SECONDARY wherever it appears, is never presented as Ellis's content, and does not alter the Ellis score or benchmark. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as measurement and checking steps.
 
 ## F2 Source pin
 Pin: Ellis, "The Startup Pyramid", Startup Marketing blog, 2009 (primary: question, scale, 40 percent benchmark), held as quoted in source-gate.md; Vohra, First Round Review, 2018 (marked secondary: engine). Labels: [A] Ellis primary, [P] Vohra secondary, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Product-Market Fit Survey** (`product-market-fit-survey`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Ask users how they would feel if they could no longer use the product, after Sean Ellis, and read the share who would be very disappointed. Use to judge whether a product is...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -71,7 +82,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MEA-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `product-market-fit-survey` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Product-market fit survey / PMF調査（なくなったら困る？）

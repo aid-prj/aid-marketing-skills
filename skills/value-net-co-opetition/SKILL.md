@@ -1,19 +1,30 @@
 ---
 name: value-net-co-opetition
-legacy_id: FW-SC-025
-version: "0.1.5"
+version: "0.1.6"
 description: "Map customers, suppliers, competitors and complementors and look for ways to change the game (PARTS), after Brandenburger and Nalebuff. Use when others could make your offer worth more. It proposes no agreement with rivals on price or markets."
 ---
 
 # Value Net / Co-opetition (PARTS)
 
 ## F1 Header block
-FW ID: FW-SC-025 | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-SC-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: value-net-co-opetition | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: value-net-co-opetition Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The framework elements in this skill are paraphrased from two secondary sources read first hand on 2026-12-20: the eCampusOntario Pressbooks Strategic Management chapter 6.8 on cooperation and co-opetition, and Ram Shivakumar, How Management and Game Theory Understand Strategy, California Management Review, 31 July 2020. Nothing in this skill is presented as the authors' verbatim words, and no page number of the primary book is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a value net map, added value readings, a create-versus-capture split, and a PARTS change shortlist for one named business and offer, specified at F3. It does not propose any agreement with a competitor on price, customers, markets, or output; it does not import any other framework as its output form; it does not draft contracts or run partnerships. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the mapping, evidence checks, and candidate tests the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as stated at F1; the primary, Adam M. Brandenburger and Barry J. Nalebuff, Co-opetition (Doubleday, 1996), is NOT held in this line and is a HOLD in the Master section 13.2. Evidence labels: [A] a pinned primary (none held in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice, and SECONDARY for every framework element taken from S1 or S2. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, success rate, or effect size for this framework is supplied by the held sources, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Value Net / Co-opetition (PARTS)** (`value-net-co-opetition`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map customers, suppliers, competitors and complementors and look for ways to change the game (PARTS), after Brandenburger and Nalebuff. Use when others could make your offer...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the Small-net mode (Master v1.1 amendment, an AID extension [AID], no
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `value-net-co-opetition` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Value Net (co-opetition) / バリューネット（コーペティション）

@@ -1,7 +1,6 @@
 ---
 name: sources-position-performance
-legacy_id: FW-DIA-022
-version: "0.1.4"
+version: "0.1.5"
 description: "Audit whether a business's skills and resources lead to an advantage customers see, and then to results, after Day and Wensley. Use when sales fall and you want to see at which link the advantage is lost."
 ---
 
@@ -9,16 +8,28 @@ description: "Audit whether a business's skills and resources lead to an advanta
 
 ## F1. Header block
 
-- FW ID: FW-DIA-022
+- Canonical slug: sources-position-performance
 - Framework: Sources, Position, Performance Advantage Audit, from George S. Day and Robin Wensley, "Assessing Advantage: A Framework for Diagnosing Competitive Superiority", Journal of Marketing, Vol. 52, No. 2 (April 1988), pp. 1 to 20.
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-DIA-022 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
+- Master: sources-position-performance Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
 
 ## F2. Source pin
 
 - Exact source: Day and Wensley (1988), full citation above. Evidence labels: [A-abstract] the article's publisher abstract, the only author text held and the only author text quoted; [S] chain detail verified by agreeing reputable secondaries listed in the Master's source gate record; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
 - Locators: catalogue records (CiNii, APA PsycNet record 1988-28233-001) for bibliographic identity; DOI 10.1177/002224298805200201. Full article text is HOLD (paywalled, no lawful open PDF found 2026-12-20); no page locator beyond the abstract is claimed, and no output quotes the authors beyond the abstract.
 - Absent evidence is written "not supplied" in working notes and 「材料なし」 inside reader outputs, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Sources, Position, Performance Advantage Audit (Day and Wensley)** (`sources-position-performance`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit whether a business's skills and resources lead to an advantage customers see, and then to results, after Day and Wensley. Use when sales fall and you want to see at which...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -91,7 +102,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `sources-position-performance` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Sources, position, performance / 強みのつながりの点検

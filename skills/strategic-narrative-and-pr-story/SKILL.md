@@ -1,6 +1,6 @@
 ---
 name: strategic-narrative-and-pr-story
-version: "1.0.1"
+version: "1.0.2"
 description: "Build a master strategic narrative and PR story architecture sitting above individual campaigns, decks, press releases, and social posts so a Japanese corporate brand or movement tells one coherent overarching story across PR, executive communications, sales, and content. Grounded in World Shift (Old Game vs. New Game), Structural Enemy, verifiable Promised Land, anti-hype Proof Points, and a four-channel translation matrix wired after Chain C2 Stage 5 Brand Holotype Model (optionally after Chain C1 for an executive or movement narrative) and handed to C5 and C6 content and PR execution and Japanese writing/QA skills. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -18,6 +18,18 @@ Scope statement: this skill produces only the ten-field Strategic Narrative and 
 - Tool and model neutrality rule: every narrative, PR angle, verification, and editorial-beat rule applies to strategic logic and verified business facts, never to a named AI model or vendor.
 - Evidence labels: [SUPPLIED] verified internal facts, approved Chain C1 strategy records, customer/operational evidence, or dated external statistics from `corporate-marketing-intake` or upstream chain outputs with source and date; [SOURCE] Strategic Narrative and Japanese PR principles; [AID] corporate chain wiring and quality gates.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし or 要確認), never invented. Never fabricate market shifts, industry statistics, customer quotes, third-party endorsements, "first-in-industry" claims, or unverified milestones.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Strategic Narrative and PR Story Architecture** (`strategic-narrative-and-pr-story`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build a master strategic narrative and PR story architecture sitting above individual campaigns, decks, press releases, and social posts so a Japanese corporate brand or...):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

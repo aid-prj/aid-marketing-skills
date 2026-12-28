@@ -1,7 +1,7 @@
 ---
 name: get-who-to-by
 legacy_id: get-who-to-by
-version: "0.1.5"
+version: "0.1.6"
 description: "Write a one-line communication brief as GET, WHO, TO, BY, after BBDO's Martyn Straw. Use when briefing one ad, post or campaign to one audience quickly and clearly."
 ---
 
@@ -19,6 +19,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - No author primary text is held. No rule in this skill is presented as the author's verbatim words, and no page locator is claimed. Slot definitions follow the S1 interview account where sources differ (Master section 13.4).
 - Evidence labels: [P] named practitioner and secondary material, [I] interpretation, [AID] local design. Every sourced rule carries its source ID. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - The memory first reinterpretation of the slots is not a source for this skill (Master section 13.3).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Get, Who, To, By** (`get-who-to-by`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a one-line communication brief as GET, WHO, TO, BY, after BBDO's Martyn Straw. Use when briefing one ad, post or campaign to one audience quickly and clearly):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 

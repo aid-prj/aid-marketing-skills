@@ -1,7 +1,7 @@
 ---
 name: objective-discovery
 legacy_id: MT-004
-version: "0.1.7"
+version: "0.1.8"
 description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
 ---
 
@@ -15,6 +15,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ## F2 Source pin and evidence discipline
 Pin: Brand Holotype & Perception Flow Operating Framework section 6, held local file references/originals/native/brand_holotype_perception_flow_framework.md, indexed as row TT-04 in Methods Index.
 Evidence labels: [A] verified source statement, [C] source case, [P] named secondary, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator. Absent evidence is written not supplied, in Japanese reader text as まだ分からない or 材料なし, never filled in. The source does not expand SMART or SMAC, so no expansion is ever written.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Objective Discovery (SMART/SMAC)** (`objective-discovery`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->

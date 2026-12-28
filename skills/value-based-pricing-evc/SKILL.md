@@ -1,7 +1,7 @@
 ---
 name: value-based-pricing-evc
 legacy_id: value-based-pricing-evc
-version: "0.1.4"
+version: "0.1.5"
 description: "Work out what an offer is worth to one customer compared with the next best alternative, after Nagle, Müller and Gruyaert. Use for business services and equipment when price is set only from cost."
 ---
 
@@ -14,6 +14,18 @@ FW ID: value-based-pricing-evc | Framework: Value-based pricing / Economic Value
 ## F2 Source pin and evidence discipline
 
 Exact source: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing, seventh edition, Routledge (publication 31 July 2023 per publisher page; copyright leaf "First published 2024"; ISBN 9781032016818 / 9781032016825 / 9781003179566). Held primary range: the authorized publisher preview only (front matter, contents, Chapter 1 body, ending within Chapter 1). The 6th-edition partial copy held locally is a separate edition, used only for edition comparison of Chapter 1, never as a quote source for the 7th edition. Evidence labels: [A] held primary with book-page locator; [secondary] secondary-validated content, marked wherever used; [AID] AID boundary or safeguard. Quote register (the only verbatim quotes carried): OP-Q1 "effective pricing is the harvest" (Chapter 1, book p. 1); OP-Q2 "demand for most products and services is not given. It is created" (Chapter 1, book p. 10); OP-Q3 "A good pricing strategy involves six distinct but very different choices" (Chapter 1, book p. 11). Absent evidence is written "not supplied", never filled in. Bounds that bind every run: Chapter 2 "Economic Value" body text is HOLD in every edition (its rules, worked numbers and cases, the value-driver algorithms, the Dyna-Test exhibits 2-4 to 2-7, psychological value estimation procedure, segmentation steps in body text); Forbis and Mehta 1981 is a distinct source whose own body text is HOLD beyond the [secondary] McKinsey-chapter reproduction, and its attribution is carried separately, never merged into the book's credit; the five-level Strategic Pricing Pyramid is an earlier-edition device (Hogan and Nagle 2005 / 5th edition) carried [secondary] only, never as 7th-edition content; editions are never blended.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Value-based pricing / Economic Value to the Customer (EVC)** (`value-based-pricing-evc`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work out what an offer is worth to one customer compared with the next best alternative, after Nagle, Müller and Gruyaert. Use for business services and equipment when price is...):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 

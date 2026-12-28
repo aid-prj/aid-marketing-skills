@@ -1,21 +1,32 @@
 ---
 name: ten-types-of-innovation
-legacy_id: FW-OP-002
-version: "0.1.4"
+version: "0.1.5"
 description: "Check a business against ten types of innovation, from profit model to customer engagement, and find where it could be new besides the product. Use when innovation means only new products."
 ---
 
 # Ten Types of Innovation
 
-- Framework: Ten Types of Innovation, FW-OP-002
+- Framework: Ten Types of Innovation, ten-types-of-innovation
 - Authors: Larry Keeley, Ryan Pikkel, Brian Quinn, and Helen Walters (Doblin), in the exact form the Master prescribes: Larry Keeley、Ryan Pikkel、Brian Quinn、Helen Walters『Ten Types of Innovation』(2013年)
 - Skill version: v0.1.4
-- Master: FW-OP-002 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
+- Master: ten-types-of-innovation Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the Deloitte Digital page "Ten Types of Innovation" (the framework owner's own published statement of the framework, fetched and read in full on 2026-12-20), for the ten type definitions, the three groups, the diagnostic use, the combination prompt, and the product performance caution [A]; cross-checked secondary for the book's bibliographic record and origin claims, from the Wiley press release of 2013 [SECONDARY], the Leader's book summary PDF's transcribed definitions with Kindle locators [SECONDARY], and independent framework summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in. The book itself was not retrieved; its tactic lists and case grids are not supplied and are never enumerated or quoted.
 
 ## What this skill does
 
 Given one business and the facts about what it does today, it writes the current state of all ten types from those facts (marking a type なし or 未確認 where the facts require it), names the untouched types as map gaps, and designs one combination proposal spanning at least two groups and three or more types, with the facts to check before any commitment, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (confirming a type's state, checking a fact the proposal depends on).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Ten Types of Innovation** (`ten-types-of-innovation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check a business against ten types of innovation, from profit model to customer engagement, and find where it could be new besides the product. Use when innovation means only...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 
@@ -89,7 +100,7 @@ Signed: AID.
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ten-types-of-innovation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Ten Types of Innovation / イノベーションの10タイプ

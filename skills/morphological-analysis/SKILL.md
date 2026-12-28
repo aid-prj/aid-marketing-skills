@@ -1,19 +1,30 @@
 ---
 name: morphological-analysis
-legacy_id: FW-BI-020
-version: "0.1.3"
+version: "0.1.4"
 description: "Lay out every combination of a problem's parts with Zwicky and Ritchey's morphological analysis, remove the ones that contradict each other, and show what is left. Use for product, package or offer options with several dimensions."
 ---
 
 # Morphological Analysis
 
 ## F1 Header block
-FW ID: FW-BI-020 | Framework: Morphological Analysis | Author credit: Zwicky and Ritchey, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-BI-020 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: morphological-analysis | Framework: Morphological Analysis | Author credit: Zwicky and Ritchey, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: morphological-analysis Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the morphological field, cross-consistency pruning and unranked surviving types specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: marked secondary basis only, as recorded in the Master settlement record. Ritchey, General Morphological Analysis, Swedish Morphological Society published account (swemorph.com/ma.html), read in full 2026-12-20; Ritchey 2006 JORS record; Wikipedia and EBSCO accounts, agreeing. Zwicky 1969 full text is HOLD and is not used. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No author verbatim wording is claimed anywhere; secondary material is always marked as secondary in the Master and in the credit line.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Morphological Analysis** (`morphological-analysis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Lay out every combination of a problem's parts with Zwicky and Ritchey's morphological analysis, remove the ones that contradict each other, and show what is left. Use for...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -25,7 +36,7 @@ Field 5 Solution space: every configuration that contains no excluded pair, list
 Field 6 Named shortlist: up to 3 surviving configurations, each written as one value per parameter, each given a plain name that describes its kind, and each with the one condition that would make it the wrong choice. The shortlist is not a ranking and no winner is picked. If a driver value is fixed by the case (a value the owner has already decided), the shortlist is drawn only from survivors containing it and that fact is stated.
 Field 7 Holds and next evidence: what is unknown, which parameter, value, or pair judgment is weakest, and the one check that would strengthen it. No effectiveness, sales, cost saving, or success claim is made for any configuration in any field.
 Credit line: last, exactly as follows.
-出典：Morphological Analysis（FW-BI-020）は Zwicky「Discovery, Invention, Research Through the Morphological Approach」1969 と Ritchey の General Morphological Analysis の公表資料（Swedish Morphological Society）に基づきます。ただし本スキルは二次資料に基づく再構成であり、原著者の逐語表現ではありません。
+出典：Morphological Analysis（morphological-analysis）は Zwicky「Discovery, Invention, Research Through the Morphological Approach」1969 と Ritchey の General Morphological Analysis の公表資料（Swedish Morphological Society）に基づきます。ただし本スキルは二次資料に基づく再構成であり、原著者の逐語表現ではありません。
 <!-- END OUTPUT SPEC -->
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
@@ -76,7 +87,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `morphological-analysis` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Morphological analysis / 形態分析法

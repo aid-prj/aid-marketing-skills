@@ -1,19 +1,30 @@
 ---
 name: consumption-chain-differentiation
-legacy_id: FW-POS-014
-version: "0.1.4"
+version: "0.1.5"
 description: "Look for ways to differ at every step a customer goes through, from noticing a need to throwing the product away, after MacMillan and McGrath. Use when the product itself is like everyone else's."
 ---
 
 # Consumption-chain differentiation
 
 ## F1 Header block
-FW ID: FW-POS-014 | Framework: Consumption-chain differentiation (the consumption chain), from "Discovering New Points of Differentiation" | Author credit: Ian C. MacMillan and Rita Gunther McGrath, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: consumption-chain-differentiation | Framework: Consumption-chain differentiation (the consumption chain), from "Discovering New Points of Differentiation" | Author credit: Ian C. MacMillan and Rita Gunther McGrath, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: consumption-chain-differentiation Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Ian C. MacMillan and Rita Gunther McGrath, "Discovering New Points of Differentiation", Harvard Business Review, July to August 1997, Reprint 97408, read first hand in full on the publisher's own site; the Columbia Business School faculty research record used as a labelled cross-check [P] for the fifteen questions' order. No element of this skill rests on an unread source, and no per rule page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a consumption chain differentiation analysis for one named customer segment and one offering, specified at F3. It maps the segment's whole chain from awareness of need to disposal, records the experience at each link, runs the five questions (what, where, who, when, how) at the candidate links, builds the candidate inventory, assesses each candidate for fit with the company's skills, assets, and systems and for how quickly competitors can respond, and selects the few points that promise the strongest returns. It does not choose the segment, set prices, design the product, or plan promotion. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the mapping, observation, interview, and assessment steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: MacMillan and McGrath, "Discovering New Points of Differentiation", Harvard Business Review, July to August 1997, Reprint 97408, pages 133 to 140 (bibliographic span from the Columbia faculty record); full text read 2026-12-20 on hbr.org. Cross-check [P]: Columbia Business School faculty research page for the article, read 2026-12-20. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 未確認 or わからない, never filled in. No numeric threshold, score, or effect size for the framework is supplied by the pinned source, and no run states one; counts in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Consumption-chain differentiation** (`consumption-chain-differentiation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Look for ways to differ at every step a customer goes through, from noticing a need to throwing the product away, after MacMillan and McGrath. Use when the product itself is...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the segment and the offering; the segment is an input, and where it is only
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `consumption-chain-differentiation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Consumption chain / 消費連鎖による差別化

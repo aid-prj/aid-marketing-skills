@@ -1,7 +1,6 @@
 ---
 name: brand-mantra
-legacy_id: FW-BR-018
-version: "0.1.4"
+version: "0.1.5"
 description: "Compress an existing positioning into a three to five word internal brand mantra after Kevin Lane Keller, and screen one proposed action against it. Use when staff need a short phrase for what fits the brand. It is not an advertising tagline."
 ---
 
@@ -9,7 +8,7 @@ description: "Compress an existing positioning into a three to five word interna
 
 ## F1 Header block
 
-FW ID: FW-BR-018 | Framework: Brand Mantras | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BR-018 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: brand-mantra | Framework: Brand Mantras | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: brand-mantra Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the brand mantra build and screen specified at F3. The Master limits the framework to compressing a stated positioning into one internal three to five word phrase, breaking it into its three terms, and screening one proposed action against it. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as meaning clarification, staff reaction checks and screening practice. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Locators: 1999 by journal page; Brand Planning by chapter and book page. The book Strategic Brand Management is not held and is never used or quoted.
 - Evidence labels: [A] the held primaries, [C] an author case inside the primaries, [I] interpretation, [P] named practitioner material, [AID] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - The skill never records an owner's hope about the brand as a customer association, a point of difference, or an employee reaction. Owner claims are labelled as owner claims.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Keller, Brand Mantras** (`brand-mantra`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Compress an existing positioning into a three to five word internal brand mantra after Kevin Lane Keller, and screen one proposed action against it. Use when staff need a short...):
+
+1. **Parent brand equity and association baseline**: Verified brand-tracking, customer survey, or qualitative association data showing what the parent brand credibly stands for today (dated within 12 months).
+2. **Target extension category and buyer-fit evidence**: Category demand data, buyer overlap evidence, and competitive intensity in the target extension or sub-brand space (dated within 6 months).
+3. **Portfolio revenue, margin, and cannibalization data**: Current SKU/brand-line sales, margin contribution, and cross-purchase overlap from internal sales records (last 4 quarters).
+4. **Operational and trademark/naming constraints**: Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -52,7 +63,7 @@ Each item is answered yes or no against the finished output. Any no holds the ou
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- Keller's Customer-Based Brand Equity model and its pyramid: a separate lane, FW-BR-003; this lane is the mantra element only.
+- Keller's Customer-Based Brand Equity model and its pyramid: a separate lane, brand-mantra; this lane is the mantra element only.
 - Brand positioning selection itself, including frame of reference and points-of-parity and points-of-difference analysis as a full method: the mantra compresses a stated positioning, it does not choose one.
 - Slogans, taglines and advertising copy: external translations, the opposite direction from the mantra.
 - Mission and vision statements: a different device, longer and organisation-wide.
@@ -136,7 +147,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-018` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-mantra` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand mantra / ブランド・マントラ

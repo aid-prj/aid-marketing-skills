@@ -1,20 +1,32 @@
 ---
 name: current-reality-tree
 legacy_id: SK-RP-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Find the one or two root causes behind many symptoms with Eliyahu M. Goldratt's Current Reality Tree from the Theory of Constraints Thinking Processes: list 5 to 10 concrete Undesirable Effects (UDEs), connect them with explicit If-Then sufficiency logic, find the converging branches, and isolate the root causes that drive most symptoms. Use at the start of root-problem diagnosis when several problems appear at once. First step of Stage 0 of the Root-Problem Strategy Skill Group, handing off to double-loop-learning and theory-of-constraints."
 ---
 
 # Current Reality Tree (Theory of Constraints Thinking Processes)
 
 ## F1 Header block
-Skill ID: SK-RP-001 | Skill: Current Reality Tree (Eliyahu M. Goldratt, Theory of Constraints Thinking Processes) | Author credit: Eliyahu M. Goldratt, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-cause diagnosis for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Current Reality Tree (Eliyahu M. Goldratt, Theory of Constraints Thinking Processes) | Author credit: Eliyahu M. Goldratt, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-cause diagnosis for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the Current Reality Tree diagnosis specified at F3. It is the first step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It hands the isolated root causes to double-loop-learning (to test and rewrite the governing rule behind them) and, where the root cause is a capacity or flow bottleneck, to theory-of-constraints. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] Eliyahu M. Goldratt, It's Not Luck (North River Press, 1994), which sets out the Thinking Processes including the Current Reality Tree, and Eliyahu M. Goldratt and the Avraham Y. Goldratt Institute material on the Thinking Processes and the Categories of Legitimate Reservation. [AID] the 5 to 10 UDE working range and the Stage 0 routing are AID design choices, labelled as such and never presented as Goldratt's doctrine.
 - Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred. A UDE or causal link without a record stays marked as not yet evidenced.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Current Reality Tree (Theory of Constraints Thinking Processes)** (`current-reality-tree`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find the one or two root causes behind many symptoms with Eliyahu M. Goldratt's Current Reality Tree from the Theory of Constraints Thinking Processes: list 5 to 10 concrete...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

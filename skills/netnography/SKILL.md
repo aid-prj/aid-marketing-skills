@@ -1,19 +1,30 @@
 ---
 name: netnography
-legacy_id: FW-TI-025
-version: "0.1.5"
+version: "0.1.6"
 description: "Interpret the culture of one online community for a research question, after Robert V. Kozinets, with ethics and member types recorded. Use for forums, groups and hashtags where customers talk."
 ---
 
 # Netnography
 
 ## F1 Header block
-FW ID: FW-TI-025 | Framework: Netnography, devised by Robert V. Kozinets | Author credit: Robert V. Kozinets, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-025 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: netnography | Framework: Netnography, devised by Robert V. Kozinets | Author credit: Robert V. Kozinets, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: netnography Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Robert V. Kozinets is held in this line. The basis is five independent secondary sources that agree on the core (the Kozinets 2002 procedure and ethics rules as reported in two methods records; Kozinets' "Marketer's Secret Weapon" white paper's six steps; Jeacle 2021 on netnography in qualitative research; the community selection criteria and member types as reported by Dyer and the Koji methods guide; the Edgepedia and Evidano reference records), read first hand on 2026-12-20 and recorded in source-gate.md. Every framework element in this skill is SECONDARY, and no run contains a quotation attributed to Kozinets. The custody research Doc for this line was a blank study template with an empty Sources folder, recorded in source-gate.md.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a cultural interpretation of one named online community for one research question: the criteria-checked community choice and stance, the ethics record, the three data types with counts and period, themes traced to material with member types distinguished, the interpretation with observation and interpretation separated, member check results or their recorded absence, and the next checks. It does not enter a community covertly or under a false identity, does not quote a member without permission, does not generalise from the community to a market, and does not choose a product, a price, or a campaign; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the period extension, missing data gathering, and member checking the framework itself calls for. Master section 7.1 adds one AID extension, the own-community small mode, marked [AID] there and in the Procedure below: it scopes the study to a community the reader already legitimately reads or belongs to and a stated short period, and keeps the ethics core and every other check in this skill unchanged. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody Doc was a blank template and its Sources folder was empty). Kozinets (2002), "The Field Behind the Screen", Journal of Marketing Research, Kozinets (2010), "Netnography: Doing Ethnographic Research Online", and the later editions are the framework's own works and are cited as lineage only; none was read in this line and no page in any of them is claimed from first-hand reading. Page locators appearing in the build records (2002 pp. 62, 64, 65; 2010 p. 89) are locators inside the secondary records' quotations and reports. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or practice figure, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Counts in a run are counts of the collected corpus only, never population shares, and no run certifies compliance with a platform's terms it has not checked.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Netnography** (`netnography`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Interpret the culture of one online community for a research question, after Robert V. Kozinets, with ethics and member types recorded. Use for forums, groups and hashtags...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ Own-community small mode (Master section 7.1, [AID] extension): where the decide
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `netnography` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Netnography / ネットノグラフィー

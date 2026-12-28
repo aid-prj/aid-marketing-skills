@@ -1,20 +1,32 @@
 ---
 name: cynefin-problem-routing
 legacy_id: SK-RP-004
-version: "1.0.2"
+version: "1.0.3"
 description: "Classify an incoming business or marketing problem into Clear, Complicated, Complex, Chaotic, or Confused using Dave Snowden's Cynefin framework BEFORE entering Stage 0 root-cause diagnosis. Routes Clear and Complicated problems into Stage 0 (current-reality-tree, double-loop-learning, meadows-leverage-points), Complex problems into safe-to-fail probes (pdca-pdsa-cycle, pretotyping) before causal diagnosis, and Chaotic problems into immediate stabilization first."
 ---
 
 # Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification)
 
 ## F1 Header block
-Skill ID: SK-RP-004 | Skill: Cynefin Problem Routing (Dave Snowden, Cynefin Framework) | Author credit: David J. Snowden and Mary E. Boone, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable Pre-Stage 0 problem-type classification and routing for any organization, brand, or Japanese corporate in-house marketing team.
+Skill ID: this skill | Skill: Cynefin Problem Routing (Dave Snowden, Cynefin Framework) | Author credit: David J. Snowden and Mary E. Boone, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable Pre-Stage 0 problem-type classification and routing for any organization, brand, or Japanese corporate in-house marketing team.
 Scope statement: this skill produces only the Cynefin domain classification and Pre-Stage 0 routing decision specified at F3. It serves as the Pre-Stage 0 domain-classification gate in Chain 1 (and as a fast-pass confirmation step in Chain 10 when invoked after front-door-triage R1). When invoked from `front-door-triage` R1 with `chain_id: C10` (live crisis or sudden competitive threat), inherit the R1/R2 domain in 1 line and hand off to `incident-fact-base` without re-asking Field 2. Its job is to prevent applying linear cause-and-effect root-cause trees to Complex or Chaotic problems where linear causality does not hold. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] David J. Snowden and Mary E. Boone, "A Leader's Framework for Decision Making," Harvard Business Review (November 2007), and Dave Snowden / The Cynefin Company sensemaking literature defining the five Cynefin domains (Clear, Complicated, Complex, Chaotic, and Confused) and their decision modes. [AID] the Pre-Stage 0 Chain 1 routing rules mapping Clear and Complicated to Stage 0, Complex to safe-to-fail probes (pdca-pdsa-cycle, pretotyping), and Chaotic to immediate stabilization are AID design choices, labelled as such and never presented as Snowden's doctrine.
 - Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred. When cause-and-effect evidence is too thin to classify honestly, classify as Confused rather than guessing a domain.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification)** (`cynefin-problem-routing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Classify an incoming business or marketing problem into Clear, Complicated, Complex, Chaotic, or Confused using Dave Snowden's Cynefin framework BEFORE entering Stage 0...):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

@@ -1,7 +1,7 @@
 ---
 name: rfm-segmentation
 legacy_id: rfm-segmentation
-version: "0.1.7"
+version: "0.1.8"
 description: "Group existing customers by how recently, how often and how much they buy, and decide whom to contact. Use when a shop has a customer or sales list."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the line's custody research Doc was a blank template and its Sources folder was empty). Framework lineage as reported by the basis: direct mail and catalogue practice; Connie Bauer's 1988 purchase model in print; Arthur Hughes, Strategic Database Marketing (1994), the best-known textbook form, not read in this line; Bult and Wansbeek, "Optimal Selection for Direct Mail", Marketing Science 14(4), 1995, the profit-based formalization, not read in this line. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or tool material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No response rate, threshold, or segment share from any documented cohort (including the CDNOW figures in the Master) is ever stated in a run as an expectation for the run's own base; the only numbers in a run are that base's own record.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **RFM Segmentation / Analysis** (`rfm-segmentation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Group existing customers by how recently, how often and how much they buy, and decide whom to contact. Use when a shop has a customer or sales list):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

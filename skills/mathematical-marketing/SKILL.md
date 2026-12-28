@@ -1,19 +1,30 @@
 ---
 name: mathematical-marketing
-legacy_id: FW-SC-017
-version: "0.1.4"
+version: "0.1.5"
 description: "Work out where growth can come from through preference, awareness and distribution, after Tsuyoshi Morioka and Seiki Imanishi, with a demand forecast. Use when a business can estimate its market and wants numbers behind its strategy."
 ---
 
 # Katana, Mathematical Marketing
 
 ## F1 Header block
-FW ID: FW-SC-017 | Framework: Mathematical Marketing (Katana, Morioka Methods) | Author credit: Morioka Tsuyoshi and Imanishi Seiki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-017 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: mathematical-marketing | Framework: Mathematical Marketing (Katana, Morioka Methods) | Author credit: Morioka Tsuyoshi and Imanishi Seiki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: mathematical-marketing Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text is held. This skill rests on cross-checked secondary sources recorded in source-gate-v2.md (Nikkei Business feature and interview; Nikkei BOOK Plus excerpt of Nakayama Reiko, Nikkei BP 2024; HONE and BookDrip accounts of Morioka and Imanishi 2016; a practitioner application). Nothing in this skill is presented as the authors' verbatim words, Katana's proprietary formulas are not held and are never reconstructed, and the makers' reported forecast accuracy figures are never promised to a reader.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a mathematical marketing strategy for one named business in one named market, specified at F3. It reads the market structure, separates preference, awareness, and distribution or distance, names one gravity point, sets a wide strategic target with a core target as spending order only, builds in the order WHO, WHAT, HOW, and states a demand forecast with its verification cycle. It does not produce advertising executions, pricing decisions, or product plans as its output; it does not teach Katana's undisclosed formulas; it never promises a forecast accuracy or a sales result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the counts, observations, and forecast checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate-v2.md. Primary identified, not held: Morioka Tsuyoshi and Imanishi Seiki, 『確率思考の戦略論 USJでも実証された数学マーケティングの力』, KADOKAWA, 2016, ISBN 9784041041420; title, authors, publisher, date, ISBN, publisher summary, and table of contents verified from the publisher and bookseller record on 2026-12-20; full text not read. Evidence labels: [A] a held primary (none in this line), [C] a documented case in a source, [I] interpretation, [P] named published secondary material, [AID] local design choice. Every framework element in this skill is [P]. Absent evidence is written "not supplied", in Japanese reader text as わからない, never filled in. No proprietary formula, accuracy figure, or sales result for the reader's business is stated by any run; figures in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Katana, Mathematical Marketing** (`mathematical-marketing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work out where growth can come from through preference, awareness and distribution, after Tsuyoshi Morioka and Seiki Imanishi, with a demand forecast. Use when a business can...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Define the market as consumers buy it, and state the evoked set and the business
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `mathematical-marketing` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Mathematical marketing / 数学マーケティング

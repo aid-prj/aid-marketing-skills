@@ -1,19 +1,30 @@
 ---
 name: how-brands-grow
-legacy_id: FW-SC-024
-version: "0.1.4"
+version: "0.1.5"
 description: "Choose a growth route from the laws in Byron Sharp's How Brands Grow: more buyers, mental and physical availability. Use for widely sold brands, or when someone wants to grow by loyalty alone."
 ---
 
 # How Brands Grow laws
 
 ## F1 Header block
-FW ID: FW-SC-024 | Framework: How Brands Grow laws (mental and physical availability, penetration over loyalty, double jeopardy, duplication of purchase) | Author credit: Byron Sharp and the Ehrenberg-Bass Institute, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-024 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: how-brands-grow | Framework: How Brands Grow laws (mental and physical availability, penetration over loyalty, double jeopardy, duplication of purchase) | Author credit: Byron Sharp and the Ehrenberg-Bass Institute, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: how-brands-grow Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primaries, the Ehrenberg-Bass Institute's own published works read first hand locally (How B2B Brands Grow compendium; How B2B Tech Brands Grow; Romaniuk and Sharp 2004; Romaniuk, Sharp and Ehrenberg 2007; Romaniuk, Sharp, Paech and Driesener 2004). The book How Brands Grow (Oxford University Press, 2010) is NOT held and no element of this skill rests on it, on its tables, or on any secondary summary.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a growth route decision for one named brand in one defined category, specified at F3. It diagnoses penetration and loyalty in penetration order, judges Double Jeopardy and Duplication of Purchase, audits mental and physical availability separately, names exclusions, and sets evidence steps for unconfirmed values. It does not write advertising copy, set prices, design products, or forecast sales. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions, counts, and availability checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pins: How B2B Brands Grow (Ehrenberg-Bass Institute compendium, local PDF, chapters by Sharp; Romaniuk; Romaniuk, Dawes and Faghidno); How B2B Tech Brands Grow (Yueh, foreword by Hartnett, local PDF); Romaniuk and Sharp, Marketing Theory 4(4), 2004, pp. 327 to 342; Romaniuk, Sharp and Ehrenberg, Australasian Marketing Journal 15(2), 2007; Romaniuk, Sharp, Paech and Driesener, Australasian Marketing Journal 12(3), 2004. Evidence labels: [A] a pinned held source, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material (the publisher's book record only, carrying no framework rule), [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 未確認, never filled in. No numeric threshold, growth rate, or effect size for these laws is supplied as a universal value by the pinned sources, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **How Brands Grow laws** (`how-brands-grow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose a growth route from the laws in Byron Sharp's How Brands Grow: more buyers, mental and physical availability. Use for widely sold brands, or when someone wants to grow...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

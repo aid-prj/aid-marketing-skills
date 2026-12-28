@@ -1,19 +1,30 @@
 ---
 name: seven-ps-of-services
-legacy_id: FW-SC-022
-version: "0.1.4"
+version: "0.1.5"
 description: "Audit a service on product, price, place, promotion, people, process and physical evidence, after Booms and Bitner, and find where they contradict each other. Use for shops, clinics, schools and other services."
 ---
 
 # 7Ps (extended marketing mix for services)
 
 ## F1 Header block
-FW ID: FW-SC-022 | Framework: 7Ps, the extended marketing mix for services (Booms and Bitner, 1981) | Author credit: Bernard H. Booms and Mary Jo Bitner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-022 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: seven-ps-of-services | Framework: 7Ps, the extended marketing mix for services (Booms and Bitner, 1981) | Author credit: Bernard H. Booms and Mary Jo Bitner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: seven-ps-of-services Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The primary chapter (Booms and Bitner, "Marketing Strategies and Organization Structures for Service Firms", in Donnelly and George (eds), Marketing of Services, American Marketing Association, 1981, pp. 47-51) is not held and was not lawfully retrievable in full. This skill rests on the cross-checked secondary record pinned in the Master (Goi 2009 and 2005 reviews; Ophthalmology Times 2005; Zeithaml, Bitner and Gremler textbook lineage; corroborating summaries). No element is presented as the authors' verbatim words, and no direct quote from the chapter is used.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a seven element audit of one named service offer, specified at F3. It states each element as the customer meets it, finds where elements contradict each other, checks every promise against the people, the delivery sequence, and the tangible clues, and names at most 3 evidenced priority changes. It does not choose target customers or a position; it does not write advertising copy or set prices by formula; it does not design HR policy, a servicescape study, a service blueprint, or a satisfaction survey; it adds no eighth P. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the element checks, observations, and contradiction decisions the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: the framework of Booms and Bitner (1981) as carried by the cross-checked secondaries listed in the Master source gate record (source-gate-v2.md, S1 to S4). Evidence labels: [A] a held primary (none in this line; the label is never used for framework content), [C] a documented case in a source (none supplied), [I] interpretation, [P] named practitioner material, [AID] local design choice, SECONDARY for framework content resting on the cross-checked record. Absent evidence is written "not supplied", in Japanese reader text as 未確認, never filled in. The three additions' original 1981 names are Participants, Physical Evidence, and Process of Service Assembly; the modern labels People, Process, Physical Evidence are used, with the originals recorded. No weights, scores, or thresholds across the seven elements are supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **7Ps (extended marketing mix for services)** (`seven-ps-of-services`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit a service on product, price, place, promotion, people, process and physical evidence, after Booms and Bitner, and find where they contradict each other. Use for shops,...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the service offer and the decider; confirm the offer is a service (an encou
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `seven-ps-of-services` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** 7 Ps of services / サービスの7P

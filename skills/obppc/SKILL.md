@@ -1,14 +1,13 @@
 ---
 name: obppc
-legacy_id: FW-OP-010
-version: "0.1.5"
+version: "0.1.6"
 description: "Plan a product range by occasion, brand, package, price and channel (OBPPC), after The Coca-Cola Company. Use when the same product sells in different places, sizes and moments."
 ---
 
 # OBPPC
 
 ## F1 Header block
-FW ID: FW-OP-010 | Framework: OBPPC (Occasion, Brand, Package, Price, Channel) | Author credit: The Coca-Cola Company origin, Coca-Cola Hellenic (2011), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.4 | Master: FW-OP-010 Master v1.1 (v1.0 settled 2026-12-20; presentation amendment 2026-12-21); upload owed) | Master template of record: Framework Study Master v1.4.
+Canonical slug: obppc | Framework: OBPPC (Occasion, Brand, Package, Price, Channel) | Author credit: The Coca-Cola Company origin, Coca-Cola Hellenic (2011), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.4 | Master: obppc Master v1.1 (v1.0 settled 2026-12-20; presentation amendment 2026-12-21); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the architecture decision specified at F3. The Master limits the framework to landing an existing portfolio strategy as a range: for each consumption occasion, the relevant brand in the appropriate package at the right price in the target channel, with every demand space classified. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: MIXED. The defining sentence and the expansion are held primary (Coca-Cola Hellenic, 2011 Annual Report, quoted short with locators); everything else is SECONDARY paraphrase from the cross-checked record in the lane source gate record.
 
@@ -16,6 +15,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: held primary, Coca-Cola Hellenic Bottling Company, 2011 Annual Report, quotes Q1 to Q3 only, locators in the lane source gate record. Secondary record S-A to S-G for the grid method and working rules, paraphrase level, every element marked SECONDARY.
 - Evidence labels: [A] verified author statement from the held primary, [C] source case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator in the Master.
 - Absent evidence is written "not supplied", never filled in. Variants V1 (Package and Price order) and V2 (one secondary expansion without Occasion) stay variants. No sales, share, or profit result for a case is ever promised. The RGM Academy simulator figures are never used. No wording from any secondary source is ever presented as a quote.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **OBPPC** (`obppc`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan a product range by occasion, brand, package, price and channel (OBPPC), after The Coca-Cola Company. Use when the same product sells in different places, sizes and moments):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -32,7 +43,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [AID] Example=Blank template | Decision=supply | Grid=supply | Occasion=supply | Brand=supply | Pack=supply | Price=supply | Channel=supply | Check=supply | Exclusions=supply | LedgerAndReview=supply
 [AID] Item=Decision trail | Value=Keep the architecture decision first. The occasion is defined tightly or the space is HOLD. A new pack is never costless: its cost side is stated or written not supplied. An overlap is named as a cost, never counted as coverage. Every figure that comes from the secondary record is marked SECONDARY in this framework layer.
 出典行：最後に次の1行をそのまま書く。
-出典：FW-OP-010 OBPPC（The Coca-Cola Company 起源、Coca-Cola Hellenic、2011）。定義は保持した一次資料（Coca-Cola Hellenic 年次報告書、2011）により、それ以外の要素は二次資料に基づく（SECONDARY）。
+出典：obppc OBPPC（The Coca-Cola Company 起源、Coca-Cola Hellenic、2011）。定義は保持した一次資料（Coca-Cola Hellenic 年次報告書、2011）により、それ以外の要素は二次資料に基づく（SECONDARY）。
 <!-- END OUTPUT SPEC -->
 The ten fields are produced in the block's order: Architecture decision; Demand space grid; Occasion assignment; Brand assignment; Pack assignment; Price assignment; Channel assignment; Overlap, white space and cost check; Exclusions; Evidence ledger and review trigger; and the credit line as the output's last element of the framework layer, character exact. Where the F3-A trigger holds (the brief's portfolio is a single brand), the small-portfolio form at F3-A replaces the presentation of the Brand, Pack, Price and Channel assignment fields and compresses the Evidence ledger as it specifies; every classification and check is unchanged, and the credit line stays last and character exact.
 
@@ -134,8 +145,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 Occasion: a specific consumption moment, defined tightly (held primary for the defining sentence; working rule SECONDARY). Brand: the one brand in the portfolio that best serves the occasion (SECONDARY). Pack: the format and size that fit the occasion, existing or new (SECONDARY). Price: the price point the occasion tolerates, read coherently per unit across the grid (SECONDARY). Channel: where the consumer buys for this occasion, with its shopping mission (SECONDARY). Demand space: one occasion by channel cell (SECONDARY). White space: demand exists, portfolio absent (SECONDARY). Overlap: two of your own packs doing one job in one space (SECONDARY). No viable demand: no realistic opportunity in that space (SECONDARY).
 
 ## Changelog
-- v0.1.0 (2026-12-20): first compiled skill for FW-OP-010, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
-- v0.1.1 (2026-12-21, value fix lane 2): built against Master v1.1. F3-A added, carrying Master section 2S-A verbatim (the small-portfolio form for a single-brand portfolio); F4 gains INV7 verbatim; F3 and F8 note the form. No field, classification, check, exclusion, or credit line is changed. Fidelity verdict: a working file.
+- v0.1.0 (2026-12-20): first compiled skill for obppc, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
+- v0.1.1 (2026-12-21, value fix track 2): built against Master v1.1. F3-A added, carrying Master section 2S-A verbatim (the small-portfolio form for a single-brand portfolio); F4 gains INV7 verbatim; F3 and F8 note the form. No field, classification, check, exclusion, or credit line is changed. Fidelity verdict: a working file.
 
 Signed: AID
 ---
@@ -146,7 +157,7 @@ Signed: AID
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `obppc` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** OBPPC (occasion, brand, pack, price, channel) / OBPPC（場面・ブランド・容器・価格・売り場）
