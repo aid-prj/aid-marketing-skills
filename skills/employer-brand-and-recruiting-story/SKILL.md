@@ -1,7 +1,7 @@
 ---
 name: employer-brand-and-recruiting-story
 legacy_id: employer-brand-and-recruiting-story
-version: "1.0.1"
+version: "1.0.2"
 description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown."
 ---
 
@@ -43,11 +43,11 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 3. **採用ストーリー設計＆接点別メッセージプロトタイプ**:
    - 認知 -> 興味 -> 応募検討 -> 面接 -> 内定承諾の5接点ごとに「候補者の不安」「伝えるべき事実とストーリー」「すぐ試せる文面プロトタイプ（採用ページ見出し・スカウト導入・面接官の語り出し）」。
 4. **社内チーム実践ワークショップ課題（研修モジュール兼用）**: マーケ・人事・現場社員が合同で90分で自社採用ストーリーを磨き上げるミニ演習手順。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `employee-narrative-interview-and-credo`・`corporate-slide-deck-architecture-and-design`（採用説明資料化）・`sns-pr-program-design` への引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `employee-narrative-interview-and-credo`・`corporate-slide-deck-architecture-and-design`（採用説明資料化）・`sns-pr-program-design` への引き継ぎブロック。会社説明会スライド等の採用スライドを出力する場合は、配布前に必須ゲートとして `slide-quality-review-simulator-ja`（`合格`まで修正）と `readable-slide-design-check` を実行する。
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `capability-curriculum-design`, `brand-purpose-and-vision-design`, `employee-narrative-interview-and-credo`
-- **Outbound to**: `corporate-slide-deck-architecture-and-design`, `sns-pr-program-design`, `employee-narrative-interview-and-credo`, `one-page-memo`
+- **Outbound to**: `corporate-slide-deck-architecture-and-design`, `slide-quality-review-simulator-ja` (mandatory pre-delivery gate for recruiting slides), `readable-slide-design-check`, `sns-pr-program-design`, `employee-narrative-interview-and-credo`, `one-page-memo`
 - **Revision loop stop rule**: Limit revision loops with `employee-narrative-interview-and-credo` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
@@ -118,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.2 (2026-12-28)**: wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate whenever producing recruiting or company-briefing slides.
 - **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 

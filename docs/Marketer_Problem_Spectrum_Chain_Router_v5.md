@@ -521,15 +521,16 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 - **C6 Stage 9 queue:** weekly-social-content-loop supplies the weekly slot plan before packet assembly; after owner approval, cleared items go to scheduled-queue-qa.
 - **Language rule:** native Japanese copy QA uses line-editing-ja and fact-checking-ja (Japanese writing branch, merge before or with the suite). The English-scoped pair is reserved for English written by Japanese writers.
 
-### 4A.2 Universal executive slide deck pair (2 skills)
+### 4A.2 Universal executive slide deck trio (3 skills)
 
 | Skill | Role |
 |---|---|
 | corporate-slide-deck-architecture-and-design | Designs the logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing deck |
-| readable-slide-design-check | Paired acceptance gate (PASS / FIX / HOLD; a Markdown-only packet can receive logic pass with visual check pending) |
+| slide-quality-review-simulator-ja | Mandatory pre-delivery simulated Japanese executive presentation craft reviewer (`合格` / `要修正` / `差し戻し`, 7-dimension 35-point rubric, Before -> After tear-down; loop until `合格` or `論理合格・描画後確認待ち` before export) |
+| readable-slide-design-check | Paired deterministic visual/readability acceptance gate (PASS / FIX / HOLD; final rendered verification after visual export) |
 
 - **Universal handoff sources:** one-page-memo (locked Field 9 memo), ficc-strategy-quadrant (locked text output), boss-agreement-kit, and corporate-managing-up-and-alignment. presenting-results and sales-marketing-handoff-alignment are optional inbound sources.
-- **Order:** locked source -> corporate-slide-deck-architecture-and-design -> readable-slide-design-check -> executive or ringi distribution.
+- **Order:** locked source -> corporate-slide-deck-architecture-and-design -> slide-quality-review-simulator-ja (mandatory pre-delivery gate; fix and re-run until `合格` / `論理合格・描画後確認待ち`) -> readable-slide-design-check -> executive or ringi distribution.
 - **Readiness rule:** only a locked one-page-memo whose readiness verdict is READY FOR DECISION MEETING or READY FOR BOSS-AGREEMENT-KIT ATTACHMENT becomes a formal deck. A provisional preview or HOLD memo yields only a bannered provisional deck skeleton, and formal ringi use waits for memo lock.
 - **Chain placement:** C1 decision exit (post-approval), C9 approval and negotiation gate, C11 results and budget defense. C13, C14, and C15 use the same pair whenever their exit packs go to an executive meeting as slides.
 
@@ -559,7 +560,7 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 | Internal brand, purpose, or vision not reaching employees | C13 (row 10A) |
 | Marketing organization, brand management system, or leader advisory | C14 (row 10B) |
 | Marketing capability building, training program, or subsidy document preparation | C15 (row 10C) |
-| Executive or ringi slide deck after a locked memo or approval | Not a route: the owning chain hands the locked source to corporate-slide-deck-architecture-and-design, then readable-slide-design-check |
+| Executive or ringi slide deck after a locked memo or approval | Not a route: the owning chain hands the locked source to corporate-slide-deck-architecture-and-design, then mandatory pre-delivery gate slide-quality-review-simulator-ja, then readable-slide-design-check |
 | Social posts, images, carousels, or short vertical video inside a campaign or content plan | Not a route: C5 Stage 6 or C6 Stage 9 calls the social execution output suite |
 
 ## 6. Chain Verification Protocol (unchanged from v1, with one clarification)
@@ -780,7 +781,7 @@ The eleven v1 scenarios are unchanged. Expected router results are restated agai
 | C14 skills (6): marketing-capability-maturity-assessment, marketing-organization-operating-model-design, brand-management-role-and-process-design, marketing-leader-advisory-brief, marketer-development-plan, brand-management-skill-transfer-plan, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C14; marketing-capability-maturity-assessment shared with C15 Stage 1 |
 | C15 skills (7): capability-curriculum-design, practice-exercise-and-feedback-kit, employer-brand-and-recruiting-story, sns-pr-program-design, agency-upstream-capability-curriculum, brief-response-proposal-practice, training-subsidy-document-checklist, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C15 |
 | Social execution output suite (5): social-execution-packet-spec v1.0.2, social-native-post-and-caption-writing v1.0.2, social-image-and-carousel-packet v1.0.1, short-form-vertical-video-packet v1.0.1, generated-asset-acceptance-check v1.0.2 | Built, branch only | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
-| corporate-slide-deck-architecture-and-design v1.0.1, readable-slide-design-check | Built, branch only (architecture skill); readable-slide-design-check paired gate | Section 4A.2, C1, C9, C11, C13 to C15 |
+| corporate-slide-deck-architecture-and-design v1.0.2, slide-quality-review-simulator-ja v1.0.0, readable-slide-design-check v1.0.2 | Built; mandatory 3-stage executive slide deck trio | Section 4A.2, C1, C9, C11, C13 to C15, all slide outputs |
 | one-page-memo v1.0.5, ficc-strategy-quadrant v1.3.10 | Built, branch only | C1, slide deck inbound |
 | corporate-managing-up-and-alignment | Built, branch only | C1 Stage 0S formal sign-off, slide deck inbound, C13, C14 |
 | article-outline-ja v1.0.1 | Built, branch only | C6 Stage 5 |

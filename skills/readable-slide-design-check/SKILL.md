@@ -1,14 +1,14 @@
 ---
 name: readable-slide-design-check
 legacy_id: SK-EX-READABLE-SLIDES
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for finished corporate marketing slides. Enforces Logical Structure First (horizontal storyline test, vertical proof test, standalone page test) before auditing all 6 visual craft principles (logic-matched layouts with so-what callouts, 1 message + evidence on same page, fair charts and number honesty, max 4 colors + single-hue hierarchy, mode-matched density, visible grouping and Japanese typography/overflow check) plus anti-slop layout inspection."
 ---
 
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)
 
 ## F1 Header block
-Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
+Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
 Scope statement: this skill inspects finished slides (rendered pages, exported images/PDFs, or structured slide copy/layout drafts) and issues one deterministic verdict: `PASS`, `FIX`, or `HOLD`, accompanied by a Slide-by-Slide Defect Log. It is strictly model-agnostic and tool-agnostic: it evaluates finished slide logic and visual craft regardless of which presentation editor or AI workflow produced them. It enforces Logical Structure First, Visuals Second as a hard gate: visual craft checks never rubber-stamp a deck whose storyline has logical leaps, topic-only titles, or misleading charts. It does not rebuild the entire deck from scratch (structural rebuilds route back to `corporate-slide-deck-architecture-and-design`) and does not replace legal/compliance review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -159,7 +159,7 @@ Every audit output MUST contain:
 - Never expose internal self-check notes, raw framework IDs, or personal/client/vendor names in user-facing output.
 
 ## F12 Custody
-- Owned and maintained by AID under the corporate marketing execution skill suite. Serves as the mandatory acceptance gate paired with `corporate-slide-deck-architecture-and-design`.
+- Owned and maintained by AID under the corporate marketing execution skill suite. Serves as the mandatory deterministic visual/readability acceptance gate paired with `corporate-slide-deck-architecture-and-design` and `slide-quality-review-simulator-ja` (order: `corporate-slide-deck-architecture-and-design` -> `slide-quality-review-simulator-ja` -> `readable-slide-design-check`).
 
 ## Procedure
 1. **Confirm Reading Mode (or set Provisional Mode)**: identify Projected/Live, Read-Ahead/Approval, or Executive mode (max 3 to 4 plain-Japanese questions if unclear, otherwise state Provisional Mode).
@@ -177,6 +177,7 @@ Every audit output MUST contain:
 - Pre-Distribution Finishing Checklist
 
 ## Changelog
+- v1.0.2 (2026-12-28): Wired `slide-quality-review-simulator-ja` as the mandatory upstream simulated executive review gate in the universal executive slide deck trio (`corporate-slide-deck-architecture-and-design` -> `slide-quality-review-simulator-ja` -> `readable-slide-design-check`).
 - v1.0.1 (2026-12-28): Polish pass. Restored legacy_id SK-EX-READABLE-SLIDES; aligned the question cap to 3 to 4 questions per turn; added Dual-Layer Display Rule with plain-Japanese audit labels and optional English metadata footer; added `描画後確認` status for rendered-only Gate B checks and the `論理合格・描画後確認待ち` verdict for Markdown-only packet audits.
 - v1.0.0 (2026-12-28): Upgraded from v0.2.1 Draft to v1.0.0 production acceptance gate. Removed all personal names, creator handles, and tool/vendor lock-in; added hard Logical Structure First gating (horizontal storyline, vertical proof, standalone page test); baked in all 6 visual craft principles, anti-slop layout inspection, deterministic `PASS` / `FIX` / `HOLD` rubric, 4-bucket Slide-by-Slide Defect Log, and dual-mode Markdown-first output.
 - v0.2.1 (2026-12-21): Draft preparation, typography/layout rules, and finishing checks.

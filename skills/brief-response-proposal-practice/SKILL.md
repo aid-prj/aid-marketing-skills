@@ -1,7 +1,7 @@
 ---
 name: brief-response-proposal-practice
 legacy_id: brief-response-proposal-practice
-version: "1.0.1"
+version: "1.0.2"
 description: "Provides a hands-on practice kit for writing crystal-clear 1-page marketing briefs and rigorously evaluating/refining strategic proposal responses using a structured Brief Rubric, Proposal Critique Scorecard, and Red-Team Drills in Japanese Markdown."
 ---
 
@@ -44,11 +44,11 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 表形式（評価軸：課題理解の深さ／戦略の一貫性／顧客証拠の妥当性／ブランド整合性／実行現実性／計測・撤退設計 × 判定 × 具体的な差し戻し質問）。
 4. **実践レッドチーム演習ドリル（45分ミニ演習）**:
    - よくある「見栄えは良いが中身が薄い提案」に対し、受講者が15分で3つの鋭い質問と改善指示（残す点／削る点／補う根拠）を書く演習キット＋模範講評。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実務提案を経営合意資料へ仕上げる場合は `one-page-memo`・`corporate-slide-deck-architecture-and-design`・`readable-slide-design-check` へ渡す引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実務提案を経営合意資料へ仕上げる場合は `one-page-memo`・`corporate-slide-deck-architecture-and-design`・`readable-slide-design-check` へ渡す引き継ぎブロック。 提案スライドを書き出す・提出する場合は、必須ゲートとして `slide-quality-review-simulator-ja`（`合格`になるまで修正ループ）および `readable-slide-design-check` を通過させる。
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `agency-upstream-capability-curriculum`, `capability-curriculum-design`, `account-planning`, `brand-management-skill-transfer-plan`
-- **Outbound to**: `one-page-memo`, `corporate-slide-deck-architecture-and-design`, `readable-slide-design-check`, `boss-agreement-kit`
+- **Outbound to**: `one-page-memo`, `corporate-slide-deck-architecture-and-design`, `slide-quality-review-simulator-ja` (mandatory pre-delivery gate for proposal decks), `readable-slide-design-check`, `boss-agreement-kit`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -118,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.2 (2026-12-28)**: wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate for all proposal deck deliverables.
 - **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
