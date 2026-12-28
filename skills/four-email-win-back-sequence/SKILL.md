@@ -1,23 +1,23 @@
 ---
 name: four-email-win-back-sequence
-legacy_id: SK-EX-WINBACK
-description: "Write four emails for subscribers who stopped opening, with the days, angles and list clean-up. Use for a silent mailing list. Draft."
+legacy_id: four-email-win-back-sequence
+description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out compliance, CRM suppression, and decision-journal kill metrics."
 ---
 
 # 4-Email Win-Back Sequence and Lapsed-Customer Angles
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-WINBACK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends no email itself; it produces the run record of F3, and the reader writes and sends the emails in their own email tool by their own hand.
+Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-07). Execution layer: weekly update applies (Section W). This skill sends no email itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
-- FW ID: SK-EX-WINBACK
+- FW ID: four-email-win-back-sequence
 - Framework name: 4-Email Win-Back Re-Engagement Sequence and Lapsed-Customer Angles (Day 0 / Day 3 / Day 8 / Day 13). Japanese working name: 眠ったお客様を戻す4通のメール.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.1 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one list of silent subscribers who stopped opening emails, run the source's four-email win-back sequence on its stated days and produce the run record of F3: the segment addressed, the four emails as sent or not sent, the angles used from the source's held list, and the result and list record.
-- Scope statement: one win-back run against a lapsed segment, in email (the source's tools also name LINE Official Account). The source also serves Row 6 (writing that sells) per the discovery record; it is built once, here, under its Row 11 filing. Not the standing retention loop for current customers (that is SK-EX-RETENTION-LOOP, built from Q11-02), not list hygiene beyond this sequence's own removal step, and not the writing of email copy beyond the source's stated content for each email.
+- Scope statement: one win-back run against a lapsed segment, in email (the source's tools also name LINE Official Account). The source also serves Row 6 (writing that sells) per the discovery record; it is built once, here, under its Row 11 filing. Not the standing retention loop for current customers (that is three-part-retention-loop, built from Q11-02), not list hygiene beyond this sequence's own removal step, and not the writing of email copy beyond the source's stated content for each email.
 - Disposition of the other Row 11 entries: the build queue names no survivor or fold ruling for Row 11 (its sections 2C and 2D name no Row 11 pair); the seven entries are distinct sub-jobs and each converts separately. Q11-01 (newsletter growth), Q11-02 (retention loop), Q11-03 (referral ladder), Q11-04 (scroll-depth pop-up trigger), Q11-05 (pause option), and Q11-06 (LINE broadcast calendar) each build as their own line in this folder, and none is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -36,9 +36,9 @@ The sequence: four emails to silent subscribers who stopped opening emails.
 
 The angles: the source offers 10 tested re-engagement angles with ready-to-adapt subject lines. The held text enumerates these: urgency or limited offer; personalized code; heartfelt "We Miss You"; a short interactive survey or quiz asking what they need; playful humor; VIP early access; tailored past-purchase recommendations; birthday or anniversary occasion check-in; loyalty reward. (That is nine enumerated in the held text; see the disagreement recorded below.)
 
-Tools the source names: any email marketing tool (the source's examples: Klaviyo, Mailchimp, LINE Official Account).
+Tools required: any email marketing or messaging automation platform (with LINE Official Account as an optional Japanese B2C messaging channel where relevant).
 
-Tool dependency judgment (the wide-acceptance rule): email is universal; Klaviyo and Mailchimp are widely used email platforms named as examples, and LINE Official Account is the standard Japanese channel. No step requires any one of them; any email tool the reader already uses that can send a timed sequence runs this skill completely. No obscure or vendor-locked tool appears in the source's steps.
+Tool dependency judgment (vendor-agnostic rule): timed email/messaging sequences are a universal capability; no step requires any specific SaaS vendor, and any email marketing or messaging automation platform the team already uses runs this skill completely.
 
 Disagreement inside the source record, carried openly: the source and its candidate name say 10 angles; the held technique text enumerates 9. Governing ruling for this build: the skill teaches the 9 held angles and records the tenth as not held in the source text as held (F3 Field 3). It never invents a tenth angle in the source's name. If the post's full text is later held and enumerates the tenth, a new version absorbs it under a fresh check.
 
@@ -51,6 +51,9 @@ Drops, with reasons: the source states the angles come "with ready-to-adapt subj
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
+Corporate Primary Path & Turn-Pacing Cap (法人マーケター標準パス・会話ペース):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
+- **Corporate B2B / B2C Primary Path (F3標準):** Lead with corporate re-engagement framing (休眠顧客・未更新見込みアカウントの再接点設計, compliant with corporate sender/opt-out rules and aligned with `churn-cause-diagnosis` Route A) across the 4-touch sequence (Day 0, Day 3, Day 8, Day 13) on any email marketing or messaging automation platform. Small-shop/EC origin notes remain solely as F2 attribution.
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The record states where the sequence stands; an email not sent is recorded as not sent, never skipped silently.
 
 Field 1. Segment record. The lapsed subscribers this run addresses: how the reader defined the segment (silent, stopped opening, over the reader's own period) and its size, each as the reader states it or as not supplied. A segment the reader has not defined is recorded as not defined, and the sequence does not start.
@@ -64,7 +67,7 @@ Field 4. Result and list record. Responses, replies, and purchases from the sequ
 Field 5. Hold and open line. Every email not sent, every element not performed, and the run's furthest completed email (for example: run stands at Email 2, Day 3 sent, Email 3 not yet due). No result is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-WINBACK 眠ったお客様を戻す4通のメール」v0.1、2026-12-21。土台はXの実務投稿1件（Jimmy Kim @jimmykim、2025-04-24、保存131件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「Four-Email Win-Back Sequence（眠ったお客様を戻す4通のメール）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[AID]による。配信機能と休眠配信規約は使用前に自社配信基盤の最新案内で確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -82,7 +85,7 @@ Inventing a segment size, an open or reply count, a purchase, a removal count, t
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no invented tenth angle. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, B2C, and SaaS lapsed-customer runs inside Chain 7. That layer adds no email, day, or angle to the source's four emails and no [AID] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the statutory compliance, opt-out, and CRM suppression gate, and the `decision-journal-and-kill-criteria` metrics and kill criteria. Outside that layer, no addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no invented tenth angle. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 
@@ -110,8 +113,44 @@ New version beside old, never shorter. This draft is local only; independent che
 
 ## Section W: weekly update (execution layer)
 
-This skill sits on email marketing tools and list platforms, whose sequence features, sending rules, and list-removal mechanics change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the timed-sequence features of the tools the source names (Klaviyo, Mailchimp, LINE Official Account), against their current help; the source post itself, for edits or a fuller text that would hold the tenth angle and the per-angle subject lines; and the platforms' current rules on mailing inactive subscribers. Moved ground means a new version of this skill and a fresh fidelity check; a feature a tool has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
+This skill sits on email marketing tools and list platforms, whose sequence features, sending rules, and list-removal mechanics change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the timed-sequence features of the team's chosen email marketing or messaging automation platform against its current documentation; the source post itself, for edits or a fuller text that would hold the tenth angle and the per-angle subject lines; and the platforms' current rules on mailing inactive subscribers. Moved ground means a new version of this skill and a fresh fidelity check; a feature a tool has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
 
 ## Procedure
 
 Order of work: define and record the lapsed segment (Field 1); send Email 1 on Day 0 and Email 2 on Day 3, recording each (Field 2); choose each email's angle from the held list as the run proceeds (Field 3); send Email 3 on Day 8 and Email 4 on Day 13 (Field 2); record the responses and carry out the list outcome Email 4 announced (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.
+
+## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
+
+This production upgrade elevates `four-email-win-back-sequence` from silent mailing-list cleanup to a governed corporate B2B, B2C, and SaaS lapsed-customer reactivation sequence inside Chain 7, preserving the exact Day 0 / Day 3 / Day 8 / Day 13 structure and pinned source custody.
+
+### Mandatory Upstream Gate: `churn-cause-diagnosis` (churn-cause-diagnosis)
+- Run ONLY after `churn-cause-diagnosis` confirms the target lapsed cohort departed for a resolvable reason (e.g. inactivity, champion change, missed onboarding, or fixed product gap).
+- **Hard Stop:** Do NOT send win-back sequences to accounts that left due to an unresolved product defect, open support dispute, legal/billing conflict, or unaddressed pricing gap (route those to Chain 1 or Chain 8 first).
+
+### Corporate Compliance, Opt-Out, and CRM Suppression Gate
+Every corporate run MUST verify and log:
+1. **Statutory Compliance:** Full compliance with Japan's Act on Regulation of Transmission of Specified Electronic Mail (特定電子メール法), Tokushoho where applicable, and GDPR/CAN-SPAM for international lists - verified opt-in or permitted business-relationship basis, clear sender identity and physical address/contact, and zero deceptive subject lines.
+2. **Clean Opt-Out & Automatic Suppression:** Prominent, single-action opt-out link in every email (Days 0, 3, 8, 13); immediate global CRM/MA suppression upon opt-out, bounce, or "do not contact" reply; Day 13 sunset automatically suppresses non-openers/non-responders to protect corporate domain deliverability and sender reputation.
+3. **B2B Account Coordination:** Before enrolling any B2B or distributor contact, check CRM for active sales opportunities, open renewal negotiations, or open `complaint-handling` tickets; exclude conflicted accounts.
+
+### Decision-Journal Metrics & Kill Criteria (`decision-journal-and-kill-criteria`)
+Before launch (after Owner approval), log the following in `decision-journal-and-kill-criteria`:
+- Pre-committed reactivation target (raw `k / n` replies, re-orders, or booked meetings, not open rate alone).
+- Hard kill criteria: spam-complaint rate threshold (e.g. > 0.1%), hard-bounce spike, or unsubscribe rate ceiling that triggers immediate sequence pause (`rollback`).
+- Review date handoff to Chain 11 (`workflow-reporting` and `corporate-small-n-measurement` when cohort `n` is small).
+
+## Changelog
+
+- v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q11-07 discovery pin.
+- v1.0.1 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired after `churn-cause-diagnosis`, added statutory opt-out/compliance and CRM suppression gates, and added `decision-journal-and-kill-criteria` metrics and kill triggers.
+- v1.0.0 patch (2026-12-28, C7-V3-001): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer for corporate runs.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.

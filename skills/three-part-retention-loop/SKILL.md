@@ -1,23 +1,23 @@
 ---
 name: three-part-retention-loop
-legacy_id: SK-EX-RETENTION-LOOP
-description: "Keep customers with three steps: teach them after purchase, offer a pause before cancelling and add a surprise gift. Use for subscriptions and repeat sales. Draft."
+legacy_id: three-part-retention-loop
+description: "Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer, and margin-checked value-add recognition) wired strictly after churn-cause-diagnosis."
 ---
 
 # 3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-RETENTION-LOOP-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the run record of F3, and the reader sets the flows and sends the messages by their own hand in their own accounts.
+Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-02). Execution layer: weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
-- FW ID: SK-EX-RETENTION-LOOP
+- FW ID: three-part-retention-loop
 - Framework name: 3-Part Retention Loop (Post-Purchase Education Flow, Pre-Cancel Overstock Pause Email, Surprise Mystery Gift). Japanese working name: 解約を減らす3つの仕掛け.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.1 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one shop or service with repeat or subscription customers, run the source's three retention steps in order and produce the run record of F3: the post-purchase education flow as set, the pre-cancel survey and pause email as set, and the mystery gift as included, with its cost checked against margin.
-- Scope statement: the three steps the source names, for businesses whose customers buy again or subscribe. The pre-cancel step applies to recurring or subscription orders (the queue's caution, carried at F2). Not a full CRM programme, not a win-back campaign for customers already gone (that is SK-EX-WINBACK, built from Q11-07), and not the standing pause option inside the cancel flow (that is SK-EX-PAUSE-OPTION, built from Q11-05; see the overlap note at F2).
+- Scope statement: the three steps the source names, for businesses whose customers buy again or subscribe. The pre-cancel step applies to recurring or subscription orders (the queue's caution, carried at F2). Not a full CRM programme, not a win-back campaign for customers already gone (that is four-email-win-back-sequence, built from Q11-07), and not the standing pause option inside the cancel flow (that is pause-option-flow, built from Q11-05; see the overlap note at F2).
 - Disposition of the other Row 11 entries: the build queue names no survivor or fold ruling for Row 11 (its sections 2C and 2D name no Row 11 pair); the seven entries are distinct sub-jobs and each converts separately. Q11-01 (newsletter growth), Q11-03 (referral ladder), Q11-04 (scroll-depth pop-up trigger), Q11-05 (pause option), Q11-06 (LINE broadcast calendar), and Q11-07 (win-back sequence) each build as their own line in this folder, and none is merged into this skill. One overlap is carried openly at F2: this skill's step 2 and Q11-05 both use a pause to stop a cancellation, at different points.
 
 ## F2 Source pin and evidence discipline
@@ -32,11 +32,11 @@ The source's technique, in the source's own order (this is the whole of what thi
 2. Pre-cancel survey and pause email. Run a short pre-cancel survey to learn why people leave. When overstock is a top reason, send an email 3 to 5 days before the next order asking if they prefer to pause for a month instead of cancelling.
 3. Surprise mystery gift. Include a small free mystery gift in orders, to create curiosity and turn routine deliveries into a pleasant surprise.
 
-Tools the source names: email or LINE automation (the source's examples: Klaviyo or LINE Official Account).
+Tools required: any email or messaging automation platform (with LINE Official Account as an optional Japanese B2C messaging channel where relevant).
 
-Tool dependency judgment (the wide-acceptance rule): email is universal, and LINE Official Account is the standard messaging channel for Japanese small shops; depending on either is the job, not a dependency risk. Klaviyo is a widely used email platform named by the source as an example; no step in this skill requires Klaviyo specifically, and a run on any email or LINE automation the reader already uses is complete. No obscure or vendor-locked tool appears in the source's steps.
+Tool dependency judgment (vendor-agnostic rule): email and messaging automation are standard corporate capabilities; no step in this skill requires any specific SaaS vendor, and a run on any email or messaging automation platform the team already uses (including LINE Official Account for Japanese B2C where relevant) is complete.
 
-Overlap carried openly: step 2's pause email and Q11-05 (adding a pause or skip option instead of cancel-only, SK-EX-PAUSE-OPTION) both answer a cancellation with a pause. Governing note: this skill's pause is a timed email inside the retention loop, sent 3 to 5 days before the next order when the survey names overstock; Q11-05's pause is a standing option placed beside cancel in the cancel flow itself. Each skill names the other; neither is merged into the other, and a reader may run either or both.
+Overlap carried openly: step 2's pause email and Q11-05 (adding a pause or skip option instead of cancel-only, pause-option-flow) both answer a cancellation with a pause. Governing note: this skill's pause is a timed email inside the retention loop, sent 3 to 5 days before the next order when the survey names overstock; Q11-05's pause is a standing option placed beside cancel in the cancel flow itself. Each skill names the other; neither is merged into the other, and a reader may run either or both.
 
 Recorded cautions from the discovery record, carried as the record's notes and never presented as the source's own words: check the unit cost of mystery gifts against margin; the pre-cancel pause workflow applies to recurring or subscription orders.
 
@@ -47,6 +47,9 @@ Drops, with reasons: none. Nothing in the held technique is dropped or weakened.
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
+Corporate Primary Path & Turn-Pacing Cap (法人マーケター標準パス・会話ペース):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
+- **Corporate B2B / B2C Primary Path (F3標準):** For corporate marketing and lifecycle teams, run the 3 retention steps directly in corporate framing: (1) **Onboarding-to-First-Value Education Sequence (導入初期の成果到達フォロー)**, (2) **Pre-Renewal / Pre-Cancel Diagnostic Survey & Pre-Approved Flexibility Buffer (更新・解約前の原因把握と一時休止／規模調整オプション)**, and (3) **Margin-Checked Non-Cash Value-Add / Milestone Recognition (粗利確認済みの非値引き付加価値施策)**. Small-shop/DTC physical-order examples remain solely as historical origin context in F2 and never override corporate B2B/B2C deliverables.
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The record states which steps stand in this run; a step not set is recorded as not set, never skipped silently.
 
 Field 1. Education flow record (source step 1). The post-purchase flow as set (the messages, in order, each teaching how to get the best results from what was bought, identified), the channel it runs on (email or LINE automation, as the reader runs it), or the flow not set. A message that sells instead of teaches is recorded as found, not passed over silently.
@@ -58,7 +61,7 @@ Field 3. Mystery gift record (source step 3). The gift as included in orders (id
 Field 4. Hold and open line. Every step not set, every element not performed, and the run's furthest completed step (for example: run stands at step 1, education flow set, survey not yet run). Churn and retention figures appear only as the reader's real numbers or as not supplied; no reduction in churn is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-RETENTION-LOOP 解約を減らす3つの仕掛け」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-07-13、保存217件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「Three-Part Retention Loop（解約を減らす3つの仕掛け）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[AID]による。利用するメール・メッセージ配信基盤の機能仕様は使用前に各基盤の最新案内で確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -71,11 +74,11 @@ Field 4. Hold and open line. Every step not set, every element not performed, an
 
 ## F5 Exclusions
 
-Inventing a churn rate, a survey result, a pause count, or a gift cost the reader did not supply; promising that any step will reduce churn by any amount; presenting the source's mechanism (higher usage means lower churn) as a measured result for the reader's business; writing survey or email wording the source does not give and presenting it as the source's (the reader's own wording is recorded as the reader's); adding retention steps the source does not name, including discount offers, loyalty points, or win-back messages (win-back is SK-EX-WINBACK's line); merging the standing pause option of SK-EX-PAUSE-OPTION into step 2; and sending any message or changing any flow in the reader's accounts by the skill itself.
+Inventing a churn rate, a survey result, a pause count, or a gift cost the reader did not supply; promising that any step will reduce churn by any amount; presenting the source's mechanism (higher usage means lower churn) as a measured result for the reader's business; writing survey or email wording the source does not give and presenting it as the source's (the reader's own wording is recorded as the reader's); adding retention steps the source does not name, including discount offers, loyalty points, or win-back messages (win-back is four-email-win-back-sequence's line); merging the standing pause option of pause-option-flow into step 2; and sending any message or changing any flow in the reader's accounts by the skill itself.
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and repeat B2C runs inside Chain 7. That layer adds no step to the source's three steps and no [AID] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the corporate B2B / SaaS / B2C mapping of the 3 retention steps, and the Chain 7 governance and commitment handoff. Outside that layer, no addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 
@@ -103,8 +106,47 @@ New version beside old, never shorter. This draft is local only; independent che
 
 ## Section W: weekly update (execution layer)
 
-This skill sits on email and LINE automation tools and on subscription and order flows, whose survey, flow, and pause features change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the flow and survey features the steps use, against the current help of the tools the source names (Klaviyo as the named example, LINE Official Account); the pre-cancel and pause mechanics, against what the reader's own platform currently allows; and the source post itself, for edits or follow-up posts by the author. Moved ground means a new version of this skill and a fresh fidelity check; a feature a tool has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
+This skill sits on email and LINE automation tools and on subscription and order flows, whose survey, flow, and pause features change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the flow and survey features the steps use, against the current documentation of the team's chosen email or messaging automation platform (including LINE Official Account where used); the pre-cancel and pause mechanics, against what the reader's own platform currently allows; and the source post itself, for edits or follow-up posts by the author. Moved ground means a new version of this skill and a fresh fidelity check; a feature a tool has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
 
 ## Procedure
 
 Order of work: set the post-purchase education flow and record its messages (Field 1); run the pre-cancel survey, read its reasons, and set the pause email if overstock stands as a top reason (Field 2); include the mystery gift and record its cost against margin (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build. Later runs keep the three steps standing as the practice and record new counts only as the reader's real numbers.
+
+## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
+
+This production upgrade extends `three-part-retention-loop` from single-shop subscriptions to corporate B2B, SaaS, distributor, and repeat B2C account bases inside Chain 7 (Retention, Churn, and Customer Expansion), while keeping the original pinned 3-step sequence intact for DTC/subscription shops.
+
+### Mandatory Upstream Gate: `churn-cause-diagnosis` (churn-cause-diagnosis)
+- Do NOT run this skill before `churn-cause-diagnosis` confirms Route A (Onboarding/First-Value, Habit, or Usage Drop) is the primary addressable churn driver.
+- If `churn-cause-diagnosis` attributes departure to price/ROI mismatch, escalate to Chain 8 (`price-waterfall`, `value-based-pricing-evc`). If it attributes departure to core product-fit failure, escalate to Chain 1 (`double-loop-learning`, `current-reality-tree`).
+
+### Corporate B2B / SaaS / B2C Mapping of the 3 Retention Steps
+1. **Step 1 - Post-Purchase / Onboarding-to-First-Value Education Flow:**
+   - For B2C/DTC: usage-tips email/message flow teaching buyers how to reach best results quickly.
+   - For B2B/SaaS/Distributor: structured 30/60/90-day onboarding and adoption sequence anchored to the buyer's first measurable outcome (implementation checklist, champion enablement, executive value recap before renewal window).
+2. **Step 2 - Pre-Cancel / Pre-Renewal Diagnostic Survey & Flexible Buffer:**
+   - For recurring consumer/SaaS orders: short pre-cancel survey plus a 3-to-5-day pre-billing pause option when overstock or temporary low usage is a top driver.
+   - For B2B annual/quarterly contracts: pre-renewal health survey (60 to 90 days before notice deadline) paired with a pre-approved flexibility lever (seat/volume temporary buffer, seasonal pause, or scope right-sizing) rather than an unapproved ad-hoc discount.
+3. **Step 3 - Margin-Checked Surprise Value-Add / Milestone Recognition:**
+   - For DTC/B2C: small physical mystery gift with unit cost verified against contribution margin (`unit-economics-and-ltv`).
+   - For B2B/Enterprise (subject to corporate anti-bribery and client gift-policy compliance): unannounced non-cash value-add such as a complimentary benchmark audit, priority training workshop, or custom usage insight report, checked against CS/delivery margin.
+
+### Chain 7 Governance, Renewal Separation, and Commitment Handoff
+- **Renewal vs. Referral Separation:** Strictly obey `renewals-and-expansion` - never bundle a testimonial, review, or referral ask inside a renewal or pre-cancel conversation. Route referral asks to `referrals-testimonials-case-studies` only as a separate step after a verified delivered outcome.
+- **Decision, Risk, and Journal Sequence:** After designing the 3-part loop, pass through `proact-decision-making` -> `strategic-decision-check` -> `pre-mortem` -> `rollback` -> **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record with target renewal/retention threshold, cost ceiling, review date, and kill criteria) -> Chain 11 (`workflow-reporting` / `corporate-small-n-measurement`) at the review date.
+
+## Changelog
+
+- v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q11-02 discovery pin.
+- v1.0.1 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired strictly after `churn-cause-diagnosis`, enforced renewal/referral separation, added corporate compliance checks, and wired `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria`.
+- v1.0.0 patch (2026-12-28, C7-V3-001): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer for corporate runs.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.

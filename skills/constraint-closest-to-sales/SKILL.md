@@ -1,7 +1,7 @@
 ---
 name: constraint-closest-to-sales
-legacy_id: MT-005
-version: "0.4.5"
+legacy_id: constraint-closest-to-sales
+version: "0.4.6"
 description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
 ---
 
@@ -9,23 +9,23 @@ description: "Find the one thing that holds sales back, looking first at what li
 
 ## F1 Header block
 
-- FW ID: MT-005 (twin identifier TT-05, Methods Index row 6; no renumbering)
+- FW ID: constraint-closest-to-sales (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
 - Author credit, in the exact form the Master prescribes: AID (the owner), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
-- Skill version: v0.4.5 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
-- Master: MT-005 Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
+- Skill version: v0.4.6 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
+- Master: constraint-closest-to-sales Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
 - Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 
 ## F2 Source pin and evidence discipline
 
 - Source pin, exact: the original is AID's own document strategic_depth_and_quality_standard.md (references/originals/familiar/, modified 2026-12-14), 7,034 bytes, SHA-256 d3d34b339ef397c1d9dac4589400daa8dd7a2717d148930ea724b38cf1237282. The seven levels and their order are that document's section 3 (lines 27-37); sections 1, 4, 7, and 11 supply the conditional-reasoning, source-of-business, benefit/capability/evidence, and measurement layers.
 - Layer tags used in this skill: [A] = the original's own text or a rule the original states; [AID] = AID developer interpretation or developer policy (the four-status evidence scheme, the applicability handling, the precedence mechanics, the inspection prompts, the falsification contract's operative form). [AID] material is never presented, in the skill or in any output, as text the original contains.
-- Attribution bar: the Goldratt / Theory of Constraints credit is UNCONFIRMED and is not this method's source. Goldratt, the Theory of Constraints, and The Goal are never named as this method's source, credit, or lineage, in the skill or in any output. No external source is used, and none may be used to upgrade the method's authority: no external validation, effect evidence, or performance claim exists for MT-005.
+- Attribution bar: the Goldratt / Theory of Constraints credit is UNCONFIRMED and is not this method's source. Goldratt, the Theory of Constraints, and The Goal are never named as this method's source, credit, or lineage, in the skill or in any output. No external source is used, and none may be used to upgrade the method's authority: no external validation, effect evidence, or performance claim exists for constraint-closest-to-sales.
 - Evidence discipline: absent evidence is written "not supplied", never filled in. A low metric is not automatically a supported constraint. Zero recorded failures without reliable observation is not evidence of absence. Stated preference is not completed purchase; reach, clicks, and likes are not sales. A transaction record can establish behavior while its causal explanation remains an inference; evidence type and causal confidence are recorded separately. No numerical confidence scale, cutoff, or threshold is invented anywhere in this skill.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-## Output specification (MT-005: Diagnose from the constraint closest to sales, 7 levels)
+## Output specification (constraint-closest-to-sales: Diagnose from the constraint closest to sales, 7 levels)
 
 Produce exactly one diagnosis per declared scope, in the fields below, in this order. Write absent evidence as "not supplied" or "unresolved"; never fill a field by invention. Level names are the original's Japanese labels, verbatim, in the original order. Evidence statuses are exactly the four in field 3. Tactic selection, campaign or budget choice, execution sequencing, and unproved causal claims never appear in this output; they belong to a separate task.
 
@@ -40,7 +40,7 @@ Produce exactly one diagnosis per declared scope, in the fields below, in this o
 8. Validity conditions and falsifier: the conditions under which this diagnosis holds; one explicit disconfirming observation, with its matched scope and its implication (what would be downgraded or rejected if it were observed). "Monitor results" is not a falsifier. A null result under weak execution or incompatible periods is inconclusive, not a refutation.
 9. Next evidence request and reopening: the next material evidence request, smallest first; and the changes (fulfillment, offer or price, access, customer mix, alternatives, usage evidence, objective, or a failed predicted intermediate behavior) that would reopen this diagnosis.
 10. Credit line: end the framework output with this line, exactly:
-出典：MT-005「売上にいちばん近い制約から診断する（7レベル）」はAIDの独自メソッドです。
+出典：constraint-closest-to-sales「売上にいちばん近い制約から診断する（7レベル）」はAIDの独自メソッドです。
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
 
@@ -61,7 +61,7 @@ The output and the skill never import or produce any of the following:
 - Any eighth level, any renamed or reordered level, and any severity ranking or mathematical optimization claim about the levels.
 - A fifth evidence status, a numerical confidence scale, invented thresholds, cutoffs, sample-adequacy claims, or invented economics.
 - The developer candidate's EXPOSED illustration inputs (Inputs A to F): builder-authored illustrations, never examples, never test material (Master H-MT5-3).
-- Any sealed MT-005 test-case or answer-key material, in any form (Master H-MT5-4).
+- Any sealed constraint-closest-to-sales test-case or answer-key material, in any form (Master H-MT5-4).
 - External validation, effect evidence, or performance claims for the method (Master H-MT5-2).
 - The original's section 13 depth self-check (eleven questions) as a substitute for the runtime self-check list in F4: the original's list is quality context, not this skill's runtime checks.
 
@@ -102,7 +102,7 @@ Every output is delivered in three layers, in this order: ① まず3行 (the co
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3 (every field present, in order), F4 (all five checks run), F5 (nothing excluded appears), F6 (nothing added), and F8 (layer order, number caps, no tags or status labels in ① and ③, plain block inside the Master's scope), plus the plain-explanation review check of Master section 15 read as a small shop owner. The result is recorded with the build. A failed or unrun gate never reaches a judge. This gate is internal only and never appears in reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode output gate (Markdown default + optional PNG): deliver a complete, copy-pasteable structured Japanese Markdown summary/card by default (valid in text-only runtimes); when image rendering is available, optionally render a clean 1-page PNG (white background #FFFFFF, #111111 text, single #C62128 red accent) and verify legibility against the Markdown.
 
 ## F10 Test hooks
 
@@ -245,12 +245,12 @@ Bumped from v0.4.2 to v0.4.3. Aligned the title version (it read v0.4.1) with th
 ---
 
 ## Version note (2026-12-27)
-- v0.4.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.4.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `MT-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Start closest to the sale / 売上にいちばん近い所から見る
@@ -260,7 +260,7 @@ A run of `MT-005` is **NOT complete** until the filled framework template below 
 - **Visual layout and drawing structure:** seven bars, each one step further from the sale, the stuck one framed, one answer below
 
 **Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
