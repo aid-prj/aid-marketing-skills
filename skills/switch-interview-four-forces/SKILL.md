@@ -1,7 +1,6 @@
 ---
 name: switch-interview-four-forces
-legacy_id: FW-TI-003
-version: "0.1.6"
+version: "0.1.7"
 description: "Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently bought, switched or almost did."
 ---
 
@@ -9,7 +8,7 @@ description: "Reconstruct one real purchase or near-purchase step by step, with 
 
 ## F1 Header block
 
-FW ID: FW-TI-003 | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-TI-003 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+Canonical slug: switch-interview-four-forces | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: switch-interview-four-forces Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bounded reconstruction of one actual switch or near-switch episode specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence-gathering steps. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Demand-Side Sales 101 (2020) is NOT a source for this skill: the book was not opened and its material is HOLD (Master §13.2, H22-1). No book wording, chapter locators, or book-only examples may appear.
 - Evidence labels: [A] verified author statement, [C] source's case, [P] named later/secondary or alternate pin, [I] interpretation, [AID] constructed safeguard/contract. Every sourced rule carries its locator. A verbatim quote is at most 15 words and is checked against the archived snapshot for its source ID before use.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明）, never filled in, never inferred from a purchase alone.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Switch Interview and Four Forces** (`switch-interview-four-forces`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
@@ -53,7 +64,7 @@ Each item is answered yes or no against the finished output. Any "no" triggers t
 
 - Christensen's 2016 circumstance/progress school (the broader progress/experience inquiry routed at Part 1; a separate queue line's Master): its definitions, job vocabulary and protocol are not imported. Shared JTBD vocabulary does not authorize merging (candidate Part 0, school/version boundary).
 - Ulwick's outcome-driven method (2002): outcome rating, importance/satisfaction scoring and prioritization are excluded; no numeric scale of any kind enters this framework (candidate Parts 0, 1, 3).
-- FW-TI-001 Jobs to Be Done vocabulary beyond what this Master itself carries: no job statement, no job map, no FW-TI-001 fields or terms are imported (brief's named failure for this line; lines 3 and 5 are separate queue lines with their own Master).
+- switch-interview-four-forces Jobs to Be Done vocabulary beyond what this Master itself carries: no job statement, no job map, no switch-interview-four-forces fields or terms are imported (brief's named failure for this line; lines 3 and 5 are separate queue lines with their own Master).
 - SWOT and any company-level competitive-position analysis: the unit is a single customer's decision to switch in a specific moment (candidate Part 0, [A] unit boundary).
 - Numerical force scoring: no force points, no weights, no computed balance, no conversion probability or population prevalence claim. The equation Push + Pull > Anxiety + Habit is the source's symbolic heuristic only (candidate Part 3, quantitative spine).
 - Feature-opinion polling treated as switch evidence; hypothetical purchase intent treated as an episode (candidate Parts 1, 8).
@@ -88,7 +99,7 @@ The skill produces only the output specified at F3, in the reader layers of F8. 
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-Line-specific notes on the sweep for this framework: D9 binds hardest on FW-TI-001 and Christensen/Ulwick imports (F5); D10/D11 bind on the six §2S fields with their per-force evidence trail; D17 binds on any force or stage declared settled without its event/utterance link; D19 binds on switch stories: case material is the fictional case it is, marked as such, never presented as a real customer's story.
+Line-specific notes on the sweep for this framework: D9 binds hardest on switch-interview-four-forces and Christensen/Ulwick imports (F5); D10/D11 bind on the six §2S fields with their per-force evidence trail; D17 binds on any force or stage declared settled without its event/utterance link; D19 binds on switch stories: case material is the fictional case it is, marked as such, never presented as a real customer's story.
 
 ## F8 Reader layers (fixed shape; Master §15 and §16)
 
@@ -160,7 +171,7 @@ Working order and rules that bind every run:
 ## Changelog
 
 - v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9. Normalized 1 carried em dash in F3 example line to a hyphen.
-- v0.1.0 (2026-12-20): first compiled skill for FW-TI-003, built fresh against Master v1.0 (settled 2026-12-20) under the line's build brief. F3 spliced programmatically from the Master's §2S block and re-verified by extraction comparison; F4 is INV1–INV7 verbatim from Master §13.1.
+- v0.1.0 (2026-12-20): first compiled skill for switch-interview-four-forces, built fresh against Master v1.0 (settled 2026-12-20) under the line's build brief. F3 spliced programmatically from the Master's §2S block and re-verified by extraction comparison; F4 is INV1–INV7 verbatim from Master §13.1.
 
 ---
 
@@ -201,10 +212,10 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `FW-TI-003`. Settling source: FW-TI-003 Master v1.0 (settled 2026-12-20): Switch Interview and Four Forces. Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
+NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `switch-interview-four-forces`. Settling source: switch-interview-four-forces Master v1.0 (settled 2026-12-20): Switch Interview and Four Forces. Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `FW-TI-003`. Settling source: FW-TI-003 Master v1.0 (settled 2026-12-20): Switch Interview and Four Forces. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `switch-interview-four-forces`. Settling source: switch-interview-four-forces Master v1.0 (settled 2026-12-20): Switch Interview and Four Forces. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -214,8 +225,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -223,5 +234,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

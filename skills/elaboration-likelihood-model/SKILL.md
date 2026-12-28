@@ -1,7 +1,6 @@
 ---
 name: elaboration-likelihood-model
-legacy_id: FW-CB-011
-version: "0.1.4"
+version: "0.1.5"
 description: "Decide whether one message should persuade by strong arguments or by simple cues, with Petty and Cacioppo's elaboration likelihood model. Use when judging how much an audience will think about a message and what to show them."
 ---
 
@@ -9,7 +8,7 @@ description: "Decide whether one message should persuade by strong arguments or 
 
 ## F1 Header block
 
-FW ID: FW-CB-011 | Framework: Elaboration Likelihood Model (ELM) | Author credit: Richard E. Petty and John T. Cacioppo, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-011 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: elaboration-likelihood-model | Framework: Elaboration Likelihood Model (ELM) | Author credit: Richard E. Petty and John T. Cacioppo, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: elaboration-likelihood-model Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the route determination specified at F3 with its fields, route audit and hold line. The Master limits the framework to one persuasion episode: one audience, one message, one attitude object. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container in the reader order fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the determination rests on. There is no other addition layer in this skill.
 
@@ -18,6 +17,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: the originators' own published primary, held and verified as recorded in the Master. (P1) Petty and Cacioppo, Communication and Persuasion: Central and Peripheral Routes to Attitude Change (Springer-Verlag, 1986), front matter and Preface PDF from the publisher's content route, 11 pages, verified by pdfinfo and pdftotext 2026-12-20: title page, copyright 1986, Preface printed pp. vii-ix, Contents printed pp. xi-xiv. (P2) Petty, McMichael and Brannon, "The Elaboration Likelihood Model of Persuasion: Applications in Recreation and Tourism", reprinted from Manfredo (ed.), Influencing Human Behavior (Sagamore, 1992), PDF from the first author's own website, 13 pages, verified by pdfinfo and pdftotext 2026-12-20: printed pp. 86-99, ELM exposition at pp. 86-90 and 94-95.
 - HOLD: the full text of the 1986 Advances chapter and of book chapters 1 to 9 beyond the Preface and Contents is not held. No rule in this skill rests on that material, its formal postulate wording is not reconstructed, and no page locator beyond the held pages is claimed. Later textbook restatements are not a source for this skill.
 - Evidence labels: [A] the authors' own held primary, [I] interpretation, [AID] local design. Every sourced rule carries its source ID. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Elaboration Likelihood Model (ELM)** (`elaboration-likelihood-model`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide whether one message should persuade by strong arguments or by simple cues, with Petty and Cacioppo's elaboration likelihood model. Use when judging how much an audience...):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -151,7 +162,7 @@ Working rules that bind every run:
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CB-011, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+- v0.1.0 (2026-12-20): first compiled skill for elaboration-likelihood-model, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -162,7 +173,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `elaboration-likelihood-model` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Elaboration likelihood model (ELM) / 精緻化見込みモデル（ELM）

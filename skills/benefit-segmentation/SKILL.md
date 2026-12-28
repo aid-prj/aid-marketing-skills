@@ -1,19 +1,30 @@
 ---
 name: benefit-segmentation
-legacy_id: FW-TI-006
-version: "0.1.5"
+version: "0.1.6"
 description: "Group buyers by the benefits they seek, after Russell I. Haley, and describe the groups afterwards. Use when age and income do not explain what people choose."
 ---
 
 # Benefit Segmentation
 
 ## F1 Header block
-FW ID: FW-TI-006 | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-006 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: benefit-segmentation | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: benefit-segmentation Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Russell I. Haley, "Benefit Segmentation: A Decision-Oriented Research Tool", Journal of Marketing, Vol. 32, No. 3 (July 1968), pp. 30 to 35, read first hand in full on 2026-12-20 through the article's JSTOR scan text layer; a MarketingProfs reproduction of the article's Table 1 used as a labelled cross-check [P]. No element of this skill rests on an unread source, and no segment, size, or score is supplied by the skill itself.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a benefit segment map for one named product category, specified at F3. It lists the benefits buyers seek with their evidence, measures relative importance, groups buyers by the configuration of benefits sought, profiles each segment with descriptors afterwards, states fit per segment, names the decider's target choice, and gives per target directions for copy, media, packaging and product change. It does not segment by age, income, geography, or purchase volume; it does not write the advertisement, design the package, set the price, or develop the product; it never promises a sales effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the benefit evidence gathering, re-measurement, descriptor and fit checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Russell I. Haley, "Benefit Segmentation: A Decision-Oriented Research Tool", Journal of Marketing, Vol. 32, No. 3 (July 1968), pp. 30 to 35, American Marketing Association; full text layer read 2026-12-20. Cross-check [P]: MarketingProfs, "How to Segment Markets", Table 1 reproduction, read 2026-12-20. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The pinned source supplies one range only, that an analysis is likely to end with between three and seven segments; that is a likelihood, never a quota, and no run states a segment size, share, or importance score the case facts do not supply.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Benefit Segmentation** (`benefit-segmentation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Group buyers by the benefits they seek, after Russell I. Haley, and describe the groups afterwards. Use when age and income do not explain what people choose):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the Counter-record mode (no survey yet) (Master v1.1 amendment, an AI
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `benefit-segmentation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Benefit segmentation / ベネフィット・セグメンテーション

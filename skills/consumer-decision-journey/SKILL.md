@@ -1,7 +1,6 @@
 ---
 name: consumer-decision-journey
-legacy_id: FW-JO-002
-version: "0.1.9"
+version: "0.1.10"
 description: "Map how customers choose, buy and come back with the consumer decision journey: trigger, first candidates, active comparison, purchase, after purchase and loyalty loop. Use to see where a business drops out of consideration."
 ---
 
@@ -9,10 +8,10 @@ description: "Map how customers choose, buy and come back with the consumer deci
 
 ## F1. Header block
 
-- FW ID: FW-JO-002
+- Canonical slug: consumer-decision-journey
 - Framework: The Consumer Decision Journey, Court, Elzinga, Mulder and Vetvik, McKinsey Quarterly 2009. Basis: PRIMARY (the publisher's own PDF of the 2009 article, fetched in full and verified 2026-12-21; see Master v1.1 and primary-fetch-record-2026-12-21.md).
 - Skill version: v0.1.6 (2026-12-21)
-- Master: FW-JO-002 Master v1.1 (v1.0 settled 2026-12-20; basis amendment 2026-12-21); Master Doc ID recorded at upload in the build record.
+- Master: consumer-decision-journey Master v1.1 (v1.0 settled 2026-12-20; basis amendment 2026-12-21); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
@@ -20,6 +19,18 @@ description: "Map how customers choose, buy and come back with the consumer deci
 - Locators: the held article as printed in the publisher PDF, McKinsey Quarterly 2009 Number 3, printed pages 2 to 11; governing Master v1.1 sections 2 to 4 and the v1.1 comparison register.
 - Absent evidence is written "not supplied" in working notes, never filled in. It is never written as a knowledge-state word inside reader outputs: on a delivered sheet, a field the facts do not support carries only what the facts do support, in plain reader language, or is left clean if it is optional, and the gap is recorded in the internal working record only (Delivered-Sheet Gate below, Condition 4).
 - Author-side flag: the 2010 Edelman restatement in the record is author-side, not independent; it is never the sole support for an element, and its wording is never merged into the 2009 phase list.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **The Consumer Decision Journey** (`consumer-decision-journey`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map how customers choose, buy and come back with the consumer decision journey: trigger, first candidates, active comparison, purchase, after purchase and loyalty loop. Use to...):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -85,7 +96,7 @@ Trigger: the starting event, outside the four phases. Initial consideration: the
 
 - v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
-- v0.1.2 (2026-12-21, value fix lane 2): built against Master v1.1. Basis upgraded from SECONDARY to PRIMARY (publisher PDF held and verified); F3 item 11 credit line follows Master v1.1 section 2 and no longer carries the SECONDARY sentence; F1, F2 and the conflicts register updated to the held primary. No output item, self-check, or exclusion is changed. Fidelity verdict: a working file.
+- v0.1.2 (2026-12-21, value fix track 2): built against Master v1.1. Basis upgraded from SECONDARY to PRIMARY (publisher PDF held and verified); F3 item 11 credit line follows Master v1.1 section 2 and no longer carries the SECONDARY sentence; F1, F2 and the conflicts register updated to the held primary. No output item, self-check, or exclusion is changed. Fidelity verdict: a working file.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -96,7 +107,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `consumer-decision-journey` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Consumer decision journey / 消費者の意思決定ジャーニー
@@ -130,7 +141,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-Source: FW-JO-002 Master v1.0 (Drive ID `124lz1TkCevtFJ1rnjfSmK-uVDpXoMjLLZwmJ53tBRRc`), reproduced verbatim in original wording and order:
+Source: consumer-decision-journey Master v1.0 (Drive ID `124lz1TkCevtFJ1rnjfSmK-uVDpXoMjLLZwmJ53tBRRc`), reproduced verbatim in original wording and order:
 
 ### **13.1 Runtime self-check list (the Master's list, in order)**
 
@@ -191,8 +202,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -200,6 +211,6 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.7 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.8 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.7 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.8 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
 - v0.1.9 (2026-12-28): delivered-sheet knowledge-state fault (Run 8 sheet carried the knowledge-state word on the sheet face): the honest-fill sentences in F2, F3 items 3, 7, 8 and 9, Procedure steps 1, 2 and 5, and Master self-check item 5 reworded so a gap is recorded in the internal working record only and no knowledge-state wording prints on the delivered sheet face; D19 delivered-sheet note added; Condition 4 pre-output check added to the Delivered-Sheet Gate. No other change.

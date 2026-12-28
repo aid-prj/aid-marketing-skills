@@ -1,7 +1,7 @@
 ---
 name: obviously-awesome-positioning
 legacy_id: obviously-awesome-positioning
-version: "0.2.5"
+version: "0.2.6"
 description: "Work out positioning from the real alternatives, unique attributes, value, best-fit customers and market category, in April Dunford's order. Use for products that people like once they understand them but find hard to place."
 ---
 
@@ -20,6 +20,18 @@ Pin: April Dunford, Obviously Awesome: How to Nail Product Positioning so Custom
 - **3-to-4 Plain-Japanese Questions/Turn Cap:** Ask at most **3 to 4 plain-Japanese questions per turn** (never dump all positioning components in one wall of questions).
 - **Missing-Data Skip Cue:** Offer `わからない・未調査（仮置きで進む）` on every turn so marketers without a completed switching study can receive a labeled provisional positioning draft (`[仮置き]`) plus the top 3 buyer checks needed to lock it.
 - **C2 Fast-Track Spine:** Inside Chain C2, default to 1 current-brand read + 1 competitive frame + 1 primary positioning skill unless a genuine internal collision triggers multi-framework tie-break.
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Obviously Awesome (Dunford positioning method)** (`obviously-awesome-positioning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work out positioning from the real alternatives, unique attributes, value, best-fit customers and market category, in April Dunford's order. Use for products that people like...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
 出力は次の順序と項目で構成する。

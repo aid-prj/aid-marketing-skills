@@ -1,19 +1,30 @@
 ---
 name: creativity-templates
-legacy_id: FW-BI-002
-version: "0.1.4"
+version: "0.1.5"
 description: "Choose a big idea by trying the creativity templates of Goldenberg, Mazursky and Solomon (such as pictorial analogy, extreme situation or consequence) on one product and one message. Use when an ad needs an idea and the message is already fixed."
 ---
 
 # Creativity Templates
 
 ## F1 Header block
-FW ID: FW-BI-002 | Framework: Creativity Templates | Author credit: Goldenberg, Mazursky and Solomon, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-BI-002 Master v1.1 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: creativity-templates | Framework: Creativity Templates | Author credit: Goldenberg, Mazursky and Solomon, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: creativity-templates Master v1.1 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the template based big idea selection for one product and one message specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Goldenberg, Mazursky and Solomon, "The Fundamental Templates of Quality Ads", Marketing Science 18(3), 1999, pp. 333-351, full paper PDF hosted by Columbia Business School, retrieved and verified 2026-12-20. Framework content is [A] from that paper. Cracking the Ad Code (2009) full text is HOLD and is not used. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No author verbatim wording is claimed in outputs; the Master's section 14 quotations stay in the Master.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Creativity Templates** (`creativity-templates`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose a big idea by trying the creativity templates of Goldenberg, Mazursky and Solomon (such as pictorial analogy, extreme situation or consequence) on one product and one...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -25,7 +36,7 @@ Field 5 Refusals: every tempting move refused for this case, named with its reas
 Field 6 Retained alternative: the strongest non selected candidate, its template and version, and the one condition under which it would replace the selected idea. If no second candidate exists, this field states that and why.
 Field 7 Hold and next evidence: what is unknown, what would change the selection, and the one check that resolves it. No creativity score, award, sales, response, or recall claim is made in any field.
 Credit line: last, exactly as follows.
-出典：Creativity Templates（FW-BI-002）は Goldenberg, Mazursky and Solomon「The Fundamental Templates of Quality Ads」Marketing Science 18(3), 1999, pp.333-351 に基づきます。
+出典：Creativity Templates（creativity-templates）は Goldenberg, Mazursky and Solomon「The Fundamental Templates of Quality Ads」Marketing Science 18(3), 1999, pp.333-351 に基づきます。
 <!-- END OUTPUT SPEC -->
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
@@ -68,7 +79,7 @@ Element questions, decision policy (select, retain as alternative, or refuse), m
 ## The six templates and sixteen versions (Master section 3, for the trial step)
 I Pictorial Analogy: Replacement, Extreme Analogy. II Extreme Situation: Absurd Alternatives, Extreme Attribute, Extreme Worth. III Consequences: Extreme Consequences, Inverted Consequences. IV Competition: Attribute in Competition, Worth in Competition, Uncommon Use. V Interactive Experiment: Activation, Imaginary Experiment. VI Dimensionality Alteration: New Parameter Connection, Multiplication, Division, Time Leap.
 
-Fix note, 2026-12-21 (governing reader order pass): this version follows FW-BI-002 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+Fix note, 2026-12-21 (governing reader order pass): this version follows creativity-templates Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
 ---
 
 ## Version note (2026-12-27)
@@ -77,7 +88,7 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows FW-BI-0
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `creativity-templates` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Creativity templates / 広告アイデアの6つの型

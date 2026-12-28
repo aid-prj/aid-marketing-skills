@@ -1,7 +1,7 @@
 ---
 name: price-elasticity-and-thresholds
 legacy_id: price-elasticity-and-thresholds
-version: "0.1.7"
+version: "0.1.8"
 description: "Measure how sales react to a price change and whether the first digit or a price ending in 9 makes a difference. Use before raising or lowering a price, if past prices and sales are known."
 ---
 
@@ -16,6 +16,18 @@ description: "Measure how sales react to a price change and whether the first di
 ## What this skill does
 
 Given one item with a price pair and a quantity pair over a stated window, it computes the price elasticity by the midpoint form, reads the band, splits the revenue reading into predicted and observed, records the five determinants with their evidence states, and judges a candidate price against the two threshold conditions (the left-digit condition and the 9 ending conditions), ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (measuring a pair, checking a condition, running a clean retest that changes only one thing).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Price elasticity and psychological pricing thresholds** (`price-elasticity-and-thresholds`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Measure how sales react to a price change and whether the first digit or a price ending in 9 makes a difference. Use before raising or lowering a price, if past prices and...):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

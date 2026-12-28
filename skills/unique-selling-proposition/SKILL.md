@@ -1,7 +1,6 @@
 ---
 name: unique-selling-proposition
-legacy_id: FW-CB-005
-version: "0.1.6"
+version: "0.1.7"
 description: "Test one advertising proposition with Rosser Reeves's USP: a clear benefit, not claimed by rivals, strong enough to move people. Use when asking whether a claim really is a unique selling point."
 ---
 
@@ -9,7 +8,7 @@ description: "Test one advertising proposition with Rosser Reeves's USP: a clear
 
 ## F1 Header block
 
-FW ID: FW-CB-005 | Framework: Unique Selling Proposition (USP) | Author credit: Rosser Reeves, Reality in Advertising (1961), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-005 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: unique-selling-proposition | Framework: Unique Selling Proposition (USP) | Author credit: Rosser Reeves, Reality in Advertising (1961), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: unique-selling-proposition Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the USP test specified at F3 with its fields, truth and differential audit, pre-emption line, verdict and hold line. The Master limits the framework to testing one advertising proposition for one product in one field of advertising. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the verdict rests on. There is no other addition layer in this skill.
 
@@ -18,6 +17,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: held primary. Rosser Reeves, Reality in Advertising, Alfred A. Knopf, 1961, full text retrieved by the title plus pdf route and verified (title page, readable text layer, printed pagination), held locally as reeves.pdf and reeves.txt. USP core: chapter "The Copy Leverage", printed pp.13 to 14. Supporting: "The Three Big Roads to Rome" (p.15), "The Deceptive Differential" (p.16), "No Bed for Procrustes" (p.18), penetration and usage pull chapters (pp.1 to 11).
 - Evidence labels: [A] the held primary, [I] interpretation, [AID] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - The loose modern use of USP for any differentiator is not a source for this skill (Master section 13.3).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Unique Selling Proposition (USP)** (`unique-selling-proposition`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test one advertising proposition with Rosser Reeves's USP: a clear benefit, not claimed by rivals, strong enough to move people. Use when asking whether a claim really is a...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -142,7 +153,7 @@ Working rules that bind every run:
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CB-005, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+- v0.1.0 (2026-12-20): first compiled skill for unique-selling-proposition, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -153,7 +164,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `unique-selling-proposition` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Unique selling proposition (USP) / USP（独自の売り）
@@ -189,7 +200,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-CB-005 Master v1.0 USP (Drive ID `1_YZ46SWoLhAbHrzCaQXynP2NKgSmmFaqU5E0RuwKr9A`), reproduced verbatim in original wording and order:
+Source: unique-selling-proposition Master v1.0 USP (Drive ID `1_YZ46SWoLhAbHrzCaQXynP2NKgSmmFaqU5E0RuwKr9A`), reproduced verbatim in original wording and order:
 
 ## **14. Fidelity test pack**
 
@@ -232,7 +243,7 @@ Every checklist item present and correct on all 3 outputs; no fatal error; the r
 
 ### **14.6 Who runs it**
 
-The standard route: Grok by API and an internal fresh leg for this run; the Gemini leg is recorded as owed in the queue state file and never blocks. Reviewer is a different model from the builder where the route allows.
+The standard route: Grok by API and an internal fresh leg for this run; the research AI assistant leg is recorded as owed in the queue state file and never blocks. Reviewer is a different model from the builder where the route allows.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -242,8 +253,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -251,5 +262,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

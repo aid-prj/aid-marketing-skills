@@ -1,7 +1,6 @@
 ---
 name: ogilvy-big-ideal
-legacy_id: FW-BI-004
-version: "0.1.4"
+version: "0.1.5"
 description: "State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a brand or company needs a point of view. It writes no brief, campaign or tagline."
 ---
 
@@ -9,7 +8,7 @@ description: "State and test a brand's big ideaL in Ogilvy's form, where a cultu
 
 ## F1 Header block
 
-FW ID: FW-BI-004 | Framework: The big ideaL (Ogilvy & Mather) | Author credit: Mitchell & Shaw, "What's The big ideaL?", Ogilvy & Mather, The Red Papers No. 3, 2010, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BI-004 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: ogilvy-big-ideal | Framework: The big ideaL (Ogilvy & Mather) | Author credit: Mitchell & Shaw, "What's The big ideaL?", Ogilvy & Mather, The Red Papers No. 3, 2010, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: ogilvy-big-ideal Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the big ideaL statement run specified at F3. The Master limits the framework to stating and evaluating one brand or company's big ideaL; it writes no creative brief, no campaign idea, no channel plan, and no tagline. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container after the framework output's place in the reader order is fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering and checks. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Identification: this framework is Ogilvy & Mather's Big IdeaL concept (concept origin: Robyn Putter, 2006, Master section 0). It is not David Ogilvy's book doctrine of the big idea; no book wording is used anywhere in this skill.
 - Evidence labels: [A] the pinned paper, [C] a case the paper documents, [I] interpretation, [P] named practitioner material, [AID] local design. Every sourced rule carries its page locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - The paper's research results (Master section 5) are the authors' reported claims. No output converts them into a promise for a case brand.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Ogilvy Big IdeaL** (`ogilvy-big-ideal`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a...):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -131,7 +142,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first skill compiled from FW-BI-004 Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate S1 to S5, and the F4 amendment (self-check run and recorded with the build, never shown in outputs).
+- v0.1.0 (2026-12-20): first skill compiled from ogilvy-big-ideal Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate S1 to S5, and the F4 amendment (self-check run and recorded with the build, never shown in outputs).
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -142,7 +153,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ogilvy-big-ideal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** The big ideaL / ビッグアイディアル

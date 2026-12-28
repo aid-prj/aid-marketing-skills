@@ -1,18 +1,29 @@
 ---
 name: switchback-experiments
-legacy_id: FW-EXP-010
 description: "Design and analyze Switchback Experiments to measure causal lift in marketplaces and network-effect environments."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # Switchback Experiments
 
 ## F1 Header block
-FW ID: FW-EXP-010 | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.5 | Master: FW-EXP-010 Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: switchback-experiments | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.5 | Master: switchback-experiments Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Switchback Experiments design, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
 Pin: Bojinov, Simchi-Levi and Zhao, Harvard Business School Working Paper 21-034 (2020), verified first-hand, pages in Master source-gate. Labels: [A] primary, [P] practitioner secondary for application context only, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Switchback Experiments** (`switchback-experiments`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and analyze Switchback Experiments to measure causal lift in marketplaces and network-effect environments):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -35,7 +46,7 @@ Credit line, written exactly as the last line of every output: 出典：Bojinov,
 - SB7. Does the decision match the carryover, schedule, and power facts, holding where they fail?
 
 ## F5 Exclusions
-Deterministic ABAB alternation as randomization; user-level A/B tests under interference; geo experiments (FW-EXP-002); conversion lift user-level RCTs (FW-EXP-007); before-and-after comparisons; raw all-period differences as the effect; user-level or order-level standard errors; platform product names, interfaces, defaults; invented carryover lengths, power figures, or baselines.
+Deterministic ABAB alternation as randomization; user-level A/B tests under interference; geo experiments (switchback-experiments); conversion lift user-level RCTs (switchback-experiments); before-and-after comparisons; raw all-period differences as the effect; user-level or order-level standard errors; platform product names, interfaces, defaults; invented carryover lengths, power figures, or baselines.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -62,7 +73,7 @@ New version beside old, never shorter. Master Index not edited. Local only in th
 ## Procedure
 Master section 7 order: fix unit and outcome, horizon, period and m with washout, randomization points and path, estimand and estimator, inference and validity, run, estimate from sustained windows only, decide.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-EXP-010-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/switchback-experiments-muse-verdict-fix1.md.
 
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -76,7 +87,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 [AID] 切り替え回数（期間数）が少ない場合や持ち越し効果（キャリーオーバー）が未確認の場合、統計的な有意差を捏造して断定しない。未測定の分散や持ち越しリスクは「未確認（not supplied）」と明記し、まずは最低限の記録表（日付・オン/オフ・客数・売上・天気メモ）を2〜4週間つける現実的な次の一手を提示する。
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-EXP-010-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 1, of which 1 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/switchback-experiments-amendment-verdict.md.
 
 ---
 
@@ -94,7 +105,7 @@ Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, adde
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `switchback-experiments` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Switchback experiment / スイッチバック実験

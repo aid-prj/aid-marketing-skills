@@ -1,23 +1,34 @@
 ---
 name: copy-test-criterion-validation
-legacy_id: FW-CPT-014
-version: "0.1.4"
+version: "0.1.5"
 description: "Judge which ad test measures really go with sales, after Haley and Baldinger's ARF Copy Research Validity Project. Use when choosing between liking, recall, persuasion or other scores."
 ---
 
 # Copy-test criterion validation (ARF Copy Research Validity Project)
 
 ## F1 Header block
-- FW ID: FW-CPT-014
+- Canonical slug: copy-test-criterion-validation
 - Framework name: Copy-test criterion validation (ARF Copy Research Validity Project)
 - Author credit: Haley and Baldinger, the ARF Copy Research Validity Project, in the exact form the Master prescribes in its credit line.
 - Skill version: v0.1.4
-- Master: FW-CPT-014 Master v1.0 (settled 2026-12-20); Master Doc ID recorded in gate-records.md when uploaded.
+- Master: copy-test-criterion-validation Master v1.0 (settled 2026-12-20); Master Doc ID recorded in gate-records.md when uploaded.
 
 ## F2 Source pin and evidence discipline
 - Source pin: P1, Haley and Baldinger, "The ARF Copy Research Validity Project", Journal of Advertising Research, November-December 2000 reprint, printed pp.114-135, held as a verified PDF (see source-gate.md).
 - Evidence labels: [A] the pinned article; [AID] local safeguard. No secondary source supplies a rule.
 - HOLD: figure geometry and unrounded table inputs, the 1991 original text, vendor systems and raw data. Reported percentages are the authors' reported rounded values, never reconstructed.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Copy-test criterion validation (ARF Copy Research Validity Project)** (`copy-test-criterion-validation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge which ad test measures really go with sales, after Haley and Baldinger's ARF Copy Research Validity Project. Use when choosing between liking, recall, persuasion or other...):
+
+1. **Verified creative brief, target audience, and single business objective**: Approved communication objective, target buyer definition, and planned media placement/format (current campaign).
+2. **Historical creative or brand-lift benchmark data**: Category or account norm scores, past test-to-market validity records, and baseline brand/conversion metrics (dated within 12 months).
+3. **Test stimuli and sample-size feasibility**: Finished or rough test assets, realistic respondent recruitment pool, and budget/timeline for fielding (current cycle).
+4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -122,7 +133,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CPT-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `copy-test-criterion-validation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Copy test validation (ARF project) / 広告テストの答え合わせ（ARF妥当性プロジェクト）

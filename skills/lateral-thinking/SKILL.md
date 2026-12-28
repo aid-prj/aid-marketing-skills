@@ -1,7 +1,6 @@
 ---
 name: lateral-thinking
-legacy_id: FW-BI-005
-version: "0.1.4"
+version: "0.1.5"
 description: "Generate new ideas for one focus with Edward de Bono's lateral thinking: name the current pattern, challenge its assumptions, run deliberate operations and list candidates. Use when obvious answers keep coming back. It selects nothing."
 ---
 
@@ -9,7 +8,7 @@ description: "Generate new ideas for one focus with Edward de Bono's lateral thi
 
 ## F1 Header block
 
-FW ID: FW-BI-005 | Framework: Lateral Thinking | Author credit: Edward de Bono, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BI-005 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: lateral-thinking | Framework: Lateral Thinking | Author credit: Edward de Bono, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: lateral-thinking Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the lateral thinking run specified at F3 with its focus, current pattern, challenged assumptions, operations with workings, candidate list, and carry-forward and hold line. The Master limits the framework to generating candidate patterns and ideas for one focus; it selects nothing and decides nothing. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
 
@@ -18,6 +17,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: Edward de Bono, Lateral Thinking: A Textbook of Creativity. First published by Ward Lock Education 1970; Pelican Books 1977; Penguin Books reprint 1990; ISBN 978-0-14-193831-8. Full text held locally (book-clean.txt), retrieved 2026-12-20 and verified by title page, copyright lines, ISBN, contents list and readable text layer. Locators are by chapter; no page number is claimed.
 - Evidence labels: [A] the held book, [I] interpretation, [AID] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - Later de Bono systems and formalisations not in the pinned book are not sources for this skill (Master section 13.3).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Lateral Thinking** (`lateral-thinking`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Generate new ideas for one focus with Edward de Bono's lateral thinking: name the current pattern, challenge its assumptions, run deliberate operations and list candidates. Use...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -141,7 +152,7 @@ Working rules that bind every run:
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-BI-005, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+- v0.1.0 (2026-12-20): first compiled skill for lateral-thinking, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -152,7 +163,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `lateral-thinking` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Lateral thinking / ラテラルシンキング（水平思考）

@@ -31,6 +31,18 @@ Evidence discipline:
 - When fewer than 5 lost/downgraded accounts have past-behaviour interview evidence or verified operational trails, mark the primary cause as "Provisional Hypothesis" and issue a mandatory Mom Test interview plan before authorising a large retention spend.
 - Separate voluntary churn (customer chose to leave) from involuntary churn (payment failure, M&A, company closure, champion departure) before calculating addressable churn.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation)** (`churn-cause-diagnosis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade, or fail to renew by synthesising switch-interview-four-forces, the-mom-test, complaint records, and...):
+
+1. **Verified cohort retention and churn-rate baseline**: CRM or billing cohort curves showing renewal, repeat-purchase, and churn timing by segment (last 4 quarters).
+2. **Primary churn-cause and exit/win-back evidence**: Dated cancellation interviews, support tickets, NPS verbatims, or account-review notes explaining why customers stay or leave (dated within 6 months).
+3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
+4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero fabricated numbers. Credit line at the end of the sheet: `AID | Churn-Cause Diagnosis (churn-cause-diagnosis)`.

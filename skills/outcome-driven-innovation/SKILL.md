@@ -1,19 +1,30 @@
 ---
 name: outcome-driven-innovation
-legacy_id: FW-TI-002
-version: "0.1.5"
+version: "0.1.6"
 description: "Rate the outcomes customers want from a job by importance and satisfaction, after Anthony W. Ulwick, and find the unmet ones. Use when choosing what to improve from survey ratings."
 ---
 
 # Outcome-Driven Innovation (ODI)
 
 ## F1 Header block
-FW ID: FW-TI-002 | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-002 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: outcome-driven-innovation | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: outcome-driven-innovation Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, read first hand in full; Strategyn's own published ODI process page used as a labelled cross-check [P] for the current five-step formalisation and the exact opportunity formula; practitioner score bands and rating conversions are SECONDARY and are not used as the author's rules. The 2005 book What Customers Want is not held and nothing in this skill rests on it.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an innovation targeting decision for one named job, specified at F3. It defines the market around the job, captures and formats desired outcomes, rates them where rating material exists, computes opportunity values, segments by unmet outcomes, and judges concepts against the targeted outcomes. It does not design solutions or features, does not ask customers for solutions, does not segment by demographics, geography, price, or company size, and never promises a sales or success effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the capture, formatting, rating, and checking steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, vol. 80(1), pp. 91-97, 126 (bibliographic identity verified against PubMed PMID 12964470); full article body read 2026-12-20 in a reprint headed as originally published in Harvard Business Review. The reprint does not carry the body of the sidebar "The Opportunity Algorithm"; the formula's exact form is pinned instead to Strategyn's own ODI page [P], read 2026-12-20. Cross-check [P]: Strategyn jobs-to-be-done template page (job statement form, eight-step job map), later owner formalisation, kept separate from the 2002 article. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No rating, count, sample size, score band, or result for this method is supplied beyond what the held sources state, and no run states one; numbers in a run come only from the case facts or the user's own study material.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Outcome-Driven Innovation (ODI)** (`outcome-driven-innovation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Rate the outcomes customers want from a job by importance and satisfaction, after Anthony W. Ulwick, and find the unmet ones. Use when choosing what to improve from survey ratings):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -97,7 +108,7 @@ Bumped from v0.1.2 to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and a
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `outcome-driven-innovation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Outcome-Driven Innovation (ODI) / アウトカム・ドリブン・イノベーション（ODI）

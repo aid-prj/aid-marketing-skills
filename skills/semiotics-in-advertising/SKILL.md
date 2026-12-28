@@ -1,7 +1,6 @@
 ---
 name: semiotics-in-advertising
-legacy_id: FW-AD-016
-version: "0.1.6"
+version: "0.1.7"
 description: "Read what one ad piece means to its audience through signs: what is shown, what it stands for, and which cultural codes it uses, in seven fields. Use when a picture, colour or symbol may be sending the wrong meaning, or when comparing the codes of a category."
 ---
 
@@ -9,7 +8,7 @@ description: "Read what one ad piece means to its audience through signs: what i
 
 ## F1 Header block
 
-FW ID: FW-AD-016 | Framework: Semiotics in advertising (signifier, signified, codes) | Author credit: no single author; a standard method family on a marked secondary basis (Chandler; Rose on Williamson 1978), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 | Master: FW-AD-016 Master v1.2 (settled 2026-12-20, amended 2026-12-21), Drive Doc ID recorded in the lane record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+Canonical slug: semiotics-in-advertising | Framework: Semiotics in advertising (signifier, signified, codes) | Author credit: no single author; a standard method family on a marked secondary basis (Chandler; Rose on Williamson 1978), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 | Master: semiotics-in-advertising Master v1.2 (settled 2026-12-20, amended 2026-12-21), Drive Doc ID recorded in the lane record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the seven field reading of one advertising piece specified at F3, plus the chartered plain layer at F8. The Master limits the framework to that scope. The plain explanation layer is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as sign checking and reader checking steps. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - HOLD: Saussure, Barthes and Williamson primary books are NOT held and were NOT opened. No book wording, page locators or book only examples may appear in any output.
 - Evidence labels: [A] verified author statement (none claimed in this skill, the basis is secondary), [C] documented case in a pin, [P] named secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator (pin and section).
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 分からない), never filled in. Reader sharing of a code is never assumed.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Semiotics in advertising (signifier, signified, codes)** (`semiotics-in-advertising`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read what one ad piece means to its audience through signs: what is shown, what it stands for, and which cultural codes it uses, in seven fields. Use when a picture, colour or...):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -102,7 +113,7 @@ Case AD16-1 of this lane (the bakery flyer), reproduced in full in the case outp
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-AD-016, built from Master v1.0.
+- v0.1.0 (2026-12-20): first compiled skill for semiotics-in-advertising, built from Master v1.0.
 - v0.1.1 (2026-12-21): follows Master v1.1 (self-application fix). The procedure gains the supply step and the pre-publication mode. F8 reader order corrected to the Master's governing order (box, framework output, plain block); v0.1.0's F8 stated the superseded order. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion.
 
 - v0.1.2 (2026-12-21): follows Master v1.2 (re-run fix). The mode rules gain the three-state supply rule (state 1 no piece exists yet; state 2 exists-not-supplied, with the from-record rule and the person asking for the run named as supplier; state 3 piece supplied, full mode), carried into the procedure's supply and mode fields. Line-specific application: A words-only supply form is added: where a piece consists only of words and its exact wording is settled on record, the recorded wording counts as supplied and the sign inventory is taken from the words themselves. Reader-sharing evidence stays a separate input, and its absence still holds the code-fit check even when the wording is supplied in this form. State 2 applies to non-word pieces that exist but were not supplied. F3, F4 and F5 are unchanged, because the Master changed no specification field, self-check item, or exclusion. The guard is unchanged: an unsupplied piece is never judged on its merits and is never fetched, photographed, or reconstructed.
@@ -114,7 +125,7 @@ Case AD16-1 of this lane (the bakery flyer), reproduced in full in the case outp
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-AD-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `semiotics-in-advertising` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Reading the signs in an ad / 記号論（広告の意味を読む）

@@ -1,18 +1,17 @@
 ---
 name: brand-sense
-legacy_id: FW-BR-027
-version: "0.1.5"
+version: "0.1.6"
 description: "Check a brand's touchpoints on all five senses after Martin Lindstrom's Brand Sense, including the smash test: is it recognisable without the logo? Use for shops, packages and services where sound, smell, touch or taste could be used."
 ---
 
 # Brand Sense
 
 ## F1 Header block
-- Framework ID: FW-BR-027
+- Framework ID: brand-sense
 - Framework name: Brand Sense (sensory branding)
 - Author credit: Brand Sense（マーティン・リンドストロム、2005年）の方法に基づく。原著の抜粋と出版社公認の要約による。
 - Skill version: v0.1.4
-- Master: FW-BR-027 Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
+- Master: brand-sense Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: partial primary plus marked secondary. P1: held excerpt of Brand Sense (title page, copyright page 2005, contents, Kotler foreword pp xi to xii, chapter 1 pp 1 to about 7; webcdm.it hosted PDF, verified genuine by readable text layer, title page and printed page numbers). S1: Audio-Tech Business Book Summaries summary of the book, by arrangement with Free Press, secondary only. S2: Emerald review; S3: Cooler Insights summary; S4: Google Books record, all secondary, used only where they agree with S1.
@@ -20,8 +19,20 @@ description: "Check a brand's touchpoints on all five senses after Martin Lindst
 - The Brand Sense study percentages are Lindstrom's claims from his own research programme with Millward Brown, conducted for the book. They are never used as evidence in a run and never promised to a reader.
 - Absent evidence is written "not supplied", never filled in. The owner's intention is never customer experience evidence.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Sense** (`brand-sense`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check a brand's touchpoints on all five senses after Martin Lindstrom's Brand Sense, including the smash test: is it recognisable without the logo? Use for shops, packages and...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-MANDATORY OUTPUT RULES, FW-BR-027 Brand Sense. Every run produces exactly these fields, in this order, for one offer:
+MANDATORY OUTPUT RULES, brand-sense Brand Sense. Every run produces exactly these fields, in this order, for one offer:
 1. 対象と接点: the offer assessed, who encounters it, and the touchpoints where customers meet it (shop, product, packaging, delivery, phone, web, and any other supplied).
 2. 五感の点検: sight, sound, smell, touch and taste, one by one, each with what a customer actually experiences today, whether that impression is positive, negative or mixed on the supplied evidence, whether it is distinctive to this offer or generic, or "not supplied", or "not applicable" with the reason. No state is stated without supplied evidence.
 3. スマッシュテスト: whether the offer would still be recognised if its logo and name were removed, with the evidence, then the 12 components (picture, colour, shape, name, language, icon, sound, behaviour, service, tradition, ritual, navigation), one by one, each as present and sensory, present but generic, or not supplied.
@@ -124,7 +135,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-027` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-sense` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand sense / ブランド・センス（五感の点検）

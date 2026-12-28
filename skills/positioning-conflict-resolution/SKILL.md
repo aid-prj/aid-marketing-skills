@@ -1,14 +1,14 @@
 ---
 name: positioning-conflict-resolution
 legacy_id: SK-BR-001
-version: "1.0.1"
+version: "1.0.2"
 description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---
 
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
 
 ## F1 Header block
-Skill ID: SK-BR-001 | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
+Skill ID: this skill | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
 Scope statement: this skill takes the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die` (plus buyer and competitive evidence from `jobs-to-be-done-demand`, `jobs-based-competition`, and `kantar-meaningful-different-salient`), classifies every divergence as either a complementary layer split or a genuine strategic collision, resolves collisions using a fixed four-tier evidence-weighted tie-break hierarchy, and produces one reconciled positioning contract that feeds directly into `brand-holotype` (Brand Holotype Model). It does not invent new positioning doctrines, does not author the eight elements of the Brand Holotype Model itself, and never blends incompatible claims into a diluted compromise. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -19,6 +19,18 @@ Scope statement: this skill takes the completed outputs of `obviously-awesome-po
   3. `differentiate-or-die` (Jack Trout and Steve Rivkin): governs the single differentiating idea, the credentials/proof that make it believable, and the discipline of sacrificing secondary claims.
 - Evidence labels: [SUPPLIED] verified internal buyer records (win/loss logs, CRM switching data, customer interview transcripts, brand tracking, sales call notes); [PUBLIC] verified competitor pages, pricing, public category reviews, and published claims checked with date; [AID] reconciliation hierarchy and handoff schema.
 - Evidence discipline: internal executive preference, agency taglines, or unverified brainstorming never outrank verified buyer switching evidence. Missing buyer evidence is recorded as "not supplied" (Japanese reader text: 材料なし) and caps the resolution verdict at `HOLD - BUYER EVIDENCE REQUIRED` or `OWNER TRADE-OFF REQUIRED`.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)** (`positioning-conflict-resolution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -95,7 +107,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure triggers an immed
 - Test 3 (Missing buyer evidence): All three positioning drafts come from internal workshops with zero buyer interviews or win/loss data. Verify Field 6 returns `HOLD - BUYER EVIDENCE REQUIRED`.
 
 ## F11 No leakage
-Never expose `SK-BR-001`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
+Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -116,7 +128,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Direct handoff mapping into `brand-holotype` (Brand Holotype Model).
 
 ## Changelog
-- v1.0.0 (2026-12-28): Initial canonical release (`SK-BR-001`), built to close the Chain C2 positioning reconciliation gap identified in the 2026-12-28 C2 to C6 meta-audit.
+- v1.0.0 (2026-12-28): Initial canonical release (`this skill`), built to close the Chain C2 positioning reconciliation gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 

@@ -1,7 +1,6 @@
 ---
 name: fcb-grid
-legacy_id: FW-CB-001
-version: "0.1.4"
+version: "0.1.5"
 description: "Decide the advertising approach for one purchase with Richard Vaughn's FCB grid: high or low involvement, thinking or feeling. Use when unsure whether to inform, build feeling, prompt habit or offer small pleasure."
 ---
 
@@ -9,7 +8,7 @@ description: "Decide the advertising approach for one purchase with Richard Vaug
 
 ## F1 Header block
 
-FW ID: FW-CB-001 | Framework: FCB Grid | Author credit: Richard Vaughn, Foote, Cone and Belding, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-001 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: fcb-grid | Framework: FCB Grid | Author credit: Richard Vaughn, Foote, Cone and Belding, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: fcb-grid Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the placement specified at F3 with its placement record, quadrant decision, response sequence, advertising approach, coherence audit and hold line. The Master limits the framework to deciding the advertising approach for one purchase by one buyer group. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container in the reader order fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the placement evidence. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Secondary cross checks, marked secondary, never quoted as the author's words: (S1) Semrush FCB Grid explainer (Bendinger teaching); (S2) Commplace FCB explainer; (S3) MDPI Information 2025, 16, 642, framework section; (S4) The Investors Book FCB Grid explainer.
 - Evidence labels: [A] the pinned 1986 paper, [P] named practitioner and secondary material, [I] interpretation, [AID] local design. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - No sentence in this skill is presented as Vaughn's verbatim words. Quadrant definitions, names and sequences are paraphrases of the pinned paper with locators in the Master.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **FCB Grid** (`fcb-grid`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide the advertising approach for one purchase with Richard Vaughn's FCB grid: high or low involvement, thinking or feeling. Use when unsure whether to inform, build feeling,...):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -142,7 +153,7 @@ Working rules that bind every run:
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CB-001, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+- v0.1.0 (2026-12-20): first compiled skill for fcb-grid, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -153,7 +164,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `fcb-grid` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** FCB grid / FCBグリッド

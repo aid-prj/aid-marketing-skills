@@ -1,19 +1,30 @@
 ---
 name: miles-and-snow-typology
-legacy_id: FW-SC-030
-version: "0.1.4"
+version: "0.1.5"
 description: "Read which type an organisation is (defender, prospector, analyzer or reactor) from how it solves three problems, after Miles and Snow. Use when strategy and the way of working do not match."
 ---
 
 # Miles and Snow Typology
 
 ## F1 Header block
-FW ID: FW-SC-030 | Framework: Miles and Snow typology (Defender, Prospector, Analyzer, Reactor), read through the adaptive cycle | Author credit: Raymond E. Miles and Charles C. Snow, with Alan D. Meyer and Henry J. Coleman, Jr., in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-030 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: miles-and-snow-typology | Framework: Miles and Snow typology (Defender, Prospector, Analyzer, Reactor), read through the adaptive cycle | Author credit: Raymond E. Miles and Charles C. Snow, with Alan D. Meyer and Henry J. Coleman, Jr., in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: miles-and-snow-typology Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Miles, Snow, Meyer and Coleman, "Organizational Strategy, Structure, and Process", The Academy of Management Review, Vol. 3, No. 3 (July 1978), pp. 546-562, read first hand in full on 2026-12-20. The 1978 book of the same title is NOT held and nothing in this skill rests on it. Secondary summaries were used only as consistency checks and are labelled [P] in the Master.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a type reading for one named organization or unit, specified at F3. It states the organization's answers to the three problems of adaptation (entrepreneurial, engineering, administrative), judges whether those answers form one consistent pattern, names the type or the mismatch, and states the case-fitted strengths, risks, and missing evidence. It does not choose a type for the firm, issue tactics, import another framework's categories, score or rank firms, or judge people or departments. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observations, evidence checks, and the naming of the owner's own open decisions. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Miles, Snow, Meyer and Coleman (1978), Academy of Management Review 3(3), pp. 546-562; full text layer of the JSTOR scan read 2026-12-20. Cross-checks [P]: Reference for Business, "Miles and Snow Typology"; Wikipedia, "Typology of business strategies"; Google Books record for the 1978 book and its 2003 Stanford reissue; all read 2026-12-20, used as consistency checks only. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named secondary or practitioner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 分からない or 未判定, never filled in. No score, cutoff, threshold, or performance figure for any type is supplied by the pinned source, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Miles and Snow Typology** (`miles-and-snow-typology`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read which type an organisation is (defender, prospector, analyzer or reactor) from how it solves three problems, after Miles and Snow. Use when strategy and the way of working...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the unit and the industry grouping it is compared within. Answer the entrep
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-030` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `miles-and-snow-typology` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Miles and Snow typology / マイルズとスノーの戦略タイプ

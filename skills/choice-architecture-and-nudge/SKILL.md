@@ -1,18 +1,29 @@
 ---
 name: choice-architecture-and-nudge
-legacy_id: FW-JO-025
-version: "0.1.7"
+version: "0.1.8"
 description: "Audit how choices are laid out and design a fair nudge, after Thaler and Sunstein, with a check on people's welfare and freedom. Use for menus, forms, defaults and price lists."
 ---
 
 # Choice Architecture and Nudge
 
 ## F1 Header block
-FW ID: FW-JO-025 | Framework: Choice Architecture and Nudge | Author credit: Thaler and Sunstein, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-JO-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: choice-architecture-and-nudge | Framework: Choice Architecture and Nudge | Author credit: Thaler and Sunstein, in the exact credit line at F3 | Skill version: v0.1.4 | Master: choice-architecture-and-nudge Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field choice architecture audit, nudge test, principle work, and design decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as audit and checking steps.
 
 ## F2 Source pin
 Pin: Thaler and Sunstein, "Libertarian Paternalism", American Economic Review 93(2), 2003 [A]; Sunstein, Harvard Olin Discussion Papers No. 806 and No. 809, 2015 [A]; definition quote, Nudge (2008) p.6 [A, quote only]; six principles and NUDGES mnemonic [SECONDARY, cross-checked]; Final Edition structure and sludge [A, published contents]. Book wording beyond the definition quote: HOLD. Labels: [A] authors' own, [SECONDARY] cross-checked treatments, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Choice Architecture and Nudge** (`choice-architecture-and-nudge`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit how choices are laid out and design a fair nudge, after Thaler and Sunstein, with a check on people's welfare and freedom. Use for menus, forms, defaults and price lists):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -35,7 +46,7 @@ Credit line, written exactly as the last line of every output: 出典：Thaler a
 - NA7. Is the Field 6 decision consistent with the test and check results, with effects stated as predicted unless a measured result was supplied?
 
 ## F5 Exclusions
-Mandates, bans, and forced choice presented as nudges; taxes, subsidies, discounts, and price changes presented as nudges; dark patterns and added sludge used against the chooser; EAST and its four principles (FW-JO-008); other Behavioural Insights Team frameworks; Fogg Behavior Model; COM-B; persuasion copywriting and advertising creative; invented effect sizes; the seller's or the state's goal substituted for the choosers' own goal.
+Mandates, bans, and forced choice presented as nudges; taxes, subsidies, discounts, and price changes presented as nudges; dark patterns and added sludge used against the chooser; EAST and its four principles (choice-architecture-and-nudge); other Behavioural Insights Team frameworks; Fogg Behavior Model; COM-B; persuasion copywriting and advertising creative; invented effect sizes; the seller's or the state's goal substituted for the choosers' own goal.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold or a refusal is a complete output.
@@ -62,7 +73,7 @@ New version beside old, never shorter. Master Index not edited.
 ## Procedure
 Master section 7 order: fix the choosers' goal, audit the current architecture, run the nudge test per change, work the six principles, run the welfare and freedom check, decide with the check measure.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+Fix note, 2026-12-21 (fidelity fix track 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
 ---
 
 ## Version note (2026-12-27)
@@ -71,7 +82,7 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `choice-architecture-and-nudge` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Choice architecture and nudge / 選択アーキテクチャとナッジ
@@ -130,7 +141,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `FW-JO-025`. Settling source: FW-JO-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `choice-architecture-and-nudge`. Settling source: choice-architecture-and-nudge Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -140,8 +151,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -149,5 +160,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

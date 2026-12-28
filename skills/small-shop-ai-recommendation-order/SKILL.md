@@ -6,19 +6,19 @@ description: "Put a small shop's work in order so that AI assistants and local s
 
 # Small-Shop Order of Work for AI Recommendations
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AI-ORDER-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing itself; it produces the run record of F3, and the reader makes the changes, runs the ads, and writes the posts by their own hand in their own accounts.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing itself; it produces the run record of F3, and the reader makes the changes, runs the ads, and writes the posts by their own hand in their own accounts.
 
 ## F1 Header block
 
-- FW ID: SK-EX-AI-ORDER
+- FW ID: this skill
 - Framework name: Small-Shop Order of Work for AI Recommendations: Basics First, Local Instagram Ads, Then Customer Voices and Case Stories. Japanese working name: AIにすすめられる店になるための、小さな店の仕事の順番.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one small shop that wants AI assistants and local search to recommend it, run the source's five parts in their order and produce the run record of F3: the basics as the floor, the local-radius Instagram ads run first for customers now, the differentiation by specific customer voices, the case stories posted, and the standing exclusion of AI-written reviews.
-- Scope statement: the order of work for one small shop's being-found effort. Not a full Google Business Profile playbook (that job is SK-GBP-PLAYBOOK, the Row 1 survivor), not an ads method in depth, and not a review-writing service: this skill never writes a review. The source also serves Row 8 (ads on a small budget); it is built once here, in its home row.
-- Disposition of the other Row 1 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.1): Q01-01 is the cluster survivor and is built as SK-GBP-PLAYBOOK. Q01-02 is the named alternate and is not built. The other playbook-cluster members are not built twice for the same job: Q01-05 (the Japanese 5-method checklist form), Q01-06 (the 90-day plan form), Q01-08 (the AI-agent page-building form, also serving Row 9), and cross-row Q29-02 (the checklist form). The distinct sub-jobs convert separately in this batch: Q01-04 (SK-EX-MEO-CHECKLIST), Q01-07 (SK-EX-BACKLINK-RATIO), Q01-09 (SK-EX-LOCAL-PAGES), Q01-10 (SK-EX-NAP-CITATIONS), Q01-11 (SK-EX-AI-GBP-AUDIT), and Q01-12 (SK-EX-QR-REVIEW).
+- Scope statement: the order of work for one small shop's being-found effort. Not a full Google Business Profile playbook (that job is this skill, the Row 1 survivor), not an ads method in depth, and not a review-writing service: this skill never writes a review. The source also serves Row 8 (ads on a small budget); it is built once here, in its home row.
+- Disposition of the other Row 1 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.1): Q01-01 is the cluster survivor and is built as this skill. Q01-02 is the named alternate and is not built. The other playbook-cluster members are not built twice for the same job: Q01-05 (the Japanese 5-method checklist form), Q01-06 (the 90-day plan form), Q01-08 (the AI-agent page-building form, also serving Row 9), and cross-row Q29-02 (the checklist form). The distinct sub-jobs convert separately in this batch: Q01-04 (this skill), Q01-07 (this skill), Q01-09 (this skill), Q01-10 (this skill), Q01-11 (this skill), and Q01-12 (this skill).
 
 ## F2 Source pin and evidence discipline
 
@@ -43,6 +43,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none of the source's technique is dropped. The source's implied promise (that this order makes AI recommend the shop) is not carried as a promise anywhere; the caution above governs.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Small-Shop Order of Work for AI Recommendations** (`small-shop-ai-recommendation-order`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Put a small shop's work in order so that AI assistants and local search can recommend it: basics, local ads, customer voices, case stories, upkeep. Use when an owner asks how...):
+
+1. **Verified local trade-area and buyer-presence data**: Foot-traffic, catchment demographics, local search volume, or GBP insights for the specific service area (dated within 90 days).
+2. **Baseline local conversion, call, and store-visit metrics**: Actual inquiry, booking, coupon-redemption, or walk-in conversion rates and average order value (last 90 days).
+3. **Local competitor and listing benchmark audit**: Dated review of top local rivals' Google Business Profiles, ratings/review counts, local landing pages, or flyer offers (dated within 60 days).
+4. **Operational fulfillment and local-budget limits**: Verified staff hours, distribution radius, print/media cost quotes, and local compliance rules (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (GBP/local-search data pull, local competitor benchmark audit, and baseline inquiry/fulfillment-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -61,7 +73,7 @@ Field 5. Review integrity line (source part 5). The standing statement of the ru
 Field 6. Hold and open line. Every part not run, every basic not yet uniform, and the run's position in the source's order (for example: run stands at part 2, ads running, voices not yet asked). No AI recommendation, ranking, or customer count is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-AI-ORDER AIにすすめられる店になるための、小さな店の仕事の順番」v0.1、2026-12-21。土台はXの実務投稿1件（なつゆめ @hatsu_note、2026-11-30、保存358件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill AIにすすめられる店になるための、小さな店の仕事の順番」v0.1、2026-12-21。土台はXの実務投稿1件（なつゆめ @hatsu_note、2026-11-30、保存358件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -76,7 +88,7 @@ Field 6. Hold and open line. Every part not run, every basic not yet uniform, an
 
 ## F5 Exclusions
 
-Writing, scripting, or polishing a customer review, in whole or in part; offering any reward, discount, or gift for a review; presenting the author's ad cost figures as the reader's result, a going rate, or an expectation; promising that any AI assistant will recommend the shop, or stating how AI tools choose shops as known fact (the source's own caution forbids it); running the parts out of order without recording it; adding any being-found step the source does not name (the full profile playbook is SK-GBP-PLAYBOOK; citations are SK-EX-NAP-CITATIONS; the audit prompts are SK-EX-AI-GBP-AUDIT); and publishing or changing anything in the reader's accounts by the skill itself.
+Writing, scripting, or polishing a customer review, in whole or in part; offering any reward, discount, or gift for a review; presenting the author's ad cost figures as the reader's result, a going rate, or an expectation; promising that any AI assistant will recommend the shop, or stating how AI tools choose shops as known fact (the source's own caution forbids it); running the parts out of order without recording it; adding any being-found step the source does not name (the full profile playbook is this skill; citations are this skill; the audit prompts are this skill); and publishing or changing anything in the reader's accounts by the skill itself.
 
 ## F6 No additions rule
 

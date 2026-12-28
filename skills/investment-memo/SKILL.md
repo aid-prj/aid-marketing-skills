@@ -1,7 +1,6 @@
 ---
 name: investment-memo
-legacy_id: FW-DM-006
-version: "0.1.4"
+version: "0.1.5"
 description: "Write a memo that recommends an investment or spending: what it solves, numbers with sources, alternatives, risks and what to check before deciding. Use when asking a boss, bank or partner for money."
 ---
 
@@ -9,16 +8,28 @@ description: "Write a memo that recommends an investment or spending: what it so
 
 ## F1. Header block
 
-- FW ID: FW-DM-006
+- Canonical slug: investment-memo
 - Framework: Investment Memo. A practitioner form with no single inventor. The structure is pinned to Bessemer Venture Partners' published investment memos (bvp.com/memos); the small business field completions are AID's and are labelled as such. No person or firm is credited as the form's inventor.
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-DM-006 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
+- Master: investment-memo Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
 - Exact source: Bessemer Venture Partners, "The Memos", bvp.com/memos; Shopify memo dated 2010-10-12 and Twitch memo dated 2012-07-07 read in full at the source gate (2026-12-20). Evidence labels: [A] a pinned supplied document; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
 - Locators: page section headings and dates on the firm's site. No printed page numbers exist for the pin and none are claimed.
 - Absent evidence is written "not supplied" in working notes and 「現状は未確認」 inside reader outputs, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Investment Memo** (`investment-memo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a memo that recommends an investment or spending: what it solves, numbers with sources, alternatives, risks and what to check before deciding. Use when asking a boss,...):
+
+1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
+2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
+3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
+4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -53,7 +64,7 @@ The Master's runtime self-check list (Master section 13.1, items SC1 to SC7) is 
 - Another company's results presented as this business's outlook.
 - A market-size figure (TAM and similar) standing alone as the reason to invest.
 - Any other firm's memo, plan, or document format imported and presented as that firm's, including the Amazon six-page narrative and PR-FAQ, and Sequoia's business plan guide (a founder plan guide, not a memo).
-- Pre-mortem (FW-DM-015) as a substitute for the memo's risk field.
+- Pre-mortem (investment-memo) as a substitute for the memo's risk field.
 
 ## F6. No additions rule
 
@@ -118,7 +129,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `investment-memo` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Investment memo / 投資メモ

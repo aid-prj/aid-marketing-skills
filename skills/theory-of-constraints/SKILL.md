@@ -1,19 +1,30 @@
 ---
 name: theory-of-constraints
-legacy_id: FW-OQA-017
-version: "0.2.2"
+version: "0.2.3"
 description: "Find the one bottleneck that limits a system and make everything serve it, after Eliyahu M. Goldratt's five focusing steps. Use when everyone is busy and output does not grow."
 ---
 
 # Theory of Constraints / Five Focusing Steps
 
 ## F1 Header block
-FW ID: FW-OQA-017 | Framework: Theory of Constraints / Five Focusing Steps, Eliyahu M. Goldratt's process of ongoing improvement | Author credit: Eliyahu M. Goldratt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.1 (2026-12-26, working draft) | Master: FW-OQA-017 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: theory-of-constraints | Framework: Theory of Constraints / Five Focusing Steps, Eliyahu M. Goldratt's process of ongoing improvement | Author credit: Eliyahu M. Goldratt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.1 (2026-12-26, working draft) | Master: theory-of-constraints Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Eliyahu M. Goldratt, "The Five Steps of Focusing" (adapted from What Is This Thing Called Theory of Constraints, North River Press, 1990; revised 2018), read first hand in full from the publisher's free download. The definitions of the three measures (throughput, inventory, operating expense) and the documented plant case from The Goal are carried as cross-checked SECONDARY material, marked as such in the Master; the novel itself was not read in this lane and nothing in this skill quotes it.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a focusing plan for one named system against its stated goal, specified at F3. It defines the goal and the three measures, identifies the one constraint, decides exploitation and subordination, gates any elevation behind those steps, and carries the repeat step with the inertia warning. It does not design drum-buffer-rope schedules, run throughput accounting as a method, fix every weak point at once, or push any part to outproduce the constraint. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, identifications, and decisions the framework itself calls for. There is no other addition layer in this skill. v0.2.0 adds one plain measuring step inside step 2 (addition M below), used only when the constraint is the owner's own hours spread across several products or channels. It is a division of the owner's own weekly figures, not throughput accounting as a method, and it promises no gain.
 
 ## F2 Source pin and evidence discipline
 Pin: Eliyahu M. Goldratt, "The Five Steps of Focusing", in "What is this thing called the Theory of Constraints?", adapted from What Is This Thing Called Theory of Constraints (North River Press, 1990), ©1990, revised 2018, Goldratt1, Ltd.; publisher's free download PDF read first hand on 2026-12-20 (6 pages; locators are the document's own footer page numbers). Cross-checks [P, SECONDARY]: Wikipedia, "Theory of constraints" (the three measures' definitions; the commercial goal statement; internal and external constraints; a breakdown is not a constraint), and Air Force Journal of Logistics Vol. 16 No. 3 (1992), DTIC ADA423411 (corroboration of the goal, the measures, and the steps). Evidence labels: [A] the pinned essay, [C] a documented case in a source, [I] interpretation, [P] named practitioner or reference material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, capacity figure, or improvement rate for the focusing steps is supplied by the pinned source, and no run states one; figures in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Theory of Constraints / Five Focusing Steps** (`theory-of-constraints`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find the one bottleneck that limits a system and make everything serve it, after Eliyahu M. Goldratt's five focusing steps. Use when everyone is busy and output does not grow):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -103,7 +114,7 @@ Status: self-run simulated smoke test only. Not judged for fidelity, not run col
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OQA-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `theory-of-constraints` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Theory of Constraints / 制約理論（TOC）

@@ -1,19 +1,30 @@
 ---
 name: disruption
-legacy_id: FW-BI-003
-version: "0.1.5"
+version: "0.1.6"
 description: "Write a Disruption statement after Jean-Marie Dru (TBWA): list the category's conventions, pick one to break, state the vision and the disruptive idea. Use when every competitor looks and talks the same and a brand wants to break one rule on purpose."
 ---
 
 # Disruption
 
 ## F1 Header block
-FW ID: FW-BI-003 | Framework: Disruption | Author credit: Jean-Marie Dru (TBWA), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-BI-003 Master v1.1 (settled 2026-12-20 as v1.0; amended 2026-12-21), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: disruption | Framework: Disruption | Author credit: Jean-Marie Dru (TBWA), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: disruption Master v1.1 (settled 2026-12-20 as v1.0; amended 2026-12-21), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Disruption statement for one brand, shop, product, or service specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: the author's book, Disruption: Overturning Conventions and Shaking Up the Marketplace (1996; ISBN 0-471-16565-4), held as a verified full text since 2026-12-21 (identity verified against its title page, copyright page, and contents), chapters 4 to 7 read at page level with locators as recorded in the Master settlement record; S1 TBWA\HAKUHODO official Disruption page (retrieved 2026-12-20) as the author's organisation's current published form, with agreeing secondary sources S2 to S6 as recorded in the Master settlement record. Author wording is claimed only where the Master carries it with a page locator. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Disruption** (`disruption`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a Disruption statement after Jean-Marie Dru (TBWA): list the category's conventions, pick one to break, state the vision and the disruptive idea. Use when every...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -24,7 +35,7 @@ Field 4 Disruption idea: one idea, in one or two sentences, that breaks the Fiel
 Field 5 Break test: three checks, each answered yes, no, or not supplied, with one clause of case evidence each. (a) Radical, not incremental: the idea changes the rule customers or rivals take for granted, not only the size, price, or frequency of the same offer. (b) Not mere opposite: the idea opens something the vision names, beyond inverting the habit. (c) Keeps what should be kept: every Field 2 kept item survives the idea intact.
 Field 6 Hold and next evidence: what is unknown, what would change the chosen convention, the vision, or the idea, and the one observation or check that resolves it. No sales, growth, or response claim is made in any field.
 Credit line: last, exactly as follows.
-出典：Disruption（FW-BI-003）は Jean-Marie Dru（TBWA）が提唱した方法です。著書『Disruption』（1996年、第4章から第7章を原典で確認）と TBWA 公式の Disruption 解説に基づきます。
+出典：Disruption（disruption）は Jean-Marie Dru（TBWA）が提唱した方法です。著書『Disruption』（1996年、第4章から第7章を原典で確認）と TBWA 公式の Disruption 解説に基づきます。
 <!-- END OUTPUT SPEC -->
 The six fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
@@ -69,7 +80,7 @@ Element questions, decision policy (break one, keep the rest deliberately, or ho
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 
-Fix note (2026-12-21, value fix lane 1): this version (v0.1.2) follows Master v1.1. The author's book is now held as a verified full text; Field 1 marks conventions by the author's three kinds and carries his opinion and commonality tests, and the credit line names the book as basis. The previous version is preserved unedited. No field was added or dropped and no check was weakened. Fidelity re-check: a working file.
+Fix note (2026-12-21, value fix track 1): this version (v0.1.2) follows Master v1.1. The author's book is now held as a verified full text; Field 1 marks conventions by the author's three kinds and carries his opinion and commonality tests, and the credit line names the book as basis. The previous version is preserved unedited. No field was added or dropped and no check was weakened. Fidelity re-check: a working file.
 ---
 
 ## Version note (2026-12-27)
@@ -78,7 +89,7 @@ Fix note (2026-12-21, value fix lane 1): this version (v0.1.2) follows Master v1
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-003` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `disruption` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Disruption / ディスラプション

@@ -1,7 +1,7 @@
 ---
 name: quote-and-proposal-audit
 legacy_id: quote-and-proposal-audit
-version: "0.1.9"
+version: "0.1.10"
 description: "Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions to ask. Use when an agency, vendor or AI has handed something over."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: the AID internal Marketing Reality Check source snapshot held in the `marketing-reality-check` line (55 lines, SHA-256 ab3e48f9b66463427cd5d05fb0a5a026e132d48cc2c3e6d30866083d964ea9f1, snapshot date 2026-12-15), plus the AID design decisions recorded in the Master and tagged [AID]. Evidence labels: [A] pinned base statement, [C] documented case, [I] interpretation, [P] named secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない, or わからない, never filled in. Base discipline carried in full: tie each consequential assertion to its evidence and state; distinguish observed fact, interpretation, forecast, inference, and unknown; an issuer's forecast is a forecast and an issuer's unsourced figure is unverifiable, and neither becomes a fact by being printed. Price range status at build time: no market price range for any bought marketing service is held in the project records (Master HOLD 1); the figures in content plan v9 are AID's own 検収 offer prices at the test price set in the pricing record, under hypothesis test, not market ranges, and never enter a run.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **検収 (Audit of a Quote, Proposal, or AI Marketing Output)** (`quote-and-proposal-audit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions...):
+
+1. **Target buyer problem and purchase-trigger evidence**: Recent buyer interviews, inquiry transcripts, or customer support/RFP logs showing what buyers actually pay to solve (dated within 6 months).
+2. **Comparable package and tier benchmarks**: Dated audit of rival tiers, deliverables, turnaround times, and add-on pricing in the target category or marketplace (dated within 60 days).
+3. **Delivery capacity and unit-margin constraints**: Verified internal delivery hours, fulfillment bottlenecks, and minimum profitable margin per tier (dated within 90 days).
+4. **Platform or commercial rules (where applicable)**: Current official fee schedule, package rules, and category policies for any marketplace or channel used (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (buyer inquiry/RFP review, competitor package-and-tier benchmark audit, delivery-capacity costing, and current platform fee/rule verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

@@ -1,7 +1,6 @@
 ---
 name: seizing-the-white-space
-legacy_id: FW-MB-019
-version: "0.1.4"
+version: "0.1.5"
 description: "Design or test a new business model with Johnson's four parts: customer value, profit formula, key resources and key processes. Use when an opportunity does not fit the way the business works today."
 ---
 
@@ -9,10 +8,10 @@ description: "Design or test a new business model with Johnson's four parts: cus
 
 ## F1. Header block
 
-- FW ID: FW-MB-019
+- Canonical slug: seizing-the-white-space
 - Framework: Seizing the White Space, business model innovation as market redefinition, Mark W. Johnson, Seizing the White Space: Business Model Innovation for Growth and Renewal, Harvard Business Press, 2010. HELD PRIMARY basis: built from the book's full text, held and verified as recorded in the source gate.
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-MB-019 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record. This lane makes no Drive writes;
+- Master: seizing-the-white-space Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record. This lane makes no Drive writes;
 
 ## F2. Source pin
 
@@ -21,6 +20,18 @@ description: "Design or test a new business model with Johnson's four parts: cus
 - Locators: chapter level only. The held copy carries no stable print pagination, and no page number is claimed for any element (U1).
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
 - Scope: claimable set C1 to C15 of the source gate record v2 only.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Seizing the White Space (Johnson)** (`seizing-the-white-space`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design or test a new business model with Johnson's four parts: customer value, profit formula, key resources and key processes. Use when an opportunity does not fit the way the...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -96,7 +107,7 @@ Signed: AID
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MB-019` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `seizing-the-white-space` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Seizing the white space / ホワイトスペース戦略

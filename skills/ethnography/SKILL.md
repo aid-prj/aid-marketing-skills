@@ -1,19 +1,30 @@
 ---
 name: ethnography
-legacy_id: FW-TI-010
-version: "0.1.5"
-description: "Plan and interpret observation of how people act in a real place, after James P. Spradley, with consent and records. Use when asking is not enough and you can visit. For online communities, use FW-TI-025."
+version: "0.1.6"
+description: "Plan and interpret observation of how people act in a real place, after James P. Spradley, with consent and records. Use when asking is not enough and you can visit. For online communities, use ethnography."
 ---
 
 # Ethnography
 
 ## F1 Header block
-FW ID: FW-TI-010 | Framework: Ethnography (participant observation and the Developmental Research Sequence) | Author credit: James P. Spradley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-010 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: ethnography | Framework: Ethnography (participant observation and the Developmental Research Sequence) | Author credit: James P. Spradley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: ethnography Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, James P. Spradley, Participant Observation (Holt, Rinehart and Winston, 1980), full text layer read first hand on 2026-12-20. The marketing application framing (interpretation built first, strategy formulation downstream) rests on Arnould and Wallendorf 1994, held only as an abstract record and a quoted definition, and is marked SECONDARY wherever used; no rule of this skill rests on it alone.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a checked ethnographic interpretation of one named social situation, specified at F3. It names the scene, the participation and recording plan, the analysis stages and their state, and the interpretation in the participants' own terms, each item traced to the record. It does not select a strategy, product, price, or message; it produces no population number of any kind; it never observes a scene without permission. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the visits, recording, and analysis steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: James P. Spradley, Participant Observation, Holt, Rinehart and Winston, 1980, ISBN 0-03-044501-9; full text layer read 2026-12-20 through a university e-learning host copy; copyright and cataloguing pages, preface, contents, chapter 1, the fieldnote principles passage, and the domain analysis chapters read in the book's own prose. Secondary [P]: Arnould and Wallendorf, Journal of Marketing Research 31(4), 1994, pp. 484 to 504, abstract record and p. 484 definition as quoted in secondary literature only. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No count, rate, threshold, or fieldwork duration rule for a valid ethnography is supplied by the pinned source beyond its teaching horizon, and no run states one; counts in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Ethnography** (`ethnography`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan and interpret observation of how people act in a real place, after James P. Spradley, with consent and records. Use when asking is not enough and you can visit. For online...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the Shop-floor short-cycle mode (Master v1.1 amendment, an AID extens
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ethnography` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Ethnography / エスノグラフィー

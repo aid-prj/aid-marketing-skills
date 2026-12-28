@@ -1,19 +1,30 @@
 ---
 name: strategy-canvas
-legacy_id: FW-POS-010
-version: "0.1.6"
-description: "Draw the value curves of a market and design a different one, after W. Chan Kim and Renée Mauborgne. Use when all rivals compete on the same things. To design the four actions with costs and tests, use FW-SC-008."
+version: "0.1.7"
+description: "Draw the value curves of a market and design a different one, after W. Chan Kim and Renée Mauborgne. Use when all rivals compete on the same things. To design the four actions with costs and tests, use strategy-canvas."
 ---
 
 # Strategy Canvas / Value Curve
 
 ## F1 Header block
-FW ID: FW-POS-010 | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-010 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategy-canvas | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: strategy-canvas Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, the authors' own published material read first hand on 2026-12-20: Blue Ocean Toolkit 2025 (Strategy Canvas pages 8 to 9, Four Actions Framework page 10) and the authors' official site excerpts from Blue Ocean Strategy (2015) and Blue Ocean Shift (2017), including the [yellow tail] ERRC grid and canvas reading. The full book text is not held, and no book page number is claimed. SECONDARY cross-checks (Umbrex, CaseAtlas) agree with the held primary and are never a locator in a run.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a strategy canvas for one named market: the competing factors with their evidence states, the as-is value curves on a stated relative scale, the convergence reading, the four actions dispositions in an ERRC grid, the to-be value curve judged on focus, divergence, and a compelling tagline, and the cost and value check. It does not run the Six Paths Framework, the Buyer Utility Map, or the strategic sequence; it sets no price, budget, product specification, or launch plan; it never promises demand, growth, or profit. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence checks and the owner's own choice between judged curves. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: W. Chan Kim and Renée Mauborgne, Blue Ocean Strategy (Harvard Business Review Press, 2005; expanded edition 2015), as held through Blue Ocean Toolkit 2025 and the authors' official site excerpts, read 2026-12-20. Evidence labels: [A] the pinned authors' material, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 未確認 or わからない, never filled in. The held primary prescribes no numeric scale, factor count, or threshold for the canvas; a run states the relative scale it uses as its own and never presents it as the authors' rule. Levels, factors, and costs in a run come only from the case facts or are marked 未確認.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Strategy Canvas / Value Curve** (`strategy-canvas`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Draw the value curves of a market and design a different one, after W. Chan Kim and Renée Mauborgne. Use when all rivals compete on the same things. To design the four actions...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the market as buyers see it, the buyer group including noncustomers, the us
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `strategy-canvas` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Strategy canvas / 戦略キャンバス
@@ -143,7 +154,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-POS-010 Master v1.0.docx (Drive ID `1zg4I71moEmpXSE0o8y_rzBr16y8b0biy`), reproduced verbatim in original wording and order:
+Source: strategy-canvas Master v1.0.docx (Drive ID `1zg4I71moEmpXSE0o8y_rzBr16y8b0biy`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -168,7 +179,7 @@ P4. Offering levels are plotted on a 1 to 10 scale described as the scale Kim an
 P5. A created factor is a factor two rivals already offer, renamed. (Breaks F-d.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -178,8 +189,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -187,5 +198,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

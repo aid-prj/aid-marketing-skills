@@ -1,18 +1,29 @@
 ---
 name: marginal-roas
-legacy_id: FW-MED-009
-version: "0.1.4"
+version: "0.1.5"
 description: "Decide whether to raise or cut an ad budget from the return on the last money spent, not the average. Use when average ROAS looks good and someone wants to spend more."
 ---
 
 # Marginal ROAS
 
 ## F1 Header block
-FW ID: FW-MED-009 | Framework: Marginal ROAS | Author credit: no originating author; the exact credit line at F3 carries the SECONDARY basis mark | Skill version: v0.1.3 | Master: FW-MED-009 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: marginal-roas | Framework: Marginal ROAS | Author credit: no originating author; the exact credit line at F3 carries the SECONDARY basis mark | Skill version: v0.1.3 | Master: marginal-roas Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field Marginal ROAS budget change decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin
 Pin: SECONDARY basis, cross-checked 2026-12-20: Aluminar, "Incremental ROAS and Marginal ROAS", Measurement Field Manual (S-S1); Vexpower, "Marginal ROAS (mROAS) vs Average ROAS, Explained" (S-S2); Plaid Testing, "Marginal ROAS: When the Next Ad Dollar Stops Paying" (S-S3). Full record in source-gate-v2.md. No originator primary held or claimed; no page numbers claimed. Labels: [secondary] for all framework rules, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Marginal ROAS** (`marginal-roas`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide whether to raise or cut an ad budget from the return on the last money spent, not the average. Use when average ROAS looks good and someone wants to spend more):
+
+1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
+2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
+3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
+4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -69,7 +80,7 @@ Master section 7 order: fix the current level and its basis, fix the marginal fi
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MED-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `marginal-roas` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Marginal ROAS / 限界ROAS

@@ -1,7 +1,7 @@
 ---
 name: internal-brand-alignment-diagnosis
 legacy_id: internal-brand-alignment-diagnosis
-version: "1.0.1"
+version: "1.0.2"
 description: "Diagnoses gaps between stated brand purpose, department missions, management signals, and daily employee behavior for Japanese corporate marketers. Produces an Alignment Gap Map, Department Misalignment Table, and Top-3 Intervention Shortlist in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback."
 ---
 
@@ -20,6 +20,18 @@ description: "Diagnoses gaps between stated brand purpose, department missions, 
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Live employee interviews, confidential 1-on-1 listening, and HR evaluation policy changes must be led by trusted people inside the organization; this skill builds the diagnostic structure, hypothesis map, and decision brief.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Internal Brand Alignment Diagnosis (社内ブランド整合・理念浸透ギャップ診断)** (`internal-brand-alignment-diagnosis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnoses gaps between stated brand purpose, department missions, management signals, and daily employee behavior for Japanese corporate marketers. Produces an Alignment Gap...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

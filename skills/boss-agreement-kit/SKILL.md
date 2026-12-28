@@ -1,7 +1,7 @@
 ---
 name: boss-agreement-kit
 legacy_id: SK-DM-026
-version: "1.0.2"
+version: "1.0.3"
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
 
@@ -20,6 +20,18 @@ description: "Turn a finished result into the internal case for agreement, in on
 ## Inputs
 
 One completed framework result or front door result (its conclusion, facts and numbers, exclusions, open points); the name or role of the person whose agreement is needed; the decision asked of them. No completed run means no kit: finish the run first. One exception, for a reader with a date to meet, is in step 1 of the procedure. Second exception, added in v0.3.0: a solo owner who has no finished analysis and no date pressure may use the Solo-Owner Intake below, which builds a short intake record from the owner's own words; that intake record then counts as the result this kit carries, marked 仮の案. A result marked provisional counts as a result and is carried as 仮の案. A handoff memo from an earlier chat (引き継ぎメモ) counts as a result when it names something that was decided; use what it says and never ask for it again.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Boss-Agreement Kit （上司の合意キット）, skill** (`boss-agreement-kit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

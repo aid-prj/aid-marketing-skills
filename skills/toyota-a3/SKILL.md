@@ -1,7 +1,6 @@
 ---
 name: toyota-a3
-legacy_id: FW-DM-010
-version: "0.1.4"
+version: "0.1.5"
 description: "Work through one problem on one page with Toyota's A3: background, current state, goal, analysis, countermeasures, plan and follow-up. Use when solving a work problem and getting agreement at the same time."
 ---
 
@@ -9,16 +8,28 @@ description: "Work through one problem on one page with Toyota's A3: background,
 
 ## F1. Header block
 
-- FW ID: FW-DM-010
+- Canonical slug: toyota-a3
 - Framework: Toyota A3, as documented by John Shook, Managing to Learn (Lean Enterprise Institute, 2008)
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-DM-010 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
+- Master: toyota-a3 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
 
 ## F2. Source pin
 
 - Exact source: Shook, Managing to Learn (2008), Chapter 1 held first-hand (printed pp. 6 to 11 of the official LEI excerpt). Evidence labels: [A] the pinned book; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
 - Sobek and Smalley, Understanding A3 Thinking (2008), is secondary in the Master: structural facts only, never quoted, never an output section.
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in. Toyota's internal forms are not published and are never claimed.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Toyota A3 (A3 problem solving)** (`toyota-a3`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work through one problem on one page with Toyota's A3: background, current state, goal, analysis, countermeasures, plan and follow-up. Use when solving a work problem and...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -92,7 +103,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-010` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `toyota-a3` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Toyota A3 problem solving / トヨタのA3（A3問題解決）

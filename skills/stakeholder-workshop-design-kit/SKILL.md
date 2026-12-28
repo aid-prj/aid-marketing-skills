@@ -1,7 +1,7 @@
 ---
 name: stakeholder-workshop-design-kit
 legacy_id: stakeholder-workshop-design-kit
-version: "1.0.1"
+version: "1.0.2"
 description: "Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts, and post-session synthesis templates) in copy-pasteable Japanese Markdown."
 ---
 
@@ -20,6 +20,18 @@ description: "Builds a complete human-facilitated internal brand/purpose worksho
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Live facilitation, reading the room, drawing out personal motivation, managing tension, and building real-time group consensus must be performed by human facilitators; this skill produces the preparation kit, scripts, and post-session synthesis templates.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)** (`stakeholder-workshop-design-kit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts,...):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

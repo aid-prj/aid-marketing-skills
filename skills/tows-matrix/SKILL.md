@@ -1,26 +1,37 @@
 ---
 name: tows-matrix
-legacy_id: FW-DIA-011
-version: "0.1.6"
+version: "0.1.7"
 description: "Turn opportunities, threats, strengths and weaknesses into strategy options with Heinz Weihrich's TOWS matrix. Use when a SWOT list exists and nobody knows what to do with it."
 ---
 
 # TOWS Matrix
 
 ## F1 Header block
-- Framework ID: FW-DIA-011
+- Framework ID: tows-matrix
 - Framework name: TOWS Matrix
 - Author credit: 出典：The TOWS Matrix（Heinz Weihrich、1982年）の方法に基づく。
 - Skill version: v0.1.4
-- Master: FW-DIA-011 Master v1.0, settled 2026-12-20;
+- Master: tows-matrix Master v1.0, settled 2026-12-20;
 
 ## F2 Source pin and evidence discipline
 - Source pin: Heinz Weihrich, "The TOWS Matrix: A Tool for Situational Analysis", Long Range Planning, Vol. 15, No. 2, pp. 54 to 66, 1982. Held primary scan verified in the lane's source-gate.md (SHA-256 041371893f1e6a1e355d6fe79513181ea24d86cc3cd446d3c3ba8af9dcf1fd60).
 - Evidence labels: [A] the pinned article; [C] the author's documented cases (Volkswagen, Figure 5, pp. 63 to 64; Winnebago, Figure 6, p. 65); [I] interpretation; [P] practitioner material; [AID] local design choices. Locators ride with the rules in the Master.
 - Absent evidence is written 未確認 or "not supplied", never filled in. Figure 5's WT cell prints "OS" where the continuation uses SO; the discrepancy is preserved, never silently corrected, and is not used as a framework term.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **TOWS Matrix** (`tows-matrix`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Turn opportunities, threats, strengths and weaknesses into strategy options with Heinz Weihrich's TOWS matrix. Use when a SWOT list exists and nobody knows what to do with it):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 16)
-MANDATORY OUTPUT RULES, FW-DIA-011 TOWS Matrix. Every run produces exactly these parts, in this order, for one enterprise at one stated time point:
+MANDATORY OUTPUT RULES, tows-matrix TOWS Matrix. Every run produces exactly these parts, in this order, for one enterprise at one stated time point:
 ① まず3行: (1) the conclusion in one sentence, naming the leading family in plain words; (2) one action this week, naming who does what; (3) what the reader must decide today, if anything, or "decide nothing today" stated plainly.
 ② Framework output, with exactly these fields, in this order:
 ③ Plain explanation block, with exactly these parts: 結論 (the same conclusion as ①, in plain words); なぜ (the reasons, only from the factors in ②); 次にやること (at most 3 steps for this week, each naming who, when, and what, all inside the framework's scope); スタッフへの伝え方 (2 to 3 sentences the reader can say as is); よくある心配と答え (the reader's most likely worry, in their words, answered from ② only).
@@ -121,7 +132,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `tows-matrix` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** TOWS matrix / TOWSマトリクス
@@ -157,7 +168,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-DIA-011 Master v1.0 (Drive ID `1XlDL7bDr5m47Fom5MtnF6TVlOh6tIvg2PJe8o2rDFx4`), reproduced verbatim in original wording and order:
+Source: tows-matrix Master v1.0 (Drive ID `1XlDL7bDr5m47Fom5MtnF6TVlOh6tIvg2PJe8o2rDFx4`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack**
 
@@ -211,7 +222,7 @@ Every checklist item present and correct on all 3 outputs; no fatal error; every
 
 ### **14.6 Who runs it**
 
-Grok by API and an internal leg, recorded separately, the internal leg written before the Grok verdict is read. Gemini leg: OWED for this line, never blocking.
+Grok by API and an internal leg, recorded separately, the internal leg written before the Grok verdict is read. research AI assistant leg: OWED for this line, never blocking.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -221,8 +232,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -230,5 +241,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

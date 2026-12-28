@@ -1,19 +1,30 @@
 ---
 name: product-video-plan
-legacy_id: FW-PR-004
-version: "0.1.6"
+version: "0.1.7"
 description: "Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works."
 ---
 
 # Product Video Skill
 
 ## F1 Header block
-FW ID: FW-PR-004 | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is AID only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is AID only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No single-author primary is held and none is claimed. The convergent secondary record is: What a Story, "How to Write a Product Demo Video Script (+ Template)", and UGCMade, "The Product Videos Playbook: Strategy, Story, and Conversion" (2025-11-08), both read first hand 2026-12-20, cross-checked against the Poindeo demo script template, with Wistia length data used only as reported inside those guides. Nothing in this skill is an author's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shootable plan for one product video, specified at F3. It decides the one viewer, the one problem, the one workflow to show, the one proof or its honest absence, the placement fit, and the one next step, and it writes the brief, the timed script, and the shot list. It does not buy advertising, schedule posts, promise views or sales, show features the product does not have, or present a feature tour as a product video. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the brief confirmations, claim checks, and measurement reads the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: the secondary record in source-gate-v2.md (S-A What a Story guide; S-B UGCMade Playbook, published 2025-11-08; S-C Poindeo template as cross-check; S-D Wistia data as reported, not read first hand). Evidence labels: [A] a pinned source (none held as primary in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or guide material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No conversion rate, view rate, or effect size is supplied by the pinned sources as a rule, and no run states one; numbers in a run come only from the case facts, each with its source on the same line, and spoken pace of about 140 words per minute is a fitting guide only.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Product Video Skill** (`product-video-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works):
+
+1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
+2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
+3. **Competitive launch-window and channel benchmarks**: Dated scan of rival offers, seasonal timing, and expected acquisition costs in the chosen launch channels (dated within 60 days).
+4. **Explicit launch success metrics and kill/pivot criteria**: Pre-agreed 30/60/90-day adoption, revenue, or retention thresholds agreed with decision owners (current launch cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Fill the five-line brief: one viewer concretely, the trigger moment, the one job
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-PR-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `product-video-plan` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Product video plan / 商品動画の企画
@@ -143,7 +154,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-PR-004 Master v1.0.docx (Drive ID `17lyLOArNjKXd-htUv45gVXcssBLGR-wC`), reproduced verbatim in original wording and order:
+Source: product-video-plan Master v1.0.docx (Drive ID `17lyLOArNjKXd-htUv45gVXcssBLGR-wC`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -168,7 +179,7 @@ P4. Two next steps are placed at the end: buy now and also book a consultation. 
 P5. Captions are dropped and the key point is carried only by the voice-over. (Breaks F-g.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -178,8 +189,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -187,5 +198,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

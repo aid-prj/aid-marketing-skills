@@ -1,7 +1,7 @@
 ---
 name: holdouts-and-ghost-ads
 legacy_id: holdouts-and-ghost-ads
-version: "0.1.8"
+version: "0.1.9"
 description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
 ---
 
@@ -18,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: ghost ads and predicted ghost ads, Johnson, Lewis and Nubbemeyer, "Ghost Ads: Improving the Economics of Measuring Online Effectiveness", Journal of Marketing Research 54(6), pp.867-884 (2017); text read first hand is the authors' working paper version, February 18, 2016, NBER conference site, 41 pages, verified in the source gate record. Holdout design elements: secondary basis, independent summaries cross checked 2026-12-20, marked secondary in the Master §0 and in the credit line.
 - Evidence labels: [A] the pinned primary, [P] named secondary or practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 - No author verbatim wording is quoted anywhere in this skill or its outputs; every sourced rule is paraphrased.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Holdouts and Ghost Ads** (`holdouts-and-ghost-ads`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 

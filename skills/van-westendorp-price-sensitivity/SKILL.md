@@ -1,7 +1,7 @@
 ---
 name: van-westendorp-price-sensitivity
 legacy_id: van-westendorp-price-sensitivity
-version: "0.1.7"
+version: "0.1.8"
 description: "Find an acceptable price range by asking four questions about too cheap, cheap, expensive and too expensive (Van Westendorp). Use for a new product whose price nobody knows yet."
 ---
 
@@ -16,6 +16,18 @@ description: "Find an acceptable price range by asking four questions about too 
 ## What this skill does
 
 Given survey answers (or supplied cumulative distributions) for one product, service, or brand, it builds the four cumulative distributions and the two reversed distributions on the answering sub-sample only, reads the four crossing points under the author's definitions (IDP, OPP or the optimal price range, PMC, PME), states the range of acceptable prices, and records the survey handling (don't knows, impossible answers, scale), ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (checking the survey record, reading the crossings, testing prices inside the range).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Van Westendorp Price Sensitivity Meter (PSM)** (`van-westendorp-price-sensitivity`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find an acceptable price range by asking four questions about too cheap, cheap, expensive and too expensive (Van Westendorp). Use for a new product whose price nobody knows yet):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

@@ -1,7 +1,7 @@
 ---
 name: product-truth-big-idea
 legacy_id: product-truth-big-idea
-version: "0.1.5"
+version: "0.1.6"
 description: "Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it is made that could carry the ad. It writes no finished copy."
 ---
 
@@ -21,6 +21,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Product Truth is an AID Index label. The three fields (T, C, P) are AID analytical fields, not a framework Sullivan formally named. Every output states this in its Source and scope line.
 - Evidence labels: [A], [C], [I], [P], [AID], [secondary]. Every sourced rule carries its locator in the Master, section 0 and section 3.
 - Absent evidence is written not supplied, or the claim is labelled a hypothesis. It is never filled in, never scored, and never promoted to a fact.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Product Truth (Big Idea)** (`product-truth-big-idea`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it...):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

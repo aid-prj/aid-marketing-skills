@@ -1,19 +1,30 @@
 ---
 name: double-diamond
-legacy_id: FW-PR-015
-version: "0.1.5"
-description: "Run and record a design project through discover, define, develop and deliver, after the Design Council. Use for a whole project with research and tests. For one quick prototype test, use FW-BI-019."
+version: "0.1.6"
+description: "Run and record a design project through discover, define, develop and deliver, after the Design Council. Use for a whole project with research and tests. For one quick prototype test, use double-diamond."
 ---
 
 # Double Diamond
 
 ## F1 Header block
-FW ID: FW-PR-015 | Framework: Double Diamond, Design Council's design methodology for running a design or innovation project through two diverge-then-converge diamonds, the first over the problem and the second over the solution | Author credit: Design Council, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-PR-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: double-diamond | Framework: Double Diamond, Design Council's design methodology for running a design or innovation project through two diverge-then-converge diamonds, the first over the problem and the second over the solution | Author credit: Design Council, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: double-diamond Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Design Council, "Framework for Innovation", the Design Council's official resources page, read first hand on 2026-12-20; it carries the two diamonds, the four phase definitions, the non-linear statement, the four design principles, and the methods bank grouping. Wikipedia's Double Diamond article is a labelled cross-check [P] for the 2005 popularisation date and the Banathy lineage only. No element of this skill rests on an unretrieved original diagram publication, and no page number is claimed (the pinned source is a web page; its section headings are the locators).
 Scope statement, on the skill's face: this skill produces only the Master's own output, a project run record for one design or innovation project, specified at F3. It records what affected people said, the one-sentence defined challenge, the different concepts developed against it, the small-scale tests and their results, the delivered solution, and the loop log. It does not decide marketing strategy, positioning, pricing, or promotion; it does not import any other model's stage names; it does not present a preselected solution as the defined problem or the delivered solution. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the hearings, definitions, concept work, and small tests the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Design Council, "Framework for Innovation", official resources page at designcouncil.org.uk, version as read 2026-12-20. Cross-check [P]: Wikipedia, "Double Diamond (design process model)", read 2026-12-20, for origin lineage only. Evidence labels: [A] the pinned page, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No phase duration, team size, test threshold, or success rate for the Double Diamond is supplied by the pinned source, and no run states one; a Deliver test criterion is set per project, before its test, from the case facts, and the run records who set it. The eleven companies origin claim is a known conflation and is never stated.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Double Diamond** (`double-diamond`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run and record a design project through discover, define, develop and deliver, after the Design Council. Use for a whole project with research and tests. For one quick...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -97,7 +108,7 @@ Bumped from v0.1.2 to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and a
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-PR-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `double-diamond` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Double Diamond / ダブルダイヤモンド

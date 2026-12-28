@@ -1,7 +1,7 @@
 ---
 name: share-of-search
 legacy_id: share-of-search
-version: "0.1.5"
+version: "0.1.6"
 description: "Compare how often people search for a brand and its rivals as a sign of demand, after Les Binet and James Hankins. Use when market share figures are missing or come too late."
 ---
 
@@ -13,6 +13,18 @@ Scope statement: this skill produces only the Master's six-field Share of Search
 
 ## F2 Source pin
 Pins: P1, IPA news report, "Binet presents fast, cheap, predictive Share of Search metric", ipa.co.uk, October 2020 (Les Binet, EffWorks Global 2020; definition and the 10 significant findings). P2, IPA and FT, "Share of search: Is this the metric you've been searching for?", ipa.co.uk published PDF, 2020 (lead times by category; the Heineken 0.0 case). P3, James Hankins and the IPA Share of Search Thinktank, "Share of Search: One year on", EffWorks Global 2021 final deck, ipa.co.uk published PDF, October 2021, read in full (the equation, the 6 to 12 month rolled average, correlation not causality, the demand side model, small brand and multi-product handling, 30 cases, the 83 percent average and 0.82 Pearson correlation, going dark decay, the 10 summary insights). Verification: the three publications were read in full on the IPA's own domain on 2026-12-20 and their attribution verified from the pages themselves, method in source-gate-record.md. Labels: [A] the pinned primaries, [C] an author's documented case, [I] interpretation, [P] practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in. HOLD: Binet's original 2020 slide deck beyond P1 and P2's reporting of it.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Share of Search** (`share-of-search`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Compare how often people search for a brand and its rivals as a sign of demand, after Les Binet and James Hankins. Use when market share figures are missing or come too late):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

@@ -1,14 +1,13 @@
 ---
 name: double-jeopardy
-legacy_id: FW-MED-017
-version: "0.1.4"
+version: "0.1.5"
 description: "Read whether a brand's loyalty is normal for its size, after McPhee and Ehrenberg, and decide whether the problem is too few buyers. Use when someone wants a loyalty programme for a small brand."
 ---
 
 # Double Jeopardy
 
 ## F1 Header block
-FW ID: FW-MED-017 | Framework: Double Jeopardy | Author credit: McPhee (1963) and Ehrenberg, Goodhardt and Barwise (1990), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: FW-MED-017 Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+Canonical slug: double-jeopardy | Framework: Double Jeopardy | Author credit: McPhee (1963) and Ehrenberg, Goodhardt and Barwise (1990), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: double-jeopardy Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pattern diagnosis specified at F3. The Master limits the framework to reading a brand's penetration and loyalty figures against what its size predicts in its category, and deciding where the growth problem sits. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: SECONDARY only. No primary work for this framework is held; every element is paraphrase level from the cross-checked record in the lane source gate record, and no wording from any primary work is ever presented as a quote.
 
@@ -16,6 +15,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: secondary record S-A to S-F in the lane source gate record, for McPhee (1963), Ehrenberg (1972, second edition 1988), Ehrenberg, Goodhardt and Barwise (1990), Goodhardt, Ehrenberg and Chatfield (1984), Kahn, Kalwani and Morrison (1988), and Sharp (2010), paraphrase level, every element marked SECONDARY.
 - Evidence labels: [A] verified author statement from a held primary (none in this line), [C] source case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard. Every sourced rule carries its locator in the Master.
 - Absent evidence is written "not supplied", never filled in. Variants V1 (exact expected loyalty values) and V2 (breadth of documentation) stay variants. No sales or share result for a case is ever promised. No numeric Dirichlet benchmark is ever invented for a case.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Double Jeopardy** (`double-jeopardy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read whether a brand's loyalty is normal for its size, after McPhee and Ehrenberg, and decide whether the problem is too few buyers. Use when someone wants a loyalty programme...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -31,7 +42,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [AID] Example=Blank template | Decision=supply | Basis=supply | Reading=supply | Deviation=supply | GrowthReading=supply | Fairness=supply | Exclusions=supply | Ledger=supply | ReviewTrigger=supply
 [AID] Item=Decision trail | Value=Keep the pattern diagnosis first. Every framework claim is marked SECONDARY, because no primary is held. The expected loyalty reading is a direction and a size relation only; no numeric Dirichlet benchmark is invented for a case. A mismatched input is marked not used for this judgment, never quietly averaged in.
 出典行：最後に次の1行をそのまま書く。
-出典：FW-MED-017 Double Jeopardy（二重の不利）（McPhee、1963；Ehrenberg、Goodhardt and Barwise、1990）。一次資料は保持しておらず、全ての内容は二次資料に基づく（SECONDARY）。
+出典：double-jeopardy Double Jeopardy（二重の不利）（McPhee、1963；Ehrenberg、Goodhardt and Barwise、1990）。一次資料は保持しておらず、全ての内容は二次資料に基づく（SECONDARY）。
 <!-- END OUTPUT SPEC -->
 The nine fields are produced in the block's order: Pattern diagnosis; Measurement basis check; Pattern reading; Deviation check; Growth reading; Fairness and target check; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element of the framework layer, character exact.
 
@@ -114,7 +125,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 The law: lower market share brands have both far fewer buyers in a period and lower loyalty (SECONDARY). Penetration: the share of category buyers who buy the brand in the period. Behavioural loyalty: average purchase frequency, share of category requirements, or repeat rate among the brand's own buyers (SECONDARY). Asymmetry: the penetration gap is far larger than the loyalty gap (SECONDARY). Condition: broadly substitutable brands selling to much the same buyers (SECONDARY). Dirichlet benchmark: buying metrics reported as predictable from market share alone, used as direction only, no numeric table supplied (SECONDARY). Niche deviation: unusually low penetration with higher loyalty (SECONDARY). Change-of-pace deviation: unusually high penetration with low repeat purchase (SECONDARY). Growth implication: share growth depends substantially on growing the customer base (SECONDARY). Fairness point: a small brand's team is not to be blamed for loyalty figures its size predicts, and loyalty is not to be expected without substantially increasing penetration (SECONDARY).
 
 ## Changelog
-- v0.1.0 (2026-12-20): first compiled skill for FW-MED-017, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
+- v0.1.0 (2026-12-20): first compiled skill for double-jeopardy, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
 
 Signed: AID
 ---
@@ -125,7 +136,7 @@ Signed: AID
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MED-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `double-jeopardy` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Double jeopardy / ダブルジョパディ（二重の不利）

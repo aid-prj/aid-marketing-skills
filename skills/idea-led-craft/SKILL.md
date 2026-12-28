@@ -1,19 +1,30 @@
 ---
 name: idea-led-craft
-legacy_id: FW-AD-009
-version: "0.1.4"
+version: "0.1.5"
 description: "Give craft direction for one piece or set so every visual and verbal choice serves one idea: message, insight, central idea, craft table, what to cut, and whether it travels to other formats. Use when a design looks good but its idea is unclear, or before briefing a designer."
 ---
 
 # Idea-Led Craft
 
 ## F1 Header block
-FW ID: FW-AD-009 | Framework: Idea-Led Craft | Author credit: no single author; a standard art direction method built from secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-AD-009 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: idea-led-craft | Framework: Idea-Led Craft | Author credit: no single author; a standard art direction method built from secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: idea-led-craft Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the craft direction for one piece or one set of pieces specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: secondary sources S1 to S5 as recorded in the Master settlement record (D&AD Crafts criteria 2019 via Campaign Brief and Bizcommunity; Basaglia; Essam; REDDEFY; Avail explainer summary), all retrieved 2026-12-20. All material is secondary [P] or local design [AID]. No author verbatim wording is claimed and no book is used. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Idea-Led Craft** (`idea-led-craft`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Give craft direction for one piece or set so every visual and verbal choice serves one idea: message, insight, central idea, craft table, what to cut, and whether it travels to...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -25,7 +36,7 @@ Field 5 Cuts and refusals: every proposed or tempting choice that does not serve
 Field 6 Travel check: the central idea restated for the smallest or hardest format in the case, and whether a person seeing only that version would still get Field 1. Result: pass, fail, or not supplied if no format is named.
 Field 7 Hold and next evidence: what is unknown, what would change the idea or a craft choice, and the one check that resolves it. No outcome, sales, or response claim is made in any field.
 Credit line: last, exactly as follows.
-出典：Idea-Led Craft（FW-AD-009）は二次資料に基づく方法です。D&AD Crafts 審査基準（2019年発表）、実務者のアートディレクション解説（2026年12月20日取得）に基づきます。著者の原典の言葉ではありません。
+出典：Idea-Led Craft（idea-led-craft）は二次資料に基づく方法です。D&AD Crafts 審査基準（2019年発表）、実務者のアートディレクション解説（2026年12月20日取得）に基づきます。著者の原典の言葉ではありません。
 <!-- END OUTPUT SPEC -->
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
@@ -84,7 +95,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-AD-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `idea-led-craft` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Idea-led craft / アイデア主導のクラフト

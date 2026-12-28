@@ -1,7 +1,6 @@
 ---
 name: reason-to-believe-audit
-legacy_id: FW-SC-014
-version: "0.1.5"
+version: "0.1.6"
 description: "Check whether the reasons a brand gives really support its promise, after Alice M. Tybout and Brian Sternthal. Use when a claim needs support customers will accept."
 ---
 
@@ -9,11 +8,11 @@ description: "Check whether the reasons a brand gives really support its promise
 
 ## F1 Header block
 
-- FW ID: FW-SC-014
+- Canonical slug: reason-to-believe-audit
 - Framework name: Reason to Believe (RTB)
 - Author credit, in the exact form the Master prescribes: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005)
 - Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists)
-- Master: FW-SC-014 Master v1.1, settled 2026-12-20
+- Master: reason-to-believe-audit Master v1.1, settled 2026-12-20
 - What this skill is: an audit of the support (reason to believe) behind one defined brand claim. RTB is element 4 of the four positioning components in the pinned chapter (1 target, 2 frame of reference, 3 point of difference, 4 supporting evidence, "referred to as reasons to believe", printed pp. 12-13). It is not a standalone theory, and this skill never presents it as one.
 
 ## F2 Source pin and provenance discipline
@@ -25,9 +24,21 @@ description: "Check whether the reasons a brand gives really support its promise
 - Absent evidence is written "not supplied" (in Japanese output: 要確認 / 未観察 as the output specification prescribes), never filled in. No fabricated certification, endorsement, measurement, or audience response.
 - HOLDs binding on every run (Master sections 0 and 13.2): H29-1 no standalone RTB doctrine, sole inventor/earliest origin, or evidence hierarchy; H29-2 no full-book claims beyond Chapter 1 in either edition, no translations, no edition numbers beyond the pinned ISBN stems; H29-3 the 2001 earlier chapter is not retrieved and never equated; H29-4 official Japanese element terms unverified (operational Japanese is AID wording); H29-5 no efficacy claim, source cases are illustrations, not causal proof.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Reason to Believe (RTB) audit** (`reason-to-believe-audit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check whether the reasons a brand gives really support its promise, after Alice M. Tybout and Brian Sternthal. Use when a claim needs support customers will accept):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-## 出力仕様（FW-SC-014 Reason to Believe 監査の型）
+## 出力仕様（reason-to-believe-audit Reason to Believe 監査の型）
 
 出力は、1つのブランド主張（対象・枠組み・差異が決まっているもの）について、その主張を支える根拠（Reason to Believe）を監査した記録だけを作る。ポジショニング全体の開発、広告表現の制作、売上や効果の予測は扱わない。書かれていない事実は作らず、分からないことは「要確認」と書く。出典の印 [A]（2005年章テキスト）・[A-2019]（2019年章テキスト、比較専用）・[AID]（このスキルの運用規則）を混ぜない。
 
@@ -63,7 +74,7 @@ The checks operationalise invariants I1-I6 (Master section 6): I1 shared scope; 
 - Varsity Tutors' identity/image causal chain and constructed footwear example [P]: named secondary only; not imported.
 - Positioning development (defining target/frame/claim from scratch): a rival route (Master section 1); this skill audits support for a claim already defined.
 - Objective efficacy, safety, or causal/financial estimation (sales lift, ROI): no effect model in the source; routed to evidence assessment.
-- Other frameworks' machinery: no positioning-statement builder (FW-POS-003's lane), no Five Forces or other Strategy Core apparatus, no scoring or ranking of unassessed elements (the source supplies no score).
+- Other frameworks' machinery: no positioning-statement builder (reason-to-believe-audit's lane), no Five Forces or other Strategy Core apparatus, no scoring or ranking of unassessed elements (the source supplies no score).
 - The Master's test content (Master section 14 stems, fixtures, worked pair): test material, never runtime content (F10).
 
 ## F6 No additions rule
@@ -160,7 +171,7 @@ Rank 1, exact assertion and scope. Rank 2, separate evidence lanes. Rank 3, prop
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-SC-014, built from Master v1.0 (settled 2026-12-20) in the same run. F3 is the Master's output specification verbatim; F4 is the candidate's Part 13.1 runtime self-check list (RTB-Y1 to RTB-Y5) verbatim, per settlement ruling R29-2; the [AID] inference-admission gate with P1/P2 is carried in the procedure as AID policy, per ruling R29-3.
+- v0.1.0 (2026-12-20): first compiled skill for reason-to-believe-audit, built from Master v1.0 (settled 2026-12-20) in the same run. F3 is the Master's output specification verbatim; F4 is the candidate's Part 13.1 runtime self-check list (RTB-Y1 to RTB-Y5) verbatim, per settlement ruling R29-2; the [AID] inference-admission gate with P1/P2 is carried in the procedure as AID policy, per ruling R29-3.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -183,7 +194,7 @@ Bumped from v0.1.2 to v0.1.3. Aligned the title version (it read v0.1.1) with th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `reason-to-believe-audit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Reason to believe / 信じる理由（Reason to Believe）

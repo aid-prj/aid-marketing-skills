@@ -1,24 +1,35 @@
 ---
 name: brandasset-valuator
-legacy_id: FW-BR-011
-version: "0.1.4"
+version: "0.1.5"
 description: "Measure one brand against its competitors on Young and Rubicam's four pillars (differentiation, relevance, esteem, knowledge) and place it on the power grid. Use when survey or comparable evidence exists and you want to know which pillar fails first."
 ---
 
 # BrandAsset Valuator (BAV)
 
 ## F1 Header block
-- FW ID: FW-BR-011
+- Canonical slug: brandasset-valuator
 - Framework name: BrandAsset Valuator (BAV)
 - Author credit: Young & Rubicam, in the exact form of the credit line prescribed in F3.
 - Skill version: v0.1.4
-- Master: FW-BR-011 Master v1.0 (settled 2026-12-20). Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
+- Master: brandasset-valuator Master v1.0 (settled 2026-12-20). Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
 - Scope statement, on the skill's face: this skill produces only the Master's own output, a pillar by pillar brand measurement for one brand against one competitive set, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence gathering steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 - Pin: Young & Rubicam Inc., BrandAsset Valuator site material, PDF capture dated 2000-07-27 (Acrobat Web Capture 4.05, title metadata "Young & Rubicam Inc.- BrandAsset(R) Valuator", 54 pages, 559,414 bytes, readable text layer 44,938 characters, read in full on 2026-12-20). Local custody: bav-yr.pdf and bav-yr.txt.
 - Evidence labels: [A] held primary, with the capture's section heading as locator; [AID] local safeguard or output apparatus. Absent evidence is written "not supplied", never filled in.
 - HOLD, binding on every run: no BAV score, percentile, database norm or benchmark is ever produced, because the computation is not published in the held primary. The later Energized Differentiation renaming and the Energy addition are not used. No author verbatim wording is claimed beyond the short quotes in the Master's section 14.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **BrandAsset Valuator (BAV)** (`brandasset-valuator`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Measure one brand against its competitors on Young and Rubicam's four pillars (differentiation, relevance, esteem, knowledge) and place it on the power grid. Use when survey or...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -94,7 +105,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brandasset-valuator` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** BrandAsset Valuator (BAV) / ブランドアセット・バリュエーター

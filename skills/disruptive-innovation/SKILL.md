@@ -1,18 +1,29 @@
 ---
 name: disruptive-innovation
-legacy_id: FW-MB-015
-version: "0.1.4"
+version: "0.1.5"
 description: "Judge whether a new offer is a disruptive innovation in Clayton M. Christensen's sense, with a low-end or new-market foothold, or an ordinary improvement. Use when a cheap or simple newcomer appears, or you plan to be one."
 ---
 
 # Disruptive Innovation (low-end and new-market footholds)
 
 ## F1 Header block
-FW ID: FW-MB-015 | Framework: Disruptive Innovation (low-end and new-market footholds) | Author credit: Clayton M. Christensen, Michael Raynor, and Rory McDonald, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MB-015 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: disruptive-innovation | Framework: Disruptive Innovation (low-end and new-market footholds) | Author credit: Clayton M. Christensen, Michael Raynor, and Rory McDonald, in the exact credit line at F3 | Skill version: v0.1.3 | Master: disruptive-innovation Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's eight-field disruptive innovation classification at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin
 Pin: Christensen, Raynor, and McDonald, "What Is Disruptive Innovation?", Harvard Business Review, December 2015, pp. 44-53 (reprint R1512B), full text hosted by Harvard Business School, read first-hand 2026-12-20. Book wording HOLD (no lawful copy of the 1997 or 2003 books held). Labels: [A] authors' published primary, [secondary] marked summaries, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Disruptive Innovation (low-end and new-market footholds)** (`disruptive-innovation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge whether a new offer is a disruptive innovation in Clayton M. Christensen's sense, with a low-end or new-market foothold, or an ordinary improvement. Use when a cheap or...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -72,7 +83,7 @@ Master section 7 order: fix the situation, run the foothold test first, then ent
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MB-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `disruptive-innovation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Disruptive innovation / 破壊的イノベーション

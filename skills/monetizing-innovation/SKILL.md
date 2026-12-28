@@ -1,7 +1,7 @@
 ---
 name: monetizing-innovation
 legacy_id: monetizing-innovation
-version: "0.1.5"
+version: "0.1.6"
 description: "Design a new product around what customers will pay, with the price talk before development. Use when a product is being planned and price is left to the end."
 ---
 
@@ -16,6 +16,18 @@ description: "Design a new product around what customers will pay, with the pric
 ## What this skill does
 
 Given one innovation that is still a concept, or one launched offering whose monetization is failing, it records the willingness to pay evidence (or takes the not yet asked branch and designs the talk), diagnoses the current plan against the four failure types, and produces the offer design the evidence supports: segments by willingness to pay, the feature classification, the configuration per segment, the monetization model chosen before any price level, the pricing strategy, the business case, the value statements, and the price integrity rule, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (holding the willingness to pay talk, reading the answers by segment, checking the classification and the business case against the answers).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Monetizing Innovation** (`monetizing-innovation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design a new product around what customers will pay, with the price talk before development. Use when a product is being planned and price is left to the end):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

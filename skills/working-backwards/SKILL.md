@@ -1,7 +1,7 @@
 ---
 name: working-backwards
 legacy_id: working-backwards
-version: "0.1.5"
+version: "0.1.6"
 description: "Develop a product idea from the customer backwards: answer five questions about the customer and draft the press release first. Use at the very start of a new product or service. For a decision memo in the same style, use working-backwards."
 ---
 
@@ -16,6 +16,18 @@ description: "Develop a product idea from the customer backwards: answer five qu
 ## What this skill does
 
 Given a proposed product, service, or major initiative that has not been built, it names one customer segment, answers the 5 starting questions from the brief's facts, drafts the launch press release (under one page, all 8 parts, customer language only), writes the external and internal FAQ (five pages or less, mandatory questions answered or marked unconfirmed), records the review based decision (proceed, revise, or stop) with its reason, and ends with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (answering the 5 questions, drafting the documents, confirming the unconfirmed answers).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Working Backwards** (`working-backwards`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Develop a product idea from the customer backwards: answer five questions about the customer and draft the press release first. Use at the very start of a new product or...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

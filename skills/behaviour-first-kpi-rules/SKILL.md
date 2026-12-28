@@ -1,7 +1,7 @@
 ---
 name: behaviour-first-kpi-rules
 legacy_id: MT-019
-version: "0.1.6"
+version: "0.1.7"
 description: "Choose a final measure that counts what people do, not how often something was shown, and say how to count it. Use when a report is full of views and likes."
 ---
 
@@ -18,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: custody extract TT-19, whose Question field carries the rule text and whose Original file field names references/originals/native/brand_holotype_perception_flow_framework.md; held primary read at line 180 (the rule), line 386 (the vanity KPI quality check), and lines 142, 166, and 188 (behaviour evidence examples and the source's worked example).
 - Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule in the Master carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, and never resolved by promoting an exposure count.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Behaviour-first KPI rules** (`behaviour-first-kpi-rules`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose a final measure that counts what people do, not how often something was shown, and say how to count it. Use when a report is full of views and likes):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

@@ -1,18 +1,17 @@
 ---
 name: hero-hub-help
-legacy_id: FW-PR-013
-version: "0.3.5"
+version: "0.3.6"
 description: "Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule."
 ---
 
 # Hero-Hub-Help (コンテンツ計画)
 
 ## F1 Header block
-- FW ID: FW-PR-013
+- Canonical slug: hero-hub-help
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3.4 (2026-12-28 Astra batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
-- Master: FW-PR-013 Master v1.1 (settled 2026-12-20)
+- Skill version: v0.3.4 (2026-12-28 specialist reviewer batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
+- Master: hero-hub-help Master v1.1 (settled 2026-12-20)
 
 ## F2 Source pin and evidence discipline
 - P1 [P]: YouTube Creator Playbook for Brands, https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf , 80 pages, held locally. Uses Help, Hub, Hero; "Hygiene" occurs 0 times in it; no issue date or version stamp. Anchors: framework sentence and tier definitions, PDF p. 8; eight-Help-at-launch tip, PDF p. 35; Hub definition, PDF p. 35; Hero definition, PDF p. 36.
@@ -23,8 +22,20 @@ description: "Sort a video or content plan into hero, hub and help pieces after 
 - The 2014 origin date is [secondary] launch metadata only, never a PDF fact. Absent evidence is written "Not assessed（未評価）", never filled in, never scored, never zero.
 - HOLDs (Master §13.2, binding on every output): HOLD-NAME (Help/Hygiene chronology unsettled; labels pinned per source, never merged); HOLD-COVER (P1 figure/interface coverage partial); HOLD-CAUSE (no causal or transfer claim from C1); HOLD-RATIO (no fixed ratio, cadence threshold, or one-KPI-per-tier rule as validated); HOLD-CURRENT (historical features/KPI definitions unverified for current use); HOLD-EVIDENCE (no worked empirical case set or verified failure set).
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Hero-Hub-Help (コンテンツ計画)** (`hero-hub-help`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-## 出力仕様（FW-PR-013 Hero-Hub-Help コンテンツ計画の型）
+## 出力仕様（hero-hub-help Hero-Hub-Help コンテンツ計画の型）
 
 出力は、文章で述べられたコンテンツの必要を、出典を固定した歴史的な役割モデル（Hero／Hub／Help、出典によっては Hygiene）に照らして分類し、測定と証拠の問いを記録する「計画の記録」だけを作る。コンテンツそのもの、投稿カレンダー、メディア、広告運用は作らない。書かれていない事実は作らず、分からないことは「Not assessed（未評価）」と書く。未評価のものに点数・ゼロ・順位は付けない。
 発行年と Help／Hygiene の呼称の変遷は未確定（出典が互いに矛盾し、PDF 自体に発行日はない）なので、どちらの順序も断定しない。呼称は出典ごとに固定する（Playbook 1601 は Help、Playbook 1436 は Hygiene）。
@@ -114,7 +125,7 @@ O audience/objective/primary role; L Help (P1) / Hygiene (H1), searched-for need
 A fictional private review copies a publisher's estimated impact ratings into its own project record as independently validated local outcomes, then marks an unrun plan as passed. Correct: keep the publisher ratings labelled estimates, separate from local observations and formal gates; no measured outcome, score contribution, or pass exists without actual assessed evidence. Incorrect: treat estimated planning impact as observed local performance and certify a test that never ran. (E5/E6 and the claim gate.)
 
 ## Changelog
-- v0.1 (2026-12-20): first compiled skill for FW-PR-013, from Master v1.0 (settled 2026-12-20). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
+- v0.1 (2026-12-20): first compiled skill for hero-hub-help, from Master v1.0 (settled 2026-12-20). F3 and F4 spliced programmatically from the settled Master and character-compared at Gate 1.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -137,7 +148,7 @@ Bumped from v0.3 to v0.3.1. Aligned the title version (it read v0.1.1) with the 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-PR-013` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `hero-hub-help` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Hero, hub, help / ヒーロー・ハブ・ヘルプ
@@ -163,19 +174,19 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 
 ## Delivered-Artifact No-Marks Rule (2026-12-28 Standing Fix; Overrides Legacy F3 Marks on Delivered Files)
 
-Per the standing Condition 4 no-marks rule (2026-12-27) and the Astra batch 1 fix brief (2026-12-28, Run 3 point 6), this section overrides every legacy F1, F2, F3, Solo-Owner Intake, Unverified Gate, and Terminal-output clause above for **delivered artifacts** (`plan.html` and rendered PNG sheets), while preserving the Master F3 body above as the historical record under Rule 5:
+Per the standing Condition 4 no-marks rule (2026-12-27) and the specialist reviewer batch 1 fix brief (2026-12-28, Run 3 point 6), this section overrides every legacy F1, F2, F3, Solo-Owner Intake, Unverified Gate, and Terminal-output clause above for **delivered artifacts** (`plan.html` and rendered PNG sheets), while preserving the Master F3 body above as the historical record under Rule 5:
 
 1. **Delivered files carry finished values only (`plan.html` and PNG sheets):** Never write `Not assessed（未評価）`, `Not assessed`, `担当未定`, `未確認`, `not supplied`, or blank template placeholders (`10. 空欄の型`) anywhere inside delivered `plan.html` or delivered PNG sheets.
 2. **Delivered credit line (finished form for `plan.html` and PNG sheets):**
    `出典：Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help`
    Do not print the unsettled-provenance disclaimer (`発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。`) inside delivered `plan.html` or PNG sheets.
 3. **Working record separation (confirmation text only):** Every `Not assessed（未評価）` state, `担当未定` assignment gap, blank next-run template (`10. 空欄の型`), HOLD code (`HOLD-NAME`, `HOLD-COVER`, `HOLD-CAUSE`, `HOLD-RATIO`, `HOLD-CURRENT`, `HOLD-EVIDENCE`), and the unsettled publication-year and Help/Hygiene chronology note lives exclusively in the run's **working record (confirmation text)**, never in delivered `plan.html` or PNG sheets.
-4. **Palette lock (Run 3 point 5):** Delivered `plan.html` and PNG sheets use `#111111` for all foreground text and timeline dots, `#C62128` for the single semantic accent, and `#FFFFFF` for the ground (plus `AQ8c` structural greys where needed). Older working near-black and bright-red tokens are superseded and forbidden.
+4. **Palette lock (Run 3 point 5):** Delivered `plan.html` and PNG sheets use `#111111` for all foreground text and timeline dots, `#C62128` for the single semantic accent, and `#FFFFFF` for the ground (plus `release-gate check` structural greys where needed). Older working near-black and bright-red tokens are superseded and forbidden.
 
 ## Working Verification Material (Self-Contained; Never Printed in Reader Output)
 
 ### Master Section 14 Fidelity Pack and Part 12.1 Smoke Fixtures
-Source: FW-PR-013 Master v1.1 (Drive ID `1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY`), reproduced verbatim in original wording and order:
+Source: hero-hub-help Master v1.1 (Drive ID `1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity pack (development specification; keys pending)
 
@@ -189,8 +200,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -198,5 +209,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.4 (2026-12-28): Astra batch 1 class fix applied: Item 1 (palette #111111/#C62128/#FFFFFF, 0 governing 141414); Item 2 (plan.html no-marks override; unsettled marks moved to working record); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2). (Historical note, superseded under Rule 5: former v1.0 working near-black hex 141414 and bright-red E60012 are superseded and forbidden in all governing text and delivered outputs.)
-- v0.3.5 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.3.4 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 1 (palette #111111/#C62128/#FFFFFF, 0 governing 141414); Item 2 (plan.html no-marks override; unsettled marks moved to working record); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2). (Historical note, superseded under Rule 5: former v1.0 working near-black hex 141414 and bright-red E60012 are superseded and forbidden in all governing text and delivered outputs.)
+- v0.3.5 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

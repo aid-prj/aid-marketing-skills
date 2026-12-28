@@ -1,24 +1,35 @@
 ---
 name: kantar-meaningful-different-salient
-legacy_id: FW-BR-013
-version: "0.1.4"
+version: "0.1.5"
 description: "Read a brand's strength in Kantar's three terms: meaningful, different and salient, against a named comparison set. Use to find whether the weak link is meeting needs, standing apart or coming to mind, and what to work on first."
 ---
 
 # Kantar MDS (Meaningful, Different, Salient)
 
 ## F1 Header block
-- FW ID: FW-BR-013
+- Canonical slug: kantar-meaningful-different-salient
 - Framework name: Kantar MDS (Meaningful, Different, Salient)
 - Author credit: Kantar (the originator's published accounts, BrandZ), in the exact form the Master prescribes in its credit line.
 - Skill version: v0.1.4
-- Master: FW-BR-013 Master v1.0 (settled 2026-12-20); Master Doc ID pending upload, recorded in gate-records.md when uploaded.
+- Master: kantar-meaningful-different-salient Master v1.0 (settled 2026-12-20); Master Doc ID pending upload, recorded in gate-records.md when uploaded.
 
 ## F2 Source pin and evidence discipline
 - Source pin: Kantar published accounts P1 to P4 as pinned in the Master settlement record and source-gate.md (P1 Meaningful Difference article; P2 Get an equity booster article; P3 MASB certification article; P4 Getting the B-word to the C-suite article; all kantar.com, read in full 2026-12-20).
 - Evidence labels: [A] originator published account; [AID] local safeguard. No secondary source supplies a rule.
 - Every sourced rule carries its locator (P1 to P4) in the Master. Absent evidence is written "not supplied", never filled in.
 - HOLD: Kantar's survey items, scoring and metric weights are proprietary and unpublished. This skill never produces a numeric score.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Kantar MDS (Meaningful, Different, Salient)** (`kantar-meaningful-different-salient`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read a brand's strength in Kantar's three terms: meaningful, different and salient, against a named comparison set. Use to find whether the weak link is meeting needs, standing...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 1. Category and comparison set: the category as buyers name it, the rival brands the reading is made against, and whose evidence the reading rests on (buyers, past buyers, or the owner's own report, stated as such). Where the category or the rival set is not supplied, that point is marked not supplied and the reading is provisional.
@@ -122,7 +133,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-013` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `kantar-meaningful-different-salient` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Kantar's MDS / カンターのMDS

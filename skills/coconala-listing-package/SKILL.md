@@ -12,14 +12,14 @@ Changes in v0.3, in short (the four corrections from fidelity-verdict-v0.2.md): 
 
 ## F1 Header block
 
-- FW ID: SK-COCONALA-LISTING
+- FW ID: this skill
 - Framework name: Coconala listing package production （ココナラ出品パッケージ作成）. Japanese working name: ココナラ出品文と運用一式の作成.
 - Author credit: MRKTR only, in the exact credit line at F3.
 - Skill version: v0.3 DRAFT (2026-12-21).
 - Master equivalent: the held Coconala corpus pinned at F2. There is no separate Master document for this line; the corpus files at F2 are the source, each rule below carrying its file and date.
 - Last checked against sources: 2026-12-21 (the corpus itself is dated 2026-12-04 to 2026-12-11, as the files state; the outside primary-source checks at source 7 are dated 2026-12-08 to 2026-12-10, and the C30 minimum price extract 2026-12-07). Every platform rule in this skill carries its as-of date and the flag at F2; none is stated as current.
 - Job of this skill: given (a) one proven MRKTR skill, with its deliverable definition, its price hypothesis, and its turnaround, each as supplied, and (b) the seller facts, each as supplied or recorded as not supplied, produce the complete Coconala listing package of F3: category and price check record, title and catch copy, the recommended-for field, the flow-of-service steps, the service body, the intake request, the common blocks (how the work is done, confidentiality, needed information), the FAQ, the two-system search pack, the image plan, and the operations pack (first reply, revision, delivery, and no-reply templates, with the pre-send check). The package is a draft for independent QA and the owner's approval; the author of a package never releases it (corpus: AID QA Gate v1.0, CN-D1 §7).
-- Scope statement: Coconala only. CrowdWorks is not covered by the corpus and is not covered by this skill (see the gap record filed beside this draft). Boundaries: SK-B47 Pre-purchase questions and custom quote replies (separate line) answers buyer questions after a listing exists; this skill writes the listing and its FAQ and answers no buyer. SK-B46 Marketplace listing writing and optimisation is named by SK-B47 as the general listing line; its text is not held in this lane and no rule here rests on it (F2). The source skill being listed owns its deliverable's content and form; this skill writes the selling surface and the operations around it, and changes no deliverable.
+- Scope statement: Coconala only. CrowdWorks is not covered by the corpus and is not covered by this skill (see the gap record filed beside this draft). Boundaries: this skill Pre-purchase questions and custom quote replies (separate line) answers buyer questions after a listing exists; this skill writes the listing and its FAQ and answers no buyer. this skill Marketplace listing writing and optimisation is named by this skill as the general listing line; its text is not held in this lane and no rule here rests on it (F2). The source skill being listed owns its deliverable's content and form; this skill writes the selling surface and the operations around it, and changes no deliverable.
 
 ## F2 Source pin and evidence discipline
 
@@ -56,6 +56,18 @@ Platform rules ledger. Each rule is stated with its as-of date exactly as the co
 - P12. Fees and invoice registration: SETTLED ARITHMETIC 2026-12-21 (rule reconciliation, from source 7's fees check v1.7, as of 2026-12-09): the seller fee is 22 percent; the buyer pays the listed price plus a 5.5 percent service fee, so a ¥2,000 listing costs the buyer ¥2,110, or ¥2,321 where the seller is a registered invoice issuer (tax-inclusive basis); a payout under ¥3,000 carries a ¥160 transfer fee, which combining two or more sales into one payout removes; on a single ¥2,000 sale paid out alone, the seller nets ¥1,400. Refunds: where a service is bought by bank transfer, the transfer fee is not refunded (source 7, listing rules check v14.0.4r1). The corpus's older instance-only figures (2026-12-11) are explained by this arithmetic and superseded by it. RE-VERIFY BEFORE USE; the registration status itself is an owner-confirmation item in the corpus.
 
 Evidence discipline: a fact not supplied is recorded as not supplied and never filled. A number, date, or rule not in the corpus or in the supplied inputs never enters a package. Character counts are recorded per field as counted, and the corpus's own count for the worked example differs between sources 1 and 2 (236 against 237 characters for the same recommended-for text); counts in a package are therefore stated as counted by the package's author and are settled only by the platform form's own counter at the pre-publication screen check (Field 13). The 236/237 question itself is settled as immaterial (reconciliation B2): the counts use different bases and the text sits inside the official 300-character limit on either; at listing time the text is recounted once, on one stated basis.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Coconala Listing Package** (`coconala-listing-package`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a complete listing for a service on Coconala: title, catch copy, who it is for, service text, price check, FAQ and image plan. Use when offering a skill on ココナラ. Draft):
+
+1. **Target buyer problem and purchase-trigger evidence**: Recent buyer interviews, inquiry transcripts, or customer support/RFP logs showing what buyers actually pay to solve (dated within 6 months).
+2. **Comparable package and tier benchmarks**: Dated audit of rival tiers, deliverables, turnaround times, and add-on pricing in the target category or marketplace (dated within 60 days).
+3. **Delivery capacity and unit-margin constraints**: Verified internal delivery hours, fulfillment bottlenecks, and minimum profitable margin per tier (dated within 90 days).
+4. **Platform or commercial rules (where applicable)**: Current official fee schedule, package rules, and category policies for any marketplace or channel used (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (buyer inquiry/RFP review, competitor package-and-tier benchmark audit, delivery-capacity costing, and current platform fee/rule verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

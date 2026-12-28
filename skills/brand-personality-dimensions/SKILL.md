@@ -1,18 +1,29 @@
 ---
 name: brand-personality-dimensions
-legacy_id: FW-BR-017
-version: "1.2.3"
+version: "1.2.4"
 description: "Describe a brand's personality on Jennifer L. Aaker's five dimensions: sincerity, excitement, competence, sophistication and ruggedness. Use when asking what kind of person the brand would be, before setting tone or look."
 ---
 
 # Brand Personality Dimensions (Aaker 1997)
 
-Header: FW ID FW-BR-017. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.2. Master: FW-BR-017 Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
+Header: FW ID brand-personality-dimensions. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.2. Master: brand-personality-dimensions Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
 Source pin: primary held, Jennifer L. Aaker, "Dimensions of Brand Personality", Journal of Marketing Research, Vol. 34, No. 3 (August 1997), pp. 347-356, read in full on 2026-12-20 (settlement record in the Master). The culture limit rests on Aaker, Benet-Martinez and Garolera (2001), abstract only, marked secondary wherever it appears. Evidence labels used in this skill file only: [A] the held 1997 paper, with page locator; [secondary] the 2001 abstract record; [AID] the AID working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to profiling perceived brand personality on the paper's five dimensions, fifteen facets and 42 traits. It states on its face that the Master limits the framework to that scope, that the plain explanation block at the end of every output is explanatory and is not the Master's framework content, and that the excluded frameworks and moves named below are not part of this skill.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Personality Dimensions (Aaker 1997)** (`brand-personality-dimensions`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Describe a brand's personality on Jennifer L. Aaker's five dimensions: sincerity, excitement, competence, sophistication and ruggedness. Use when asking what kind of person the...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## MANDATORY OUTPUT RULES
-MANDATORY OUTPUT RULES, FW-BR-017 Brand Personality Dimensions. Every run produces exactly these fields, in this order, for one brand as perceived by one respondent group in one cultural context:
+MANDATORY OUTPUT RULES, brand-personality-dimensions Brand Personality Dimensions. Every run produces exactly these fields, in this order, for one brand as perceived by one respondent group in one cultural context:
 Field 1 Brand, group and context line: the brand name as customers use it, the respondent group whose perceptions are being profiled, and the cultural context of those respondents, each copied from the case material or written not supplied. Perceptions of one group are never transferred to another group or another culture without their own evidence.
 Field 2 Sincerity record: each of the four Sincerity facets with its traits from the Master section 3 list, in the paper's order, Down-to-earth (down-to-earth, family-oriented, small-town), Honest (honest, sincere, real), Wholesome (wholesome, original), Cheerful (cheerful, sentimental, friendly). Each trait carries the customer evidence behind it (a rating on the paper's five point scale, 1 = not at all descriptive, 5 = extremely descriptive, or the customer's own words from the case material) or is written not supplied. An owner's intention is never recorded as a customer perception.
 Field 3 Excitement record: each of the four Excitement facets with its traits, in the paper's order, Daring (daring, trendy, exciting), Spirited (spirited, cool, young), Imaginative (imaginative, unique), Up-to-date (up-to-date, independent, contemporary). Evidence terms exactly as in Field 2.
@@ -61,7 +72,7 @@ Normalized skill version to semver v1.2.1 in title and header, added a 3-item So
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `brand-personality-dimensions` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Brand personality dimensions / ブランド・パーソナリティの5次元

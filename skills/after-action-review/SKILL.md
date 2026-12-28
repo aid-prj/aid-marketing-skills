@@ -1,19 +1,30 @@
 ---
 name: after-action-review
-legacy_id: FW-MEA-007
-version: "0.1.4"
+version: "0.1.5"
 description: "Review one finished event with the US Army's after-action review: what was meant to happen, what happened, why, what to keep and what to change. Use right after a launch, fair, sale or campaign."
 ---
 
 # After-Action Review (AAR)
 
 ## F1 Header block
-FW ID: FW-MEA-007 | Framework: After-Action Review (AAR) | Author credit: United States Army, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-MEA-007 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: after-action-review | Framework: After-Action Review (AAR) | Author credit: United States Army, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: after-action-review Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 Scope statement, on the skill's face: this skill produces only the Master's own output, an after-action review record for one finished event, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks and carried items the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: US Department of the Army, Training Circular 25-20, A Leader's Guide to After-Action Reviews, 30 September 1993. PDF verified on the title plus pdf route on 2026-12-20 (title page, readable text layer, printed page numbers, 35 PDF pages, whole circular).
 Evidence labels: [A] author statement in the pinned circular, [C] author's case, [I] interpretation, [P] named secondary material, [AID] local completion. Every sourced rule carries its locator. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない, or わからない, never filled in. The four question compression of the AAR is [P] secondary summary form and is never presented as the circular's own wording. Direct quotes need the pinned circular and stay under 15 words.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **After-Action Review (AAR)** (`after-action-review`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Review one finished event with the US Army's after-action review: what was meant to happen, what happened, why, what to keep and what to change. Use right after a launch, fair,...):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -77,7 +88,7 @@ Confirm the event is finished; if nothing has finished, stop. Introduction and r
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MEA-007` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `after-action-review` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** After-action review (AAR) / AAR（振り返り）
