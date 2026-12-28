@@ -1,9 +1,8 @@
 ---
 name: ficc-strategy-quadrant
-legacy_id: FW-SC-001
 description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
 metadata:
-  version: "1.3.6"
+  version: "1.3.7"
 ---
 
 # FICC Strategy Quadrant (戦略クアドラント)
@@ -11,6 +10,7 @@ metadata:
 ## Changelog
 
 
+- v1.3.7 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-003`): replaced the coded mandatory audit headings of sections 5, 6, and 7 with plain-Japanese user-facing headings (つながりの点検, 全体の前提の点検, 項目ごとの出典と主張の点検) and moved the internal audit codes to an optional metadata footer; removed the internal framework ID from frontmatter and the terminal gate.
 - v1.3.6 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Gate 1 fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT：COMMIT WITH CONDITIONS / COHERENT：READY TO EXECUTE / HOLD：DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
 
@@ -224,7 +224,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
    * R：独自機能・資源: what makes it deliverable and non-imitable against C.
    * B：ベネフィット: what the customer gets in a use situation (kept distinct from R).
    * T：ターゲット: who, defined by 欲求 and use situation (with payer/user distinction if applicable), with count or estimate.
-5. **E1–E7 Link Audit (MANDATORY TABLE):**
+5. **つながりの点検（必須の表）:**
 
 | Edge ID | Relation / FICC Label | Status (holds / holds if / broken & changed / unknown + conditional) | Evidence / Reason | Exception / Reopen Condition |
 |---|---|---|---|---|
@@ -236,7 +236,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 | E6 | Enterprise → Business (must-match) |  |  |  |
 | E7 | Portfolio → Starting element (sequence) |  |  |  |
 
-6. **V1–V5 Invariant Audit (MANDATORY TABLE):**
+6. **全体の前提の点検（必須の表）:**
 
 | ID | Invariant Question | Result (Yes / No / Hold) | Justification / Condition |
 |---|---|---|---|
@@ -246,7 +246,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 | V4 | Observed fact, interpretation, and unresolved assumption distinguished throughout? |  |  |
 | V5 | Reversible next step and reopening observation clearly identified? |  |  |
 
-7. **Per-Field Source-and-Claims Audit (MANDATORY TABLE):**
+7. **項目ごとの出典と主張の点検（必須の表）:**
 
 | Field | Exact Statement / Claim | Authority / Tag ([A]/[C]/[I]/[AID]) | Source, Date & Scope | Type (Fact / Interpretation / Assumption) | Uncertainty / Contradiction |
 |---|---|---|---|---|---|
@@ -376,10 +376,18 @@ Bumped from v1.3.2 to v1.3.3. Replaced 17 em dashes on lines containing Japanese
 ## Version note (2026-12-27)
 - v1.3.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
+## Optional metadata footer (not user-facing)
+
+Custody codes for the three mandatory audit tables. Keep this footer optional and separate from user-facing output. Never print these codes as the headings of sections 5, 6, and 7, and never place them on a delivered sheet.
+
+- Section 5 つながりの点検 = E1-E7 Link Audit
+- Section 6 全体の前提の点検 = V1-V5 Invariant Audit
+- Section 7 項目ごとの出典と主張の点検 = Per-Field Source-and-Claims Audit
+
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ficc-strategy-quadrant` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** FICC Strategy Quadrant® / FICC戦略クアドラント®

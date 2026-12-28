@@ -1,14 +1,14 @@
 ---
 name: corporate-marketing-intake
 legacy_id: SK-RT-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
 ## F1 Header block
-Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28, V4 UX pilot polish on v1.0.1) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
+Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Chain C1 V4 UX polish on v1.0.2) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
 Scope statement: this skill produces only the six-field corporate intake fact sheet specified at F3 (request and organizational context, verified commercial baseline, customer and channel evidence, stakeholder and governance constraints, open unknowns and evidence-gap register, intake readiness verdict and re-entry handoff). It is invoked by `front-door-triage` at R3 whenever a corporate marketing case fails the thin-facts gate. It does not diagnose constraints, run root-cause trees, choose a marketing strategy, or recommend tactics. For local small businesses (single shops, clinics, local trades), route to `little-data-intake` instead. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -65,7 +65,7 @@ Credit line, written exactly as the last line of the framework output:
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CI1. Did Field 1 capture the requester's pain in their own words, business model, role, deadline, and limits without injecting framework jargon or treating a boss's wish as verified fact?
-- CI2. Is every number in Fields 2 and 3 tagged with its source and date (or explicitly written "not supplied"), with zero invented, estimated, or industry-average figures?
+- CI2. Is every number in Fields 2 and 3 tagged with its source and date, explicitly written "not supplied", or, under Provisional Estimate Mode, carried as a requester-supplied rough figure explicitly tagged `【仮値・本人感覚】`? Provisional user-sense estimates tagged `【仮値・本人感覚】` are permitted under Provisional Estimate Mode (F2 and Field 2) and are never upgraded to verified `[SUPPLIED]` records. Untagged estimates, invented figures, and industry-average figures remain prohibited.
 - CI3. Did Field 4 record decision owners, guardrails, and any already-running decided changes needed for the R6 measurement check?
 - CI4. Does Field 5 list every blocking unknown concretely with its likely internal holder and retrieval effort?
 - CI5. Is Field 6 exactly one of `READY FOR ROUTING`, `READY WITH PROVISIONAL GAPS`, or `TOO THIN TO ROUTE - RETURN LIST ISSUED`, with an explicit re-entry handoff to `front-door-triage` R3/R4?
@@ -112,11 +112,11 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 2. Confirm corporate scope (B2B, B2C, SaaS, brand, or multi-unit company). If local small business, redirect to `little-data-intake`.
 3. Apply the Interactive Pacing Rule: ask at most 3 to 4 plain-Japanese questions per turn, starting with the 3-question Fast-Track Core (今回決めたいことと期限 / 決める人と気がかり / 今わかる範囲の数字・感覚). Allow skipping unavailable items directly to Field 5.
 4. Populate Field 1 verbatim/faithfully in the requester's words, separating executive wishes from facts, and record rough verbal figures tagged `【仮値・本人感覚】` under Provisional Estimate Mode when same-day deadlines apply.
-4. Extract every supplied commercial number into Field 2 and every customer/channel/competitor record into Field 3, tagging source and date; mark every missing relevant record "not supplied".
-5. Capture decision owners, guardrails, and any already-running decided changes in Field 4.
-6. Build the Field 5 evidence-gap register with internal holders and retrieval effort.
-7. Issue the Field 6 readiness verdict and `intake_return_facts` handoff back to `front-door-triage` R3.
-8. Run F4 self-check (CI1 to CI7), render and visually verify the terminal PNG summary card, and deliver in F8 layers.
+5. Extract every supplied commercial number into Field 2 and every customer/channel/competitor record into Field 3, tagging source and date; mark every missing relevant record "not supplied".
+6. Capture decision owners, guardrails, and any already-running decided changes in Field 4.
+7. Build the Field 5 evidence-gap register with internal holders and retrieval effort.
+8. Issue the Field 6 readiness verdict and `intake_return_facts` handoff back to `front-door-triage` R3.
+9. Run F4 self-check (CI1 to CI7), render and visually verify the terminal PNG summary card, and deliver in F8 layers.
 
 ## Elements
 - Six mandatory output fields (Context, Commercial Baseline, Customer & Channel Evidence, Stakeholder & Governance Constraints, Evidence-Gap Register, Readiness Verdict & Re-Entry Handoff).
@@ -124,6 +124,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Strict separation from `little-data-intake` (local small business) and from R4 diagnosis (`constraint-closest-to-sales`).
 
 ## Changelog
+- v1.0.3 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-002`, `UX-C1-RV-006`): aligned CI2 with Provisional Estimate Mode so requester-supplied rough figures explicitly tagged `【仮値・本人感覚】` are permitted while untagged estimates, invented figures, and industry-average figures stay prohibited; renumbered the duplicate Procedure step 4 and shifted later steps.
 - v1.0.2 (2026-12-28): Applied Chain C1 V4 UX pilot patches (`UX-C1-01`, `UX-C1-02`, `UX-C1-05`): added Provisional Estimate Mode (`【仮値・本人感覚】`) enabling `READY WITH PROVISIONAL GAPS` on same-day deadlines, enforced 3 to 4 plain-Japanese questions per turn starting with the 3-question Fast-Track Core, added Dual-Layer Display Rule for plain-Japanese labels, and removed legacy skill ID references from body.
 - v1.0.1 (2026-12-28): Patched V3 verification findings (`RTR-V3-004`..`006`): replaced legacy skill ID in F3 credit line with `corporate-marketing-intake`; standardized router re-entry target at R3 across Field 6, T2, and Procedure; aligned PNG summary card wording with Delivered-Sheet Gate Condition 4.
 - v1.0.0 (2026-12-28): Initial canonical release, built to close the Front-Door Router corporate thin-facts gate gap identified in the 2026-12-28 router meta-audit.
