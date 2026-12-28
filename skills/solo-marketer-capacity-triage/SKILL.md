@@ -1,13 +1,13 @@
 ---
 name: solo-marketer-capacity-triage
-version: "1.0.1"
+version: "1.0.2"
 description: "Run Solo-Marketer Mode (conditional Stage 0S in Chain C1, with a narrow entry check from Chain C9) to triage workload for solo, dual-role (兼務), or 1-2 person Japanese corporate marketing teams. Produces a ten-field SoloMarketerCapacityRecord covering full Capacity Inventory and single binding bottleneck, explicit Stop-Doing / Defer List with pull-based new-request rule, Core-in-house vs. Context split with Chain C9 handoff packet, one-page Minimum-Viable Reporting Cadence, and structured Solo Decision Sanity-Check (assumption check plus pre-mortem). Strictly model-agnostic and tool-agnostic."
 ---
 
 # Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ)
 
 ## F1 Header block
-Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
+Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28, Chain C1 V4 UX polish on v1.0.1) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
 
 Placement:
 - Primary home: Chain C1, as conditional Stage 0S placed after Stage 0 root-problem diagnosis and before the Market Reality Bridge. Runs only when (1) the requester is a solo marketer, a dual-role (兼務) marketer, or a 1-2 person marketing team as stated in the RouteRecord or `corporate-marketing-intake` fact sheet, AND (2) Stage 0 finds that the binding constraint is operating capacity, request intake, internal reporting load, or the absence of a reviewer for the marketer's own decisions (or the requester asks what to stop, how to cope alone, or whether to outsource without naming an external vendor proposal).
@@ -34,6 +34,12 @@ Scope statement: this skill produces only the ten-field SoloMarketerCapacityReco
 <!-- BEGIN OUTPUT SPEC -->
 Emit one complete **SoloMarketerCapacityRecord** containing all ten fields below in order. When outputting in Japanese for Japanese corporate users, show key terms in both languages on first use: やめることリスト（Stop-Doing List）, 確認待ち（confirmation wait）, 内製・外注の線引き（Core / Context split）, 最小限の定例報告（Minimum-Viable Reporting Cadence）, ひとり判断チェック（Solo Decision Sanity-Check）.
 
+**Interactive Pacing Rule (mandatory for live turns):** Ask at most **3 to 4 plain-Japanese questions per turn**. Never dump the full inventory request in one turn. Start with these three:
+1. いま抱えている業務を、思い出せる範囲で挙げてください（会議・確認待ち・報告づくり・急な依頼も含みます）
+2. 優先順位や「やめること」を決める人は誰ですか
+3. いつまでに、何を決めたいですか
+Ask follow-up questions, at most 3 to 4 per turn, only for items needed to name the binding bottleneck or the stop and defer candidates.
+
 Field 1. Solo-Marketer Mode intake and role classification (役割類型と発動確認):
 - Record requester role type (select one from [SUPPLIED] intake):
   1. Dedicated solo marketer (専任ひとりマーケター: one marketer with no marketing peer).
@@ -42,10 +48,10 @@ Field 1. Solo-Marketer Mode intake and role classification (役割類型と発�
   4. Small 1-2 person marketing team (1-2名体制).
 - Confirm entry path: Chain C1 Stage 0S trigger met (team size and capacity/intake/reporting/reviewer bottleneck confirmed at Stage 0) OR Chain C9 entry check redirect (outsourcing question with no external quote or proposal yet).
 - Record any vendor quote, proposal, or media plan already received as a Field 1 input (attach it later to the Field 6 packet only when outsourcing is chosen). Apply E4 only after this entry path is recorded: bypass Stage 0S to Chain C9 Stage 1 only when the request is framed strictly as a vendor quote, proposal, or media-plan audit and no capacity, intake, reporting, or reviewer bottleneck is stated or found. Never skip capacity triage for a solo, 兼務, or 1-2 person marketer who happens to hold an agency quote.
-- Record agreed business goal, named decider (who holds authority over priority, budget, and stopping work), and inventory observation window (target: 2-4 weeks of calendar, mail, or company chat records; if only 1 week is supplied, label explicitly as "one-week window / 1週間分の記録"). If the business goal is missing or disputed, trigger E1 (`RETURN TO STAGE 0`).
+- Record agreed business goal, named decider (who holds authority over priority, budget, and stopping work), and inventory observation window (target: 2-4 weeks of calendar, mail, or company chat records; if only 1 week is supplied, label explicitly as "one-week window / 1週間分の記録"). If the 2-4 week log is absent, accept the requester's stated task list (本人が挙げた業務リスト) as the working inventory, label it as a stated list rather than a multi-week record, and do not stall the triage. If the business goal is missing or disputed, trigger E1 (`RETURN TO STAGE 0`).
 
 Field 2. Step 1 - Capacity Inventory and single binding bottleneck (業務棚卸しと単一ボトルネック):
-- Build the complete active task and ad-hoc request table from [SUPPLIED] records. Explicitly include meetings, 確認待ち（confirmation wait）, counting and report preparation, and sudden ad-hoc requests (not only campaigns). When the role is 兼務, add the other role's fixed load as separate rows so short-cycle evaluated duties are visible.
+- Build the complete active task and ad-hoc request table from [SUPPLIED] records, or, when the 2-4 week log is absent, from the requester's stated task list recorded in Field 1 (label those rows as stated, not as logged records). Explicitly include meetings, 確認待ち（confirmation wait）, counting and report preparation, and sudden ad-hoc requests (not only campaigns). When the role is 兼務, add the other role's fixed load as separate rows so short-cycle evaluated duties are visible.
 - Required columns for every row:
   - Item (業務・依頼名)
   - Requester (依頼元)
@@ -137,6 +143,13 @@ Field 10. Chain C1 / Chain C9 Handoff Contract and Verdict (チェーン連携�
   4. `HANDOFF C9` only when outsourcing is chosen, its budget is approved or not required, and the quote/RFP handoff is ready (the quote, proposal, or RFP response has been received).
   5. Otherwise `TRIAGED`.
   Precedence order: `RETURN TO STAGE 0` > `DECIDER CONFIRMATION NEEDED` > `CAPACITY STILL OVER` > `HANDOFF C9` > `TRIAGED`. When a quote is requested but not yet received, record "awaiting vendor quote" in Field 9 and emit `DECIDER CONFIRMATION NEEDED` or `TRIAGED` according to this precedence; enter Chain C9 Stage 1 only when the quote arrives.
+- **Plain-Japanese verdict labels (user-facing):** in ①, ②, and ③, write the single verdict with its plain-Japanese label, never the bare English token:
+  - `TRIAGED` = 整理完了
+  - `DECIDER CONFIRMATION NEEDED` = 決裁者の確認が必要
+  - `CAPACITY STILL OVER` = 業務量がまだ超過
+  - `RETURN TO STAGE 0` = 目標の確認に戻る
+  - `HANDOFF C9` = 外注見積の確認へ進む
+- **Optional metadata footer:** place the English verdict tokens and mode tokens (`TRIAGED`, `DECIDER CONFIRMATION NEEDED`, `CAPACITY STILL OVER`, `RETURN TO STAGE 0`, `HANDOFF C9`, `Solo-Marketer Mode`, `SoloMarketerCapacityRecord`) only in an optional metadata footer kept separate from user-facing output. Never place that footer on a delivered sheet.
 <!-- END OUTPUT SPEC -->
 
 Credit: Goldratt (Theory of Constraints), Collins ("How Do You Do Stop Doing?"), Porter (1996, "What Is Strategy?"), Moore (2005, *Dealing with Darwin*, adapted), Klein (2007, "Performing a Project Premortem"), Kanban University (WIP limits and pull rule), and Japanese corporate solo-marketer working practice; AID Corporate Production Layer v1.0.0 (2026-12-28).
@@ -172,7 +185,7 @@ Credit: Goldratt (Theory of Constraints), Collins ("How Do You Do Stop Doing?"),
 ## F7 Output packaging
 Deliver every run in three clearly separated blocks:
 1. ① Plain-language Japanese summary (要点サマリー): 5-8 concise lines naming role type, binding bottleneck, top stop/defer candidates, active initiative cap, reporting cut, and the single verdict with next step.
-2. ② Complete SoloMarketerCapacityRecord (Fields 1-10): full structured tables and records ready to copy into the company's task list, shared sheet, or meeting packet.
+2. ② Complete SoloMarketerCapacityRecord (Fields 1-10): full structured tables and records ready to copy into the company's task list, shared sheet, or meeting packet. Write the Field 10 verdict in ② with its plain-Japanese label.
 3. ③ Immediate next action and decider confirmation checklist (次のアクションと決裁者確認リスト): who decides what, by when, and which downstream skill handles the next step (`corporate-managing-up-and-alignment`, `one-page-memo`, `decision-journal-and-kill-criteria`, or Chain C9 Stage 1).
 
 ## F8 Plain explanation layer (chartered)
