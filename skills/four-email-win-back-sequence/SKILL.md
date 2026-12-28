@@ -48,6 +48,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: the source states the angles come "with ready-to-adapt subject lines"; the held text names the angles and one subject line ("We Miss You!", Email 1's) but does not enumerate subject lines per angle. No subject line is invented for any angle; Field 3 records the angles as held and the per-angle subject lines as not held. Nothing else in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **4-Email Win-Back Sequence and Lapsed-Customer Angles** (`four-email-win-back-sequence`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out...):
+
+1. **Verified cohort retention and churn-rate baseline**: CRM or billing cohort curves showing renewal, repeat-purchase, and churn timing by segment (last 4 quarters).
+2. **Primary churn-cause and exit/win-back evidence**: Dated cancellation interviews, support tickets, NPS verbatims, or account-review notes explaining why customers stay or leave (dated within 6 months).
+3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
+4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->

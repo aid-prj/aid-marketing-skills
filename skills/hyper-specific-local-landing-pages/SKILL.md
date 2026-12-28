@@ -1,24 +1,24 @@
 ---
 name: hyper-specific-local-landing-pages
-legacy_id: SK-EX-LOCAL-PAGES
+legacy_id: this skill
 description: "Build pages for each service and area so that a local business is found for specific searches. Use when a homepage aims at one broad term. Draft."
 ---
 
 # Hyper-Specific Local Landing Pages
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-09. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LOCAL-PAGES-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the run record of F3, and the reader builds the pages and works the profile by their own hand.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-09. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the run record of F3, and the reader builds the pages and works the profile by their own hand.
 
 ## F1 Header block
 
-- FW ID: SK-EX-LOCAL-PAGES
+- FW ID: this skill
 - Framework name: Hyper-Specific Local Landing Pages: Specific Service by Smaller Nearby Area, in the Source Case's Phase Order. Japanese working name: 狭く絞った地域ページの作り方（サービス×近くの小さなエリア）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying a case study, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one local business whose homepage targets a broad, highly competitive term, run the source case's phases in their order and produce the run record of F3: the audit, the hyper-specific targeting shift, the pages built per service-and-area combination, the link work, the profile work, and the later, more specific pages.
-- Scope statement: the page-targeting and phase work for one local business's own site and Google Business Profile. Not the profile playbook in full (SK-GBP-PLAYBOOK), not citation building (SK-EX-NAP-CITATIONS), and not a promise of the case's results: the case's figures are the author's own claims and stand in this skill only as that. This skill overlaps the "one page per service per location" idea in the Q01-02 roadmap entry; per the queue's ruling, Q01-02 is the cluster alternate and is not built, and this skill carries Q01-09's distinct part, the specific-service by smaller-area targeting logic, in the case's own phase order.
-- Disposition of the other Row 1 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.1 and the Q01-09 caution): Q01-01 is the cluster survivor and is built as SK-GBP-PLAYBOOK. Q01-02 is the named alternate and is not built. The other playbook-cluster members are not built twice for the same job: Q01-05, Q01-06, Q01-08, and cross-row Q29-02. The distinct sub-jobs convert separately in this batch: Q01-03 (SK-EX-AI-ORDER), Q01-04 (SK-EX-MEO-CHECKLIST), Q01-07 (SK-EX-BACKLINK-RATIO), Q01-10 (SK-EX-NAP-CITATIONS), Q01-11 (SK-EX-AI-GBP-AUDIT), and Q01-12 (SK-EX-QR-REVIEW).
+- Scope statement: the page-targeting and phase work for one local business's own site and Google Business Profile. Not the profile playbook in full (this skill), not citation building (this skill), and not a promise of the case's results: the case's figures are the author's own claims and stand in this skill only as that. This skill overlaps the "one page per service per location" idea in the Q01-02 roadmap entry; per the queue's ruling, Q01-02 is the cluster alternate and is not built, and this skill carries Q01-09's distinct part, the specific-service by smaller-area targeting logic, in the case's own phase order.
+- Disposition of the other Row 1 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.1 and the Q01-09 caution): Q01-01 is the cluster survivor and is built as this skill. Q01-02 is the named alternate and is not built. The other playbook-cluster members are not built twice for the same job: Q01-05, Q01-06, Q01-08, and cross-row Q29-02. The distinct sub-jobs convert separately in this batch: Q01-03 (this skill), Q01-04 (this skill), Q01-07 (this skill), Q01-10 (this skill), Q01-11 (this skill), and Q01-12 (this skill).
 
 ## F2 Source pin and evidence discipline
 
@@ -45,6 +45,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: the case's result (clicks rising from 200 to 1,200 per month over 7 months) is dropped as a claim and carried only as the author's reported case at this F2 pin. Reason: the discovery record's caution states the results are the author's own claims, from a law-firm case with about $12,000 spent on backlinks. The $12,000 spend itself is likewise carried only as the case's fact, never as a recommended budget.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Hyper-Specific Local Landing Pages** (`hyper-specific-local-landing-pages`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build pages for each service and area so that a local business is found for specific searches. Use when a homepage aims at one broad term. Draft):
+
+1. **Verified local trade-area and buyer-presence data**: Foot-traffic, catchment demographics, local search volume, or GBP insights for the specific service area (dated within 90 days).
+2. **Baseline local conversion, call, and store-visit metrics**: Actual inquiry, booking, coupon-redemption, or walk-in conversion rates and average order value (last 90 days).
+3. **Local competitor and listing benchmark audit**: Dated review of top local rivals' Google Business Profiles, ratings/review counts, local landing pages, or flyer offers (dated within 60 days).
+4. **Operational fulfillment and local-budget limits**: Verified staff hours, distribution radius, print/media cost quotes, and local compliance rules (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (GBP/local-search data pull, local competitor benchmark audit, and baseline inquiry/fulfillment-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -65,7 +77,7 @@ Field 6. Extension record (source phase 6, the case's months 6 to 7). The more s
 Field 7. Hold and open line. Every phase not run, every page not built, every element missing, and the run's position in the phase order (for example: run stands at phase 3, four of six pages built). The reader's own measured figures, if any, stand here in the reader's numbers only. No click figure, ranking, or inquiry count from the case appears anywhere in the record as the reader's expectation.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-LOCAL-PAGES 狭く絞った地域ページの作り方（サービス×近くの小さなエリア）」v0.1、2026-12-21。土台はXの実務投稿1件（The SEO Guy @theseoguy_、2025-12-11、保存160件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 狭く絞った地域ページの作り方（サービス×近くの小さなエリア）」v0.1、2026-12-21。土台はXの実務投稿1件（The SEO Guy @theseoguy_、2025-12-11、保存160件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -81,7 +93,7 @@ Field 7. Hold and open line. Every phase not run, every page not built, every el
 
 ## F5 Exclusions
 
-Presenting the case's click growth (200 to 1,200 per month) or its month spans as the reader's expected result or timeline; presenting the case's $12,000 backlink spend as a recommended or necessary budget; buying links (the link work here is the case's phase as the reader runs it on free local routes, per the standing caution in the companion line SK-EX-BACKLINK-RATIO, and any spend is recorded, never prescribed); writing review text for a customer, or rewarding or conditioning a review; inventing a click figure, a ranking, or a competitor fact the reader did not supply; adding a page element, a phase, or a targeting rule the source does not name (the full profile playbook is SK-GBP-PLAYBOOK; citations are SK-EX-NAP-CITATIONS); and publishing anything on the reader's site or profile by the skill itself.
+Presenting the case's click growth (200 to 1,200 per month) or its month spans as the reader's expected result or timeline; presenting the case's $12,000 backlink spend as a recommended or necessary budget; buying links (the link work here is the case's phase as the reader runs it on free local routes, per the standing caution in the companion line this skill, and any spend is recorded, never prescribed); writing review text for a customer, or rewarding or conditioning a review; inventing a click figure, a ranking, or a competitor fact the reader did not supply; adding a page element, a phase, or a targeting rule the source does not name (the full profile playbook is this skill; citations are this skill); and publishing anything on the reader's site or profile by the skill itself.
 
 ## F6 No additions rule
 

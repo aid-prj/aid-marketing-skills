@@ -1,14 +1,14 @@
 ---
 name: funnel-measurement-trust-check
-legacy_id: SK-FN-001
-version: "1.0.3"
+legacy_id: this skill
+version: "1.0.4"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
 
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## F1 Header block
-Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
+Skill ID: this skill | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
 Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -16,6 +16,18 @@ Scope statement: this skill audits whether reported funnel numbers can be truste
 - Statistical power discipline: standard two-proportion sample-size estimation (two-sided alpha = 0.05, power = 0.80 as baseline unless the Owner sets a stricter threshold) applied to the candidate step's verified weekly volume, baseline conversion rate, and minimum detectable effect (MDE).
 - Evidence labels: [SUPPLIED] verified analytics exports, tag manager and web analytics platform event definitions, CRM stage logs, ad platform reports, and engineering release logs with dates; [PUBLIC] live page inspection of tags, redirects, and form behaviour checked with date; [AID] trust thresholds and routing rules.
 - Evidence discipline: an unverified assumption that "the web analytics platform is probably fine" is never treated as trusted. Any uninspected step is marked `not verified` (Japanese reader text: 未検証 in internal working records only; never stamped onto delivered sheets) and prevents a full `TRUSTED` verdict.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)** (`funnel-measurement-trust-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B...):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -107,7 +119,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to 
 - Test 3 (Low-volume B2B step): Enterprise LP gets 300 visits/week at 2.0% CVR (6 leads/week) and team wants to A/B test a 15% relative lift. Verify Field 5 flags `UNDERPOWERED FOR A/B TEST` and prohibits a noisy split test.
 
 ## F11 No leakage
-Never expose `SK-FN-001`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
+Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -130,7 +142,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - v1.0.3 (2026-12-28): Batch A Round 2 `BA-R2-001`: under the `UNTRUSTED` verdict, append a bannered Provisional Bottleneck Hypothesis Preview alongside the tracking-fix ticket list and re-audit date (Field 6), mirrored in CI6. F1 header version synced to frontmatter. Replaced the vendor name in the Dual-Mode default line with a generic chat reference (`BA-R2-003`).
 - v1.0.2 (2026-12-28): Library V4 Patch Pack A: Dual-Mode Output (Markdown default + optional PNG) and analytics vendor scrub.
 - v1.0.1 (2026-12-28): Slug fix from the C2 to C5 V3 dry-run: replaced the non-repository slug `ab-testing-and-experimentation` with the repository slug `ab-testing` in the scope statement and F5 exclusions. No other change.
-- v1.0.0 (2026-12-28): Initial canonical release (`SK-FN-001`), built to close the Chain C3 funnel measurement-trust gap identified in the 2026-12-28 C2 to C6 meta-audit.
+- v1.0.0 (2026-12-28): Initial canonical release (`this skill`), built to close the Chain C3 funnel measurement-trust gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 

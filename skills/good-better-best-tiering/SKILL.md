@@ -1,7 +1,6 @@
 ---
 name: good-better-best-tiering
-legacy_id: FW-OP-015
-version: "0.3.3"
+version: "0.3.4"
 description: "Design two or three versions of one offer at different prices, after Rafi Mohammed, with clear reasons to choose each. Use for service plans, menus and packages."
 ---
 
@@ -9,11 +8,11 @@ description: "Design two or three versions of one offer at different prices, aft
 
 ## F1 Header block
 
-- FW ID: FW-OP-015
+- Canonical slug: good-better-best-tiering
 - Framework name: Good-Better-Best tiering / versioning (Offer and Pricing). Japanese working name: 価格の段階づけ（グッド・ベター・ベスト）.
 - Author credit: Rafi Mohammed. Canonical pin: "The Good-Better-Best Approach to Pricing", Harvard Business Review, September–October 2018, product R1805H-PDF-ENG. Canonical 2018 authority is HOLD SOURCE (full text not held); the HOLD SOURCE status is stated beside the pin here and in every output's credit line, in the exact form the Master prescribes (F3, item 13).
 - Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
-- Master: FW-OP-015 Master v1.1 (settled 2026-12-20)
+- Master: good-better-best-tiering Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one product or service, its customers and its evidence, produce the tiering examination record of F3: scoped customer differences, meaningful version candidates (two versions are a legitimate result), premium and entry roles kept separate, fences under their named provenance, economics that never call revenue profit, and a conditional recommendation, a simpler structure, or an evidence hold, followed by the reader layers of F8. The skill never sets or publishes an actual price.
 
 ## F2 Source pin and evidence discipline
@@ -23,10 +22,22 @@ description: "Design two or three versions of one offer at different prices, aft
 - Every sourced rule carries its locator (Master Part A section, element or edge ID). Evidence absent from the case facts or the Master is written "未評価" (not assessed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Case status discipline: SeaWorld is a prospective illustration; Southwest Business Select figures are the author's estimates/anecdote (2013 reprint: +$100M first-year revenue estimate, +10% operating profit; 2018 publisher-exposed: $73M first-full-year incremental revenue; the two are never merged); Allstate Your Choice Auto is the 2018 lead case, known only through the publisher-exposed opening [secondary]. Financing/payment-timing as a fence, the exact 2018 step wording, and any causal profit claim are STILL HOLD and are never produced. Shapiro & Varian 1998 ch. 3 and Mohammed's books are STILL HOLD, unread, and are never cited for content. The 2018 pagination discrepancy (11 vs 12 pages) is unadjudicated and is never asserted either way.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Good-Better-Best tiering / versioning (Mohammed)** (`good-better-best-tiering`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design two or three versions of one offer at different prices, after Rafi Mohammed, with clear reasons to choose each. Use for service plans, menus and packages):
+
+1. **Target buyer problem and purchase-trigger evidence**: Recent buyer interviews, inquiry transcripts, or customer support/RFP logs showing what buyers actually pay to solve (dated within 6 months).
+2. **Comparable package and tier benchmarks**: Dated audit of rival tiers, deliverables, turnaround times, and add-on pricing in the target category or marketplace (dated within 60 days).
+3. **Delivery capacity and unit-margin constraints**: Verified internal delivery hours, fulfillment bottlenecks, and minimum profitable margin per tier (dated within 90 days).
+4. **Platform or commercial rules (where applicable)**: Current official fee schedule, package rules, and category policies for any marketplace or channel used (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (buyer inquiry/RFP review, competitor package-and-tier benchmark audit, delivery-capacity costing, and current platform fee/rule verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 === OUTPUT SPECIFICATION BEGINS ===
-## 出力仕様（FW-OP-015 価格の段階づけ：グッド・ベター・ベスト）
+## 出力仕様（good-better-best-tiering 価格の段階づけ：グッド・ベター・ベスト）
 
 出力は、1つの商品・サービスの「価格の段階づけの検討記録」であり、次の項目をこの順でそろえる。書かれていない事実は作らず、「未評価」と書く。段階は3つに限らない。2つの段階だけの形も正しい答えでありうる。価格そのものを決める記録ではなく、価格を決める前にそろえる証拠と条件の記録である。
 
@@ -141,7 +152,7 @@ Customer heterogeneity (needs/WTP differences); versioned value/price menu; prem
 
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-OP-015, built fresh from Master v1.0 in the settlement run; no prior skill existed (the sealed review records: no compiled skill, benchmark, or smoke). F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1 (2026-12-20): first compiled skill for good-better-best-tiering, built fresh from Master v1.0 in the settlement run; no prior skill existed (the sealed review records: no compiled skill, benchmark, or smoke). F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 ---
 
@@ -151,7 +162,7 @@ Customer heterogeneity (needs/WTP differences); versioned value/price menu; prem
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `good-better-best-tiering` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Good-better-best pricing / グッド・ベター・ベスト（価格の段階づけ）
@@ -180,7 +191,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-OP-015 Master v1.0 (settled) Good-Better-Best 2026-12-20 (Drive ID `1J1rFs4ojn6EYyWM_GehwRW9LVUi6gkZY0lu445I3kg4`), reproduced verbatim in original wording and order:
+Source: good-better-best-tiering Master v1.0 (settled) Good-Better-Best 2026-12-20 (Drive ID `1J1rFs4ojn6EYyWM_GehwRW9LVUi6gkZY0lu445I3kg4`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written from the held sources; stays in the Master; never copied into the runtime SKILL.md)
 
@@ -196,8 +207,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -205,5 +216,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.2 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.3.3 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.3.2 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.3.3 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

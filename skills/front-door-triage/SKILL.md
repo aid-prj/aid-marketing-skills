@@ -1,6 +1,6 @@
 ---
 name: front-door-triage
-version: "0.3.3"
+version: "0.3.4"
 description: "Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or little-data-intake, diagnose the binding constraint via constraint-closest-to-sales, and deterministically route into one of 15 pre-built Problem-Spectrum Chains (C1 to C15, including Row 2A for Solo Overload, Row 6A for Marketing AI Adoption, and Rows 10A to 10C for Internal Brand/Purpose, Marketing Org/Leader Advisory, and Capability Building) with a complete RouteRecord."
 ---
 
@@ -20,6 +20,18 @@ Pin: AID-original method. Bases:
 Labels: [AID] throughout for local routing design; [A] for pinned Cynefin domain definitions; [SUPPLIED] for case facts. Absent evidence: "not supplied".
 
 - **Entry Step Roadmap (directors, 1 line):** in the same Turn 1 opening, directly after the value pitch, show busy directors the remaining path in one plain-Japanese line: 「このあと、3問の確認、戦略の整理、1枚メモの仮ドラフトの順で進めます。」 Do not add steps, codes, or skill names to that line.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Front Door (Triage and Problem-Spectrum Chain Router)** (`front-door-triage`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or...):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 === OUTPUT SPECIFICATION BEGINS ===

@@ -1,24 +1,24 @@
 ---
 name: google-ads-quality-score-audit
-legacy_id: SK-EX-AD-QS-AUDIT
+legacy_id: this skill
 description: "Audit a running Google Ads account on 30 points about ads, keywords and landing pages and list fixes in order. Use when clicks are expensive or Quality Score is low. Draft."
 ---
 
 # Google Ads Quality Score 30-Point Audit
 
-Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-QS-AUDIT-v0.1.md). v0.2 corrects one point found by independent fidelity judging of v0.1 (verdict: fidelity-verdict-independent-SK-EX-AD-QS-AUDIT.md): the F2 count note named the wrong fields for the two not-held slot lines (Field 2 and Field 4); the slots are carried in Field 3 and Field 4, and the note now says so. Nothing else changed. The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the audit record and the fix list, and the reader (or the operating seat under the reader's approval) makes the changes.
+Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-02. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). v0.2 corrects one point found by independent fidelity judging of v0.1 (verdict: fidelity-verdict-independent-this skill.md): the F2 count note named the wrong fields for the two not-held slot lines (Field 2 and Field 4); the slots are carried in Field 3 and Field 4, and the note now says so. Nothing else changed. The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the audit record and the fix list, and the reader (or the operating seat under the reader's approval) makes the changes.
 
 ## F1 Header block
 
-- FW ID: SK-EX-AD-QS-AUDIT
+- FW ID: this skill
 - Framework name: Google Ads Quality Score 30-Point Audit Checklist (expected CTR, ad relevance, LP usability). Japanese working name: Google広告 品質スコア30項目点検.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post (with the same author's later repost merged), held in the discovery Doc export, and every check below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one running Google Ads account (or one campaign set within it) and access to its ads and landing pages as the reader supplies them, run the source's 30 checks in the source's three pillars and produce (a) the audit record of F3, each check marked with what was found, and (b) the fix list in the order the audit surfaces it, with the source's benchmark stated as the practitioner's heuristic it is.
-- Scope statement: an audit of Quality Score factors in an existing Google Ads account. Not a starter setup (SK-EX-AD-GOOGLE-STARTER), not campaign consolidation (SK-EX-AD-CONSOLIDATE), and not a guarantee of any Quality Score value: the benchmark below is the source author's practical heuristic, recorded as such, and Google does not publish the scoring the heuristic estimates.
-- Disposition of the other Row 8 entries: Q08-02 is this skill. The queue records it as distinct from Q08-04 (the starter, which also serves this row) and from Q08-07 (consolidation); all convert separately. Q08-01, Q08-03, Q08-05 (inside SK-EX-AD-META-TEST), and Q08-06 convert separately in this same batch.
+- Scope statement: an audit of Quality Score factors in an existing Google Ads account. Not a starter setup (this skill), not campaign consolidation (this skill), and not a guarantee of any Quality Score value: the benchmark below is the source author's practical heuristic, recorded as such, and Google does not publish the scoring the heuristic estimates.
+- Disposition of the other Row 8 entries: Q08-02 is this skill. The queue records it as distinct from Q08-04 (the starter, which also serves this row) and from Q08-07 (consolidation); all convert separately. Q08-01, Q08-03, Q08-05 (inside this skill), and Q08-06 convert separately in this same batch.
 
 ## F2 Source pin and evidence discipline
 
@@ -44,6 +44,18 @@ Tool dependency judgment (the wide-acceptance rule): Google Ads is the platform 
 
 Evidence discipline: a check is marked only on what was actually seen (the ad text, the LP, the account view the reader supplies); a check that could not be examined is recorded as not examined, never as passed. No check, benchmark, or fix enters this skill from anywhere but the pinned source, except items labelled [AID]; there are none in the technique.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Google Ads Quality Score 30-Point Audit** (`google-ads-quality-score-audit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit a running Google Ads account on 30 points about ads, keywords and landing pages and list fixes in order. Use when clicks are expensive or Quality Score is low. Draft):
+
+1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
+2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
+3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
+4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -62,7 +74,7 @@ Field 5. Benchmark record. The Quality Score values as seen in the account for t
 Field 6. Fix list. Every check marked does-not-hold, in the audit's order, each with the fix the source's check implies and who does it. Where the reader's search volume is low, the list carries the queue's priority first (negative keywords, real-text LP copy, mobile speed) and says that is the order to work in. Fixes actually made are dated here; a fix not yet made stays on the list as open.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-AD-QS-AUDIT Google広告 品質スコア30項目点検」v0.2、2026-12-21。土台はXの実務投稿1件（大澤要輔 @osawa_FlyEdge、2024-08-26、保存404件、同著者の2024-11-27の再投稿と統合）であり、外部の著者の理論ではない。点検項目は投稿の順序のままに記し、保持テキストに列挙のない2枠は未保持と明記した。目安の数値は著者の実務上の目安であり、Googleの公式基準ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill Google広告 品質スコア30項目点検」v0.2、2026-12-21。土台はXの実務投稿1件（大澤要輔 @osawa_FlyEdge、2024-08-26、保存404件、同著者の2024-11-27の再投稿と統合）であり、外部の著者の理論ではない。点検項目は投稿の順序のままに記し、保持テキストに列挙のない2枠は未保持と明記した。目安の数値は著者の実務上の目安であり、Googleの公式基準ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

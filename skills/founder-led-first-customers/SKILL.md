@@ -1,23 +1,23 @@
 ---
 name: founder-led-first-customers
-legacy_id: SK-EX-FIRST-CUSTOMERS
+legacy_id: this skill
 description: "Win the first 100 customers through the founder's own messages, then up to 1,000 through communities, while watching first use. Use for a business that has just opened. Draft."
 ---
 
 # Founder-Led First 100 and First 1,000 Customers
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, opening a business). Source: queue entry Q13-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-FIRST-CUSTOMERS-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader sends the messages, joins the communities, and watches the sessions by their own hand.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, opening a business). Source: queue entry Q13-02. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader sends the messages, joins the communities, and watches the sessions by their own hand.
 
 ## F1 Header block
 
-- FW ID: SK-EX-FIRST-CUSTOMERS
+- FW ID: this skill
 - Framework name: Founder-Led First 100 (Direct DMs) and First 1,000 Customers (Community Conversations and Live Onboarding Observation). Japanese working name: 最初の100人と1000人（創業者が自分で取る）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given a business that has just opened or is about to, run the source's three stages in the source's order (the founder personally wins the first 100 customers by direct messages; customers 100 to 1,000 come through direct two-way conversations inside relevant communities; real first-time usage is watched live so the exact friction points are found), and produce the run record of F3.
-- Scope statement: the first-customer acquisition and the live first-use observation only. Not pre-build validation (the row's validate-first line, SK-EX-VALIDATE-FIRST), not a full launch plan (the row's launch prompt line, SK-EX-LAUNCH-PROMPT), and not ongoing marketing after the first 1,000.
+- Scope statement: the first-customer acquisition and the live first-use observation only. Not pre-build validation (the row's validate-first line, this skill), not a full launch plan (the row's launch prompt line, this skill), and not ongoing marketing after the first 1,000.
 - Disposition of the other Row 13 entries: the build queue names no survivor or fold ruling inside Row 13 (its sections 2C and 2D name no Row 13 cluster or silo pair); the three entries are distinct sub-jobs and each converts separately. Q13-01 (validate before building) and Q13-03 (the 10-part launch prompt) each build as their own line in this folder, and neither is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -44,6 +44,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried beyond what the caution already states.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Founder-Led First 100 and First 1,000 Customers** (`founder-led-first-customers`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Win the first 100 customers through the founder's own messages, then up to 1,000 through communities, while watching first use. Use for a business that has just opened. Draft):
+
+1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
+2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
+3. **Competitive launch-window and channel benchmarks**: Dated scan of rival offers, seasonal timing, and expected acquisition costs in the chosen launch channels (dated within 60 days).
+4. **Explicit launch success metrics and kill/pivot criteria**: Pre-agreed 30/60/90-day adoption, revenue, or retention thresholds agreed with decision owners (current launch cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -58,7 +70,7 @@ Field 3. Stage 3 record (live first-use observation). The first-time uses watche
 Field 4. Hold and open line. Every stage not performed, every count not yet in, and the run's state. The stage figures (100, 1,000) appear only as the source's stage names; no customer count, growth rate, or timing is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-FIRST-CUSTOMERS 最初の100人と1000人」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-07-29、保存117件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 最初の100人と1000人」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-07-29、保存117件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
