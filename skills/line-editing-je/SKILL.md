@@ -1,26 +1,26 @@
 ---
 name: line-editing-je
 legacy_id: SK-W13-JE
-description: "Edit English written by a Japanese writer: signs of AI, translated phrasing, and sentences the writer can defend. Use after SK-W36 or a translation. For native English drafts, use SK-W13-EN."
-version: "0.1.1"
+description: "Edit English written by a Japanese writer: signs of AI, translated phrasing, and sentences the writer can defend. Use after english-from-japanese-thinking or a translation. For native English drafts, use line-editing-en."
+version: "0.2.0"
 ---
 
 # Line Editing and AI-Tell Removal (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W13-JE | Framework: Line editing and AI-tell removal | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W13-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field editing output at F3 (claims record, tell and drift inventory, edited text, claim preservation check, defendability pass and flags, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as editing and checking steps. JE variant only: the translationese classes and the defendability pass live in this file; the EN variant is a separate line and file with none of that material. The drift classes and the defendability pass are referenced from SK-W36 and SK-W18, both passed lines, and are not rebuilt here.
+Skill slug: line-editing-je | Framework: Line editing and AI-tell removal | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: line-editing-je Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field editing output at F3 (claims record, tell and drift inventory, edited text, claim preservation check, defendability pass and flags, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as editing and checking steps. JE variant only: the translationese classes and the defendability pass live in this file; the EN variant is a separate line and file with none of that material. The drift classes and the defendability pass are referenced from english-from-japanese-thinking and ja-to-en-localization, both passed lines, and are not rebuilt here.
 
 ## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Section 5.5, SK-W13 entry; Natural Japanese Gate, a working file; SK-W36 lane files (passed); SK-W18 master.md (passed); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+Pin: channel drafting plan 2026-12-20, Section 5.5, line-editing entry; Natural Japanese Gate, a working file; english-from-japanese-thinking lane files (passed); ja-to-en-localization master.md (passed); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
 Field 1. Source and claims record: the draft as received, copied in full, and, where a source text exists (the writer's Japanese note or an earlier draft), that source copied beside it. Every claim in the draft is listed with its strength as written (settled, cautious, or unsure), every number and date, and every commitment (a promise, a price, a date, a quantity). Where no source text exists, the source is written "not supplied" and the draft itself is the claim record. Nothing is edited before this field is complete.
-Field 2. Tell and drift inventory: every candidate edit listed before any edit is made, each tied to its line and classified as one of: AI tell (generic hype, empty transition, over-smooth parallelism, filler intensifier, vague booster with no named source, stock closing), translationese drift (strength upgrade, generalization, invented detail, subject shift, register shift, referenced from SK-W36 and SK-W18 and not rebuilt here), or wording only (meaning, strength, and subject unchanged). An item that fits no class is not edited.
+Field 2. Tell and drift inventory: every candidate edit listed before any edit is made, each tied to its line and classified as one of: AI tell (generic hype, empty transition, over-smooth parallelism, filler intensifier, vague booster with no named source, stock closing), translationese drift (strength upgrade, generalization, invented detail, subject shift, register shift, referenced from english-from-japanese-thinking and ja-to-en-localization and not rebuilt here), or wording only (meaning, strength, and subject unchanged). An item that fits no class is not edited.
 Field 3. The edited text: AI tells removed or rewritten in plain words, translationese drift restored to the Field 1 source wording, wording-only edits made. Claims are never changed by an edit: strength, numbers, dates, and commitments stay exactly as Field 1 records them. A sentence whose only clean edit would change its claim is left in its source wording and carried to Field 5 as a flag.
 Field 4. Claim preservation check: the edited text compared with Field 1 claim by claim. For each claim: strength equal, numbers and dates equal, commitments equal, subject equal. Any difference found is classified by the Field 2 classes, restored to the source, or, where restoration is not possible without the writer, flagged in Field 5. The check result is stated per claim, never as a general pass.
-Field 5. Defendability pass and flags: each remaining sentence is one the writer can defend, meaning the writer can say in Japanese where it came from (their own experience or a checked source) and what it does and does not claim (the pass referenced from SK-W36, not rebuilt here). A sentence the writer cannot defend, and every sentence carried from Field 3 or Field 4 whose clean edit would change its claim, is flagged here for the writer with the reason and the exact wording at stake. A flagged sentence is never edited silently, sharpened, softened, or cut by this skill; the writer decides.
+Field 5. Defendability pass and flags: each remaining sentence is one the writer can defend, meaning the writer can say in Japanese where it came from (their own experience or a checked source) and what it does and does not claim (the pass referenced from english-from-japanese-thinking, not rebuilt here). A sentence the writer cannot defend, and every sentence carried from Field 3 or Field 4 whose clean edit would change its claim, is flagged here for the writer with the reason and the exact wording at stake. A flagged sentence is never edited silently, sharpened, softened, or cut by this skill; the writer decides.
 Field 6. Result and decision: one decision (release, release with flags for the writer to settle, or return to the writer), the tells removed and the drift restored stated in one line, the flags from Field 5 listed or stated as none, and one sentence on what this edit did not change.
 Credit line, written exactly as the last line of every output: 出典：AID
 <!-- END OUTPUT SPEC -->
@@ -35,7 +35,7 @@ Credit line, written exactly as the last line of every output: 出典：AID
 - LE7. Was the defendability pass run sentence by sentence, and does Field 6 list every flag or state none?
 
 ## F5 Exclusions
-Structural revision and reordering of sections; drafting a new text (SK-W36); glossary and register decisions as a standing record (SK-W18); strengthening, softening, or completing a claim for effect; cutting a claim-carrying sentence to remove a tell; settling a flag in the writer's place; growth, posting, and scheduling; EN variant material; any presentation of the sibling lines' methods as this line's invention.
+Structural revision and reordering of sections; drafting a new text (english-from-japanese-thinking); glossary and register decisions as a standing record (ja-to-en-localization); strengthening, softening, or completing a claim for effect; cutting a claim-carrying sentence to remove a tell; settling a flag in the writer's place; growth, posting, and scheduling; EN variant material; any presentation of the sibling lines' methods as this line's invention.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A flag list is part of Field 5 and Field 6, never a separate advice section.
@@ -96,7 +96,48 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `SK-W13-JE`. Settling source: SK-W13-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `line-editing-je`. Settling source: line-editing-je Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## Version note (2026-12-28)
-- v0.1.1 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
+- v0.1.1 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
+
+
+## Required Evidence Inputs
+Before running an edit, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **The draft as received**, copied in full, plus the writer's source text where one exists (otherwise recorded as "not supplied").
+2. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints). When the draft is a Japanese Note article, this is the same specification handed through from `note-long-form-article-ja`.
+3. **For a Japanese Note article:** the drafted body from `note-long-form-article-ja` and its internal source index, so rhythm and numeral checks can be collated.
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input before editing.
+
+## Upstream and Downstream Wiring (v0.2.0, 2026-12-29)
+Brand-agnostic: this skill is reusable by any company or brand and never hard-codes a brand's pronoun, audience, or closing line.
+- **Upstream Tone & Manner input:** the **Brand Voice & House Style** specification. Register, pronoun, and banned-word edits follow it; this skill does not invent a house style.
+- **Downstream handoff for Japanese Note articles:** when the draft is a Japanese Note article, the edited text is handed to `note-long-form-article-ja` for its Section A to J QC Gate and Ship verdict, and then to `japanese-note-channel` Mode 2 for packaging. This skill does not claim the Ship verdict of `note-long-form-article-ja`.
+- The six-field output at F3 stays the Master's output. The Note cleanup pass below is recorded as part of Field 2 (inventory), Field 3 (edited text), and Field 6 (decision) when the draft is a Japanese Note article.
+
+## Note Line-Break Rhythm & Zero-Disclaimer/Meta-Artifact Cleanup Pass (v0.2.0, 2026-12-29)
+Run this pass on every Japanese Note article draft, after the tell and drift inventory and before Field 6. Every change is inventoried in Field 2 and must preserve claims per Field 4. Universal Note editorial standards, Sections A and B:
+
+### Zero-disclaimer and meta-artifact cleanup (Section A)
+- Remove every hit of the banned strings: "[DRAFT", "DRAFT ONLY", "下書き", "※", "架空", "検証用", "社内検証", "模擬", "ペルソナ", "シミュレーション", "モック", "サンプルとして", "実際の事例ではありません", "未検証の仮説", "あくまで一例", "本記事は", "この記事では説明しません", including footnotes and captions pasted into the body. A claim that only survives with such a disclaimer is flagged in Field 5 for the writer to delete or replace with shown evidence; it is not re-hedged.
+- Remove production artifacts from the body: file names (".md", ".png"), "SHA-256", hashes, file paths, figure markers, caption labels, alt-text labels, paired-text labels, skill slugs and IDs, stage labels, version strings, quality-check labels, packet labels, and brief labels.
+- Move any inline image caption to Note's own caption field and any inline alt text to Note's own alt field, recorded as a packaging note for `japanese-note-channel` Mode 2. Neither stays in the body.
+- Remove verification narration, score storytelling, and standalone caution notes. The one permitted instruction line is the anonymisation line inside the starter block.
+- Remove invented results from worked examples, or flag them in Field 5 when removal would change a claim the writer must decide.
+
+### Line-break rhythm cleanup (Section B)
+- Join a paragraph split into one sentence per line into one unbroken block, outside lists, the starter block, and quoted outputs.
+- Paragraphs hold 2 to 5 sentences and at most 200 Japanese characters. Split longer paragraphs where the reader's question changes, without splitting a condition from its conclusion.
+- Single-sentence paragraphs are at most 20 percent of all paragraphs, and never 3 in a row.
+- Exactly one blank line between blocks. Remove runs of 2 or more empty lines, and insert one empty line where a heading, list, or quote touches body text.
+- An H2 appears every 600 to 1,000 characters; no stretch over 1,200 characters without a heading; H3 only under an H2, at most 3 per H2. Heading wording changes that alter meaning are flagged, not made silently.
+- Lists: at most 5 items, each at most 60 characters, parallel grammatical form. Convert pipe tables into paired lists or short paragraphs; zero Markdown pipe tables.
+- Blockquotes only for quoted outputs: at most 2 blocks, each at most 300 characters.
+
+### Pass result
+- Record grep counts for the Section A banned strings and production artifacts (must be 0), the paragraph, single-sentence, blank-line, heading, list, table, and quote counts, and each removal or move.
+- Any remaining Section A or Section B failure is returned to `note-long-form-article-ja` as `STOP: FAIL` with the rule named. A single FAIL in Section A or B blocks Ship.
+
+## Changelog (v0.2.0)
+- v0.2.0 (2026-12-29): Wired the generic Brand Voice & House Style specification as the upstream Tone & Manner input and the downstream handoff of Japanese Note articles to note-long-form-article-ja; added Required Evidence Inputs with HOLD: Research Required; added the Note Line-Break Rhythm & Zero-Disclaimer/Meta-Artifact Cleanup Pass enforcing the universal Note editorial standards, Sections A and B; replaced internal skill IDs in the body with canonical kebab-case slugs; removed a seat name from the version note.

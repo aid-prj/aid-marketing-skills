@@ -1,13 +1,13 @@
 ---
 name: japanese-note-channel
-version: "0.2.1"
+version: "0.3.0"
 description: "Specify and package a Japanese article for note in two non-circular modes: Mode 1 (Pre-Draft Channel Spec: form/reader, two-tier title lock, counted 120-char opening, headings outline before note-long-form-article-ja drafts the body) and Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record after drafting). For writing the full text, use note-long-form-article-ja."
 ---
 
 # Japanese Note Channel Skill
 
 ## F1 Header block
-Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (AID) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.2.1 (2026-12-28) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
+Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (AID) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.3.0 (2026-12-29) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
 Scope statement: this skill produces only the Master's seven-field note draft specification at F3, for a Japanese note article in Japanese, executed in two explicit non-circular modes: Mode 1 (Pre-Draft Channel Spec: Fields 1 to 4 run after `article-outline-ja` and before `note-long-form-article-ja` to lock article form, evidence grounding, final title, 120-char opening, and headings outline) and Mode 2 (Post-Draft Packaging & Publish Checklist: Fields 5 to 7 run after `note-long-form-article-ja` drafts the body to lock eyecatch/figures, magazine/hashtag plan under publication hold, and the verification record). The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as checks on the draft (title, opening, headings, eyecatch, table carrying) and never as publication acts.
 
 ## F2 Source pin
@@ -99,7 +99,8 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 Before running Mode 1 (Pre-Draft Channel Spec) or Mode 2 (Post-Draft Packaging and Publish Checklist), verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Track-appropriate source grounding:** completed framework run with certainty label (for `pain-door` / `framework hub`) OR verified corporate owned-media primary source facts and claim ceiling (for non-framework pieces).
 2. **Primary discovery-surface declaration:** explicit selection of `GOOGLE SEARCH` or `NOTE SUGGESTIONS` plus current week's published/staged Note tag and definition-explainer (`とは`) count.
-3. **Current Note creator-page and Magazine inventory:** active Note Magazines, internal cross-link candidate articles, and locked `1280 x 670` branded header assets (verified within 90 days against Note Help Center rules).
+3. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints), supplied and dated.
+4. **Current Note creator-page and Magazine inventory:** active Note Magazines, internal cross-link candidate articles, and locked `1280 x 670` branded header assets (verified within 90 days against Note Help Center rules).
 
 If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing record before finalizing the Mode 1 or Mode 2 specification.
 
@@ -119,5 +120,23 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
    - **Structured Workplace Question Note Companion (Kind 12):** Secondary Note format for focused corporate-marketer workplace questions; activate only after the core 4-flagship/week cadence stabilizes.
    - **Opportunistic Official Note Themes (`公式お題`):** Participate only when an official Note theme genuinely fits corporate marketing craft; never force off-topic participation or disrupt launch slates.
 
-## Changelog (v0.2.1)
+## Changelog (v0.3.0)
 - v0.2.1 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded GOOGLE SEARCH vs NOTE SUGGESTIONS declaration, 1,800 to 3,200 char depth floor for NOTE SUGGESTIONS cases/experiments, Keyword Page 1-per-creator tag spread, max 2 definition-explainers/week cap, zero off-platform funnel gates, 1 to 2 internal Note cross-links, branded 1280x670 header lock, calm 2-line X footer, and Days 31 to 90 deferred hooks (Kind 12 and 公式お題).
+- v0.3.0 (2026-12-29): Wired the generic Brand Voice & House Style specification as a mandatory upstream Tone & Manner input in Required Evidence Inputs and in the Mode 1 and Mode 2 checks; aligned eyecatch, caption, and alt-text placement with the universal Note editorial standards (captions and alt text only in Note's own fields, never in the body); removed the example-label allowance for untraced figure numbers.
+
+
+## Brand Voice & House Style Input and Note Image-Field Placement (v0.3.0, 2026-12-29)
+Brand-agnostic: this skill is reusable by any company or brand. Brand-specific voice lives only in the generic input slot below, never in this skill.
+
+### Brand Voice & House Style input slot (mandatory upstream Tone & Manner input)
+The **Brand Voice & House Style** specification is a generic, brand-supplied input: an optional-format but mandatory-check document that any brand provides. It may supply the pronoun and politeness rules (for example です・ます versus plain form), the audience definition, the brand's own closing line if the brand has one, banned words, bold and call-to-action permissions, and series-level constraints (for example cross-article repetition limits). This skill never hard-codes any brand's closing line, pronoun, or audience.
+- **Mode 1 (Pre-Draft Channel Spec) check:** confirm the Brand Voice & House Style specification is supplied and dated before locking Field 1 to Field 4. Record in Field 1 the pronoun and politeness rule, the audience definition, and the closing line (or "no closing line supplied") exactly as the specification states them, and hand them unchanged to `note-long-form-article-ja`. If the specification conflicts with a universal Note editorial standard in `note-long-form-article-ja` (Sections A to J), the stricter rule wins and the conflict is recorded.
+- **Mode 2 (Post-Draft Packaging & Publish Checklist) check:** confirm the drafted body, the eyecatch text, and any footer or cross-link text obey the same Brand Voice & House Style specification (pronoun, politeness, audience, banned words, closing line) and that the closing line, if the brand supplied one, appears exactly as supplied and only where the specification places it.
+- If the Brand Voice & House Style specification is missing, undated, or stale, stop and return **`HOLD: Research Required`** naming it, in both Mode 1 and Mode 2.
+
+### Eyecatch, caption, and alt-text placement (AID editorial standards, Section A alignment)
+- The eyecatch and every figure are specified in Field 5 as packaging data: image subject, on-image text, caption text, and alt text.
+- Caption text goes ONLY into Note's own dedicated caption field. Alt text goes ONLY into Note's own dedicated alt field. Neither is ever printed inside the article body, and neither is pasted as a body line, footnote, or bracketed label.
+- Figure placement is a layout instruction kept outside the publish copy. The body never carries lines such as a figure marker, a caption label, an alt-text label, a file name, or an image path.
+- Mode 2 checks the drafted body for any inline caption, alt text, or figure-placement marker; any hit is removed from the body and moved to the matching Note field or the layout record before the packaging checklist passes.
+- An invented example number is not rescued by a label: if a figure number does not trace to the completed run or the verified primary sources, it is removed from the figure, its caption, and its alt text rather than marked as an example. This overrides the earlier Field 5 and NT5 wording that allowed an example label on a figure.

@@ -1,14 +1,14 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.3.3"
+version: "0.4.0"
 description: "Write the full text of a long Japanese article for note (framework-backed or non-framework corporate owned-media), consuming editorial-narrative-arc-ja (selectable Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative governing order) and japanese-note-channel Mode 1 spec, verifying the two-tier title gate (28 to 32 full-width SEO front-load / <=45 Note display), and handing off to japanese-note-channel Mode 2 plus the locked C6 editorial chain (geo-writing-for-ai-answers -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja -> publishing-qa)."
 ---
 
 # note Long-Form Articles (JA)
 
 ## F1 Header block
-Skill slug: note-long-form-article-ja | Skill: note long-form articles, Japanese | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.3.2 (2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 selectable prose story modes Arc A 4-beat Framework and Arc B 5-beat Case Study while preserving Non-narrative governing order, supplied Mode 1 headings, single-case causal ceiling, and prose-first boundary with business-manga-explainer-ja) | Master: note-long-form-article-ja Master v1.0 (2026-12-20) + v0.2.0 voice-contract alignment (2026-12-28).
+Skill slug: note-long-form-article-ja | Skill: note long-form articles, Japanese | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.4.0 (2026-12-29; wired the generic Brand Voice & House Style input and the universal Note editorial standards, Sections A to J; 2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 selectable prose story modes Arc A 4-beat Framework and Arc B 5-beat Case Study while preserving Non-narrative governing order, supplied Mode 1 headings, single-case causal ceiling, and prose-first boundary with business-manga-explainer-ja) | Master: note-long-form-article-ja Master v1.0 (2026-12-20) + v0.2.0 voice-contract alignment (2026-12-28).
 Scope statement: this skill produces only the seven-field long-form article craft output at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as writing and checking steps. Boundary: `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec) supplies the locked article form, evidence grounding, final title, opening 120-character lock, and headings outline BEFORE this skill drafts the body; this skill takes those Mode 1 inputs unchanged and never silently re-decides them, while verifying the reconciled two-tier Japanese title-length gate (SEO search title primary query front-loaded within 28 to 32 full-width characters; Note display headline <=45 Japanese characters). After drafting, this skill hands the finished body to `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record) and into the locked downstream C6 editorial sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `output-quality-reader-simulator-ja` -> `publishing-qa`. Voice and formatting guardrails (register, pronoun, bolding, list limits, punctuation, and CTA permission or ban) defer strictly to the active brand voice contract built with `voice-system-builder`. This skill owns the governing order, section building, phone-width rhythm and re-entry, one running example, evidence lanes inside the body, figure callouts and plain-line tables in the body, the contract-compliant written ending, and the explicit Field 6 value-test gate on every article.
 
 ## F2 Source pin
@@ -30,7 +30,7 @@ Field 6. Value-test gate, explicit for this article: what this written body give
 
 Field 7. Craft handoff: what is handed downstream and its state: (1) to `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist), the finished body in Field 2 ready for Fields 5 to 7 (eyecatch/figures, magazine and hashtag plan under publication hold, and value/verification record), with the Mode 1 specification inputs used unchanged listed (final title plus two-tier title check note: 28 to 32 full-width SEO front-load and <=45 Note display headline, article form, opening 120-character lock, headings outline) and any input that was not supplied named; (2) to downstream C6 Japanese editorial and QA skills in strict locked sequence matching `seo-writing-ja` Field 5: `geo-writing-for-ai-answers` (AI-answer citation readiness) -> `stop-ai-slop-jp` (AI-tell review, MUST run before line editing) -> `line-editing-ja` (native Japanese line edit against the active brand voice contract) -> `fact-checking-ja` (primary-source, numeric, quotation, and Japan regulatory check) -> `publishing-qa` (final release decision); (3) to the article production waterfall, the remaining gates this body is ready for, with no waterfall verdict claimed by this skill; every gap, unconfirmed source, and framework point left open, named with its owner and next check; and one sentence on what this run does not do (it does not silently rewrite a supplied Mode 1 title or specification field, does not run `geo-writing-for-ai-answers`, `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, or `publishing-qa` as separate passes, does not produce a figure, and does not publish, post, reserve, or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「note-long-form-article-ja note Long-Form Articles (JA)」v0.3.2、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「note-long-form-article-ja note Long-Form Articles (JA)」v0.4.0、2026-12-29。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -79,7 +79,8 @@ Lock Field 1 with the `editorial-narrative-arc-ja` v1.0.0 story mode (Arc A 4-be
 Before drafting the full Japanese Note article body, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Completed `japanese-note-channel` Mode 1 specification:** locked article form, discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), two-tier verified final title, counted 120-char opening, and headings outline.
 2. **Primary-source evidence dossier:** completed framework run with certainty label OR verified primary-source citations with dates, sample/scope limits, and exact figures (any unverified figure marked `未確認` in the working record and excluded from settled claims).
-3. **Active brand voice contract and editorial arc selection:** locked register, bold/CTA rules, corporate Japanese marketer audience (zero bakery/local-shop/SMB drift), and `editorial-narrative-arc-ja` mode selection.
+3. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints), supplied and dated.
+4. **Active brand voice contract and editorial arc selection:** locked register, bold/CTA rules, corporate Japanese marketer audience (zero bakery/local-shop/SMB drift), and `editorial-narrative-arc-ja` mode selection.
 
 If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing source or Mode 1 input before writing Field 2.
 
@@ -97,5 +98,94 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
    - Plain chapter summaries are strictly banned.
    - Every book commentary article MUST include: (a) full bibliographic citation (author, title, publisher, year), (b) an explicit selector viewpoint stating why this book matters now, and (c) concrete corporate Japanese marketing application with bounded scope.
 
-## Changelog (v0.3.2)
+## Changelog (v0.4.0)
 - v0.3.2 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded task-first title pairing, first-3-lines conclusion above Note native TOC, explicit Fact vs. Reconstruction disclosure, dated primary-source citation box, plain-text copyable appendix under every visual, zero-pipe-table rule for decision matrices and filled Brand Holotype Model reconstructions, cross-surface companion worksheet handoff, and Kind 8 selector-viewpoint book commentary standard; normalized body skill IDs to canonical kebab-case slugs.
+- v0.4.0 (2026-12-29): Wired the generic Brand Voice & House Style specification as a mandatory upstream Tone & Manner input alongside the japanese-note-channel Mode 1 specification; folded the universal, brand-agnostic Note editorial standards, Sections A to J, into the Mandatory Output Rules and QC Gate, with STOP: FAIL on a single FAIL in Section A, B, F, or G; set precedence so captions, alt text, created-scene labels, and disclosure sentences stay out of the reader-facing body; closing line taken only from the Brand Voice & House Style specification when supplied.
+
+
+## Brand Voice & House Style Input (v0.4.0, 2026-12-29)
+Brand-agnostic: this skill is reusable by any company or brand. It never hard-codes any brand's pronoun, audience, or closing line.
+- **Mandatory upstream inputs:** (1) the completed `japanese-note-channel` Mode 1 specification, and (2) the **Brand Voice & House Style** specification, a generic brand-supplied Tone & Manner input that may state the pronoun and politeness rules, the audience definition, the brand's own closing line if any, banned words, bold and call-to-action permissions, and series-level constraints. Field 1 records both unchanged.
+- Where the Brand Voice & House Style specification is stricter than a universal rule below (for example bold banned entirely), the stricter rule wins. Where it is looser, the universal rule wins. Every conflict is recorded in Field 1.
+- If the Brand Voice & House Style specification or the Mode 1 specification is missing, undated, or stale, stop and return **`HOLD: Research Required`** naming the missing input before writing Field 2.
+
+## Universal Note Editorial Standards, Sections A to J (v0.4.0, 2026-12-29)
+These rules govern the reader-facing Note body in Field 2. They are universal and brand-agnostic. Each rule names its check method: grep, count, source collation, or visual read at phone width. **A single FAIL in Section A, B, F, or G blocks Ship: record `STOP: FAIL` with the rule ID and do not hand the body on as shippable.** Where an older line in this skill puts a caption, alt text, figure callout, created-scene label, example label, disclosure sentence, or verification narration into the body, this section overrides that line: those records stay in the internal working record or in `japanese-note-channel` Mode 2 packaging, outside the publish copy.
+
+### Precedence over older body-label lines
+- Field 2 figure callouts that name a caption and alt text as body text: superseded. Captions and alt text go only into Note's own fields (A2).
+- Field 2, CL7, and CL8 instructions to label a lesson-created scene or example as created, or with an example label, in the body: superseded. A worked example is presented as a reader exercise with its inputs shown (A5), and its lane is recorded in Field 4 only.
+- The Fact versus Reconstruction disclosure and any dated citation block: the separation is kept, but provenance and disclosure sentences are not printed as body disclaimers (A3). Citations that the reader needs are written as plain source names inside the sentence that uses the fact, with no hedge or provenance note.
+- A plain-text copyable appendix under a visual must not become a second code block and must not carry caption or alt text; exactly one starter code block is allowed (G1).
+
+### A. No disclaimers, meta-notes, or production talk as content
+- A1 Banned strings in the reader-facing body, zero hits by grep: "[DRAFT", "DRAFT ONLY", "下書き", "※", "架空", "検証用", "社内検証", "模擬", "ペルソナ", "シミュレーション", "モック", "サンプルとして", "実際の事例ではありません", "未検証の仮説", "あくまで一例", "本記事は", "この記事では説明しません". PASS: 0 hits. FAIL: 1 or more hits at any position, including footnotes and captions pasted into the body. Draft labels are banned.
+- A2 No production artifacts in the body, zero hits by grep: file names (".md", ".png"), "SHA-256", hashes, file paths, figure markers, caption labels, alt-text labels, paired-text labels, skill slugs and IDs, stage labels, version strings, quality-check labels, packet labels, and brief labels. PASS: 0 hits. Captions go in the Note caption field only, alt text goes in the Note alt field only, and figure placement is a layout instruction kept outside the publish copy. FAIL: any of the above appearing as a body line.
+- A3 A disclaimer never cures a weak claim. If a claim needs a hedge sentence to be safe, the claim is deleted, not hedged. PASS: every factual claim stands on its own with no apology, hedge, or provenance sentence attached. FAIL: a claim kept together with a sentence explaining that it is fictional, simulated, unverified, or illustrative.
+- A4 Evidence is shown, not narrated. The body never says a procedure was verified, passed, or tested as a substitute for showing the output. PASS: each evidence section quotes the actual output text, and the internal quality record outside the article holds the provenance. FAIL: verification narration, score storytelling, or process explanation occupying body paragraphs.
+- A5 Worked examples are reader exercises, not fake evidence. A scenario the reader fills in may be a section's worked example with its inputs shown. It may not carry invented results: no made-up counts, currency amounts, percentages, response rates, or interview answers in result form. PASS: example sections show inputs and the output format only. FAIL: invented granular numbers in result form, however labelled.
+- A6 The one permitted instruction line: anonymisation guidance lives inside the starter block itself as its first line (for example, replace company names and figures with placeholders before pasting). PASS: at most 1 line, inside the block. FAIL: a standalone caution note, footnote, or parenthesis elsewhere in the body.
+
+### B. Line breaks and paragraph rhythm on Note
+- B1 One paragraph is one block. A paragraph is a single unbroken block of text; a new block starts only at a paragraph break. FAIL: a paragraph split into one sentence per line outside lists, the starter block, and quoted outputs.
+- B2 Paragraph size: 2 to 5 sentences and at most 200 Japanese characters per paragraph. FAIL: any paragraph over 200 characters, or 3 or more consecutive single-sentence paragraphs. Single-sentence paragraphs are at most 20 percent of all paragraphs, reserved for a conclusion line or a turn in the argument.
+- B3 Blank lines: exactly one empty line between blocks, everywhere. FAIL: any run of 2 or more empty lines, or a heading, list, or quote pasted directly against body text with no empty line.
+- B4 Headings breathe: an H2 appears every 600 to 1,000 characters of body text; H3 only under an H2, at most 3 per H2. FAIL: more than 1,200 characters with no heading, or an H3 before the first H2.
+- B5 Lists are short and parallel: at most 5 items per list, each item at most 60 characters, all items in the same grammatical form. FAIL: a list of 6 or more items, an item that is a full paragraph, or mixed forms in one list.
+- B6 No pipe tables. Zero hits for the pipe character used as table markup. PASS: comparisons are written as paired lists (Before list, After list) or short paragraphs. FAIL: any Markdown table row.
+- B7 Quotes are for quoted outputs only: at most 2 blockquote blocks per article, each at most 300 characters. FAIL: blockquotes used for emphasis, summaries, or the writer's own claims.
+
+### C. Opening
+- C1 The first 300 characters contain, in this order: the reader's concrete problem in a work scene, and what the reader will be able to do by the end. Brand self-introduction, definitions, and framework names do not appear in the first 300 characters. FAIL: opening with the product, a definition, a framework name, or a general statement about AI.
+- C2 The starter is previewed in the opening section: at most 3 short lines naming what to paste, what comes back first, and what the final output is. The preview matches the starter block in substance (collation check). FAIL: no preview, or a preview promising a return the starter does not produce.
+- C3 No textbook connectors and no lecture openers, zero hits by grep: "なぜなら", "したがって", "言い換えれば", "いかがでしたでしょうか", "ではないでしょうか" as a paragraph opener more than once, "皆さん", "今回は". PASS: 0 hits for the first five; at most 1 rhetorical question in the opening section.
+
+### D. Headings, bolding, emphasis
+- D1 Every H2 states a reader problem, a cause, or a consequence in plain words a first-time reader understands. Internal terms may not headline a heading unless the same heading glosses them in plain Japanese. FAIL: an insider-only heading, or a slogan heading with no information.
+- D2 Bolding: at most 5 bold spans per article, each at most 30 characters, never a whole sentence, never inside a heading, never inside the starter block except its field labels. FAIL: bold count over 5, bold as decoration, or bold standing in for a heading. If the Brand Voice & House Style specification bans bold, the count is 0.
+- D3 Zero hits in the body for: em dash (U+2014), horizontal bar (U+2015), decorative dashes, exclamation marks, emoji, and hashtags. Quoted material is paraphrased to comply rather than quoted with violations. PASS: all counts 0.
+- D4 First-use gloss: the first use of an internal term or framework name carries a plain-Japanese gloss in the same sentence. Framework names are written in full (for example Brand Holotype Model, never shortened) and credited to their author or organisation at first mention. FAIL: an unglossed internal term, a shortened framework name, or a brand presenting another author's framework as its own.
+
+### E. Voice
+- E1 The pronoun and sentence endings follow the Brand Voice & House Style specification and stay unified to the last sentence. When the specification is silent, the default is 私たち with です・ます endings. Zero hits for 僕, 当社, 我々 unless the specification explicitly requires one of them, and no mixed plain-form endings in body paragraphs. Check: sample the last 20 body sentences. FAIL: any mix.
+- E2 The reader is the audience named in the Brand Voice & House Style specification; when silent, a marketing practitioner at a Japanese operating company. Zero hits for beginner, small-shop, or for-everyone framing: 初心者, 小さな店, 個人商店, みんなのため, 誰でも簡単に, 無料で. PASS: 0 hits.
+
+### F. Evidence and numbers
+- F1 Numeral whitelist: every numeral with a unit, score, percentage, or duration in the body appears in the article's internal source index, kept outside the article, one entry per number naming its source record. FAIL: any body numeral not in the index. This is a collation check.
+- F2 One record per article: all scores and before/after figures come from a single verification record. Scores from different records, targets, or procedures are not spliced into one progression. FAIL: a progression whose points come from different records, or a pass line that does not match the gate in the cited record.
+- F3 Before and After quotes are verbatim from the same case, under the same conditions, collated character by character against the source log before Ship. FAIL: a paraphrased quote presented as output, a Before assembled as a typical example beside a real After, or any wording drift.
+- F4 No time or speed claims without a measurement in the source index: zero hits for patterns such as "5分で", "3分で", "30秒で" used as a promise about the reader's work. PASS: durations appear only as measured facts inside quoted outputs. FAIL: a duration used as a selling point.
+- F5 Percentages compare like with like: the same item set, the same denominator, before and after. FAIL: a changed denominator, or a shortening percentage presented as a quality result.
+- F6 No outcome promises: zero hits for result-guarantee phrasing in the writer's voice (伸びます, 改善します, 取り戻せます as assertions about the reader's business). Hopes are written as the reader's aim. FAIL: 1 or more unqualified outcome assertions.
+
+### G. The starter (the copy-paste block)
+- G1 Exactly one starter block per article, in a single code block, at most 15 lines, with at most 2 fill-in placeholders.
+- G2 The starter appears in full no later than the 40 percent point of the article, or the opening preview (C2) plus a jump line in the opening section points to it. FAIL: the only usable asset sits after the 70 percent point.
+- G3 The starter is self-contained: pasted alone into the reader's usual AI tool, it runs without any other part of the article. It contains the input the reader writes (3 to 5 lines, placeholders for confidential values), a stop condition (what must come back first when facts are missing), and the named final output.
+- G4 The 3 lines immediately before the block state what to paste, what comes back first, and what the final output is, matching what the block actually produces (collation against a cold run log kept in the quality record). FAIL: a described return that a cold run does not produce first.
+- G5 A sample return may be shown only as a verbatim cold-run output collated under F3. Invented sample returns FAIL, with or without a label.
+
+### H. Closing
+- H1 The closing section adds no new claim, number, case, or framework. It restates the one action the reader takes first, and why it matters, in at most 5 sentences.
+- H2 If the Brand Voice & House Style specification supplies the brand's closing line, that line appears exactly once, character for character, as the final line. If no closing line is supplied, the closing ends on its last restatement sentence and no closing line is invented. Any retired closing line, any variant of a supplied closing line, and any free or for-everyone introduction FAIL on sight.
+- H3 No engagement asks in the body or closing: no requests for likes, follows, comments, or clicks. The locked closing line, when supplied, remains the final line of the body; internal cross-links or footers are packaging handled in Mode 2 and never follow it inside the body.
+
+### I. Cross-article rules (checked across a series or week set)
+- I1 Verbatim overlap: no sentence of 30 or more characters appears in two articles of the set, except a supplied closing line and shared core lines of a starter that two articles intentionally share by design and name as shared in the quality record. Check: sentence-level diff. FAIL: a reused evidence quote, conclusion paragraph, or case narrative.
+- I2 One main case per article, and cases do not repeat across the set. The same verification case is the main case of only one article; others may reference its conclusion in at most 1 sentence.
+- I3 A master story article may preview later articles' topics in at most 150 characters each, with no figures, no full procedure, and no evidence sections for those topics. A master story that fully treats a later slot's topic FAILS both articles.
+- I4 Series articles that are not about the brand's own procedure must still end with the same starter discipline (Section G) applied to their own topic, and may not rely on a closing line alone as their connection to the set.
+
+### J. Length and Ship gate
+- J1 Body length inside the brief's range; default 3,500 to 5,500 Japanese characters excluding the starter block and headings. An article over the range FAILS regardless of quality scores. A shorter depth floor set elsewhere in this skill applies only when the brief explicitly selects that range.
+- J2 Reader-simulation scores and internal review scores are not Ship evidence. Ship requires Sections A to I all PASS, the numeral collation (F1) signed, and the verbatim collation (F3) signed, each naming its method.
+- J3 Any FAIL found after a PASS verdict reopens the article and is recorded against the skill rule that should have caught it, so the rule set, not only the article, is fixed.
+- Ship verdict line recorded in Field 7: `SHIP: PASS` only when J2 is met; otherwise `STOP: FAIL` with every failed rule ID.
+
+### QC Gate additions (recorded with the build, never shown in output)
+- QN1. Brand Voice & House Style specification and Mode 1 specification supplied, dated, and recorded in Field 1, or `HOLD: Research Required` returned.
+- QN2. Sections A and B: grep counts for A1 and A2 are 0, no inline caption or alt text, paragraph, blank-line, heading, list, table, and quote counts within B1 to B7.
+- QN3. Section C: first 300 characters carry problem, payoff, and starter preview in order.
+- QN4. Section D and E: bold count at most 5, dash, exclamation, emoji, and hashtag counts 0, voice unified.
+- QN5. Sections F and G: numeral index and verbatim collation signed, exactly one starter of at most 15 lines and at most 2 placeholders by the 40 percent mark.
+- QN6. Sections H, I, and J: closing at most 5 sentences with no new ideas and the supplied closing line only if provided, series checks run when a set exists, length within range, and the Ship verdict line recorded.
