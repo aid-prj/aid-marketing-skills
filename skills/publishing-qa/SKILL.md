@@ -1,13 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
+version: "0.1.7"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.7 (2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
@@ -61,3 +62,50 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: intake, versions, images, links and tags, credits, numbers, SEO fields, decision.
+
+## Mandatory Reader Simulation Pre-Publish Gate (v0.1.6, 2026-12-28)
+For every Japanese Note long-form article, framework explainer, owned-hub page, or Japanese X/Threads piece, `publishing-qa` may NOT issue a `READY` decision until `output-quality-reader-simulator-ja` (v1.0.1+) has been executed and recorded with a `合格` verdict:
+- Total score `>= 27 / 30` (90%+)
+- Zero dimensions below `4 / 5`
+- Zero unresolved Fatal Red Flags
+- At least `3 / 4` simulated corporate marketer personas verdict `試す (Yes)` with `0 / 4` `試さない (No)`
+
+If the reader simulation record is missing or failed, `publishing-qa` must issue `STOP` and route the draft back to `output-quality-reader-simulator-ja` for revision and re-test before final approval.
+
+## Mandatory Social Feed Pre-Publish Gate (v0.1.4, 2026-12-28)
+For every Japanese X post, X thread, or Threads post, `publishing-qa` may NOT issue a `READY` decision until `social-feed-skepticism-simulator-ja` (v1.0.0) has been executed and recorded with a `合格` verdict:
+- Total score `>= 27 / 30` (90%+)
+- Zero dimensions below `4 / 5`
+- Zero unresolved Fatal Dunk Vectors (cynical quote-post / unverified claim triggers)
+- At least `3 / 4` simulated personas verdict `試す (Yes)` with `0 / 4` `試さない (No)`
+
+If the simulation record is missing or failed, `publishing-qa` must issue `STOP` and route the draft back to `social-feed-skepticism-simulator-ja` for revision and re-test before final approval.
+
+## Changelog
+- v0.1.4 (2026-12-28): Wired the mandatory pre-publish check for a passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note, X, and explainer pieces.
+- v0.1.4 (2026-12-28): Wired social-feed-skepticism-simulator-ja v1.0.0 as a mandatory pre-publish gate for all Japanese X and Threads posts/threads before READY sign-off.
+- v0.1.5 (2026-12-28): Integration merge kept both v0.1.4 wirings above.
+- v0.1.6 (2026-12-28): Added symmetric Mandatory Reader Simulation Pre-Publish Gate body block for `output-quality-reader-simulator-ja` alongside the social feed skepticism gate (`C19-V2-002`).
+
+## Skills Executed
+- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+
+## Required Evidence Inputs
+Before issuing a `READY` or `STOP` decision, verify the following pre-publish records are supplied and current to the exact release candidate (gated by `decision-research-readiness-gate`):
+1. **Final candidate text and platform slot record:** exact release-candidate copy, title, tags, and target platform (X, Note, or owned hub).
+2. **Passed upstream verification records:** `fact-checking-ja` (source/rights and numbers/comparisons), `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`), and for X/Threads `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`) + `x-hook-and-post-scorer-ja`.
+3. **Finished image and disclosure records:** owner-approved finished PNG assets (locked palette `#FFFFFF` / `#111111` / `#C62128`) plus `platform-disclosure-rules` / `honesty-and-ai-disclosure` sign-off where applicable.
+
+If any required upstream verification record is missing or stale relative to the latest draft edit, issue **`HOLD: Research Required`** (mapped to `STOP` in Field 7) and name the missing gate.
+
+## Must-Follow Pre-Publish Hygiene and Epistemic Gate (v0.1.7, 2026-12-28)
+Every candidate piece MUST pass all five deterministic checks below before `READY` may be issued; any failure triggers an immediate `STOP`:
+1. **9-13 Zero Bare Note Link Gate (X):** Confirm ZERO bare Note URLs appear in the main X post OR in the first self-reply.
+2. **Zero Markdown Pipe Tables Gate (Note):** Confirm ZERO raw pipe-delimited rows or Markdown pipe tables appear anywhere in a Note article (all matrices and filled `Brand Holotype Model` sheets must be PNG visual cards or H3 + bullet lists).
+3. **Zero Off-Platform Funnel Gates (Note):** Confirm ZERO off-platform gating prompts (`続きはLINEで`, forced external signup walls) appear in Note articles; every Note ends with full standalone in-app value.
+4. **Fact vs. Reconstruction Disclosure and Epistemic Tagging:** Confirm every case study or research piece explicitly separates primary facts from framework reconstruction, carries dated primary-source citations, and strictly separates `確認済み` (verified), `仮説` (hypothesis), and `未確認` (unverified, never printed as settled fact); zero unverified duration or lift claims.
+5. **Corporate-Marketer Audience and AID Hygiene Lock:** Confirm examples target Japanese corporate marketers exclusively (zero cake, bakery, local-shop, or SMB drift), `Brand Holotype Model` is written in full, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
+
+## Changelog (v0.1.7)
+- v0.1.7 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Must-Follow 100 five-point pre-publish STOP gate (9-13 zero bare Note link in main X post or first self-reply, zero Markdown pipe tables in Note, zero off-platform funnel gates in Note, Fact vs. Reconstruction disclosure and 確認済み/仮説/未確認 epistemic discipline, and corporate-marketer-only + AID hygiene lock).

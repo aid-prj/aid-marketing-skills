@@ -1,13 +1,13 @@
 ---
 name: japanese-note-channel
-version: "0.2.0"
+version: "0.2.1"
 description: "Specify and package a Japanese article for note in two non-circular modes: Mode 1 (Pre-Draft Channel Spec: form/reader, two-tier title lock, counted 120-char opening, headings outline before note-long-form-article-ja drafts the body) and Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record after drafting). For writing the full text, use note-long-form-article-ja."
 ---
 
 # Japanese Note Channel Skill
 
 ## F1 Header block
-Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (AID) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.2.0 (2026-12-28) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
+Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (AID) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.2.1 (2026-12-28) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
 Scope statement: this skill produces only the Master's seven-field note draft specification at F3, for a Japanese note article in Japanese, executed in two explicit non-circular modes: Mode 1 (Pre-Draft Channel Spec: Fields 1 to 4 run after `article-outline-ja` and before `note-long-form-article-ja` to lock article form, evidence grounding, final title, 120-char opening, and headings outline) and Mode 2 (Post-Draft Packaging & Publish Checklist: Fields 5 to 7 run after `note-long-form-article-ja` drafts the body to lock eyecatch/figures, magazine/hashtag plan under publication hold, and the verification record). The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as checks on the draft (title, opening, headings, eyecatch, table carrying) and never as publication acts.
 
 ## F2 Source pin
@@ -65,7 +65,7 @@ Two-mode non-circular execution order: **Mode 1 (Pre-Draft Channel Spec, before 
 ---
 
 ## Version note (2026-12-28)
-- v0.2.0 (2026-12-28): Patched V3 verification findings (`C6-V3-001`, `C6-V3-002`, `C6-V3-004`, `C6-V3-007`): enabled non-framework Japanese corporate owned-media articles to pass Field 1 with explicit verified source grounding instead of hard-HOLDing for a framework run; split execution into non-circular Mode 1 (Pre-Draft Channel Spec, Fields 1 to 4 before `note-long-form-article-ja`) and Mode 2 (Post-Draft Packaging & Publish Checklist, Fields 5 to 7 after drafting); replaced legacy `SK-W07` frontmatter reference with `note-long-form-article-ja`; added the reconciled two-tier Japanese title-length gate (SEO 28 to 32 full-width chars front-load / Note display <=45 chars); synced F1 version string.
+- v0.2.0 (2026-12-28): Patched V3 verification findings (`C6-V3-001`, `C6-V3-002`, `C6-V3-004`, `C6-V3-007`): enabled non-framework Japanese corporate owned-media articles to pass Field 1 with explicit verified source grounding instead of hard-HOLDing for a framework run; split execution into non-circular Mode 1 (Pre-Draft Channel Spec, Fields 1 to 4 before `note-long-form-article-ja`) and Mode 2 (Post-Draft Packaging & Publish Checklist, Fields 5 to 7 after drafting); replaced legacy skill-ID frontmatter reference with `note-long-form-article-ja`; added the reconciled two-tier Japanese title-length gate (SEO 28 to 32 full-width chars front-load / Note display <=45 chars); synced F1 version string.
 - v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
@@ -94,3 +94,30 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Required Evidence Inputs
+Before running Mode 1 (Pre-Draft Channel Spec) or Mode 2 (Post-Draft Packaging and Publish Checklist), verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **Track-appropriate source grounding:** completed framework run with certainty label (for `pain-door` / `framework hub`) OR verified corporate owned-media primary source facts and claim ceiling (for non-framework pieces).
+2. **Primary discovery-surface declaration:** explicit selection of `GOOGLE SEARCH` or `NOTE SUGGESTIONS` plus current week's published/staged Note tag and definition-explainer (`とは`) count.
+3. **Current Note creator-page and Magazine inventory:** active Note Magazines, internal cross-link candidate articles, and locked `1280 x 670` branded header assets (verified within 90 days against Note Help Center rules).
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing record before finalizing the Mode 1 or Mode 2 specification.
+
+## Must-Follow Discovery-Surface, Depth, and In-App Completion Rules (v0.2.1, 2026-12-28)
+1. **Discovery-Surface and Depth Rules (Mode 1 Lock):**
+   - **Explicit discovery-surface declaration:** Declare `GOOGLE SEARCH` or `NOTE SUGGESTIONS` in Field 1 before drafting begins.
+   - **Self-contained depth floor:** For `NOTE SUGGESTIONS` case studies, teardowns, and experiment logs, enforce a **1,800 to 3,200 full-width Japanese character** self-contained depth floor so articles deliver complete in-app value rather than thin teasers.
+   - **Keyword Page 1-per-creator tag spread:** Respect Note's Keyword Page 1-per-creator cap by spreading practical corporate-marketing tags across articles in Field 6 rather than piling identical tags onto every piece.
+   - **Definition-explainer weekly cap:** Enforce a hard cap of **at most 2 `とは` definition explainers per week** so the feed stays balanced with teardowns, audits, and experiment logs.
+   - **Reader-utility creator bio alignment:** Keep creator-page bio framing centered on corporate Japanese marketers' Monday problems and top Magazine entry points, never company-history self-promotion.
+2. **In-App Completion, Branded Header, and Cross-Link Discipline (Mode 2 Lock):**
+   - **Zero off-platform funnel gates (Hard Ban):** Hard-ban off-platform gating lines (`続きはLINEで`, external registration gates, or forced off-Note paywall jumps that withhold the article's core promise). Every Note article must finish with complete standalone value inside Note.
+   - **Internal Note cross-links:** Place **1 to 2 internal Note cross-links** at the end of every article, each with a 1-line explicit next-read rationale extending in-app Note session depth.
+   - **Branded header consistency:** Require a consistent `1280 x 670` branded header image in the locked `#FFFFFF` / `#111111` / `#C62128` palette on every article for immediate recognition in Note recommendation cards.
+   - **Calm X follow invitation footer:** Include a calm 2-line footer inviting readers to follow the brand's X account for daily visual reference cards (distinct utility, zero funnel gating, obeying the active brand voice contract).
+3. **Days 31 to 90 Deferred Format Hooks (Gated on Month 1 Cadence Stability):**
+   - **Structured Workplace Question Note Companion (Kind 12):** Secondary Note format for focused corporate-marketer workplace questions; activate only after the core 4-flagship/week cadence stabilizes.
+   - **Opportunistic Official Note Themes (`公式お題`):** Participate only when an official Note theme genuinely fits corporate marketing craft; never force off-topic participation or disrupt launch slates.
+
+## Changelog (v0.2.1)
+- v0.2.1 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded GOOGLE SEARCH vs NOTE SUGGESTIONS declaration, 1,800 to 3,200 char depth floor for NOTE SUGGESTIONS cases/experiments, Keyword Page 1-per-creator tag spread, max 2 definition-explainers/week cap, zero off-platform funnel gates, 1 to 2 internal Note cross-links, branded 1280x670 header lock, calm 2-line X footer, and Days 31 to 90 deferred hooks (Kind 12 and 公式お題).

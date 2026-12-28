@@ -1,14 +1,14 @@
 ---
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
-version: "1.0.1"
+version: "1.0.2"
 description: "Universal, strictly model-agnostic and tool-agnostic corporate marketing slide deck architecture and design skill. Enforces Logical Structure First, Visuals Second across all 8 logical architecture principles (3 pre-design decisions, 5 locked premises, text skeleton first, horizontal storyline test, reader-subject action titles, standalone conclusion lines on data pages, executive summary and map first, 10-point storyline-first review), vertical proof per slide, logic-driven layout selection, and mode-matched Japanese corporate density. Outputs a copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet by default."
 ---
 
 # Corporate Slide Deck Architecture and Design (Universal Corporate Deck System)
 
 ## F1 Header block
-Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
+Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
 Scope statement: this skill designs the complete logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing slide deck. It is strictly model-agnostic and tool-agnostic: the resulting Japanese Markdown Execution Packet works identically in any presentation editor, slide suite, or AI deck workflow with zero vendor or model lock-in. It enforces Logical Structure First, Visuals Second as a hard gate: no slide layout or visual specification is finalized until the plain-text storyline passes the horizontal and vertical proof tests. It never fabricates missing numbers (provisional values are explicitly tagged and tracked in an Assumption Ledger) and hands off finished slides to `readable-slide-design-check` for the final `PASS` / `FIX` / `HOLD` acceptance gate. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -138,7 +138,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
    - `Visual & Density Notes` (4-color emphasis target, whitespace/wrap guardrails)
    - `Speaker / Read-Ahead Note` (concise context for live talk or standalone reading)
 5. **Assumption Ledger (`前提・仮値台帳`)**: every `【仮値・本人感覚】` / `【要確認】` item, impact, owner, and confirmation deadline.
-6. **Next-Step Handoff**: explicit instruction to run `readable-slide-design-check` on the Markdown Execution Packet now, and again on the rendered slides before distribution. A Markdown-only packet can receive `論理合格・描画後確認待ち` (English key `LOGIC PASS - VISUAL CHECK PENDING`, optional footer only) when Gate A and every observable Gate B principle pass; rendered-only checks (colors, density and font size, wrapping and overflow) stay marked `描画後確認` until the rendered slides are checked.
+6. **Next-Step Handoff (Mandatory Pre-Delivery Gate)**: explicit instruction to run `slide-quality-review-simulator-ja` (simulated Japanese executive presentation craft reviewer) BEFORE finalizing, exporting, or distributing (fixing any `差し戻し` or `要修正` defects and re-running until `合格` or `論理合格・描画後確認待ち` pre-render), and then run `readable-slide-design-check` on the Markdown Execution Packet now, and again on the rendered slides before distribution. A Markdown-only packet can receive `論理合格・描画後確認待ち` (English key `LOGIC PASS - VISUAL CHECK PENDING`, optional footer only) when Gate A and every observable Gate B principle pass; rendered-only checks (colors, density and font size, wrapping and overflow) stay marked `描画後確認` until the rendered slides are checked.
 
 ### 7. Inbound and Outbound Handoff Contracts
 - **Direct inbound contracts**:
@@ -148,7 +148,8 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
   - From `sales-marketing-handoff-alignment`: import shared funnel definitions, lead criteria, and SLA gaps into B2B/B2C sales briefing slides.
   - From `presenting-results`: import verified KPI variance, attribution notes, and next-period actions into monthly KPI review or executive readout slides.
 - **Mandatory outbound contract**:
-  - Hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
+  - First run `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate on the Markdown Execution Packet (and again after visual rendering), looping on any `差し戻し` / `要修正` until `合格` (or `論理合格・描画後確認待ち` pre-render).
+  - Then hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Are all 3 Pre-Design Decisions (final approver, standalone pages, 1 factual champion line) and all 5 Premises explicitly locked?
@@ -214,9 +215,14 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - Assumption Ledger (`前提・仮値台帳`) & Handoff Contracts
 
 ## Changelog
+- v1.0.2 (2026-12-28): Wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery simulated executive review gate before final deck export/handoff (loop until `合格` / `論理合格・描画後確認待ち`, then complete rendered visual check via `readable-slide-design-check`).
 - v1.0.1 (2026-12-28): Polish pass. Restored legacy_id SK-SD-001; added Dual-Layer Display Rule with plain-Japanese packet labels and optional English metadata footer; added one-shot rule for same-response full packet with `骨子確認前の仮配置` layout tags; added Field 10 readiness check on `one-page-memo` inbound handoff with provisional skeleton and `【要確認】` carry-over; aligned handoff to run `readable-slide-design-check` on the Markdown packet now and again on rendered slides, with `論理合格・描画後確認待ち` and `描画後確認` states.
 - v1.0.0 (2026-12-28): Initial release of universal, model-agnostic, tool-agnostic corporate slide deck architecture and design skill incorporating all 8 logical architecture principles, mode-matched Japanese corporate density rules, logic-driven layout selection, dual-mode Markdown-first output, and inbound/outbound handoff contracts.
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Card)
 - **Default (always delivered, works in every text-only runtime)**: deliver the complete, copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet, Horizontal Storyline Proof, and Assumption Ledger directly in the response. Never block or mark output incomplete when image rendering is unavailable.
 - **Optional visual summary card**: only when an image-rendering runtime is explicitly available and requested, optionally render a single compact storyline-map preview card alongside the Markdown packet.
+
+## Skills Executed
+- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
