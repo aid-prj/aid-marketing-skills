@@ -1,6 +1,6 @@
 ---
 name: recognition
-legacy_id: this skill
+legacy_id: SK-B13
 description: "Thank or praise a person for one specific contribution, with a check on permission and channel. Use for staff, partners and customers who helped."
 ---
 

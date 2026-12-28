@@ -1,6 +1,6 @@
 ---
 name: objection-handling
-legacy_id: this skill
+legacy_id: SK-B17
 description: "Answer one objection from a possible customer with facts on record and without pressure. Use when someone says it is too expensive, not now or not sure. For objections to a plan, use MT-010."
 ---
 

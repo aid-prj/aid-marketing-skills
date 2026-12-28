@@ -1,6 +1,6 @@
 ---
 name: positioning-conflict-resolution
-legacy_id: this skill
+legacy_id: SK-BR-001
 version: "1.0.2"
 description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---

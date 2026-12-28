@@ -1,6 +1,6 @@
 ---
 name: reviews-and-ratings
-legacy_id: this skill
+legacy_id: SK-B50
 description: "Handle one review: reply, ask for one fairly, or hold or refuse. Use for good and bad reviews on maps, shops and skill sites."
 ---
 

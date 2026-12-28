@@ -1,6 +1,6 @@
 ---
 name: pre-purchase-questions-and-quotes
-legacy_id: this skill
+legacy_id: SK-B47
 description: "Answer a question before purchase and draft a custom quote, or say why there is none. Use for messages on selling and skill sites and inquiry forms."
 ---
 

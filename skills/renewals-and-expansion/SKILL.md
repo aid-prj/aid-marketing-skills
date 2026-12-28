@@ -1,6 +1,6 @@
 ---
 name: renewals-and-expansion
-legacy_id: this skill
+legacy_id: SK-B30
 description: "Prepare a talk about renewing or extending a contract from the results against what was agreed, with an honest price. Use before a contract ends."
 ---
 

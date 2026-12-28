@@ -1,6 +1,6 @@
 ---
 name: negotiation
-legacy_id: this skill
+legacy_id: SK-B26
 description: "Prepare and record a negotiation: mandate, facts, limits, walk-away point and trades. Use for price, terms or scope talks with a client or supplier."
 ---
 

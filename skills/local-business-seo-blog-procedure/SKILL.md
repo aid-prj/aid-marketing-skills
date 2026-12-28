@@ -1,6 +1,6 @@
 ---
 name: local-business-seo-blog-procedure
-legacy_id: this skill
+legacy_id: SK-EX-LOCAL-SEO-BLOG
 description: "Plan search terms, page roles and blog articles for a small local business that competes with big portals. Use when portals fill the first page. Draft."
 ---
 
