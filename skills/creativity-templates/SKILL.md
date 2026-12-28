@@ -1,13 +1,13 @@
 ---
 name: creativity-templates
-version: "0.1.5"
+version: "0.1.6"
 description: "Choose a big idea by trying the creativity templates of Goldenberg, Mazursky and Solomon (such as pictorial analogy, extreme situation or consequence) on one product and one message. Use when an ad needs an idea and the message is already fixed."
 ---
 
 # Creativity Templates
 
 ## F1 Header block
-Canonical slug: creativity-templates | Framework: Creativity Templates | Author credit: Goldenberg, Mazursky and Solomon, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: creativity-templates Master v1.1 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: creativity-templates | Framework: Creativity Templates | Author credit: Goldenberg, Mazursky and Solomon, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: creativity-templates Master v1.1 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the template based big idea selection for one product and one message specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
@@ -23,8 +23,12 @@ Before producing any final recommendation, diagnosis, or commitment with **Creat
 3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
 4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
 
+5. **Written brand sheet, required only when promoting an idea to a draft**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+   - **Objective:** Every idea promoted to a draft that a reader sees is recognizably on-brand, while brainstorming stays open.
+   - **Guiding Principle:** Brainstorming and template trials may proceed without a written brand sheet. Before promoting any candidate to a draft, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop the promotion and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions.
+
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Hard-stop rule:** If any required evidence input above is missing (item 5 is required only when promoting an idea to a draft), unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -73,7 +77,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 1. Write Field 1 from the case facts; if the message or key attribute cannot be written, hold and name what is missing.
 2. Run the six template trials in the paper's order, one sentence per candidate or non-fit reason, naming the version and the linking operator for every candidate.
 3. Select one candidate in Field 3, run the three fit checks in Field 4, write refusals in Field 5 and the retained alternative in Field 6, then Field 7.
-4. Run the F4 self-check. Any no returns the output to the step that item names.
+4. Run the F4 self-check. Before promoting any candidate to a draft, run the written brand sheet check in Required Evidence Inputs. Any no returns the output to the step that item names.
 Element questions, decision policy (select, retain as alternative, or refuse), missing data behaviour (not supplied, affected trial marked non-fit), and routing (no message routes back upstream; finished copy or artwork routes to production) are as stated in Master section 11, which this skill follows without paraphrasing its output specification.
 
 ## The six templates and sixteen versions (Master section 3, for the trial step)
@@ -83,14 +87,15 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows creativ
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the shared 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.6 (2026-12-29): Required a written brand sheet before promoting a brainstormed idea to a draft, and replaced organization-specific wording with generic wording.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `creativity-templates` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (shared 249-framework slide library):**
 - **Framework:** Creativity templates / 広告アイデアの6つの型
 - **Subject:** Ideas
 - **Core question:** How do we turn one message into an ad?
@@ -99,7 +104,7 @@ A run of `creativity-templates` is **NOT complete** until the filled framework t
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow standard summary-card visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -107,7 +112,7 @@ A run of `creativity-templates` is **NOT complete** until the filled framework t
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[W]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

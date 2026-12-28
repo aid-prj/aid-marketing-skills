@@ -1,7 +1,5 @@
 # 公開比較レシート 01：汎用AIの一度聞き vs. AID Chain 1（根本課題診断）
 
-「作業をAIに、時間を戦略に。」
-
 - **検証区分:** **模擬マーケター検証（Simulated Marketer Benchmark / Round 2B）**
   - 本レシートは、実在クライアント案件や外部の第三者アンケート結果ではなく、固定プロンプトと固定ファクトシートを用いた社内品質検証（模擬マーケター検証）の逐語記録です。
 - **検証日:** 2026-12-28（JST）
@@ -142,8 +140,8 @@
 ---
 
 ## Skills Executed
-- `chain-ux-marketer-simulation`（6項目30点ルーブリック・模擬マーケター検証記録）
-- `aid-voice-system` v1.0.0（誇張なし・事実基準の比較記述）
+- `output-quality-reader-simulator-ja`（6項目30点ルーブリック・模擬マーケター検証記録）
+- `voice-system-builder`（誇張なし・事実基準の比較記述）
 - `stop-ai-slop-jp`（AI臭・水増し表現の排除）
 - `platform-disclosure-rules`（模擬検証である旨の明示・モデル中立表記）
 - `publishing-qa`（公開前衛生・数値整合性チェック）
