@@ -1,7 +1,7 @@
 ---
 name: corporate-managing-up-and-alignment
 legacy_id: SK-MU-001
-version: "1.0.4"
+version: "1.0.5"
 description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -189,5 +189,4 @@ Every change is a new version saved beside the old, never shorter than the versi
 - v1.0.3 (2026-12-28): Output Quality UX conciseness patch (benchmark fixes F3, F5).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

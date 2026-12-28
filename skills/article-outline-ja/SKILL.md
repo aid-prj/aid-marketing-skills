@@ -1,7 +1,7 @@
 ---
 name: article-outline-ja
 legacy_id: SK-W11-JA
-version: "1.0.3"
+version: "1.0.4"
 description: "Build a native Japanese article outline with Japanese reader claim-order, H2/H3 structure, evidence slots, a locked running example, and a clean title-first handoff into japanese-note-channel before note-long-form-article-ja drafts the body."
 ---
 
@@ -158,5 +158,4 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

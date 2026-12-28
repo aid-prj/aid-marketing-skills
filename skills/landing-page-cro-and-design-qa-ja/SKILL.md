@@ -1,6 +1,6 @@
 ---
 name: landing-page-cro-and-design-qa-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Conversion rate optimization (CRO) and design-taste QA for Japanese B2B owned hubs, Start Here pages, and landing pages. Combines 7-layer CRO conversion order, Persuade vs. Read mode critique/audit/polish separation, hero-first cold review, anti-generic-template checks, and a recorded Sweep verdict (SHIP/FIX/REBUILD/RECAPTURE) on a >= 27/30 bar. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -117,5 +117,4 @@ New version beside old, never shorter. Initial release v1.0.0 (2026-12-28).
 - `Nutlope/hallmark` (MIT): adapted job-first page anatomy, hero-first cold review, multi-width verification, and the fresh-context recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
