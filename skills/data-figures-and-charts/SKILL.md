@@ -8,7 +8,7 @@ description: "Specify one chart or data figure from supplied numbers: chart type
 
 ## F1 Header block
 
-FW ID: SK-A08 | Framework: Data figures and charts (radar, leaderboards) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.2.2 (value fix reissue 2026-12-21) | Master: SK-A08 Master v1.1 (settled 2026-12-20), basis the AID Skills Map v0.3, Part A, skill 8 entry only (AID-original) | Master template of record: Framework Study Master v1.4.
+FW ID: SK-A08 | Framework: Data figures and charts (radar, leaderboards) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.2.3 | Master: SK-A08 Master v1.1 (settled 2026-12-20), basis the AID Skills Map v0.3, Part A, skill 8 entry only (AID-original) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one figure specification at F3. The Master limits this skill to specifying figures and charts: the data, the chart type, the axes, the scales, the labels, and the honesty rules. This skill does NOT render images; rendering belongs to other seats and tools, which follow the specification exactly. The Master's own scope statement stands: a book's own figure may be used only under the R5 conditions (primary text held, one figure per article, cropped to the figure, credited with author, title and page, never as cover art), and this skill's own charts are built from the run's data, never copied from a book. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this skill's scope. There is no other addition layer in this skill.
 
@@ -120,6 +120,18 @@ Run small-operation mode when the reader needs one figure for their own business
 
 The output in this mode keeps the fixed reader order: the 3-line box first, then the full framework output at F3, then the plain block (conclusion, why, next steps up to 3 this week, how to tell the staff), with the credit line exact and last.
 
+
+## AID Graphic Standards Alignment (Design standards v1.2 / Graphic quality standard v1.1)
+
+When specifying any AID data figure or chart, apply the locked AID graphic standards:
+- Palette lock (no split by surface): ground #FFFFFF, foreground #111111, accent #C62128 (at most 1 semantic accent region per figure, naming the thing that changes; no other colours in design elements).
+- Deterministic numbers and typography: approved Japanese gothic only; numbers, labels, and logos are never drawn by an image model. Every number is typeset deterministically with its denominator, source, and date placed next to the number inside the image.
+- Canvas and legibility: body figures width 1080 unless the brief states otherwise; values and differences sit on the same axis so gaps are visible even if text is hidden. Overflow, overlap, and silent shrinking are forbidden.
+- Production route and gates: non-framework article figures use Images 2.6 on Higgsfield with deterministic typography and pass G0 to G5, including the 390px 5-second independent reader test (G4: self-relevance, one-sentence conclusion, and next action where applicable).
+- Surface cleanliness: no internal jargon, no disclaimers or knowledge-state marks, no added glosses, and no clutter outside figure elements and credits.
+
 ## Changelog
 
 v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled apparatus was sized for AID's programme figures, not for one figure for a reader's own business). One addition: the small-operation mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+
+v0.2.3 (2026-12-28): Graphics standards enforcement (Wave 3). Added AID Graphic Standards Alignment section locking Design standards v1.2 and Graphic quality standard v1.1 (#111111 foreground, #C62128 accent, #FFFFFF ground, deterministic number typesetting with denominator/source/date, 1080 body width, 390px G4 reader test). F3, F4, and F5 unchanged.

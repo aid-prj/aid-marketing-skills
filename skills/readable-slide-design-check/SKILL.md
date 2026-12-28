@@ -6,14 +6,14 @@ description: "Prepare and design slides that can be read: outline first, then ty
 
 # Readable Slide Design, Prepared and Checked
 
-Status: DRAFT v0.2, corrected 2026-12-21 after the independent fidelity verdict on v0.1 (source pin URLs and author name corrected, deck name corrected to the held candidate name, and the queue and block quote difference recorded at F2), built 2026-12-21 from the execution discovery (Batch B, Row 10 remainders). Sources: queue entry Q10-26 (survivor) with queue entry Q10-16 folded in as this skill's preparation stage, per the build queue's ruling 2C.5. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READABLE-SLIDES-v0.1.md and the independent verdict fidelity-verdict-independent-SK-EX-READABLE-SLIDES.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces one slide deck prepared, designed, and finished under the two sources, and its run record.
+Status: DRAFT v0.2.1, corrected 2026-12-21 after the independent fidelity verdict on v0.1 (source pin URLs and author name corrected, deck name corrected to the held candidate name, and the queue and block quote difference recorded at F2), built 2026-12-21 from the execution discovery (Batch B, Row 10 remainders). Sources: queue entry Q10-26 (survivor) with queue entry Q10-16 folded in as this skill's preparation stage, per the build queue's ruling 2C.5. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READABLE-SLIDES-v0.1.md and the independent verdict fidelity-verdict-independent-SK-EX-READABLE-SLIDES.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces one slide deck prepared, designed, and finished under the two sources, and its run record.
 
 ## F1 Header block
 
 - FW ID: SK-EX-READABLE-SLIDES
 - Framework name: Readable Slide Design (Prepare the Message, Design by the Deck's Rules, Finish and Check). Japanese working name: 読みやすいスライドの作り方（準備・設計・仕上げ）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.2 DRAFT (2026-12-21).
+- Skill version: v0.2.1 DRAFT (2026-12-28).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the survivor source is a 77-page SpeakerDeck deck whose full text is held, and the folded source is one X post with a linked note, both held in the discovery Doc export.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one presentation to make, run the folded source's preparation stage first (decide what to convey and outline it), then design the slides by the survivor deck's rules in the deck's own order, then close with the folded source's finishing checks, and produce the run record of F3.
@@ -120,3 +120,14 @@ This skill sits on slide tools and fonts, which change slowly but do change. Its
 ## Procedure
 
 Order of work: record the ground (Field 1); prepare the message (Field 2); design by the deck's rules in the deck's order (Field 3); run the finishing checks (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.
+
+## AID Graphic Standards Alignment (Design standards v1.2 / Graphic quality standard v1.1)
+
+The source deck's own rules in F3 stand unchanged and are never loosened or overwritten. When this skill is applied to AID's own presentations and 16:9 decks, AID's locked visual standards govern visual tokens alongside the deck's structure rules:
+- Palette lock (no split by surface): ground #FFFFFF, foreground #111111, accent #C62128 (at most 1 semantic accent region per slide). Structural greys on framework sheets only follow AQ8c (#BDBDBD rules/frames, #F2F2F2 soft fill, #666666 secondary labels, #FBE7E8 accent tint fill); legacy maker colours (#454545, #EDEDED, #8F161C) are not used.
+- Typography and 16:9 floors (AQ8d): approved Japanese gothic only; 16:9 minimums are 13pt body, 11pt labels and hints, and 10pt credit (and the source deck's 18pt minimum applies where stricter). No overflow, overlap, or silent shrinking; no dense slides on presentations.
+- Surface cleanliness: no internal jargon, no disclaimers or knowledge-state marks, no added glosses, and no clutter outside slide elements and credits.
+
+## Changelog
+
+- v0.2.1 DRAFT (2026-12-28): Graphics standards enforcement (Wave 3). Added AID Graphic Standards Alignment section locking Design standards v1.2 and Graphic quality standard v1.1 (#111111/#C62128/#FFFFFF, AQ8d 16:9 floors, no-jargon/no-clutter) for AID decks while leaving the source deck's own F3 rules unchanged.
