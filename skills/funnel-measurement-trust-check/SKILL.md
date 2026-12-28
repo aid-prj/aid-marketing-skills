@@ -1,15 +1,15 @@
 ---
 name: funnel-measurement-trust-check
 legacy_id: SK-FN-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
 
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## F1 Header block
-Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
-Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing-and-experimentation`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
+Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID original measurement-integrity protocol built from the 2026-12-28 Chain C3 meta-audit findings, which established that starting funnel diagnosis without verifying event definitions, tracking continuity, period comparability, and sample power causes teams to "fix" broken tracking or run underpowered tests on phantom conversion drops.
@@ -74,7 +74,7 @@ Credit line (fixed, verbatim, at the close of every output):
 ## F5 Exclusions
 - Does NOT diagnose why buyers fail to convert (that belongs to `constraint-closest-to-sales` and `landing-page-conversion-diagnosis`).
 - Does NOT design landing-page sections or copy fixes (that belongs to `landing-page-section-blueprint`).
-- Does NOT design or analyze A/B test variants (that belongs to `ab-testing-and-experimentation`).
+- Does NOT design or analyze A/B test variants (that belongs to `ab-testing`).
 - Does NOT modify tag managers, analytics properties, or CRM webhooks directly; it produces the audit record and fix specification.
 
 ## F6 No additions rule
@@ -118,6 +118,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Three-state trust verdict (`TRUSTED`, `PROVISIONAL`, `UNTRUSTED`).
 
 ## Changelog
+- v1.0.1 (2026-12-28): Slug fix from the C2 to C5 V3 dry-run: replaced the non-repository slug `ab-testing-and-experimentation` with the repository slug `ab-testing` in the scope statement and F5 exclusions. No other change.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-FN-001`), built to close the Chain C3 funnel measurement-trust gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

@@ -2,7 +2,7 @@
 name: landing-page-conversion-diagnosis
 legacy_id: SK-EX-LP-DIAGNOSIS
 description: "Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step competitor offer comparison table with form-friction and post-submit sales-handoff bottleneck checks."
-version: "1.0.0"
+version: "1.0.1"
 ---
 
 # Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix
@@ -14,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - FW ID: SK-EX-LP-DIAGNOSIS
 - Framework name: "Traffic Is Up, LP Is Read, Still Not Selling" Diagnosis & 3-Step Competitor Comparison Table Fix. Japanese working name: アクセスはあるのに売れないLP診断と比較表の直し方.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
+- Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one landing page that search-ad traffic arrives at and reads without converting, run the source's branch diagnosis and its 3-step competitor comparison table fix in the source's order (list the competitors with their size; list the deciding-factor offers across their pages; mark the distribution and name the gaps), and produce the diagnosis record of F3, so the page is fixed at the gap the table shows instead of being redesigned blind.
@@ -156,7 +156,7 @@ NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Dri
 To serve Japanese in-house corporate marketing teams (B2B, B2C, SaaS, enterprise lead generation, and e-commerce) inside Chain C3, v1.0.0 extends the original search-ad diagnosis without altering or shortening the pinned 3-step competitor comparison table method:
 
 1. **Mandatory Pre-Entry Gate:** Before running this diagnosis, confirm that `funnel-measurement-trust-check` returned `TRUSTED` or `PROVISIONAL` (so a tracking break or channel-mix expansion is not misdiagnosed as a page failure) and that `constraint-closest-to-sales` identified the binding bottleneck step.
-2. **Prior-Failed-Fix Loop Guard:** Check whether the target page or form has already been redesigned two or more times in the last 12 months without conversion lift. If yes, record those prior failed fixes explicitly and flag the case for Chain C1 (`workflow-strategy` / `double-loop-learning`) root-problem escalation instead of prescribing another cosmetic redesign.
+2. **Prior-Failed-Fix Loop Guard:** Check whether the target page or form has already been redesigned two or more times in the last 12 months without conversion lift. If yes, record those prior failed fixes explicitly and flag the case for Chain C1 (`workflow-strategy` / `double-loop-learning`) root-problem escalation instead of prescribing another cosmetic redesign. **Post-C1 Re-Entry Clause:** If Chain C1 has already cleared the root problem (confirming it is strictly conversion execution at the page, form, or inquiry step, not positioning or offer fit) and explicitly returned the case to Chain C3 with a logged C1 clearance (the C1 exit record naming C3, the confirmed binding step, and the prior failed fixes reviewed), do not re-loop to Chain C1. Record the logged C1 clearance beside the prior failed fixes and proceed into C3 Stage 1 and the diagnosis branches below. Without a logged C1 clearance, the escalation to Chain C1 still applies.
 3. **Three Corporate Diagnosis Branches (select based on where the verified drop sits):**
    - **Branch A - Page & Offer Gap (High-Intent Traffic -> CTA Click):** Run the pinned 3-step competitor comparison table fix (list named competitors with scale/positioning; list deciding-factor offers, proof, pricing transparency, and risk-reversal terms; mark the distribution and name the exact missing deciding-factor gap). Applies to search ads, organic search, comparison traffic, and high-intent B2B solution pages.
    - **Branch B - Form, Trial & Purchase Friction (CTA Click -> Form Submit / Order):** Audit field count and corporate approval friction (mandatory phone/budget/department fields, missing privacy/security reassurance, unclear next-step expectation after submit, broken mobile/enterprise-browser rendering, or mismatched offer promise between ad/link and form header).
@@ -164,6 +164,7 @@ To serve Japanese in-house corporate marketing teams (B2B, B2C, SaaS, enterprise
 4. **Handoff Contract to `landing-page-section-blueprint`:** Output the single diagnosed binding gap (never a wish-list of ten unrelated edits), the exact branch (A, B, or C), and the verified competitor/customer evidence anchor so `landing-page-section-blueprint` runs in **Mode A (Surgical Single-Constraint Fix Specification)** rather than a blind whole-page rewrite.
 
 ## Changelog
+- v1.0.1 (2026-12-28): Added the Post-C1 Re-Entry Clause to the prior-failed-fix loop guard, from the C2 to C5 V3 dry-run: a case returned by Chain C1 with a logged C1 clearance proceeds into C3 without re-looping to Chain C1. No other change.
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1.1 to production v1.0.0; expanded beyond search-ad-only to full corporate landing-page, form-friction, and post-submit inquiry/lead-follow-up diagnosis; added `funnel-measurement-trust-check` entry gate, prior-failed-fix loop guard, and Mode A surgical handoff to `landing-page-section-blueprint`; cleaned legacy seat-name reference.
 - v0.1.1 (2026-12-28): Batch 1 class fix applied (verbatim D1-D21; Section 14 NOT HELD note).
 - v0.1 (2026-12-21): Initial execution discovery draft.

@@ -2,7 +2,7 @@
 name: landing-page-section-blueprint
 legacy_id: SK-EX-LP-BLUEPRINT
 description: "Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page blueprint for new corporate pages, complete with publishing-qa, Owner approval, and release/kill gate handoff."
-version: "1.0.0"
+version: "1.0.1"
 ---
 
 # 834-Word Landing Page Section Blueprint
@@ -14,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - FW ID: SK-EX-LP-BLUEPRINT
 - Framework name: 834-Word Landing Page Section Blueprint. Japanese working name: LPセクション設計図（約834語）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT.
+- Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every block below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer (a product or service the reader sells) and the reader's real facts about it, lay the offer's landing page out in the source's exact section order (a four-part hero, then fifteen blocks below the fold), write or place the reader's copy into each section, and produce the run record of F3.
@@ -121,10 +121,11 @@ To prevent Chain C3 bottleneck fixes from turning into blind whole-page redesign
    - **Compliance & Brand Check:** Confirm alignment with corporate brand voice, legal/disclosure rules (`platform-disclosure-rules`), and `publishing-qa` pre-release criteria.
 3. **Mandatory Release, Approval & Kill-Gate Handoff:**
    - **Pre-Release Gates:** Every Mode A or Mode B output must pass (a) `publishing-qa` (links, form submit to CRM, mobile/desktop rendering, tracking tags intact) and (b) explicit **Owner Approval** before going live.
-   - **Experiment vs. Guarded Release Routing:** Check Field 5 of `funnel-measurement-trust-check`. If `POWERED FOR A/B TEST`, hand off to `ab-testing-and-experimentation`. If `UNDERPOWERED FOR A/B TEST`, release as a guarded before/after change with explicit primary metric, guardrail metrics, observation window, and `rollback` trigger.
+   - **Experiment vs. Guarded Release Routing:** Check Field 5 of `funnel-measurement-trust-check`. If `POWERED FOR A/B TEST`, hand off to `ab-testing`. If `UNDERPOWERED FOR A/B TEST`, release as a guarded before/after change with explicit primary metric, guardrail metrics, observation window, and `rollback` trigger.
    - **Decision Journal Handoff:** Record the hypothesis, expected lift, evaluation date, and kill/rollback criterion in `decision-journal-and-kill-criteria` so Chain C11 can verify whether the fix worked or must be reverted.
 
 ## Changelog
+- v1.0.1 (2026-12-28): Slug fix from the C2 to C5 V3 dry-run: replaced the non-repository slug `ab-testing-and-experimentation` with the repository slug `ab-testing` in the Experiment vs. Guarded Release Routing rule. No other change.
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; added Mode A Surgical Single-Constraint Fix Specification (default for Chain C3) alongside Mode B Full 4-Part Hero + 15-Block Blueprint; added explicit non-touch list, `publishing-qa` and Owner approval pre-release gates, A/B power routing, and `decision-journal-and-kill-criteria` / `rollback` handoff.
 - v0.1 (2026-12-21): Initial execution discovery draft.
 
