@@ -1,8 +1,8 @@
 ---
 name: weekly-creative-review-loop
-legacy_id: SK-EX-CREATIVE-REVIEW
+legacy_id: this skill
 description: "Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract evidence-backed why, brief next week's iterations, and enforce Owner approval and Decision Journal handoff."
-version: "1.0.1"
+version: "1.0.2"
 ---
 
 # Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop
@@ -11,14 +11,14 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 ## F1 Header block
 
-- FW ID: SK-EX-CREATIVE-REVIEW
+- FW ID: this skill
 - Framework name: Weekly Creative Review & 8-Dimension Winner/Loser Teardown Loop. Japanese working name: 毎週の広告・投稿ふり返り（8つの物差し）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given the ads and posts one shop ran in one week, hold the source's fixed weekly review over every piece, winners first and then losers, score each piece on the source's eight dimensions, extract the "why", and produce the review record of F3, ending in the brief for next week's iterations.
-- Scope statement: one weekly review of the pieces the reader actually ran (ads or organic posts). The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the hit-rate judgement of a batch of test ads (that is SK-EX-AD-HIT-RATE, built from Q12-02), not the daily numbers tracker (SK-EX-KPI-TRACKER, built from Q12-03), and not the writing of next week's pieces themselves.
+- Scope statement: one weekly review of the pieces the reader actually ran (ads or organic posts). The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the hit-rate judgement of a batch of test ads (that is this skill, built from Q12-02), not the daily numbers tracker (this skill, built from Q12-03), and not the writing of next week's pieces themselves.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-02 (batch ad hit-rate), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite), Q12-05 (unit economics) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill. The queue's ruling 2A.2 concerns Q12-04's shared thread with Q01-11 and does not touch this entry.
 
 ## F2 Source pin and evidence discipline
@@ -43,6 +43,18 @@ Evidence discipline: a piece enters the record only if the reader ran it that we
 
 Drops, with reasons: nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop** (`weekly-creative-review-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract...):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -59,7 +71,7 @@ Field 4. Next week's brief record. The iterations briefed from Field 3's extract
 Field 5. Hold and open line. Every piece not reviewed, every dimension not scored, and the review's furthest completed piece. No result is promised anywhere in the record: the review records what ran and what it teaches, never what next week will earn.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-CREATIVE-REVIEW 毎週の広告・投稿ふり返り（8つの物差し）」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-08-28、保存646件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 毎週の広告・投稿ふり返り（8つの物差し）」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-08-28、保存646件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

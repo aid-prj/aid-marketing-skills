@@ -1,7 +1,7 @@
 ---
 name: weekly-social-content-loop
-legacy_id: SK-SOCIAL-WEEKLY-LOOP
-version: "0.2.0"
+legacy_id: this skill
+version: "0.2.1"
 description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs."
 ---
 
@@ -11,7 +11,7 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 
 ## F1 Header block
 
-- Skill ID: SK-SOCIAL-WEEKLY-LOOP
+- Skill ID: this skill
 - Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.2.0 (2026-12-28).
@@ -42,6 +42,18 @@ Core four steps in order:
 
 Evidence discipline: every outlier entry requires an observable URL or archived record and a plain note on why it outperformed its own author's baseline. Every baseline comparison uses the team's own recorded historical numbers (or marks "first week, no baseline yet"). Never fabricate engagement metrics or conversion lifts.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **4-Step Weekly Social Content Loop** (`weekly-social-content-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review....):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -58,7 +70,7 @@ Field 4. Baseline and conversion review record (Step 4). Performance of the prio
 Field 5. QC handoff, open items, and hold line. Confirmation that drafted pieces are routed through downstream editorial checks before release (stop-ai-slop-jp, line-editing-ja, and fact-checking-ja for Japanese; line-editing-en and fact-checking-en for English), every missing baseline or unverified outlier listed with its owner, and an explicit hold note confirming this skill does not publish, schedule, or post anything.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-SOCIAL-WEEKLY-LOOP 4-Step Weekly Social Content Loop」v0.2.0、2026-12-28。土台はXの実務投稿1件（jaffa @dsqjaffa、2026-11-21、保存789件）であり、企業マーケティングチーム対応・複数SNSおよび長文コンバージョン連動・voice-system-builder連携は[AID]による汎用化拡張である。ツール名とプラットフォーム仕様は2026-12-28時点の記録であり、使用前に各プラットフォームの現在の案内で再確認する。
+出典：AID「this skill 4-Step Weekly Social Content Loop」v0.2.0、2026-12-28。土台はXの実務投稿1件（jaffa @dsqjaffa、2026-11-21、保存789件）であり、企業マーケティングチーム対応・複数SNSおよび長文コンバージョン連動・voice-system-builder連携は[AID]による汎用化拡張である。ツール名とプラットフォーム仕様は2026-12-28時点の記録であり、使用前に各プラットフォームの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

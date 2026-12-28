@@ -1,8 +1,8 @@
 ---
 name: unit-economics-cac-roas-backwards
-legacy_id: SK-EX-UNIT-ECONOMICS
+legacy_id: this skill
 description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis."
-version: "1.0.1"
+version: "1.0.2"
 ---
 
 # Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)
@@ -11,14 +11,14 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 ## F1 Header block
 
-- FW ID: SK-EX-UNIT-ECONOMICS
+- FW ID: this skill
 - Framework name: Working Backwards from Unit Economics (CM2 -> Target CAC -> Required ROAS). Japanese working name: 1件あたりの経済から逆算する広告の物差し.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one shop's average order value, landed cost, and desired first-order profit margin, run the source's four arithmetic steps backwards (AOV, then CM2, then Target CAC, then Required ROAS) and produce the calculation record of F3, so the reader judges ads and promotions against their own required ROAS instead of raw ROAS alone.
-- Scope statement: one calculation for one shop (or one product line the reader calculates separately, recorded as such). The discovery record also files this entry as serving Row 7 (pricing and offers in practice) and Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the batch hit-rate judgement that consumes a target CPA (that is SK-EX-AD-HIT-RATE, built from Q12-02; this skill derives the reader's figures, that one counts hits against them), not price setting, and not full bookkeeping: the source's formula is the simplified one, and its exclusions are carried on the face at F2 and Field 5.
+- Scope statement: one calculation for one shop (or one product line the reader calculates separately, recorded as such). The discovery record also files this entry as serving Row 7 (pricing and offers in practice) and Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the batch hit-rate judgement that consumes a target CPA (that is this skill, built from Q12-02; this skill derives the reader's figures, that one counts hits against them), not price setting, and not full bookkeeping: the source's formula is the simplified one, and its exclusions are carried on the face at F2 and Field 5.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-01 (weekly creative review), Q12-02 (batch ad hit-rate), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -45,6 +45,18 @@ Evidence discipline: AOV, landed cost, and the desired margin enter only as the 
 
 Drops, with reasons: nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)** (`unit-economics-cac-roas-backwards`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline,...):
+
+1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
+2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
+3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
+4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -63,7 +75,7 @@ Field 5. Step 4, Required ROAS, and the formula's limits. Required ROAS as the d
 Field 6. Hold and open line. Every figure not supplied, the step the calculation stopped at, and what the reader will judge against the Required ROAS (their ads, a promotion, both), as the reader states it or as not stated. No result is promised anywhere in the record: the Required ROAS is a yardstick, never a forecast.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-UNIT-ECONOMICS 1件あたりの経済から逆算する広告の物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-01-07、保存140件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 1件あたりの経済から逆算する広告の物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-01-07、保存140件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -143,7 +155,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `SK-EX-UNIT-ECONOMICS`. Settling source: SK-EX-UNIT-ECONOMICS Master v1.0. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `this skill`. Settling source: this skill Master v1.0. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## Version note (2026-12-28)
 - v0.1.1 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
