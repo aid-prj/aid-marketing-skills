@@ -96,7 +96,7 @@ The table maps the primary reuse points already written into Router v6 and its m
 | Chain | Chain Name (Router v6) | Past artifacts typically reused | Where L0-G5 fires | Possibly Stale return | HOLD: Research Required |
 |---|---|---|---|---|---|
 | **C1** | Root-Problem to Strategy and Decision (Default) | Prior StrategyDecisionRecord, journal entry, locked memo, earlier diagnosis, remembered strategy instruction | Before Stage 1 strategy construction consumes a prior decision; before the optional post-approval deck reuses a locked memo or quadrant text; before a later cycle reuses a journal prediction | Originating C1 stage that produced the record (Stage 0, Stage 1, or the journal stage), or C1 Stage 0 if the governing assumption itself is in doubt | Stop the consuming C1 stage; name the missing Reuse Item fields, Current Upstream Inputs, Originating Process, or Owner |
-| **C2** | Brand Positioning, Architecture and Differentiation Rebuild | Locked Brand Holotype Model, positioning statement, brand mantra, tagline, slogan, prior brand-definition pack | Before Stage 5 brand definition reuses a locked holotype or mantra; before BrandDefinitionPack is handed to C5 or C6 | C2 Stage 5 (brand-holotype, positioning-statement, brand-mantra) or C2 Stage 4 if the positioning choice changed | Stop Stage 5 or the C5/C6 handoff; do not ship a locked line whose upstream inputs are unconfirmed |
+| **C2** | Brand Positioning, Architecture and Differentiation Rebuild | Locked Brand Holotype Model, positioning statement, brand mantra, tagline, slogan, prior brand-definition pack | Before Stage 5 brand definition reuses a locked holotype or mantra; before a locked tagline or slogan is reused; before BrandDefinitionPack is handed to C5 or C6 | Brand definition, positioning, or internal brand mantra: C2 Stage 5 (brand-holotype, positioning-statement, brand-mantra) or C2 Stage 4 if the positioning choice changed. Locked taglines and customer-facing slogans: Originating Process is `tagline` v0.1.4 in **Revalidation Mode** (C2 Stage 9, Router v6.0.9 Section 7.8); the owner chooses among the revalidated options, and the skill never declares a winner | Stop Stage 5 or the C5/C6 handoff; do not ship a locked line whose upstream inputs are unconfirmed |
 | **C3** | Funnel, Growth and Conversion Bottleneck Fix | Prior bottleneck report, earlier fix specification, reused page-copy template, logged C1 clearance | Before Stage 7 fix design reuses a prior fix spec or template; before a returned C1-to-C3 case reuses the logged clearance as current | C3 Stage 7, or C3 Stage 1 if the repeat-fix guard or clearance is the reused item | Stop Stage 7 or the return-rule check; do not treat an undated clearance as current |
 | **C4** | New Product, Category and Market Entry Launch | Prior discovery synthesis, willingness-to-pay record, earlier launch memo, reused offer template | Before Stage 4 offer design reuses prior discovery; before LaunchDecisionMemo is handed to C5 or C6 | C4 Stage 3 (discovery) or Stage 4 (offer), matching the originating process | Stop the consuming stage; missing interview or offer records stay missing |
 | **C5** | Campaign, Creative and Media Execution | Approved strategy hand, locked Brand Holotype Model, prior campaign brief, reused creative template, approved packet re-sent to production or publishing | Before Stage 2 brief reconciliation consumes the strategy hand and holotype; before Stage 6 production reuses an approved packet; before Stage 9 launch reuses a prior launch record | C2 Stage 5 for brand lines; C5 Stage 2 for the brief; C5 Stage 4 or Stage 6 for creative or production packets | Stop the consuming C5 stage; an approved packet with missing origin or upstream versions stays held |
@@ -121,6 +121,8 @@ Cross-cutting suites inherit the same trigger:
 
 - **Section 4A.1 social execution output suite:** before packet assembly reuses a prior packet, hook, bio, or Brand Holotype Model, run `L0-G5`. `Possibly Stale` returns to the owning chain stage that produced the packet or brand line.
 - **Section 4A.2 universal executive slide deck pair:** before corporate-slide-deck-architecture-and-design consumes a locked memo, quadrant text, or `boss-agreement-kit` memo from an earlier run, run `L0-G5`. `Possibly Stale` returns to the owning chain's lock stage.
+
+**Locked taglines and slogans in any chain (Router v6.0.9):** Every customer-facing surface should carry a promise that matches the current strategy. Any chain whose L0-G5 check returns `Possibly Stale` for a locked tagline or customer-facing slogan sends it to its Originating Process, `tagline` v0.1.4 in **Revalidation Mode**. Keep the line out of new deliverables until the owner chooses. Save the owner-approved line to `brand-voice-lock.md` and run L0-G5 again.
 
 ---
 
@@ -256,8 +258,10 @@ The table below translates `L0-G5` into everyday problems a Japanese in-house co
 
 ## Skills Executed
 
+- `tagline` v0.1.4: PASS: inputs, outputs, and Revalidation Mode read and named as the Originating Process for locked taglines and customer-facing slogans (Router v6.0.9).
+
 - `reuse-freshness-gate` v1.0.0: inspected verbatim and wired as cross-chain gate L0-G5
-- `delete-and-rebuild-rule` v1.0.0: boundary verified; failed outputs are regenerated, never patched
+- `delete-and-rebuild-rule` v1.0.0: boundary verified; outputs that do not meet the quality bar are regenerated, never patched
 - `feedback-to-system-loop` v1.0.1: boundary verified; repeated stale-reuse patterns go to the loop
 - `decision-research-readiness-gate` v1.0.1: boundary verified; evidence HOLD and reuse HOLD both stop the consuming stage
 - Upstream change cascade: named by `reuse-freshness-gate` v1.0.0; no skill folder on main; whole-impact map remains outside L0-G5
