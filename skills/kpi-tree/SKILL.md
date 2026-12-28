@@ -1,7 +1,7 @@
 ---
 name: kpi-tree
 legacy_id: FW-MEA-004
-version: "0.1.9"
+version: "0.1.10"
 description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
 ---
 
@@ -9,7 +9,7 @@ description: "Break one main number into the parts and actions that move it, aft
 
 ## F1 Header block
 
-FW ID: FW-MEA-004 | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.6 | Master: FW-MEA-004 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: FW-MEA-004 | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.10 | Master: FW-MEA-004 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
@@ -258,3 +258,4 @@ This self-contained design specification governs every visual deliverable (frame
 ## Version note (2026-12-28)
 - v0.1.8 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
 - v0.1.9 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.10 (2026-12-28): Cosmetic patch and version-of-record settlement (Grok Board item 23): aligned F1 Header block Skill version with frontmatter version (v0.1.10). Settled version of record against main: local-only v0.1.7 was folded into v0.1.8 (commit 73732e90fb497eef62b25107435a5dc347d793e4) and superseded by v0.1.9 (commit 541239cc127c20549b69fc010a4f22456dd60f5a) and v0.1.10; local-only v0.1.7 is retired and not pushed. Run 24 used v0.1.5 and any re-run or replacement should carry repo-current v0.1.10. No framework content changed.

@@ -1,18 +1,18 @@
 ---
 name: jobs-to-be-done-demand
 legacy_id: FW-TI-001
-version: "0.9.8"
+version: "0.9.9"
 description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen, Hall, Dillon and Duncan. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use FW-TI-003."
 ---
 
-# Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.4 (Blind-test Rebuild)
+# Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.9 (Blind-test Rebuild)
 
 ## Header Block (F1)
 - **FW ID**: FW-TI-001
 - **Framework Name**: Jobs to Be Done (JTBD) - demand diagnosis
 - **Author Credit (exact prescribed form)**: Christensen, Cook and Hall (2005) and Christensen, Hall, Dillon and Duncan (2016).
   - *Additional component credits*: a 2017 article on Jobs to Be Done is cited in Part A, R2. Brand Holotype Model and Perception Flow are credited to 音部大輔. The evidence rules added in v0.4.0 come from AID's v0.3.0 build and are credited to AID line by line. Master patch amendments (v1.3-patch.1, 16 December 2026) are credited to AID. FICC is not credited here (FICC is credited only for the strategy quadrant).
-- **Skill Version**: v0.9.4 (built 2026-12-20 by AID rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
+- **Skill Version**: v0.9.9 (aligned with frontmatter on 2026-12-28; originally built 2026-12-20 as v0.9.4 by AID rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
 - **Header note (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) was added to this version under a decision of AID of 2026-12-20, recorded in the changelog below; no framework substance changed. Rule G was extended in this same version, on 2026-12-20, under a decision of AID of 2026-12-20, to add the intended progress signal to the hand-off; no framework substance changed, and no measurement work was added.
 - **Master Doc ID & Master Version**: `FW-TI-001 Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, AID).
 - **Status**: BUILT, UNTESTED. Source-backed additive Master patch (`v1.3-patch.1`) applied. Full Core three-source contract (B16, *Competing Against Luck*) remains **HOLD** (unread exact edition). Quote and source checks (G1, G2) queued. Test arms held: tester pending reliability result.
@@ -339,3 +339,6 @@ This self-contained design specification governs every visual deliverable (frame
 ## Version note (2026-12-28)
 - v0.9.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
 - v0.9.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.9.5 (2026-12-27): Version number skipped/unrecorded in repo history between v0.9.4 and v0.9.6 (noted for continuity; v0.9.6 settlement is not reopened).
+- v0.9.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
+- v0.9.9 (2026-12-28): Cosmetic patch only (Grok Board item 22): aligned title line and F1 Skill Version line with frontmatter version (v0.9.9) and recorded missing version notes (v0.9.5 continuity note and v0.9.8 entry). No framework content changed. The v0.9.6 settlement is not reopened; Run 29 should stage on this repo-current file (v0.9.9).
