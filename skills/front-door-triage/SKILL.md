@@ -1,13 +1,13 @@
 ---
 name: front-door-triage
-version: "0.3.7"
+version: "0.3.8"
 description: "Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or little-data-intake, diagnose the binding constraint via constraint-closest-to-sales, and deterministically route into one of 21 pre-built Problem-Spectrum Chains (C1 to C21, including Row 2A for Solo Overload, Row 6A for Marketing AI Adoption, Rows 10A to 10C for Internal Brand/Purpose, Marketing Org/Leader Advisory, and Capability Building, and Rows 10D to 10I for Executive Memo/Deck QA, LP Trust Redesign, Owned Hub/Newsletter Launch, Anti-Slop Pre-Flight, Proof Packaging, and Visual/Manga QA) with a complete RouteRecord."
 ---
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
 ## F1 Header block
-Skill: front-door-triage | Framework: Front Door (triage and problem-spectrum chain routing orchestration) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v0.3.7 (2026-12-29, cross-chain Layer 0 skills wired; retains v0.3.6, Rows 10A to 10C C13 to C15 slugs synced to Router v6 canonical slugs; retains v0.3.5 sync with Marketer Problem-Spectrum Chain Router v6 adding Rows 10D to 10I for C16 to C21 and escalation rules E16 to E17; retains slide-quality-review-simulator-ja gate and Rows 10A to 10C) | Master lineage: Front Door Master v1.0 (2026-12-20) extended by Marketer Problem-Spectrum Chain Router v6 (2026-12-28) | Template: Framework Study Master v1.4 | Catalogue entry: 595.
+Skill: front-door-triage | Framework: Front Door (triage and problem-spectrum chain routing orchestration) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v0.3.8 (2026-12-29, objective and CTA pair added to the cross-chain Layer 0 list; retains v0.3.7, cross-chain Layer 0 skills wired; retains v0.3.6, Rows 10A to 10C C13 to C15 slugs synced to Router v6 canonical slugs; retains v0.3.5 sync with Marketer Problem-Spectrum Chain Router v6 adding Rows 10D to 10I for C16 to C21 and escalation rules E16 to E17; retains slide-quality-review-simulator-ja gate and Rows 10A to 10C) | Master lineage: Front Door Master v1.0 (2026-12-20) extended by Marketer Problem-Spectrum Chain Router v6 (2026-12-28) | Template: Framework Study Master v1.4 | Catalogue entry: 595.
 Scope statement: this skill produces only the eight-field Front Door and RouteRecord output specified at F3 (pain and facts, crisis screen and Cynefin domain lens, thin-facts gate, constraint-closest-to-sales diagnosis and problem scope, route decision, deterministic pre-built chain selection C1 to C21 with RouteRecord, carried result and exclusions, boss-ready line and next action). It removes the legacy 2 to 4 skill chain cap so multi-stage pre-built chains (C1 to C21) can be routed intact without forcing marketers to assemble chains from scratch. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full framework output, this skill states here on its face that the plain block is explanatory and not the formal specification content, nothing in the plain block is presented as the formal specification content, and the plain block does not distort the output; its next steps stay inside this skill's scope as the route's own first action, observations, and checks, with any owner or boss decision named as that person's and later steps gated on it. Open decision stated on the face of this skill: the run surface (copy-paste prompt, free chat link, hosted runner, or another form) is undecided and belongs to the plan revision gate; this skill assumes no surface and invents none.
 
 ## F2 Source pin
@@ -127,6 +127,7 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
   | `reuse-freshness-gate` | Before applying or reusing anything decided or made in the past, including locked or approved items. |
   | `friction-seed-stage-zero` | Before outlining or drafting any article, slide deck, social post, thread, or carousel. |
   | `insight-first-content-gate` | After the friction seed is recorded and before creating the content's structure, outline, or visual plan. |
+  | `deliverable-objective-and-cta-definition` | After the insight-first content gate passes, and before outlining or drafting any reader-facing deliverable meant to make the reader do something: article, post, thread, carousel, slide deck, landing page, ad, email, or proposal. Locks one Deliverable Objective and exactly one Target CTA. |
 
   **Write and maintain skills and rules**
 
@@ -142,6 +143,7 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
   | `delegation-contract-enforcer` | Before handing work to another person or worker, and again when the delegated work comes back. |
   | `plain-language-as-intelligence-test` | Before presenting or handing on a claim, strategy, plan, or explanation, or when a reader finds it hard to follow. |
   | `first-glance-taste-and-craft-critique` | Before showing any rendered visual, slide, diagram, chart, or long-form deliverable, and after every rebuild. |
+  | `cta-achievement-reader-test` | After the draft clears its chain's own quality checks, and before the final publishing or approval gate, for any reader-facing deliverable meant to make the reader do something. PASS needs at least 9 of 10 skeptical Target Reader variations to achieve the locked Target CTA. |
 
   **Handle failures and feedback**
 
@@ -231,6 +233,7 @@ Execute strictly in v0.2.1 router order (R0 to R8):
 9. R8 RouteRecord & close: emit the complete RouteRecord, carried result, exclusions, boss-ready line, and first action; run F4 self-check; deliver dual-mode output (copy-pasteable Markdown default; optional verified PNG when requested) in F8 layers.
 
 ## Version note / Changelog
+- v0.3.8 (2026-12-29): Added `deliverable-objective-and-cta-definition` and `cta-achievement-reader-test` to the Field 5 cross-chain Layer 0 list, matching Section 2.7 of Marketer Problem-Spectrum Chain Router v6.0.2. Routing rows are unchanged.
 - v0.3.7 (2026-12-29): Wired twelve Layer 0 skills as grouped cross-chain triggers in Field 5, matching Section 2.7 of Marketer Problem-Spectrum Chain Router v6.0.1, and replaced brand-specific wording with generic wording. Routing rows are unchanged.
 - v0.3.6 (2026-12-29): Synced Rows 10A (C13), 10B (C14), and 10C (C15) with the canonical skill slugs in Marketer Problem-Spectrum Chain Router v6 (`docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`): `brand-purpose-and-vision-design`, `internal-brand-alignment-diagnosis`, `marketing-organization-operating-model-design`, `brand-management-role-and-process-design`, and `practice-exercise-and-feedback-kit` replace 5 stale placeholder slugs. Routing conditions, row numbers, and chain order are unchanged (`EXT-FDT-C13-C15`).
 - v0.3.5 (2026-12-28): Synced with Marketer Problem-Spectrum Chain Router v6 (`docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`): added deterministic **Rows 10D (C16), 10E (C17), 10F (C18), 10G (C19), 10H (C20), and 10I (C21)** directly after Row 10C and before Row 11, added cross-chain escalation rules **E16 to E17**, and updated `chain_id` (`C1` to `C21`) and `matched_row` (`10A` to `10I`) (`R6-FDT-001`).
