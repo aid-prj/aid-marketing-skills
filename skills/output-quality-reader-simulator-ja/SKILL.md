@@ -1,15 +1,15 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.2"
+version: "1.0.5"
 description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
 
 ## F1 Header block
-Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
-Scope statement: this skill simulates four realistic Japanese in-house corporate marketer personas reading a drafted piece on their phone during a commute or between meetings, and tests the primary AID reader bar: whether real corporate marketers would actually try the framework or skill ("試す" / "Yes, I would try this"), not merely whether the prose reads cleanly. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates Japanese drafts written in any editor or workflow. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point Reader Scorecard, an explicit 4-persona Trial-Intent Matrix (`試す (Yes)` / `保留 (Maybe)` / `試さない (No)` + 0 to 5 score + exact friction blocker + exact rewrite to flip `保留`/`試さない` to `試す`), a protected keep-list (`守る箇所`), and a Top-3 surgical Before -> After fix list. It does not replace human fact verification, legal/disclosure review, or owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-29) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
+Scope statement: this skill simulates four realistic Japanese in-house corporate marketer personas reading a drafted piece on their phone during a commute or between meetings, and tests the primary reader bar: whether real corporate marketers would actually try the framework or skill ("試す" / "Yes, I would try this"), not merely whether the prose reads cleanly. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates Japanese drafts written in any editor or workflow. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point Reader Scorecard, an explicit 4-persona Trial-Intent Matrix (`試す (Yes)` / `保留 (Maybe)` / `試さない (No)` + 0 to 5 score + exact friction blocker + exact rewrite to flip `保留`/`試さない` to `試す`), a protected keep-list (`守る箇所`), and a Top-3 surgical Before -> After fix list. It does not replace human fact verification, legal/disclosure review, or owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: Output Quality Reader Simulation Standard (2026-12-28), synthesizing `slide-quality-review-simulator-ja`, `voice-system-builder` (Brand Voice & House Style contract), `stop-ai-slop-jp`, `japanese-note-channel`, `editorial-narrative-arc-ja`, and `publishing-qa`.
@@ -21,7 +21,7 @@ Scope statement: this skill simulates four realistic Japanese in-house corporate
   5. **Model-agnostic and tool-agnostic**: never recommend a specific AI model or couple the reader test or next step to one vendor tool.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: AID`
+Credit line (required once in every delivery): `Credit: output-quality-reader-simulator-ja`
 
 ### 1. Intake Pacing, Provisional Simulation Mode, and Visual / Manga Explainer Intake Mode
 - **Standard Text Mode:** Accept any complete Japanese draft (Note article, framework explainer, X post, or X thread) plus optional target channel and CTA context.
@@ -109,7 +109,7 @@ Deliver every simulation run in this exact 7-section format:
 ```markdown
 # 読み手品質シミュレーション結果（Output Quality Reader Simulation）
 
-Credit: AID
+Credit: output-quality-reader-simulator-ja
 
 ## 1. 総合判定＆「試すか？」サマリー
 - **対象コンテンツ・媒体**: <タイトル / Note長文・フレームワーク解説・Xスレッド等>
@@ -170,7 +170,7 @@ Credit: AID
   - Only pieces that achieve `合格` (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す`, `0 試さない`) advance to `publishing-qa` (which verifies the passed reader-simulation record before issuing `READY`) and Owner final approval.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-1. Did the output include `Credit: AID` once?
+1. Did the output include `Credit: output-quality-reader-simulator-ja` once?
 2. Did all 4 corporate marketer personas (P1 to P4) issue an explicit `試す` / `保留` / `試さない` verdict and 0 to 5 trial-intent score with verbatim quoted friction points?
 3. Do all 6 dimension scores (R1 to R6) sum accurately to `XX / 30点`, and does the verdict strictly obey the `>= 27/30`, floor `>= 4/5`, `>= 3/4 試す`, and `0 試さない` gates with zero inflation?
 4. Does every Top-3 fix include `守る箇所` protection and paste-ready `Before -> After` Japanese copy?
@@ -207,11 +207,12 @@ Plain Japanese explanation layer (shown when users ask what this skill does):
 Zero internal framework IDs, zero private file paths, zero real client names, zero personal names, zero retired taglines, zero AI vendor/seat names, and zero em dashes (U+2014/U+2015).
 
 ## F12 Custody
-- **Maintainer**: AID Skills Architecture
+- **Maintainer**: the maintainer of the shared skill library
 - **Target Repo**: `aid-prj/aid-marketing-skills`
 - **Path**: `skills/output-quality-reader-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.5 (2026-12-29): Merged current main and replaced remaining brand-specific credits and wording with generic wording; synced the F1 header version.
 - v1.0.4 (2026-12-29): Added the Insight Depth Cap: a safe truism or a failed So What caps the total at `26/30` or lower and blocks `合格`, routing the piece back to the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0; removed pre-existing internal references and the internal tagline so the file passes the public boundary check.
 - v1.0.1 (2026-12-28): Added Visual / Manga Explainer Intake Mode (rendered diagram/manga + caption/text intake, 390px visual-to-text comprehension checks, and explicit `text-source` vs. `diagram-track` vs. `manga-track` defect routing for C21 Stage 3, `C21-V2-002`).
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate with 4 corporate marketer personas (P1 to P4), 6-dimension 30-point Reader Rubric (R1 to R6), hard passing bar (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す (Yes)`, `0 試さない (No)`), surgical Before -> After rewrite discipline with `守る箇所` protection, and mandatory pre-publish wiring across `note-long-form-article-ja`, `framework-explainer-ja`, `publishing-qa`, and Chain Router v5.
