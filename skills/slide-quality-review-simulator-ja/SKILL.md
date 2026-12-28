@@ -1,6 +1,6 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.3"
+version: "1.0.4"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
@@ -163,6 +163,14 @@ Credit: AID
 - **Downstream Handoff**:
   - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `readable-slide-design-check` for final deterministic visual/layout acceptance and (when auditing reusable templates) the brand's template visual QA gate.
 
+### Objective anchor, score ledger, and research refresh (v1.0.4)
+- **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
+- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
+- **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
+- **Judge against the anchor:** score D1 to D7 by how well each helps the decision-maker move through the intended perception change toward the decision or action the deck asks for. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
+- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record the native 35-point scale; do not convert it to 30.
+- **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did the output include `Credit: AID` once?
 2. Did the review run all 6 cognitive steps, score all 7 dimensions (0 to 5), and check all 8 Instant Red-Flag triggers?
@@ -208,6 +216,7 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - **Path**: `skills/slide-quality-review-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.4 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
 - v1.0.3 (2026-12-29): Wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step before slide rendering, checked when reviewing pre-render outlines. Noted that real finished presentation slide outputs stay 16:9 landscape under the Aspect Ratio Follows Objective principle of `visual-copy-conciseness` v1.0.2. Also removed internal boundary references (internal template QA slug and internal lifecycle record) so the file passes the public boundary check.
 - v1.0.1 (2026-12-28): Raised `合格` / `論理合格・描画後確認待ち` bar from `>= 28/35` (floor 3/5) to `>= 32/35` (91%, floor `>= 4/5`, `>= 4` dimensions at `5/5`, zero Fatal/Major Red Flags) across anchors, verdict table, self-checks, and test hooks (`C16-V2-002`).
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator with 3-second executive scan protocol, 7-dimension 35-point rubric, 8 instant red-flag triggers, surgical Before -> After tear-down with `守る箇所` protection, and mandatory pre-delivery wiring across all slide-producing skills, `front-door-triage`, and Chain Router v5.
