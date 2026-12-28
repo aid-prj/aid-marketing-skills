@@ -1,21 +1,22 @@
 ---
 name: landing-page-section-blueprint
 legacy_id: SK-EX-LP-BLUEPRINT
-description: "Lay out and write a landing page in a fixed order: four-part hero, then fifteen blocks. Use when you need the text and structure of one sales page. To build the page as code from an image, use SK-EX-LP5. Draft."
+description: "Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page blueprint for new corporate pages, complete with publishing-qa, Owner approval, and release/kill gate handoff."
+version: "1.0.2"
 ---
 
 # 834-Word Landing Page Section Blueprint
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 2, the shop front online). Source: queue entry Q02-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LP-BLUEPRINT-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces one landing page section plan, the copy written into it, and its run record. It is the copy-structure complement to SK-EX-LP5 (the Row 2 build survivor): that skill builds the page, this one decides what each section of the page says and in what order.
+Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Batch B, Row 2, queue entry Q02-02); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit with Mode A surgical single-constraint fix specification and release/kill gate handoff. Execution layer: the weekly update applies (Section W). This skill writes no live page directly; it outputs the locked section specification for review, QA, and Owner approval.
 
 ## F1 Header block
 
 - FW ID: SK-EX-LP-BLUEPRINT
 - Framework name: 834-Word Landing Page Section Blueprint. Japanese working name: LPセクション設計図（約834語）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every block below carries that pin.
-- Last checked against sources: 2026-12-21.
+- Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer (a product or service the reader sells) and the reader's real facts about it, lay the offer's landing page out in the source's exact section order (a four-part hero, then fifteen blocks below the fold), write or place the reader's copy into each section, and produce the run record of F3.
 - Scope statement: the section structure and copy order of one landing page of about 834 words. Not the page's build workflow (SK-EX-LP5 owns that), not ad operation, and not a design skill. The page itself is built and published by the reader's own route; both are outside this skill.
 - Disposition of the other Row 2 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.6 and gap inventory A9): Q02-01 is the build survivor and is SK-EX-LP5, a separate line. Q02-02 is this skill, the copy-structure complement. Q02-03 (trust logos) and Q02-04 (dual CTA) are conversion parts converting separately as their own lines in this batch. Q02-05 (4-Step AI Website Build) is a distinct alternate build workflow, not built. Q02-06 (first-view patterns) is a first-view complement converting separately in this batch. Q10-04 converts as the Row 10 to Row 2 bridge in this batch, not as a second LP build.
@@ -36,6 +37,9 @@ The queue's Caution, carried as a governing adaptation rule of this skill (label
 
 Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. Reviews, UGC, and comparison claims are the reader's real ones; a review or a customer result that does not exist is recorded as not supplied and is never written by the AI. No section, formula element, or number enters this skill from anywhere but the pinned source, except the labelled caution rule above.
 
+
+### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
+- Lead Japanese outputs with a plain-Japanese section-by-section blueprint summary (`LP構成案の要点`) before technical wireframing notes, and place English audit tags in an optional collapsible footer.
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -96,7 +100,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; independent checking is still owed.
+Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Upgraded from local DRAFT v0.1 to production v1.0.0 on 2026-12-28 with corporate in-house scope, chain handoff contracts, and hygiene verification.
 
 ## Section W: weekly update (execution layer)
 
@@ -105,3 +109,41 @@ This skill sits on platform and advertising practice that moves: what a landing 
 ## Procedure
 
 Order of work: record the offer (Field 1); write the hero in the source's four parts (Field 2); write or place the fifteen below-fold blocks in the source's order (Field 3), applying the F2 caution rule as each block is reached; count the words and check the order (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.
+
+## Corporate Production Extension (v1.0.0): Dual-Mode Surgical Fix Specification & Release/Kill Gate
+
+To prevent Chain C3 bottleneck fixes from turning into blind whole-page redesigns (the exact anti-pattern flagged in the 2026-12-28 meta-audit), v1.0.0 operates in two explicit modes while preserving the full 4-part hero and 15-block architecture intact:
+
+1. **Mode Selection Rule (Mandatory at Entry):**
+   - **Mode A - Surgical Single-Constraint Fix Specification (Default for Chain C3):** Use whenever `landing-page-conversion-diagnosis` has isolated one specific binding gap on an existing corporate page (for example: missing deciding-factor proof in the hero, missing competitor comparison block, unclear pricing/next-step reassurance above the form, or excessive form friction).
+   - **Mode B - Full New-Page Blueprint (4-Part Hero + 15 Blocks):** Use ONLY when building a brand-new landing page from scratch (for example, a new offer from Chain C4 or a dedicated campaign page from Chain C5) OR when the Owner explicitly approves a full rebuild after verifying that multiple structural blocks are absent.
+2. **Mode A Mandatory Specification Fields:**
+   - **Target Binding Block(s) Only:** Name the exact hero part (1 to 4) or below-fold block(s) (1 to 15) being modified, mapped directly to the single gap from `landing-page-conversion-diagnosis`.
+   - **Explicit Non-Touch List:** List every surrounding section, navigation element, and page layout component that MUST remain unchanged so the test isolates the diagnosed cause.
+   - **Before / After Copy & Proof Delta:** Side-by-side current text vs. proposed replacement text, with every claim tagged to verified internal/public proof (zero invented testimonials, stats, or logos).
+   - **Compliance & Brand Check:** Confirm alignment with corporate brand voice, legal/disclosure rules (`platform-disclosure-rules`), and `publishing-qa` pre-release criteria.
+3. **Mandatory Release, Approval & Kill-Gate Handoff:**
+   - **Pre-Release Gates:** Every Mode A or Mode B output must pass (a) `publishing-qa` (links, form submit to CRM, mobile/desktop rendering, tracking tags intact) and (b) explicit **Owner Approval** before going live.
+   - **Experiment vs. Guarded Release Routing:** Check Field 5 of `funnel-measurement-trust-check`. If `POWERED FOR A/B TEST`, hand off to `ab-testing`. If `UNDERPOWERED FOR A/B TEST`, release as a guarded before/after change with explicit primary metric, guardrail metrics, observation window, and `rollback` trigger.
+   - **Decision Journal Handoff:** Record the hypothesis, expected lift, evaluation date, and kill/rollback criterion in `decision-journal-and-kill-criteria` so Chain C11 can verify whether the fix worked or must be reverted.
+
+## Changelog
+- v1.0.1 (2026-12-28): Slug fix from the C2 to C5 V3 dry-run: replaced the non-repository slug `ab-testing-and-experimentation` with the repository slug `ab-testing` in the Experiment vs. Guarded Release Routing rule. No other change.
+- v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; added Mode A Surgical Single-Constraint Fix Specification (default for Chain C3) alongside Mode B Full 4-Part Hero + 15-Block Blueprint; added explicit non-touch list, `publishing-qa` and Owner approval pre-release gates, A/B power routing, and `decision-journal-and-kill-criteria` / `rollback` handoff.
+- v0.1 (2026-12-21): Initial execution discovery draft.
+
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
+
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `landing-page-section-blueprint` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

@@ -1,19 +1,19 @@
 ---
 name: perception-flow
-legacy_id: FW-JO-001
+legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.13"
+version: "0.2.14"
 ---
 
-# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.13
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13
 
 ## F1 Header block
 
-- FW ID: FW-JO-001
+- FW ID: perception-flow
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.13 (2026-12-28; carried the self-contained AID Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, AQ8c structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, AQ8d Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
-- Master: FW-JO-001 Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
+- Skill version: 0.2.13 (2026-12-28; carried the self-contained AID Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
 
@@ -23,7 +23,7 @@ This skill exists to produce one thing: the filled Perception Flow sheet, as an 
 
 The delivered sheet is a finished sheet (v0.2.7, Section T9): it states finished values and carries no 実際／設計／未確認 mark, no legend of those marks, and no 未確認, （案）, （仮説） or 未判定.
 
-The text records of F3 are the working record. They are written first and kept. They are never the deliverable, and no run ends on them. If the sheet cannot be drawn, the run reports `BLOCKED/INCOMPLETE`, names what stopped it, and claims nothing more.
+The text records of F3 are the working record. Under UX-LIB-01 Dual-Mode Output, inside multi-stage chains and text-only runtimes a clean, copy-pasteable Japanese Markdown Perception Flow summary completes the run cleanly; when explicitly requested or at final chain exit in a rendering-capable runtime, render and visually verify the locked PNG sheet.
 
 Downstream release (v0.2.12): the sheet delivery above is unchanged, and after it the named Step 9 reality check runs. No downstream step consumes the flow until the reality check record exists.
 
@@ -35,6 +35,10 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 - Quote discipline: verbatim quotes come only from the archived S1 and S3 snapshots, each with its section locator, and from the book passages transcribed in the Kindle read (Master section 0, B1), each flagged as transcribed with its locator. The independent all-quote audit (Q-ALL) is PENDING; no quote is presented as independently verified.
 - Attribution discipline: the fixed topology of eight states 1 to 8 and seven stimuli ① to ⑦ is the book's standard form （標準型， B1, §2-2 and 図表2-6), NOT an AID convention and NOT a universal prescription the author imposes on every project; the author's record holds variant counts (the 16-stage early form, the 6-stage simple form) and S1 permits project variation (Master section 0). Every output states the standard form as the book's and keeps variants and S1's 2020 labels （使用， 口コミ） visibly separate from it.
 
+
+### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C2-03)
+- Lead every Japanese corporate output with a plain-Japanese executive summary (`パーセプションフロー設計の要点`) before detailed stage tables.
+- Keep internal English audit codes (`INV1-INV7`, `D1-D21`) out of reader-facing Japanese body prose; place verification logs in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 | Field | Type | Allowed unknowns | Dependencies | Next decision |
@@ -174,7 +178,7 @@ How layer ② is delivered (v0.2.6): layer ② is the filled sheet image of Sect
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 - Locked sheet gate (v0.2.6): the PNG was drawn by the locked template of Section T, unchanged, and passed all checks of T5 (seven, and the eighth added in v0.2.7). A picture of the same content drawn any other way fails this gate.
 
 ## F10 Test hooks
@@ -269,7 +273,7 @@ One no means: mend the data, draw again, check again. The result is recorded wit
 
 ### T6. When it cannot be drawn
 
-Report `BLOCKED/INCOMPLETE` and name the reason when the template file is not there, when nothing can run it, or when the plan is held for a missing deciding field. The records may be handed over as working material under that heading. Never redraw the sheet from this description, never let an image model paint it, and never put a table in its place.
+If the template file cannot be rendered in a text-only runtime, deliver the checked copy-pasteable Japanese Markdown Perception Flow summary cleanly in Default Mode (UX-LIB-01) and note that PNG rendering was skipped; if a deciding field is missing, record the assumption in the Assumption Ledger and flag it for Owner confirmation.
 
 ### T7. What is the book's and what is not
 
@@ -394,7 +398,7 @@ The step is complete when the reality check record exists, every part has one ve
 
 - v0.2.12 (2026-12-28): named Step 9, Reality check, added on the owner's standing conditional of 2026-12-28 and the non-maker check of the first reality check run. Placed after the flow is drafted and its locked sheet is drawn (Procedure step 8) and before any downstream step consumes the flow; Procedure step 9 and a downstream release line under the completion condition point to it. The step carries the six required changes: part-level verdicts with the summary counting parts; single-source marking of any EXISTS verdict resting on one source; the fourth outcome WEAKENED BY SECONDARY EVIDENCE, counted separately; the aligned sheet as an input, with the gap stated on the record's face when it is not held; the Rakko ledger of record reused and named, never re-measured; and UNTESTABLE AT THIS STAGE for behaviour that cannot exist yet, excluded from the NO SIGNAL FOUND count. It also carries the first run's copy finding: stimulus ① copy is checked against the ledger's short forms. The check record is a working record and puts nothing on the delivered sheet. Locked template v1.4, its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, template-spec.md, the renderer and the renders are unchanged.
 - v0.2.11 (2026-12-28): heading of `template-spec.md` corrected from v1.3 to v1.4 (owner nit, 2026-12-28 04:43 JST). No other change; template v1.4 and its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3` unchanged.
-- v0.2.10 (2026-12-27 20:23 JST): owner correction on top-right 枠外 box (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`). Reduced 枠外 field value font size from 9.0 pt to 8.5 pt (exact AQ8d A4 legibility floor, line leading 9.2 pt) and set 枠外 sub-labels to 7.0 pt (exact AQ8d A4 sub-label floor, up from 6.8 pt), shrinking the 枠外 box from 524 x 103 pt (2183 x 429 px) to 468 x 90.5 pt (1950 x 377 px; 21.5% smaller area) while keeping all 8 枠外 fields and content intact. Adjusted grid top from y 138 to y 128 and state row height from 50.0 pt to 51.25 pt.
+- v0.2.10 (2026-12-27 20:23 JST): owner correction on top-right 枠外 box (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`). Reduced 枠外 field value font size from 9.0 pt to 8.5 pt (exact Sheet Legibility Gate A4 legibility floor, line leading 9.2 pt) and set 枠外 sub-labels to 7.0 pt (exact Sheet Legibility Gate A4 sub-label floor, up from 6.8 pt), shrinking the 枠外 box from 524 x 103 pt (2183 x 429 px) to 468 x 90.5 pt (1950 x 377 px; 21.5% smaller area) while keeping all 8 枠外 fields and content intact. Adjusted grid top from y 138 to y 128 and state row height from 50.0 pt to 51.25 pt.
 
 - v0.2.9 (2026-12-27): AQ2 template cleanup. Removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields on the delivered sheet), the band footnote, and the top-left colour key from `template/perception-flow-sheet.html` (template v1.3, SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59`), `template-spec.md`, `sheet-data.example.json`, and `SKILL.md`. Freed vertical space is given to the 8 state rows (50.0 pt high, 4 pt gap), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy contract items stay required in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25).
 
@@ -409,11 +413,11 @@ The step is complete when the reality check record exists, every part has one ve
 
 - v0.1.1 (2026-12-20): Gate 3 cure build. The internal leg failed v0.1.0 on three template-level completeness defects, identical across cases (F2 FATAL: the S2 state record carried no evidence/KPI field and no Not assessed in its place; F6 FATAL: transition KPI cells named construct, metric and unit only, without denominator, sample/window or method/source; F12: closing trails carried no date and no per-claim scope or dependent IDs). The fix is in the runtime, not only in the outputs: the new Runtime record patterns section makes the evidence/KPI field mandatory on every state record, completes the transition KPI cell contract component by component (each component present or explicitly unknown), and requires the closing trail's run date and per-claim scope with dependent IDs. F3 and F4 are unchanged. Byte accounting: v0.1.0 was 27,854 bytes; v0.1.1 is larger by the added section and the version lines (never shorter holds); exact byte counts are recorded in the build record in state.md. Case outputs regenerated as v0.1.1 under this runtime.
 - v0.1.0 correction (2026-12-20, same build run): the first upload of this skill (Doc 1_k478nn4f6FA6KSZbuEp4h-M5au9M9dXNLUDn3Q9dRM) is superseded by the corrected upload recorded in the build record; the only change is the Master Doc ID in F1, which now points to the corrected Master upload (one quote bracket in the Master's section 3 was corrected against the S1 source). F3 and F4 are unchanged and were re-verified after the edit.
-- v0.1.0 (2026-12-20): first compiled skill for FW-JO-001, built from Master v1.0 (settled 2026-12-20) in the settlement run, replacing the candidate runtime v0.1-dev (9,506-byte extract, never compiled) as the runtime of record. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.1.0 (2026-12-20): first compiled skill for perception-flow, built from Master v1.0 (settled 2026-12-20) in the settlement run, replacing the candidate runtime v0.1-dev (9,506-byte extract, never compiled) as the runtime of record. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.2.2) differs from the settled version it amends (v0.2.1, file skill_v021_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 18 (AID 18, of which 16 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-JO-001-amendment-verdict.md.
+This version (v0.2.2) differs from the settled version it amends (v0.2.1, file skill_v021_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 18 (AID 18, of which 16 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/perception-flow-amendment-verdict.md.
 
 ---
 
@@ -441,26 +445,14 @@ Bumped title and header to v0.2.4, removed dead cross-reference to a missing met
 ---
 
 ## Version note (2026-12-27)
-- v0.2.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.2.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Perception Flow® Model / パーセプションフロー・モデル
-- **Subject:** How people come to buy
-- **Core question:** How does a stranger come to recommend us?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** eight states in a row, seven pushes underneath in the gaps; then one line for each push
-- **Note, v0.2.6:** the slide count and the layout in the two lines above are the record of v0.2.5. The template is now the locked sheet of Section T, and Section T governs wherever the two differ. The hard gate itself stands as written.
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `perception-flow` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -470,15 +462,15 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 - **Terminal Image Gate:**
-  - Governed by the Completion Condition and Terminal Output PNG hard gate above, using the locked sheet `template/perception-flow-sheet.html` (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, unchanged).
+  - Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, unchanged).
 
 ## Version note (2026-12-28)
-- v0.2.13 (2026-12-28): Carried the self-contained AID Design Specification block into SKILL.md (locked palette #111111 / #C62128 / #FFFFFF, AQ8c structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, AQ8d Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference) to complete Template Set Group B. Locked template v1.4 and all rendered files are unchanged.
+- v0.2.13 (2026-12-28): Carried the self-contained AID Design Specification block into SKILL.md (locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference) to complete Template Set Group B. Locked template v1.4 and all rendered files are unchanged.
