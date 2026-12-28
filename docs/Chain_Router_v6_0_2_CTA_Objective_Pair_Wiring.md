@@ -213,7 +213,7 @@ This pair serves Japanese corporate marketers who publish or present something a
 - Routing rows, chain IDs, and first-matching selection stay unchanged. The pair returns control to the same chain stage unless a hold or a rebuild is required.
 - Chain 6 stages 5 and 8, and Chain 19 Stage 5A, now use the same required bar as Section 2.7. Stage 5A is skipped only when the piece asks for no reader action, with that reason recorded.
 - Public repository boundary: this addendum names no brand, no local voice rules, and no vendor, model, or product. Voice and local rules enter only through the generic slots named above.
-- `publishing-qa` v0.1.9 still describes this pair as recommended for conversion-oriented deliverables. This wiring makes the pair required at the router and front-door layer. Aligning that skill's wording is left for a later skill change, so this pull request stays a router wiring change.
+- `publishing-qa` v0.1.13 still describes this pair as recommended for conversion-oriented deliverables in one section, while its Note prompt-article checks already require a current `cta-achievement-reader-test` record. This wiring makes the pair required at the router and front-door layer. Aligning that skill's wording is left for a later skill change, so this pull request stays a router wiring change.
 
 ## Skills Executed
 
