@@ -1,6 +1,6 @@
 ---
 name: corporate-managing-up-and-alignment
-legacy_id: this skill
+legacy_id: SK-MU-001
 version: "1.0.4"
 description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic."
 ---
