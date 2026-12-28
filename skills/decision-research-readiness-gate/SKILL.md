@@ -1,12 +1,10 @@
 ---
 name: decision-research-readiness-gate
-version: "1.0.0"
+version: "1.0.1"
 description: "Pre-decision evidence gate that runs before any strategy, pricing, offer, channel, positioning, portfolio, or chain-routing decision. Builds an Evidence Brief that separates verified facts (with source and date) from critical unknowns that could flip the decision, issues a binary GO or HOLD: Research Required verdict, and lists the exact research queries and checks to run on HOLD. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Decision Research Readiness Gate (意思決定前リサーチ準備ゲート)
-
-「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
 Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-research-readiness-gate | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making AID skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
@@ -144,5 +142,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - v1.0.0 (2026-12-28): Initial release of the pre-decision research readiness gate with Evidence Brief parts (a) to (d), binary GO / HOLD: Research Required verdict, default recency rules, and mandatory wiring for decision-making skills.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered with a canonical slug, custody path, and inbound/outbound wiring to decision-making skills.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file (dash, name, seat-name, internal-ID, and tagline checks) before the pull request.
