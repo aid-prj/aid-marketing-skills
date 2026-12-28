@@ -43,7 +43,7 @@ This addendum wires `visual-copy-conciseness` as the next Layer 0 cross-chain ga
 | Slide Visual QA Loop (Japanese) | `skills/slide-visual-qa-loop-ja/SKILL.md` | v1.0.3 |
 | Front-door triage | `skills/front-door-triage/SKILL.md` | not edited by this addendum |
 
-Open pull requests inspected on 2026-12-29 for gate-ID collision and duplication: #35, #40, #46, #50, #58, and #74. None of those pull requests assign `L0-G9` or any later `L0-G` identifier, and none of them wires `visual-copy-conciseness` into the router. #50 (pending) adds a pre-render visual copy conciseness step inside `note-long-form-article-ja`; it changes a producing skill, not the router, so this addendum does not duplicate it and treats it as pending. #58 (pending) routes `slide-visual-qa-loop-ja` QA failures to `delete-and-rebuild-rule`; it is consistent with the failure routing in Section 3 and is not duplicated here.
+Open pull requests inspected on 2026-12-29 for gate-ID collision and duplication: #35, #40, #50, #58, #75, and #76. Open PR #75 assigns `L0-G9` and `L0-G10`. No open pull request assigns `L0-G11` or any later `L0-G` identifier, and none of them wires `visual-copy-conciseness` into the router. #50 (pending) adds a pre-render visual copy conciseness step inside `note-long-form-article-ja`; it changes a producing skill, not the router, so this addendum does not duplicate it and treats it as pending. #58 (pending) routes `slide-visual-qa-loop-ja` QA failures to `delete-and-rebuild-rule`; it is consistent with the failure routing in Section 3 and is not duplicated here.
 
 ### 0.2 Gate ID choice
 
@@ -57,35 +57,37 @@ Open pull requests inspected on 2026-12-29 for gate-ID collision and duplication
 | `L0-G6` | Taken on main: `feedback-to-system-loop` (PR #72, merged 2026-12-29 07:36 JST) | Do not reuse |
 | `L0-G7` | Taken on main: `plain-language-as-intelligence-test` (PR #72) | Do not reuse |
 | `L0-G8` | Taken on main: `objective-first-rule-refactoring` (PR #72) | Do not reuse |
-| **`L0-G9`** | Unused on main and in open PR branches | **Assigned to `visual-copy-conciseness` v1.0.2** |
+| `L0-G9` | Claimed by open PR #75: `deliverable-objective-and-cta-definition` | Do not reuse |
+| `L0-G10` | Claimed by open PR #75: `cta-achievement-reader-test` | Do not reuse |
+| **`L0-G11`** | Unused on main and in open PR branches | **Assigned to `visual-copy-conciseness` v1.0.2** |
 
-The task brief named this gate `L0-G6`. That identifier was free when the brief was written, but PR #72 merged `L0-G6` through `L0-G8` onto main at 07:36 JST, before this branch was cut. To keep every `L0-G` identifier unique, this addendum assigns the next free identifier, `L0-G9`.
+The task brief named this gate `L0-G6`. That identifier was free when the brief was written, but PR #72 merged `L0-G6` through `L0-G8` onto main at 07:36 JST, before this branch was cut. Open PR #75 later claimed `L0-G9` and `L0-G10` for the CTA objective pair. To keep every `L0-G` identifier unique on main and in open pull requests, this addendum assigns the next free identifier, `L0-G11`.
 
 ### 0.3 Composition with existing gates
 
-`L0-G9` composes with the gates already named on main, without restating their rules:
+`L0-G11` composes with the gates already named on main, without restating their rules:
 
-- `L0-G1` still locks the Execution Manifest before a stage builds. When that manifest includes a visual, `L0-G9` runs later, on the drafted copy of that visual, before rendering.
-- `L0-G2a` / `L0-G2b` still govern delegated dispatch and return. When a stage delegates the drafting or rendering of a visual, the dispatch brief names `L0-G9` as a required pre-render step, and the return check confirms that the Visual Copy Conciseness Record came back with the visual.
-- `L0-G5` still checks any past item at the point of reuse. When a past slide, diagram, chart, or carousel is reused and then re-rendered, `L0-G5` runs first on the reused item, and `L0-G9` then runs on its copy before the re-render.
-- **`L0-G9` runs before rendering; `L0-G3` runs after rendering.** `L0-G9` prepares the copy that goes inside the visual. After rendering, the skill completes its Markdown twin binding and its 390px and desktop readability proof on the real render. Only then does `L0-G3` inspect the rendered visual cold, before it is presented. A passing `L0-G9` record does not replace `L0-G3`, and `L0-G3` does not replace `L0-G9`.
-- `L0-G4` still diagnoses a flagged flaw. When `L0-G9` or a later visual check fails, `L0-G4` can locate the cause before `delete-and-rebuild-rule` fixes the upstream process.
+- `L0-G1` still locks the Execution Manifest before a stage builds. When that manifest includes a visual, `L0-G11` runs later, on the drafted copy of that visual, before rendering.
+- `L0-G2a` / `L0-G2b` still govern delegated dispatch and return. When a stage delegates the drafting or rendering of a visual, the dispatch brief names `L0-G11` as a required pre-render step, and the return check confirms that the Visual Copy Conciseness Record came back with the visual.
+- `L0-G5` still checks any past item at the point of reuse. When a past slide, diagram, chart, or carousel is reused and then re-rendered, `L0-G5` runs first on the reused item, and `L0-G11` then runs on its copy before the re-render.
+- **`L0-G11` runs before rendering; `L0-G3` runs after rendering.** `L0-G11` prepares the copy that goes inside the visual. After rendering, the skill completes its Markdown twin binding and its 390px and desktop readability proof on the real render. Only then does `L0-G3` inspect the rendered visual cold, before it is presented. A passing `L0-G11` record does not replace `L0-G3`, and `L0-G3` does not replace `L0-G11`.
+- `L0-G4` still diagnoses a flagged flaw. When `L0-G11` or a later visual check fails, `L0-G4` can locate the cause before `delete-and-rebuild-rule` fixes the upstream process.
 - `L0-G6` (`feedback-to-system-loop`) still turns feedback into a lasting system improvement. If wordy visual copy keeps reaching rendering across runs, that pattern goes to `L0-G6`.
-- `L0-G7` (`plain-language-as-intelligence-test`) checks plain-language judgment on text deliverables before QA. `L0-G9` applies the skill's Principle 9, Plain Words by Default, only to the copy inside a visual. Neither replaces the other.
+- `L0-G7` (`plain-language-as-intelligence-test`) checks plain-language judgment on text deliverables before QA. `L0-G11` applies the skill's Principle 9, Plain Words by Default, only to the copy inside a visual. Neither replaces the other.
 - `decision-research-readiness-gate` is the Stage 0 evidence gate inside `visual-copy-conciseness`. A missing required input returns `HOLD: Research Required` and stops rendering of that visual.
-- Crisis first still holds. A live incident routes to C10 at R1. `L0-G9` never delays C10 start. Inside C10, any visual prepared for a public surface still runs `L0-G9` before it is rendered.
+- Crisis first still holds. A live incident routes to C10 at R1. `L0-G11` never delays C10 start. Inside C10, any visual prepared for a public surface still runs `L0-G11` before it is rendered.
 
 ---
 
 ## 1. Cross-Chain Gate Placement
 
-Every chain in Router v6 (C1 through C21) inherits `L0-G9`. No chain needs to copy or restate the skill's rules; the chain invokes the gate at its trigger point whenever it renders or re-renders a visual.
+Every chain in Router v6 (C1 through C21) inherits `L0-G11`. No chain needs to copy or restate the skill's rules; the chain invokes the gate at its trigger point whenever it renders or re-renders a visual.
 
 | Gate ID | Skill Slug and Version | Exact Trigger Point Across C1 to C21 | Core Output Record | Blocking Rule |
 |---|---|---|---|---|
-| **L0-G9** | `visual-copy-conciseness` v1.0.2 | **Before rendering or re-rendering any slide, diagram, chart, carousel card, framework sheet, comparison card, summary card, or other visual whose copy has been drafted**, and whenever a rendered visual is cramped, needs zooming on a phone, or repeats itself across zones. Sequenced before `L0-G3`, which inspects the rendered visual before presentation. | `Visual Copy Conciseness Record` | The visual is rendered only with the final zone copy handed off by a record whose Evidence gate is `GO` and whose pre-render QC rows pass. After rendering, the twin binding and readability proof must pass before the visual goes to `L0-G3`. |
+| **L0-G11** | `visual-copy-conciseness` v1.0.2 | **Before rendering or re-rendering any slide, diagram, chart, carousel card, framework sheet, comparison card, summary card, or other visual whose copy has been drafted**, and whenever a rendered visual is cramped, needs zooming on a phone, or repeats itself across zones. Sequenced before `L0-G3`, which inspects the rendered visual before presentation. | `Visual Copy Conciseness Record` | The visual is rendered only with the final zone copy handed off by a record whose Evidence gate is `GO` and whose pre-render QC rows pass. After rendering, the twin binding and readability proof must pass before the visual goes to `L0-G3`. |
 
-### 1.1 What counts as a visual for L0-G9
+### 1.1 What counts as a visual for L0-G11
 
 The skill's scope is the text placed inside any visual that a reader takes in at a glance: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards. The gate applies to each such visual separately, including each card of a carousel and each slide of a deck.
 
@@ -97,14 +99,14 @@ The gate does not decide whether a visual should exist at all; that belongs to t
 |---|---|---|
 | Pre-render QC rows PASS, Evidence gate `GO` | Render the visual using the final zone copy in the record's Handoff "To rendering". | Render, then complete the Markdown twin binding and the 390px and desktop readability proof on the real render. |
 | Proof PASS after rendering | Attach the completed record to the rendered visual. | `L0-G3` cold inspection before presentation, alongside the chain's domain visual gates. |
-| Any QC row FAIL (before or after rendering) | Do not present the visual. Do not patch the drafted copy or the rendered visual in place. | Hand the failed visual or drafted visual copy to `delete-and-rebuild-rule` v1.0.0: fix the upstream producing skill, template, or framework first, archive the failed output, and regenerate the visual copy from scratch. Then re-run `L0-G9` before re-rendering, and `L0-G3` after re-rendering. |
-| `HOLD: Research Required` | Do not edit the copy and do not render. Name each missing required input and the record that must supply it. Never invent the objective, the reader, required text, or proof results. | Propagate the existing HOLD rule: the holding stage does not run onward, downstream stages wait, the owner is told, and the chain does not invent the missing record to continue. Resume at the same `L0-G9` check when the missing inputs arrive. |
+| Any QC row FAIL (before or after rendering) | Do not present the visual. Do not patch the drafted copy or the rendered visual in place. | Hand the failed visual or drafted visual copy to `delete-and-rebuild-rule` v1.0.0: fix the upstream producing skill, template, or framework first, archive the failed output, and regenerate the visual copy from scratch. Then re-run `L0-G11` before re-rendering, and `L0-G3` after re-rendering. |
+| `HOLD: Research Required` | Do not edit the copy and do not render. Name each missing required input and the record that must supply it. Never invent the objective, the reader, required text, or proof results. | Propagate the existing HOLD rule: the holding stage does not run onward, downstream stages wait, the owner is told, and the chain does not invent the missing record to continue. Resume at the same `L0-G11` check when the missing inputs arrive. |
 
 ### 1.3 Chain-by-chain application matrix (C1 to C21)
 
 The table maps the visual deliverables already written into Router v6 and its main-branch addenda. The standing trigger in Section 1 still applies to any other visual a chain renders or re-renders. "Conditional" means the gate fires only when that chain actually produces the named visual.
 
-| Chain | Chain Name (Router v6) | Visual deliverables | Where L0-G9 fires (pre-render) | Where L0-G3 follows (post-render) |
+| Chain | Chain Name (Router v6) | Visual deliverables | Where L0-G11 fires (pre-render) | Where L0-G3 follows (post-render) |
 |---|---|---|---|---|
 | **C1** | Root-Problem to Strategy and Decision (Default) | Optional post-approval executive slide deck (Section 4A.2); conditional | On the slide-by-slide blueprint copy from `corporate-slide-deck-architecture-and-design`, before the deck is rendered | Before presenting the executive strategy deck to the Owner |
 | **C2** | Brand Positioning, Architecture and Differentiation Rebuild | Conditional positioning deck, brand architecture visual, or Brand Holotype Model sheet shown as a framework sheet | On the drafted copy of that visual, before rendering | Before presenting the positioning deck or brand architecture visual |
@@ -130,8 +132,8 @@ The table maps the visual deliverables already written into Router v6 and its ma
 
 Cross-cutting suites inherit the same trigger:
 
-- **Section 4A.1 social execution output suite:** before rendering the real-text layer of any banner, single image, carousel card, cover, or thumbnail, run `L0-G9`. The rendered asset then goes to `generated-asset-acceptance-check` and `L0-G3`.
-- **Section 4A.2 universal executive slide deck pair:** before rendering any slide from the `corporate-slide-deck-architecture-and-design` blueprint, run `L0-G9`. The rendered deck then goes to `readable-slide-design-check` and `L0-G3`.
+- **Section 4A.1 social execution output suite:** before rendering the real-text layer of any banner, single image, carousel card, cover, or thumbnail, run `L0-G11`. The rendered asset then goes to `generated-asset-acceptance-check` and `L0-G3`.
+- **Section 4A.2 universal executive slide deck pair:** before rendering any slide from the `corporate-slide-deck-architecture-and-design` blueprint, run `L0-G11`. The rendered deck then goes to `readable-slide-design-check` and `L0-G3`.
 
 ---
 
@@ -139,20 +141,20 @@ Cross-cutting suites inherit the same trigger:
 
 Only skills that exist as `SKILL.md` files on main are referenced by slug below.
 
-| Neighbor | Slug and version | Trigger | What it decides | Boundary with L0-G9 |
+| Neighbor | Slug and version | Trigger | What it decides | Boundary with L0-G11 |
 |---|---|---|---|---|
-| First-Glance Taste and Craft Critique | `first-glance-taste-and-craft-critique` v1.0.0 (`L0-G3`) | Before presenting any rendered visual, and after every rebuild | Whether the rendered artifact is publication-grade, whether every word earns its space, and whether a senior practitioner would be proud of it | `L0-G9` works on drafted copy before rendering. `L0-G3` inspects the rendered result after rendering. `L0-G9` never replaces the post-render visual quality review. |
-| Slide Quality Review Simulator (Japanese) | `slide-quality-review-simulator-ja` v1.0.3 | Before finalizing or distributing any slide deck, and when reviewing a pre-render outline | Executive slide review, and whether the pre-render copy step ran | Already names `visual-copy-conciseness` v1.0.2 as its mandatory pre-render copy step. `L0-G9` extends the same step to every chain that renders a visual, not only slide review. |
-| Diagram Clarity and Taste Gate (Japanese) | `diagram-clarity-and-taste-gate-ja` v1.0.0 | Post-render check of diagrams and charts | Takeaway clarity, complexity budget, connectors, label legibility, taste, chart honesty, and the paired Markdown twin | Runs after rendering. `L0-G9` prepares the diagram copy before rendering. Design taste for diagrams and charts stays with this gate. |
-| Slide Visual QA Loop (Japanese) | `slide-visual-qa-loop-ja` v1.0.3 | Post-render inspection of rendered slide images | Page-strength rhythm, font safety, and rendered-image defects | Runs after rendering. A failure there follows `delete-and-rebuild-rule`, and the regenerated copy runs `L0-G9` again before re-rendering. |
-| Delete and Rebuild Rule | `delete-and-rebuild-rule` v1.0.0 | A deliverable fails a quality gate or receives substantive feedback | Fixes the upstream process, archives the failed output, and regenerates the deliverable from scratch. Failed outputs are regenerated, never patched. | `L0-G9` decides whether the visual copy is ready to render. When its QC gate fails, the failed visual or drafted visual copy goes to `delete-and-rebuild-rule`. |
-| Root Cause Before Action | `root-cause-before-action` v1.0.0 (`L0-G4`) | On any flagged flaw or failed stage gate | Where the failure sits and which remedy matches | A repeated `L0-G9` failure can be diagnosed by `L0-G4` before the upstream fix. |
+| First-Glance Taste and Craft Critique | `first-glance-taste-and-craft-critique` v1.0.0 (`L0-G3`) | Before presenting any rendered visual, and after every rebuild | Whether the rendered artifact is publication-grade, whether every word earns its space, and whether a senior practitioner would be proud of it | `L0-G11` works on drafted copy before rendering. `L0-G3` inspects the rendered result after rendering. `L0-G11` never replaces the post-render visual quality review. |
+| Slide Quality Review Simulator (Japanese) | `slide-quality-review-simulator-ja` v1.0.3 | Before finalizing or distributing any slide deck, and when reviewing a pre-render outline | Executive slide review, and whether the pre-render copy step ran | Already names `visual-copy-conciseness` v1.0.2 as its mandatory pre-render copy step. `L0-G11` extends the same step to every chain that renders a visual, not only slide review. |
+| Diagram Clarity and Taste Gate (Japanese) | `diagram-clarity-and-taste-gate-ja` v1.0.0 | Post-render check of diagrams and charts | Takeaway clarity, complexity budget, connectors, label legibility, taste, chart honesty, and the paired Markdown twin | Runs after rendering. `L0-G11` prepares the diagram copy before rendering. Design taste for diagrams and charts stays with this gate. |
+| Slide Visual QA Loop (Japanese) | `slide-visual-qa-loop-ja` v1.0.3 | Post-render inspection of rendered slide images | Page-strength rhythm, font safety, and rendered-image defects | Runs after rendering. A failure there follows `delete-and-rebuild-rule`, and the regenerated copy runs `L0-G11` again before re-rendering. |
+| Delete and Rebuild Rule | `delete-and-rebuild-rule` v1.0.0 | A deliverable fails a quality gate or receives substantive feedback | Fixes the upstream process, archives the failed output, and regenerates the deliverable from scratch. Failed outputs are regenerated, never patched. | `L0-G11` decides whether the visual copy is ready to render. When its QC gate fails, the failed visual or drafted visual copy goes to `delete-and-rebuild-rule`. |
+| Root Cause Before Action | `root-cause-before-action` v1.0.0 (`L0-G4`) | On any flagged flaw or failed stage gate | Where the failure sits and which remedy matches | A repeated `L0-G11` failure can be diagnosed by `L0-G4` before the upstream fix. |
 | Feedback-to-System Loop | `feedback-to-system-loop` v1.0.1 (`L0-G6`) | A person gives feedback or a check finds a flaw | Turns the feedback into a lasting improvement to the production system | If wordy visual copy keeps reaching rendering, send that pattern to `L0-G6`. |
-| Plain Language as Intelligence Test | `plain-language-as-intelligence-test` v1.0.0 (`L0-G7`) | Before presenting or handing on a text deliverable | Whether the thinking behind the text is finished and can be said plainly | `L0-G9` applies Plain Words by Default only inside a visual. Prose outside a visual stays with `L0-G7` and the chain's editing stages. |
-| Reuse Freshness Gate | `reuse-freshness-gate` v1.0.0 (`L0-G5`) | Before applying anything made or decided in the past | Whether a past item may still be used | A reused visual is checked by `L0-G5` first; if it is re-rendered, `L0-G9` then checks its copy. |
+| Plain Language as Intelligence Test | `plain-language-as-intelligence-test` v1.0.0 (`L0-G7`) | Before presenting or handing on a text deliverable | Whether the thinking behind the text is finished and can be said plainly | `L0-G11` applies Plain Words by Default only inside a visual. Prose outside a visual stays with `L0-G7` and the chain's editing stages. |
+| Reuse Freshness Gate | `reuse-freshness-gate` v1.0.0 (`L0-G5`) | Before applying anything made or decided in the past | Whether a past item may still be used | A reused visual is checked by `L0-G5` first; if it is re-rendered, `L0-G11` then checks its copy. |
 | Decision Research Readiness Gate | `decision-research-readiness-gate` v1.0.1 | Before a decision or copy decision runs on its inputs | Whether required inputs are supplied, specific, and confirmed | `visual-copy-conciseness` runs it at Stage 0 on its Required Evidence Inputs. |
 
-`L0-G9` does not publish, approve release, or choose among design options.
+`L0-G11` does not publish, approve release, or choose among design options.
 
 ---
 
@@ -160,7 +162,7 @@ Only skills that exist as `SKILL.md` files on main are referenced by slug below.
 
 The contract follows the Router v6 Section 7.1 `HandoffContract` schema and uses the exact input, output, and handoff field names defined in `skills/visual-copy-conciseness/SKILL.md` v1.0.2, including its Mandatory Structured Output Contract and Handoff lines.
 
-### 3.1 Gate L0-G9: `visual-copy-conciseness` v1.0.2
+### 3.1 Gate L0-G11: `visual-copy-conciseness` v1.0.2
 
 ~~~
 HandoffContract
@@ -205,11 +207,11 @@ HandoffContract
     - Never invent the objective, the reader, required text, or proof results
     - Propagate the existing HOLD rule: the holding stage does not run onward, downstream stages wait, the owner is told, and the chain does not invent the missing record to continue
   reject_route:
-    - On any QC row FAIL before rendering: do not render; hand the failed drafted visual copy to delete-and-rebuild-rule v1.0.0 (fix the upstream producing skill, template, or framework first; archive the failed draft; regenerate the copy from scratch; never patch in place); re-run L0-G9 on the regenerated copy
-    - On a readability proof or post-render QC row FAIL: do not present the visual; hand the failed rendered visual to delete-and-rebuild-rule v1.0.0 (fix upstream, archive the failed render, regenerate from scratch, never patch); re-run L0-G9 before re-rendering, then L0-G3 after re-rendering
-    - If L0-G3 later fails a visual for wordy, repetitive, or cramped copy: route through L0-G4 and delete-and-rebuild-rule, and re-run L0-G9 before the rebuild is rendered
+    - On any QC row FAIL before rendering: do not render; hand the failed drafted visual copy to delete-and-rebuild-rule v1.0.0 (fix the upstream producing skill, template, or framework first; archive the failed draft; regenerate the copy from scratch; never patch in place); re-run L0-G11 on the regenerated copy
+    - On a readability proof or post-render QC row FAIL: do not present the visual; hand the failed rendered visual to delete-and-rebuild-rule v1.0.0 (fix upstream, archive the failed render, regenerate from scratch, never patch); re-run L0-G11 before re-rendering, then L0-G3 after re-rendering
+    - If L0-G3 later fails a visual for wordy, repetitive, or cramped copy: route through L0-G4 and delete-and-rebuild-rule, and re-run L0-G11 before the rebuild is rendered
     - If wordy visual copy keeps reaching rendering across runs: send that pattern to feedback-to-system-loop v1.0.1 (L0-G6)
-  owner_gate: The chain's Owner for confirmation receives the visual only after L0-G9 and L0-G3 pass, or records an explicit exception under the L0-G3 owner gate. Design choice stays with the owner.
+  owner_gate: The chain's Owner for confirmation receives the visual only after L0-G11 and L0-G3 pass, or records an explicit exception under the L0-G3 owner gate. Design choice stays with the owner.
 ~~~
 
 ### 3.2 Downstream handoffs named by the skill
@@ -220,13 +222,13 @@ HandoffContract
 
 ### 3.3 HOLD propagation (existing rule)
 
-Router v6 and its main-branch addenda already stop a stage on `HOLD: Research Required`: the missing input or source is named, the owner is told, and downstream stages wait. `L0-G9` uses the same stop. A HOLD is not converted into a FAIL, and a FAIL is not converted into HOLD.
+Router v6 and its main-branch addenda already stop a stage on `HOLD: Research Required`: the missing input or source is named, the owner is told, and downstream stages wait. `L0-G11` uses the same stop. A HOLD is not converted into a FAIL, and a FAIL is not converted into HOLD.
 
 ---
 
 ## 4. Strengthening Chain 12 (Marketing AI Adoption, Governance and Output Quality)
 
-### 4.1 Why Chain 12 needs L0-G9
+### 4.1 Why Chain 12 needs L0-G11
 
 In Router v6, Chain 12 assesses readiness, drafts guidelines, locks a governance mandate, writes an output quality and voice standard, and checks samples at Stage 5. The existing Layer 0 wiring addendum already places `L0-G3` at Stage 5 before `publishing-qa` on every rendered sample. It does not check the copy inside a slide or visual sample before that sample is rendered.
 
@@ -234,11 +236,11 @@ For a Japanese in-house corporate marketing team, two visual-copy failures show 
 
 1. **"AIが作ったスライドや図解は文章がびっしりで、役員が読まない。"**
    - *Operational cause:* the drafting step writes document prose into boxes, repeats the headline in body zones, and keeps politeness padding, so the rendered sample is cramped before anyone reviews it.
-   - *Chain 12 fix:* run **`L0-G9`** on the drafted copy of every slide or visual sample before it is rendered at Stage 5, then run `L0-G3` on the render.
+   - *Chain 12 fix:* run **`L0-G11`** on the drafted copy of every slide or visual sample before it is rendered at Stage 5, then run `L0-G3` on the render.
 
 2. **"スマホで見ると図の文字が小さく、拡大しないと読めない。"**
    - *Operational cause:* copy volume forces small type, and phone readability is checked only after the sample is finished.
-   - *Chain 12 fix:* `L0-G9` records the 390px readability proof on the real render; a failure goes to `delete-and-rebuild-rule`, not to a cosmetic patch.
+   - *Chain 12 fix:* `L0-G11` records the 390px readability proof on the real render; a failure goes to `delete-and-rebuild-rule`, not to a cosmetic patch.
 
 ### 4.2 Additive Stage-Level Contracts for Chain 12 (Extending Router v6 Section 7.4)
 
@@ -246,37 +248,37 @@ The contracts below extend Router v6 Section 7.4 additively without modifying an
 
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|
-| **C12-L0-11** | Stage 5 drafted copy of a slide or visual sample | Rendering of that sample | **L0-G9** (`visual-copy-conciseness` v1.0.2) | `Visual Copy Conciseness Record` (Before/After Copy Table per zone, QC Gate, Handoff to rendering) | Evidence gate `GO`; pre-render QC rows PASS; Required Text unchanged | QC FAIL: `delete-and-rebuild-rule` v1.0.0, then re-run `L0-G9`. HOLD: stop rendering and name the missing inputs |
-| **C12-L0-12** | Rendered slide or visual sample with completed twin and readability proof | Stage 5 `L0-G3` and `publishing-qa` | **L0-G9** proof rows, then **L0-G3** | `Visual Copy Conciseness Record` (Markdown Twin, Readability Proof) attached to the sample | Twin SHA-256 matches the image; readable at 390px without zoom; heading-to-body contrast PASS | Proof FAIL: `delete-and-rebuild-rule` v1.0.0; regenerate, re-render, and re-check. Repeated pattern: `feedback-to-system-loop` v1.0.1 |
+| **C12-L0-11** | Stage 5 drafted copy of a slide or visual sample | Rendering of that sample | **L0-G11** (`visual-copy-conciseness` v1.0.2) | `Visual Copy Conciseness Record` (Before/After Copy Table per zone, QC Gate, Handoff to rendering) | Evidence gate `GO`; pre-render QC rows PASS; Required Text unchanged | QC FAIL: `delete-and-rebuild-rule` v1.0.0, then re-run `L0-G11`. HOLD: stop rendering and name the missing inputs |
+| **C12-L0-12** | Rendered slide or visual sample with completed twin and readability proof | Stage 5 `L0-G3` and `publishing-qa` | **L0-G11** proof rows, then **L0-G3** | `Visual Copy Conciseness Record` (Markdown Twin, Readability Proof) attached to the sample | Twin SHA-256 matches the image; readable at 390px without zoom; heading-to-body contrast PASS | Proof FAIL: `delete-and-rebuild-rule` v1.0.0; regenerate, re-render, and re-check. Repeated pattern: `feedback-to-system-loop` v1.0.1 |
 
 ---
 
 ## 5. User Needs Solved (Plain Business Language)
 
-The table below translates `L0-G9` into everyday problems a Japanese in-house corporate marketing manager actually asks.
+The table below translates `L0-G11` into everyday problems a Japanese in-house corporate marketing manager actually asks.
 
 | Everyday Problem a Corporate Marketer Faces | Gate That Solves It | Plain-Language Fix | Chains Most Impacted |
 |---|---|---|---|
-| 「役員向けスライドが文字だらけで、誰も読まない」 | **L0-G9** (`visual-copy-conciseness`) | Before the slides are made, the words inside each slide are trimmed to what the decision needs, so executives can grasp the point at a glance. | C1, C9, C11, C13, C14, C16 |
-| 「カルーセルの各カードが説明文のように長く、途中で離脱される」 | **L0-G9** (`visual-copy-conciseness`) | Each card says one thing in short, plain words, and the same headline is not repeated in every box, so readers keep swiping. | C5, C6, C15, C19 |
-| 「スマホで図解を見ると小さくて、拡大しないと読めない」 | **L0-G9** (`visual-copy-conciseness`) | Shorter copy leaves room for readable type, and the finished visual is checked on a phone-width view without zooming. | C6, C11, C20, C21 |
-| 「短くしたら意味が抜けて、かえって分かりにくくなった」 | **L0-G9** (`visual-copy-conciseness`) | Cutting stops where the cause, the stakes, or required notices would be lost, and the full detail is kept in the paired text record. | C6, C16, C20, C21 |
-| 「描画してから文字を直す手戻りが多い」 | **L0-G9** (`visual-copy-conciseness`) | The copy is checked before rendering, so fewer visuals need to be remade after review. When a visual still fails, the upstream process is fixed and the visual is remade from scratch. | C5, C6, C12, C16, C21 |
+| 「役員向けスライドが文字だらけで、誰も読まない」 | **L0-G11** (`visual-copy-conciseness`) | Before the slides are made, the words inside each slide are trimmed to what the decision needs, so executives can grasp the point at a glance. | C1, C9, C11, C13, C14, C16 |
+| 「カルーセルの各カードが説明文のように長く、途中で離脱される」 | **L0-G11** (`visual-copy-conciseness`) | Each card says one thing in short, plain words, and the same headline is not repeated in every box, so readers keep swiping. | C5, C6, C15, C19 |
+| 「スマホで図解を見ると小さくて、拡大しないと読めない」 | **L0-G11** (`visual-copy-conciseness`) | Shorter copy leaves room for readable type, and the finished visual is checked on a phone-width view without zooming. | C6, C11, C20, C21 |
+| 「短くしたら意味が抜けて、かえって分かりにくくなった」 | **L0-G11** (`visual-copy-conciseness`) | Cutting stops where the cause, the stakes, or required notices would be lost, and the full detail is kept in the paired text record. | C6, C16, C20, C21 |
+| 「描画してから文字を直す手戻りが多い」 | **L0-G11** (`visual-copy-conciseness`) | The copy is checked before rendering, so fewer visuals need to be remade after review. When a visual still fails, the upstream process is fixed and the visual is remade from scratch. | C5, C6, C12, C16, C21 |
 
 ---
 
 ## 6. Verification and Merge-Safety Notes
 
 - **Zero conflict with Router v6 and the existing L0 wiring addenda:** this file is strictly additive (`docs/Chain_Router_v6_1_L0_Visual_Copy_Conciseness_Gate_Wiring.md`). It does not modify `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`, `docs/Chain_Router_v6_1_Layer0_Meta_Process_Gate_Wiring.md`, `docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md`, `docs/Chain_Router_v6_1_Layer0_Feedback_PlainLanguage_ObjectiveFirst_Wiring.md`, `skills/front-door-triage/SKILL.md`, or any existing skill file. PR #69 added its addendum as a single new file without a pointer in the Layer 0 wiring doc or router index, so this addendum follows the same pattern.
-- **Open router and skill PRs:** #40 edits Router v6. #74 adds a separate brand-sheet entry gate addendum for C5. #50 adds a pre-render conciseness step to `note-long-form-article-ja` (pending). #58 routes slide visual QA failures to `delete-and-rebuild-rule` (pending). This addendum adds a different file and names v6 stages by their current main-branch numbers.
+- **Open router and skill PRs:** #40 edits Router v6. #75 wires the CTA objective pair as `L0-G9` and `L0-G10` (pending). #76 edits Router v6 for a C5 brand-sheet entry gate. #50 adds a pre-render conciseness step to `note-long-form-article-ja` (pending). #58 routes slide visual QA failures to `delete-and-rebuild-rule` (pending). This addendum adds a different file and names v6 stages by their current main-branch numbers.
 - **Public repository boundary hygiene:** contains zero brand-specific overlays, zero internal repository references, zero vendor, model, or tool names, and uses only generic input slots (`Brand Voice & House Style`, `Project Overlay Rules`, `Brand Palette / Visual Style`).
 - **Mechanical checks:** `aid_doc_check.py` and `aid_release_gate.py` are not present in this repository (no `scripts/` or `tools/` directory on main). They were run from the shared workspace copy on this file; results are recorded in the pull request.
 
 ## Skills Executed
 
-- `visual-copy-conciseness` v1.0.2: inspected verbatim and wired as cross-chain gate L0-G9
+- `visual-copy-conciseness` v1.0.2: inspected verbatim and wired as cross-chain gate L0-G11
 - `slide-quality-review-simulator-ja` v1.0.3: existing pre-render copy step verified
-- `first-glance-taste-and-craft-critique` v1.0.0: sequence verified; L0-G3 stays post-render, after L0-G9
+- `first-glance-taste-and-craft-critique` v1.0.0: sequence verified; L0-G3 stays post-render, after L0-G11
 - `delete-and-rebuild-rule` v1.0.0: failure route verified; outputs that do not pass are regenerated, never patched
 - `feedback-to-system-loop` v1.0.1: boundary verified; repeated wordy-visual patterns go to the loop
 - `decision-research-readiness-gate` v1.0.1: Stage 0 evidence gate verified
