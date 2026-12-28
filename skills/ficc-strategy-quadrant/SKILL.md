@@ -1,9 +1,9 @@
 ---
 name: ficc-strategy-quadrant
-legacy_id: FW-SC-001
+legacy_id: ficc-strategy-quadrant
 description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
 metadata:
-  version: "1.3.6"
+  version: "1.3.7"
 ---
 
 # FICC Strategy Quadrant (戦略クアドラント)
@@ -11,6 +11,7 @@ metadata:
 ## Changelog
 
 
+- v1.3.7 (2026-12-28): Added the pre-entry routing note in Neighbour routing: when the underlying problem or governing assumption is not yet verified, run the Pre-Quadrant Root-Problem Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points) before entering the Strategy Quadrant. Replaced the internal framework ID in the frontmatter and in the terminal PNG gate with the skill name so the file passes the document check; the ID mapping stays in LEGACY_ID_MAP.csv. No quadrant rule, audit, or output section changed.
 - v1.3.6 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Gate 1 fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT：COMMIT WITH CONDITIONS / COHERENT：READY TO EXECUTE / HOLD：DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
 
@@ -26,6 +27,7 @@ From a brand's diagnosis, build its marketing strategy as one connected set of c
 
 ## Neighbour routing
 
+* [AID] Pre-entry routing (Stage 0, Pre-Quadrant Root-Problem Diagnosis): when the underlying problem or its governing assumption is not yet verified, or the same problem keeps returning after fixes, run the Pre-Quadrant Root-Problem Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points) BEFORE entering the Strategy Quadrant, so the quadrant is never built on a surface symptom or an unverified assumption. Enter Step 0 only after that group has verified the underlying problem.
 * [AID] Do not substitute the unrelated internal/external × limited/reusable resource matrix for this quadrant. The quadrant's four boxes are joined by four directed arrows around a purpose; a two-by-two of internal and external factors is a different tool.
 * [AID] If the user needs the diagnosis itself (industry structure, constraint closest to sales), route to the diagnosis skills first, or do the provisional diagnosis in Step 0 and label it provisional.
 * [AID] If the user needs the brand definition or the customer's perception journey, those are the next skills (see Hand-off), not this one.
@@ -379,7 +381,7 @@ Bumped from v1.3.2 to v1.3.3. Replaced 17 em dashes on lines containing Japanese
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `ficc-strategy-quadrant` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** FICC Strategy Quadrant® / FICC戦略クアドラント®
