@@ -1,7 +1,7 @@
 ---
 name: workflow-strategy
 legacy_id: WF-02
-version: "0.4.1"
+version: "0.4.2"
 description: "Step 2 of the AID campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
 
@@ -244,8 +244,16 @@ After launch, close the loop through workflow-reporting, after-action-review, pd
 - Compare observed outcomes against the locked pre-commitment prediction and leading indicators in decision-journal-and-kill-criteria.
 - Whenever an outcome review invalidates a load-bearing governing assumption or triggers a pre-agreed kill/rollback criterion, route straight back to Stage 0 double-loop-learning to rewrite the governing rule one layer up rather than patching symptoms.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`strategy-and-target-lock.md`):** Save the locked target audience, positioning, offer, and constraints to `strategy-and-target-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `strategy-and-target-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `strategy-and-target-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.
+
 ## Changelog
 
+- v0.4.2 (2026-12-29): Added Canonical Living-Doc Exit Save (`strategy-and-target-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 v0.1.0 (2026-12-20): first compiled skill for WF-02, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
 
 v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.

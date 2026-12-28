@@ -5,7 +5,7 @@
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
-**Locked tagline:** 作業をAIに、時間を戦略に。
+**Brand voice rule:** apply the active brand's locked voice and tagline from `brand-voice-lock.md`.
 
 ## 0V6. What changed from v5
 
@@ -96,7 +96,7 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 | C3 to C5 V3 reverification | /workspace/cha66-router-v3-c3-c5-pass/C3_to_C5_V3_Reverified_2026-12-28.md | C3, C4, C5 PASS on branch versions |
 | aid-marketing-skills | All remote branches, including the C12 marketing AI adoption feature branch dated 20261228 (still at 47acd74, no C12 skill committed yet) | marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines and ai-output-quality-and-voice-control are not present on any branch at inspection |
 | aid-marketing-skills | main 47acd74 | platform-disclosure-rules v0.1.3, stop-ai-slop-jp v0.1.8, publishing-qa v0.1.2, fact-checking-ja v1.0.1, line-editing-ja v1.0.1 (the English-scoped editing and fact-check pair on main is reserved for English written by Japanese writers) |
-| aid-skills | feat/sk-meta-process-20261228; feat/sk-skill-lifecycle-wiring-20261228 | meta-process-rebuild v1.1.0 (Step 0 skill gate, zero winging); skill-lifecycle-and-wiring v1.0.0 (build, wiring, and update rules used by the C12 refresh protocol) |
+| process governance | standing skill-first and lifecycle governance | Step 0 skill-first gate (zero winging) and standard feature-branch skill lifecycle protocol (hygiene check, independent proof run, wiring) used by the C12 refresh protocol |
 
 **Slug rule for v4:** the v3 slug rule still applies to C1 to C11. The three C12 skills named by slug (marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines, ai-output-quality-and-voice-control) are the chartered C12 slugs at v1.0.0. They were not yet committed to any branch at v4 inspection, so they are written in code format as chartered slugs and listed in Section 10 as chartered, not yet committed. Under the zero winging rule, C12 cannot run until all three exist.
 
@@ -187,7 +187,7 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 | R7 | **Deterministic chain selection.** First matching row of Section 2.3 wins; the selected pre-built chain runs intact, with no 2 to 4 skill cap | Router | Exactly one chain, C1 to C15 |
 | R8 | **RouteRecord.** Emit every field in Section 2.4 | front-door-triage Field 5 | Chain starts |
 
-### 2.2 Five diagnostic signals (front-door-triage v0.2.0 definitions)
+### 2.2 Six diagnostic signals (front-door-triage v0.4.0 definitions)
 
 | Signal | Question | Values |
 |---|---|---|
@@ -196,6 +196,7 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 | S3 Strategy lock status | Does an approved, current strategy and target audience exist? | Locked / Missing or stale |
 | S4 Evidence and domain status | Cynefin domain from R2 plus binding level certainty from R4 | Domain, and verified first / provisional / unresolved |
 | S5 Scope ownership | Is the work internal, or a review of an external proposal? | Internal strategy or execution / External agency, vendor, or budget proposal review |
+| S6 Brand Holotype Model lock status | Does a locked Brand Holotype Model (`brand-holotype-lock.md`) already exist? | Locked / Provisional / Missing or stale |
 
 The v1 signal names (problem clarity, business stage, funnel layer) are retired in v2 because they were scored from requester wording. Problem clarity is now carried by S4 (domain and certainty) and by the R4 binding level.
 
@@ -219,20 +220,20 @@ The v1 signal names (problem clarity, business stage, funnel layer) are retired 
 | 10B | Marketing organization setup or redesign, marketing operating model, brand management system or brand manager role, or leader advisory and second opinion for a marketing head (not a training program, which is Row 10C) | **C14** Marketing Organization, Brand Management System and Leader Advisory |
 | 10C | Marketing capability building, team training program, curriculum and practice design, employer brand or recruiting story for marketing talent, SNS PR program as a capability pilot, upstream briefing capability, or training subsidy document preparation | **C15** Marketing Capability Building and Training Program Design (shared Stage 1 entry marketing-capability-maturity-assessment with C14) |
 | 10D | An internal ringi, proposal memo, or executive or proposal deck already exists or is being drafted, and the request is to test and fix it from the approver's or executive's view before submission (not an external vendor proposal to audit, which stays Row 6, and not a strategy that is still undecided, which stays Row 14) | **C16** Executive Memo and Deck Bulletproofing |
-| 10E | A landing page, Start Here page, or owned-hub page already receives traffic, but inquiries, signups, or trials do not grow, and the request is to diagnose and redesign that page for clarity and trust (not a funnel drop across several steps, which stays Row 12) | **C17** B2B Landing Page Diagnosis and Trust Redesign |
-| 10F | The team wants to depend less on social platforms by launching its own owned hub and a consent-based newsletter, and the hub or list does not exist yet (not running an existing owned content engine, which stays Row 11) | **C18** Owned Media and B2B Newsletter Launch |
+| 10E | Strategy locked AND locked Brand Holotype Model present (confirm at Stage 0 before copy or redesign; if missing, escalate to C1 or C2), AND a landing page, Start Here page, or owned-hub page already receives traffic, but inquiries, signups, or trials do not grow, and the request is to diagnose and redesign that page for clarity and trust (not a funnel drop across several steps, which stays Row 12) | **C17** B2B Landing Page Diagnosis and Trust Redesign |
+| 10F | Strategy locked AND locked Brand Holotype Model present (confirm at Stage 0 before hub copy or sequence design; if missing, escalate to C1 or C2), AND the team wants to depend less on social platforms by launching its own owned hub and a consent-based newsletter, and the hub or list does not exist yet (not running an existing owned content engine, which stays Row 11) | **C18** Owned Media and B2B Newsletter Launch |
 | 10G | A finished or nearly finished Japanese post, thread, Note article, or page must be checked before publishing for AI-sounding tone, cold reactions, quote-post criticism, or being scrolled past (not a team-wide AI adoption or rules problem, which stays Row 6A) | **C19** Anti-Slop Pre-Flight Publishing |
 | 10H | A case study, receipt, or proof asset reads as self-praise, and the request is to package it so a reader can verify it and wants to try the method (not writing a customer story from interviews alone) | **C20** Proof and Case-Study Packaging |
 | 10I | Rendered diagram(s) or business manga page(s) explaining a complex B2B offer or framework require pre-release visual and combined-reader QA (when only source text exists, create and render the visuals upstream first, then enter C21) | **C21** Visual Explainer and Business Manga QA |
-| 11 | Strategy locked AND problem is owned content, Note or blog, SEO or GEO, or organic distribution | **C6** Owned Content, SEO/GEO and Organic Distribution Engine |
-| 12 | Strategy locked AND problem is a funnel or conversion bottleneck (L3, L4, L6 drop-off) | **C3** Funnel, Growth and Conversion Bottleneck Fix |
-| 13 | Strategy locked AND problem is campaign, creative, or paid media execution | **C5** Campaign, Creative and Media Execution |
+| 11 | Strategy locked AND locked Brand Holotype Model present (S6 locked; if missing or stale, route to C2 first) AND problem is owned content, Note or blog, SEO or GEO, or organic distribution | **C6** Owned Content, SEO/GEO and Organic Distribution Engine |
+| 12 | Strategy locked AND locked Brand Holotype Model present when fixing buyer-facing copy (S6 locked; if missing or stale, route to C2 first) AND problem is a funnel or conversion bottleneck (L3, L4, L6 drop-off) | **C3** Funnel, Growth and Conversion Bottleneck Fix |
+| 13 | Strategy locked AND locked Brand Holotype Model present (S6 locked; if missing or stale, route to C2 first) AND problem is campaign, creative, or paid media execution | **C5** Campaign, Creative and Media Execution |
 | 14 | Default: root problem unclear, strategy missing or stale, multi-level conflict, repeated problem after two or more fixes without a logged C1 clearance, or Complex domain with no overriding specific match in Rows 6 to 13 | **C1 (Default)** Root-Problem to Strategy and Decision |
 
 **Tie-break rules:**
 - Crisis beats everything. Audit beats diagnosis; if the audit shows the proposal solves the wrong problem, C9 hands to C1 (E5).
 - If the same problem has returned after two or more fixes, route to C1 even when the requester names a specialist layer.
-- Rows 11 to 13 require a locked strategy (S3). If the strategy is missing or stale, row 14 sends the case to C1.
+- Rows 11 to 13 require a locked strategy (S3) and a locked Brand Holotype Model (S6). If the strategy is missing or stale, row 14 sends the case to C1. Strategy locked but Brand Holotype Model missing or stale: route to C2, then return to the matched chain. Canonical cold-start sequence: C1 (Strategy and Target) -> C2 (Brand Positioning and Brand Holotype Model) -> C6 (Owned Content Engine).
 - Complex never routes straight to an execution chain (C5, C6) without probes. Per front-door-triage v0.2.1, Complex proceeds through R3 to R6; if a specific row 6 to 13 clearly matches, that chain runs carrying probe_first_mode true (safe-to-fail probes before linear cause trees); otherwise Row 14 sends it to C1 with probe_first_mode true.
 - Rows 11 to 13 with S3 unstated: if core case facts are verified and only formal strategy lock is unstated, route with S3 provisional under an active E1 guard (front-door-triage v0.2.1).
 - Repeated problem: if the same problem returned after two or more fixes and the case carries no logged C1 clearance, route to C1. If the case carries a logged C1 clearance naming the specialist chain, route to that chain (E10).
@@ -250,7 +251,7 @@ The v1 signal names (problem clarity, business stage, funnel layer) are retired 
 - C19 boundary (v6): Row 10G matches a pre-publish check of one piece or one batch of pieces. Building the team's AI adoption, guidelines, or repeatable quality system stays Row 6A (C12). When C19 finds that the same AI-sounding pattern repeats across the team's output, C19 hands the system problem to C12 (E11).
 - C20 boundary (v6): Row 10H matches packaging existing proof so readers can verify it and try the method. A proof gap caused by an unclear offer or positioning escalates to C1 or C2 (E1).
 - C21 boundary (v6): Row 10I matches checking diagrams and business manga explainers before release. A diagram inside an executive deck is checked inside C16 Stage 6. A manga or diagram that is part of a campaign stays in its owning chain and calls C21 stages as a check.
-- Rows 10D to 10I and strategy lock (v6): these rows check or build a named deliverable, so they do not require a locked marketing strategy. If the case turns out to be an unclear root problem, the chain escalates to C1 (E1).
+- Rows 10D to 10I and upstream locks (v6.1): C16, C19, and C21 check an existing deliverable without halting for a full strategy rebuild, though C19, C20, and C21 load locked brand context (`brand-holotype-lock.md`, `brand-voice-lock.md`) before judging or packaging brand expression. C17 and C18 copy and sequence stages require both a locked C1 strategy (`strategy-and-target-lock.md`) and a locked C2 Brand Holotype Model (`brand-holotype-lock.md`) at Stage 0; if missing, escalate to C1 (E1) or C2 (E18).
 - A sudden rival move that is not Chaotic (for example a rival price cut with no public incident) is not a crisis. It continues through R3 to R7 and routes by its binding level (C8 for price, C1 when the response needs strategy). Only a Chaotic or days-level public incident goes to C10 at row 1.
 
 ### 2.4 Router output record (R8, front-door-triage v0.2.0 fields plus the case record)
@@ -307,6 +308,7 @@ RouteRecord
 | E15 Organization and capability to measurement (v5) | C13, C14, C15 | C11 | The approved program, operating model, or curriculum is running and its result must be read |
 | E16 Deliverable check handoffs (v6) | C1, C3, C6, C9, C11 | C16, C17, C19, C20, C21 | A locked memo or deck needs an approver-view check (C16); a bottleneck report names one landing page (C17); a finished piece needs a pre-publish check (C19); a proof asset needs packaging (C20); a diagram or manga needs visual QA (C21). The checked deliverable returns to the owning chain |
 | E17 Launch to content engine (v6) | C18 | C6, C11 | The owned hub and newsletter are launched; ongoing content production goes to C6, and monthly health results go to C11 |
+| E18 Brand Holotype Model missing mid-chain (v6.1) | C3, C4, C5, C6, C7, C8, C10, C12, C13, C15, C17, C18, C19, C20, C21 | C2 | Strategy is locked, but the Brand Holotype Model, brand personality, or brand voice is not locked or missing; pause and escalate to C2 (conditional for C4, C7, C8, C13, C15, C19, C21 when writing or judging brand expression; C10 records the gap without delaying a live crisis response) |
 
 ## 3. Chain library overview
 
@@ -350,13 +352,13 @@ RouteRecord
   5. **Stage 1-to-2, Risk and Economics Gate:** pre-mortem, playing-to-win ("what would have to be true"), scenario-planning, unit-economics-and-ltv and/or unit-economics-cac-roas-backwards, rollback.
   6. **Stage 2, pre-commitment quality gate:** strategic-decision-check (six elements, verdict set by the weakest element, no averaging) -> Owner approval -> decision-journal-and-kill-criteria (Commitment Record).
   7. **Post-decision feedback loop:** workflow-reporting, after-action-review, pdca-pdsa-cycle, workflow-iteration compare results with the journal; a broken assumption or fired kill criterion returns to Stage 0 double-loop-learning.
-- **Exit gate:** StrategyDecisionRecord: verified root problem, governing assumption, intervention level, market diagnosis, strategy kernel, decision roles, risk and economics record, Decision Quality verdict, owner approval, journal entry with kill criteria.
+- **Exit gate:** StrategyDecisionRecord: verified root problem, governing assumption, intervention level, market diagnosis, strategy kernel, decision roles, risk and economics record, Decision Quality verdict, owner approval, journal entry with kill criteria. Save `strategy-and-target-lock.md` and append verified research items with dates to `evidence-and-customer-bank.md` in persistent storage.
 - **Next-chain handoff:** E8 to the specialist chain named by the intervention area (C2 to C8, or C13 to C15). If the decision is "do nothing yet", C11 with the review date.
 - **Executive slide deck (post-approval, optional):** when the owner needs a decision deck, the locked ficc-strategy-quadrant text output or the locked one-page-memo goes to corporate-slide-deck-architecture-and-design, then readable-slide-design-check, before executive distribution (Section 4A.2). A provisional or HOLD memo yields only a bannered provisional deck skeleton.
 
 ### Chain 2: Brand Positioning, Architecture and Differentiation Rebuild (v3 sequence: v2 sequence with positioning-conflict-resolution v1.0.0 named)
 
-1. **Entry gate:** RouteRecord or StrategyDecisionRecord; research-protocol and evidence-inference-hypothesis-rules confirm buyer, reputation, and rival evidence; if missing, corporate-marketing-intake.
+1. **Entry gate:** approved strategy locked (`StrategyDecisionRecord` or saved `strategy-and-target-lock.md`; if missing, halt and escalate to C1 via E1); research-protocol and evidence-inference-hypothesis-rules confirm buyer, reputation, and rival evidence; if missing, corporate-marketing-intake.
 2. **Current brand reading:** identity-reputation-gap, kantar-meaningful-different-salient, and keller-customer-based-brand-equity or brand-identity-prism as needed.
 3. **Competitive frame:** jobs-to-be-done-demand -> jobs-based-competition -> substitution-in-use (conditional) -> marketing-myopia (conditional) -> strategy-canvas (conditional) -> points-of-parity-and-difference.
 4. **Positioning choice:** obviously-awesome-positioning, ries-trout-positioning, differentiate-or-die, repositioning-the-competition (conditional), zag-only-test (conditional), then positioning-conflict-resolution v1.0.0, the written tie-break rule (four-tier evidence-weighted hierarchy; verdict RECONCILED, OWNER TRADE-OFF REQUIRED, or HOLD - BUYER EVIDENCE REQUIRED).
@@ -364,10 +366,11 @@ RouteRecord
 6. **Architecture (conditional, two or more names):** brand-relationship-spectrum, naming-process-eat-my-words or naming-scout (conditional), brand-extension-fit (conditional, proposed extension only).
 7. **Memory entry points:** category-entry-points.
 8. **Decision and commitment:** proact-decision-making -> rapid-daci-decision-roles -> pre-mortem -> strategic-decision-check -> boss-agreement-kit v1.0.0 -> owner approval -> decision-journal-and-kill-criteria.
-9. **Plan bridge and exit:** perception-flow, then BrandDefinitionPack to C5 and C6; category entry point measures and share-of-search to C11.
+9. **Plan bridge and exit:** perception-flow, then save `brand-holotype-lock.md` (Markdown twin beside the rendered PNG), `cep-map-lock.md`, and `pfm-lock.md` in persistent storage; hand BrandDefinitionPack to C5 and C6, and category entry point measures and share-of-search to C11.
 
 ### Chain 3: Funnel, Growth and Conversion Bottleneck Fix (v3 sequence: v2 sequence with built skills named and the C1-to-C3 return rule)
 
+0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy locked; conditional locked Brand Holotype Model required before rewriting buyer-facing page or message copy); if a required doc does not exist, halt and escalate to C1 (E1) or C2 (E18).
 1. **Entry and repeat check:** RouteRecord with step numbers. **Repeat-fix escalation guard:** if the problem returned after two or more fixes and the case carries no logged C1 clearance, escalate to C1 (E1). **C1-to-C3 return rule (E10):** when C1 confirms the root problem is strictly conversion execution (page, form, or inquiry step) rather than positioning or offer fit, C1 logs a C1 clearance and returns the case directly to C3 Stage 1; a returned case with a logged C1 clearance passes this check and does not re-loop to C1. If C1 finds a positioning or offer-fit root problem, the case goes to C2 or C8, not C3.
 2. **Measurement-trust gate:** funnel-measurement-trust-check v1.0.1 (TRUSTED, PROVISIONAL with a named filtered slice, or UNTRUSTED which stops diagnosis), with evidence-inference-hypothesis-rules for claim labels; its Field 5 power status decides A/B test versus guarded release at stage 9.
 3. **Locate the constraint:** constraint-closest-to-sales -> consumer-decision-journey -> kpi-tree with the root metric defined from the binding level -> aarrr-pirate-metrics (conditional).
@@ -381,6 +384,7 @@ RouteRecord
 
 ### Chain 4: New Product, Category and Market Entry Launch (v3 sequence: willingness-to-pay talks moved before discovery synthesis)
 
+0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model required before drafting launch offer, value proposition, or PR FAQ copy); if a required doc does not exist, halt and escalate to C1 or C2 (E18).
 1. **Entry and framing:** RouteRecord with new offer; working-backwards (moved to the start), research-protocol.
 2. **Adjacency and demand:** adjacency-profit-from-the-core -> jobs-to-be-done-demand -> jobs-based-competition -> outcome-driven-innovation (conditional).
 3. **Customer discovery and willingness to pay:** the-mom-test -> discovery-interview -> switch-interview-four-forces -> monetizing-innovation willingness-to-pay talks (designed and run here, strictly before synthesis) -> discovery-synthesis-and-validation v1.0.0, which needs both interview records and willingness-to-pay evidence, scores the motion-specific evidence thresholds, and pre-registers numeric PASS and KILL thresholds. INSUFFICIENT EVIDENCE returns to targeted discovery; DISCONFIRMED stops or reframes in C1.
@@ -393,6 +397,7 @@ RouteRecord
 
 ### Chain 5: Campaign, Creative and Media Execution (v3 sequence: Brief Reconciliation Rule written, economics skill wired)
 
+0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy locked AND locked Brand Holotype Model required before creative or copy); if any required doc is missing, halt and escalate to C1 (E1) or C2 (E18).
 1. **Entry check:** approved workflow-strategy hand with recorded owner approval; return if missing.
 2. **Brief:** account-planning (governing communication brief), get-who-to-by (one-line form), gacc-marketing-brief (conditional, per content piece), ipa-effectiveness-brief (conditional), under the **Brief Reconciliation Rule**: account-planning is the governing communication brief, get-who-to-by is its one-line form, and gacc-marketing-brief governs only one content piece. When briefs conflict, the conflict resolves strictly in this priority order: (1) Locked Strategy / Brand Holotype Model, (2) Unit Economics Payback Guardrail, (3) Channel Platform Constraints, (4) Creative Preference. A lower-priority brief never overrides a higher-priority one; the losing line is rewritten to match, and an unresolved conflict at level 1 returns to the strategy owner.
 3. **Plan layer:** perception-flow sets channel intent and perception moves.
@@ -405,9 +410,10 @@ RouteRecord
 
 ### Chain 6: Owned Content, SEO/GEO and Organic Distribution Engine (v2 sequence, with the router and C6 skill build now in the repository branch)
 
-1. **Entry and baseline:** approved strategy and audience; category-entry-points, share-of-search, search demand records, current AI-answer presence.
+0. **Stage 0, entry and brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy and audience, locked Brand Holotype Model, and locked Voice Card); if any required doc is missing, halt and escalate to C1 (E1) or C2 (E18).
+1. **Baseline demand:** category-entry-points (load `cep-map-lock.md` when saved), share-of-search, search demand records, current AI-answer presence.
 2. **Content architecture:** content-type-optimizer v1.0.0 (built) -> hero-hub-help -> see-think-do-care, with the conversion bridge named.
-3. **Voice system:** voice-system-builder.
+3. **Voice system:** load `brand-voice-lock.md` and `brand-holotype-lock.md` instead of regenerating voice from scratch; run voice-system-builder only to create or delta-update and save `brand-voice-lock.md`.
 4. **Calendar:** monthly-marketing-calendar v0.3.0.
 5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
 6. **Writing:** note-long-form-article-ja v0.2.0, content-production-set or framework-explainer-ja (conditional).
@@ -418,6 +424,7 @@ RouteRecord
 
 ### Chain 7: Retention, Churn and Customer Expansion (v2 sequence from the C7 to C11 audit)
 
+0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model required before drafting win-back or renewal messages); if a required doc is missing, halt and escalate to C1 or C2 (E18).
 1. **Entry check:** constraint-closest-to-sales confirms L5 is binding; otherwise E1 to C1.
 2. **Who is leaving:** renewal and cohort records by segment; rfm-segmentation only where purchase recency fits; client-health-monitoring v0.2.1 per at-risk account (Mode 1, single account) and, for two or more accounts, client-health-monitoring v0.2.1 Mode 2 (Corporate Account Health Portfolio View across the Owner's own corporate account portfolio records), which hands the portfolio grid to churn-cause-diagnosis (C7-V3-002 closed at 3cf20b6).
 3. **Why they leave:** switch-interview-four-forces with the-mom-test question preparation on lost or downgraded customers; complaint-handling records; churn-cause-diagnosis v1.0.0. Price causes to C8; fit or symptom causes to C1.
@@ -431,6 +438,7 @@ RouteRecord
 
 ### Chain 8: Pricing, Commercial Offer and Revenue Economics (v3 sequence: Thin-Data Pricing Fallback Protocol placed at stage 3)
 
+0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model required before price-change announcement copy); if a required doc is missing, halt and escalate to C1 or C2 (E18).
 1. **Entry check:** constraint-closest-to-sales confirms L2; otherwise E1 to C1.
 2. **Leakage:** price-waterfall.
 3. **Value and willingness to pay:** value-based-pricing-evc; van-westendorp-price-sensitivity only with survey data; price-elasticity-and-thresholds only with past price changes; otherwise the **Thin-Data Pricing Fallback Protocol** (embedded in single-item-and-bundle-pricing v1.0.0, run here at stage 3 before any stage 4 branch) applies: no invented elasticity, value-based-pricing-evc floor and ceiling from verifiable records, a named Bounded Evidence Request, and thin-data status logged for strategic-decision-check.
@@ -443,7 +451,7 @@ RouteRecord
 10. **Undo plan:** rollback.
 11. **Owner approval, then commitment record:** owner approval -> decision-journal-and-kill-criteria.
 12. **Customer communication:** difficult-conversations when a rise is announced.
-13. **Handoff:** C5 or C6 to communicate, then C11 at the review date.
+13. **Exit save and handoff:** save `pricing-and-economics-lock.md` in persistent storage; hand off to C5 or C6 to communicate, then C11 at the review date.
 
 ### Chain 9: Agency, Vendor, Budget and Proposal Audit (v3 sequence: mandate lock before negotiation)
 
@@ -461,6 +469,7 @@ RouteRecord
 
 ### Chain 10: Incident, Crisis and Competitive Threat Response (v3 sequence: fact base and roles before crisis communication)
 
+0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model check for public crisis statements); if any doc is missing, record the gap and escalate to C2 (E18) after stabilization without delaying a live crisis response.
 1. **Classify the event:** cynefin-problem-routing. A Chaotic public incident continues in C10. A sudden rival move that is not Chaotic goes to the competitive threat branch (step 6), or to C1 if the response needs strategy.
 2. **Fact base:** incident-fact-base v1.0.0 from operational records, with evidence-inference-hypothesis-rules separating confirmed and unconfirmed claims.
 3. **Speaker and approval:** rapid-daci-decision-roles, locking the fact owner and the approver.
@@ -479,7 +488,7 @@ RouteRecord
 5. **Journal review:** decision-journal-and-kill-criteria Review Record compares results with the locked prediction, audits assumptions, and checks kill criteria, before any iteration decision. If no record exists, record that and continue.
 6. **Decide the change:** workflow-iteration v0.4.3 with pdca-pdsa-cycle and after-action-review, using the journal review; owner approval.
 7. **Present:** presenting-results, writing-with-numbers (moved before owner approval if the owner wants the presentation first).
-8. **Handoff:** originating chain for the next cycle; E7 to C1 Stage 0 double-loop-learning when an assumption broke or a kill criterion fired.
+8. **Exit save and handoff:** save `kpi-and-decision-journal.md` in persistent storage; hand off to the originating chain for the next cycle, or E7 to C1 Stage 0 double-loop-learning when an assumption broke or a kill criterion fired.
 9. **Results deck (conditional):** when results or a budget defense go to an executive or ringi meeting as slides, the locked one-page-memo (or presenting-results) goes to corporate-slide-deck-architecture-and-design, then readable-slide-design-check (Section 4A.2).
 
 ### Chain 12: Marketing AI Adoption, Governance and Output Quality (v4, new; grounded in cluster P17)
@@ -488,7 +497,7 @@ RouteRecord
 - **Trigger:** "We want to introduce generative AI to the marketing team but do not know where to start." "We have no company rules for generative AI." "Our AI drafts sound AI-written and nobody trusts them." "AI adoption stalled because of internal resistance."
 - **Not C12:** a pure external AI-vendor contract, quote, or proposal audit (C9); writing or fixing one article (C6); a live public incident caused by AI output, such as a spreading false claim (C10 first, then C12 for the rule fix).
 - **Ordered stages:**
-  0. **Stage 0, entry and thin-facts intake:** RouteRecord with matched_row 6A. When facts are thin (current AI tools in use, who uses them, what is produced, existing rules, known incidents, approval owners), corporate-marketing-intake runs and its returned facts go back to Stage 0. Local businesses are outside C12 and use little-data-intake at R3.
+  0. **Stage 0, entry, brand context load, and thin-facts intake:** RouteRecord with matched_row 6A. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (locked Brand Holotype Model required before setting team-wide AI voice and output-quality standards); if `brand-holotype-lock.md` is missing, halt and escalate to C2 (E18). When facts are thin (current AI tools in use, who uses them, what is produced, existing rules, known incidents, approval owners), corporate-marketing-intake runs and its returned facts go back to Stage 0. Local businesses are outside C12 and use little-data-intake at R3.
   1. **Stage 1, adoption readiness:** marketing-ai-adoption-readiness v1.0.0 assesses readiness across the marketing team's tasks, skills, data handling, current AI use, and adoption challenges, and names which marketing tasks are candidates for AI, which stay human, and which risks block adoption. Output: AI Adoption Readiness Record.
   2. **Stage 2, governance and guidelines:** corporate-ai-marketing-guidelines v1.0.0 drafts the internal generative AI guideline for marketing: permitted and prohibited uses, confidential and personal data rules, human review duties, approved tools, and incident handling. platform-disclosure-rules checks disclosure duties for AI-assisted public posts, sponsorship, and stealth-marketing rules, and honesty-and-ai-disclosure (conditional) checks customer-facing AI disclosure wording. Output: Draft AI Marketing Guideline with disclosure rules.
   3. **Stage 3, governance mandate lock (before rollout):** rapid-daci-decision-roles names one decider and the approver for the guideline, and boss-agreement-kit v1.0.0 locks the Owner Mandate (scope of rollout, red lines, named Approver and Driver, review duties). Then owner approval of the guideline and rollout scope. No rollout, tool purchase commitment, or team-wide use starts before this lock. After approval, decision-journal-and-kill-criteria records the commitment with review date and kill criteria. Output: Locked AI Governance Mandate.
@@ -498,7 +507,7 @@ RouteRecord
 - **Standing Living-Chain Refresh Protocol (weekly, Monday 9:00 AM JST):**
   1. **Monitor.** The weekly C12 continuous research routine runs every Monday at 9:00 AM JST. It monitors three areas: Japanese AI governance (government and industry generative AI guidelines, disclosure and stealth-marketing rules, platform AI policies), corporate marketing AI adoption (adoption patterns, internal rule practices, adoption challenges reported by Japanese companies), and model shifts (new or changed generative AI model capabilities, limits, and pricing that change what marketing teams can safely delegate). Every finding is recorded with its source and date; unsourced findings are not used.
   2. **Compare.** Each finding is compared with the current versions of the C12 skills (marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines, ai-output-quality-and-voice-control) and the shared checks (platform-disclosure-rules, stop-ai-slop-jp, fact-checking-ja, line-editing-ja, publishing-qa). The routine writes a weekly C12 Refresh Log with one verdict per finding: NO CHANGE, SKILL UPDATE REQUIRED, or NEW SKILL REQUIRED.
-  3. **Trigger.** When a standard or capability moves, the routine triggers an immediate skill update, without waiting for the next weekly run and without asking first. The update follows skill-lifecycle-and-wiring v1.0.0 (feature branch, hygiene check, independent proof run, wiring) and meta-process-rebuild v1.1.0 Step 0. A missing skill is built before any C12 case uses it.
+  3. **Trigger.** When a standard or capability moves, the routine triggers an immediate skill update, without waiting for the next weekly run and without asking first. The update follows the standard skill lifecycle protocol (feature branch, hygiene check, independent proof run, wiring) and Step 0 skill-first verification. A missing skill is built before any C12 case uses it.
   4. **Zero winging.** No C12 stage runs on memory or an ad-hoc prompt. If a C12 skill is missing or outdated against the latest Refresh Log, the case stops at that stage until the skill is built or updated.
   5. **Re-verify.** After any C12 skill update, C12 reruns V2 contract checks on the affected handoffs and, when a stage order or gate changed, the Section 8 C12 scenario. Guideline changes that affect a locked Owner Mandate are reported to the owner before the next rollout step.
   6. **Status.** This protocol is written here as a standing rule. Scheduling the routine itself is an owner decision and is not set up by this document.
@@ -510,7 +519,7 @@ RouteRecord
 - **Trigger:** "Our philosophy is not reaching employees." "Departments describe the brand differently." "We need people to tell the brand story in their own words." "Inner and outer branding are inconsistent."
 - **Not C13:** external market positioning, buyer-facing brand definition, or brand architecture (C2, Row 10); a recruiting story for marketing talent inside a training program (C15 Stage 4a).
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10A; corporate-marketing-intake when facts about purpose, department missions, or employee understanding are thin.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10A; load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model check before aligning internal purpose and credo); if missing, halt and escalate to C2 (E18) or C1; corporate-marketing-intake when facts about purpose, department missions, or employee understanding are thin.
   1. **Stage 1, alignment diagnosis:** internal-brand-alignment-diagnosis maps the gaps between stated purpose, department missions, management signals, and daily employee behavior. Output: Alignment Gap Map and Top-3 Intervention Shortlist.
   2. **Stage 2, purpose design:** brand-purpose-and-vision-design (Stage 2a) drafts purpose and vision options, then purpose-statement-validity-check (Stage 2b) gates them (合格 / 要修正 / 保留). Revision loop stop rule: at most 2 passes between the two skills; if the statement is still not 合格 after the second pass, escalate to the owner for a decision.
   3. **Stage 3, stakeholder workshop preparation:** stakeholder-workshop-design-kit builds the agenda, pre-reads, prompts, and synthesis templates. Live facilitation stays human-led.
@@ -525,7 +534,7 @@ RouteRecord
 - **Trigger:** "We just set up a marketing organization and do not know where to start." "We want to introduce brand management but nobody has done it." "I was just appointed marketing head and want a sounding board." "We need a second opinion on our marketing organization."
 - **Not C14:** a training program or curriculum for the team (C15, Row 10C); solo capacity overload (Row 2A, C1 Stage 0S first).
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10B; corporate-marketing-intake when team, role, or budget facts are thin.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10B; load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` for brand management system context (if a required upstream doc is missing when designing brand governance, flag and escalate to C1 or C2); corporate-marketing-intake when team, role, or budget facts are thin.
   1. **Stage 1, maturity assessment (shared entry with C15):** marketing-capability-maturity-assessment. If the binding need is capability building or training, move to C15 Stage 2 (E13) without rerunning the assessment.
   2. **Stage 2, operating model:** marketing-organization-operating-model-design sets roles, decision rights, interfaces with sales, product, and management, and treats marketing spend as investment.
   3. **Stage 3, brand management system:** brand-management-role-and-process-design sets the brand manager role, annual cycle, ownership, handover rules, and the Brand Decision History Log.
@@ -540,7 +549,7 @@ RouteRecord
 - **Trigger:** "We need to train our marketing team." "We want our people to learn new business development." "Our team should be able to run brand strategy itself."
 - **Not C15:** organization or operating model design (C14, Row 10B); producing owned content itself (C6, Row 11).
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10C; corporate-marketing-intake for learner, goal, and schedule facts when thin.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10C; load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model check before Stage 4a employer brand story or Stage 4b SNS PR packets); if missing, halt and escalate to C2 (E18); corporate-marketing-intake for learner, goal, and schedule facts when thin.
   1. **Stage 1, shared entry with C14:** marketing-capability-maturity-assessment, the shared Stage 1 entry of C14 and C15. If the binding need is organization design, move to C14 Stage 2 (E13). A case arriving from C14 Stage 1 or from marketer-development-plan reuses the existing maturity record.
   2. **Stage 2, curriculum:** capability-curriculum-design sets outcomes, phases, sessions, and practice tasks on the company's own brand themes.
   3. **Stage 3, practice materials:** practice-exercise-and-feedback-kit builds exercises, model answers, and feedback rubrics. Revision loop stop rule with Stage 2: at most 2 passes, then escalate to the program owner.
@@ -579,7 +588,7 @@ RouteRecord
 - **Not C17:** a drop across several funnel steps, lead handling, or pipeline (C3, Row 12); too little traffic (C6 or C5).
 - **Skill versions:** b2b-landing-page-wireframe-and-copy-ja v1.0.1, jp-owned-media-design-system v1.0.1, landing-page-cro-and-design-qa-ja v1.0.0, web-page-ux-and-trust-simulator-ja v1.0.0, responsive-theme-customization-and-a11y-ja v1.0.0, line-editing-ja v1.1.0, fact-checking-ja v1.0.1.
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10E or E16. Required facts: current page (URL, copy, or wireframe), desktop and mobile views, traffic source, the page's single conversion job, and current inquiry or signup numbers. Missing viewport evidence caps later verdicts at HOLD or RECAPTURE.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10E or E16. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy locked AND locked Brand Holotype Model required before rewriting above-the-fold or page copy); if missing, halt and escalate to C1 (E1) or C2 (E18). Required facts: current page (URL, copy, or wireframe), desktop and mobile views, traffic source, the page's single conversion job, and current inquiry or signup numbers. Missing viewport evidence caps later verdicts at HOLD or RECAPTURE.
      **Stage 0b, baseline diagnosis (entry check, before Stage 1):** landing-page-cro-and-design-qa-ja audits the current page on the 7-layer conversion order and records a Sweep verdict (SHIP / FIX / REBUILD / RECAPTURE). SHIP on the baseline means the page is not the binding problem; the case returns to C3 to look at the other funnel steps.
   1. **Stage 1, wireframe and copy redesign:** b2b-landing-page-wireframe-and-copy-ja rebuilds section order, the 5-second above-the-fold message, single-CTA hierarchy, proof receipt card, and the reusable next-time template. Gate >= 27/30; HOLD on competing CTAs, missing or fabricated proof, or a missing blank template.
   2. **Stage 2, design system:** jp-owned-media-design-system sets Japanese typography, ink and contrast tokens, vertical rhythm, mobile reading ergonomics, and Japanese interface chrome for the redesigned page, scoring the 30-point gate (>= 27/30) and emitting an explicit PASS or HOLD disposition token.
@@ -599,7 +608,7 @@ RouteRecord
 - **Not C18:** running or planning an existing owned content engine (C6, Row 11); a single landing page fix (C17).
 - **Skill versions:** owned-media-platform-selection-ja v1.0.0, owned-hub-architecture-and-ja-localization v1.0.1, consent-first-lead-capture-and-onboarding-ja v1.0.0, b2b-newsletter-sequence-ja v1.0.1, b2b-newsletter-deliverability-and-compliance-ja v1.0.0, owned-media-list-hygiene-and-kill-audit-ja v1.0.1.
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10F. Required facts: current channels and their dependence, owned assets, reader relationship today, operator time per week, budget, and who approves sending.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10F. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy locked AND locked Brand Holotype Model required before hub architecture, onboarding, or newsletter copy); if missing, halt and escalate to C1 (E1) or C2 (E18). Required facts: current channels and their dependence, owned assets, reader relationship today, operator time per week, budget, and who approves sending.
   1. **Stage 1, platform and role decision:** owned-media-platform-selection-ja runs the Role Split Audit, the 6-axis matrix, phased rollout and launch triggers, and pre-committed kill and rollback criteria, and produces the one-page decision sheet. Owner approval of the platform decision before build.
   2. **Stage 2, hub architecture and localization:** owned-hub-architecture-and-ja-localization designs the Start Here front door, proof library, taxonomy, Japanese interface chrome, and canonical rules. Gate >= 27/30; HOLD on unlocalized interface strings or canonical conflicts.
   3. **Stage 3, consent-first capture and onboarding:** consent-first-lead-capture-and-onboarding-ja designs the signup form and Day 0 / Day 3 / Day 7 onboarding with purpose-of-use clarity and no dark patterns. Gate >= 27/30; HOLD on pre-checked consent, missing privacy link, or missing confidentiality reminder.
@@ -619,7 +628,7 @@ RouteRecord
 - **Not C19:** team-wide AI adoption, guidelines, or a repeatable quality system (C12, Row 6A); a live backlash already spreading (C10, Row 1).
 - **Skill versions:** line-editing-ja v1.1.0, output-quality-reader-simulator-ja v1.0.1, x-hook-and-post-scorer-ja v1.0.0, social-feed-skepticism-simulator-ja v1.0.0, note-to-owned-hub-repurposing-ja v1.0.1, fact-checking-ja v1.0.1, publishing-qa v0.1.6.
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10G or E16. Required facts: the draft, its target channel (Note, X, Threads, owned hub, newsletter), the intended reader, and the action the reader should take.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10G or E16. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model and Voice Card check before editing public copy); if missing, record the gap and escalate to C2 (E18). Required facts: the draft, its target channel (Note, X, Threads, owned hub, newsletter), the intended reader, and the action the reader should take.
   1. **Stage 1, line edit:** line-editing-ja edits native Japanese for clarity, rhythm, register, and AI-sounding patterns. RETURN TO WRITER goes back to the author. fact-checking-ja checks claims, numbers, and quotations before Stage 2.
   2. **Stage 2, reader simulation:** output-quality-reader-simulator-ja runs the 4-persona corporate marketer reader simulation. 合格 advances; 要修正 applies the top fixes and re-runs; 差し戻し returns to the drafting stage.
   3. **Stage 3, hook and post score (conditional, X or Threads):** x-hook-and-post-scorer-ja scores the post or thread and its hook. PASS advances; REVISE BEFORE PUBLISH applies fixes and re-scores. Skipped for Note articles and pages.
@@ -638,7 +647,7 @@ RouteRecord
 - **Not C20:** a proof gap caused by unclear positioning or offer (C2 or C1); inventing results that were not recorded.
 - **Skill versions:** receipt-library-curation-and-packaging-ja v1.0.2, diagram-clarity-and-taste-gate-ja v1.0.0, output-quality-reader-simulator-ja v1.0.1, b2b-newsletter-writing-and-subject-line-ja v1.0.0.
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10H or E16. Required facts: either Track A workflow run logs (verbatim `[RUN-BASE]` + `[RUN-SKILL]`) OR Track B Customer Case Study Proof Mode evidence (verified `[CASE-BEFORE]` + `[CASE-AFTER]` + `[CASE-PERM]` permission/anonymization clearance + `[CASE-METHOD]` reproducible checklist), plus date, input scenario, constraints, target format (web/sales proof card only vs. proof card + newsletter), and reusable template.
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10H or E16. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (locked Brand Holotype Model required before packaging proof cards or newsletter issues); if missing, halt and escalate to C2 (E18) or C1. Required facts: either Track A workflow run logs (verbatim `[RUN-BASE]` + `[RUN-SKILL]`) OR Track B Customer Case Study Proof Mode evidence (verified `[CASE-BEFORE]` + `[CASE-AFTER]` + `[CASE-PERM]` permission/anonymization clearance + `[CASE-METHOD]` reproducible checklist), plus date, input scenario, constraints, target format (web/sales proof card only vs. proof card + newsletter), and reusable template.
   1. **Stage 1, receipt curation and packaging:** receipt-library-curation-and-packaging-ja selects Track A (Workflow Run Receipt Mode) or Track B (Customer Case Study Proof Mode) and builds the side-by-side proof card, NDA-safe template, blank next-time template, and taxonomy tags. HOLD when required evidence for the active track is missing, quotes or metrics were edited/fabricated, permission is unconfirmed, the baseline was handicapped, or the blank next-time template is missing.
   2. **Stage 2, diagram gate (conditional):** diagram-clarity-and-taste-gate-ja checks any comparison chart or diagram in the proof card, with chart honesty and the paired Markdown twin. Skipped when the card has no diagram or chart.
   3. **Stage 3, reader simulation:** output-quality-reader-simulator-ja tests whether corporate marketer readers would trust the proof and try the method. 合格 advances; 要修正 fixes and re-runs; 差し戻し returns to Stage 1.
@@ -657,7 +666,7 @@ RouteRecord
 - **Skill versions:** diagram-clarity-and-taste-gate-ja v1.0.0, manga-page-inspection-ja v1.0.0, output-quality-reader-simulator-ja v1.0.1.
 - **Stage structure:** the proposal lists the three skills side by side. In v6 they run as an intake, two parallel visual tracks, and one combined visual+text reader gate (using `output-quality-reader-simulator-ja` v1.0.1 Visual/Manga Explainer Intake Mode), so every adjacent pair still has a contract.
 - **Ordered stages:**
-  0. **Entry and intake:** RouteRecord with matched_row 10I or E16. Required facts: the approved source explanation, the rendered diagram or manga pages, the target channel, and the format in scope (diagram, manga, or both). When only text exists and no rendered images are supplied, hold and route through the explicit upstream creation bridge (create and render the visual asset first, then re-enter Stage 0).
+  0. **Entry, brand context load, and intake:** RouteRecord with matched_row 10I or E16. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model check when inspecting brand explainers); if missing, record the gap and escalate to C2 (E18). Required facts: the approved source explanation, the rendered diagram or manga pages, the target channel, and the format in scope (diagram, manga, or both). When only text exists and no rendered images are supplied, hold and route through the explicit upstream creation bridge (create and render the visual asset first, then re-enter Stage 0).
   1. **Stage 1, format split:** record which tracks run. Stage 2a runs when a diagram or chart is in scope. Stage 2b runs when manga pages are in scope. Both run when both are in scope.
   2. **Stage 2a, diagram track:** diagram-clarity-and-taste-gate-ja checks takeaway clarity, complexity budget, connectors, Japanese label legibility, taste, chart honesty, and the paired Markdown twin. PASS advances; FIX REQUIRED returns the ordered edits for re-rendering.
   3. **Stage 2b, manga track:** manga-page-inspection-ja inspects every rendered page for right-to-left flow, lettering, speaker tails, continuity, and educational payoff. PASS advances; RETAKE / FIX REQUIRED returns lettering fixes or full-page retakes.
@@ -700,6 +709,38 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 - **Readiness rule:** only a locked one-page-memo whose readiness verdict is READY FOR DECISION MEETING or READY FOR BOSS-AGREEMENT-KIT ATTACHMENT becomes a formal deck. A provisional preview or HOLD memo yields only a bannered provisional deck skeleton, and formal ringi use waits for memo lock.
 - **Chain placement:** C1 decision exit (post-approval), C9 approval and negotiation gate, C11 results and budget defense. C13, C14, and C15 use the same pair whenever their exit packs go to an executive meeting as slides.
 
+## 4B. Canonical Living-Doc Persistence, Delta Protocol, and Dependency Cascade (v6.1)
+
+### 4B.1 Canonical Living-Doc Registry (8-Doc Set)
+
+| Living doc | Contents | Producer |
+|---|---|---|
+| `strategy-and-target-lock.md` | locked target audience, positioning, offer, constraints | C1 |
+| `brand-holotype-lock.md` | Brand Holotype Model Markdown twin, paired with the rendered PNG | C2 |
+| `pfm-lock.md` | locked Perception Flow Model sheet | C2 (`perception-flow`) |
+| `brand-voice-lock.md` | locked Voice Card | `voice-system-builder` (C6 Stage 3 or C2 exit) |
+| `cep-map-lock.md` | Category Entry Points map | C2 (`category-entry-points`) |
+| `evidence-and-customer-bank.md` | verified customer quotes, objections, research facts | C1 research stages |
+| `pricing-and-economics-lock.md` | pricing, CAC, LTV, payback guardrails | C8 |
+| `kpi-and-decision-journal.md` | North Star, KPI tree, kill criteria, dated decisions | C11 |
+
+Storage rule: save each doc in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory. The rule is tool-agnostic and names no specific software vendor.
+
+### 4B.2 Load -> Detect Delta -> Versioned Update Protocol
+
+When the user provides new relevant input (audience nuance, Perception Flow Model stage change, voice correction, new verified evidence, or pricing change), load the active canonical living doc (such as `strategy-and-target-lock.md`, `brand-holotype-lock.md`, `pfm-lock.md`, or `brand-voice-lock.md`), detect the delta against the loaded doc, and write or propose a dated versioned update stating what changed, why, and the effective date while preserving prior decision history instead of silently overwriting.
+
+### 4B.3 Canonical Living-Doc Dependency Graph and Cascade Prompt
+
+| Changed canonical doc | Flags downstream dependents |
+|---|---|
+| `strategy-and-target-lock.md` | `ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, `monthly-marketing-calendar` |
+| `brand-holotype-lock.md` | `pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, `social-execution-packet-spec` |
+| `pfm-lock.md` | `content-type-optimizer`, `monthly-marketing-calendar`, `social-execution-packet-spec` |
+| `cep-map-lock.md` | `content-type-optimizer`, `monthly-marketing-calendar`, `social-execution-packet-spec` |
+
+Cascade behavior: detect the delta, show the exact list of existing dependent canonical outputs from the dependency graph above, and ask which ones to cascade-update now. Apply dated versioned updates to approved docs. Mark each deferred dependent doc `STALE (upstream <doc> changed YYYY-MM-DD)` so no downstream skill silently mixes an updated target with a stale Brand Holotype Model, Perception Flow Model, or Voice Card.
+
 ## 5. Coverage check
 
 | In-house corporate marketer problem | Route |
@@ -739,7 +780,7 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 
 Status values: **Unverified**, **Meta-Audited** (V1 and V2 passed), **Dry-Run Verified** (V1, V2, V3 passed), **Production Ready** (Dry-Run Verified and every skill on the path merged to main).
 
-- **V1:** meta-process-rebuild v1.1.0 Step 0 skill gate and Steps 1 to 5.
+- **V1:** Step 0 skill-first gate and Steps 1 to 5 process verification.
 - **V2:** every adjacent pair has a HandoffContract (Section 7.1); upstream fields satisfy downstream inputs; reject routes are named and have a supplier.
 - **V3:** run the chain end to end from the router on its Section 8 scenario. Pass conditions: router selects the intended chain; every stage loads and executes its named skill with slug and version; every handoff passes; exit artifact matches the exit gate and the next chain is named; aid_doc_check.py v2.0 exits 0; no [MISSING] or [PLANNED] skill on the path.
 - **Clarification:** a dry-run scenario that supplies no records may add a fact return packet, provided the packet is labelled as test-case data and is never presented as a real company's records. The packet tests the intake return loop; it does not replace a later run on real records.
@@ -766,11 +807,11 @@ HandoffContract
 | Chain | Entry artifact (required fields) | Exit artifact (required fields) | Hands to |
 |---|---|---|---|
 | C1 | RouteRecord (problem_as_stated, facts, cynefin_domain, confused_components, binding_level, signals, matched_row, stage_0s_required), plus intake fact sheet when R3 ran, plus SoloMarketerCapacityRecord when Stage 0S ran | StrategyDecisionRecord (root_problem, governing_assumption, leverage_level, market_diagnosis, strategy_kernel, decision_roles, risk_economics_record, dq_verdict, owner_approval, journal_entry, kill_criteria) | C2 to C8 or C13 to C15 by intervention area, or C11; executive deck through Section 4A.2 |
-| C2 | StrategyDecisionRecord or RouteRecord with brand problem known, buyer and reputation evidence | BrandDefinitionPack (holotype_sheet, holotype_check, positioning_statement, mantra, parity_difference, architecture, entry_points, journal_entry) | C5, C6, C11 |
+| C2 | StrategyDecisionRecord, `strategy_and_target_lock` (`strategy-and-target-lock.md`), RouteRecord with brand problem known, buyer and reputation evidence | BrandDefinitionPack (holotype_sheet, holotype_check, positioning_statement, mantra, parity_difference, architecture, entry_points, journal_entry) | C5, C6, C11 |
 | C3 | RouteRecord with funnel problem known, trusted step numbers | BottleneckReport (binding_step, evidence, fix_spec, test_plan, measure, kill_criteria) | C11, C8 |
 | C4 | RouteRecord with new offer, adjacency facts | LaunchDecisionMemo (demand_evidence, validation_result, economics, pr_faq, dq_verdict, owner_approval, rollback_plan, kill_criteria) | C5, C6, C11 |
 | C5 | Approved strategy hand (decision line, perceptions, gap, approval) | CampaignPack (brief, plan_layer, tested_creative, finished_assets, budget, media_plan, launch_record, journal_entry) | C11 |
-| C6 | Approved strategy, audience, voice inputs, baseline demand | ContentEnginePack (content_types, voice_system, calendar, checked_articles, distribution_set, measures, journal_entry) | C11 |
+| C6 | Approved strategy (`strategy-and-target-lock.md`), audience, `brand_holotype_lock` (`brand-holotype-lock.md`), `brand_voice_lock` (`brand-voice-lock.md`), baseline demand | ContentEnginePack (content_types, voice_system, calendar, checked_articles, distribution_set, measures, journal_entry) | C11 |
 | C7 | Customer and renewal records, L5 confirmed | RetentionPlan (segments, churn_causes, cohort_payback, loop_design, renewal_pack, dq_verdict, owner_approval, journal_entry) | C11, C8 |
 | C8 | Price and discount data, cost data, L2 confirmed | PricingDecisionRecord (leakage_map, price_range, tier_design, economics, dq_verdict, rollback_plan, owner_approval, kill_criteria) | C5, C6, C11 |
 | C9 | Proposal or quote, owner's strategy statement | AuditVerdict (verdict, question_list, budget_reading, mandate, dq_verdict, internal_case, owner_decision, journal_entry) | C5, C1, C11 |

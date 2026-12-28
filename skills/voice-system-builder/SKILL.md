@@ -1,7 +1,7 @@
 ---
 name: voice-system-builder
 legacy_id: voice-system-builder
-version: "1.0.1"
+version: "1.0.2"
 description: "Engineer a testable brand voice and writing-style system for any brand or in-house marketing team: six explicit parameters, a 5+1 strategy-aligned golden corpus, a 100-point rubric, blind cold testing, and a 2 to 4 week closed-loop upgrade cycle."
 ---
 
@@ -100,3 +100,12 @@ New version beside old, never shorter. Every version bump records what recurring
 
 ## Procedure
 Lock strategy, audience, CEPs, exclusions, and surfaces (Field 1); lock all six testable parameters before touching examples (Field 2); assemble or gap-flag the 5+1 strategy-aligned golden corpus and negative counter-example pair (Field 3); set the 100-point rubric and 85/100 threshold (Field 4); run the blind cold test with a fresh session and non-maker review (Field 5); install the 2 to 4 week closed-loop feedback cadence (Field 6); run the F4 self-check.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`brand-voice-lock.md`):** Save the locked Voice Card to `brand-voice-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `brand-voice-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `brand-voice-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+## Changelog
+
+- v1.0.2 (2026-12-29): Added Canonical Living-Doc Exit Save (`brand-voice-lock.md`) and Load -> Detect Delta -> Versioned Update contract.
