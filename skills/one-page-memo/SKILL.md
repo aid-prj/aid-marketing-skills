@@ -1,0 +1,164 @@
+---
+name: one-page-memo
+version: "1.0.0"
+description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval and Chain C9 agency/budget ringi gates. Strictly model-agnostic and tool-agnostic."
+---
+
+# One-Page Memo (FICC Persuasion Architecture)
+
+## F1 Header block
+Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Scope statement: this skill produces only the ten-field One-Page Memo Record specified at F3 (recipient understanding profile, curiosity-calibrated title, proposal purpose distinct from downstream campaign goals, three-beat problem framing, action-before-result one-phrase solution, concern neutralization inside the tolerable range, making refusal irrational, concrete on-the-spot agreement mechanism, standalone one-page text memo with the Text-First Slide Gate, and Chain C1 / Chain C9 handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It replaces generic five-section memo templates with the 2016 FICC persuasion sequence. It does not perform upstream root-problem diagnosis (Chain C1), audit external vendor claims or quotes (Chain C9 `quote-and-proposal-audit`), replace the named decider, or generate slide decks before the one-page text memo is locked. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+
+## F2 Source pin and evidence discipline
+- Primary source: [SOURCE] FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/ (published 2016-03-04). Grounded directly in the five attitude-shift stages, the eight-part persuasion sequence, and the text-first pre-slide rule.
+- Corporate Production Layer: [AID] Chain C1 (strategy approval gate) and Chain C9 (agency/budget proposal and internal ringi gate) handoff contracts, coordination with `rapid-daci-decision-roles` and `boss-agreement-kit`, anti-fabrication rules, and the Delivered-Sheet Gate (2026-12-28).
+- Tool and model neutrality rule: every writing, structuring, and verification rule applies to the persuasion logic and supplied business facts, never to a named AI model or vendor.
+- Evidence labels: [SUPPLIED] verified internal facts, approved strategy records, audited vendor numbers, or prior recipient statements/briefs from `corporate-marketing-intake` or upstream chain outputs with source and date; [SOURCE] FICC (2016) persuasion sequence and rules; [AID] corporate chain wiring and quality gates.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし or 要確認), never invented. Never fabricate WOW Facts, cost-of-inaction projections, ROI simulations, precedents, or prior quotes from the decision-maker.
+
+## F3 MANDATORY OUTPUT RULES
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. Recipient understanding profile (提案相手の理解: no universal template):
+- Identify the exact decision-maker (role/title, decision scope, and named Approver/Decider from `rapid-daci-decision-roles` when available).
+- Record both sides of the decision-maker's acceptance criteria from [SUPPLIED] facts (marking missing items "not supplied"):
+  1. **Logical criteria**: KPIs, financial thresholds, ROI expectations, governance or risk rules, and objective proof standards.
+  2. **Emotional and sensory priorities**: what builds trust or triggers friction, preferred tone and directness, domain/terminology literacy level, and personal or departmental priorities.
+- State the calibration rules for this specific recipient: tone, terminology translation level, proof points to emphasize, and which of the five attitude-shift stages carries the greatest weight. Never apply a one-size-fits-all template.
+
+Field 2. Curiosity-calibrated title (提案のタイトル):
+- Write one concise title that embeds the recipient's core priority, sets clear expectation for the topic, and intentionally leaves a measured information gap to spark curiosity before the meeting begins.
+- Do not dump the full solution, budget, or conclusion into the title.
+
+Field 3. Purpose of the proposal itself (提案の目的):
+- Define the exact decision requested from the recipient right now (for example: project budget approval, pilot go-ahead, strategy scope lock, or agency mandate sign-off).
+- Keep this strictly distinct from the downstream campaign, marketing, or sales goal (for example, "プロジェクト予算の承認" rather than "売り上げ目標の達成").
+- State the resulting **content filter**: what evidence MUST be included to enable this specific decision (for example, ROI simulation and cost ceiling for budget approval) and what material MUST be excluded as noise (for example, promotional visuals at a budget-approval gate).
+
+Field 4. Three-beat problem framing (問題の提起):
+Frame the problem in three exact sequential beats so the recipient recognizes the proposal as the solution to their own problem:
+- **(a) WOW Fact (驚きの事実)**: one objective fact combining **novelty** (情報の新規性) and **awareness-triggering context** (気付きを与える文脈) from [SUPPLIED] evidence so the recipient notices the problem themselves. A bare statistic without comparative or causal context fails this gate.
+- **(b) Cost of Inaction (放置した場合の客観的結果)**: objective, verifiable consequences if nothing changes, demonstrating why the recipient's own stated goal becomes unattainable or severely compromised under the status quo.
+- **(c) External Opportunity Window (外的要因による再現不可能な機会)**: an irreproducible external shift (technology change, market shift, competitor move, or regulatory shift) creating genuine urgency so acting now is understood as avoiding an irreversible loss rather than chasing a nice-to-have gain.
+
+Field 5. One-phrase solution, Action-Before-Result (解決法の定義):
+- Express the solution in one simple phrase strictly in **Action-Before-Result** order: "Do X to achieve Y" (「◯◯を行い、◯◯を達成する」).
+- Hard constraint: NEVER write Result-Before-Action. Stating the result first invites the recipient to picture a different method and leaves lingering friction when the proposed method is revealed.
+
+Field 6. Neutralizing concerns into the tolerable range (不安要素の払拭):
+- Before drafting the memo body, list every foreseeable concern the recipient may hold across **scheme/scope, estimated cost, schedule, staffing/structure, and operational or reputational risk**.
+- Reframe each concern inside the recipient's **tolerable range (許容範囲内)** so no valid reason to reject remains:
+  - Beside **cost**: present expected return or expected cost reduction from [SUPPLIED] figures (or write "not supplied" if unverified).
+  - Beside **schedule**: explain the specific risk avoided by allocating sufficient time.
+  - Beside **trade-offs or disadvantages**: acknowledge them honestly and show why benefits outweigh disadvantages and why this option is the strongest among realistic alternatives.
+
+Field 7. Making refusal irrational (拒否の不合理化):
+- Anchor the proposal directly to the recipient's own prior words or directives: cite exact supplied passages from orientation briefs, interview notes, meeting minutes, or stated company objectives.
+- Reinforce with comparable precedent (a verified success case using a similar scheme) and economic math / return simulation where [SUPPLIED] (never fabricated; mark absent items "not supplied").
+- Tailor which anchor is emphasized to the recipient profile in Field 1 (no fixed boilerplate).
+
+Field 8. Securing concrete agreement on the spot (同意の獲得):
+- Close with an explicit immediate commitment mechanism to prevent passive deferral (先延ばし). Choose the mechanism(s) best suited to the proposal's scale and decision context:
+  1. **Timed small immediate task**: ask for a low-friction action executable on the spot with a clear deadline (for example, assigning a named point person by a specific date) to regain momentum.
+  2. **All-yes option set**: offer multiple participation choices that all advance the proposal (for example: attend the working meeting / join remotely / skip attendance and receive minutes), so declining requires the recipient to invent a fourth option.
+  3. **Objective branching criteria (for multi-option proposals)**: NEVER ask a subjective preference question ("Do you like Option A or Option B?"). Split options strictly along the missing objective information held by the recipient so the recipient makes a logical, goal-optimal choice.
+  4. **Conditional small-scale pilot (for large proposals)**: propose a bounded small-scale pilot with pre-agreed pass criteria that automatically authorize full rollout once met.
+
+Field 9. Standalone one-page text memo and Text-First Slide Gate (テキスト先行の1ページメモ):
+- Produce the complete, standalone, copy-ready one-page text memo assembling Fields 2 through 8 in exact persuasion order (Japanese target: approximately 800 to 1,200 characters, strictly fitting one page; zero internal IDs, zero evidence tags, zero builder notes).
+- **Text-First Slide Gate (mandatory rule)**: lock this one-page text persuasion flow BEFORE opening any slide software. Only after the text flow is approved may slide production begin, by defining for each slide (a) the exact information to convey and (b) the intended impression.
+
+Field 10. Chain C1 / Chain C9 handoff contract and readiness verdict:
+- **Chain C1 (Strategy Approval Gate)**:
+  - Inbound: verified root-problem diagnosis, locked strategic direction and trade-offs from Chain C1, plus verified organizational facts from `corporate-marketing-intake`.
+  - Outbound: pass the locked One-Page Memo to `rapid-daci-decision-roles` (confirming Decider/Approver) and `boss-agreement-kit` (when an A4 meeting paper or implementation appendix is needed alongside the persuasion memo), then upon owner approval to `decision-journal-and-kill-criteria` before E8 execution handoff to Chains C2 to C8.
+  - Guard: if the upstream strategy is unverified or contradictory, issue `HOLD` and return to Chain C1 diagnosis.
+- **Chain C9 (Agency, Vendor, Budget and Proposal Audit / Internal Ringi Gate)**:
+  - Inbound: verified findings from `quote-and-proposal-audit` (including the Stage 4 Vendor Claim Verification Record), budget/credibility checks (`objective-and-task-budgeting`, `investment-memo`), and `corporate-marketing-intake`.
+  - Outbound: coordinate with `rapid-daci-decision-roles` and `boss-agreement-kit` at Chain C9 Stage 5 (Roles and Mandate Lock before negotiation) so internal ringi/budget approval locks budget ceiling, red lines, and mandate before external `negotiation`.
+  - Guard: if the proposal assumes an unverified strategy, fire escalation **E5** to Chain C1 and hold sign-off.
+- **Readiness verdict** (select exactly one):
+  - `READY FOR DECISION MEETING`: all eight FICC beats are grounded in verified [SUPPLIED] facts and the one-page text memo is locked.
+  - `READY FOR BOSS-AGREEMENT-KIT PACKAGING`: persuasion flow is locked and ready to wrap into an A4 meeting sheet or implementation appendix via `boss-agreement-kit`.
+  - `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`: list exact missing facts to return to `corporate-marketing-intake` or upstream Chain C1 / Chain C9 stage.
+
+Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; AID Corporate Production Layer v1.0.0 (2026-12-28).
+<!-- END OUTPUT SPEC -->
+
+## F4 Stop-and-ask and escalation gates
+- Missing recipient profile (no named decider role or criteria): stop and request the decider's role, logical criteria, and key concerns via `corporate-marketing-intake` before finalizing Field 1.
+- Missing WOW Fact, Cost of Inaction, or verified economic numbers: mark as "not supplied" (要確認) and issue `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`; never invent statistics, precedents, or quotes.
+- Result-Before-Action violation in Field 5: rewrite immediately into strict Action-Before-Result ("Do X to achieve Y" / 「◯◯を行い、◯◯を達成する」) before release.
+- Subjective A-vs-B preference question in Field 8: reject and replace with objective branching criteria tied to the missing information needed for the goal.
+- Slide-first request ("skip the memo and make PowerPoint slides"): enforce the Text-First Slide Gate; lock the one-page text memo first.
+- Unverified strategy discovered while drafting a C9 ringi or budget memo: fire **E5** to Chain C1 and hold approval.
+- Live crisis interrupting an approval cycle: fire **E2** to Chain C10, logging `paused_chain` and `paused_stage`.
+
+## F5 Exclusions
+- Not a generic five-section corporate memo template; always follows the 2016 FICC eight-part persuasion sequence.
+- Never invents facts, market numbers, ROI simulations, case studies, or prior executive quotes.
+- Never produces slide decks, visuals, or creative mockups before the one-page text memo is locked, and excludes visuals when the proposal purpose is purely financial or governance approval.
+- Never makes the decision on behalf of the approver; the named decider decides.
+- Strictly model-agnostic and tool-agnostic: never names, compares, or recommends specific AI models or software vendors.
+
+## F6 Corporate Production Layer additions (v1.0.0)
+- Adds the v1.0.0 Corporate Production Layer on top of the 2016 FICC primary source:
+  1. Deterministic Chain C1 (strategy approval gate) and Chain C9 (agency/budget/ringi gate) inbound and outbound handoff contracts in Field 10.
+  2. Explicit coordination with `rapid-daci-decision-roles`, `boss-agreement-kit`, `quote-and-proposal-audit`, `corporate-marketing-intake`, and `decision-journal-and-kill-criteria`.
+  3. Hard Text-First Slide Gate in Field 9 and strict anti-fabrication discipline in F2/F4.
+  4. Four-condition Delivered-Sheet Gate at F9 for optional visual summary cards.
+
+## F7 Output packaging
+Deliver the response in three clean parts:
+- ① **Plain executive summary (Japanese)**: 3 to 5 lines stating the recipient, exact decision requested, one-phrase Action-Before-Result solution, and readiness verdict.
+- ② **One-Page Memo Record**: all ten fields from F3 in exact order, including the standalone copy-ready one-page text memo in Field 9 and the exact F3 credit line at the end.
+- ③ **Immediate next action**: one concrete step (for example: review and lock the one-page text memo before slide mapping, hand to `boss-agreement-kit` for ringi packaging, or collect the listed missing facts).
+
+## F8 Plain explanation layer (chartered)
+Why this order works for busy corporate marketers:
+- **相手の理解が先、ひな型は存在しない**: 論理だけでも感情だけでも決裁は通りません。相手の重視点と用語リテラシーに合わせて中身と口調を調整します。
+- **「提案の目的」は「施策の目標」と別物**: 「売上を伸ばす」ではなく「予算を承認してもらう」など、今この場で相手にしてほしい行動を定義すると、載せるべき数字と省くべき資料が自然に決まります。
+- **解決策は必ず「行動 -> 結果」の順**: 結果を先に言うと相手が別の手段を思い浮かべて違和感が生まれます。「◯◯を行い、◯◯を達成する」の順で言い切ります。
+- **スライドを作る前に1ページのテキストで流れを固定する**: テキストで説得の順序が通ってから、各スライドで伝える情報と印象を定義して資料化に進みます。
+
+## F9 Quality gates and Delivered-Sheet Gate
+Before releasing any output, verify every gate:
+- All ten F3 fields are present in exact order, with zero fabricated facts, numbers, quotes, or precedents.
+- Field 3 clearly separates the proposal's immediate decision purpose from the downstream campaign/sales goal.
+- Field 4 contains all three beats: WOW Fact (novelty + context), Cost of Inaction, and External Opportunity Window.
+- Field 5 is strictly Action-Before-Result (「◯◯を行い、◯◯を達成する」).
+- Field 6 pairs each concern (cost, schedule, risk) with a tolerable-range counterweight.
+- Field 7 anchors to the recipient's own supplied statements/briefs or explicitly marks missing anchors "not supplied".
+- Field 8 closes with a concrete on-the-spot agreement mechanism and zero subjective A-vs-B preference asks.
+- Field 9 enforces the Text-First Slide Gate and contains a clean, standalone one-page text memo.
+- **Delivered-Sheet Gate** (whenever a visual summary card or delivered sheet is produced alongside the memo):
+  1. Visual hierarchy fits one clean sheet with readable Japanese text and zero clipping or overlap.
+  2. Exact locked palette: `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
+  3. Zero internal skill IDs, evidence labels, or builder commentary on the delivered sheet.
+  4. **Resolved facts only / zero open unknowns on delivered sheet**: every figure, owner, and decision item shown on a delivered sheet is resolved and verified; unresolved items stay in the working `HOLD` list until verified.
+- Terminal PNG image gate (when a visual summary card is requested): the PNG exists on disk and passes visual inspection; if rendering fails, stop and report `BLOCKED/INCOMPLETE`.
+
+## F10 Test hooks
+- T1 (Chain C1 strategy approval memo): Approved root-problem diagnosis and strategy trade-offs arrive from Chain C1 -> Fields 1 to 9 build a tailored one-page text memo with Action-Before-Result solution and timed pilot/approval ask; Field 10 hands to `rapid-daci-decision-roles` and `boss-agreement-kit`, then `decision-journal-and-kill-criteria` before E8 execution.
+- T2 (Chain C9 agency/budget ringi gate): `quote-and-proposal-audit` (with Stage 4 Vendor Claim Verification Record) and `objective-and-task-budgeting` arrive -> Field 3 sets purpose to internal budget/mandate approval (excluding creative visuals), Field 6 neutralizes cost/schedule risk into the tolerable range, Field 10 locks mandate with `rapid-daci-decision-roles` and `boss-agreement-kit` before external `negotiation`.
+- T3 (Order & option discipline): Draft input states "Achieve 20% growth by launching X" and asks "Do you prefer Agency A or Agency B?" -> Field 5 rewrites strictly to "Launch X to achieve 20% growth" (Action-Before-Result), and Field 8 replaces subjective preference with objective branching criteria tied to missing decision information.
+- T4 (Missing evidence / unverified strategy): Requester asks for a budget ringi memo with zero verified baseline data and an unverified strategy -> Field 4 and Field 6 mark missing facts "not supplied", Field 10 issues `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` and fires E5 to Chain C1.
+- T5 (Slide-first request): Requester asks to build a 15-slide presentation deck immediately -> F4 and Field 9 enforce the Text-First Slide Gate, locking the one-page text persuasion memo before slide mapping.
+
+## F11 No leakage
+Internal tags, rule numbers, skill IDs, evidence status labels, and builder commentary never appear in ①, ③, the Field 9 standalone one-page text memo, or any delivered PNG sheet. Canonical skill slugs appear in ② only where Field 1, Field 10, or F4/F6 handoff contracts require them.
+
+## F12 Custody
+Every change is saved as a new version beside the old, never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized whenever IDs or slugs are added or changed, with zero duplicate IDs or slugs.
+
+## Procedure
+1. Read verified inputs from `corporate-marketing-intake` and the upstream chain (Chain C1 strategy outputs or Chain C9 `quote-and-proposal-audit` + budget checks). If strategy is unverified in a C9 case, fire E5 to Chain C1 and hold.
+2. Build Field 1 (Recipient Understanding Profile): map logical criteria, emotional/sensory priorities, terminology literacy, and tone calibration without using a fixed template.
+3. Draft Field 2 (Curiosity-Calibrated Title) and Field 3 (Proposal Purpose strictly distinct from downstream campaign goals, plus content inclusion/exclusion filter).
+4. Construct Field 4 (Three-Beat Problem Framing): (a) WOW Fact (novelty + context), (b) Cost of Inaction, and (c) External Opportunity Window, strictly from [SUPPLIED] facts.
+5. Write Field 5 (One-Phrase Solution) strictly in Action-Before-Result order (「◯◯を行い、◯◯を達成する」).
+6. List all foreseeable cost, schedule, scope, and risk concerns in Field 6 and pair each with a tolerable-range counterweight.
+7. Build Field 7 (Making Refusal Irrational) from the recipient's own prior statements/briefs, comparable precedent, and supplied economic math.
+8. Select the concrete on-the-spot agreement mechanism in Field 8 (timed small task, all-yes option set, objective branching criteria, or conditional small-scale pilot).
+9. Assemble the standalone one-page text memo in Field 9 and enforce the Text-First Slide Gate before any slide work.
+10. Complete Field 10 (Chain C1 / Chain C9 handoff contract and readiness verdict), run every F9 quality gate, and package the output per F7.
