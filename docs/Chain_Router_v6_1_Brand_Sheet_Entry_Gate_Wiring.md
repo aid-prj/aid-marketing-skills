@@ -352,8 +352,7 @@ Unverified. A C5 dry run with the Section 9 scenario (no brand sheet: HOLD, no d
 
 ## Skills Executed
 
-- `skill-to-chain-expansion-audit` v1.0.1: merge-trigger audit of PR #71; decision EXISTING CHAIN UPGRADE PROPOSED; nine inclusion checks scored in Section 10.
-- `workflow-creative` v0.4.8 on main (brand-sheet rule from v0.4.7, PR #71): Required Evidence Input #5 quoted and wired as the C5 Stage 4 entry check.
-- `brand-holotype` v1.21.5 and `brand-holotype-check` v0.1.6: named as the C2 Stage 5 fail route.
-- `decision-research-readiness-gate` v1.0.1: boundary noted; a missing required input still returns HOLD: Research Required.
-- Mechanical checks: public-repository boundary read of this file for organization-specific overlays, internal repository names, and vendor, model, or tool names.
+- `skill-to-chain-expansion-audit` v1.0.1, aid-marketing-skills: PASS: merge-trigger audit of PR #71; decision EXISTING CHAIN UPGRADE PROPOSED; nine inclusion checks scored in Section 10.
+- `workflow-creative` v0.4.8, aid-marketing-skills: PASS: Required Evidence Input #5 quoted from main (brand-sheet rule landed in v0.4.7, PR #71) and wired as the C5 Stage 4 entry check.
+- `decision-research-readiness-gate` v1.0.1, aid-marketing-skills: GO: audit evidence E1 (router v6 on main), E2 (skill inventory on main), E3 (PR #71 change set), and E7 (open pull request list) read from current repository state on 2026-12-29.
+- Mechanical checks: aid_doc_check.py with the public repository boundary rule, and aid_release_gate.py as a doc deliverable, both run on this file before the pull request.
