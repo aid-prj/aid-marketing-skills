@@ -1,7 +1,7 @@
 ---
 name: internal-brand-penetration-measurement
 legacy_id: internal-brand-penetration-measurement
-version: "1.0.0"
+version: "1.0.1"
 description: "Designs an internal brand penetration measurement system built on the Empathy x Action 2x2 State Grid, including a 5-to-10-minute anonymous employee pulse survey, segment readout template, quarterly action rules, and outer-brand alignment handoff."
 ---
 
@@ -20,6 +20,18 @@ description: "Designs an internal brand penetration measurement system built on 
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Survey administration, anonymity governance, sensitive department feedback sessions, and executive follow-up commitments must be managed by people inside the organization; this skill provides the KPI design, questionnaire, and readout/decision templates.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Internal Brand Penetration Measurement (社内ブランド浸透度測定・共感×行動グリッド設計)** (`internal-brand-penetration-measurement`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Designs an internal brand penetration measurement system built on the Empathy x Action 2x2 State Grid, including a 5-to-10-minute anonymous employee pulse survey, segment...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

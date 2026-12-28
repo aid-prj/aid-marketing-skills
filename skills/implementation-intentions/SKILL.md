@@ -1,18 +1,29 @@
 ---
 name: implementation-intentions
-legacy_id: FW-JO-020
-version: "0.1.5"
+version: "0.1.6"
 description: "Turn a good intention into an if-then plan, after Gollwitzer and Sheeran: when this situation comes, I will do this. Use to help customers or staff follow through on something they already want to do."
 ---
 
 # Implementation Intentions
 
 ## F1 Header block
-FW ID: FW-JO-020 | Framework: Implementation Intentions | Author credit: Gollwitzer, P. M., and Gollwitzer, P. M., and Sheeran, P., in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-JO-020 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: implementation-intentions | Framework: Implementation Intentions | Author credit: Gollwitzer, P. M., and Gollwitzer, P. M., and Sheeran, P., in the exact credit line at F3 | Skill version: v0.1.4 | Master: implementation-intentions Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Implementation Intentions plan, quality check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as plan-writing and checking steps.
 
 ## F2 Source pin
 Pin: Gollwitzer (1999), American Psychologist 54(7), pp. 493-503, verified first-hand; Gollwitzer and Sheeran (2006), Advances in Experimental Social Psychology 38, pp. 69-119, abstract read and cross-checked, effect size as that paper reports it. Labels: [A] primary, [S] secondary cross-check, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Implementation Intentions** (`implementation-intentions`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Turn a good intention into an if-then plan, after Gollwitzer and Sheeran: when this situation comes, I will do this. Use to help customers or staff follow through on something...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -62,7 +73,7 @@ New version beside old, never shorter. Master Index not edited.
 ## Procedure
 Master section 7 order: fix the goal intention, name the critical situation, name the response, state the if-then plan, run the quality checks, record follow-through and decide.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+Fix note, 2026-12-21 (fidelity fix track 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
 ---
 
 ## Version note (2026-12-27)
@@ -71,7 +82,7 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `implementation-intentions` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** If-then plans (implementation intentions) / 実行意図（イフ・ゼン・プラン）

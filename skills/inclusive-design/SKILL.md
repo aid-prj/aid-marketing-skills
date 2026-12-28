@@ -1,7 +1,6 @@
 ---
 name: inclusive-design
-legacy_id: FW-OP-012
-version: "0.1.5"
+version: "0.1.6"
 description: "Review one interaction for people it shuts out, permanently, temporarily or in a situation, after Microsoft's inclusive design, and choose what to mend. Use for websites, shops, forms and packages."
 ---
 
@@ -9,11 +8,23 @@ description: "Review one interaction for people it shuts out, permanently, tempo
 
 ## F1 Header block
 
-FW ID: FW-OP-012. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.4. Master: FW-OP-012 Master v1.0 (2026-12-20);
+Canonical slug: inclusive-design. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.4. Master: inclusive-design Master v1.0 (2026-12-20);
 
 ## F2 Source pin
 
 Exact source: Microsoft Design, "Inclusive" (the Inclusive 101 Guidebook), part of Inclusive: A Microsoft Design Toolkit, © Microsoft 2016, CC BY-NC-ND, read in full in the lane. Evidence labels: [A] the pinned guidebook; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] local design choice. Every sourced rule in the Master carries a page locator. Absent evidence is written "not supplied", never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Inclusive Design (Microsoft)** (`inclusive-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Review one interaction for people it shuts out, permanently, temporarily or in a situation, after Microsoft's inclusive design, and choose what to mend. Use for websites,...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -97,7 +108,7 @@ EL1 Mismatch at the interaction. EL2 The maker's own body and senses taken as th
 
 ## Changelog
 
-v0.1.0, 2026-12-20, another reader: first build from FW-OP-012 Master v1.0.
+v0.1.0, 2026-12-20, another reader: first build from inclusive-design Master v1.0.
 
 ## Version v0.1.3, 2026-12-24 (the guidebook's own words taken out)
 
@@ -114,7 +125,7 @@ What stayed: the method, its three principles and the names of its parts, every 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `inclusive-design` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Inclusive design / インクルーシブデザイン

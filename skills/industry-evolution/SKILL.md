@@ -1,25 +1,36 @@
 ---
 name: industry-evolution
-legacy_id: FW-DIA-012
-version: "0.1.4"
-description: "Forecast how an industry's structure may change, after chapter 8 of Porter's Competitive Strategy, and list the signs to watch. Use for questions about where a trade is heading. For how profit is shared today, use FW-DIA-001."
+version: "0.1.5"
+description: "Forecast how an industry's structure may change, after chapter 8 of Porter's Competitive Strategy, and list the signs to watch. Use for questions about where a trade is heading. For how profit is shared today, use industry-evolution."
 ---
 
 # Industry Evolution
 
 ## F1 Header block
-- Framework ID: FW-DIA-012
+- Framework ID: industry-evolution
 - Framework name: Industry Evolution (Porter)
 - Author credit: 出典：産業の進化の分析（Porter『Competitive Strategy』第8章）の方法に基づく。原典（Free Press版）を所持し、内容は原典による。
 - Skill version: v0.1.4
-- Master: FW-DIA-012 Master v1.0, settled 2026-12-21; Drive Doc ID recorded in the build record after upload)
+- Master: industry-evolution Master v1.0, settled 2026-12-21; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
 - Source pin: PRIMARY. Porter, Competitive Strategy (The Free Press; edition with a new introduction, ISBN 0-684-84148-7), Chapter 8, "Industry Evolution", printed pp. 156-188: source-primary-chapter8-archive.txt (paginated scan OCR of the identified edition; duplicates printed p. 170, omits printed p. 171), source-primary-p171-calibre.txt (printed p. 171 from a corroborated full text copy of the same book, join-verified against the scan at both ends), source-primary-chapter8-calibre.txt (the corroborating full chapter), verification record source-verification-2026-12-21.md. Every framework element carries its printed page locator in the Master, section 3.
 - Evidence labels: every framework element is PRIMARY (the chapter). The fixed fourteen-process order, the eight-field packaging, and the not supplied discipline are [AID] template packaging, marked as such in the Master. Absent evidence is written "not supplied", never filled in. No fact, figure, or direction is ever quoted from memory. Short anchors only are quoted from the chapter; framework content is stated in the Master's own words.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Industry Evolution** (`industry-evolution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Forecast how an industry's structure may change, after chapter 8 of Porter's Competitive Strategy, and list the signs to watch. Use for questions about where a trade is...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-MANDATORY OUTPUT RULES, FW-DIA-012 Industry Evolution. Every run produces exactly these fields, in this order, for one industry and one stated scope:
+MANDATORY OUTPUT RULES, industry-evolution Industry Evolution. Every run produces exactly these fields, in this order, for one industry and one stated scope:
 1. 対象と範囲: the industry as the brief places it, with its boundary as given and never redrawn by this output; the firm viewing it, or "industry view" where no firm is named; the period the facts cover; and the decision this forecast informs. Anything outside that scope is not analyzed.
 2. はじめの構造と、なりうる構造: the industry's present structure from the brief's facts only: mobility and entry barriers, buyer power, supplier power, rivalry, and substitutes, each stated as a supplied fact or "not supplied". Then the range of structures the industry could reach, only where the brief's facts about its technology, product character, and buyers support a range; otherwise "not supplied". No single future structure is named as the forecast, and no structure element is filled from general knowledge.
 3. 進化プロセスの点検: the fourteen processes, in this fixed order: P01 成長の長期変化 (long-run changes in growth), P02 買い手の層の変化 (changes in buyer segments served), P03 買い手の学習 (buyers' learning), P04 不確かさの減少 (reduction of uncertainty), P05 独自ノウハウの広がり (diffusion of proprietary knowledge), P06 経験の蓄積 (accumulation of experience), P07 規模の拡大・縮小 (expansion or contraction in scale), P08 投入コストと為替の変化 (changes in input and currency costs), P09 製品の革新 (product innovation), P10 売り方の革新 (marketing innovation), P11 作り方の革新 (process innovation), P12 隣の業界の構造変化 (structural change in adjacent industries), P13 政府の方針の変化 (government policy change), P14 参入と退出 (entries and exits). For each process, one block carrying: the signal state (a change observed in the brief's facts, with the fact named; or "no signal supplied"; or "not supplied" where the brief gives nothing to judge by); the direction of structural effect, only where a supplied fact supports it (which structural element moves, and up or down); and the counterforce or condition the chapter names for that process, where the brief touches it. A process with no supplied signal is never given a direction, and time passing alone is never a signal.
@@ -119,7 +130,7 @@ P01 成長の長期変化 (growth changes through five external causes: demograp
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `industry-evolution` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Industry evolution / 産業の進化

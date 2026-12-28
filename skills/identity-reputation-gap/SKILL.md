@@ -1,7 +1,7 @@
 ---
 name: identity-reputation-gap
 legacy_id: identity-reputation-gap
-version: "0.1.5"
+version: "0.1.6"
 description: "Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use when outsiders' picture differs from what the owner and staff believe."
 ---
 
@@ -26,6 +26,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - **3-to-4 Plain-Japanese Questions/Turn Cap:** Never dump all 10 diagnostic fields in a single turn. Ask at most **3 to 4 plain-Japanese questions per turn**, starting with the highest-leverage gap (current customer perception vs. intended brand promise).
 - **Missing-Data Skip Cue:** Every question batch must explicitly offer `わからない・未調査（仮置きで進む）` so marketers without full internal culture or employee-relationship surveys can proceed immediately with a labeled provisional hypothesis (`[仮置き]`).
 - **C2 Fast-Track Spine:** Inside Chain C2, default to 1 current-brand read (`identity-reputation-gap` lite pass) + 1 competitive frame + 1 primary positioning skill unless a genuine internal collision triggers multi-framework tie-break in `positioning-conflict-resolution`.
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **de Chernatony, Brand Identity System (Identity to Reputation Gap)** (`identity-reputation-gap`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 <!-- BEGIN OUTPUT SPEC -->
