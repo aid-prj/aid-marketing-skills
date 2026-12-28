@@ -1,7 +1,7 @@
 ---
 name: monthly-marketing-calendar
 legacy_id: monthly-marketing-calendar
-version: "0.3.2"
+version: "0.3.3"
 description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses."
 ---
 
@@ -47,6 +47,18 @@ Core workflow in order:
 Recorded caution from the discovery record: the original practitioner author is a ChatSEO affiliate, the worked example in the source (a fictional website designer for therapists: 19 pieces, one angle, one page, four asks) is fictional, nothing in the source example was published, and only week 1 was run end to end. No month beyond week 1 is presented as proven by the source, and no revenue or inquiry outcome is promised.
 
 Evidence discipline: prompt texts from the source images are not held and are never invented. Buyer words enter BUYER-WORDS.md only verbatim with source URLs or verified internal record locators, or not at all.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Plan a Month of Marketing** (`monthly-marketing-calendar`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate...):
+
+1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
+2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
+3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
+4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

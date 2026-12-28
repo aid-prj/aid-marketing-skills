@@ -1,17 +1,29 @@
 ---
 name: moderation-and-crisis
-legacy_id: SK-S17
-description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use SK-B21."
+legacy_id: this skill
+description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill."
 ---
 
 # Moderation and Crisis Handling
 
 ## F1 Header block
-FW ID: SK-S17 | Framework: Moderation and crisis handling | Author credit: AID Skills Map v0.3 (AID), in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S17 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Moderation and crisis handling | Author credit: AID Skills Map v0.3 (AID), in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field moderation output at F3 (record, classification and escalation check, decision, draft or silence or escalation note, exclusions and holds, next evidence and report). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checks and evidence gathering, and it may name a decision only the owner can make, as the owner's, with later steps gated on it. Standing caveat on the face of the Master: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the external texts the entry names, which are not held.
 
 ## F2 Source pin
 Pin: AID Skills Map v0.3, Part C entry S-17 and its framing lines, read first-hand. Labels: [A] held Map text, [AID] standing rule or local design. Absent evidence: "not supplied". Not held, no rule rests on them: Coombs, Situational Crisis Communication Theory; Difficult Conversations; any B-20 text beyond the Map framing.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Moderation and Crisis Handling** (`moderation-and-crisis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill):
+
+1. **Verified chronological incident fact base**: Timestamped primary logs, screenshots, customer reports, and internal operational records separating confirmed facts from rumor (live / updated within hours).
+2. **Legal, regulatory, and contractual obligation check**: Confirmed disclosure deadlines, liability boundaries, and compliance guidance from legal or leadership (current incident).
+3. **Stakeholder impact and channel-spread assessment**: Verified count and severity of affected customers, active public/media threads, and sentiment trajectory (live / dated today).
+4. **Approved escalation chain and spokesperson authority**: Named incident commander, legal/executive sign-off path, and official response channels (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (timestamped primary-fact verification, legal/compliance boundary check, and live stakeholder-impact assessment). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

@@ -1,18 +1,29 @@
 ---
 name: naming-scout
-legacy_id: FW-CN-016
-version: "0.1.3"
+version: "0.1.4"
 description: "Find a usable name after the Naming Scout workflow: short interview, metaphor territories, rounds of names, a brand filter, then domain and other checks. Use when a name must also be available as a domain or account."
 ---
 
 # Naming Scout
 
-Header: FW ID FW-CN-016. Framework name: Naming Scout. Author credit: Naming Scout v1.0.1, by me-shaon (Ahmed Shamim). Skill version v0.1.2. Master: FW-CN-016 Master v1.0 (settled 2026-12-20, local master.md in this lane; Drive Doc ID recorded in the lane state record after upload).
+Header: FW ID naming-scout. Framework name: Naming Scout. Author credit: Naming Scout v1.0.1, by me-shaon (Ahmed Shamim). Skill version v0.1.2. Master: naming-scout Master v1.0 (settled 2026-12-20, local master.md in this lane; Drive Doc ID recorded in the lane state record after upload).
 Source pin: me-shaon, Naming Scout v1.0.0, GitHub commit 1d733e58b253f39d229bcb007d2482f166bc4f14, MIT License. Held basis: Drive zip E2E7E9_me-shaon-naming-scout.zip, fetched 2026-12-18, copied unchanged. Evidence labels: [P] pinned primary. [AID] prior AID identification record for this exact ID. No secondary sources.
 
 ## Purpose
 
 Run the Naming Scout workflow for one naming brief: interview first, derive metaphor territories, generate in rounds, filter for brand quality before any check, verify only what the chosen clearance profile calls for and only at honest states, then report the answer first. The two halves stay separate: finding good names, and deciding whether a name is usable. Availability is a constraint to be priced, never a naming criterion.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Naming Scout** (`naming-scout`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find a usable name after the Naming Scout workflow: short interview, metaphor territories, rounds of names, a brand filter, then domain and other checks. Use when a name must...):
+
+1. **Parent brand equity and association baseline**: Verified brand-tracking, customer survey, or qualitative association data showing what the parent brand credibly stands for today (dated within 12 months).
+2. **Target extension category and buyer-fit evidence**: Category demand data, buyer overlap evidence, and competitive intensity in the target extension or sub-brand space (dated within 6 months).
+3. **Portfolio revenue, margin, and cannibalization data**: Current SKU/brand-line sales, margin contribution, and cross-purchase overlap from internal sales records (last 4 quarters).
+4. **Operational and trademark/naming constraints**: Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 
@@ -77,7 +88,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CN-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `naming-scout` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Naming Scout / ネーミングスカウト

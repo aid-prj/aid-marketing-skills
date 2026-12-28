@@ -1,19 +1,30 @@
 ---
 name: morioka-4s
-legacy_id: FW-SC-004
-version: "0.1.4"
+version: "0.1.5"
 description: "Test one stated strategy on Tsuyoshi Morioka's four points: selective, sufficient, sustainable and synchronized with the company's strengths. Use as a quick check before resources are committed."
 ---
 
 # Morioka 4S
 
 ## F1 Header block
-FW ID: FW-SC-004 | Framework: Morioka 4S, the four criteria for testing whether a strategy is a good one (Selective, Sufficient, Sustainable, Synchronized) | Author credit: Tsuyoshi Morioka, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: morioka-4s | Framework: Morioka 4S, the four criteria for testing whether a strategy is a good one (Selective, Sufficient, Sustainable, Synchronized) | Author credit: Tsuyoshi Morioka, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: morioka-4s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Morioka (2016) is held. The Master's basis is four cross-checked secondary sources, recorded in source-gate-v2.md; every framework element in this skill is marked SECONDARY in the Master, no wording is presented as Morioka's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a four criterion test of one stated strategy, specified at F3. It judges whether the strategy distinguishes doing from not doing, whether its committed resources are sufficient for the situation, whether it can be maintained over the medium to long term, and whether it uses the company's own characteristics to advantage, and it rules whether tactics may proceed. It does not write the strategy, set the objective, choose tactics, or score the strategy. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the fixes and fact checks the verdicts call for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Tsuyoshi Morioka, "USJ wo Gekiteki ni Kaeta, Tatta Hitotsu no Kangaekata: Seiko wo Hikiyoseru Marketing Nyumon", KADOKAWA, 2016, as the canonical source, NOT HELD. Held basis: four secondary sources read 2026-12-20 (Heart Rainbow blog chapter reading of the book; AI Kido summary and review; Casio Human Systems column; Money Forward Cloud column), agreeing on the four names, their order, and each definition. Evidence labels: [A] a pinned primary (none is held for this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice, SECONDARY for every framework element resting on the held basis. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 分からない, never filled in. No numeric threshold, score, or weight for any criterion is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Morioka 4S** (`morioka-4s`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test one stated strategy on Tsuyoshi Morioka's four points: selective, sufficient, sustainable and synchronized with the company's strengths. Use as a quick check before...):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Write the objective and the goal from the case facts; a goal with no number or d
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `morioka-4s` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Morioka's 4S / 戦略の4S（森岡毅）
