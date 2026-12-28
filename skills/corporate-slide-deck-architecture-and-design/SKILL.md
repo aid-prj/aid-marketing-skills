@@ -1,7 +1,7 @@
 ---
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Universal, strictly model-agnostic and tool-agnostic corporate marketing slide deck architecture and design skill. Enforces Logical Structure First, Visuals Second across all 8 logical architecture principles (3 pre-design decisions, 5 locked premises, text skeleton first, horizontal storyline test, reader-subject action titles, standalone conclusion lines on data pages, executive summary and map first, 10-point storyline-first review), vertical proof per slide, logic-driven layout selection, and mode-matched Japanese corporate density. Outputs a copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet by default."
 ---
 
@@ -224,5 +224,4 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - **Optional visual summary card**: only when an image-rendering runtime is explicitly available and requested, optionally render a single compact storyline-map preview card alongside the Markdown packet.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
