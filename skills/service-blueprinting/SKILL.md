@@ -1,18 +1,29 @@
 ---
 name: service-blueprinting
-legacy_id: FW-JO-016
-version: "0.1.5"
+version: "0.1.6"
 description: "Draw a service step by step, with what the customer does, what staff do in view and behind the scenes, and where it can fail, after Bitner, Ostrom and Morgan. Use to improve a visit, booking or delivery."
 ---
 
 # Service Blueprinting
 
 ## F1 Header block
-FW ID: FW-JO-016 | Framework: Service Blueprinting | Author credit: Bitner, Ostrom and Morgan, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-JO-016 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: service-blueprinting | Framework: Service Blueprinting | Author credit: Bitner, Ostrom and Morgan, in the exact credit line at F3 | Skill version: v0.1.4 | Master: service-blueprinting Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Service Blueprint at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as mapping and checking steps.
 
 ## F2 Source pin
 Pin: Bitner, Ostrom and Morgan, California Management Review 50, no. 3 (2008): 66-94, read first-hand; Shostack origin as cited in the primary; Kingman-Brundage development secondary. Labels: [A] primary, [P] secondary or practitioner, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Service Blueprinting** (`service-blueprinting`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Draw a service step by step, with what the customer does, what staff do in view and behind the scenes, and where it can fail, after Bitner, Ostrom and Morgan. Use to improve a...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -62,7 +73,7 @@ New version beside old, never shorter. Master Index not edited.
 ## Procedure
 Master section 7 order: fix scope and segment, customer actions first, onstage then backstage by visibility, support with links, evidence last, fail points and decision.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+Fix note, 2026-12-21 (fidelity fix track 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
 ---
 
 ## Version note (2026-12-27)
@@ -71,7 +82,7 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-JO-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `service-blueprinting` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Service blueprint / サービス・ブループリント

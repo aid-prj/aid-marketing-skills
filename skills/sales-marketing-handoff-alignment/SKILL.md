@@ -1,6 +1,6 @@
 ---
 name: sales-marketing-handoff-alignment
-version: "1.0.1"
+version: "1.0.2"
 description: "Two-mode corporate sales and marketing alignment skill selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H in Chain C3) co-defines MQL/SAL/SQL criteria, two-way SLA, fixed rejection-reason codes, and shared post-handoff outcome metrics; Mode B (B2C/FMCG Brand-to-Sales and Trade Alignment, Chain C2/C1 execution bridge) translates brand strategy into a 1-page buyer/trade pitch sheet, resolves brand-equity vs. price-promo/rebate tension, builds pre-launch sales briefings and objection Q&A, and establishes a structured field-feedback loop. Both modes share Step 1 alignment-stage diagnosis and Step 5 executive sign-off via boss-agreement-kit and one-page-memo. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -19,6 +19,18 @@ Scope statement: this skill produces only the Handoff Alignment Pack specified a
 - Tool and model neutrality rule: every definition, SLA term, pitch sheet, promo guardrail, feedback code, and review rule applies to commercial facts and organizational roles inside whatever system the company already uses, never to a named AI model, CRM, SFA, or software vendor.
 - Evidence labels: [SUPPLIED] verified funnel counts, won/lost deal records, current stage definitions, retail/buyer feedback, margin/rebate floors, or stakeholder inputs from `corporate-marketing-intake` or upstream chain records with source and date; [SOURCE] canonical frameworks above; [AID] corporate chain wiring and quality gates.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし or 要確認), never invented. Never fabricate funnel counts, conversion rates, response deadlines, sales objections, retail lift projections, or margin figures.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Sales and Marketing Handoff Alignment (Two-Mode: B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)** (`sales-marketing-handoff-alignment`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Two-mode corporate sales and marketing alignment skill selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H in Chain C3) co-defines MQL/SAL/SQL...):
+
+1. **Verified ideal-customer fit and disqualification criteria**: Historical CRM win-loss and delivery-margin records showing which account profiles succeed versus churn or overrun scope (last 4 quarters).
+2. **Actual buyer inquiry, RFP, or negotiation facts**: Documented buyer requirements, stated budget/timeline, decision-maker roles, and written objections from the active deal or recent deals (current deal / last 90 days).
+3. **Confirmed delivery capacity, scope boundaries, and floor terms**: Verified team bandwidth, minimum acceptable price/margin, and non-negotiable legal or SLA terms (dated within 60 days).
+4. **Sales-to-marketing handoff and SLA baseline**: Measured lead response time, qualification conversion rate, and pipeline-stage definitions across teams (last 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM win-loss fit review, deal/objection fact-base check, and internal capacity/floor-terms confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

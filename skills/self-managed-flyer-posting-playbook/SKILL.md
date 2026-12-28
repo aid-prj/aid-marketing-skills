@@ -1,24 +1,24 @@
 ---
 name: self-managed-flyer-posting-playbook
-legacy_id: SK-EX-POSTING-PLAYBOOK
+legacy_id: this skill
 description: "Plan and record handing out your own flyers: versions by area, how to drop them, and a decision after one week. Use for ポスティング by a local shop. Draft."
 ---
 
 # Self-Managed Flyer Posting: Variants by Area, Unfolded Drops, the One-Week Cut
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 3, Row 5, flyers and print). Source: queue entry Q05-04. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-POSTING-PLAYBOOK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and hires nobody itself; it produces the distribution record of F3, and the reader walks the areas and drops the flyers by their own hand, or records the agency decision the source prices.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 3, Row 5, flyers and print). Source: queue entry Q05-04. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and hires nobody itself; it produces the distribution record of F3, and the reader walks the areas and drops the flyers by their own hand, or records the agency decision the source prices.
 
 ## F1 Header block
 
-- FW ID: SK-EX-POSTING-PLAYBOOK
+- FW ID: this skill
 - Framework name: 10-Rule Self-Managed Local Flyer Posting Playbook (Multi-Variant Split, Area Logging, Unfolded Drops, Detached-House Priority, 1-Week Cut). Japanese working name: 自分で配るポスティング10のルール.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every rule below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one local business distributing its own flyers in its own neighborhoods, run the source's ten rules as one distribution system and produce the record of F3: the scope, the variant and area log, the drop rules as carried out, the one-week judgment per variant, and the labour and permission record.
-- Scope statement: self-managed posting of the shop's own flyers in its own local areas. Not flyer design (SK-EX-FLYER-PROMPTS), not shape choice (SK-EX-FLYER-SHAPE-TEST), and not digital distribution of any kind. The source's volumes are a solo clinic owner's: a baseline of 10,000 flyers a month and 160,000 a year. A reader distributing less is not outside the skill; Field 1 records their volume against the source's baseline and rule 4's warning travels with the record, unsoftened.
-- Disposition of the other Row 5 entries: Q05-04 is this skill. The queue records it as a distinct technique from Q05-01 (the seven flyer prompts, @abs_crea8or, 692 saves, the row's survivor, built as SK-EX-FLYER-PROMPTS), Q05-02 (die-cut motif shape testing, @appmarkelabo, 206 saves, built as SK-EX-FLYER-SHAPE-TEST), and Q05-03 (door-hanger QR code to a branded profile search URL, @_toddanderson, 146 saves, built as SK-EX-FLYER-QR-GBP); all convert separately in this same batch. The queue records no near-duplicate cluster inside Row 5, so nothing is merged.
+- Scope statement: self-managed posting of the shop's own flyers in its own local areas. Not flyer design (this skill), not shape choice (this skill), and not digital distribution of any kind. The source's volumes are a solo clinic owner's: a baseline of 10,000 flyers a month and 160,000 a year. A reader distributing less is not outside the skill; Field 1 records their volume against the source's baseline and rule 4's warning travels with the record, unsoftened.
+- Disposition of the other Row 5 entries: Q05-04 is this skill. The queue records it as a distinct technique from Q05-01 (the seven flyer prompts, @abs_crea8or, 692 saves, the row's survivor, built as this skill), Q05-02 (die-cut motif shape testing, @appmarkelabo, 206 saves, built as this skill), and Q05-03 (door-hanger QR code to a branded profile search URL, @_toddanderson, 146 saves, built as this skill); all convert separately in this same batch. The queue records no near-duplicate cluster inside Row 5, so nothing is merged.
 
 ## F2 Source pin and evidence discipline
 
@@ -49,6 +49,18 @@ Tool dependency judgment (the wide-acceptance rule): Raksul is a widely used Jap
 
 Evidence discipline: counts enter the record only as dropped and logged at the time (rule 2's log), never reconstructed at week's end. Response is what the shop can tie to the flyer (inquiries naming it, coupons, calls), recorded as counted or as not countable; a variant judged on no countable response is recorded as judged without a count, and rule 10's cut still applies on the shop's own best record, labelled as such.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Self-Managed Flyer Posting: Variants by Area, Unfolded Drops, the One-Week Cut** (`self-managed-flyer-posting-playbook`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan and record handing out your own flyers: versions by area, how to drop them, and a decision after one week. Use for ポスティング by a local shop. Draft):
+
+1. **Verified local trade-area and buyer-presence data**: Foot-traffic, catchment demographics, local search volume, or GBP insights for the specific service area (dated within 90 days).
+2. **Baseline local conversion, call, and store-visit metrics**: Actual inquiry, booking, coupon-redemption, or walk-in conversion rates and average order value (last 90 days).
+3. **Local competitor and listing benchmark audit**: Dated review of top local rivals' Google Business Profiles, ratings/review counts, local landing pages, or flyer offers (dated within 60 days).
+4. **Operational fulfillment and local-budget limits**: Verified staff hours, distribution radius, print/media cost quotes, and local compliance rules (dated within 60 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (GBP/local-search data pull, local competitor benchmark audit, and baseline inquiry/fulfillment-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -65,7 +77,7 @@ Field 4. One-week judgment record. Per variant: the response counted within 7 da
 Field 5. Labour and permission record. The labour as it actually fell: drops per outing and time taken, against the author's 800 to 1,000 in 1.5 hours stated as his figure; and the permission state of the areas covered: no-posting buildings met, asks made and their answers, and refusals, each refusal recorded as final for that building. Local law questions the shop cannot answer from its own knowledge are recorded as open, and the run does not distribute in an area whose state is open and contested.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-POSTING-PLAYBOOK 自分で配るポスティング10のルール」v0.1、2026-12-21。土台はXの実務投稿1件（宮下聖也 @miya_jusei、2024-06-25、保存130件）であり、外部の著者の理論ではない。10のルールは投稿の順序のままに記し、数値はすべて著者の実務の数値として記した。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 自分で配るポスティング10のルール」v0.1、2026-12-21。土台はXの実務投稿1件（宮下聖也 @miya_jusei、2024-06-25、保存130件）であり、外部の著者の理論ではない。10のルールは投稿の順序のままに記し、数値はすべて著者の実務の数値として記した。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

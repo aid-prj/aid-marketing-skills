@@ -18,6 +18,18 @@ description: "Decide what to research for one marketing decision, find the evide
 - Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. No research is claimed where tools or sources were unavailable. The companion text 08_Marketing_Foundation.md is not held and is never quoted or paraphrased as content.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Research protocol (K02)** (`research-protocol`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)

@@ -43,6 +43,18 @@ Tool dependency judgment (the wide-acceptance rule): the paid social ad platform
 
 Evidence discipline: "best-performing" is judged on the reader's own organic results as the platform displays them (Field 3), over a period the reader records; the source names no metric, threshold, or period, and this skill invents none. A video whose organic figures the reader cannot see is recorded as not measurable, and the paid selection does not rest on it. Ad spend is the reader's decision and money; the skill records the selection and the spend as the reader's, and never presents the test as a guarantee of ad performance.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner** (`reference-swap-ai-ugc-video-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Make five short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft):
+
+1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
+2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
+3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
+4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
