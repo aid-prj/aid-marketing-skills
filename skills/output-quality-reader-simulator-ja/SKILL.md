@@ -1,7 +1,7 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
