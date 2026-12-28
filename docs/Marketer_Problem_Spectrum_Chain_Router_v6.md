@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.2 (previous version: 6.0.1)
+**Version:** 6.0.3 (previous version: 6.0.2)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -50,6 +50,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.3 (2026-12-29): Added `deliverable-objective-and-cta-definition` and `cta-achievement-reader-test` to Section 2.7 as cross-chain Layer 0 skills. The first locks one objective and one Target CTA before outlining or drafting any reader-facing deliverable meant to make the reader do something. The second runs after the draft clears its chain's own quality checks and before the final publishing or approval gate. Chain 6 Note stages and Chain 19 Stage 5A now match that required bar. Routing rows are unchanged. Stage-to-stage handoff contracts are in docs/Chain_Router_v6_0_3_CTA_Objective_Pair_Wiring.md.
 - v6.0.2 (2026-12-29): Added the written brand sheet entry precondition wherever a chain reaches a creative skill that now holds without that sheet. Drafts made without a defined brand drift off-brand and get thrown away. The sheet is produced at C2 Stage 5 by brand-holotype and must pass brand-holotype-check. On HOLD, the case returns to C2 Stage 5 and then resumes. creativity-templates may still brainstorm without a sheet; promotion to a draft stays gated. See Section 4B.
 - v6.0.1 (2026-12-29): Added Section 2.7, grouping twelve Layer 0 skills by when any chain routes to them: starting and preparing work, writing skills and rules, delegating and reviewing, and handling failures and feedback. Routing rows and chain stages are unchanged.
 - v6.0.0 (2026-12-28): Router v6 baseline, including the post-v6 wiring recorded in 0V6.4.
@@ -340,9 +341,9 @@ RouteRecord
 | E16 Deliverable check handoffs (v6) | C1, C3, C6, C9, C11 | C16, C17, C19, C20, C21 | A locked memo or deck needs an approver-view check (C16); a bottleneck report names one landing page (C17); a finished piece needs a pre-publish check (C19); a proof asset needs packaging (C20); a diagram or manga needs visual QA (C21). The checked deliverable returns to the owning chain |
 | E17 Launch to content engine (v6) | C18 | C6, C11 | The owned hub and newsletter are launched; ongoing content production goes to C6, and monthly health results go to C11 |
 
-### 2.7 Cross-chain Layer 0 skills (v6.0.1)
+### 2.7 Cross-chain Layer 0 skills (v6.0.3)
 
-These Layer 0 skills apply across C1 to C21. The selected chain calls the skill when its trigger occurs, and the skill returns control to the same chain stage unless that skill requires a hold or a rebuild. They do not change the first-matching routing rows or select a different chain. Crisis handling at R1 still comes first. Existing chain-specific uses, such as `native-language-skill-authoring` in C12 Stage 4L and C15 Stage 3L, remain in place.
+These Layer 0 skills apply across C1 to C21. The selected chain calls the skill when its trigger occurs, and the skill returns control to the same chain stage unless that skill requires a hold or a rebuild. They do not change the first-matching routing rows or select a different chain. Crisis handling at R1 still comes first. Existing chain-specific uses, such as `native-language-skill-authoring` in C12 Stage 4L and C15 Stage 3L, remain in place. Stage-to-stage handoff contracts for the objective and CTA pair are in docs/Chain_Router_v6_0_3_CTA_Objective_Pair_Wiring.md.
 
 **Start and prepare**
 
@@ -352,6 +353,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 | `reuse-freshness-gate` | Before applying or reusing anything decided or made in the past, including locked or approved items. |
 | `friction-seed-stage-zero` | Before outlining or drafting any article, slide deck, social post, thread, or carousel. |
 | `insight-first-content-gate` | After the friction seed is recorded and before creating the content's structure, outline, or visual plan. |
+| `deliverable-objective-and-cta-definition` | After the insight-first content gate passes, and before outlining or drafting any reader-facing deliverable meant to make the reader do something: article, post, thread, carousel, slide deck, landing page, ad, email, or proposal. Locks one Deliverable Objective and exactly one Target CTA. |
 
 **Write and maintain skills and rules**
 
@@ -367,6 +369,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 | `delegation-contract-enforcer` | Before handing work to another person or worker, and again when the delegated work comes back. |
 | `plain-language-as-intelligence-test` | Before presenting or handing on a claim, strategy, plan, or explanation, or when a reader finds it hard to follow. |
 | `first-glance-taste-and-craft-critique` | Before showing any rendered visual, slide, diagram, chart, or long-form deliverable, and after every rebuild. |
+| `cta-achievement-reader-test` | After the draft clears its chain's own quality checks, and before the final publishing or approval gate, for any reader-facing deliverable meant to make the reader do something. PASS needs at least 9 of 10 skeptical Target Reader variations to achieve the locked Target CTA. |
 
 **Handle failures and feedback**
 
@@ -375,6 +378,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 | `root-cause-before-action` | When a quality gate fails, a flaw is flagged, or someone proposes a new rule or skill to prevent a repeat. |
 | `delete-and-rebuild-rule` | When a deliverable fails a quality gate or receives substantive feedback and must be rebuilt. |
 | `feedback-to-system-loop` | When feedback or a flaw should become a lasting improvement to the production process. |
+
 ## 3. Chain library overview
 
 | Chain | Name | Spectrum covered | Entry condition |
@@ -476,10 +480,10 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 2. **Content architecture:** content-type-optimizer v1.0.0 (built) -> hero-hub-help -> see-think-do-care, with the conversion bridge named.
 3. **Voice system:** voice-system-builder.
 4. **Calendar:** monthly-marketing-calendar v0.3.0.
-5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> deliverable-objective-and-cta-definition v1.0.0 (pre-draft gate for conversion-oriented or action-oriented pieces: locks one Deliverable Objective, exactly one Target CTA, the Value Exchange, the success criterion of at least 9 of 10 ACHIEVED, and the Anti-Goals; HOLD: Research Required when the Target Reader from the Brand Holotype Model or the business context is missing) -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
+5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> deliverable-objective-and-cta-definition v1.0.0 (required pre-draft gate, matching Section 2.7, before outlining or drafting any reader-facing article meant to make the reader do something: locks one Deliverable Objective, exactly one Target CTA, the Value Exchange, the success criterion of at least 9 of 10 ACHIEVED, and the Anti-Goals; HOLD: Research Required when the Target Reader from the Brand Holotype Model or the business context is missing) -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
 6. **Writing:** note-long-form-article-ja v0.2.0, content-production-set or framework-explainer-ja (conditional).
 7. **AI answer readiness:** geo-writing-for-ai-answers.
-8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> cta-achievement-reader-test v1.0.0 (post-draft CTA Achievement Gate for conversion-oriented or action-oriented pieces: 10 skeptical Brand Holotype Model reader variations, binary ACHIEVED or NOT_ACHIEVED against the locked Target CTA, PASS at 9 of 10 or more; FAIL returns a Root-Cause Friction Map to the upstream skill and requires a fresh cold re-test across all 10 personas) -> publishing-qa.
+8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> cta-achievement-reader-test v1.0.0 (required post-draft gate, matching Section 2.7, after this chain's own quality checks and before publishing-qa, for any reader-facing article meant to make the reader do something: 10 skeptical Brand Holotype Model reader variations, binary ACHIEVED or NOT_ACHIEVED against the locked Target CTA, PASS at 9 of 10 or more; FAIL returns a Root-Cause Friction Map, then root-cause-before-action and delete-and-rebuild-rule fix the upstream cause and regenerate the draft, never patch it, then a fresh cold re-test across all 10 personas; at most 2 fix passes, then hold for the owner) -> publishing-qa.
 9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa. **Brand sheet entry (Section 4B):** before Track B runs social-image-and-carousel-packet, a written brand sheet from C2 Stage 5 (brand-holotype) must be present and must have passed brand-holotype-check. If the sheet is missing or the check does not pass, return HOLD, route to C2 Stage 5, then resume this stage. Stages 1 to 8 may continue their owned-content work; only the Track B visual packet is gated.
 10. **Measures and commitment:** behaviour-first-kpi-rules, decision-journal-and-kill-criteria, ContentEnginePack to C11 on a 2 to 4 week loop.
 
@@ -694,7 +698,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
   3. **Stage 3, hook and post score (conditional, X or Threads):** x-hook-and-post-scorer-ja scores the post or thread and its hook. PASS advances; REVISE BEFORE PUBLISH applies fixes and re-scores. Skipped for Note articles and pages.
   4. **Stage 4, feed skepticism simulation (conditional, X or Threads):** social-feed-skepticism-simulator-ja tests scroll-past friction, quote-post criticism, and trial intent. 合格 advances; 要修正 fixes and re-runs; 差し戻し returns to the angle. Skipped for Note articles and pages.
   5. **Stage 5, owned-hub repurposing (conditional):** note-to-owned-hub-repurposing-ja turns a cleared flagship article into the hub edition, proof receipt card, and newsletter digest, with canonical rules. HOLD on canonical conflict or invented claims. Skipped when no hub repurposing is planned.
-  5A. **Stage 5A, CTA achievement test (recommended, conversion-oriented or action-oriented pieces):** cta-achievement-reader-test runs 10 distinct skeptical variations of the Brand Holotype Model Target Reader cold against the single Target CTA locked before drafting by deliverable-objective-and-cta-definition. PASS (at least 9 of 10 ACHIEVED, 90% or more) advances; FAIL returns a Root-Cause Friction Map to the upstream skill that owns the gap, then a fresh cold re-test across all 10 personas. HOLD: Research Required when the Target Reader or the locked Target CTA is missing. Skipped when the piece asks for no reader action.
+  5A. **Stage 5A, CTA achievement test (required, matching Section 2.7, for any reader-facing piece meant to make the reader do something):** after Stages 1 to 5 clear, and before Stage 6 publishing-qa, cta-achievement-reader-test runs 10 distinct skeptical variations of the Brand Holotype Model Target Reader cold against the single Target CTA locked before drafting by deliverable-objective-and-cta-definition. PASS (at least 9 of 10 ACHIEVED, 90% or more) advances; FAIL returns a Root-Cause Friction Map, then root-cause-before-action and delete-and-rebuild-rule fix the upstream cause and regenerate the draft, never patch it, then a fresh cold re-test across all 10 personas. HOLD: Research Required when the Target Reader or the locked Target CTA is missing. Skipped only when the piece asks for no reader action, with that reason recorded.
   6. **Stage 6, final gate and exit:** publishing-qa runs the final pre-publish gate; owner approval before publishing. The chain never publishes.
 - **Revision loop stop rule:** at most 2 fix passes per simulation stage; then hold and escalate to the owner.
 - **Verification bar:** Stage 2 >= 27/30, no dimension below 4/5, at least 3 of 4 personas 試す (Yes), zero 試さない (No); Stage 3 >= 27/30, no dimension below 4/5, Trial Intent >= 4/5, zero BLOCK; Stage 4 >= 27/30, no dimension below 4/5, zero unresolved fatal dunk vectors, at least 3 of 4 試す, zero 試さない; Stage 5 >= 27/30.
