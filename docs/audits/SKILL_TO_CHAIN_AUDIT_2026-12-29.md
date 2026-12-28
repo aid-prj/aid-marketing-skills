@@ -108,7 +108,7 @@ C6 / C19 は既存チェーン更新であり、I1 から I9 の新規チェー�
 
 ## 7. ブランチ・PR
 - ブランチ: feat/router-v6-1-c6-growth-loop-upgrade-20261229
-- PR: オーナー承認待ちで開いたままにする（作成後に URL を追記）
+- PR: https://github.com/aid-prj/aid-marketing-skills/pull/35 （オーナー承認待ちで開いたまま）
 - main への直接 push・マージ: なし
 
 ## 8. 保留・保管ギャップ
