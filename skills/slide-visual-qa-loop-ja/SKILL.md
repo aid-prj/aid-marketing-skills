@@ -1,13 +1,13 @@
 ---
 name: slide-visual-qa-loop-ja
-version: "1.0.5"
+version: "1.0.6"
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Slide Visual QA Loop and Japanese Page Rhythm
 
 ## F1 Header block
-Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
+Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
 Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears this skill's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
 
 ## F2 Source pin and evidence discipline
@@ -20,7 +20,7 @@ Scope statement: this skill produces only the seven-field Slide Visual QA Loop R
 <!-- BEGIN OUTPUT SPEC -->
 Field 1. Deck Scope, Brand Lock, and One-Sentence Promise (adapted from `natural-slides`):
 - Deck format (.pptx / HTML / PDF), total slide count, and target audience.
-- Brand & palette lock confirmed (or explicitly flagged "not supplied"; for the brand's decks, verify the locked palette from the `Brand Voice & House Style` slot or, if that slot specifies no palette, the default locked palette `#FFFFFF` ground, `#111111` text, single `#C62128` accent).
+- Brand & palette lock confirmed. Objective: a palette that isn't the brand's own produces visuals the brand can't use. Read the brand palette only from the `Brand Voice & House Style` slot. If that slot omits a palette, return `HOLD: Brand Palette Missing`, stop the palette check, and do not substitute any other palette until the slot is filled.
 - One-sentence deck promise (`誰に、何を約束する資料か`) and single governing contrast (`資料全体を貫く対比`, for example: 現状 vs. 導入後, 施策先行 vs. 顧客起点).
 - Render status confirmation: confirm whether every slide (`S01` to `S##`) has been exported to a full-resolution image for Layer 3 visual inspection. If images are not yet rendered, mark `RENDER_PENDING` and block `SHIP`.
 
@@ -80,6 +80,7 @@ Credit line, written exactly as the last line of the Field 1 to Field 7 output: 
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SV1. Does Field 1 lock deck format, brand/palette, one-sentence promise, governing contrast, and full-deck image render status?
+- SV1b. Palette QC: is the palette taken only from the `Brand Voice & House Style` slot, with `HOLD: Brand Palette Missing` returned and the palette check stopped whenever that slot omits a palette, and with no substitute palette used?
 - SV2. Does Field 2 map `強 / 中 / 静` page rhythm across every slide, check the never-two-consecutive-`強` rule, and audit the one-hero and anti-small-gray-text rules?
 - SV3. Does Field 3 explicitly verify Japanese font stack, font-substitution slack (~10%), minimum sizes, weights, and contrast?
 - SV4. Does Field 4 inspect rendered images against all 14 defect classes, checking overflow/clipping first and number-unit splits explicitly?
@@ -110,7 +111,7 @@ Check F3, F4, F5, F6, F8, and the D sweep before handoff; record with build; a f
 No internal queue IDs, gate chatter, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Current version v1.0.5 (2026-12-29; replaced brand-specific names with generic wording). Previous version v1.0.4 (2026-12-29; routed QA failures to the delete and rebuild rule). Previous version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
+New version beside old, never shorter. Current version v1.0.6 (2026-12-29; removed the hardcoded palette fallback and returns `HOLD: Brand Palette Missing` when the `Brand Voice & House Style` slot omits a palette). Previous version v1.0.5 (2026-12-29; replaced brand-specific names with generic wording). Previous version v1.0.4 (2026-12-29; routed QA failures to the delete and rebuild rule). Previous version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
 
 ## Procedure
 1. Lock deck scope, brand/palette, one-sentence promise, governing contrast, and image render status (Field 1).
@@ -122,6 +123,7 @@ New version beside old, never shorter. Current version v1.0.5 (2026-12-29; repla
 7. Issue the release verdict and handoff (Field 7) and run the F4 self-check.
 
 ## Changelog
+- v1.0.6 (2026-12-29): Removed the hardcoded palette fallback. Objective: a palette that isn't the brand's own produces visuals the brand can't use. When the `Brand Voice & House Style` slot omits a palette, the skill returns `HOLD: Brand Palette Missing` and stops the palette check until the slot is filled.
 - v1.0.5 (2026-12-29): Replaced brand-specific names in the header, body, and credit line with generic wording.
 - v1.0.4 (2026-12-29): Added a hard rule routing QA failures to the delete and rebuild rule instead of patching the render.
 
