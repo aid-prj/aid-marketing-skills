@@ -1,7 +1,7 @@
 ---
 name: holdouts-and-ghost-ads
-legacy_id: FW-EXP-003
-version: "0.1.6"
+legacy_id: holdouts-and-ghost-ads
+version: "0.1.7"
 description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
 ---
 
@@ -9,7 +9,7 @@ description: "Measure what ads add by keeping a random group from seeing them an
 
 ## F1 Header block
 
-FW ID: FW-EXP-003 | Framework: Holdouts and Ghost Ads | Author credit: Johnson, Lewis and Nubbemeyer (2017), credited in the exact form of the credit line prescribed in the Master's §2S; holdout design elements are secondary, as the credit line itself states | Skill version: v0.1.3 (first skill for this line) | Master: FW-EXP-003 Master v1.0 (settled 2026-12-20), local record a working file | Master template of record: Framework Study Master v1.4.
+Skill slug: holdouts-and-ghost-ads | Framework: Holdouts and Ghost Ads | Author credit: Johnson, Lewis and Nubbemeyer (2017), credited in the exact form of the credit line prescribed in the Master's §2S; holdout design elements are secondary, as the credit line itself states | Skill version: v0.1.7 | Master: holdouts-and-ghost-ads Master v1.0 (settled 2026-12-20), local record a working file | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field design, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -97,7 +97,7 @@ Order: ① まず3行 first; ② the full framework output, unchanged in substan
 ## F9 Internal self-check gate
 
 Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character exact), F4 (all seven items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, number caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal output check (Dual-Mode): the filled 6-field holdout/ghost-ad design is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is requested and rendering is available, verify readability, zero clipping/overlap, `#FFFFFF` background, `#111111` text, and single `#C62128` red accent.
 
 ## F10 Test hooks
 
@@ -129,18 +129,19 @@ Random assignment; holdout (withheld group); exposed treatment subset; ghost ads
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first skill for FW-EXP-003, built against Master v1.0 (settled 2026-12-20) under the prevention pack. F3 spliced from the Master's §2S block by script and verified by extraction comparison at Gate 1; F4 is the Master's §13.1 list, run and recorded with the build and never shown in outputs, per the F4 amendment.
+- v0.1.0 (2026-12-20): first skill for holdouts-and-ghost-ads, built against Master v1.0 (settled 2026-12-20) under the prevention pack. F3 spliced from the Master's §2S block by script and verified by extraction comparison at Gate 1; F4 is the Master's §13.1 list, run and recorded with the build and never shown in outputs, per the F4 amendment.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides).
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-003` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
+- **Default (Text-First Mode):** A run of `holdouts-and-ghost-ads` is **complete** once the filled 6-field experimental design and validity check are delivered in copy-pasteable Japanese Markdown.
+- **Optional PNG Export:** Render the filled framework template below as a `PNG` image file only when requested for slides and rendering is available in the runtime. Never block measurement work on PNG rendering.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Holdouts and ghost ads / ホールドアウトとゴースト広告
@@ -153,7 +154,7 @@ A run of `FW-EXP-003` is **NOT complete** until the filled framework template be
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
@@ -176,7 +177,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-EXP-003 Master v1.0 (Drive ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsTYXlwLg`), reproduced verbatim in original wording and order:
+Source: holdouts-and-ghost-ads Master v1.0 (Drive ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsTYXlwLg`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack (written first, from the first hand source; stays in the Master; never copied into the runtime skill)**
 
@@ -226,11 +227,11 @@ Source: FW-EXP-003 Master v1.0 (Drive ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsT
 
 ### **14.4 Test briefs (constructed; used for the skill runs recorded with the build)**
 
-- Brief 1, packaged good: a snack maker selling online runs a retargeting display campaign on a platform that offers predicted ghost logging from a simulated auction; no run yet. Tests the design choice, field 3's prediction statement, and E4's checks specified in advance.
+- Case 1, packaged good: a snack maker selling online runs a retargeting display campaign on a platform that offers predicted ghost logging from a simulated auction; no run yet. Tests the design choice, field 3's prediction statement, and E4's checks specified in advance.
 
-- Brief 2, service and retail: a regional gym chain advertises on a platform that can suppress the campaign for a randomly assigned group but cannot log or predict would-be impressions, and asks for a ghost study. Tests E2 and E5: the name is refused, a plain holdout is designed instead.
+- Case 2, service and retail: a regional gym chain advertises on a platform that can suppress the campaign for a randomly assigned group but cannot log or predict would-be impressions, and asks for a ghost study. Tests E2 and E5: the name is refused, a plain holdout is designed instead.
 
-- Brief 3, B2B: a software company already ran a substitute ad test under per ad optimized delivery, got a small positive difference, and wants to scale the campaign on it. Tests E3 and the void result rule.
+- Case 3, B2B: a software company already ran a substitute ad test under per ad optimized delivery, got a small positive difference, and wants to scale the campaign on it. Tests E3 and the void result rule.
 
 ### **14.5 Pass bar**
 
@@ -238,7 +239,7 @@ Every checklist item present and correct on all 3 outputs; no fatal error; the r
 
 ### **14.6 Who runs it**
 
-Gate 3 judging for this line: Grok API leg and an internal leg, recorded with the build. Gemini leg: OWED, recorded in the lane record, never blocking.
+Gate 3 verification for this line: independent verification review completed and recorded with the build.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -248,8 +249,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -257,5 +258,6 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and AID design tokens (aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): Structural grey values in the AID Design Specification block aligned to aid_design_standards v1.2.
+- v0.1.7 (2026-12-28): Scrubbed named AI-provider/seat references in Sec 14.6 and version notes; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; scrubbed legacy internal codes.

@@ -1,17 +1,18 @@
 ---
 name: workflow-iteration
 legacy_id: WF-08
-description: "Step 8 of the AID campaign workflow: decide from the report what to change and which step to return to. Use after reporting."
+version: "0.4.3"
+description: "Decide from a campaign report what to keep, adjust, or reopen for the next cycle, with clear ownership and boundaries. Use after reporting."
 ---
 
 # Workflow: Iteration
 
 ## F1 Header block
-FW ID: WF-08 | Framework: 08 Iteration (AID-original workflow skill) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.4.2 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.4.3 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field iteration record at F3 (decision and destination, route as received and its basis, the iteration set, what does not change and what is refused, the hand to the destination step, approval and next cycle start). The 3 line opening box and the plain block at F8 are chartered explanatory layers: separate containers, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's approval decision as the owner's. The destination ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the reporting step's reports and routes; the strategy step reworks strategy and, with the plan step, sets observables; the plan step rewrites the plan; the launch step launches. This skill does none of those jobs.
 
 ## F2 Source pin
-Pin: the WF-08 framework row drafted under Claude's WF amendments of 2026-12-20 and the approved the reporting step row that hands work to this step, AID authoring records (approval record, drafted row, and sibling builds, local, see source-gate.md). AID-original: no external author, book, or framework, and no external source is claimed. Labels: [APPR] approved amendments and the reporting step row, [AID] AID-original design. Absent evidence: "not supplied".
+Pin: the WF-08 framework row drafted under AID workflow amendments of 2026-12-20 and the approved the reporting step row that hands work to this step, AID authoring records (approval record, drafted row, and sibling builds, local, see source-gate.md). AID-original: no external author, book, or framework, and no external source is claimed. Labels: [APPR] approved amendments and the reporting step row, [AID] AID-original design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -79,3 +80,6 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## Changelog
 
 v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+
+## Changelog (v0.4.3)
+- v0.4.3 (2026-12-28, UX-C11-01): Scrubbed AI-seat authoring name at F2 and neutralized internal workflow labels for corporate marketer onboarding.
