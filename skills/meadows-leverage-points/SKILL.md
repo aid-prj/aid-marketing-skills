@@ -1,0 +1,110 @@
+---
+name: meadows-leverage-points
+legacy_id: SK-RP-003
+version: "1.0.0"
+description: "Choose where to intervene in a system with Donella Meadows' Leverage Points, ranked from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information flows) to strongest (rules of the system, goals, paradigms). Use after a root cause is found, to check that the planned fix is not a weak parameter tweak when a rule, goal, or paradigm shift is needed. Third step of Stage 0 of the Root-Problem Strategy Skill Group, after current-reality-tree and double-loop-learning, and strictly before ficc-strategy-quadrant."
+---
+
+# Meadows' Leverage Points (Places to Intervene in a System)
+
+## F1 Header block
+Skill ID: SK-RP-003 | Skill: Leverage Points, Places to Intervene in a System (Donella Meadows) | Author credit: Donella Meadows, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable intervention-level check for any organization, brand, or in-house marketing team.
+Scope statement: this skill produces only the leverage-point assessment specified at F3. It is the third step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+
+## F2 Source pin and evidence discipline
+- Basis: [A] Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999), and Donella Meadows, Thinking in Systems: A Primer (Chelsea Green, 2008), chapter on leverage points. [AID] the grouping into weakest, mid-level, and strongest bands and the Stage 0 routing are AID design choices for readability, labelled as such; the twelve points and their order are Meadows'.
+- Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred.
+
+## F3 MANDATORY OUTPUT RULES
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. System and root problem received: the system, its current behaviour, and the root cause or rewritten rule handed over from current-reality-tree and double-loop-learning, with its evidence. If no root problem was diagnosed, say so and route back to current-reality-tree before ranking interventions.
+
+Field 2. Interventions on the table: every fix currently proposed or already tried for this problem, each written as one concrete action.
+
+Field 3. The twelve leverage points, weakest to strongest, as Meadows orders them:
+12. Constants, parameters, numbers (subsidies, taxes, standards, budgets, targets).
+11. The sizes of buffers and other stabilizing stocks, relative to their flows.
+10. The structure of material stocks and flows (physical systems and their connections).
+9. The lengths of delays, relative to the rate of system change.
+8. The strength of negative feedback loops, relative to the impacts they try to correct.
+7. The gain around driving positive feedback loops.
+6. The structure of information flows (who does and does not have access to what information).
+5. The rules of the system (incentives, punishments, constraints).
+4. The power to add, change, evolve, or self-organize system structure.
+3. The goals of the system.
+2. The mindset or paradigm out of which the system arises.
+1. The power to transcend paradigms.
+Working bands [AID]: weakest (12 to 9: parameters, buffers, structure of flows, delays), mid-level (8 to 6: feedback loops and information flows), strongest (5 to 1: rules, self-organization, goals, paradigms, transcending paradigms).
+
+Field 4. Placement of each intervention: each intervention from Field 2 placed at one of the twelve points, with one sentence on why it sits there and the evidence for that placement.
+
+Field 5. Level check: whether the interventions sit at a level strong enough for the root problem. Where the root problem lies in a rule, goal, or paradigm, and every intervention on the table is a parameter, buffer, or target tweak, state that plainly and name the mismatch. Where a weak intervention is still worth doing as support, say so without presenting it as the fix.
+
+Field 6. Stronger intervention: where Field 5 finds a mismatch, the intervention at the stronger level that addresses the root problem (a rule, information flow, goal, or paradigm change), written as the current state and the proposed change, with the evidence that the root problem sits at that level. Where the interventions already match the level of the root problem, say so.
+
+Field 7. Stage 0 exit and handoff: the verified root problem and the chosen intervention level, passed to Stage 1 strategy construction, starting with ficc-strategy-quadrant. State that the underlying problem and governing assumption are now verified, or name what remains unverified and hold before the quadrant.
+
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: Source: Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999); Thinking in Systems: A Primer (Chelsea Green, 2008).
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- ML1. Does Field 1 carry the root problem from the earlier Stage 0 steps, or route back when none was diagnosed?
+- ML2. Does Field 2 list every proposed or tried intervention as one concrete action?
+- ML3. Does Field 3 carry all twelve points in Meadows' order, weakest to strongest?
+- ML4. Is each intervention placed at one point with a reason and evidence?
+- ML5. Does Field 5 state plainly when only weak parameter tweaks are proposed for a root problem in a rule, goal, or paradigm?
+- ML6. Does Field 6 give a stronger intervention where there is a mismatch, or confirm the match?
+- ML7. Does Field 7 state whether the underlying problem and governing assumption are verified before entry into ficc-strategy-quadrant?
+- ML8. Is the credit line exact and last?
+
+## F5 Exclusions
+- Presenting a budget, target, or parameter change as the fix for a root problem that sits in a rule, goal, or paradigm.
+- Reordering, dropping, or renumbering Meadows' twelve points, or presenting the AID working bands as Meadows' own grouping.
+- Ranking interventions without a diagnosed root problem.
+- Strategy construction or quadrant choices: those belong to Stage 1 and later skills.
+
+## F6 No additions rule
+Only the F3 output in the F8 reader layers. No extra tactic briefs, no strategy recommendations. A hold for missing evidence is a complete output.
+
+## F7 Deviation classes
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on importing other frameworks' content into the output; D10 and D11 bind on the seven fields in order and the twelve points in order; D17 binds on any intervention level declared sufficient without evidence; D19 binds on every intervention and placement.
+
+## F8 Reader layers
+Order: layer 1 (three plain lines: the level the fixes sit at, the level the root problem needs, the decision needed now; at most 2 numbers), layer 2 (Fields 1 to 7 in order, credit line exact and last), layer 3 (plain block: conclusion / why / next steps up to 3, this week / how to tell the team). At most 3 jargon terms in the reader layers, each explained in plain words at first use. Evidence tags and field IDs stay out of reader-facing text.
+
+## F9 Internal self-check gate
+Check F3 (field order and completeness, credit line exact and last), F4 (all eight items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order and caps), plus the D sweep, before delivery. Record the result with the build. A failed or unrun gate never advances.
+
+## F10 Test hooks
+Test cases: (a) a team proposing a bigger budget for a problem rooted in an incentive rule, which must flag the level mismatch and name a rule-level change; (b) a root problem in a delay, answered by shortening the delay, which must confirm the match; (c) no diagnosed root problem, which must route back to current-reality-tree.
+
+## F11 No leakage
+Internal tags, field IDs, self-check item numbers, rule numbers, gate language, and builder commentary never appear in reader-facing output.
+
+## F12 Custody
+Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces.
+
+## Procedure
+1. Receive the root problem from current-reality-tree and double-loop-learning (Field 1).
+2. List the interventions on the table (Field 2).
+3. Lay out the twelve leverage points in Meadows' order (Field 3).
+4. Place each intervention (Field 4).
+5. Check whether the level matches the root problem (Field 5).
+6. Name a stronger intervention where needed (Field 6).
+7. Exit Stage 0 and hand off to Stage 1, starting with ficc-strategy-quadrant (Field 7). Build the reader layers, run F4 and F9, and record them.
+
+## Elements
+System behaviour; intervention; twelve leverage points; weakest, mid-level, and strongest bands; level check; stronger intervention; Stage 0 exit.
+
+## Changelog
+- v1.0.0 (2026-12-28): first build of the standalone skill as the third step of Stage 0 of the Root-Problem Strategy Skill Group.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags, or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

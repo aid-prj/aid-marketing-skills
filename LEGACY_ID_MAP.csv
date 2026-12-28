@@ -364,3 +364,8 @@ SK-W13-JA,line-editing-ja,Line Editing (Native Japanese),skills/SK-W13-JA/SKILL.
 SK-W14-JA,fact-checking-ja,Fact-Checking and Citations (Native Japanese),skills/SK-W14-JA/SKILL.md,skills/fact-checking-ja/SKILL.md,execution skill
 SK-W19-JA,framework-explainer-ja,"Framework Explainers (Native Japanese)",skills/SK-W19-JA/SKILL.md,skills/framework-explainer-ja/SKILL.md,execution skill
 SK-TAGLINE,tagline,Brand Tagline Derivation (タグライン設計),skills/SK-TAGLINE/SKILL.md,skills/tagline/SKILL.md,execution skill
+SK-RP-001,current-reality-tree,Current Reality Tree (Theory of Constraints Thinking Processes),skills/SK-RP-001/SKILL.md,skills/current-reality-tree/SKILL.md,framework
+SK-RP-002,double-loop-learning,Double-Loop Learning (Single-Loop vs. Double-Loop Learning),skills/SK-RP-002/SKILL.md,skills/double-loop-learning/SKILL.md,framework
+SK-RP-003,meadows-leverage-points,"Meadows' Leverage Points (Places to Intervene in a System)",skills/SK-RP-003/SKILL.md,skills/meadows-leverage-points/SKILL.md,framework
+SK-RP-004,cynefin-problem-routing,Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification),skills/SK-RP-004/SKILL.md,skills/cynefin-problem-routing/SKILL.md,framework
+SK-RP-005,decision-journal-and-kill-criteria,Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review),skills/SK-RP-005/SKILL.md,skills/decision-journal-and-kill-criteria/SKILL.md,framework
