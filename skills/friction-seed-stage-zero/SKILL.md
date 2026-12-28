@@ -1,13 +1,13 @@
 ---
 name: friction-seed-stage-zero
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 0 universal meta-process and Stage 0 of the two-step content entry pair. Runs before any outline, structure, or draft of a long-form article, slide deck, short social post or thread, or carousel. Bans content born from a bare topic or framework name, requires a real-world Friction Seed mined from outside reality with its source recorded, writes and bans the Consensus Take as the thesis, and red-teams the emerging thesis against the strongest senior-practitioner counter-argument in the Claim Crucible. Outputs the Friction Seed Record (friction_source, banned_consensus_take, crucible_attack_and_defense, surviving_thesis), which is passed straight into the insight-first content gate. Halts with HOLD: Research Required when the friction source is missing or invented. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Friction Seed Stage Zero
 
 ## F1 Header block
-Skill slug: friction-seed-stage-zero | Skill: Friction Seed Stage Zero | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Pair: Stage 0 of the two-step content entry pair; its output feeds the insight-first content gate (insight-first-content-gate), which is maintained separately from this library's main branch and is named in prose here. | Scope: the starting point of any content piece in any domain: long-form articles, slide decks, short social posts and threads, and carousels.
+Skill slug: friction-seed-stage-zero | Skill: Friction Seed Stage Zero | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Pair: Stage 0 of the two-step content entry pair; its output feeds the insight-first content gate (insight-first-content-gate), which is maintained separately from this library's main branch and is named in prose here. | Scope: the starting point of any content piece in any domain: long-form articles, slide decks, short social posts and threads, and carousels.
 Core objective: a piece that starts from a bare topic or a framework name ends as a polite textbook summary that nobody needs. A piece that starts from a real friction found in the outside world, and survives the strongest counter-argument, carries a thesis worth the reader's time.
 Trigger: before any outline, structure, draft, or visual plan exists for a content piece; whenever a request arrives as a bare topic or framework name ("write about X", "explain framework Y"); and whenever a draft is found to restate the common view.
 Scope statement: this skill produces only the Friction Seed Record at F3. It decides where a piece starts and which thesis survives to be tested. It does not write the outline, the draft, the headline, or any visual, and it does not approve or publish anything. It does not replace the insight-first content gate, which tests the surviving thesis. Every project, brand, or domain specific enters only through explicit generic input slots: Content Request, Format, Target Reader, Deliverable Objective / Target CTA, Outside Reality Sources, Evidence Store, Senior Practitioner Profile, Brand Voice & House Style, Owner for confirmation, and Project Overlay Rules.
@@ -25,7 +25,7 @@ Before any record is produced, verify that all required inputs are supplied, spe
 2. **Format (required):** the intended format: long-form article, slide deck, short social post or thread, carousel, or another named format. If missing, stop.
 3. **Target Reader (required):** who the piece is for, their role and situation, and what they already believe about the subject. If missing, stop, because the Consensus Take is judged from the reader's side.
 4. **Deliverable Objective / Target CTA (required):** the outcome the piece must produce and the concrete action the reader should take next.
-5. **Outside Reality Sources (required):** dated material from outside the author and the brand that can hold a real friction: benchmark accounts and their posts, public campaign post-mortems, live market contradictions, controlled empirical test results and failures, reader questions, or field observations. Each item carries a locator and a date. If none is supplied, stop.
+5. **Outside Reality Sources (required):** dated material from outside the author and the brand that can hold a real friction: benchmark accounts and their posts, public campaign post-mortems, live market contradictions, controlled empirical test results and failures, reader questions, feedback from free readers and open-source users, paid client feedback, or field observations. Each item carries a locator and a date. If none is supplied, stop.
 6. **Evidence Store (required, may be the same as input 5):** the recorded evidence that can support or refute a thesis, each item with a locator and a date.
 7. **Senior Practitioner Profile (required):** the experienced practitioner whose strongest counter-argument the Claim Crucible will use, described by role and experience. If missing, stop.
 8. **Brand Voice & House Style (optional):** register and terminology rules supplied by the requester, used only as input and never written into this skill.
@@ -38,7 +38,7 @@ Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, 5, 
 - Basis: friction seed stage zero standard (2026-12-29): content starts from a real friction found in outside reality, names and bans the consensus answer, and keeps only a thesis that survives the strongest senior-practitioner counter-argument.
 - Evidence labels (working record only): `[SUPPLIED]` a dated document or record the requester provides; `[OWNER CONFIRMED]` a recorded decision by the Owner for confirmation; `[OUTSIDE]` a dated item from outside the author and the brand; `[PROVISIONAL]` a judgment not yet confirmed by the owner; `[MISSING]` a required input not supplied.
 - Discipline:
-  1. **Outside reality, not inside opinion.** A friction is real when a dated outside source shows it: a benchmark account, a public post-mortem, a live market contradiction, or a controlled test failure. An author's feeling that a topic is interesting is not a friction.
+  1. **Outside reality, not inside opinion.** A friction is real when a dated outside source shows it: a benchmark account, a public post-mortem, a live market contradiction, a controlled test failure, or feedback from free readers, open-source users, or paid clients. An author's feeling that a topic is interesting is not a friction. Content-led and open-source products have far more free readers and users than paid clients, so ignoring free-user feedback discards most real-world friction evidence. Use verified free-user feedback as a first-class Friction Seed input alongside paid client feedback, especially where free users got stuck running a starter prompt or a skill. Apply the verification described for Feedback Signal in the feedback-to-system loop skill: a pattern across several independent users or a reproducible stuck point. Keep an unverified single comment as `[PROVISIONAL]` until then, and never exclude a signal because its source did not pay.
   2. **A source is recorded or it does not count.** Every friction source carries a locator and a date.
   3. **The consensus is written down before it is banned.** Naming the polite textbook answer makes it visible, so it cannot slip back in as the thesis.
   4. **The strongest attack, not a weak one.** The Claim Crucible uses the best counter-argument a senior practitioner would actually make.
@@ -63,7 +63,7 @@ Each principle states Objective, Why It Matters, Guiding Principle, and Example 
 #### Principle 2. Real-World Friction Seed
 - **Objective:** the piece is anchored in a real tension, failure, or contradiction that exists outside the author's head.
 - **Why It Matters:** friction found in outside reality gives the piece something true and specific to explain. Friction invented to fit a topic produces claims that sound sharp but cannot be backed, and the reader loses trust when the claim is checked.
-- **Guiding Principle:** mine the Friction Seed from Outside Reality Sources: benchmark accounts, public campaign post-mortems, live market contradictions, or controlled empirical test failures. Record the friction in one or two plain sentences, and record `friction_source` with its locator and date. If no dated outside source supports a friction, return `HOLD: Research Required` and name what source would supply it. Never invent a source, a result, or a failure.
+- **Guiding Principle:** mine the Friction Seed from Outside Reality Sources: benchmark accounts, public campaign post-mortems, live market contradictions, controlled empirical test failures, or verified feedback from free readers, open-source users, or paid clients (F2). Record the friction in one or two plain sentences, and record `friction_source` with its locator and date. If no dated outside source supports a friction, return `HOLD: Research Required` and name what source would supply it. Never invent a source, a result, or a failure.
 - **Example Implementation:** a public post-mortem in which a campaign raised clicks but lowered qualified sign-ups is a Friction Seed. "Many marketers struggle with campaigns" is not, because no outside source shows it.
 
 #### Principle 3. Write and Ban the Consensus Take
@@ -98,7 +98,7 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 Request is a bare topic or framework name? yes / no | Search area used: <topic>
 
 ## Friction Seed Record
-- friction_source: <the friction in one or two plain sentences> | source type: <benchmark account / public campaign post-mortem / live market contradiction / controlled empirical test failure / other outside source> | locator: <document, URL, or record> | date: <date>
+- friction_source: <the friction in one or two plain sentences> | source type: <benchmark account / public campaign post-mortem / live market contradiction / controlled empirical test failure / free reader or open-source user feedback / paid client feedback / other outside source> | locator: <document, URL, or record> | date: <date>
 - banned_consensus_take: <the polite textbook consultant answer, in one sentence>
 - crucible_attack_and_defense: attack: <strongest senior-practitioner counter-argument> | defense: <defense grounded in the Evidence Store> | result: survived / survived with revision / did not survive
 - surviving_thesis: <one plain sentence, or none>
@@ -208,6 +208,7 @@ Illustrative example only. Content Request: "Write a carousel about campaign rep
 Topic check: the request was a bare topic, used only as a search area. Handoff: the Friction Seed Record goes to the insight-first content gate. No outline starts before that gate returns PASS.
 
 ## Changelog
+- v1.0.1 (2026-12-29): Added verified feedback from free readers and open-source users as a first-class Friction Seed source alongside paid client feedback, cross-referencing the verification in the feedback-to-system loop skill.
 - v1.0.0 (2026-12-29): Initial release of the Layer 0 Friction Seed Stage Zero skill, Stage 0 of the two-step content entry pair, with four objective-first principles, two hard invariants, and the Friction Seed Record handed to the insight-first content gate.
 
 ## Skills Executed
