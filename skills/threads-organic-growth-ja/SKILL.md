@@ -1,13 +1,13 @@
 ---
 name: threads-organic-growth-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Layer 1 brand-agnostic domain capability for planning and gating organic Japanese Threads posts and weekly Threads slot plans. Applies Threads-native format mechanics (multi-image carousels, planned link-free multi-part threads, author replies to comments, exactly 1 native Topic Tag, and the native Text Attachment as a controlled test), a KEEP / RESHAPE / MERGE / CUT format triage that rejects verbatim cross-posts from other feeds and bare link drops, and a zero-emoji humor tie-breaker that defaults any uncertain emoji or symbol to zero. All brand specifics enter through generic slots: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, and Evidence Store. Halts with HOLD: Research Required when required inputs are missing. Produces DRAFT ONLY output. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
 ---
 
 # Threads Organic Growth (Japanese) / Threadsオーガニック成長設計（日本語）
 
 ## F1 Header block
-Skill slug: threads-organic-growth-ja | Skill: Threads Organic Growth (Japanese) | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (marketing and social content; usable by any brand or project) | Scope: planning, triaging, and gating organic Japanese Threads posts, replies, and weekly slot plans for any brand.
+Skill slug: threads-organic-growth-ja | Skill: Threads Organic Growth (Japanese) | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (marketing and social content; usable by any brand or project) | Scope: planning, triaging, and gating organic Japanese Threads posts, replies, and weekly slot plans for any brand.
 Scope statement: this skill produces only the Threads Organic Growth Packet at F3. It solves one problem: brands often treat Threads as a copy of another short-text feed, paste the same posts across, drop bare links, stack typed hashtags, and post back to back. Threads has its own format limits, ranking signals, and conversation habits. This skill chooses a Threads-native format for each slot, triages candidate formats with KEEP / RESHAPE / MERGE / CUT, applies the link, Topic Tag, spacing, reply, and emoji rules, and returns a DRAFT ONLY packet with gate results. It does not post, reply, follow, like, schedule, approve, or publish anything, does not define a brand's voice, and does not choose models or tools. Every brand, audience, or cadence specific enters only through explicit generic input slots: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store, Candidate Formats, Source Posts From Other Feeds, Account Age, Platform Limits Record, and Brand Overlay Rules. Brand-level overrides, such as a brand that bans all emoji, enter through the Brand Voice & House Style slot. The skill names no brand, tagline, vendor, model, tool, monitored account, or internal path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 Complement rule: this skill plans and gates Threads format choices. It does not replace the Japanese social copy skill that writes native Threads copy, the visual packet skill that specifies carousel cards, or the pre-publish skepticism review for Japanese Threads posts. It hands off to them (see Handoff Contract).
@@ -24,7 +24,10 @@ Before any draft output, verify that all required inputs are supplied, specific,
 8. **Source Posts From Other Feeds (optional):** posts written for another feed that someone proposes to reuse on Threads. Used by the verbatim cross-post check.
 9. **Account Age (optional):** whether the account is new or in its first week. New accounts get the conservative hygiene ceilings in Stage 7.
 10. **Platform Limits Record (optional):** a dated record of current Threads limits. Defaults to the limits in F2, which must be rechecked against a current platform record before a launch.
-11. **Brand Overlay Rules (optional):** any other project-specific configuration supplied by the requester, used only as input and never written into this skill.
+11. **Cross-Week Receipt Ledger (required when any AI-output receipt is used):** the ledger of AI-output excerpts used in earlier weeks, with the fields defined in Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
+12. **Rendered Visuals (required when any slot is ready for final review and points to a visual):** the rendered PNG and its text twin for each visual.
+13. **Current Upstream Strategy (required when any past material is reused):** the current strategy and the origin of each past hook, receipt, template, or post proposed for reuse.
+14. **Brand Overlay Rules (optional):** any other project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 3 (Cadence Slots), input 4 (Conversion Destination), input 5 (Topic Tag List), or input 6 (Evidence Store) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent brand voice rules, audience traits, cadence, receipts, numbers, or evidence.
 
@@ -57,7 +60,7 @@ If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 
 <!-- BEGIN OUTPUT SPEC -->
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. If any required input is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop.
+Run `decision-research-readiness-gate` on the Required Evidence Inputs. If any required input is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Before reusing any past hook, receipt, template, or post, including Source Posts From Other Feeds, run the reuse freshness check (gate 4 of Cross-Week Proof, Render, Reader Copy, and Reuse Gates). Before selecting any AI-output receipt, check the Cross-Week Receipt Ledger (gate 1).
 
 ### Stage 1: Slot lock
 Record each slot value with its source and date. Apply brand-level overrides from Brand Voice & House Style first. Record the Platform Limits Record, or the F2 defaults with their date. Record Account Age.
@@ -87,14 +90,17 @@ Verdict rules: KEEP means use as a core format. RESHAPE means use only with the 
 5. Plan outbound replies as standalone insight posts within the daily reply time in Cadence Slots.
 6. Place any humor slot within the humor slot share in Cadence Slots.
 7. Place any T-5 controlled test at the controlled-test frequency in Cadence Slots, with its comparison format and review date.
+8. Mark each slot as text-only or visual. A slot plan may reserve a visual for production, but before final review every visual slot must pass the visual render gate (gate 2); otherwise convert it to a standalone text-only slot.
 
 ### Stage 4: Drafting rules per format
 **Mandatory content entry pair before drafting (v1.0.1):** before any slot is drafted, outlined, or briefed for copy, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Drafting starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair. Format triage and slot planning may run before the pair.
 
 - Line 1 carries the concrete scene or problem.
 - Plain everyday Japanese; no internal jargon.
+- Reader copy contains no unverifiable time claims and no raw skill slugs (gate 3). This applies to the main post, thread parts, replies, Text Attachments, and carousel cards.
+- Use only AI-output receipts that passed the Cross-Week Receipt Ledger check, and add newly used receipts to the ledger before handoff (gate 1).
 - Every number, result, or failure is traced to the Evidence Store, or labeled "made example".
-- Carousel cards: specify card count, card order, and the final execution card; hand the visual specification to the visual packet skill.
+- Carousel cards: specify card count, card order, and the final execution card; hand the visual specification to the visual packet skill. A card specification is not a rendered visual; the final slot needs every rendered PNG and its text twin (gate 2).
 - Copy drafting for each post may be handed to the Japanese social copy skill; this skill keeps the format, link, tag, and gate decisions.
 
 ### Stage 5: Link and conversion bridge
@@ -190,6 +196,12 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 | Q18 | Never explain the joke | judgment | No humor draft adds a moral, commentary, or explanation after the punchline |
 | Q19 | Native tone | judgment | Conversational, plain Japanese suited to Threads, not a stiff announcement |
 | Q20 | Draft status | checkable | Packet marked DRAFT ONLY; nothing posted, replied, scheduled, or published |
+| Q21 | Cross-week receipt ledger | checkable, hard fail | Every AI-output receipt checked against the ledger before use; none reused verbatim from another week; new receipts recorded (gate 1) |
+| Q22 | Visual render gate | checkable, hard fail | Every slot pointing to a visual has a rendered PNG and its text twin; otherwise the slot is text-only (gate 2) |
+| Q23 | Reader copy claims and language | checkable, hard fail | Zero unverifiable time claims and zero raw skill slugs in all reader copy (gate 3); overrides the made-example allowance in Q17 for time claims |
+| Q24 | Reuse freshness | checkable, hard fail | Every reused hook, receipt, template, or post passed the reuse freshness gate before use (gate 4) |
+
+Any failed Q21 to Q24 check fails the affected slot. The packet cannot be handed to owner approval until that slot is fixed or removed.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 | # | Check | Pass condition |
@@ -202,6 +214,7 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 | 6 | Evidence | Receipts traced; invented material labeled; cited format findings labeled as hypotheses for this brand |
 | 7 | Output contract | Packet follows the F3 section order and is marked DRAFT ONLY |
 | 8 | Boundary and hygiene | Zero brand names not supplied by the requester, zero vendor or model names, zero monitored account handles, zero internal paths, Brand Holotype Model written in full if mentioned, zero em dashes (U+2014) or horizontal bars (U+2015) |
+| 9 | Cross-week proof, render, copy, and reuse | Q21 to Q24 recorded for every slot; any hard fail stops handoff to owner approval |
 
 ## F5 Exclusions
 - Does not post, reply, follow, like, schedule, approve, or publish; output is DRAFT ONLY.
@@ -223,6 +236,10 @@ Only the Threads Organic Growth Packet at F3, in its section order. No posted co
 - D6: Inserting a fixed brand cadence, brand name, tagline, palette, or monitored account list into this skill.
 - D7: Presenting an invented number or result as real, or presenting a cited format lift as proven for the brand.
 - D8: Embedding a vendor or model name, internal path, internal ID, em dash, or horizontal bar.
+- D9: Reusing an AI-output receipt verbatim across weeks, or using one without checking the ledger.
+- D10: Pointing a slot to a visual without a rendered PNG and its text twin.
+- D11: Writing an unverifiable time claim or a raw skill slug into reader copy.
+- D12: Reusing a past hook, receipt, template, or post without a passing reuse freshness check.
 
 ## F8 Reader layers
 Order: (1) 3-line plain summary (at most 2 numbers), (2) the Threads Organic Growth Packet with its six sections and handoff block, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the reviewer. At most 3 specialist terms in (1) and (3), explained at first use.
@@ -254,7 +271,7 @@ Maintained at `skills/threads-organic-growth-ja/SKILL.md` in the brand-agnostic 
 6. Stage 5: apply the link and conversion bridge rules.
 7. Stage 6: run the humor and emoji gate.
 8. Stage 7: apply account hygiene.
-9. Stage 8: set the closed-loop review; run the QC Gate Table and the F4 self-check; hand off the DRAFT ONLY packet.
+9. Stage 8: set the closed-loop review; run the QC Gate Table, including hard-fail checks Q21 to Q24, and the F4 self-check; hand off the DRAFT ONLY packet.
 
 ## Handoff Contract
 ### Upstream Inputs
@@ -297,7 +314,39 @@ Illustrative result (abridged):
 - Japanese guide on Threads actions that limit growth (read 2026-12-29): burst follows, mass likes, and repetitive posting can trigger spam restrictions; manual operation recommended.
 - Live sample of 24 Japanese Threads humor, observation, and 大喜利 posts (read 2026-12-29): purposive sample, observed, not causal; 13 of 24 used no emoji; 4 of 4 benchmark 大喜利 prompts from one large account used no emoji; 0 of 24 contained a wry-face emoji; engagement counts not visible logged out.
 
+## Cross-Week Proof, Render, Reader Copy, and Reuse Gates
+Apply these four gates to every Threads slot, including main posts, replies, thread parts, attachments, and text inside visuals. Record each gate result per slot. A high score never overrides a hard fail.
+
+### 1. Cross-week verbatim receipt ledger
+- **Objective:** Returning readers see new proof each week.
+- **Why It Matters:** A genuine output quote can still lose its value when it appears again. In one weekly review, all quoted AI outputs were authentic and none repeated within that week, yet four of six had already appeared verbatim in earlier weeks. Readers who recognized them doubted the breadth of the proof and did not act.
+- **Guiding Principle:** An AI-output receipt (a quoted excerpt of generated output) is never reused verbatim across weeks. Check the Cross-Week Receipt Ledger before using any such receipt. Changing only whitespace, line breaks, quotation marks, character width, or punctuation, or shortening the excerpt with an ellipsis, still counts as the same receipt.
+- **Example Implementation:** Keep one ledger per account or project across all weeks, and share it across channels read by the same audience. Use these fields: `receipt_id` (unique identifier), `excerpt` (exact quoted text), `fingerprint` (hash of the normalized excerpt), `source_ref` (where the output came from), `source_date`, `channel`, `week_start` (first date of the publication week), `slot_id` (slot or post), `status` (draft, approved, published, or withdrawn), and `recorded_at`. Compare every candidate excerpt against all published, approved, and drafted entries from other weeks. After a receipt passes, add it to the ledger before handoff so the next week can see it. A first week may use a ledger that the requester confirms is empty.
+- **Hard fail:** The receipt matches an entry from another week, or the ledger is missing, incomplete, or was not checked. Replace the receipt with a new verified output or an unused verbatim section of a verified output, then check again.
+
+### 2. Visual render gate
+- **Objective:** Readers receive every visual that a post or slot promises.
+- **Why It Matters:** A post that describes an attached comparison sheet without the image leaves readers looking for something that is not there, and they stop before acting.
+- **Guiding Principle:** Any slot that points to a visual, whether in reader copy or in the slot plan, must have a rendered PNG plus its text twin. Otherwise the slot must be text-only, with no reference to a missing visual.
+- **Example Implementation:** Open the actual PNG and confirm it matches the current slot. The text twin is a plain-text record of everything the image shows, including its words and the meaning of its layout. A visual brief, a placeholder, a planned filename, or a text twin alone does not satisfy this gate. If either part is missing, produce both or rewrite the slot so the text stands on its own, and remove the visual from the slot plan.
+- **Hard fail:** Any slot points to a visual without both the rendered PNG and a matching text twin.
+
+### 3. Verifiable time claims and plain reader language
+- **Objective:** Readers can trust what the post promises and understand it without knowing internal terminology.
+- **Why It Matters:** An unsupported speed promise such as 「30秒で」 makes skeptical readers doubt the whole post. A raw skill slug inside reader copy reads like an internal file name.
+- **Guiding Principle:** Reader copy contains no unverifiable time claims and no raw skill slugs. Every claim about duration, speed, or time saved needs a dated measurement or primary source that supports that exact claim under the stated conditions. Describe any process or resource in plain words the reader understands.
+- **Example Implementation:** Remove an unsupported 「30秒で」 or replace the phrase with wording that makes no time promise, such as 「その場で作る入力文」. Replace a hyphenated or underscored skill identifier with a plain Japanese description of what it does. Check the post, every reply and thread part, attachments, text inside images, and text twins. Internal working records may still name skills.
+- **Hard fail:** Reader copy contains any time claim without supporting evidence, or any raw skill slug. Labeling a time claim as a made example does not make it pass.
+
+### 4. Reuse freshness check
+- **Objective:** Anything carried over from the past still matches the current strategy.
+- **Why It Matters:** A hook, receipt, template, or post that was correct when it was made can contradict a later change in mission, audience, positioning, or voice.
+- **Guiding Principle:** Before reusing any past hook, receipt, template, or post, run the Layer 0 reuse freshness gate (reuse-freshness-gate). It is maintained separately from this library and is named in prose here. Apply its check against the current upstream strategy; its procedure is not restated here. This check happens at the moment of reuse. Updating dependent work after an upstream change belongs to the upstream change dependency cascade (upstream-change-dependency-cascade), and rebuilding an output that failed review belongs to the delete and rebuild rule (delete-and-rebuild-rule). Passing the freshness check does not permit a receipt that fails gate 1.
+- **Example Implementation:** Record the freshness result for each reused item in the internal working record, including previously approved or locked items. If nothing is reused, record that no past material was reused.
+- **Hard fail:** A reused item has no freshness check, is possibly stale, or cannot be checked because the current upstream strategy is unavailable. Hold it until it is revalidated or replaced with new material.
+
 ## Changelog
+- v1.0.2 (2026-12-29): Added objective-first hard fails Q21 to Q24, wired into inputs, evidence, slot planning, drafting, and self-check, for cross-week verbatim AI-output receipts, unrendered visuals, unverifiable time claims and raw skill slugs, and reuse without a freshness check.
 - v1.0.1 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before Stage 4 drafting. Cross-reference only, no duplicated rules.
 - v1.0.0 (2026-12-29): Initial release of the Layer 1 Japanese Threads organic growth mechanics, KEEP / RESHAPE / MERGE / CUT format triage, link and Topic Tag rules, Text Attachment controlled test, humor and emoji tie-breaker, generic cadence slots, QC gate table, and DRAFT ONLY packet contract.
 
