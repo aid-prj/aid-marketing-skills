@@ -1,17 +1,29 @@
 ---
 name: discovery-interview
-legacy_id: SK-B04
+legacy_id: this skill
 description: "Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job."
 ---
 
 # Discovery Interviews (Asking the Right Questions)
 
 ## F1 Header block
-FW ID: SK-B04 | Framework: Discovery interviews (asking the right questions) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B04 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field discovery interview output at F3 (opening contract, question set, record of what was said, coverage and gaps, follow-up and repair, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-gathering steps. Boundaries: FW-DIA-024 Little-Data Intake owns the intake form and its ENOUGH / TOO THIN verdicts; this skill owns the live question craft that feeds it and never fills the form or gives its verdict. SK-W33 Interview pieces turns an exchange into a publishable piece; this skill's records are working intake, not pieces, and are never written to be published. The flagship (P1) will call skills like this one; this skill is standalone and is not the flagship. This skill never plants an answer in a question, never fills an unanswered question, and does not publish anything.
+FW ID: this skill | Framework: Discovery interviews (asking the right questions) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field discovery interview output at F3 (opening contract, question set, record of what was said, coverage and gaps, follow-up and repair, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-gathering steps. Boundaries: discovery-interview Little-Data Intake owns the intake form and its ENOUGH / TOO THIN verdicts; this skill owns the live question craft that feeds it and never fills the form or gives its verdict. this skill Interview pieces turns an exchange into a publishable piece; this skill's records are working intake, not pieces, and are never written to be published. The flagship (P1) will call skills like this one; this skill is standalone and is not the flagship. This skill never plants an answer in a question, never fills an unanswered question, and does not publish anything.
 
 ## F2 Source pin
 Pin: AID Skills Map v0.3, Part B B-04 entry, plus the lane charter for this line (questions do not plant answers; what was actually said is recorded separately from inference; an unanswered question stays unanswered; the set is bounded with a stated purpose, number, and time up front). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: The Mom Test; Switch Interview / Four Forces; SPIN Selling question types; Motivational Interviewing; Flawless Consulting contracting; ACTA-lite. No rule rests on any of them. Labels: [AID] AID-original. Absent evidence: "not supplied", "not yet asked", "unanswered", "still unknown".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Discovery Interviews (Asking the Right Questions)** (`discovery-interview`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -34,7 +46,7 @@ Credit line, written exactly as the last line of every output: 出典：AIDDisco
 - CL7. Does Field 6 state what was done and why, what record is handed on and to which next step, what remains open, and the non-actions, and is the credit line exact and last, with no intake form filled, no intake verdict given, and no piece made from the record?
 
 ## F5 Exclusions
-A leading question asked in its leading form; a supplied leading set used as supplied; an answer, question, or downstream need invented or filled from inference; inference written as something the person said, or used to mark a need answered; a conclusion stated where the central fact is still unknown; an unbounded set; a question serving no named downstream need; filling in the intake form or giving its ENOUGH / TOO THIN verdict (FW-DIA-024); turning a working record into a publishable piece (SK-W33); acting as the flagship or routing to other skills (P1); stating a diagnosis, a recommendation, or a decision the later steps own; any rule resting on The Mom Test, Switch Interview / Four Forces, SPIN Selling, Motivational Interviewing, Flawless Consulting, or ACTA-lite (none held); publishing, posting, or scheduling.
+A leading question asked in its leading form; a supplied leading set used as supplied; an answer, question, or downstream need invented or filled from inference; inference written as something the person said, or used to mark a need answered; a conclusion stated where the central fact is still unknown; an unbounded set; a question serving no named downstream need; filling in the intake form or giving its ENOUGH / TOO THIN verdict (discovery-interview); turning a working record into a publishable piece (this skill); acting as the flagship or routing to other skills (P1); stating a diagnosis, a recommendation, or a decision the later steps own; any rule resting on The Mom Test, Switch Interview / Four Forces, SPIN Selling, Motivational Interviewing, Flawless Consulting, or ACTA-lite (none held); publishing, posting, or scheduling.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A run whose central fact stays unknown is a complete output: Field 4 says so and Field 5 names the follow-up question.
@@ -60,4 +72,4 @@ New version beside old, never shorter. Master Index not edited.
 ## Procedure
 Master section 7 order: state the opening contract, build and check the question set, record what was actually said with inference labelled, state coverage need by need, rebuild and name follow-ups, record the decision with limits.
 
-Fix note, 2026-12-21 (governing reader order pass): this version follows SK-B04 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+Fix note, 2026-12-21 (governing reader order pass): this version follows this skill Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.

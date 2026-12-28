@@ -1,19 +1,30 @@
 ---
 name: dynamic-capabilities
-legacy_id: FW-SC-026
-version: "0.1.5"
+version: "0.1.6"
 description: "Judge how one business should respond to one change by sensing, seizing and reconfiguring, after Teece, Pisano and Shuen. Use when technology, rules or customers change and old strengths may not be enough."
 ---
 
 # Dynamic Capabilities
 
 ## F1 Header block
-FW ID: FW-SC-026 | Framework: Dynamic capabilities | Author credit: Teece, Pisano and Shuen (1997) and Teece (2007), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-SC-026 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: dynamic-capabilities | Framework: Dynamic capabilities | Author credit: Teece, Pisano and Shuen (1997) and Teece (2007), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: dynamic-capabilities Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primaries, both read first hand in full text on 2026-12-20: Teece, Pisano, and Shuen, "Dynamic Capabilities and Strategic Management", Strategic Management Journal, Vol. 18, No. 7 (1997), pp. 509-533; and Teece, "Explicating Dynamic Capabilities", Strategic Management Journal, Vol. 28 (2007), pp. 1319-1350. No element of this skill rests on an unread source, and no specific printed page is claimed beyond the published page ranges.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a change response judgment for one business facing one named change, specified at F3. It examines what change has been sensed and from what sources, what the business actually holds and what its history constrains, what will be committed, and what will be reconfigured. It does not improve daily operations, does not set prices or advertising, does not produce a business plan or a forecast, and never promises a market outcome. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, decisions named as the owner's, and reconfiguration steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pins: Teece, Pisano, and Shuen (1997), Strategic Management Journal 18:7, pp. 509-533; Teece (2007), Strategic Management Journal 28, pp. 1319-1350, DOI 10.1002/smj.640. Both text layers read 2026-12-20 via the title plus pdf route, verified against their published records (title, authors, journal, volume, page range, DOI where carried). Evidence labels: [A] a pinned paper, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Neither pinned paper supplies a numeric threshold, market figure, or effect size for dynamic capabilities, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Dynamic Capabilities** (`dynamic-capabilities`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge how one business should respond to one change by sensing, seizing and reconfiguring, after Teece, Pisano and Shuen. Use when technology, rules or customers change and old...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the Small-operation mode (Master v1.1 amendment, an AID extension [AI
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-026` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `dynamic-capabilities` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Dynamic capabilities / ダイナミック・ケイパビリティ

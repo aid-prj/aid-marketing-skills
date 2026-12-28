@@ -1,19 +1,30 @@
 ---
 name: five-ps-for-strategy
-legacy_id: FW-SC-032
-version: "0.1.4"
+version: "0.1.5"
 description: "Read an organisation's strategy in five senses (plan, ploy, pattern, position and perspective), after Henry Mintzberg. Use when what is said and what is done differ."
 ---
 
 # Five Ps for Strategy
 
 ## F1 Header block
-FW ID: FW-SC-032 | Framework: Five Ps for Strategy (Plan, Ploy, Pattern, Position, Perspective) | Author credit: Henry Mintzberg, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-032 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: five-ps-for-strategy | Framework: Five Ps for Strategy (Plan, Ploy, Pattern, Position, Perspective) | Author credit: Henry Mintzberg, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: five-ps-for-strategy Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The basis is the secondary record listed in source-gate-v2.md (University of Cambridge Institute for Manufacturing page read in full; MindTools; eCampusOntario open textbook chapter 1.3; FourWeekMBA and Rework guides), all agreeing on the author, the article, and the five definitions. Nothing in this skill is presented as the author's verbatim words, and no run uses a direct quote from the article.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a five-sense reading of one named organisation's strategy over a stated period, specified at F3. It separates what was planned, what manoeuvre was aimed at a rival, what was actually done consistently, where the organisation stands, and what way of seeing is shared, and it names the mismatches between those senses as the owner's decisions. It does not choose the next strategy, does not judge performance, does not score the organisation, and does not import any other framework. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence gathering and the owner's own decisions named as the owner's. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin (secondary record): Henry Mintzberg, "The Strategy Concept I: Five Ps for Strategy", California Management Review, Vol. 30, No. 1, Fall 1987, pp. 11-24, as recorded by MindTools and the eCampusOntario textbook (DOI 10.2307/41165263 in the textbook record). Substance pin: the Cambridge IfM page's five sections (Plan, Ploy, Pattern, Position, Perspective), read in full 2026-12-20. Evidence labels: [A] the pinned supplied document (none held in this line), [C] a documented case in a source (none supplied), [I] interpretation, [P] named practitioner or reference material, [AID] local design choice. Every framework element in this skill is [P] or [AID], as marked in the Master. Absent evidence is written "not supplied", in Japanese reader text as 確認できない or わからない, never filled in. No numeric threshold, score, or success rate for the five senses is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Five Ps for Strategy** (`five-ps-for-strategy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read an organisation's strategy in five senses (plan, ploy, pattern, position and perspective), after Henry Mintzberg. Use when what is said and what is done differ):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Fix the organisation and the period. Collect the evidence sense by sense: plan d
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-032` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `five-ps-for-strategy` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Five Ps for Strategy / 戦略の5つのP
