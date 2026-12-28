@@ -1,6 +1,6 @@
 ---
 name: batch-ad-hit-rate-calculation
-legacy_id: this skill
+legacy_id: SK-EX-AD-HIT-RATE
 description: "Count how many ads in a test batch really worked, with minimum spend, goal and seven-day window fixed first. Use after a batch of test ads. Draft."
 ---
 

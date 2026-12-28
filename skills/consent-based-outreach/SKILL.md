@@ -1,6 +1,6 @@
 ---
 name: consent-based-outreach
-legacy_id: this skill
+legacy_id: SK-B34
 description: "Write one first message to one person or business only where there is a lawful, recorded reason to contact them. Use before any cold contact. For the cold email method itself, use this skill."
 ---
 

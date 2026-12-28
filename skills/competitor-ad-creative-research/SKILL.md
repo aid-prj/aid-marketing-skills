@@ -1,6 +1,6 @@
 ---
 name: competitor-ad-creative-research
-legacy_id: this skill
+legacy_id: SK-EX-AD-CREATIVE-RESEARCH
 description: "Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Draft."
 ---
 
