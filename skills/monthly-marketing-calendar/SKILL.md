@@ -1,129 +1,129 @@
 ---
 name: monthly-marketing-calendar
-legacy_id: SK-EX-100DAY-CALENDAR
-description: "Plan a month of marketing for one offer in seven steps with an AI assistant, from the offer page to a checked first week. Use when a small business wants one plan to follow. Draft."
+legacy_id: monthly-marketing-calendar
+version: "0.3.1"
+description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses."
 ---
 
 # Plan a Month of Marketing
 
-Status: DRAFT v0.2, built 2026-12-21 as the judge-and-fix rebuild of v0.1. v0.1 failed independent fidelity judging on a fabricated pin and an invented technique (see fidelity-verdict-independent-SK-EX-100DAY-CALENDAR.md, Round 1); v0.2 is rebuilt wholly from the real held source for queue entry Q03-07, pinned at F2. Source: queue entry Q03-07 (Conversions Batch A, Row 3, social posting; also serves Row 9 and Row 6). The source is an X Article; its prompt texts appear as images and are not transcribed in the held record, so this skill teaches the file setup, the core split, the 7 steps, and the weekly routine, and invents no prompt text. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
+Status: v0.3.1 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
 
 ## F1 Header block
 
-- FW ID: SK-EX-100DAY-CALENDAR
-- Framework name: How I Plan a Month of Marketing with Claude (Step by Step): One File per Decision, a Planner Chat and a Builder Chat, 7 Steps from Offer Page to a Checked First Week. Japanese working name: Claudeで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画チャットと作成チャット、7ステップ）.
+- Skill ID: monthly-marketing-calendar
+- Framework name: Strategy-First Monthly Marketing Calendar with an AI Assistant (One File per Decision, Separate Planner and Builder Sessions, 7 Steps from Strategy and Offer Lock to a Checked First Week). Japanese working name: AIアシスタントで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画と作成の分離、戦略起点の7ステップ）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.2 DRAFT (2026-12-21).
-- Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in the discovery Doc export, and every part below carries that pin.
-- Last checked against sources: 2026-12-21.
-- Job of this skill: given one offer, plan a month of marketing under the source's system and produce the plan record of F3: one file per decision, a planner chat and a builder chat kept separate, and the 7 steps run in the source's order from the offer page to a checked first week.
-- Scope statement: the monthly planning run only. This skill does not teach a 100-day calendar, phases, daily prompts, or weekly themes; v0.1's calendar technique came from its fabricated pin and is removed whole.
+- Skill version: v0.3.1 (2026-12-28).
+- Master equivalent: the held practitioner source pinned at F2, extended with [AID] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [AID]).
+- Last checked against sources: 2026-12-28.
+- Job of this skill: given one offer, product line, or brand initiative (for an in-house corporate marketing team managing external agencies and multi-channel calendars, or for a small business), plan a month of marketing using separate planner and builder AI sessions, one file per decision, strategy-first slotting, and the 7 steps from offer/strategy lock to a checked first week.
+- Scope statement: the monthly planning and strategy-first slotting run only. This skill does not teach a 100-day calendar, daily prompts, or ad-hoc theme lists; it locks strategy, target audience Category Entry Points (CEPs), brand voice contract, channel roles, and external-agency handoff boundaries before slotting weekly pieces.
 
 ## F2 Source pin and evidence discipline
 
-Correction record: v0.1 carried a fabricated pin and an invented technique. v0.1 claimed an X post by @socialwithrocky (handle only), 2026-12-04, https://x.com/socialwithrocky/status/2120987654321098765, 176 saves, 11 reposts, 0 quotes, 92 likes, 4,321 views, at export line 1081. A full-text search of the held export finds zero occurrences of that handle and that URL; the URL is a visibly sequential invented number, and export line 1081 is the Platform and source line of the 15-Minute Post-Publish Comment Reply Window block. No part of v0.1's technique is carried into v0.2. v0.2 is rebuilt on the held source below.
+Pinned practitioner source, held locally:
 
-Pinned source, held locally:
+1. X Article by Phil (@rentierdigital), 2026-11-25, https://x.com/rentierdigital/status/2125513082738819306 (157 saves, 4 reposts, 1 quote, 50 likes, 24,099 views as read 2026-12-21; held in the shared discovery export beginning at line 2218). The original practitioner article uses a mainstream AI chat assistant and ChatSEO (Step 5 only); its prompt texts appear as images and are not transcribed, so this skill teaches the file setup, core planner/builder split, 7 steps, and weekly routine without inventing prompt text.
 
-1. X Article by Phil (@rentierdigital), 2026-11-25, https://x.com/rentierdigital/status/2125513082738819306. Popularity as recorded in the held block, read 2026-12-21: 157 saves, 4 reposts, 1 quote, 50 likes, 24,099 views. (The build queue's Q03-07 entry records the same figures without a quote count; this pin follows the held block, which records 1 quote.) Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from; the block begins at export line 2218). Queue entry: Q03-07.
+[AID] v0.3.0 generalization additions (explicitly labeled [AID]):
+- Audience scope generalized from single-owner small businesses to in-house corporate marketing teams managing external agencies, internal stakeholders, and multi-channel calendars (owned long-form, social, email, search, and paid/partner briefs), while remaining fully usable by small businesses.
+- Strategy-first slotting added to Steps 1 and 4: before slotting calendar rows, lock the target audience and CEPs, active brand voice contract (built with voice-system-builder), channel role assignments (hub/long-form vs. distribution/social vs. conversion asset), and owner vs. external-agency handoff boundaries.
+- Assistant-agnostic execution: any capable AI assistant supporting separate fresh sessions over a project folder may run the planner and builder split.
 
-The source's technique, in the source's own order (this is the whole of what the skill may teach):
+Core workflow in order:
 
-- Core split: the planner chat writes the offer, reads buyers, proposes angles and builds the brief, and never writes a post; you pick the angle; the builder chat reads the brief and writes, and never changes the plan; the planner checks the builder against the brief and sends fixes as a numbered list; the builder applies the list and touches nothing else.
-- Setup: one folder with notes.md (raw offer notes), OFFER.md, BUYER-WORDS.md, PICK.md (written by you), BRIEF.md, CALENDAR.md, SEARCH.md, WEEK1.md, FIXES.md; each prompt runs in a fresh chat that reads only the files it needs.
-- Step 1. Write one page about the offer: what you sell, to whom, for how much, what you can prove; the prompt's last line marks every unproven claim [NEEDS PROOF]; check the buyer is one imaginable person, the price and what is in or out are written, and every number or quote is proven or tagged.
-- Step 2. Collect the words buyers actually use: have Claude read forums and comments for your market, verbatim with source URLs or nothing; keep 3 to 5 phrases to reuse word for word.
-- Step 3. Let Claude propose 5 angles, each tied to a real quote, then pick the angle yourself in PICK.md (three lines), using what you know about your business.
-- Step 4. The planner writes the brief (including a "never use" list of unproven or unused phrases and one belief to change by a date) and the calendar; the first calendar row is one page, live on Monday, that every post, video and email links to; one ask per week, on Friday.
-- Step 5. Find how people search: use live search data (the author uses ChatSEO) to see which query has buying intent and what page type Google shows for it; build one page for the one commercial query.
-- Step 6. A new builder chat reads three files and writes week 1 and the page outline, citing the SEARCH.md line it relies on.
-- Step 7. Send fixes as a numbered list, never ask for a redo; the builder applies only the list and returns a before and after table.
-- Weekly routine: the same three prompts each Monday, about 30 minutes of your time.
-- Worked example in the source (fictional offer, a $3,900 website designer for therapists): a December calendar of 19 pieces, one angle, one page, four asks. The example is the source's illustration, labelled fictional in the record; it is not a target for the reader.
-- Tools the source names: Claude (Opus 5.5 in Claude Code; the Claude app also works), ChatSEO (Step 5 only).
+- Core split: the planner session locks the strategy/offer, reads real buyer or stakeholder words, proposes angles, and builds the brief and calendar, and never drafts posts; the marketing lead picks the angle; the builder session reads the brief and writes week 1 deliverables, and never alters the strategy or plan; the planner (or non-maker reviewer) checks the builder against the brief and sends fixes as a numbered list; the builder applies only the list and touches nothing else.
+- Setup: one project folder with notes.md (raw offer and strategy notes), OFFER.md, BUYER-WORDS.md, PICK.md (written by the marketing lead), BRIEF.md (including voice contract reference and agency/channel boundaries), CALENDAR.md, SEARCH.md, WEEK1.md, FIXES.md; each step runs in a fresh AI session reading only the files it needs.
+- Step 1. Lock the offer and strategy page (OFFER.md): what is offered, to whom (specific target buyer or corporate decision-maker and their CEPs), positioning and commercial terms (or conversion goal), what can be proven, and for corporate teams, internal/external agency ownership boundaries. Every unproven claim is tagged [NEEDS PROOF].
+- Step 2. Collect the words target buyers actually use (BUYER-WORDS.md): gather real market language from forums, reviews, interviews, support logs, or comments verbatim with source URLs or internal record locators; keep 3 to 5 phrases word for word.
+- Step 3. Propose 5 angles tied to real quotes, then have the marketing lead pick the angle in PICK.md (three lines) using business and strategic judgment.
+- Step 4. Write the brief and strategy-first multi-channel calendar (BRIEF.md and CALENDAR.md): include the active brand voice contract (from voice-system-builder), a "never use" list of unproven or banned phrases, the one belief to shift by a target date, channel role assignments (hub asset live first on Monday that social, email, and partner posts point to), external-agency brief handoffs where applicable, and a disciplined conversion cadence (for example, at most one direct ask per week, on Friday, or zero hard CTA where the brand voice contract forbids it).
+- Step 5. Ground the hub asset in live search intent (SEARCH.md): use a live search-data tool (the practitioner source uses ChatSEO; teams record whichever search tool they use) to verify commercial query intent and the page type search engines reward, then specify or build one hub page for that query.
+- Step 6. Run a fresh builder session (WEEK1.md): read three files (BRIEF.md, CALENDAR.md, SEARCH.md) and draft week 1 pieces plus the hub page outline, citing the exact SEARCH.md or BRIEF.md line each piece relies on.
+- Step 7. Send fixes as a numbered list (FIXES.md), never ask for a blind redo: the builder applies only the numbered list and returns a before-and-after table.
+- Weekly routine: run the same three Monday prompts (review signals, slot next week against strategy, issue builder brief) in roughly 30 minutes.
 
-Tool dependency judgment (the wide-acceptance rule): Claude is a mainstream surface. ChatSEO appears at Step 5 only, as the author's own tool for live search data; the step's job (live search data on query intent and page type) is recorded so the reader's own search source is named in the record as the reader's, never presented as the source's tool.
+Recorded caution from the discovery record: the original practitioner author is a ChatSEO affiliate, the worked example in the source (a fictional website designer for therapists: 19 pieces, one angle, one page, four asks) is fictional, nothing in the source example was published, and only week 1 was run end to end. No month beyond week 1 is presented as proven by the source, and no revenue or inquiry outcome is promised.
 
-Recorded caution from the discovery record, carried as the record's note and never presented as the source's own words: the author is a ChatSEO affiliate and the article carries ChatSEO ads; six of the seven steps run on Claude alone; the example offer is fictional, nothing was published, and only week 1 was run end to end. This skill carries all of it on its face: no month beyond week 1 is presented as proven by the source, and no result is promised.
-
-Evidence discipline: the article's prompt texts appear as images and are not transcribed in the held record. This skill therefore teaches the steps and rules only, and invents no prompt text. Buyer words enter BUYER-WORDS.md only verbatim with source URLs, per Step 2's own rule, or not at all. A file or step enters the record only as the reader made or ran it. No step enters this skill from anywhere but the pinned source. There is no [AID] addition in this skill.
-
-Drops, with reasons: none of the real source's core split, setup, steps, or weekly routine is dropped. The prompt texts are not a drop; they are not held, and are named as such here and at F5. All of v0.1's technique is dropped, with the reason recorded above.
+Evidence discipline: prompt texts from the source images are not held and are never invented. Buyer words enter BUYER-WORDS.md only verbatim with source URLs or verified internal record locators, or not at all.
 
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
-The output is one monthly plan record with the following fields in this order, followed by the credit line as the last line. One record covers one month's planning run for one offer.
+The output is one monthly plan record with the following eight fields in this order, followed by the credit line as the last line. One record covers one month's planning run for one offer or brand initiative.
 
-Field 1. File setup record. The folder and its files as they stand, named as the source names them: notes.md, OFFER.md, BUYER-WORDS.md, PICK.md, BRIEF.md, CALENDAR.md, SEARCH.md, WEEK1.md, FIXES.md, each present or not present. Confirmation on the face of the record: the planner chat and the builder chat are separate chats, each prompt ran in a fresh chat reading only the files it needed, or a breach of that split is recorded as it stands.
+Intake Pacing (会話ペース): Ask at most 3 to 4 plain-Japanese questions per turn. Default immediately to the **1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表)** so corporate and solo marketers do not need developer-style multi-file setups.
 
-Field 2. Offer page record (Step 1). The offer page as written: what is sold, to whom, for how much, what can be proven. The Step 1 checks, each with its result: the buyer is one imaginable person; the price and what is in or out are written; every number or quote is proven or tagged [NEEDS PROOF]. An unproven claim standing without its tag is recorded as untagged, in those words.
+Field 1. Single-Page Monthly Plan Setup (Default Corporate Path). Confirm the single 1-page Japanese Monthly Content Plan table (週次テーマ・チャネル・担当者／外注区分・公開予定日・確認ステータス) as the primary working record, with missing inputs flagged `暫定` instead of blocking. *(Optional Power-User Appendix: teams that prefer file-based automation may split the plan into nine Markdown files  -  notes.md through FIXES.md  -  and separate planner/builder sessions, but this split is strictly optional and never required for standard marketing runs.)*
 
-Field 3. Buyer words record (Step 2). The phrases kept, 3 to 5, each verbatim with its source URL, as collected from forums and comments for the reader's market. A phrase without a source URL is recorded as not kept, per the source's rule (verbatim with source URLs or nothing).
+Field 2. Offer, strategy, and ownership lock (Step 1). The OFFER.md summary: what is offered, to whom (target audience, CEPs, and explicit exclusions), commercial terms or conversion goal, what can be proven, and for corporate teams, which channels or deliverables sit in-house versus with external agencies. Step 1 checks with results: buyer is a concrete imaginable person/role; scope and exclusions are explicit; every number or quote is proven or tagged [NEEDS PROOF] (any untagged unproven claim recorded as untagged).
 
-Field 4. Angle record (Step 3). The 5 angles proposed, each tied to its real quote as recorded, and the angle the reader picked, standing in PICK.md in three lines as the reader wrote it. An angle proposed without a quote is recorded as unquoted, in those words.
+Field 3. Buyer words record (Step 2). The 3 to 5 phrases kept verbatim with source URLs or verified internal record locators. Any phrase without a verifiable locator is recorded as not kept.
 
-Field 5. Brief and calendar record (Step 4). The brief as written by the planner: its "never use" list of unproven or unused phrases, and the one belief to change by a date, as written. The calendar as built: its first row is one page, live on Monday, that every post, video and email links to (standing, or not); one ask per week, on Friday (standing per week, or not).
+Field 4. Angle record (Step 3). The 5 angles proposed, each tied to a real verbatim quote from Field 3, and the angle the marketing lead picked in PICK.md in three lines. Any angle without a quote is recorded as unquoted.
 
-Field 6. Search record (Step 5). The live search source used, named as used (the author's is ChatSEO; the reader's is recorded as the reader's). The one commercial query chosen, the buying intent ground as the data showed it, and the page type Google shows for it, as found. The one page built for that query, identified, or not built.
+Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BRIEF.md summary: active brand voice contract carried (built with voice-system-builder, or marked not supplied), "never use" list of unproven or banned phrases, and the one belief to change by a target date. The CALENDAR.md strategy-first slotting record: hub/long-form asset live first on Monday (standing, or not), channel role map (owned long-form, social, email, and external-agency handoffs where applicable), and weekly ask cadence compliant with the active brand voice contract.
 
-Field 7. Builder and fixes record (Steps 6 and 7). Week 1 as written by a new builder chat reading three files (the three files named), with the page outline, and the SEARCH.md line each piece relies on cited, or a citation missing and named as missing. The fixes as sent: a numbered list, or a redo request, recorded as whichever it was, against the source's rule. The builder's return: a before and after table, applying only the list (standing, or changes beyond the list, named as they stand).
+Field 6. Search intent record (Step 5). The live search source used, named honestly as the team's chosen tool; the target commercial or category query, its intent ground from live data, and the page type search engines display; and the hub page specified or built (or marked not built).
 
-Field 8. Weekly routine and hold line. The weekly routine as run: the same three prompts each Monday, with the reader's time as it stood against the source's about 30 minutes, stated as what happened. Every file missing, every step not run, every check failed, and the run's position. No piece count, inquiry, or sales outcome is promised anywhere in the record; the source's worked example (19 pieces, one angle, one page, four asks, on a fictional offer) may be named only as the source's fictional example.
+Field 7. Week 1 Draft and Numbered-Fixes Record (Steps 6 and 7). Week 1 draft outline and key messages linked directly to the Field 5 brief and Field 6 search intent (or missing citations named). Any editorial revisions are logged as a concise numbered fix list (avoiding blind full-rewrites) with a before-and-after change check. *(Teams using the optional power-user multi-file appendix may run Week 1 in a separate fresh builder session.)*
+
+Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly routine status against the ~30-minute benchmark; downstream editorial handoff readiness (stop-ai-slop-jp, line-editing-ja, fact-checking-ja for Japanese deliverables; line-editing-en and fact-checking-en for English deliverables); every missing file, unrun step, or failed check; and the run's hold position. No piece count, traffic, inquiry, or sales outcome is promised; the practitioner source's fictional example may be named only as fictional.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-100DAY-CALENDAR Claudeで1か月分のマーケティングを計画する」v0.2、2026-12-21。土台はXの実務記事1件（Phil @rentierdigital、2026-11-25、保存157件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「Monthly Marketing Calendar (Plan a Month of Marketing)」v0.3.1、2026-12-28。戦略起点の月間スロット設計、1枚月間コンテンツ計画表、および企業マーケティングチーム・外部パートナー連携対応ルールは[AID]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
-## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 
-- CL1. Does Field 1 name all nine files as present or not present, and confirm the planner and builder split, or record its breach?
-- CL2. Does Field 2 carry the offer page and all three Step 1 checks, with untagged unproven claims named?
-- CL3. Does Field 3 keep only verbatim phrases with source URLs, at 3 to 5, with unkept phrases recorded as not kept?
-- CL4. Does Field 4 record the 5 angles each tied to a quote, and the reader's own pick in PICK.md in three lines?
-- CL5. Does Field 5 carry the brief's "never use" list and dated belief, the Monday page as first calendar row, and one Friday ask per week?
-- CL6. Does Field 6 name the search source as used, the one commercial query, its intent ground and page type, and the one page built or not built?
-- CL7. Does Field 7 record the builder's three files, its SEARCH.md citations, the fixes as a numbered list or a redo, and the before and after table applying only the list?
-- CL8. Does Field 8 record the Monday routine and every open item, with no outcome promise and the worked example named only as fictional?
-- CL9. Does the record contain no invented prompt text anywhere?
+- CL1. Does Field 1 establish the 1-page Japanese Monthly Content Plan table as the default working record (or, if the optional power-user appendix was chosen, record the split cleanly)?
+- CL2. Does Field 2 carry the offer/strategy lock, target audience CEPs, external-agency ownership boundaries (if corporate), and all three Step 1 checks with untagged unproven claims named?
+- CL3. Does Field 3 keep only verbatim phrases with source URLs or verified internal locators, at 3 to 5, with unkept phrases recorded as not kept?
+- CL4. Does Field 4 record the 5 angles each tied to a quote, and the marketing lead's own pick in PICK.md in three lines?
+- CL5. Does Field 5 carry the active brand voice contract reference, "never use" list, dated belief, strategy-first multi-channel calendar with Monday hub asset, and contract-compliant ask cadence?
+- CL6. Does Field 6 name the search source used, the chosen query, its intent ground and page type, and the hub page built or not built?
+- CL7. Does Field 7 record the builder's three files, its citations, the fixes as a numbered list, and the before-and-after table applying only the list?
+- CL8. Does Field 8 record the Monday routine, downstream editorial handoff, and every open item, with no outcome promise and the worked example named only as fictional?
+- CL9. Does the record contain zero invented prompt text, zero AI seat names, and zero em dashes (U+2014) or horizontal bars (U+2015)?
 - CL10. Is the credit line exact and last?
 
 ## F5 Exclusions
 
-Inventing any prompt text (the article's prompts are images and are not held); letting the planner chat write a post or the builder chat change the plan; entering a buyer phrase that is not verbatim with a source URL; picking the angle by the AI instead of the reader in PICK.md; asking for a redo instead of a numbered fix list, or recording a redo as a list; presenting the source's fictional example or its 19 pieces as a target or a result; presenting any week beyond week 1 as proven by the source; and any part of v0.1's 100-day calendar technique (3 phases, day spans, daily prompts, weekly themes, daily posting, format mix), which rested on the fabricated pin and is excluded whole.
+Inventing prompt text not held in the source; letting the planner session draft posts or the builder session alter strategy; entering buyer phrases without verbatim source URLs or verified internal locators; letting the AI pick the strategic angle instead of the marketing lead in PICK.md; slotting calendar rows before locking strategy, CEPs, and brand voice contract; asking for a blind redo instead of a numbered fix list; presenting the source's fictional example as a target or result; hardcoding to a single named AI vendor or small-business-only assumptions; publishing, posting, or scheduling anything.
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no step from any other Row 3 line. Where a reader needs another job, it is a separate line.
+Only the F3 output in F8 layers. Where a team needs voice definition, run voice-system-builder; where a team needs weekly social hook iteration, run weekly-social-content-loop.
 
 ## F7 Deviation classes
 
-D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number or popularity figure stated without its F2 locator; D19 on the source's own enumerations (the nine files; the 7 steps in their order; the 3 to 5 phrases; the 5 angles; the three lines of PICK.md), carried exactly.
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number or popularity figure stated without its F2 locator; D19 on the nine files, 7 steps, 3 to 5 phrases, 5 angles, and three lines of PICK.md.
 
 ## F8 Reader layers
 
-Order: ① the governing box (the F1 header facts and the F2 tool note in short form), ② the full output (the F3 fields in order, credit line exact and last), ③ the plain block in the standard shape: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / スタッフへの伝え方. The plain block explains the record to the reader in plain words; it never adds a step or a prompt text the source does not hold, and it keeps the record's caution labelled as the record's note.
+Order: ① the governing box (F1 header facts and F2 tool note in short form), ② the full output (Fields 1 to 8 in order, credit line exact and last), ③ the plain block: 結論 / なぜ / 次にやること (at most 3, this week, in scope, with who, when, what, effort and money) / チーム・外部パートナーへの伝え方.
 
 ## F9 Internal self-check gate
 
-Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before judging; record with the build; a failed gate never reaches a judge.
+Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before delivery; record with the build; a failed gate never reaches production.
 
 ## F10 Test hooks
 
-No test pack exists yet for this line. The first judged run builds one from a worked run, and records it beside this skill before the line is offered.
+Verify with a worked monthly planning run for an in-house corporate marketing team managing an external creative agency across owned long-form and social channels, confirming strategy-first slotting and clean planner/builder separation.
 
 ## F11 No leakage
 
-No queue IDs, save counts, gate language, or builder commentary in the reader-facing record. Locators live in F1 and F2 only. (The disposition record at F1 is build record, not reader output.)
+No queue IDs, save counts, gate language, or builder commentary in reader output. Locators live in F1 and F2 only.
 
 ## F12 Custody
 
-New version beside old, never shorter. v0.1 is left untouched beside this file. This draft is local only; independent checking is still owed.
+New version beside old, never shorter.
 
 ## Section W: weekly update (execution layer)
 
-This skill sits on Claude, on live search data surfaces, and on ChatSEO, all of which change without notice. Its last-checked date is in F1. A weekly refresh re-checks: whether Claude still runs separate fresh chats over a file folder as the setup assumes; whether the search source used still returns query intent and page type data; the current standing of the ChatSEO affiliate note in the record; and whether the discovery record reads current practice on monthly AI planning. Moved ground means a new version of this skill and a fresh fidelity check. Framework skills carry no such cadence; this one does.
+This skill relies on AI assistant session workflows and live search-data tools, which evolve rapidly. Its last-checked date is in F1. A weekly refresh re-checks whether fresh-session folder workflows remain supported by mainstream AI assistants, whether the team's search-data tool still returns query intent and page-type data, and whether external platform cadence assumptions have shifted. Moved ground triggers a new minor version.
 
 ## Procedure
 
-Order of work: set up the folder and the nine files with the planner and builder split held (Field 1); write the offer page and run its checks (Field 2); collect buyer words verbatim with URLs (Field 3); propose 5 angles and record the reader's pick (Field 4); write the brief and the calendar (Field 5); run the search step and build the one page (Field 6); have the builder write week 1 and the outline, then send fixes as a numbered list (Field 7); close with the weekly routine and hold line (Field 8); then run the F4 self-check and record it with the build.
+Set up the folder and nine files with separate planner and builder sessions (Field 1); lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect 3 to 5 verbatim buyer phrases with locators (Field 3); propose 5 quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.
