@@ -1,6 +1,6 @@
 ---
 name: small-shop-ai-recommendation-order
-legacy_id: this skill
+legacy_id: SK-EX-AI-ORDER
 description: "Put a small shop's work in order so that AI assistants and local search can recommend it: basics, local ads, customer voices, case stories, upkeep. Use when an owner asks how to be recommended by AI. Draft."
 ---
 

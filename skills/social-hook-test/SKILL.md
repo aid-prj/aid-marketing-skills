@@ -1,6 +1,6 @@
 ---
 name: social-hook-test
-legacy_id: this skill
+legacy_id: SK-S07
 description: "Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better."
 ---
 

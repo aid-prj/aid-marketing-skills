@@ -1,6 +1,6 @@
 ---
 name: step-ladder-friend-referral-rewards
-legacy_id: this skill
+legacy_id: SK-EX-REFERRAL-LADDER
 description: "Design friend referral rewards as visible steps instead of one goal. Use for a shop, salon or service whose referral offer is not used. Draft."
 ---
 
