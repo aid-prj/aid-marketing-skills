@@ -1,13 +1,13 @@
 ---
 name: line-editing-ja
-version: "1.1.0"
+version: "1.2.0"
 description: "Line-edit native Japanese drafts for Japanese corporate readers with a modular prose quality pack: paragraph-level argument progression, cognitive rhythm waves, strict meaning-preserving clarity, naturalness scoring, register consistency, banned jargon removal, and anti-slop verification. Pairs with stop-ai-slop-jp. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Line Editing (Native Japanese Prose Quality Pack)
 
 ## F1 Header block
-Skill: Line Editing (Native Japanese Prose Quality Pack) | Canonical slug: line-editing-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-28) | Scope: sentence-level and paragraph-level line editing of native Japanese drafts written for Japanese readers across long-form articles, business proposals, executive memos, and social posts.
+Skill: Line Editing (Native Japanese Prose Quality Pack) | Canonical slug: line-editing-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.2.0 (2026-12-29) | Scope: sentence-level and paragraph-level line editing of native Japanese drafts written for Japanese readers across long-form articles, business proposals, executive memos, and social posts.
 Scope statement: this skill produces only the seven-field Japanese line-editing output at F3. It edits native Japanese prose for Japanese readers and is explicitly distinct from `line-editing-je` (which edits English drafts written by Japanese writers) and `line-editing-en` (which edits native English drafts). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor tools, and works inside whatever tool or workflow the marketer already uses. This skill never changes factual meaning, never invents evidence or writer stance, never alters certainty calibration, and never replaces fact-checking (use `fact-checking-ja`) or whole-document structural rewriting (use `structural-editing`). It pairs directly with `stop-ai-slop-jp` (run `stop-ai-slop-jp` first to strip obvious AI writing tells, then run `line-editing-ja` to lock paragraph logic, cognitive rhythm, natural Japanese clarity, register, and brand voice contract compliance).
 
 ## F2 Source pin and evidence discipline
@@ -73,7 +73,7 @@ Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) reg
 
 Field 7. Handoff and Release Readiness: one readiness verdict (`READY FOR FACT-CHECK` / `READY FOR RELEASE GATE` / `RETURN TO WRITER`), the exact remaining `【要確認：書き手の判断】` markers if any, and one sentence stating what this pass did not do (it did not verify factual accuracy, did not rewrite the overall document strategy, and did not publish or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.1.0、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.2.0、2026-12-29。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -126,5 +126,45 @@ New version beside old, never shorter. Supersedes v1.0.1 with the modular Japane
 - `natural-japanese` (coji, MIT): adapted certainty-calibration preservation rules and the auxiliary naturalness diagnostic framework, paired with AID's human-style 30-point reader bar.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- Internal lifecycle and wiring check v1.0.0, skills library: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+
+## Required Evidence Inputs
+Before running an edit, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **The draft as received**, copied in full, plus the writer's source text where one exists (otherwise recorded as "not supplied").
+2. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints). When the draft is a Japanese Note article, this is the same specification handed through from `note-long-form-article-ja`.
+3. **For a Japanese Note article:** the drafted body from `note-long-form-article-ja` and its internal source index, so rhythm and numeral checks can be collated.
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input before editing.
+
+## Upstream and Downstream Wiring (v1.2.0, 2026-12-29)
+Brand-agnostic: this skill is reusable by any company or brand and never hard-codes a brand's pronoun, audience, or closing line.
+- **Upstream Tone & Manner input:** the **Brand Voice & House Style** specification. Register, pronoun, and banned-word edits follow it; this skill does not invent a house style.
+- **Downstream handoff for Japanese Note articles:** when the draft is a Japanese Note article, the edited text is handed to `note-long-form-article-ja` for its Section A to J QC Gate and Ship verdict, and then to `japanese-note-channel` Mode 2 for packaging. This skill does not claim the Ship verdict of `note-long-form-article-ja`.
+- The seven-field output at F3 stays this skill's output. The Note cleanup pass below is recorded as part of Field 2 (diagnosis), Field 3 (edited text), Field 4 (change log), and Field 7 (handoff) when the draft is a Japanese Note article.
+
+## Note Line-Break Rhythm & Zero-Disclaimer/Meta-Artifact Cleanup Pass (v1.2.0, 2026-12-29)
+Run this pass on every Japanese Note article draft, after the eight-point diagnosis and before Field 7. Every change is logged in Field 4 and must preserve factual meaning and certainty strength. Universal Note editorial standards, Sections A and B:
+
+### Zero-disclaimer and meta-artifact cleanup (Section A)
+- Remove every hit of the banned strings: "[DRAFT", "DRAFT ONLY", "下書き", "※", "架空", "検証用", "社内検証", "模擬", "ペルソナ", "シミュレーション", "モック", "サンプルとして", "実際の事例ではありません", "未検証の仮説", "あくまで一例", "本記事は", "この記事では説明しません", including footnotes and captions pasted into the body. A claim that only survives with such a disclaimer is flagged in Field 4 as deferred to the writer to delete or replace with shown evidence; it is not re-hedged.
+- Remove production artifacts from the body: file names (".md", ".png"), "SHA-256", hashes, file paths, figure markers, caption labels, alt-text labels, paired-text labels, skill slugs and IDs, stage labels, version strings, quality-check labels, packet labels, and brief labels.
+- Move any inline image caption to Note's own caption field and any inline alt text to Note's own alt field, recorded as a packaging note for `japanese-note-channel` Mode 2. Neither stays in the body.
+- Remove verification narration, score storytelling, and standalone caution notes. The one permitted instruction line is the anonymisation line inside the starter block.
+- Remove invented results from worked examples, or flag them in Field 4 as deferred to the writer when removal would change a claim the writer must decide.
+
+### Line-break rhythm cleanup (Section B)
+- Join a paragraph split into one sentence per line into one unbroken block, outside lists, the starter block, and quoted outputs.
+- Paragraphs hold 2 to 5 sentences and at most 200 Japanese characters. Split longer paragraphs where the reader's question changes, without splitting a condition from its conclusion.
+- Single-sentence paragraphs are at most 20 percent of all paragraphs, and never 3 in a row.
+- Exactly one blank line between blocks. Remove runs of 2 or more empty lines, and insert one empty line where a heading, list, or quote touches body text.
+- An H2 appears every 600 to 1,000 characters; no stretch over 1,200 characters without a heading; H3 only under an H2, at most 3 per H2. Heading wording changes that alter meaning are flagged, not made silently.
+- Lists: at most 5 items, each at most 60 characters, parallel grammatical form. Convert pipe tables into paired lists or short paragraphs; zero Markdown pipe tables.
+- Blockquotes only for quoted outputs: at most 2 blocks, each at most 300 characters.
+
+### Pass result
+- Record grep counts for the Section A banned strings and production artifacts (must be 0), the paragraph, single-sentence, blank-line, heading, list, table, and quote counts, and each removal or move.
+- Any remaining Section A or Section B failure is returned to `note-long-form-article-ja` as `STOP: FAIL` with the rule named. A single FAIL in Section A or B blocks Ship.
+
+## Changelog (v1.2.0)
+- v1.2.0 (2026-12-29): Wired the generic Brand Voice & House Style specification as the upstream Tone & Manner input and the downstream handoff of Japanese Note articles to note-long-form-article-ja; added Required Evidence Inputs with HOLD: Research Required; added the Note Line-Break Rhythm & Zero-Disclaimer/Meta-Artifact Cleanup Pass enforcing the universal Note editorial standards, Sections A and B; removed the internal lifecycle slug and internal repository name from the Skills Executed record for the public repository boundary.
