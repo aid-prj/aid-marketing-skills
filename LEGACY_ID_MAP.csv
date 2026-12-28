@@ -358,3 +358,8 @@ WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workfl
 SK-AI-001,marketing-ai-adoption-readiness,Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping),skills/SK-AI-001/SKILL.md,skills/marketing-ai-adoption-readiness/SKILL.md,execution skill
 SK-AI-002,corporate-ai-marketing-guidelines,Corporate AI Marketing Guidelines (Governance and Usage Rules),skills/SK-AI-002/SKILL.md,skills/corporate-ai-marketing-guidelines/SKILL.md,execution skill
 SK-AI-003,ai-output-quality-and-voice-control,AI Output Quality and Voice Control (Corporate Brand-Voice System),skills/SK-AI-003/SKILL.md,skills/ai-output-quality-and-voice-control/SKILL.md,execution skill
+SK-SE-001,social-execution-packet-spec,Social Execution Packet Spec (Shared Vendor-Neutral Output Contract),skills/SK-SE-001/SKILL.md,skills/social-execution-packet-spec/SKILL.md,execution skill
+SK-SE-002,social-native-post-and-caption-writing,Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation),skills/SK-SE-002/SKILL.md,skills/social-native-post-and-caption-writing/SKILL.md,execution skill
+SK-SE-003,social-image-and-carousel-packet,Social Image and Carousel Packet (Banners; Single Images; Carousels; Covers & Thumbnails),skills/SK-SE-003/SKILL.md,skills/social-image-and-carousel-packet/SKILL.md,execution skill
+SK-SE-004,short-form-vertical-video-packet,Short-Form Vertical Video Packet (6-30s 9:16 Hook; Story Arc; Beats & Continuity),skills/SK-SE-004/SKILL.md,skills/short-form-vertical-video-packet/SKILL.md,execution skill
+SK-SE-005,generated-asset-acceptance-check,Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate),skills/SK-SE-005/SKILL.md,skills/generated-asset-acceptance-check/SKILL.md,execution skill

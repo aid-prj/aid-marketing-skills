@@ -1,0 +1,149 @@
+---
+name: social-native-post-and-caption-writing
+version: "1.0.0"
+description: "Strictly model-agnostic, tool-agnostic Japanese corporate social copy skill for native Threads-app posts, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed X threads, and Note promo sets. Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week."
+---
+
+# Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)
+
+## F1 Header block
+Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
+Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `japanese-x-channel` (single X cut-downs from a Note article), `ai-output-quality-and-voice-control` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+
+## F2 Source pin and evidence discipline
+- Basis: [AID] AID Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
+- Practitioner evidence addressed:
+  1. Single posts can read smoothly while a full week of posts repeats the same opening pattern (such as consecutive `〜していますか？` hooks), creating unmistakable "AIっぽさ" across the feed.
+  2. AI drafts frequently preserve numbers accurately while inventing impressions, feelings, or examples the writer never stated ("数字は全部合っていたのに、言っていない感想が足されていた").
+  3. Skipping first-hand facts and a human voice pass produces "誰の投稿でもない文章" that readers scroll past.
+- Canonical downstream QA chain (fixed order): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. Company-level voice standards come upstream from `ai-output-quality-and-voice-control`.
+- Evidence labels (working record only): [SUPPLIED] writer's first-hand facts, approved source article, voice reference samples, Brand Holotype Model positioning; [AID] platform constraints, series variation caps, and audit rubric.
+
+## F3 MANDATORY OUTPUT RULES
+<!-- BEGIN OUTPUT SPEC -->
+Field 1. First-Hand Fact Sheet (Facts-First Gate) (`primary_fact_sheet`):
+- MUST be completed before drafting a single line of copy. Ask the marketer at most 3 to 4 plain-Japanese questions at a time (never a wall of questions) to capture:
+  1. **What actually happened / was done** (concrete action, date, number, or verified source fact).
+  2. **What they hesitated over or failed at** (real friction, trade-off, or surprise).
+  3. **What they confirmed and want the reader to take away** (one concrete stance or takeaway).
+  4. **Voice reference anchor** (1 to 2 real past posts or company voice lines from `ai-output-quality-and-voice-control`, or marked `材料なし` in the working record).
+- **Zero-Added-Opinions Rule (Hard Gate):** Every factual claim, number, feeling, impression, and example in the drafted post MUST trace back to this Fact Sheet or the approved source asset. Never add unstated impressions ("想像以上によかった", "感動した"), invented customer reactions, or generic filler advice.
+
+Field 2. Platform and Angle Allocation (`platform_angle_plan`):
+- For each target platform, assign ONE independent angle (never copy-paste the exact same post across platforms):
+  - **Threads app:** conversational first-person observation, 1 to 3 short paragraphs or a tight 2 to 4 reply thread, plain spoken Japanese, no stiff corporate greeting, low-pressure conversation prompt.
+  - **Instagram caption:** visual-companion hook in the first 1 to 2 lines (before the fold), structured scannable body aligned to the image/carousel promise, clear save/comment prompt, restrained hashtag block (3 to 8 specific tags).
+  - **LinkedIn post:** B2B professional takeaway, concrete business context or lesson in lines 1 to 2 (before "see more"), scannable short paragraphs with real numbers or process evidence, zero hype/clickbait, link handling that respects platform reach (main point readable in-feed).
+  - **TikTok / Reels caption:** ultra-short complement to the first-2-second video hook (1 to 2 punchy lines + keywords/hashtags), never repeating the spoken script word for word; clear save/watch-again or profile CTA.
+  - **Designed X thread (3 to 7 posts):** Post 1 = standalone hook + promise (readable alone); Posts 2 to N-1 = one concrete fact, step, or contrast per post (uneven rhythm, zero filler transitions); Final post = concise takeaway + verified link or low-friction next action.
+  - **Note article promo set:** coordinated multi-platform set promoting one finished Note article where each platform highlights a different verified insight from the article, with exact link placement rules and zero fabricated quotes.
+
+Field 3. Native Drafts with Deliberately Distinct Opening Options (`native_drafts`):
+- For each planned post, output:
+  - Platform, character/length count, opening pattern tag (from the 6-type taxonomy: `A: 一次事実・数字`, `B: 現場の違和感・失敗`, `C: 逆説・対比`, `D: 問いかけ`, `E: 結論先出し`, `F: 短い情景・引用`), and closing pattern tag.
+  - Finished native Japanese copy adhering strictly to the Zero-Added-Opinions Rule.
+  - Explicit link, CTA, and hashtag block per platform norms.
+- Provide at least 2 distinct opening-type options for the lead post so the marketer chooses by voice fit rather than vague "もっといい感じに" retry loops.
+
+Field 4. Human Voice Pass Checklist (`human_voice_pass`):
+- Concrete 3-point human check before release (never "make it sound better"):
+  1. **Source of every number and claim:** every figure traces to Field 1 or the approved source; zero invented impressions or examples.
+  2. **Zero exaggeration / stock AI cadence:** flag and remove flat symmetry, stock openers ("そこで〜を導入してみた"), and unearned hype.
+  3. **Own-words check ("自分の言葉か"):** mark 1 to 2 specific lines where the marketer swaps in their real spoken phrasing or team vocabulary.
+
+Field 5. Full-Week Series Variation Audit (`series_variation_audit`):
+- Mandatory whenever 3 or more posts are produced (or when adding a post to an existing weekly queue). Line up the full week (5 to 7 posts) side by side in a table and count:
+  1. **Opening pattern distribution** across types A to F. Hard cap: question-form openings (`D: 問いかけ`, e.g., `〜していますか？`) MUST NOT exceed 1 to 2 per week, and no single opening type may exceed 40% of the week's posts.
+  2. **Closing pattern distribution** (question CTA, save CTA, link CTA, crisp stop). Hard cap: no identical closing formula more than twice in a row.
+  3. **Sentence rhythm and length variety:** confirm posts vary in length and cadence rather than repeating identical 3-bullet templates.
+  4. **Audit verdict:** `SERIES PASS` or `SERIES REWRITE REQUIRED` (naming exact post numbers to vary).
+
+Field 6. Source-to-Draft Traceability Table (`source_traceability`):
+- Compact table mapping each post's core claims and numbers back to Field 1 or the approved source asset, flagging any unverified addition as `REMOVE BEFORE PUBLISH`.
+
+Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
+- Fixed per-draft QA sequence:
+  1. `stop-ai-slop-jp` (remove AI-writing tells without altering facts)
+  2. `line-editing-ja` (natural Japanese rhythm and concision)
+  3. `fact-checking-ja` (verify every number, date, quote, and source)
+  4. `publishing-qa` (final release, rights, and `platform-disclosure-rules` / `honesty-and-ai-disclosure` check)
+- Note: `ai-output-quality-and-voice-control` supplies upstream team voice standards; it is not re-run as a per-draft pass.
+- Visual/video companion pointers: hand caption and hook promise to `social-image-and-carousel-packet` or `short-form-vertical-video-packet` when paired with media.
+
+Credit line (verbatim at bottom of working record):
+`Source: AID Social Native Post and Caption Writing (v1.0.0) | Track A Execution Output`
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+1. First-Hand Fact Sheet completed before drafting, with zero invented facts, impressions, or examples?
+2. Every target platform given a native format and an independent angle (no copy-paste cloning)?
+3. Opening and closing pattern tags assigned to every post?
+4. Full-Week Series Variation Audit table run with question-form openings capped at 1 to 2 per week and no opening type over 40%?
+5. Human Voice Pass includes the 3-point check (number sources, zero exaggeration, own words)?
+6. Downstream QA sequence written in exact canonical order (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`)?
+7. Strictly model-agnostic and tool-agnostic (zero AI model, vendor, or seat names)?
+8. Zero em dashes (U+2014) or horizontal bars (U+2015), and Brand Holotype Model written in full?
+
+## F5 Exclusions
+- Does not generate images, carousels, or video packets (handled by `social-image-and-carousel-packet` and `short-form-vertical-video-packet`).
+- Does not write long-form Note articles (handled by `note-long-form-article-ja` and `japanese-note-channel`).
+- Does not replace `japanese-x-channel` for single-post X cut-downs from a Note article.
+- Does not post or schedule directly to social networks.
+
+## F6 No additions rule
+- Never add opinions, feelings, customer quotes, or numbers not present in Field 1 or the approved source document.
+- If the marketer lacks primary facts, stop and collect 2 to 3 concrete facts or mark the draft as working-record provisional rather than inventing filler.
+
+## F7 Deviation classes
+- D1 (Added opinion / hallucinated impression): inserting any feeling, impression, or example not in the Fact Sheet. Hard fail; delete immediately.
+- D2 (Series sameness): shipping a week of posts where question-form openings exceed 2/week or one opening pattern dominates (>40%). Hard fail; rewrite flagged openings.
+- D3 (Platform cloning): copying identical text across X, Threads, Instagram, and LinkedIn without native adaptation.
+- D4 (QA sequence drift): skipping or reordering `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+- D5 (Engine coupling): naming any AI model, vendor, or seat.
+
+## F8 Reader layers
+- Full Copy & Audit Packet (Fields 1 to 7): ready for marketing execution and QA handoff.
+- Plain-Japanese Summary Block (separate container, no distortion): 3 to 5 bullet points summarizing the week's angles, opening variety count, and the 1 to 2 lines the marketer should personalize in their own voice before QA.
+
+## F9 Internal self-check gate
+- Pass only when all 8 checks in F4 pass, Source-to-Draft Traceability shows zero ungrounded additions, and Series Variation Audit reads `SERIES PASS` (or clearly flags exact posts to vary).
+
+## F10 Test hooks
+- T1 (Zero-Added-Opinions test): supply 3 dry numeric facts with no emotional commentary; confirm drafts contain zero invented feelings ("嬉しかった", "想像以上").
+- T2 (Full-Week Series Variation Audit test): supply 5 posts where 4 open with `〜していますか？`; confirm Field 5 counts 4/5 (80%), triggers `SERIES REWRITE REQUIRED`, and rewrites 3 posts into distinct opening types.
+- T3 (Note promo set test): supply one approved Japanese Note article; confirm distinct native outputs for Threads, Instagram, LinkedIn, and a 4-post X thread.
+
+## F11 No leakage
+- Strip all internal working tags (`[SUPPLIED]`, `[AID]`, `材料なし`, `【要確認】`, pattern codes) from delivered client copy sheets unless the client explicitly asks for an editorial audit view.
+
+## F12 Custody
+- Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`.
+
+## Procedure
+1. **Collect Primary Facts (3-4 questions max):** Build Field 1 Fact Sheet from the marketer's lived experience or approved source asset; lock the Zero-Added-Opinions boundary.
+2. **Plan Platform Angles:** Assign one distinct angle and native structure per platform (Threads, Instagram, LinkedIn, TikTok/Reels, X thread, Note promo set).
+3. **Draft with Varied Openings:** Write native Japanese drafts using varied opening types (A to F) and exact character/fold discipline; supply 2 opening options for lead posts.
+4. **Run Source Traceability & Human Voice Pass:** Verify every fact/number traces to Field 1, delete any added impression, and mark 1 to 2 spots for the marketer's own spoken phrasing.
+5. **Run Full-Week Series Variation Audit:** Lay out the week side by side, count opening/closing patterns, enforce caps, and rewrite any cluster of repeated patterns.
+6. **Hand Off to Canonical QA:** Route approved drafts through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+
+## Elements
+- First-Hand Fact Sheet (`primary_fact_sheet`)
+- Platform and Angle Allocation (`platform_angle_plan`)
+- Native Drafts with Distinct Opening Options (`native_drafts`)
+- Human Voice Pass Checklist (`human_voice_pass`)
+- Full-Week Series Variation Audit (`series_variation_audit`)
+- Source-to-Draft Traceability Table (`source_traceability`)
+- Canonical QA Handoff and Disclosure Wiring (`qa_handoff`)
+
+## Changelog
+- v1.0.0 (2026-12-28): Initial release of multi-platform Japanese social copy and full-week series variation skill.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+When presenting a weekly social copy plan or audit to leadership, accompany the Markdown copy sheet with a 1-page visual summary card (PNG) in the locked palette (`#111111`, `#C62128` accent strictly for the audit verdict/key angle, `#FFFFFF` ground) displaying platform angle map, opening-pattern distribution bar, and QA gate status.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered copy sheet.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
+3. **Condition 5 (No Clutter):** Keep delivered copy sheets cleanly formatted for direct review and QA handoff.
+4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent), `#FFFFFF` (ground).
