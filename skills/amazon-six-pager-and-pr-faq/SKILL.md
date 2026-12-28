@@ -1,20 +1,24 @@
 ---
 name: amazon-six-pager-and-pr-faq
-legacy_id: FW-DM-002
+legacy_id: amazon-six-pager-and-pr-faq
 description: "Write an Amazon-style Six-Pager narrative memo and PR-FAQ to align strategy, customer value, and decision-making before building."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # Amazon Six-Pager and PR-FAQ
 
 ## F1 Header block
-FW ID: FW-DM-002 | Framework: Amazon Six-Pager and PR-FAQ | Author credit: Jeff Bezos; Colin Bryar and Bill Carr, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: FW-DM-002 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: amazon-six-pager-and-pr-faq | Framework: Amazon Six-Pager and PR-FAQ | Author credit: Jeff Bezos; Colin Bryar and Bill Carr, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: amazon-six-pager-and-pr-faq Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a PR-FAQ or a six-pager narrative memo for one decision, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the document checks and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pins: Jeff Bezos, 2017 Letter to Shareholders, Amazon.com, Inc., Exhibit 99.1 to Form 8-K, SEC, verified first-hand 2026-12-20; Colin Bryar and Bill Carr, Working Backwards (St. Martin's Press, 2021) as described on the authors' own process page, workingbackwards.com, read in full 2026-12-20; Amazon Web Services, Executive Insights, Product Management at Amazon, aws.amazon.com, read 2026-12-20. The reported text of the Bezos 2004 email to the senior team is marked [P] wherever used.
 Evidence labels: [A] author or Amazon statement in a pinned source, [C] author's case, [I] interpretation, [P] named secondary or reported material, [AID] local design choice. Every sourced rule carries its locator. Absent evidence is written "not supplied", in Japanese reader text as わからない, never filled in. Secondary material is marked secondary and is never presented as the author's words. No document this skill produces is presented as an Amazon internal document.
 
+
+### Stage 1 -> Stage 7 PR/FAQ Carryover Rule (UX-C4-02)
+- When running inside Chain C4 (Stage 7) after `working-backwards` (Stage 1), **import the Stage 1 `working-backwards` PR/FAQ verbatim** as the baseline draft.
+- **Append Evidence Deltas Only:** Update and append only the Stage 3 to Stage 6 evidence deltas (validated customer pain, willingness-to-pay from `monetizing-innovation`, commitment test results from `validate-before-building`, and unit economics/LTV/CAC from `unit-economics-and-ltv`). Never force the marketer to re-enter the press release or customer problem statement from scratch.
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
 Field 1 Mode and decision line: which form is used (PR-FAQ for a new product or initiative not yet built, or six-pager narrative memo for a proposal, plan, or review), the decision asked, the named decision maker, and the date of the review. One form is primary; the other is named only if it is also attached.
@@ -58,7 +62,7 @@ Exclusions are surfaced early: what the framework says not to do for this case a
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -72,7 +76,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Procedure (Master section 7 order)
 Name the mode, the decision, and the decision maker. For a PR-FAQ, name the customer segment precisely and the customer's most important problem, from the customer's point of view, before writing anything. Draft the press release, one page at most, in the F3 Field 2 order; first draft in a few hours. Write the external FAQ in customer language, then the internal FAQ against the standard question list, marking every unanswered question not supplied. For a six-pager, write the memo in full prose, six pages at most, in the Field 5 order, with no author name on it. Circulate through a manager and cross-functional peers, research the blanks, and redraft. Hold the review: silent reading first, then questions and debate against the evaluation questions. Record the decision, or name it as the decision maker's open decision with later steps gated on it. No named customer and problem means no press release. An internal FAQ answer of not supplied on economics, investment, or a top failure reason blocks a go.
 
-Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/FW-DM-002-muse-verdict-fix1.md.
+Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). The previous version (skill.md) is unchanged; this file is the corrected version. No other content is changed. Re-check verdict: work/judging/amazon-six-pager-and-pr-faq-muse-verdict-fix1.md.
 
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
@@ -86,7 +90,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 [AID] PR-FAQや6ページメモ内の顧客数字、売上見込み、想定Q&Aの根拠が提供されていない場合、絶対に数字を創作しない。未確認の数値や前提は「未確認（not supplied）」と明記し、意思決定を保留・条件付きにしたうえで、実行前に確かめる最小の確認項目（例：常連5人への事前ヒアリングや原価見積もり1件）を明示する。
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-DM-002-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 2 (AID 2, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/amazon-six-pager-and-pr-faq-amendment-verdict.md.
 
 ---
 
@@ -99,25 +103,14 @@ Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, remo
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** PR/FAQ (press release first) / PR/FAQ（先に書くプレスリリース）
-- **Subject:** Deciding
-- **Core question:** Can we write the news story before we build the thing?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** a front page of the opening day, written before anything is made; then questions in three columns and the meeting drawn as long as it takes (20 min reading, 40 min talking, decision)
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `amazon-six-pager-and-pr-faq` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
