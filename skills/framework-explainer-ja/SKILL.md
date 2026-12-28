@@ -1,14 +1,14 @@
 ---
 name: framework-explainer-ja
 legacy_id: SK-W19-JA
-version: "1.1.0"
+version: "1.1.1"
 description: "Explain one checked marketing framework in plain native Japanese for Japanese readers, written for in-house corporate marketing teams as well as other marketing teams. Flow: problem, structure, concrete B2B corporate example, common misuses, actionable takeaway, with a paired visual framework sheet and its clean Markdown twin; defaults to Arc A (4-beat prose story arc via editorial-narrative-arc-ja) for note and long-form articles while remaining strictly prose-first and model-agnostic. Distinct from framework-explainer-je (English written by a Japanese writer) and framework-explainer-en (native English)."
 ---
 
 # Framework Explainers (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W19-JA | Skill: Framework explainers in native Japanese | Author credit: AID only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its source prescribes | Skill version: v1.1.0 (2026-12-28; wired editorial-narrative-arc-ja v1.0.0 Arc A 4-beat prose default for note/long-form explainers, plus prose-first boundary with business-manga-explainer-ja) | Scope: reusable explainer craft for any marketing team that teaches one structured marketing framework in Japanese to Japanese readers.
+Skill ID: SK-W19-JA | Skill: Framework explainers in native Japanese | Author credit: AID only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its source prescribes | Skill version: v1.1.1 (2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 Arc A 4-beat prose default for note/long-form explainers, plus prose-first boundary with business-manga-explainer-ja) | Scope: reusable explainer craft for any marketing team that teaches one structured marketing framework in Japanese to Japanese readers.
 Scope statement: this skill produces only the seven-field Japanese framework explainer output at F3. It writes native Japanese for Japanese readers and is explicitly distinct from framework-explainer-je (which drafts an English explainer for a Japanese writer working from Japanese) and framework-explainer-en (which drafts for native English readers). The default reader is an in-house corporate marketer who manages budgets, reporting, and external partners; the skill also serves other marketing teams, and it is not framed for small local shops only. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope as explaining and checking steps. This skill explains a framework; it does not invent one, does not change a framework's claims, and does not publish anything. It pairs with editorial-narrative-arc-ja (default Arc A 4-beat prose story arc for note and long-form explainers, backed by story-spine, storybrand-sb7, and strategy-as-a-story), voice-system-builder / aid-voice-system (active brand voice contract), stop-ai-slop-jp (AI-tell review), line-editing-ja (native Japanese line edit), fact-checking-ja (sources, numbers, quotations, and Japan regulatory flags), and optionally hands off visual companions to business-manga-explainer-ja without putting panel instructions into prose.
 
 ## F2 Source pin and evidence discipline
@@ -30,9 +30,9 @@ Field 5. Common misuses: three to five misuses, each stated as what people do wr
 
 Field 6. Actionable takeaway and dual-audience pair: one takeaway the reader can apply this week to their own case, stated as a verb plus a named object plus a small limit, taken from the framework itself. Then the dual-audience pair specification: (a) the visual framework sheet, listing the structure, the example's filled-in values, and the takeaway, with every number traced or labelled 架空の例; (b) the clean Markdown twin carrying the same structure, labels, values, and source notes in plain text, so a reader or an AI answer can read the sheet without the image. The twin matches the sheet item for item; a mismatch is a hold. Bold, CTA, hashtags, and emoji follow the active brand voice contract. Zero em dashes (U+2014) and zero horizontal bars (U+2015).
 
-Field 7. Fidelity, handoff, and decision: each main claim of the Japanese explainer compared with the framework source, classified as matching, changed claim, added claim, or wording only; changed and added claims cut or restored before handoff. Handoff readiness named for stop-ai-slop-jp, line-editing-ja, and fact-checking-ja, with no verdict from those skills claimed here. One decision: DRAFT READY FOR EDITORIAL PASSES, HOLD AND FIX, or REFUSE (source not held or not passed). Unknowns stay listed as unknown. One sentence on what this explainer does not claim.
+Field 7. Fidelity, handoff, and decision: each main claim of the Japanese explainer compared with the framework source, classified as matching, changed claim, added claim, or wording only; changed and added claims cut or restored before handoff. Handoff readiness named for stop-ai-slop-jp, line-editing-ja, fact-checking-ja, and mandatory pre-publish reader simulation via output-quality-reader-simulator-ja (passing bar >= 27/30, floor >= 4/5, >= 3/4 personas 試す with zero 試さない) before publishing-qa, with no verdict from those skills claimed here. One decision: DRAFT READY FOR EDITORIAL PASSES, HOLD AND FIX, or REFUSE (source not held or not passed). Unknowns stay listed as unknown. One sentence on what this explainer does not claim.
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output, after the taught framework's own credit line when its source prescribes one: 出典：AID「framework-explainer-ja Framework Explainers (Native Japanese)」v1.1.0、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output, after the taught framework's own credit line when its source prescribes one: 出典：AID「framework-explainer-ja Framework Explainers (Native Japanese)」v1.1.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -42,7 +42,7 @@ Credit line, written exactly as the last line of the Field 1 to Field 7 output, 
 - FJ4. Is Field 4 one concrete B2B corporate example walked through the structure, using supplied or checked facts, with created illustrations labelled 架空の例?
 - FJ5. Does Field 5 list three to five misuses, each with why it breaks the framework and the correction?
 - FJ6. Does Field 6 give one actionable takeaway and specify the visual framework sheet plus its matching Markdown twin, with contract-compliant formatting and zero em dashes or horizontal bars?
-- FJ7. Does Field 7 record the claim-by-claim fidelity check, the handoff to stop-ai-slop-jp, line-editing-ja, and fact-checking-ja, one decision, and the credit line exact and last?
+- FJ7. Does Field 7 record the claim-by-claim fidelity check, the handoff to stop-ai-slop-jp, line-editing-ja, fact-checking-ja, and output-quality-reader-simulator-ja before publishing-qa, one decision, and the credit line exact and last?
 - FJ8. When the channel form is a note or long-form article, does the explainer execute `editorial-narrative-arc-ja` v1.0.0 Arc A (4 beats) cleanly in prose, preserve any supplied Mode 1 headings, label every created scene 架空の例, and keep manga/visual instructions out of the prose?
 
 ## F5 Exclusions
@@ -71,3 +71,7 @@ New version beside old, never shorter.
 
 ## Procedure
 Lock the framework source, reader, channel form, and voice contract (Field 1); when the channel form is a note or long-form article, run `editorial-narrative-arc-ja` v1.0.0 (Arc A: 4 beats) before drafting so Fields 2 to 6 carry the causal prose progression while preserving any supplied Mode 1 headings; write the problem opening (Field 2); explain the structure as the source defines it (Field 3); walk one concrete B2B corporate example through it (Field 4); list common misuses and corrections (Field 5); write the actionable takeaway and specify the visual framework sheet with its Markdown twin (Field 6); run the fidelity check and hand off to stop-ai-slop-jp, line-editing-ja, and fact-checking-ja (Field 7); run the F4 self-check.
+
+## Skills Executed
+- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

@@ -349,7 +349,7 @@ RouteRecord
 3. **Plan layer:** perception-flow sets channel intent and perception moves.
 4. **Creative:** insight-definition -> product-truth-big-idea -> workflow-creative -> copywriting.
 5. **Creative pre-test:** system1-creative-pre-test, google-abcd (conditional, video), reason-to-believe-audit, pact-copy-testing (conditional), then owner approval of the creative.
-6. **Production:** workflow-production, then publishing-qa (articles and pages) or the production finished-form check (ads and video). **Social execution output suite (when the campaign includes social posts, images, carousels, or short vertical video):** social-execution-packet-spec assembles the shared packet from the C5 Stage 4 and 5 brief and the C2 Stage 5 Brand Holotype Model, then social-native-post-and-caption-writing (Track A copy), social-image-and-carousel-packet (Track B images and carousels), and short-form-vertical-video-packet (Track C short vertical video, after its upstream inputs communication-design-for-video, product-video-plan, and storyboard-and-shot-list). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check (PASS / FIX / HOLD) as the finished-form check, and again at the stage 8 pre-launch gate.
+6. **Production:** workflow-production, then publishing-qa (articles and pages) or the production finished-form check (ads and video). **Social execution output suite (when the campaign includes social posts, images, carousels, or short vertical video):** social-execution-packet-spec assembles the shared packet from the C5 Stage 4 and 5 brief and the C2 Stage 5 Brand Holotype Model, then social-native-post-and-caption-writing (Track A copy), social-image-and-carousel-packet (Track B images and carousels), and short-form-vertical-video-packet (Track C short vertical video, after its upstream inputs communication-design-for-video, product-video-plan, and storyboard-and-shot-list). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja v1.0.0 (mandatory pre-publish reader gate: >= 27/30, >= 3/4 試す, zero 試さない). Tracks B and C: generated-asset-acceptance-check (PASS / FIX / HOLD) as the finished-form check, and again at the stage 8 pre-launch gate.
 7. **Budget, then media:** objective-and-task-budgeting -> unit-economics-cac-roas-backwards v1.0.0 (Mode 4 Brand Campaign payback guardrail for awareness campaigns; Mode 2 B2B pipeline or Mode 3 subscription where they fit), with unit-economics-and-ltv alongside for subscription or repeat businesses -> media-choice-reach-efficiency-effectiveness -> reach-and-recency -> workflow-media -> owner approval of placements.
 8. **Pre-launch gate:** pre-mortem, strategic-decision-check, platform-disclosure-rules and honesty-and-ai-disclosure (conditional), rollback.
 9. **Launch and commitment:** workflow-launch -> decision-journal-and-kill-criteria -> CampaignPack to C11. weekly-creative-review-loop v1.0.0 for the in-run weekly loop, anchored to the stage 7 economic ceiling.
@@ -363,8 +363,8 @@ RouteRecord
 5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
 6. **Writing:** note-long-form-article-ja v0.2.0, content-production-set or framework-explainer-ja (conditional).
 7. **AI answer readiness:** geo-writing-for-ai-answers.
-8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa.
-9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa.
+8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja v1.0.0 (mandatory pre-publish reader gate: >= 27/30, floor >= 4/5, >= 3/4 corporate marketer personas 試す, zero 試さない) -> publishing-qa.
+9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja v1.0.0 (mandatory pre-publish reader gate: >= 27/30, >= 3/4 試す, zero 試さない). Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa.
 10. **Measures and commitment:** behaviour-first-kpi-rules, decision-journal-and-kill-criteria, ContentEnginePack to C11 on a 2 to 4 week loop.
 
 ### Chain 7: Retention, Churn and Customer Expansion (v2 sequence from the C7 to C11 audit)
@@ -514,22 +514,27 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 | social-image-and-carousel-packet | Track B: banners, single images, carousels, covers, thumbnails; text-free plate plus real-text layer | C5 Stage 6, C6 Stage 9 |
 | short-form-vertical-video-packet | Track C: 6 to 30 second 9:16 video packet; upstream inputs communication-design-for-video, product-video-plan, storyboard-and-shot-list | C5 Stages 4 to 6, C6 Stage 9 |
 | generated-asset-acceptance-check | Acceptance gate for Tracks B and C (HOLD > FIX > PASS) | C5 Stage 6 and Stage 8, C6 Stage 9 |
+| social-feed-skepticism-simulator-ja | Mandatory X and Threads adversarial feed-skepticism and trial-intent pre-publish gate (v1.0.0; >= 27/30, >= 3/4 試す, zero 試さない) | C5 Stage 6, C6 Stage 9, pre-publishing-qa |
 
 - **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model), C5 Stages 4 and 5, C6 Stage 8.
-- **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
+- **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> social-feed-skepticism-simulator-ja (mandatory X/Threads pre-publish gate: >= 27/30, zero dimensions < 4/5, zero fatal dunk vectors, >= 3/4 試す with zero 試さない) -> publishing-qa -> owner approval.
 - **Tracks B and C QA:** builder -> generated-asset-acceptance-check -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
 - **C6 Stage 9 queue:** weekly-social-content-loop supplies the weekly slot plan before packet assembly; after owner approval, cleared items go to scheduled-queue-qa.
 - **Language rule:** native Japanese copy QA uses line-editing-ja and fact-checking-ja (Japanese writing branch, merge before or with the suite). The English-scoped pair is reserved for English written by Japanese writers.
 
-### 4A.2 Universal executive slide deck pair (2 skills)
+### 4A.1B Mandatory Japanese content reader simulation gate (1 skill)
+- `output-quality-reader-simulator-ja` v1.0.0: mandatory pre-publish simulated corporate marketer reader gate placed after `fact-checking-ja` and before `publishing-qa` on C6 Stage 8 (Note articles and framework explainers) and C6 Stage 9 Track A (Japanese X posts and threads). Hard passing bar: total >= 27/30 (90%+), zero dimension < 4/5, >= 3/4 personas verdict `試す (Yes)`, and zero `試さない (No)`.
+
+### 4A.2 Universal executive slide deck trio (3 skills)
 
 | Skill | Role |
 |---|---|
 | corporate-slide-deck-architecture-and-design | Designs the logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing deck |
-| readable-slide-design-check | Paired acceptance gate (PASS / FIX / HOLD; a Markdown-only packet can receive logic pass with visual check pending) |
+| slide-quality-review-simulator-ja | Mandatory pre-delivery simulated Japanese executive presentation craft reviewer (`合格` / `要修正` / `差し戻し`, 7-dimension 35-point rubric, Before -> After tear-down; loop until `合格` or `論理合格・描画後確認待ち` before export) |
+| readable-slide-design-check | Paired deterministic visual/readability acceptance gate (PASS / FIX / HOLD; final rendered verification after visual export) |
 
 - **Universal handoff sources:** one-page-memo (locked Field 9 memo), ficc-strategy-quadrant (locked text output), boss-agreement-kit, and corporate-managing-up-and-alignment. presenting-results and sales-marketing-handoff-alignment are optional inbound sources.
-- **Order:** locked source -> corporate-slide-deck-architecture-and-design -> readable-slide-design-check -> executive or ringi distribution.
+- **Order:** locked source -> corporate-slide-deck-architecture-and-design -> slide-quality-review-simulator-ja (mandatory pre-delivery gate; fix and re-run until `合格` / `論理合格・描画後確認待ち`) -> readable-slide-design-check -> executive or ringi distribution.
 - **Readiness rule:** only a locked one-page-memo whose readiness verdict is READY FOR DECISION MEETING or READY FOR BOSS-AGREEMENT-KIT ATTACHMENT becomes a formal deck. A provisional preview or HOLD memo yields only a bannered provisional deck skeleton, and formal ringi use waits for memo lock.
 - **Chain placement:** C1 decision exit (post-approval), C9 approval and negotiation gate, C11 results and budget defense. C13, C14, and C15 use the same pair whenever their exit packs go to an executive meeting as slides.
 
@@ -559,7 +564,7 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 | Internal brand, purpose, or vision not reaching employees | C13 (row 10A) |
 | Marketing organization, brand management system, or leader advisory | C14 (row 10B) |
 | Marketing capability building, training program, or subsidy document preparation | C15 (row 10C) |
-| Executive or ringi slide deck after a locked memo or approval | Not a route: the owning chain hands the locked source to corporate-slide-deck-architecture-and-design, then readable-slide-design-check |
+| Executive or ringi slide deck after a locked memo or approval | Not a route: the owning chain hands the locked source to corporate-slide-deck-architecture-and-design, then mandatory pre-delivery gate slide-quality-review-simulator-ja, then readable-slide-design-check |
 | Social posts, images, carousels, or short vertical video inside a campaign or content plan | Not a route: C5 Stage 6 or C6 Stage 9 calls the social execution output suite |
 
 ## 6. Chain Verification Protocol (unchanged from v1, with one clarification)
@@ -780,7 +785,7 @@ The eleven v1 scenarios are unchanged. Expected router results are restated agai
 | C14 skills (6): marketing-capability-maturity-assessment, marketing-organization-operating-model-design, brand-management-role-and-process-design, marketing-leader-advisory-brief, marketer-development-plan, brand-management-skill-transfer-plan, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C14; marketing-capability-maturity-assessment shared with C15 Stage 1 |
 | C15 skills (7): capability-curriculum-design, practice-exercise-and-feedback-kit, employer-brand-and-recruiting-story, sns-pr-program-design, agency-upstream-capability-curriculum, brief-response-proposal-practice, training-subsidy-document-checklist, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C15 |
 | Social execution output suite (5): social-execution-packet-spec v1.0.2, social-native-post-and-caption-writing v1.0.2, social-image-and-carousel-packet v1.0.1, short-form-vertical-video-packet v1.0.1, generated-asset-acceptance-check v1.0.2 | Built, branch only | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
-| corporate-slide-deck-architecture-and-design v1.0.1, readable-slide-design-check | Built, branch only (architecture skill); readable-slide-design-check paired gate | Section 4A.2, C1, C9, C11, C13 to C15 |
+| corporate-slide-deck-architecture-and-design v1.0.2, slide-quality-review-simulator-ja v1.0.0, readable-slide-design-check v1.0.2 | Built; mandatory 3-stage executive slide deck trio | Section 4A.2, C1, C9, C11, C13 to C15, all slide outputs |
 | one-page-memo v1.0.5, ficc-strategy-quadrant v1.3.10 | Built, branch only | C1, slide deck inbound |
 | corporate-managing-up-and-alignment | Built, branch only | C1 Stage 0S formal sign-off, slide deck inbound, C13, C14 |
 | article-outline-ja v1.0.1 | Built, branch only | C6 Stage 5 |
@@ -794,3 +799,7 @@ The eleven v1 scenarios are unchanged. Expected router results are restated agai
 5. Build the remaining planned capability: causal design selection rule (C11).
 6. Owner decides whether to schedule the weekly Monday 9:00 AM JST C12 continuous research routine.
 7. Owner reviews and merges the feature branches to main, which is the production readiness gate.
+
+## Skills Executed
+- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

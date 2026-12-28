@@ -413,3 +413,7 @@ SK-MC-006,brief-response-proposal-practice,Brief Response and Proposal Practice,
 SK-MC-007,training-subsidy-document-checklist,Training Subsidy Document Checklist,skills/SK-MC-007/SKILL.md,skills/training-subsidy-document-checklist/SKILL.md,marketing_capability_c15
 SK-BM-001,business-manga-explainer-ja,Business Manga Explainer (JA),skills/SK-BM-001/SKILL.md,skills/business-manga-explainer-ja/SKILL.md,execution skill
 SK-EN-001,editorial-narrative-arc-ja,Editorial Narrative Arc (Native Japanese),skills/SK-EN-001/SKILL.md,skills/editorial-narrative-arc-ja/SKILL.md,editorial_narrative_ja
+SK-RS-001,output-quality-reader-simulator-ja,Output Quality Reader Simulator (JA),skills/SK-RS-001/SKILL.md,skills/output-quality-reader-simulator-ja/SKILL.md,content_qa_gate
+SK-SS-001,social-feed-skepticism-simulator-ja,Social Feed Skepticism Simulator (JA X & Threads),skills/SK-SS-001/SKILL.md,skills/social-feed-skepticism-simulator-ja/SKILL.md,social_feed_qa_ja
+SK-OM-001,owned-media-platform-selection-ja,Owned-Media Platform Selection (Japanese Corporate Marketers),skills/SK-OM-001/SKILL.md,skills/owned-media-platform-selection-ja/SKILL.md,execution skill
+SK-SQ-001,slide-quality-review-simulator-ja,Slide Quality Review Simulator (Japanese),skills/SK-SQ-001/SKILL.md,skills/slide-quality-review-simulator-ja/SKILL.md,slide_qa
