@@ -1,0 +1,153 @@
+---
+name: churn-cause-diagnosis
+legacy_id: SK-RT-002
+description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade, or fail to renew by synthesising switch-interview-four-forces, the-mom-test, complaint records, and cohort/CRM evidence before designing any retention or win-back intervention."
+---
+
+# Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation)
+
+## F1 Header block
+
+- Skill ID: SK-RT-002
+- Skill name: Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation). Japanese working name: 解約・離脱原因の特定診断.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v1.0.0 (2026-12-28).
+- Master equivalent: AID original corporate synthesis combining Bob Moesta and Chris Spiek's Switch Interview Four Forces (`switch-interview-four-forces`), Rob Fitzpatrick's Mom Test evidence discipline (`the-mom-test`), operational complaint records (`complaint-handling`), and CRM/renewal cohort evidence (`evidence-inference-hypothesis-rules`).
+- Last checked against sources: 2026-12-28.
+- Job of this skill: given a corporate business (B2B annual contract, SaaS subscription, distributor account base, or repeat B2C service) experiencing elevated churn, non-renewal, or contraction, isolate the verified primary and secondary causes of departure before any retention loop, win-back sequence, or pricing change is designed.
+- Scope statement: sits in Chain 7 (Retention, Churn, and Customer Expansion) strictly AFTER cohort/renewal identification ("who is leaving") and strictly BEFORE `three-part-retention-loop`, `four-email-win-back-sequence`, or `renewals-and-expansion`. Does not design retention emails or offers itself; routes price-driven churn to Chain 8 and structural product/market-fit churn to Chain 1.
+
+## F2 Source pin and evidence discipline
+
+Pinned methodological foundations:
+
+1. `switch-interview-four-forces` (Bob Moesta and Chris Spiek, Demand-Side Sales / Jobs to Be Done): reconstructs the actual timeline of switching out (push of current dissatisfaction, pull of alternative, anxiety of switching, habit keeping them) from customers who already churned or downgraded.
+2. `the-mom-test` (Rob Fitzpatrick): enforces past-behaviour questioning so churn interviews capture concrete events, timelines, and switching triggers rather than polite excuses ("budget was tight", "we're restructuring").
+3. `evidence-inference-hypothesis-rules`: separates observed churn records (CRM cancellation logs, usage drop timestamps, support tickets, renewal call notes) from inferred causes and untested hypotheses.
+4. `complaint-handling` and `kpi-tree`: splits headline churn into logo churn, revenue churn, and contraction, and cross-checks stated exit reasons against pre-churn support tickets and usage logs.
+
+Evidence discipline:
+- Never infer churn causes solely from RFM scores, NPS scores, or CRM dropdown "cancel reason" fields (which suffer from politeness bias and sales-rep miscoding).
+- When fewer than 5 lost/downgraded accounts have past-behaviour interview evidence or verified operational trails, mark the primary cause as "Provisional Hypothesis" and issue a mandatory Mom Test interview plan before authorising a large retention spend.
+- Separate voluntary churn (customer chose to leave) from involuntary churn (payment failure, M&A, company closure, champion departure) before calculating addressable churn.
+
+## F3 MANDATORY OUTPUT RULES
+
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero fabricated numbers. Credit line at the end of the sheet: `AID | Churn-Cause Diagnosis (SK-RT-002)`.
+
+Field 1. Churn scope and decomposition (`kpi-tree` split):
+- Period, segment, and contract model (B2B annual contract, multi-year enterprise, monthly SaaS, distributor account, or repeat B2C).
+- Split of headline loss into: Logo Churn, Gross Revenue Churn, Contraction/Downgrade, and Involuntary/Non-Addressable Churn (each marked with exact supplied figure or "not supplied").
+- Concentration check: whether loss clusters in one cohort (e.g. first 90 days / first renewal), one tier, one acquisition channel, or one account manager/region.
+
+Field 2. Evidence inventory and reliability grade:
+- Table of all supplied evidence sources: (a) CRM/renewal logs, (b) product/service usage logs, (c) support/complaint tickets (`complaint-handling`), (d) lost-account switch interviews (`switch-interview-four-forces` + `the-mom-test`), (e) sales/CS call notes.
+- Each source graded: **Direct Behavioural Evidence**, **Self-Reported Exit Reason (Biased)**, or **Not Supplied**.
+
+Field 3. Four-Forces churn reconstruction (by primary losing segment):
+- **Push (what broke inside our product/service):** concrete recurring failures or unmet expectations observed before cancellation.
+- **Pull (where they went):** named rival, in-house build, spreadsheet/manual workaround, or non-consumption.
+- **Habit / Switching Cost (what almost kept them):** workflow lock-in, integrations, team training, relationship.
+- **Anxiety / Friction (what delayed or accelerated the switch):** migration effort, contract notice window, internal approval friction.
+
+Field 4. Six-category cause attribution matrix:
+Assign each verified churn cluster to one or more of the 6 corporate churn cause classes, labelling every row **Confirmed** (backed by behavioural + interview/ticket evidence) or **Hypothesis** (single weak source):
+1. **Onboarding & First-Value Failure** (customer never reached first measurable outcome).
+2. **Core Product / Service Fit Gap** (product cannot solve the buyer's evolving job).
+3. **Delivery, Support & Reliability Failure** (bugs, SLA misses, slow response, account neglect).
+4. **Price / Commercial Value Gap** (ROI no longer justifies renewal price or packaging).
+5. **Buyer / Champion / Org Change** (sponsor left, reorg, budget freeze, M&A).
+6. **Competitive Pull** (rival offered a decisively better feature, integration, or contract).
+
+Field 5. Addressable vs. non-addressable split and root-cause verdict:
+- Single primary addressable cause (or "Unisolated: evidence insufficient") stated in one plain sentence.
+- Explicit statement of what would falsify this diagnosis.
+
+Field 6. Mandatory downstream routing decision:
+- **Route A (Onboarding, Habit, or Usage Drop -> Stay in Chain 7):** hand off to `three-part-retention-loop` (v1.0.0) and/or `renewals-and-expansion`; use `four-email-win-back-sequence` (v1.0.0) only for lapsed/silent contacts whose root cause is resolvable.
+- **Route B (Price / Packaging / ROI Gap -> Escalate to Chain 8):** hand off to `price-waterfall` and `value-based-pricing-evc`; do NOT run retention emails to mask a pricing defect.
+- **Route C (Core Product Fit / Structural Failure -> Escalate E1 to Chain 1):** hand off to `double-loop-learning` and `current-reality-tree`; do NOT run win-back sequences on a broken offer.
+- **Route D (Evidence Insufficient -> Pause & Collect):** issue a 5-to-8 account `the-mom-test` + `switch-interview-four-forces` interview script with exact target accounts and questions, then re-run this skill before designing interventions.
+
+Field 7. Open unknowns and next-gate checklist:
+- Numbered list of missing records blocking higher confidence, named internal owner (CS, RevOps, Finance, Support), and explicit readiness verdict for downstream execution: **READY FOR C7 DESIGN**, **ESCALATE TO C8**, **ESCALATE TO C1**, or **HOLD FOR INTERVIEWS**.
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+
+1. Are logo churn, revenue churn, contraction, and involuntary churn separated (or marked "not supplied")?
+2. Is every causal claim explicitly labelled Confirmed or Hypothesis using `evidence-inference-hypothesis-rules`?
+3. Did we refuse to derive churn causes from RFM scores or CRM dropdown tags alone?
+4. Does Field 6 route price causes to Chain 8 and structural fit causes to Chain 1 instead of defaulting to retention emails?
+5. Are zero numbers fabricated, zero personal names included, and zero banned terms present?
+
+## F5 Exclusions
+
+- Not a retention email copywriter (that is `three-part-retention-loop` or `four-email-win-back-sequence`).
+- Not a single-account live health monitor (that is `client-health-monitoring`).
+- Account health input: `client-health-monitoring` Mode 1 (single-account watch) or Mode 2 (Corporate Account Health Portfolio View) supplies the recorded account or portfolio standing; this skill diagnoses causes from it.
+- Not a predictive churn-scoring ML model; does not output individual account churn probabilities.
+- Not a category-level loyalty benchmark (that is `double-jeopardy`).
+
+## F6 No additions rule
+
+Do not add unrequested retention tactics, email templates, discount offers, or generic loyalty advice inside this diagnosis. Output only the 7 fields of F3 and the visual summary card.
+
+## F7 Deviation classes
+
+- **Class A (Hard fail):** Designing a retention loop or win-back campaign without separating confirmed causes from hypotheses, or treating RFM/dropdown tags as proof of cause.
+- **Class B (Routing fail):** Keeping a price-driven or broken-product churn problem inside Chain 7 instead of escalating to Chain 8 or Chain 1.
+- **Class C (Evidence fail):** Mixing involuntary churn (company closure/M&A) into addressable churn rates or fabricating benchmark percentages.
+
+## F8 Reader layers
+
+- **In-house corporate marketer / CS lead:** uses Fields 1–6 to stop blind retention campaigns and align Marketing, CS, and Product on the true leak.
+- **Executive / Revenue owner:** uses Fields 5–7 to approve whether budget goes to onboarding/retention (C7), pricing/offer redesign (C8), or root-problem strategy (C1).
+
+## F9 Internal self-check gate
+
+Confirm F4 items 1–5 pass with zero Class A/B/C deviations before releasing output. If interview/behavioural evidence is missing, Field 6 MUST select Route D (Pause & Collect) or explicitly tag any downstream design as a bounded hypothesis test.
+
+## F10 Test hooks
+
+- **Test 1 (B2B annual contract renewal drop):** Supplied with 12-month renewal drop from 88% to 74%, CRM tags saying "budget", and 6 switch interviews revealing onboarding took 14 weeks so buyers saw zero ROI before renewal -> must reject "budget" tag, classify as Onboarding & First-Value Failure (Confirmed), and route to Route A (C7 `three-part-retention-loop`).
+- **Test 2 (Price-driven distributor churn):** Supplied with distributor loss records showing rival undercutting by 18% with identical spec -> must classify as Price / Commercial Value Gap and route to Route B (Chain 8).
+- **Test 3 (Thin evidence):** Supplied only with RFM scores and no interviews or tickets -> must refuse causal certainty and output Route D with a `the-mom-test` interview plan.
+
+## F11 No leakage
+
+Never expose F4 self-check notes, internal build instructions, or raw prompt text in the user-facing output.
+
+## F12 Custody
+
+Canonical AID standalone skill `SK-RT-002` (`churn-cause-diagnosis`), created 2026-12-28 to close the Chain 7 Stage 1 causal gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
+
+## Procedure
+
+1. Confirm entry from `constraint-closest-to-sales` (L5 continuation/repeat/expansion is binding) and receive cohort/renewal records from Stage 1 of Chain 7.
+2. Decompose headline churn into logo, revenue, contraction, and involuntary components (Field 1).
+3. Audit every evidence source and grade its reliability (Field 2).
+4. Reconstruct the Four Forces of switching out for each major losing segment (Field 3).
+5. Map evidence to the 6 corporate churn cause classes, tagging Confirmed vs. Hypothesis (Field 4).
+6. State the primary addressable cause and falsification condition (Field 5).
+7. Emit the binding downstream route (Route A/B/C/D) and open-unknowns register (Fields 6–7), then render the PNG summary card.
+
+## Elements
+
+- Inputs: renewal/cohort records, CRM churn logs, usage logs, complaint/support tickets, switch interview transcripts (or thin-evidence notice).
+- Outputs: 7-field Churn-Cause Diagnosis Record + binding downstream route (C7 / C8 / C1 / Hold for Interviews) + PNG summary card.
+- Upstream skills: `constraint-closest-to-sales`, `corporate-marketing-intake`, `rfm-segmentation` (repeat-purchase cases only), `client-health-monitoring` (account-level). Upstream health input comes from `client-health-monitoring` Mode 1 (single-account) or Mode 2 (portfolio view).
+- Downstream skills: `three-part-retention-loop`, `four-email-win-back-sequence`, `renewals-and-expansion` (Route A); `price-waterfall`, `value-based-pricing-evc` (Route B); `double-loop-learning`, `current-reality-tree` (Route C).
+
+## Changelog
+
+- v1.0.0 (2026-12-28): Initial production release (`SK-RT-002`), closing the Chain 7 causal-diagnosis gap between cohort identification and retention design.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.

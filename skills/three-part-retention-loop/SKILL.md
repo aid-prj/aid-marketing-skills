@@ -1,19 +1,19 @@
 ---
 name: three-part-retention-loop
 legacy_id: SK-EX-RETENTION-LOOP
-description: "Keep customers with three steps: teach them after purchase, offer a pause before cancelling and add a surprise gift. Use for subscriptions and repeat sales. Draft."
+description: "Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer, and margin-checked value-add recognition) wired strictly after churn-cause-diagnosis."
 ---
 
 # 3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-RETENTION-LOOP-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the run record of F3, and the reader sets the flows and sends the messages by their own hand in their own accounts.
+Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-02). Execution layer: weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
 - FW ID: SK-EX-RETENTION-LOOP
 - Framework name: 3-Part Retention Loop (Post-Purchase Education Flow, Pre-Cancel Overstock Pause Email, Surprise Mystery Gift). Japanese working name: 解約を減らす3つの仕掛け.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one shop or service with repeat or subscription customers, run the source's three retention steps in order and produce the run record of F3: the post-purchase education flow as set, the pre-cancel survey and pause email as set, and the mystery gift as included, with its cost checked against margin.
@@ -58,7 +58,7 @@ Field 3. Mystery gift record (source step 3). The gift as included in orders (id
 Field 4. Hold and open line. Every step not set, every element not performed, and the run's furthest completed step (for example: run stands at step 1, education flow set, survey not yet run). Churn and retention figures appear only as the reader's real numbers or as not supplied; no reduction in churn is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-RETENTION-LOOP 解約を減らす3つの仕掛け」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-07-13、保存217件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「SK-EX-RETENTION-LOOP 解約を減らす3つの仕掛け」v1.0.0、2026-12-28。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-07-13、保存217件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（出典の3手順への追加はない。企業の運用では、v1.0.0の企業内マーケター向け本番レイヤー（Corporate In-House Marketer Production Layer）をF6の定めに従って併せて使う）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -75,7 +75,7 @@ Inventing a churn rate, a survey result, a pause count, or a gift cost the reade
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and repeat B2C runs inside Chain 7. That layer adds no step to the source's three steps and no [AID] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the corporate B2B / SaaS / B2C mapping of the 3 retention steps, and the Chain 7 governance and commitment handoff. Outside that layer, no addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 
@@ -108,3 +108,42 @@ This skill sits on email and LINE automation tools and on subscription and order
 ## Procedure
 
 Order of work: set the post-purchase education flow and record its messages (Field 1); run the pre-cancel survey, read its reasons, and set the pause email if overstock stands as a top reason (Field 2); include the mystery gift and record its cost against margin (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build. Later runs keep the three steps standing as the practice and record new counts only as the reader's real numbers.
+
+## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
+
+This production upgrade extends `three-part-retention-loop` from single-shop subscriptions to corporate B2B, SaaS, distributor, and repeat B2C account bases inside Chain 7 (Retention, Churn, and Customer Expansion), while keeping the original pinned 3-step sequence intact for DTC/subscription shops.
+
+### Mandatory Upstream Gate: `churn-cause-diagnosis` (SK-RT-002)
+- Do NOT run this skill before `churn-cause-diagnosis` confirms Route A (Onboarding/First-Value, Habit, or Usage Drop) is the primary addressable churn driver.
+- If `churn-cause-diagnosis` attributes departure to price/ROI mismatch, escalate to Chain 8 (`price-waterfall`, `value-based-pricing-evc`). If it attributes departure to core product-fit failure, escalate to Chain 1 (`double-loop-learning`, `current-reality-tree`).
+
+### Corporate B2B / SaaS / B2C Mapping of the 3 Retention Steps
+1. **Step 1 - Post-Purchase / Onboarding-to-First-Value Education Flow:**
+   - For B2C/DTC: usage-tips email/message flow teaching buyers how to reach best results quickly.
+   - For B2B/SaaS/Distributor: structured 30/60/90-day onboarding and adoption sequence anchored to the buyer's first measurable outcome (implementation checklist, champion enablement, executive value recap before renewal window).
+2. **Step 2 - Pre-Cancel / Pre-Renewal Diagnostic Survey & Flexible Buffer:**
+   - For recurring consumer/SaaS orders: short pre-cancel survey plus a 3-to-5-day pre-billing pause option when overstock or temporary low usage is a top driver.
+   - For B2B annual/quarterly contracts: pre-renewal health survey (60 to 90 days before notice deadline) paired with a pre-approved flexibility lever (seat/volume temporary buffer, seasonal pause, or scope right-sizing) rather than an unapproved ad-hoc discount.
+3. **Step 3 - Margin-Checked Surprise Value-Add / Milestone Recognition:**
+   - For DTC/B2C: small physical mystery gift with unit cost verified against contribution margin (`unit-economics-and-ltv`).
+   - For B2B/Enterprise (subject to corporate anti-bribery and client gift-policy compliance): unannounced non-cash value-add such as a complimentary benchmark audit, priority training workshop, or custom usage insight report, checked against CS/delivery margin.
+
+### Chain 7 Governance, Renewal Separation, and Commitment Handoff
+- **Renewal vs. Referral Separation:** Strictly obey `renewals-and-expansion` - never bundle a testimonial, review, or referral ask inside a renewal or pre-cancel conversation. Route referral asks to `referrals-testimonials-case-studies` only as a separate step after a verified delivered outcome.
+- **Decision, Risk, and Journal Sequence:** After designing the 3-part loop, pass through `proact-decision-making` -> `strategic-decision-check` -> `pre-mortem` -> `rollback` -> **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record with target renewal/retention threshold, cost ceiling, review date, and kill criteria) -> Chain 11 (`workflow-reporting` / `corporate-small-n-measurement`) at the review date.
+
+## Changelog
+
+- v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q11-02 discovery pin.
+- v1.0.0 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired strictly after `churn-cause-diagnosis`, enforced renewal/referral separation, added corporate compliance checks, and wired `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria`.
+- v1.0.0 patch (2026-12-28, C7-V3-001): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer for corporate runs.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
