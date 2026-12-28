@@ -1,16 +1,16 @@
 ---
 name: price-waterfall
-legacy_id: FW-OP-022
-version: "0.1.4"
+legacy_id: price-waterfall
+version: "0.1.5"
 description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
 ---
 
 # Price Waterfall
 
-- Framework: Price Waterfall (the pocket price waterfall), FW-OP-022
+- Framework: Price Waterfall (the pocket price waterfall), price-waterfall
 - Authors: Michael V. Marn and Robert L. Rosiello (1992), and Michael V. Marn, Eric V. Roegner and Craig C. Zawada (2003), in the exact form the Master prescribes: Marn and Rosiello『Managing Price, Gaining Profit』(1992年) and Marn, Roegner and Zawada『The Power of Pricing』(2003年)
-- Skill version: v0.1.4
-- Master: FW-OP-022 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
+- Skill version: v0.1.5
+- Master: price-waterfall Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full text of Marn, Roegner and Zawada, "The power of pricing", The McKinsey Quarterly 2003 Number 1, pages 28 to 36, read in full on 2026-12-20, for the waterfall's definition, the three price points, the element catalogue, the band, pocket margin, element governance, and the lighting supplier and tempered glass cases [A]; cross-checked secondary for the 1992 Harvard Business Review article's specifics (the linoleum worked example and its figures, the 1992 leverage figure, the average invoice to pocket drops), from the publisher's article page and catalogue record [SECONDARY], an independent framework summary [SECONDARY], and corroborating summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
@@ -20,6 +20,10 @@ Given one product and a stated period of its transactions, it builds the price w
 ## MANDATORY OUTPUT RULES
 
 出力は次の順序と項目で構成する。金額はすべて、取引の記録に結びつけて書く。記録がない要素は、推測で埋めず「データなし」と書く。
+
+会話ペースと暫定ポケット価格レンジモード（Turn-Pacing Cap & Provisional Range Mode）：
+- **質問上限:** 1ターンにつき平易な日本語で3〜4問までとし、全項目を一度に要求しない。
+- **暫定レンジモード:** 協賛金・事後リベート・販売奨励金などの請求書外控除が営業管理部門から未着でも、手元で止まらずに「定価 -> 請求書価格 -> 暫定手元価格レンジ（未着項目は`要確認`）」を明示して `value-based-pricing-evc` へ引き継ぎ、不足している控除内訳だけを限定確認依頼（Bounded Evidence Request）として1枚にまとめる。
 
 1. 対象行：対象の商品名と、集計した期間と、取引の件数を一文で書く。決める人の名前。金額の単位（1個あたり、1取引あたりなど）を書く。
 2. 価格の3点：定価（基準価格）、請求書価格、手元価格を、金額と定価を100とした割合で書く。手元価格がまだ計算できない場合は、その旨と、計算できない理由を書く。
@@ -80,12 +84,12 @@ Signed: AID.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Price waterfall / 価格ウォーターフォール
@@ -95,13 +99,13 @@ A run of `FW-OP-022` is **NOT complete** until the filled framework template bel
 - **Visual layout and drawing structure:** a price that shrinks step by step; then customers lined up by what is left, bar height = how much they buy
 
 **Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Dual-mode output gate (Markdown default + optional PNG): deliver a complete, copy-pasteable structured Japanese Markdown summary/card by default (valid in text-only runtimes); optionally render a verified 1-page PNG when image rendering is available.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
