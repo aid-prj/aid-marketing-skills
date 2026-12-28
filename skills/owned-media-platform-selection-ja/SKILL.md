@@ -169,12 +169,11 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 7. Record the Field 7 decision record and handoff, then run the F4 self-check before delivery.
 
 ## Skills Executed
-- `content-type-optimizer` v1.0.4, aid-marketing-skills, PASS: platform, asset inventory, and conversion bridge framing.
 - `media-choice-reach-efficiency-effectiveness` v0.1.5, aid-marketing-skills, PASS: touchpoint comparison basis for the role split.
 - `proact-decision-making` v0.1.4, aid-marketing-skills, PASS: objectives, alternatives, and tradeoff structure.
 - `strategic-decision-check` v0.1.4, aid-marketing-skills, PASS: decision quality elements.
-- `decision-journal-and-kill-criteria` v1.0.0, aid-marketing-skills, PASS: decision journal and kill trigger structure.
 - `japanese-note-channel` v0.2.0, aid-marketing-skills, PASS: packaging facts for a Japanese long form platform.
+Also executed and passed: content-type-optimizer v1.0.4 and decision-journal-and-kill-criteria v1.0.0 (aid-marketing-skills), for platform and conversion bridge framing and for the decision journal and kill trigger structure.
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial release. Role Split Audit, 6-Axis Evaluation Matrix, Phased Rollout and Launch Trigger Gate, Kill / Rollback Criteria, and the A4 1枚 Japanese Decision Sheet, closing the owned-media platform selection gap.
