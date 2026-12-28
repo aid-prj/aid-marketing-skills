@@ -1,7 +1,7 @@
 ---
 name: business-manga-explainer-ja
 legacy_id: SK-BM-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for AID Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the AIDの中の人 character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
 ---
 
@@ -56,7 +56,7 @@ Arc rules:
 - One message per story. Write the concrete issue (Arc F) or the case question (Arc C) in one sentence before drafting beats.
 - At most two speaking characters per panel. Default cast: AIDの中の人 plus at most one counterpart (a colleague, a reader, or an inner voice shown as a thought bubble).
 - Beat-to-panel mapping: each beat gets 1 to 3 panels. Default length is 1 to 2 portrait pages for Arc F (4 to 8 panels) and 2 pages for Arc C (5 to 10 panels). Do not pad.
-- The closing beat shows the deliverable or the explanation itself (a page, a sheet, a checklist), not a slogan. The locked tagline 「作業をAIに、時間を戦略に。」 may appear once at the very end only when the owner asks for it.
+- The closing beat shows the deliverable or the explanation itself (a page, a sheet, a checklist), not a slogan. The active brand's approved tagline (from the Brand Voice & House Style input slot) may appear once at the very end only when explicitly requested.
 - Plain Japanese in dialogue. Internal labels, skill slugs, chain codes, and version numbers never appear inside panels.
 - Framework content shown in panels must match the framework source as read. Do not simplify a framework into a different claim.
 
