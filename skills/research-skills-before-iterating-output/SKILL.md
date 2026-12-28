@@ -1,7 +1,7 @@
 ---
 name: research-skills-before-iterating-output
 version: "1.0.0"
-description: "Layer 0 universal meta-process, run as a periodic step in every creative output chain (articles, slides, social posts, copy, taglines, visuals, offers). Before a creative stage drafts, and again after its QA and reader tests, it checks whether the skills behind the output need a craft research refresh, using objective triggers: a result below its release bar, repeated rework of the same output, repeated shortfalls on the same score dimension in the output score ledger, new reader or user feedback, a missing or stale research receipt, or a scheduled rotation. When a trigger fires, it stops rewording the output, inventories the skills behind it, researches best practice from three source families, rebuilds the skill brand-agnostically, regenerates the output from scratch, and writes a dated research receipt next to the skill. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Layer 0 universal meta-process, run as a periodic step in every creative output chain (articles, slides, social posts, copy, taglines, visuals, offers). Before a creative stage drafts, and again after its QA and reader tests, it checks whether the skills behind the output need a craft research refresh, using objective triggers: a result below its release bar, repeated rework of the same output, repeated shortfalls on the same score dimension in the output score ledger, or new reader or user feedback. A missing or stale research receipt only adds the skill to the weekly rotation queue, and the chain carries on. When an inline refresh is due, it stops rewording the output, inventories the skills behind it, researches best practice from three source families, rebuilds the skill brand-agnostically, regenerates the output from scratch, and writes a dated research receipt next to the skill. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Research Skills Before Iterating Output (Craft Research Refresh)
@@ -31,7 +31,7 @@ Scope statement: this skill produces only the Refresh Decision Record and, when 
 7. **Freshness Window (optional):** a project setting for how long a receipt stays current. If none is set, staleness is judged only by the evidence conditions in Trigger 5.
 8. **Project Overlay Rules (optional):** project-specific settings such as rotation cadence or which feedback sources count, supplied as input and never written into this skill.
 
-If input 1 or 2 is missing, return `HOLD: Research Required`, naming what is missing. A missing ledger or receipt is not a hold: a missing receipt is itself Trigger 5.
+If input 1 or 2 is missing, return `HOLD: Research Required`, naming what is missing. A missing ledger or receipt is not a hold: a missing receipt is Trigger 5, which only queues the skill for the weekly rotation.
 
 ## F2 Source pin and evidence discipline
 - Basis: the Layer 0 meta-process first used on 2026-12-29, when repeated tagline rounds kept producing lines that read like summaries. Research into open-source AI copywriting skills, classic copywriting, and Japanese copywriting practice found the missing stages, the copy skill was rebuilt, and the regenerated lines scored higher with cold readers.
@@ -44,12 +44,12 @@ If input 1 or 2 is missing, return `HOLD: Research Required`, naming what is mis
 ## F3 MANDATORY OUTPUT RULES
 
 ### Step 1: Place the check at two points in every creative chain
-- **Before drafting (pre-draft check).** Objective: do not spend a drafting round on a skill whose craft is already known to be stale or failing. Read the receipts and ledger rows of the skills the stage will use. If a trigger fires, refresh the skill first, then draft.
-- **After QA and reader tests (post-QA check).** Objective: learn from this run before the next one. Read this run's scores, ledger row, and any new feedback. If a trigger fires, refresh the skill, then regenerate the output from scratch and score it again.
+- **Before drafting (pre-draft check).** Objective: do not spend a drafting round on a skill whose craft is already known to be stale or failing. Read the receipts and ledger rows of the skills the stage will use. If T1 to T4 fire, refresh the skill first, then draft. If only T5 fires, note the skill for the weekly rotation queue and draft with the current skill.
+- **After QA and reader tests (post-QA check).** Objective: learn from this run before the next one. Read this run's scores, ledger row, and any new feedback. If T1 to T4 fire, refresh the skill, then regenerate the output from scratch and score it again. If T5 fires, record the queued refresh in the ledger; T5 alone never discards or regenerates the output.
 - Both checks write a Refresh Decision Record, even when no refresh is due, so the next run can see that the check happened.
 
 ### Step 2: Decide with objective triggers
-A refresh is due for a producing skill when any one of these holds. Each trigger points to evidence that the skill, not the draft, is the limit.
+An inline refresh inside a live chain run is due for a producing skill only when T1, T2, T3, or T4 holds. Those triggers are evidence that the skill, not the draft, is the limit.
 
 | # | Trigger | Why it shows the skill is the limit |
 |---|---|---|
@@ -57,8 +57,10 @@ A refresh is due for a producing skill when any one of these holds. Each trigger
 | T2 | The same output has been reworked in two or more rounds and still falls short or still draws the same complaint | More rounds through the same skill produce polished versions of the same flaw. |
 | T3 | The output score ledger shows the same dimension below 5/5 on two or more scored outputs from the same skill since that skill's last receipt, or on two rounds of the same output | A repeated shortfall on one dimension, even above the release floor, means the skill is missing something that 30/30 needs. |
 | T4 | New feedback, from clients or from free readers and users, names a quality of this kind of output rather than a one-off fix | Readers are reporting a gap the skill does not yet handle. |
-| T5 | The skill has no research receipt, or its receipt is stale: older than the project's Freshness Window, older than new feedback on its outputs, older than a change to the upstream strategy, audience, or Perception Flow it serves, or marked Possibly Stale by `reuse-freshness-gate` | The craft behind the skill has not been checked against current knowledge or current strategy. |
-| T6 | A scheduled rotation set by the project reaches this skill | Periodic research keeps skills current even when no failure has been recorded yet. |
+| T5 | The skill has no research receipt, or its receipt is stale: older than the project's Freshness Window, older than new feedback on its outputs, older than a change to the upstream strategy, audience, or Perception Flow it serves, or marked Possibly Stale by `reuse-freshness-gate` | The craft behind the skill has not been checked recently against current knowledge. Queue only: never refresh inline on T5. |
+| T6 | A scheduled rotation set by the project reaches this skill, outside a live chain run | Periodic research keeps skills current even when no failure has been recorded yet. |
+
+**Queued refresh (T5).** Objective: a live chain run keeps moving, and research that no failure demands happens in the weekly rotation. Add the skill to the weekly rotation queue by writing `refresh queued: no/stale receipt` and the skill name in the `Refresh triggered` column of the output score ledger. If T5 was found before drafting, carry that note to the ledger row written after scoring. The ledger rows are the weekly rotation queue; the weekly rotation reads them and takes each skill once. The run then carries on with the current skill. If T1 to T4 also fire for the same skill, run the inline refresh; its new receipt also clears the queued item. A skill leaves the queue when a newer research receipt is written beside it. This queue does not change `reuse-freshness-gate`: a past item that no longer matches the upstream strategy is still checked there.
 
 If no trigger holds, record `No refresh due`, name the receipt date checked, and return control to the chain. Do not research for its own sake.
 
@@ -115,7 +117,7 @@ Output: | Objective anchor: | declared or inferred
 Producing skills and versions:
 Evidence read: QA and reader-test results | ledger rows | feedback items | newest receipt dates
 Triggers fired: none | T1 | T2 | T3 | T4 | T5 | T6
-Decision: No refresh due | Refresh due for <skill> | HOLD: Research Required
+Decision: No refresh due | Inline refresh due for <skill> (T1 to T4) | refresh queued: no/stale receipt for <skill> (T5) | HOLD: Research Required
 Receipt written: <path> | none
 ```
 
@@ -149,6 +151,7 @@ Confirm the receipt path, the trigger evidence, and the ledger update before han
 - T-B: Three tagline outputs from the same skill each score 28/30 but lose a point on the same dimension. T3 fires even though each cleared the release floor.
 - T-C: A skill has a current receipt, no shortfalls, and no new feedback. The record says `No refresh due`.
 - T-D: A free reader's comment says the starter prompt was confusing to try. T4 fires for the skill that writes starter prompts.
+- T-E: A skill has no research receipt, and none of T1 to T4 holds. The ledger records `refresh queued: no/stale receipt`, the skill joins the weekly rotation queue, and the chain carries on without an inline refresh.
 
 ## F11 No leakage
 No internal framework IDs, private file paths, client names, personal names, or brand taglines.
@@ -161,7 +164,7 @@ No internal framework IDs, private file paths, client names, personal names, or 
 1. At the pre-draft check, gather inputs 1, 2, 6, and 7 and run Step 2.
 2. Draft and score as the chain requires, and write the ledger row (`output-score-ledger`).
 3. At the post-QA check, gather inputs 3, 4, and 5 and run Step 2 again.
-4. If a refresh is due, run Step 3 and write the receipt.
+4. If T1 to T4 fired, run Step 3 and write the receipt. If only T5 fired, record the queued refresh in the ledger and carry on.
 5. Write the Refresh Decision Record and return control to the chain stage.
 
 ## Handoff Contract

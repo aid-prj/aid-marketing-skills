@@ -50,6 +50,7 @@ If input 1 or 3 is missing, do not write a row; return `HOLD: Research Required`
 - One living file per project. Default path: `ledgers/output-score-ledger.md` in the project workspace, unless the project sets another path.
 - Append one dated row per scored output, and one new row per re-score after a rebuild, so rounds of the same output can be compared. Never overwrite or delete earlier rows.
 - After the post-QA refresh check, fill the `Refresh triggered` column.
+- **Weekly rotation queue.** When a skill has no research receipt or its receipt is stale, write `refresh queued: no/stale receipt (<skill slug>)` in that column. This applies whether the check found it before drafting or after scoring. If another refresh also ran for a different skill in the same row, record both, separated by a semicolon. A queued entry is not a score and does not count as a shortfall. The weekly rotation reads these entries and skips a skill once a newer research receipt exists beside it.
 
 ### Ledger format
 ```markdown
