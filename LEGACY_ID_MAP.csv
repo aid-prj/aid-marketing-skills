@@ -355,3 +355,6 @@ WF-05,workflow-media,Workflow: Media,skills/WF-05/SKILL.md,skills/workflow-media
 WF-06,workflow-launch,Workflow: Launch,skills/WF-06/SKILL.md,skills/workflow-launch/SKILL.md,workflow
 WF-07,workflow-reporting,Workflow: Reporting,skills/WF-07/SKILL.md,skills/workflow-reporting/SKILL.md,workflow
 WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workflow-iteration/SKILL.md,workflow
+SK-BR-001,positioning-conflict-resolution,Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol),skills/SK-BR-001/SKILL.md,skills/positioning-conflict-resolution/SKILL.md,execution skill
+SK-FN-001,funnel-measurement-trust-check,"Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)",skills/SK-FN-001/SKILL.md,skills/funnel-measurement-trust-check/SKILL.md,execution skill
+SK-LN-001,discovery-synthesis-and-validation,Discovery Synthesis and Validation Threshold Gate,skills/SK-LN-001/SKILL.md,skills/discovery-synthesis-and-validation/SKILL.md,execution skill

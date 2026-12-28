@@ -1,21 +1,22 @@
 ---
 name: weekly-creative-review-loop
 legacy_id: SK-EX-CREATIVE-REVIEW
-description: "Review one week's ads and posts, winners first, score them on eight dimensions and brief next week's versions. Use as a weekly meeting on creative work. Draft."
+description: "Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract evidence-backed why, brief next week's iterations, and enforce Owner approval and Decision Journal handoff."
+version: "1.0.0"
 ---
 
 # Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-CREATIVE-REVIEW-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill runs no review itself; it produces the review record of F3, and the reader holds the review and writes next week's pieces.
+Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-01, 646 saves); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit with multi-channel corporate scope, explicit kill/scale decision rules, Owner approval gate, and Decision Journal handoff. Execution layer: the weekly update applies (Section W). This skill pauses or launches no live ads on its own; it produces the weekly decision record and next-week creative brief.
 
 ## F1 Header block
 
 - FW ID: SK-EX-CREATIVE-REVIEW
 - Framework name: Weekly Creative Review & 8-Dimension Winner/Loser Teardown Loop. Japanese working name: 毎週の広告・投稿ふり返り（8つの物差し）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
-- Last checked against sources: 2026-12-21.
+- Last checked against sources: 2026-12-28.
 - Job of this skill: given the ads and posts one shop ran in one week, hold the source's fixed weekly review over every piece, winners first and then losers, score each piece on the source's eight dimensions, extract the "why", and produce the review record of F3, ending in the brief for next week's iterations.
 - Scope statement: one weekly review of the pieces the reader actually ran (ads or organic posts). The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the hit-rate judgement of a batch of test ads (that is SK-EX-AD-HIT-RATE, built from Q12-02), not the daily numbers tracker (SK-EX-KPI-TRACKER, built from Q12-03), and not the writing of next week's pieces themselves.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-02 (batch ad hit-rate), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite), Q12-05 (unit economics) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill. The queue's ruling 2A.2 concerns Q12-04's shared thread with Q01-11 and does not touch this entry.
@@ -100,7 +101,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; independent checking is still owed.
+Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Upgraded from local DRAFT v0.1 to production v1.0.0 on 2026-12-28 with corporate in-house scope, chain handoff contracts, and hygiene verification.
 
 ## Section W: weekly update (execution layer)
 
@@ -109,3 +110,44 @@ This skill sits on the Meta Ads platform and on the formats social platforms car
 ## Procedure
 
 Order of work: list the week's pieces and mark winners and losers (Field 1); review the winners first, then the losers, scoring each on the eight dimensions (Field 2); extract the "why" from winners and losers (Field 3); write next week's brief from the extracted "why" (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.
+
+## Corporate Production Extension (v1.0.0): Multi-Channel Kill/Scale Rules, Owner Approval & Decision Journal Loop
+
+To operate as the production in-run optimization loop for Chain C5 (and feed Chain C11) while preserving the pinned 8-dimension winner/loser teardown method intact:
+
+1. **Multi-Channel Corporate Scope:** Applies not only to Meta Ads (VSL, UGC, static) but also to Google/YouTube, X, LinkedIn, TikTok, display, and owned organic social/content tests. Record the exact platform, placement, and campaign objective for every piece in Field 1.
+2. **Evidence-Based Kill / Hold / Iterate / Scale Decision Rules (preventing noise kills and vanity-click winners):**
+   - **Minimum Data Threshold Before Killing:** Never kill a creative piece on a handful of impressions or one noisy day. Require the pre-set minimum spend or impression floor (for example, >= 1.5x to 2.0x target CPA/CPL spend, or the campaign's pre-registered minimum sample from `decision-journal-and-kill-criteria`) unless a hard compliance, brand-safety, or broken-link defect occurs.
+   - **Downstream Commercial Quality Check (Critical for B2B & Brand):** A piece with high CTR or low CPL that produces zero qualified SQLs, high refund/churn, or off-target leads is classified as a **FALSE WINNER (KILL/FIX)**, never scaled. Anchor winner/loser status to the economic ceiling from `unit-economics-cac-roas-backwards` (Max CAC / Max Cost-per-SQL / Target ROAS) and brand guardrails.
+   - **Four Explicit Piece Dispositions:** Assign every reviewed piece exactly one action: `SCALE` (meets commercial ceiling + headroom on frequency/fatigue), `ITERATE` (strong hook or angle with one fixable weak dimension), `HOLD - MORE DATA` (below minimum spend/sample floor), or `KILL` (breached kill criterion or fatigued beyond recovery).
+3. **Mandatory Owner Approval & Production QA Gate:**
+   - Any budget reallocation above the pre-approved weekly variance band, any brand-claim change, or any new creative concept must receive explicit **Owner Approval** before entering `workflow-production` and live media.
+   - Every new iteration briefed in Field 4 must pass `publishing-qa` or `workflow-production` finished-form and disclosure checks (`platform-disclosure-rules`) before launch.
+4. **Decision Journal & Systemic Loop-Back Handoff:**
+   - Log every `SCALE`, `KILL`, and extracted "why" into `decision-journal-and-kill-criteria` and `workflow-iteration` so institutional creative knowledge compounds across weeks.
+   - **3-Week Systemic Escalation Rule:** If three consecutive weekly creative review loops fail to bring blended CAC/CPL/ROAS within the `unit-economics-cac-roas-backwards` ceiling, STOP blaming creative execution and escalate to Chain C1 (`workflow-strategy` / `double-loop-learning`) or Chain C3 (`landing-page-conversion-diagnosis`) to test whether the offer, audience, or landing page is the true binding constraint.
+
+## Changelog
+- v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; expanded beyond Meta-only shop ads to multi-channel corporate B2B/B2C campaigns; added minimum-data kill floor, downstream SQL/commercial quality check (catching false winners), 4-state Kill/Hold/Iterate/Scale rules, Owner approval gate, `decision-journal-and-kill-criteria` handoff, and 3-week systemic escalation rule back to Chain C1.
+- v0.1 (2026-12-21): Initial execution discovery draft.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `weekly-creative-review-loop` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `weekly-creative-review-loop`. Render a structured 1-page visual-summary card (`PNG`) containing the week's winner/loser ranking with 4-state Kill/Hold/Iterate/Scale dispositions, the 8-dimension pattern summary, the top extracted 'why' findings, and next week's Owner-approval brief and Decision Journal log.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
