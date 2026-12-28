@@ -1,7 +1,7 @@
 ---
 name: system1-creative-pre-test
-legacy_id: FW-CPT-001
-version: "0.1.6"
+legacy_id: system1-creative-pre-test
+version: "0.1.7"
 description: "Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must decide to run, fix or stop."
 ---
 
@@ -9,7 +9,7 @@ description: "Record a pre-test and launch decision for one finished ad in one v
 
 ## F1 Header block
 
-FW ID: FW-CPT-001 | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: FW-CPT-001 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
+FW ID: system1-creative-pre-test | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pre-test record and launch decision for one creative piece in one version specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -50,7 +50,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- FW-AD-007 Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the AID Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
+- system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the AID Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
 - Test Your Brand and brand tracking: a different System1 platform and stage; its brand Star translation is not used for a creative piece.
 - Computing, estimating, or reconstructing a Star Rating, Spike Rating, or Fluency Rating, and converting an AI screening range into one.
 - Rational message testing and purchase intention questions as the basis of a state: the method measures feeling.
@@ -87,7 +87,7 @@ The skill produces only the output specified at F3, in the reader layers of F8. 
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-Line specific notes on the sweep for this framework: D9 binds hardest on FW-AD-007 device verdicts, Test Your Brand material, and any computed score (F5); D10 and D11 bind on the seven section 2S fields with their per-state evidence records; D17 binds on any launch declared without a showing; D19 binds on audience evidence: a state exists only where the case sheet supplies a showing of that version, otherwise Not measured.
+Line specific notes on the sweep for this framework: D9 binds hardest on system1-creative-pre-test device verdicts, Test Your Brand material, and any computed score (F5); D10 and D11 bind on the seven section 2S fields with their per-state evidence records; D17 binds on any launch declared without a showing; D19 binds on audience evidence: a state exists only where the case sheet supplies a showing of that version, otherwise Not measured.
 
 ## F8 Reader layers (fixed shape; Master section 16)
 
@@ -100,7 +100,7 @@ Order: first the 3 line box (plain conclusion); then the full framework output, 
 ## F9 Internal self check gate
 
 Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character exact), F4 (all six checks answered, showing basis and states present), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, caps, no leakage), plus the deviation sweep F7. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 
@@ -138,7 +138,7 @@ V Creative version; A Audience showing; E Emotion state; J Emotional journey; B 
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CPT-001, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is CPT-CK1 to CK6 verbatim from Master section 13.1.
+- v0.1.0 (2026-12-20): first compiled skill for system1-creative-pre-test, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is CPT-CK1 to CK6 verbatim from Master section 13.1.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
@@ -156,25 +156,14 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cr
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CPT-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Emotion pre-test (System1) / 広告を流す前の感情テスト（System1）
-- **Subject:** Measuring
-- **Core question:** What did people feel while they watched our ad?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** a line that rises and falls over the seconds of an ad, with bars for each feeling; then two bars cut by who knew whose ad it was, and the decision
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `system1-creative-pre-test` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

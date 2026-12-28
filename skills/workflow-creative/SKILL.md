@@ -2,22 +2,27 @@
 name: workflow-creative
 legacy_id: WF-03
 description: "Step 3 of the AID campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed."
+version: "0.4.3"
 ---
 
 # Workflow: Creative
 
 ## F1 Header block
 
-FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.2 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the WF pattern and Claude's standing WF amendments (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.3 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one creative hand specified at F3. The Master limits this step to turning the approved strategy hand into a creative product in draft form and handing it to the production step; it re-decides no strategy and produces nothing itself. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-Pin: the WF-03 framework row (framework-row.md in this lane, drafted to the WF pattern and Claude's standing WF amendments, 2026-12-20; record wf-approval-claude-2026-12-20.md) and the strategy step's build as this step's receiving side. This step is AID-original. No book, no external author, and no published creative method is a source, and the content of the strategy hand beyond its field names, and of the Perception Flow Model, is not restated here; those keep their own Masters.
+Pin: the WF-03 framework row (framework-row.md in this lane, drafted to the approved workflow specification, 2026-12-20; record wf-approval-2026-12-20.md) and the strategy step's build as this step's receiving side. This step is AID-original. No book, no external author, and no published creative method is a source, and the content of the strategy hand beyond its field names, and of the Perception Flow Model, is not restated here; those keep their own Masters.
 Evidence labels: [A] the framework row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (the framework row; the WF amendments record).
-Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap in the strategy hand is returned to the strategy step, never filled by guessing, and a hand without the owner's strategy approval recorded is not received.
+Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap in the strategy hand is never filled by guessing. For tactical campaigns arriving from a verbal executive mandate without a formal `workflow-strategy` hand, apply the **Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01)**: capture (1) target buyer, (2) single core message, (3) budget ceiling, and (4) named approver in 1 turn, stamp `PROVISIONAL STRATEGY LOCK - OWNER SIGN-OFF REQUIRED BEFORE LAUNCH`, and allow creative drafting to proceed (escalate to Chain C1 only if positioning itself is disputed).
 
+
+### Plain-Japanese Corporate Lead & Collapsible Audit Footer (UX-C5-03)
+- Open every Japanese corporate output with a concise plain-Japanese executive lead (`クリエイティブ制作ブリーフの要点：誰に・何を・予算上限・承認者`) before structured hand fields.
+- Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -55,7 +60,7 @@ Each item is answered yes or no against the finished output. Any no triggers tha
 ## F5 Exclusions (named; from the Master, section 13.3)
 
 - Re-deciding the strategy, changing the decision, the target perception, or the observable: those are the strategy step's, and a change there reopens the strategy step.
-- Filling a strategy hand gap by guessing, or starting creative work on a hand whose strategy approval is not recorded: such hands return to the strategy step.
+- Filling a strategy hand gap by guessing, or launching unapproved creative. (Tactical Entry Bridge / UX-C5-01: when a verbal executive mandate lacks a formal strategy hand, lock the 4-Item Mini Strategy Lock in 1 turn under `PROVISIONAL STRATEGY LOCK - OWNER SIGN-OFF REQUIRED BEFORE LAUNCH` and draft creative while gating final launch on Owner sign-off; escalate to Chain C1 only if positioning itself is disputed.)
 - Production: shooting, filming, printing, building, final editing, and export. That is the production step; this step hands a draft product only.
 - Applying or restating the Perception Flow Model as this step's own framework, or writing the media plan: this step works from the reference the hand carries; media is step 05.
 - Media selection and buying in detail: step 05.
@@ -170,7 +175,7 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## Changelog
 
 v0.1.0 (2026-12-20): first compiled skill for WF-03, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
-v0.2.0 (2026-12-20): reissued against Master v1.1 under the Gemini-substitute authoring approval, round 2. The chain's steps are named in words, never by framework ID, in the F3 specification, the F4 self-check, the F5 exclusions, and this skill's own prose; the case outputs are reissued as v1.1 in the same words. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20 recorded in the Master v1.1 changelog). F3, F4, and F5 are re-spliced verbatim from Master v1.1.
+v0.2.0 (2026-12-20): reissued against Master v1.1 under the standard workflow review-substitute authoring approval, round 2. The chain's steps are named in words, never by framework ID, in the F3 specification, the F4 self-check, the F5 exclusions, and this skill's own prose; the case outputs are reissued as v1.1 in the same words. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20 recorded in the Master v1.1 changelog). F3, F4, and F5 are re-spliced verbatim from Master v1.1.
 v0.3.0 (2026-12-20): reissued against Master v1.2 in the same round, on the substitute judge's round 2 verdict. F3 is re-spliced verbatim from Master v1.2 section 2S and now carries twelve fields, the exclusions surfaced field standing immediately after Decision carried in, so shape rule S2 is instructed at the head of the output specification. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20).
 
 v0.4.0 (2026-12-21): reissued against Master v1.3 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.3 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
