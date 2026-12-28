@@ -1,13 +1,13 @@
 ---
 name: one-page-memo
-version: "1.0.6"
+version: "1.0.7"
 description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval, Chain C9 agency/budget ringi gates, the Chain C11 budget defense gate, C1 Stage 0S solo-marketer capacity triage, and sales-marketing alignment sign-off. Strictly model-agnostic and tool-agnostic."
 ---
 
 # One-Page Memo (FICC Persuasion Architecture)
 
 ## F1 Header block
-Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-28, Output Quality UX conciseness patch on v1.0.5) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.7 (2026-12-28, cross-linked executive-memo-critical-review-ja approver QA gate on v1.0.6) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the ten-field One-Page Memo Record specified at F3 (recipient understanding profile, curiosity-calibrated title, proposal purpose distinct from downstream campaign goals, three-beat problem framing, action-before-result one-phrase solution, concern neutralization inside the tolerable range, making refusal irrational, concrete on-the-spot agreement mechanism, standalone one-page text memo with the Text-First Slide Gate, and Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It replaces generic five-section memo templates with the 2016 FICC persuasion sequence. It does not perform upstream root-problem diagnosis (Chain C1), audit external vendor claims or quotes (Chain C9 `quote-and-proposal-audit`), replace the named decider, or generate slide decks before the one-page text memo is locked. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -161,7 +161,7 @@ Before releasing any output, verify every gate:
 - Field 6 pairs each concern (cost, schedule, risk) with a tolerable-range counterweight.
 - Field 7 anchors to the recipient's own supplied statements/briefs or explicitly marks missing anchors "not supplied".
 - Field 8 closes with a concrete on-the-spot agreement mechanism and zero subjective A-vs-B preference asks.
-- Field 9 enforces the Text-First Slide Gate and contains a clean, standalone one-page text memo.
+- Field 9 enforces the Text-First Slide Gate and contains a clean, standalone one-page text memo. Before sending the locked memo to a Japanese corporate approver, run `executive-memo-critical-review-ja` (`skills/executive-memo-critical-review-ja/SKILL.md`) for an adversarial approver-perspective check (`logic` + `somosomo` counterfactual/premise audit, >= 27/30 bar).
 - **Delivered-Sheet Gate** (whenever a visual summary card or delivered sheet is produced alongside the memo):
   1. Visual hierarchy fits one clean sheet with readable Japanese text and zero clipping or overlap.
   2. Exact locked palette: `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
