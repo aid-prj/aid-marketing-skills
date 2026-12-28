@@ -369,3 +369,6 @@ SK-RP-002,double-loop-learning,Double-Loop Learning (Single-Loop vs. Double-Loop
 SK-RP-003,meadows-leverage-points,"Meadows' Leverage Points (Places to Intervene in a System)",skills/SK-RP-003/SKILL.md,skills/meadows-leverage-points/SKILL.md,framework
 SK-RP-004,cynefin-problem-routing,Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification),skills/SK-RP-004/SKILL.md,skills/cynefin-problem-routing/SKILL.md,framework
 SK-RP-005,decision-journal-and-kill-criteria,Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review),skills/SK-RP-005/SKILL.md,skills/decision-journal-and-kill-criteria/SKILL.md,framework
+SK-BR-001,positioning-conflict-resolution,Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol),skills/SK-BR-001/SKILL.md,skills/positioning-conflict-resolution/SKILL.md,execution skill
+SK-FN-001,funnel-measurement-trust-check,"Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)",skills/SK-FN-001/SKILL.md,skills/funnel-measurement-trust-check/SKILL.md,execution skill
+SK-LN-001,discovery-synthesis-and-validation,Discovery Synthesis and Validation Threshold Gate,skills/SK-LN-001/SKILL.md,skills/discovery-synthesis-and-validation/SKILL.md,execution skill

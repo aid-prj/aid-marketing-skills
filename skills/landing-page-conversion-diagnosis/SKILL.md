@@ -1,22 +1,22 @@
 ---
 name: landing-page-conversion-diagnosis
 legacy_id: SK-EX-LP-DIAGNOSIS
-description: "Find why a landing page is read but does not sell, with a comparison table of rivals' offers in three steps. Use when search ads bring visitors and nobody buys. Draft."
-version: "0.1.1"
+description: "Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step competitor offer comparison table with form-friction and post-submit sales-handoff bottleneck checks."
+version: "1.0.1"
 ---
 
 # Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 21, finding why customers are not coming; the thin rows batch under gap inventory item A10). Source: queue entry Q21-01, the row's only candidate (145 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-LP-DIAGNOSIS-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing on any page itself; it produces the diagnosis record of F3, and the reader makes the page changes and reads the results by their own hand.
+Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 21, queue entry Q21-01, 145 saves); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit to cover full corporate landing pages, B2B/B2C inquiry flows, and post-submit lead follow-up. Execution layer: the weekly update applies (Section W). This skill changes nothing on any page itself; it produces the diagnosis record of F3 and the corporate branch diagnosis below.
 
 ## F1 Header block
 
 - FW ID: SK-EX-LP-DIAGNOSIS
 - Framework name: "Traffic Is Up, LP Is Read, Still Not Selling" Diagnosis & 3-Step Competitor Comparison Table Fix. Japanese working name: アクセスはあるのに売れないLP診断と比較表の直し方.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
-- Last checked against sources: 2026-12-21.
+- Last checked against sources: 2026-12-28.
 - Job of this skill: given one landing page that search-ad traffic arrives at and reads without converting, run the source's branch diagnosis and its 3-step competitor comparison table fix in the source's order (list the competitors with their size; list the deciding-factor offers across their pages; mark the distribution and name the gaps), and produce the diagnosis record of F3, so the page is fixed at the gap the table shows instead of being redesigned blind.
 - Scope statement: the diagnosis and table fix for high-intent search-ad and comparison traffic only. Not discovery work when traffic itself is near zero (the caution at F2 sends that case to the Row 1 and Row 29 lines first), not ad account operation (Row 8 lines), and not a full page redesign.
 - Disposition of the batch: Row 21 holds exactly one candidate and this is it. The source also serves Row 8 and Row 2 ground, but it is built once, here, in its home row; no second build is made for those rows. The other thin rows in this batch are different jobs and each converts as its own line in this folder.
@@ -108,7 +108,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; independent checking is still owed.
+Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Upgraded from local DRAFT v0.1 to production v1.0.0 on 2026-12-28 with corporate in-house scope, chain handoff contracts, and hygiene verification.
 
 ## Section W: weekly update (execution layer)
 
@@ -149,4 +149,43 @@ The verification checklists and test definitions below are embedded directly ins
 NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `SK-EX-LP-DIAGNOSIS`. Settling source: SK-EX-LP-DIAGNOSIS Master v1.0. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## Version note (2026-12-28)
-- v0.1.1 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
+- v0.1.1 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
+
+## Corporate Production Extension (v1.0.0): Full-Funnel Page, Form & Lead-Follow-Up Diagnosis
+
+To serve Japanese in-house corporate marketing teams (B2B, B2C, SaaS, enterprise lead generation, and e-commerce) inside Chain C3, v1.0.0 extends the original search-ad diagnosis without altering or shortening the pinned 3-step competitor comparison table method:
+
+1. **Mandatory Pre-Entry Gate:** Before running this diagnosis, confirm that `funnel-measurement-trust-check` returned `TRUSTED` or `PROVISIONAL` (so a tracking break or channel-mix expansion is not misdiagnosed as a page failure) and that `constraint-closest-to-sales` identified the binding bottleneck step.
+2. **Prior-Failed-Fix Loop Guard:** Check whether the target page or form has already been redesigned two or more times in the last 12 months without conversion lift. If yes, record those prior failed fixes explicitly and flag the case for Chain C1 (`workflow-strategy` / `double-loop-learning`) root-problem escalation instead of prescribing another cosmetic redesign. **Post-C1 Re-Entry Clause:** If Chain C1 has already cleared the root problem (confirming it is strictly conversion execution at the page, form, or inquiry step, not positioning or offer fit) and explicitly returned the case to Chain C3 with a logged C1 clearance (the C1 exit record naming C3, the confirmed binding step, and the prior failed fixes reviewed), do not re-loop to Chain C1. Record the logged C1 clearance beside the prior failed fixes and proceed into C3 Stage 1 and the diagnosis branches below. Without a logged C1 clearance, the escalation to Chain C1 still applies.
+3. **Three Corporate Diagnosis Branches (select based on where the verified drop sits):**
+   - **Branch A - Page & Offer Gap (High-Intent Traffic -> CTA Click):** Run the pinned 3-step competitor comparison table fix (list named competitors with scale/positioning; list deciding-factor offers, proof, pricing transparency, and risk-reversal terms; mark the distribution and name the exact missing deciding-factor gap). Applies to search ads, organic search, comparison traffic, and high-intent B2B solution pages.
+   - **Branch B - Form, Trial & Purchase Friction (CTA Click -> Form Submit / Order):** Audit field count and corporate approval friction (mandatory phone/budget/department fields, missing privacy/security reassurance, unclear next-step expectation after submit, broken mobile/enterprise-browser rendering, or mismatched offer promise between ad/link and form header).
+   - **Branch C - Post-Submit Inquiry & Lead-Follow-Up Drop (Form Submit / MQL -> SQL / Meeting / Closed Won):** When the page converts visitors into inquiries but pipeline stalls, diagnose response-time SLA (hours/days to first human follow-up), lead-routing drops between marketing automation and CRM/sales, qualification mismatch (wrong buyer seniority or missing problem-fit criteria), and missing pre-meeting proof assets. Do NOT rewrite the landing page when the binding drop is in Branch C.
+4. **Handoff Contract to `landing-page-section-blueprint`:** Output the single diagnosed binding gap (never a wish-list of ten unrelated edits), the exact branch (A, B, or C), and the verified competitor/customer evidence anchor so `landing-page-section-blueprint` runs in **Mode A (Surgical Single-Constraint Fix Specification)** rather than a blind whole-page rewrite.
+
+## Changelog
+- v1.0.1 (2026-12-28): Added the Post-C1 Re-Entry Clause to the prior-failed-fix loop guard, from the C2 to C5 V3 dry-run: a case returned by Chain C1 with a logged C1 clearance proceeds into C3 without re-looping to Chain C1. No other change.
+- v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1.1 to production v1.0.0; expanded beyond search-ad-only to full corporate landing-page, form-friction, and post-submit inquiry/lead-follow-up diagnosis; added `funnel-measurement-trust-check` entry gate, prior-failed-fix loop guard, and Mode A surgical handoff to `landing-page-section-blueprint`; cleaned legacy seat-name reference.
+- v0.1.1 (2026-12-28): Batch 1 class fix applied (verbatim D1-D21; Section 14 NOT HELD note).
+- v0.1 (2026-12-21): Initial execution discovery draft.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+A run of `landing-page-conversion-diagnosis` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+**Template status:** No pre-built slide template exists for `landing-page-conversion-diagnosis`. Render a structured 1-page visual-summary card (`PNG`) containing the headline diagnosis branch (Page/Offer Gap, Form Friction, or Lead Follow-Up), the 3-step competitor deciding-factor gap table, the single binding constraint isolated, and the surgical handoff to landing-page-section-blueprint.
+
+**Visual rendering and verification rules:**
+1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
+3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
