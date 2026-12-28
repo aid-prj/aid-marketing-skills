@@ -1,7 +1,8 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Date:** 2026-12-28 (JST)
+**Version:** 6.0.1 (previous version: 6.0.0)
+**Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
@@ -46,6 +47,11 @@ This subsection records a post-v6 wiring on the same v6 file. It does not create
 | front-door-triage | Row 6A already routes an internal AI output-quality system to C12; Row 10C already routes training-program design to C15 | No routing-row change. Stage 4L and Stage 3L sit inside those chains | Sections 2.3, 4 |
 
 Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion after Stage 4. The skill is on main at v1.0.0 (PR #44). This wiring is built and is not yet dry-run verified.
+
+### 0V6.5 Changelog
+
+- v6.0.1 (2026-12-29): Added Section 2.7, grouping twelve Layer 0 skills by when any chain routes to them: starting and preparing work, writing skills and rules, delegating and reviewing, and handling failures and feedback. Routing rows and chain stages are unchanged.
+- v6.0.0 (2026-12-28): Router v6 baseline, including the post-v6 wiring recorded in 0V6.4.
 
 ## 0V5. What changed from v4
 
@@ -319,6 +325,41 @@ RouteRecord
 | E16 Deliverable check handoffs (v6) | C1, C3, C6, C9, C11 | C16, C17, C19, C20, C21 | A locked memo or deck needs an approver-view check (C16); a bottleneck report names one landing page (C17); a finished piece needs a pre-publish check (C19); a proof asset needs packaging (C20); a diagram or manga needs visual QA (C21). The checked deliverable returns to the owning chain |
 | E17 Launch to content engine (v6) | C18 | C6, C11 | The owned hub and newsletter are launched; ongoing content production goes to C6, and monthly health results go to C11 |
 
+### 2.7 Cross-chain Layer 0 skills (v6.0.1)
+
+These Layer 0 skills apply across C1 to C21. The selected chain calls the skill when its trigger occurs, and the skill returns control to the same chain stage unless that skill requires a hold or a rebuild. They do not change the first-matching routing rows or select a different chain. Crisis handling at R1 still comes first. Existing chain-specific uses, such as `native-language-skill-authoring` in C12 Stage 4L and C15 Stage 3L, remain in place.
+
+**Start and prepare**
+
+| Skill | When to route there |
+|---|---|
+| `pre-flight-skill-discovery` | Before building, revising, or delegating any non-trivial deliverable, or proposing a new skill or rule. |
+| `reuse-freshness-gate` | Before applying or reusing anything decided or made in the past, including locked or approved items. |
+| `friction-seed-stage-zero` | Before outlining or drafting any article, slide deck, social post, thread, or carousel. |
+| `insight-first-content-gate` | After the friction seed is recorded and before creating the content's structure, outline, or visual plan. |
+
+**Write and maintain skills and rules**
+
+| Skill | When to route there |
+|---|---|
+| `native-language-skill-authoring` | When choosing or changing the language used to write and maintain reusable skills or templates. |
+| `objective-first-rule-refactoring` | When drafting, importing, or finding a rule or checklist item that does not state its objective. |
+
+**Delegate and review**
+
+| Skill | When to route there |
+|---|---|
+| `delegation-contract-enforcer` | Before handing work to another person or worker, and again when the delegated work comes back. |
+| `plain-language-as-intelligence-test` | Before presenting or handing on a claim, strategy, plan, or explanation, or when a reader finds it hard to follow. |
+| `first-glance-taste-and-craft-critique` | Before showing any rendered visual, slide, diagram, chart, or long-form deliverable, and after every rebuild. |
+
+**Handle failures and feedback**
+
+| Skill | When to route there |
+|---|---|
+| `root-cause-before-action` | When a quality gate fails, a flaw is flagged, or someone proposes a new rule or skill to prevent a repeat. |
+| `delete-and-rebuild-rule` | When a deliverable fails a quality gate or receives substantive feedback and must be rebuilt. |
+| `feedback-to-system-loop` | When feedback or a flaw should become a lasting improvement to the production process. |
 ## 3. Chain library overview
 
 | Chain | Name | Spectrum covered | Entry condition |
