@@ -1,16 +1,16 @@
 ---
 name: step-ladder-friend-referral-rewards
-legacy_id: SK-EX-REFERRAL-LADDER
+legacy_id: this skill
 description: "Design friend referral rewards as visible steps instead of one goal. Use for a shop, salon or service whose referral offer is not used. Draft."
 ---
 
 # Step-Ladder Friend Referral Rewards
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-REFERRAL-LADDER-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any account itself; it produces the run record of F3, and the reader prints the cards and sets the programme by their own hand.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any account itself; it produces the run record of F3, and the reader prints the cards and sets the programme by their own hand.
 
 ## F1 Header block
 
-- FW ID: SK-EX-REFERRAL-LADDER
+- FW ID: this skill
 - Framework name: Step-Ladder Friend Referral Rewards (Replacing Single Goal with Tiered Milestones). Japanese working name: 段々に上がる紹介特典の設計.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
@@ -36,7 +36,7 @@ Tools the source names: none. The held record notes the technique is adaptable t
 
 Tool dependency judgment (the wide-acceptance rule): no tool is named and no step requires one. The ladder runs on printed cards or on a LINE shop card, both ordinary surfaces a small shop already has. No dependency risk arises, and no tool is substituted in.
 
-Overlap carried openly: Q11-01's tactic 3 (milestone referral programme inside the newsletter growth playbook, SK-EX-NEWSLETTER-GROWTH) names this same job. Governing note: Q11-01 keeps the tactic in its source's form, one tactic among four, and records the programme as set or not set; this skill carries the ladder's design detail (the stepping of the milestones, the progress display, the cited case). Each skill names the other; neither is merged into the other.
+Overlap carried openly: Q11-01's tactic 3 (milestone referral programme inside the newsletter growth playbook, this skill) names this same job. Governing note: Q11-01 keeps the tactic in its source's form, one tactic among four, and records the programme as set or not set; this skill carries the ladder's design detail (the stepping of the milestones, the progress display, the cited case). Each skill names the other; neither is merged into the other.
 
 Recorded caution from the discovery record, carried as the record's note and never presented as the source's own words: the example is from a mobile app (Opal, 10M downloads) with high invite counts (10 to 20 friends); small local shops should scale the milestones down to 1, 3, and 5 referrals. Where a run uses that scaling, Field 1 records it as the caution's scaling, not as the source's numbers.
 
@@ -45,6 +45,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 Limits, on the face: in the held text, the cited case's third tier trails off ("20 friends for..."), so that tier's reward is not held. This skill carries the ladder's structure and the two held tiers, and records the third tier's reward as not held; it never completes the sentence. If the post's full text is later held, a new version absorbs it under a fresh check.
 
 Drops, with reasons: none. Nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried (its example card values are the record's illustration, not the source's tiers).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Step-Ladder Friend Referral Rewards** (`step-ladder-friend-referral-rewards`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design friend referral rewards as visible steps instead of one goal. Use for a shop, salon or service whose referral offer is not used. Draft):
+
+1. **Verified cohort retention and churn-rate baseline**: CRM or billing cohort curves showing renewal, repeat-purchase, and churn timing by segment (last 4 quarters).
+2. **Primary churn-cause and exit/win-back evidence**: Dated cancellation interviews, support tickets, NPS verbatims, or account-review notes explaining why customers stay or leave (dated within 6 months).
+3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
+4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -60,7 +72,7 @@ Field 3. Cited case record (source step 3). The Opal case as the source states i
 Field 4. Hold and open line. Every element not in place, every tier not yet designed, and the run's furthest standing point. Referral and redemption counts appear only as the reader's real numbers or as not supplied. No increase in referrals is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-REFERRAL-LADDER 段々に上がる紹介特典の設計」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-05-25、保存200件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 段々に上がる紹介特典の設計」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-05-25、保存200件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

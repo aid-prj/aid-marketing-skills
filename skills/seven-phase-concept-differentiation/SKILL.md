@@ -1,23 +1,23 @@
 ---
 name: seven-phase-concept-differentiation
-legacy_id: SK-EX-CONCEPT-7PHASE
+legacy_id: this skill
 description: "Decide what a shop or service is, for whom and how it differs in seven phases, from market structure to a one-page concept story. Use when the concept itself is undecided. Draft."
 ---
 
 # 7-Phase Who/What Concept & Differentiation Playbook
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, deciding the concept; the thin rows batch under gap inventory item A10). Source: queue entry Q22-01, the row's only candidate (117 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-CONCEPT-7PHASE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader runs the interviews, the sizing, and the tests by their own hand and with AI help where the source assigns it.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, deciding the concept; the thin rows batch under gap inventory item A10). Source: queue entry Q22-01, the row's only candidate (117 saves). Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader runs the interviews, the sizing, and the tests by their own hand and with AI help where the source assigns it.
 
 ## F1 Header block
 
-- FW ID: SK-EX-CONCEPT-7PHASE
+- FW ID: this skill
 - Framework name: 7-Phase Who/What Concept & Differentiation Playbook with AI-vs-Human Boundaries. Japanese working name: Who/Whatコンセプト決定7フェーズ（AIと人の分担つき）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one shop or service whose concept is undecided (what it is, for whom, and how it differs), run the source's seven phases in the source's order (market structuring, quantitative Who sizing, N=1 insight interviews, the What route choice, the What development through POD/POP/POF, the 1-page concept story, and quantitative verification), with the source's AI-versus-human boundary kept, and produce the run record of F3 ending in the 1-page concept story and its verification state.
-- Scope statement: deciding the concept and the difference only. Not the brand definition in full (the catalogue's FW-BR-001 line), not positioning copy (FW-POS-003), and not creative or media production, which the source's order places after verification and outside this run.
+- Scope statement: deciding the concept and the difference only. Not the brand definition in full (the catalogue's seven-phase-concept-differentiation line), not positioning copy (seven-phase-concept-differentiation), and not creative or media production, which the source's order places after verification and outside this run.
 - Disposition of the batch: Row 22 holds exactly one candidate and this is it. The source also serves Row 9 ground (AI tools as the workforce) through its AI-versus-human boundary, but it is built once, here, in its home row. The other thin rows in this batch are different jobs and each converts as its own line in this folder.
 
 ## F2 Source pin and evidence discipline
@@ -48,6 +48,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried beyond what the caution already states.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **7-Phase Who/What Concept & Differentiation Playbook** (`seven-phase-concept-differentiation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide what a shop or service is, for whom and how it differs in seven phases, from market structure to a one-page concept story. Use when the concept itself is undecided. Draft):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -74,7 +86,7 @@ Field 9. Phase 7 record (verification). The multiple Who/What combinations teste
 Field 10. Hold and open line. Every phase not performed or scaled, named with its reason, and the run's state. No sales, customer, or concept success result is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-CONCEPT-7PHASE Who/Whatコンセプト決定7フェーズ」v0.1、2026-12-21。土台はXの実務記事1件（田部正樹 @tabemasaki1、2026-08-10、保存117件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill Who/Whatコンセプト決定7フェーズ」v0.1、2026-12-21。土台はXの実務記事1件（田部正樹 @tabemasaki1、2026-08-10、保存117件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

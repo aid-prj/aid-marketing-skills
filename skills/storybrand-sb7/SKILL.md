@@ -1,7 +1,7 @@
 ---
 name: storybrand-sb7
 legacy_id: storybrand-sb7
-version: "0.1.5"
+version: "0.1.6"
 description: "Structure a message as a story where the customer is the hero, with Donald Miller's StoryBrand: character, problem, guide, plan, call to action, failure, success. Use for a website, talk or leaflet whose message is muddled."
 ---
 
@@ -18,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: secondary basis only, as settled in the Master. (S1) "StoryBrand BrandScript" summary PDF, 5 pages, verified by pdftotext 2026-12-20, stating it is from Building a StoryBrand by Donald Miller (2017); hosting provenance not established as the author's own site, so secondary. (S2) SuperSummary summary. (S3) PMM Knowledge Base SB7 page. (S4) Umbrex SB7 page. (S5) WePushers SB7 page.
 - No author primary text and no book are held. No rule in this skill is presented as the author's verbatim words, and no page locator is claimed. The 2017 framework is pinned; 2025 edition only material is not a source for this skill (Master section 13.3).
 - Evidence labels: [P] named practitioner and secondary material, [I] interpretation, [AID] local design. Every sourced rule carries its source ID. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **StoryBrand (SB7)** (`storybrand-sb7`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Structure a message as a story where the customer is the hero, with Donald Miller's StoryBrand: character, problem, guide, plan, call to action, failure, success. Use for a...):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 

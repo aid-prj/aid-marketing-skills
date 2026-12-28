@@ -1,7 +1,6 @@
 ---
 name: simulated-panel
-legacy_id: FW-CPT-011
-version: "0.1.4"
+version: "0.1.5"
 description: "Run one ad version past a small panel of simulated readers under a fixed task, after Argyle and co-authors, and record the verdict under a strict limit on what may be claimed. Use for a rough first check before asking real people."
 ---
 
@@ -9,7 +8,7 @@ description: "Run one ad version past a small panel of simulated readers under a
 
 ## F1 Header block
 
-FW ID: FW-CPT-011 | Framework: Simulated Panel | Author credit: Argyle, Busby, Fulda, Gubler, Rytting and Wingate, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first skill for this line) | Master: FW-CPT-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4.
+Canonical slug: simulated-panel | Framework: Simulated Panel | Author credit: Argyle, Busby, Fulda, Gubler, Rytting and Wingate, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first skill for this line) | Master: simulated-panel Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the simulated panel verdict record specified at F3. The Master limits the framework to one panel session for creative pre-testing: composing a panel of simulated respondents, running one creative version past it under a fixed task protocol, and handling the verdict under a claim ladder whose top rule is that a simulated panel's reactions are not human evidence and cannot validate creative. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, wording-fix, and human-check steps. There is no other addition layer in this skill.
 
@@ -20,6 +19,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - HOLDs: the Argyle Supplementary Material (not retrieved); vendor simulated-panel workings (unpublished, never reconstructed); any numeric fidelity threshold (the source sets none).
 - Evidence labels: [A] pinned primary, [C] author's case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: まだ分からない / 記録なし), never filled in and never estimated.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Simulated Panel** (`simulated-panel`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run one ad version past a small panel of simulated readers under a fixed task, after Argyle and co-authors, and record the verdict under a strict limit on what may be claimed....):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -54,7 +65,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- FW-CPT-007 Synthetic Respondents: the respondent-generation and preference-estimation method (conjoint simulation, willingness to pay). An input question to a panel, never this framework's output.
+- simulated-panel Synthetic Respondents: the respondent-generation and preference-estimation method (conjoint simulation, willingness to pay). An input question to a panel, never this framework's output.
 - Human research claims of any kind: the panel is not a survey, focus group, interview set, or sample, and its outputs are never reported as one.
 - Sales, uptake, or willingness-to-pay forecasts from panel reactions.
 - Individual-level prediction: what a named person or a single real customer will do.
@@ -100,7 +111,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CPT-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `simulated-panel` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Simulated panel (AI readers) / 模擬パネル（AIの読み手）

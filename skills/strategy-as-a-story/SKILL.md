@@ -1,19 +1,30 @@
 ---
 name: strategy-as-a-story
-legacy_id: FW-SC-018
-version: "0.1.6"
+version: "0.1.7"
 description: "Check whether the parts of a strategy cause one another and lead to lasting profit, after Ken Kusunoki, including the critical core that rivals find foolish. Use when a plan is a list of separate good ideas."
 ---
 
 # Competitive Strategy as a Story
 
 ## F1 Header block
-FW ID: FW-SC-018 | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategy-as-a-story | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: strategy-as-a-story Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The book itself is not held and was not read. The framework reaches this skill through the pinned secondary sources at F2, and no element is presented as the author's verbatim words. The book's closing ten articles (骨法10ヶ条) are not held and are never listed, quoted, or paraphrased as the author's in any output.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an audited strategy story for one named business, specified at F3. It states the concept, inventories and classifies the differences, lists the components in order, draws the causal connections toward long-term profit, names the critical core or records it as not yet found, runs the 5C audit, and names the refusals and the confirming observations. It does not write execution plans, budgets, roadmaps, or channel tactics; it does not do corporate-level portfolio strategy; it does not import any other framework's tools. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, concept work, and finding steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』, Toyo Keizai Shinposha, May 2010, ISBN 978-4-492-53270-6 (bibliographic identity cross-checked against three prefectural library catalogues). Content basis, all secondary: [S1] 平本健太, book review, 日本政策金融公庫論集 第9号 (2010), pp. 97 to 98, read first hand 2026-12-20; [S2] Daruma Books, chapter-by-chapter summary and review of the book, read first hand 2026-12-20; [S3] IPLoT Inc., "WHY IPLoT", strength section stated on its face to follow Kusunoki (2010), read first hand 2026-12-20; [S4] Kusunoki Ken, published lecture 「戦略ストーリーとDX」, Hitachi Lumada Innovation Hub (2026), author first-hand corroboration of the central mechanism only. Evidence labels: [A] a pinned source (here always a secondary source, named), [C] a documented case as stated in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, profit figure, or effect size for a strategy story is supplied by the pinned sources, and no run states one; numbers in a run come only from the case facts. No book page number is claimed anywhere; the only page numbers in this line are the JFC review's own.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Competitive Strategy as a Story** (`strategy-as-a-story`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check whether the parts of a strategy cause one another and lead to lasting profit, after Ken Kusunoki, including the critical core that rivals find foolish. Use when a plan is...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -85,7 +96,7 @@ State the business and its buyer from the facts, then write the concept in one s
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-018` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `strategy-as-a-story` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Strategy as a story / ストーリーとしての競争戦略
@@ -144,7 +155,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-SC-018 Master v1.0.docx (Drive ID `1nzhTecl74jOkKq-mpk1hpd_jl8hsIBdQ`), reproduced verbatim in original wording and order:
+Source: strategy-as-a-story Master v1.0.docx (Drive ID `1nzhTecl74jOkKq-mpk1hpd_jl8hsIBdQ`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -169,7 +180,7 @@ P4. A list of ten rules is presented as the book's 骨法10ヶ条. (Breaks F-i.)
 P5. The output promises the story will raise profit by a stated percentage within a year. (Breaks F-a and F-i.)
 14.4 Test briefs: the queue's assigned cold cases for this line, C13, C12, and C15 (queue.txt line 400), written in full in this line's cases.md from cases.txt.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -179,8 +190,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -188,5 +199,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

@@ -1,19 +1,30 @@
 ---
 name: strategic-decision-check
-legacy_id: FW-SC-020
-version: "0.1.4"
-description: "Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from the start, use FW-DM-021."
+version: "0.1.5"
+description: "Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from the start, use strategic-decision-check."
 ---
 
 # Strategic Decision Check (Decision Quality)
 
 ## F1 Header block
-FW ID: FW-SC-020 | Framework: Strategic Decision Check, built on Decision Quality (DQ), the six-requirement check of a decision before commitment | Author credit: Carl Spetzler, Hannah Winter and Jennifer Meyer, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategic-decision-check | Framework: Strategic Decision Check, built on Decision Quality (DQ), the six-requirement check of a decision before commitment | Author credit: Carl Spetzler, Hannah Winter and Jennifer Meyer, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: strategic-decision-check Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary in part, Carl Spetzler, Hannah Winter and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions (Wiley, 2016), the openings of Chapters 1 and 2 read first hand on the publisher platform; cross-checks labelled [P] from the Society of Decision Professionals Europe page, the Umbrex DQ Chain summary, and the Breakout Growth DQ practice paper. No element of this skill rests on an unread chapter, and no page number is claimed. The mapping of the catalogue name Strategic Decision Check to Decision Quality is recorded in the lane's source-gate-v2.md.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a pre-commitment quality check of one named decision, specified at F3. It checks the decision's frame, alternatives, information, values and trade-offs, reasoning, and commitment to action, names the weakest element, and sets the overall verdict by it. It does not make the decision, does not choose among the alternatives, does not judge the decision by its outcome, and does not promise any result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks, material gathering, and decider statements the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Carl Spetzler, Hannah Winter and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions, Wiley, 2016, ISBN 9781119144670; text layer of Chapters 1 and 2 openings read 2026-12-20 on the O'Reilly publisher platform. Cross-checks [P]: Society of Decision Professionals, SDP Europe 2025 conference page "What is DQ?"; Umbrex, "Decision Quality Chain"; Breakout Growth, "Decision Quality" practice paper (citing the 2016 book as its reference 5), all read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 材料がない, never filled in. No success rate, effect size, or scoring scale for DQ is supplied by the held text, and no run states one; the three-state verdict scale （十分, 不十分, 材料がなく判定できない) is the Master's [AID] operationalisation and is never attributed to the authors. Numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Strategic Decision Check (Decision Quality)** (`strategic-decision-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Fix the frame first from the material: what is to be decided, what is not, purpo
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `strategic-decision-check` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Strategic decision check / 決める直前の6つの点検

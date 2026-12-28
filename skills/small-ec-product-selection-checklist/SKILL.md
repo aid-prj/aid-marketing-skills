@@ -1,23 +1,23 @@
 ---
 name: small-ec-product-selection-checklist
-legacy_id: SK-EX-PRODUCT-SELECTION
+legacy_id: this skill
 description: "Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft."
 ---
 
 # 6-Point Small-EC Product Selection Checklist
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-PRODUCT-SELECTION-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill lists or sources nothing itself; it produces the scoring record of F3, and the decision stays the reader's.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill lists or sources nothing itself; it produces the scoring record of F3, and the decision stays the reader's.
 
 ## F1 Header block
 
-- FW ID: SK-EX-PRODUCT-SELECTION
+- FW ID: this skill
 - Framework name: 6-Point Small-EC Physical Product Selection Checklist. Japanese working name: 小さなECの商品選び6つの物差し.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one physical product a reader is thinking of listing or sourcing to sell online, score it against the source's six criteria before the reader commits, record the reader's own creative rule from the source's closing line, and produce the scoring record of F3.
-- Scope statement: the before-you-commit scoring of one physical product for online sale. Not the store launch that follows a decision (SK-EX-EC-LAUNCH), not product page upgrades (SK-EX-3D-PRODUCT-PAGE), and not pricing of a product already chosen.
+- Scope statement: the before-you-commit scoring of one physical product for online sale. Not the store launch that follows a decision (this skill), not product page upgrades (this skill), and not pricing of a product already chosen.
 - Disposition of the other Row 14 entries: the build queue names no cluster or silo pair for Row 14 (its sections 2C and 2D name none); the three entries are distinct sub-jobs and each converts separately. Q14-01 (the seven-stage launch, the row's survivor) and Q14-02 (the 3D product page) each build as their own line in this folder, and neither is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -49,6 +49,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none. Nothing in the held technique is dropped or weakened. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **6-Point Small-EC Product Selection Checklist** (`small-ec-product-selection-checklist`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft):
+
+1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
+2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
+3. **Competitive launch-window and channel benchmarks**: Dated scan of rival offers, seasonal timing, and expected acquisition costs in the chosen launch channels (dated within 60 days).
+4. **Explicit launch success metrics and kill/pivot criteria**: Pre-agreed 30/60/90-day adoption, revenue, or retention thresholds agreed with decision owners (current launch cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -63,7 +75,7 @@ Field 3. Creative record (the source's closing rule). The reader's own ad creati
 Field 4. Decision and open line. The reader's decision (list, source, or pass), recorded as the reader's, with the criteria that decided it named from Field 2. Every fact not supplied is named. No sales result, margin outcome, or market outcome is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-PRODUCT-SELECTION 小さなECの商品選び6つの物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-06、保存273件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 小さなECの商品選び6つの物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-06、保存273件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
