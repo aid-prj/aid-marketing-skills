@@ -1,20 +1,20 @@
 ---
 name: feedback-to-system-loop
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 0 universal meta-process that turns every piece of human feedback or output flaw into a permanent, compounding system upgrade instead of a one-off hand-patch. Captures the signal, traces root cause and underlying objective, refactors the lesson objective-first, classifies it by meta layer at the level of distribution, paves and wires it into the production chain through a feature-branch pull request, cascades the change top-down and rebuilds affected outputs, and closes only after independent verification and a ledger entry. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Feedback-to-System Loop
 
 ## F1 Header block
-Skill slug: feedback-to-system-loop | Skill: Feedback-to-System Loop | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: handling any piece of human feedback, review correction, or output flaw in any domain, team, or deliverable type.
+Skill slug: feedback-to-system-loop | Skill: Feedback-to-System Loop | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: handling any piece of human feedback, review correction, or output flaw in any domain, team, or deliverable type.
 Trigger: whenever a person gives feedback, flags a quality flaw, corrects tone, structure, or visuals, or surfaces a reusable insight during a review or working session, and whenever an output flaw is found by a check. Apply this skill before closing the feedback as handled.
 Scope statement: this skill produces only the Feedback-to-System Loop Record at F3, including its feedback ledger entry. It solves one problem: a correction applied only to the one output in front of the agent fixes that output once, while the process that produced the flaw stays unchanged and repeats it. Routing each correction through the system that produced the output makes every correction benefit later work. This skill does not merge pull requests, publish, or approve adoption; those decisions stay with the Owner for confirmation and the owner's own release process. Every project, brand, or domain specific enters only through explicit generic input slots: Feedback Signal, Affected Output, Deliverable Objective / Target CTA, Production Chain Map, Skill Library Map, Feedback Ledger, Owner for confirmation, Independent Verifier, Change Control Rules, and Project Overlay Rules.
 Companion processes: the objective-first rule refactoring process rewrites a lesson so agents reason from its objective; the meta-layer skill abstraction process decides whether a lesson belongs in a universal, domain, or project layer; the upstream-change dependency cascade process maps and orders every downstream item affected by a change. This skill calls those three processes at Steps 3, 4, and 6 and records their results. Where a companion process is not yet available in the shared skill library, this skill applies the companion rules stated in the relevant step directly.
 
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
-1. **Feedback Signal (required):** the exact feedback or flaw, quoted verbatim where possible, with its source, date, and the context in which it was given. If missing, stop.
+1. **Feedback Signal (required):** the exact feedback or flaw, quoted verbatim where possible, with its source, date, and the context in which it was given. If missing, stop. Content-led and open-source products have far more free readers and users than paid clients, so most real-world friction evidence comes from people who do not pay. Treat feedback from free readers and open-source users as first-class primary evidence, on equal footing with paid client feedback. Examples are article comments, social replies and quote-posts, repository issues and discussions, and short feedback forms. Give special weight to cases where free users got stuck while running a starter prompt or a skill, because those points stop users at the start. A free-user signal meets the same source-quality bar as any other source: record its locator and date, and verify it through a pattern across several independent users or by reproducing the stuck point. A single anonymous comment that is not yet verified stays `[PROVISIONAL]` in the Feedback Ledger until it is corroborated; it is never excluded just because the person did not pay.
 2. **Affected Output (required):** the deliverable, skill, template, or process where the flaw appeared, with its version or date.
 3. **Deliverable Objective / Target CTA (required):** the outcome the affected output must produce for its user, reader, or downstream system, and the action the user should take next (Target CTA), with any upstream strategy or framework it serves. For an output with no reader action, state the intended system outcome and record Target CTA as not applicable.
 4. **Owner for confirmation (required):** the role authorized to confirm an unclear objective, approve a change to a shared skill, approve removal of a rule, and accept or reject the closure of a ledger entry. Record the role in the working record.
@@ -254,6 +254,7 @@ Illustrative example only. Feedback Signal: a reviewer writes "The guide explain
 7. **Independent Verification and Knowledge Capture.** The Independent Verifier reads the rebuilt guides against the objective, confirms that dependencies are visible, and asks one fresh reader to follow the setup guide. The result is recorded as PASS, the ledger entry is marked VERIFIED, and the documentation owner accepts closure.
 
 ## Changelog
+- v1.0.1 (2026-12-29): Recognized feedback from free readers and open-source users as first-class primary evidence in Required Evidence Inputs, with the same verification bar as other sources.
 - v1.0.0 (2026-12-29): Initial release of the Layer 0 seven-step loop for turning feedback and output flaws into verified, compounding system upgrades.
 
 ## Skills Executed
