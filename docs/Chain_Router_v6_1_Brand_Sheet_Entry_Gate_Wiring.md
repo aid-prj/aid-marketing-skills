@@ -109,7 +109,7 @@ Quoted input name (workflow-creative Required Evidence Input #5):
 | Old skill and version | C5 Stage 4 already ran workflow-creative. Router v6 named no brand-sheet pre-check. workflow-creative before v0.4.7 had no Required Evidence Input #5 |
 | New skill and version | workflow-creative v0.4.7 introduced the check (PR #71). Current main file is v0.4.8, with the same check. Fail route uses brand-holotype v1.21.5 then brand-holotype-check v0.1.6 at C2 Stage 5 |
 | Why the upgrade improves the job | The marketer learns that the written brand sheet is missing before Stage 4 starts, and the chain routes the case to the stage that builds and checks the sheet, then returns to Stage 4 with the sheet as the input artifact |
-| Contracts that change | Stage 3 (and C5-CEP, when that addendum is in force) to the brand-sheet entry check; the check to C5 Stage 4; the check to C2 Stage 5 on HOLD; C2 Stage 5 back to C5 Stage 4 with the sheet. Lightweight bridge entry and C5-Lite entry gain the same pair of contracts. All other C5 contracts are unchanged |
+| Contracts that change | Stage 3 (and C5-CEP, when that addendum is in force) to the brand-sheet entry check; the check to C5 Stage 4; the check to C2 Stage 5 on HOLD; C2 Stage 5 back to C5 Stage 1 with the sheet. Lightweight bridge entry and C5-Lite entry gain the same pair of contracts. All other C5 contracts are unchanged |
 | Renumbering | None. C5 Stage numbers 1 to 9 keep their v6 meaning. No new chain ID |
 
 ## 3. Inserted check
@@ -231,15 +231,15 @@ HandoffContract
   owner_gate: brand owner supplies or approves the written brand decisions that brand-holotype records
 ~~~
 
-### 4.4 Contract C5-BS-04: C2 Stage 5 returns the sheet to C5 Stage 4
+### 4.4 Contract C5-BS-04: C2 Stage 5 returns the sheet to C5 Stage 1
 
 | Field | Value |
 |---|---|
 | chain_id | C2 then C5 |
 | from_stage | C2 Stage 5 brand-holotype -> brand-holotype-check |
-| to_stage | Brand-sheet entry check, then C5 Stage 4 Creative |
+| to_stage | C5 Stage 1 Entry check, then C5 continues through the brand-sheet entry check to Stage 4 Creative |
 | input_artifact | Written Brand Holotype Model sheet from brand-holotype, after brand-holotype-check. C2 Stage 9 BrandDefinitionPack field holotype_sheet is the same sheet when the full C2 pack exists |
-| output_artifact | Brand Sheet Entry Record. On PASS, Stage 4 starts with the sheet as input artifact |
+| output_artifact | Brand Sheet Entry Record. On PASS, C5 resumes at Stage 1 with the sheet as input artifact, and Stage 4 later uses that sheet |
 | pass_condition | Returned sheet is written, and voice, visual identity, do's and don'ts, and target are all filled. Then Contract C5-BS-02 applies |
 | fail_route | Returned sheet still missing any of the four fields: HOLD: Research Required again, name every missing field, return to C2 Stage 5. Stage 4 stays closed |
 
@@ -247,7 +247,7 @@ HandoffContract
 HandoffContract
   chain_id: C5
   from_stage: C2 Stage 5 brand-holotype -> brand-holotype-check
-  to_stage: Brand-sheet entry check, then C5 Stage 4 Creative
+  to_stage: C5 Stage 1 Entry check, then C5 continues through the brand-sheet entry check to Stage 4 Creative
   output_artifact: written brand sheet (holotype_sheet) and Brand Sheet Entry Record
   output_fields:
     - holotype_sheet
@@ -265,7 +265,7 @@ HandoffContract
   owner_gate: none beyond the brand owner's written sheet
 ~~~
 
-C2 Stage 5 in Router v6 continues after the check with positioning-statement and brand-mantra. This fail route uses the two skills the brand-sheet HOLD needs: brand-holotype to build or complete the sheet, and brand-holotype-check on the drafted sheet. After those two skills return a complete written sheet, the case returns to C5 Stage 4. The rest of C2 continues only when the case also needs a full brand rebuild.
+C2 Stage 5 in Router v6 continues after the check with positioning-statement and brand-mantra. This fail route uses the two skills the brand-sheet HOLD needs: brand-holotype to build or complete the sheet, and brand-holotype-check on the drafted sheet. After those two skills return a complete written sheet, the case returns to C5 Stage 1, matching the C5 Stage 1 brand sheet entry in Router v6. The rest of C2 continues only when the case also needs a full brand rebuild.
 
 ## 5. Stop and Hold rules added
 
@@ -295,7 +295,7 @@ C2 Stage 5 in Router v6 continues after the check with positioning-statement and
 | C5-CEP | Names workflow-creative inside Stage 4 | Check runs before Stage 4, beside the pair |
 | Lightweight Campaign Entry Bridge (UX-C5-01) | Yes, inside workflow-creative | Wired. Check at bridge entry, before drafting |
 | C5-Lite in account-planning | Yes | Wired. Check before workflow-creative |
-| C2 Stage 5 | Produces the sheet; does not run workflow-creative | Fail-route destination, then return to C5 Stage 4 |
+| C2 Stage 5 | Produces the sheet; does not run workflow-creative | Fail-route destination, then return to C5 Stage 1 |
 | C3 Stage 7 | Names copywriting, not workflow-creative | Not wired here |
 | C6 | Does not name workflow-creative | Not wired here |
 | C5 Stage 6 social execution output suite | Does not name workflow-creative | Not wired here |
@@ -315,7 +315,7 @@ PR #73 has already merged written brand sheet checks onto main for copywriting v
 3. The check returns `HOLD: Research Required` and lists voice, visual identity, do's and don'ts, and target as missing, with a referral to `brand-holotype`.
 4. No ad draft is generated. insight-definition, product-truth-big-idea, workflow-creative, and copywriting do not start Stage 4 creative drafting.
 5. The case routes to C2 Stage 5: brand-holotype -> brand-holotype-check.
-6. Drafting can begin only after the client supplies a written brand sheet containing all four fields, the check is re-run, and Contract C5-BS-02 passes. The sheet returns to C5 Stage 4 as the input artifact.
+6. Drafting can begin only after the client supplies a written brand sheet containing all four fields, the check is re-run, and Contract C5-BS-02 passes. The sheet returns to C5 Stage 1 as the input artifact, and C5 resumes there before reaching Stage 4.
 
 This scenario follows the skill's Example Implementation: "A client with a font and UI product requested ad drafts before any brand sheet existed. The request returned `HOLD: Research Required` and listed voice, visual identity, do's and don'ts, and target as missing, with a referral to `brand-holotype`. No ad draft was generated. Drafting could begin only after the client supplied a written brand sheet containing all four fields."
 

@@ -33,13 +33,15 @@ This addendum depends on three pull requests. All three are now on main:
 
 At re-inspection on 2026-12-29 (JST) after PR #31 merged (2026-12-28T16:40:55Z, merge commit 165bc44), main still contains docs/Marketer_Problem_Spectrum_Chain_Router_v6.md and skills/decision-research-readiness-gate/SKILL.md. front-door-triage remains v0.3.5 and one-page-memo remains v1.0.8. publishing-qa remains v0.1.7 and x-hook-and-post-scorer-ja remains v1.0.1. No rollback of PR #28, PR #29, PR #30, or PR #32 was found.
 
-PR #31 added `## Required Evidence Inputs` to the 306 Bucket A skills. Six decision skills used by C16, C17, C18, and C20 still declare none, because they were added after PR #31 branched: one-page-memo v1.0.8, landing-page-cro-and-design-qa-ja v1.0.0, b2b-landing-page-wireframe-and-copy-ja v1.0.1, owned-media-platform-selection-ja v1.0.0, owned-media-list-hygiene-and-kill-audit-ja v1.0.1, and receipt-library-curation-and-packaging-ja v1.0.2. For those stages the gate builds a provisional list under its own rule and marks it `【要確認】`. This addendum does not invent replacement inputs.
+Versions and gaps were refreshed against main 78fac4b on 2026-12-29 (JST). Current versions are front-door-triage v0.4.2, one-page-memo v1.0.9, publishing-qa v0.1.14 (updated in the same change as this refresh), and x-hook-and-post-scorer-ja v1.0.4.
+
+PR #31 added `## Required Evidence Inputs` to the 306 Bucket A skills. Six decision skills used by C16, C17, C18, and C20 had no such section because they were added after PR #31 branched. Those six gaps are now closed: one-page-memo v1.0.9, landing-page-cro-and-design-qa-ja v1.0.1, b2b-landing-page-wireframe-and-copy-ja v1.0.2, owned-media-platform-selection-ja v1.0.1, owned-media-list-hygiene-and-kill-audit-ja v1.0.2, receipt-library-curation-and-packaging-ja v1.0.3. Each now declares Required Evidence Inputs, and G0 uses that declared list. The remaining open gap is poka-yoke v0.1.4 (Section 3.6).
 
 Open PR #35 adds docs/Marketer_Problem_Spectrum_Chain_Router_v6_1.md and docs/audits/SKILL_TO_CHAIN_AUDIT_2026-12-29.md. This addendum adds only docs/Chain_Router_v6_1_Research_Gate_Wiring.md. The two pull requests touch different files, so they can merge in either order. If PR #35 lands first, C6 gains Stages 2b, 5a, 6b, and 9b that this addendum does not yet gate; those stages would need a later G0 insertion.
 
 ## 1. Wiring rules
 
-1. **G0 before every decision stage.** A decision stage is a chain stage that commits a strategy, pricing, offer, channel, positioning, portfolio, organization or capability design, budget, or routing choice. Directly before each decision stage, the chain runs a stage-level **G0 Research Readiness** check: decision-research-readiness-gate v1.0.0, loaded with the decision statement, the Required Evidence Inputs of the stage's decision skill or skills, the evidence inventory with source and date for each item, and the run date.
+1. **G0 before every decision stage.** A decision stage is a chain stage that commits a strategy, pricing, offer, channel, positioning, portfolio, organization or capability design, budget, or routing choice. Directly before each decision stage, the chain runs a stage-level **G0 Research Readiness** check: decision-research-readiness-gate v1.0.1, loaded with the decision statement, the Required Evidence Inputs of the stage's decision skill or skills, the evidence inventory with source and date for each item, and the run date.
 2. **Stage numbers do not change.** G0 is a check placed in front of an existing stage, labelled G0 before the v6 stage number (for example "G0 before C8 Stage 3"). No v6 stage is renumbered, removed, or rewritten.
 3. **Binary verdict.** G0 returns `GO` or `HOLD: Research Required`. There is no third verdict. On GO the stage runs. On HOLD the stage does not run, and the HOLD propagation contract in Section 5 applies.
 4. **Evidence comes from the skill, not from memory.** Each G0 check uses the Required Evidence Inputs declared by the stage's own gated skill, with each item's source type and recency rule. Where a decision skill declares none, the gate builds a provisional list from its default recency rules and marks it `【要確認】`.
@@ -55,13 +57,13 @@ The router's triage steps R1 to R4 decide the crisis status, the problem domain,
 
 ### 2.1 Placement
 
-- **G0-R, router research readiness check:** runs after R4 (diagnostic lens) and before R5, R6, and R7. It runs decision-research-readiness-gate v1.0.0 with the routing decision statement ("which route word or chain does this case take"), the Required Evidence Inputs of front-door-triage, and the R0 to R4 record as the evidence inventory.
+- **G0-R, router research readiness check:** runs after R4 (diagnostic lens) and before R5, R6, and R7. It runs decision-research-readiness-gate v1.0.1 with the routing decision statement ("which route word or chain does this case take"), the Required Evidence Inputs of front-door-triage, and the R0 to R4 record as the evidence inventory.
 - **Exceptions that run before G0-R and are not held by it:** R1 live crisis (Row 1, C10 immediately), and R3 thin facts already routed to INTAKE FIRST (Row 3). A case held at INTAKE FIRST passes G0-R when its returned facts re-enter R3 and reach R4.
 - **Row 2A solo and dual-role overload:** G0-R still runs, but only the capacity inputs (item 3 of the routing list) can hold the Stage 0S entry; missing strategy evidence does not hold a capacity triage whose purpose is to cut load.
 
-### 2.2 Required Evidence Inputs for routing (front-door-triage v0.3.5, `## Required Evidence Inputs`)
+### 2.2 Required Evidence Inputs for routing (front-door-triage v0.4.2, `## Required Evidence Inputs`)
 
-These four items are the declared inputs of front-door-triage v0.3.5 on main after PR #31.
+These four items are the declared inputs of front-door-triage v0.4.2 on main after PR #31.
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -102,7 +104,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.1 Strategy, decision, and routing lists
 
-**S1 Strategy list** (ficc-strategy-quadrant v1.3.11, kernel-of-strategy v0.1.7, playing-to-win v0.5.2, strategic-decision-check v0.1.5, constraint-closest-to-sales v0.4.8, current-reality-tree v1.0.1, meadows-leverage-points v1.0.1, theory-of-constraints v0.2.3, working-backwards v0.1.6, scenario-planning v1.2.2, marketing-leader-advisory-brief v1.0.1)
+**S1 Strategy list** (ficc-strategy-quadrant v1.3.12, kernel-of-strategy v0.1.8, playing-to-win v0.5.3, strategic-decision-check v0.1.5, constraint-closest-to-sales v0.4.8, current-reality-tree v1.0.1, meadows-leverage-points v1.0.1, theory-of-constraints v0.2.3, working-backwards v0.1.6, scenario-planning v1.2.2, marketing-leader-advisory-brief v1.1.0)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -111,7 +113,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Validated internal capabilities and resource inventory | Honest audit of repeatable organizational strengths, cash and headcount limits, and execution capacity | Dated within 90 days |
 | 4 | Explicit strategic objective, horizon, and trade-off constraints | Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon | Current planning cycle |
 
-**S2 Decision and commitment list** (proact-decision-making v0.1.5, rapid-daci-decision-roles v0.1.6, boss-agreement-kit v1.0.3, decision-journal-and-kill-criteria v1.0.1, problem-framing v0.1.3, toyota-a3 v0.1.5, kepner-tregoe-rational-processes v0.1.5, issue-tree-hypotheses v0.1.8)
+**S2 Decision and commitment list** (proact-decision-making v0.1.5, rapid-daci-decision-roles v0.1.6, boss-agreement-kit v1.0.3, decision-journal-and-kill-criteria v1.0.2, problem-framing v0.1.3, toyota-a3 v0.1.5, kepner-tregoe-rational-processes v0.1.5, issue-tree-hypotheses v0.1.8)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -120,11 +122,11 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Explicit alternatives and downside or risk evidence | At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice | Current cycle |
 | 4 | Pre-committed kill criteria and review milestones | Measurable indicators and review dates that define success, course-correction, or stop conditions | Current cycle |
 
-**S3 Routing list** (front-door-triage v0.3.5, cynefin-problem-routing v1.0.3, corporate-marketing-intake v1.0.6, solo-marketer-capacity-triage v1.0.5, workflow-media v0.3.4, workflow-iteration v0.4.4): see Section 2.2.
+**S3 Routing list** (front-door-triage v0.4.2, cynefin-problem-routing v1.0.3, corporate-marketing-intake v1.0.6, solo-marketer-capacity-triage v1.0.5, workflow-media v0.3.4, workflow-iteration v0.4.4): see Section 2.2.
 
 ### 3.2 Positioning, brand, and purpose lists
 
-**P1 Positioning list** (obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.0.2, positioning-statement v1.5.4, value-proposition-canvas v0.1.7, repositioning-the-competition v0.1.5)
+**P1 Positioning list** (obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.0.2, positioning-statement v1.5.9, value-proposition-canvas v0.1.7, repositioning-the-competition v0.1.5)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -133,7 +135,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Substantiated capability and proof points | Verified product or service attributes, operational metrics, or third-party proof that back any claimed point of difference | Dated within 6 months |
 | 4 | Target segment and category frame definition | Confirmed target buyer profile, category entry context, and current brand perception baseline | Dated within 6 months |
 
-**P2 Brand portfolio list** (brand-holotype v1.21.4, brand-relationship-spectrum v0.1.5)
+**P2 Brand portfolio list** (brand-holotype v1.21.5, brand-relationship-spectrum v0.1.5)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -142,7 +144,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Portfolio revenue, margin, and cannibalization data | Current SKU or brand-line sales, margin contribution, and cross-purchase overlap from internal sales records | Last 4 quarters |
 | 4 | Operational and trademark or naming constraints | Confirmed legal availability, channel-partner requirements, and resource capacity to support distinct brand lines | Dated within 90 days |
 
-**P3 Purpose and internal brand list** (brand-purpose-and-vision-design v1.0.2, purpose-penetration-program-design v1.0.1, employer-brand-and-recruiting-story v1.0.2)
+**P3 Purpose and internal brand list** (brand-purpose-and-vision-design v1.1.0, purpose-penetration-program-design v1.1.0, employer-brand-and-recruiting-story v1.1.0)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -153,7 +155,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.3 Pricing and offer lists
 
-**R1 Pricing list** (value-based-pricing-evc v0.1.5, monetizing-innovation v0.1.6, price-waterfall v0.1.7, single-item-and-bundle-pricing v1.0.2, two-stage-price-tiered-lineup v1.0.2, van-westendorp-price-sensitivity v0.1.8, price-elasticity-and-thresholds v0.1.8)
+**R1 Pricing list** (value-based-pricing-evc v0.1.6, monetizing-innovation v0.1.6, price-waterfall v0.1.7, single-item-and-bundle-pricing v1.0.2, two-stage-price-tiered-lineup v1.0.2, van-westendorp-price-sensitivity v0.1.8, price-elasticity-and-thresholds v0.1.8)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -182,7 +184,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.4 Channel, content, budget, and funnel lists
 
-**C1 Channel and media list** (perception-flow v0.2.15, media-choice-reach-efficiency-effectiveness v0.1.6)
+**C1 Channel and media list** (perception-flow v0.2.16, media-choice-reach-efficiency-effectiveness v0.1.6)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -191,7 +193,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Confirmed total media budget and flighting calendar | Approved spend envelope, seasonality peaks, and buying-cycle timing constraints | Current planning cycle |
 | 4 | Creative and operational production capacity | Verified ability to supply platform-native creative at the required cadence without quality collapse | Dated within 90 days |
 
-**C2 Owned content list** (content-type-optimizer v1.0.5, hero-hub-help v0.3.6, monthly-marketing-calendar v0.3.3, weekly-social-content-loop v0.2.1, sns-pr-program-design v1.0.2)
+**C2 Owned content list** (content-type-optimizer v1.0.5, hero-hub-help v0.3.6, monthly-marketing-calendar v0.3.3, weekly-social-content-loop v0.2.1, sns-pr-program-design v1.1.0)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -274,7 +276,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Stakeholder impact and channel-spread assessment | Verified count and severity of affected customers, active public or media threads, and sentiment trajectory | Live, dated today |
 | 4 | Approved escalation chain and spokesperson authority | Named incident commander, legal or executive sign-off path, and official response channels | Current policy |
 
-**O1 Organization and capability list** (marketing-ai-adoption-readiness v1.0.3, corporate-ai-marketing-guidelines v1.0.4, marketing-capability-maturity-assessment v1.0.2, marketing-organization-operating-model-design v1.0.2, brand-management-role-and-process-design v1.0.2, capability-curriculum-design v1.0.2)
+**O1 Organization and capability list** (marketing-ai-adoption-readiness v1.0.3, corporate-ai-marketing-guidelines v1.0.4, marketing-capability-maturity-assessment v1.1.0, marketing-organization-operating-model-design v1.1.0, brand-management-role-and-process-design v1.1.0, capability-curriculum-design v1.1.0)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -283,7 +285,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Business strategy and marketing-mandate alignment | Confirmed 12-month commercial priorities, executive expectations, and budget or hiring constraints | Current fiscal year |
 | 4 | Existing workflow, tooling, and governance inventory | Current approval paths, external-partner contracts, and policy or compliance requirements | Dated within 90 days |
 
-**Q1 Publishing disposition list** (x-hook-and-post-scorer-ja v1.0.1)
+**Q1 Publishing disposition list** (x-hook-and-post-scorer-ja v1.0.4)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -299,7 +301,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 2 | Active brand voice and channel policy contract | Locked register, audience scope, and link-placement rule | Current cycle |
 | 3 | Verified figures and primary-source pointers | Every number or before-and-after measurement slated for a hook | Dated primary source, or the figure is omitted |
 
-**B1 Internal brand alignment list** (internal-brand-alignment-diagnosis v1.0.2)
+**B1 Internal brand alignment list** (internal-brand-alignment-diagnosis v1.1.0)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -308,20 +310,20 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Category entry points and competitive mental-availability benchmarks | Evidence of the buying situations in which the brand and top rivals are recalled or chosen | Dated within 12 months |
 | 4 | Distinctive brand asset inventory and usage record | Current audit of logos, colors, taglines, sonic or visual cues, and how consistently they appear across live touchpoints | Dated within 6 months |
 
-### 3.6 Decision skills that still declare no Required Evidence Inputs
+### 3.6 Decision skills previously without Required Evidence Inputs, and the remaining open gap
 
-PR #31 did not add a `## Required Evidence Inputs` section to the six decision skills below. This addendum does not invent inputs for them. At G0, decision-research-readiness-gate builds a provisional list from its default recency rules and marks it `【要確認】`.
+PR #31 did not add a `## Required Evidence Inputs` section to the six decision skills below. All six now declare Required Evidence Inputs on main, so these gaps are closed. At G0, decision-research-readiness-gate uses each skill's declared list.
 
 | Skill | Current version on main | Chains and stages | Status |
 |---|---|---|---|
-| one-page-memo | v1.0.8 | C16 Stage 1 | `【要確認】` gap |
-| landing-page-cro-and-design-qa-ja | v1.0.0 | C17 Stage 0b | `【要確認】` gap |
-| b2b-landing-page-wireframe-and-copy-ja | v1.0.1 | C17 Stage 1 | `【要確認】` gap |
-| owned-media-platform-selection-ja | v1.0.0 | C18 Stage 1 | `【要確認】` gap |
-| owned-media-list-hygiene-and-kill-audit-ja | v1.0.1 | C18 Stage 7 | `【要確認】` gap |
-| receipt-library-curation-and-packaging-ja | v1.0.2 | C20 Stage 1 | `【要確認】` gap |
+| one-page-memo | v1.0.9 | C16 Stage 1 | Closed: Required Evidence Inputs declared in v1.0.9 |
+| landing-page-cro-and-design-qa-ja | v1.0.1 | C17 Stage 0b | Closed: Required Evidence Inputs declared in v1.0.1 |
+| b2b-landing-page-wireframe-and-copy-ja | v1.0.2 | C17 Stage 1 | Closed: Required Evidence Inputs declared in v1.0.2 |
+| owned-media-platform-selection-ja | v1.0.1 | C18 Stage 1 | Closed: Required Evidence Inputs declared in v1.0.1 |
+| owned-media-list-hygiene-and-kill-audit-ja | v1.0.2 | C18 Stage 7 | Closed: Required Evidence Inputs declared in v1.0.2 |
+| receipt-library-curation-and-packaging-ja | v1.0.3 | C20 Stage 1 | Closed: Required Evidence Inputs declared in v1.0.3 |
 
-C1 Stage 0 also names poka-yoke v0.1.4 as an alongside skill. That skill declares no Required Evidence Inputs. When it runs, its G0 list is `【要確認】`.
+C1 Stage 0 also names poka-yoke v0.1.4 as an alongside skill. That skill still declares no Required Evidence Inputs, so this remains an open `【要確認】` gap. When it runs, its G0 list is `【要確認】`.
 
 ## 4. Stage-level G0 wiring for Chains C1 to C21
 
@@ -329,14 +331,14 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 
 ### Chain 1 (Default): Root-Problem to Strategy and Decision
 - **G0 before Stage 0S (conditional, chain routing):** solo-marketer-capacity-triage v1.0.5 decides the stop-doing list and the onward route. List S3.
-- **G0 before Stage 0, root-problem diagnosis (strategy):** current-reality-tree v1.0.1, meadows-leverage-points v1.0.1, and theory-of-constraints v0.2.3 use List S1. double-loop-learning v1.0.1 uses List O1. toyota-a3 v0.1.5, kepner-tregoe-rational-processes v0.1.5, and issue-tree-hypotheses v0.1.8 use List S2. poka-yoke v0.1.4 declares no Required Evidence Inputs; when it runs, the gate marks the list `【要確認】`.
-- **G0 before Stage 1, strategy and decision construction (strategy):** ficc-strategy-quadrant v1.3.11 (mandatory first), kernel-of-strategy v0.1.7, playing-to-win v0.5.2. List S1. The decision build with proact-decision-making v0.1.5 and rapid-daci-decision-roles v0.1.6 adds List S2.
+- **G0 before Stage 0, root-problem diagnosis (strategy):** current-reality-tree v1.0.1, meadows-leverage-points v1.0.1, and theory-of-constraints v0.2.3 use List S1. double-loop-learning v1.0.2 uses List O1. toyota-a3 v0.1.5, kepner-tregoe-rational-processes v0.1.5, and issue-tree-hypotheses v0.1.8 use List S2. poka-yoke v0.1.4 declares no Required Evidence Inputs; when it runs, the gate marks the list `【要確認】`.
+- **G0 before Stage 1, strategy and decision construction (strategy):** ficc-strategy-quadrant v1.3.12 (mandatory first), kernel-of-strategy v0.1.8, playing-to-win v0.5.3. List S1. The decision build with proact-decision-making v0.1.5 and rapid-daci-decision-roles v0.1.6 adds List S2.
 - **G0 before Stage 2, pre-commitment quality gate (strategy commitment):** strategic-decision-check v0.1.5. List S1, plus List S2 for the Commitment Record.
 - Not gated: Pre-Stage 0 evidence intake and the Market Reality Bridge gather evidence; the post-decision feedback loop reads results (its iteration decision is gated in C11).
 
 ### Chain 2: Brand Positioning, Architecture and Differentiation Rebuild
 - **G0 before Stage 4, positioning choice (positioning):** obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.0.2. List P1.
-- **G0 before Stage 5, brand definition (positioning):** brand-holotype v1.21.4. List P2. positioning-statement v1.5.4 adds List P1.
+- **G0 before Stage 5, brand definition (positioning):** brand-holotype v1.21.5. List P2. positioning-statement v1.5.9 adds List P1.
 - **G0 before Stage 6, architecture (conditional, portfolio):** brand-relationship-spectrum v0.1.5. List P2.
 - **G0 before Stage 8, decision and commitment (strategy commitment):** proact-decision-making v0.1.5, rapid-daci-decision-roles v0.1.6, strategic-decision-check v0.1.5, boss-agreement-kit v1.0.3. Lists S2 and S1.
 
@@ -356,7 +358,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 
 ### Chain 5: Campaign, Creative and Media Execution
 - **G0 before Stage 2, brief (offer and audience framing):** account-planning v0.1.6 as the governing communication brief. List C4.
-- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.2.15. List C1.
+- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.2.16. List C1.
 - **G0 before Stage 7, budget, then media (budget and channel):** objective-and-task-budgeting v0.1.6 (List C3), media-choice-reach-efficiency-effectiveness v0.1.6 (List C1), workflow-media v0.3.4 (List S3).
 - Not gated: creative, production, and the social execution output suite are craft and QC stages.
 
@@ -373,7 +375,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 - **G0 before Stage 7, decision and risk gate (strategy commitment):** proact-decision-making v0.1.5, strategic-decision-check v0.1.5. Lists S2 and S1.
 
 ### Chain 8: Pricing, Commercial Offer and Revenue Economics
-- **G0 before Stage 3, value and willingness to pay (pricing):** value-based-pricing-evc v0.1.5, and van-westendorp-price-sensitivity v0.1.8 or price-elasticity-and-thresholds v0.1.8 when used. List R1. The Thin-Data Pricing Fallback Protocol stays in place; when its Bounded Evidence Request is still open at G0, the verdict is `HOLD: Research Required` and the request becomes the research_task.
+- **G0 before Stage 3, value and willingness to pay (pricing):** value-based-pricing-evc v0.1.6, and van-westendorp-price-sensitivity v0.1.8 or price-elasticity-and-thresholds v0.1.8 when used. List R1. The Thin-Data Pricing Fallback Protocol stays in place; when its Bounded Evidence Request is still open at G0, the verdict is `HOLD: Research Required` and the request becomes the research_task.
 - **G0 before Stage 4, offer structure (offer):** good-better-best-tiering v0.3.4 (List R2), single-item-and-bundle-pricing v1.0.2 and two-stage-price-tiered-lineup v1.0.2 (List R1).
 - **G0 before Stage 5, position check (positioning):** bowmans-strategy-clock v0.1.5. List R3.
 - **G0 before Stage 7, decision build (pricing commitment):** proact-decision-making v0.1.5, rapid-daci-decision-roles v0.1.6. List S2.
@@ -390,7 +392,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 - **G0 before Stage 6, competitive threat branch (strategy and positioning):** dynamic-capabilities v0.1.6 (List R3), scenario-planning v1.2.2 (List S1), repositioning-the-competition v0.1.5 (List P1).
 
 ### Chain 11: Measurement, Reporting and Iteration
-- **G0 before Stage 6, decide the change (strategy or iteration decision):** workflow-iteration v0.4.4. List S3. The decision-journal-and-kill-criteria v1.0.1 Review Record at Stage 5 supplies the locked prediction and kill criteria as evidence.
+- **G0 before Stage 6, decide the change (strategy or iteration decision):** workflow-iteration v0.4.4. List S3. The decision-journal-and-kill-criteria v1.0.2 Review Record at Stage 5 supplies the locked prediction and kill criteria as evidence.
 
 ### Chain 12: Marketing AI Adoption, Governance and Output Quality
 - **G0 before Stage 1, adoption readiness (strategy):** marketing-ai-adoption-readiness v1.0.3. List O1.
@@ -399,41 +401,41 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 - **Living-Chain Refresh Protocol, step 3 Trigger (skill lifecycle decision):** skill updates follow the standard skill lifecycle protocol (updated from the v1.0.0 lifecycle rules cited in v6) and the pre-execution skill gate (Step 0) of the process-first rebuild steps. Both now carry Required Evidence Inputs. The standard skill lifecycle protocol requires: verified skill-overlap and uniqueness audit (checked today); real-job usage and execution-log evidence (last 30 days for retirement audits); verified workflow and chain wiring map (checked today); cold-test and quality-gate pass record (current version). The process-first rebuild steps require: verified inventory of existing skills across both repositories (checked today); primary failure or thin-output evidence (dated within 30 days); confirmed mission, target audience, and deliverable contract (current cycle); downstream workflow and dependency impact check (checked today). A skill build, update, or retirement decision in the refresh returns `HOLD: Research Required` when any of these is missing or stale.
 
 ### Chain 13: Internal Brand, Purpose Alignment and Organizational Penetration
-- **G0 before Stage 1, alignment diagnosis (positioning, internal):** internal-brand-alignment-diagnosis v1.0.2. List B1. The internal purpose, department mission, and employee understanding facts named in the C13 entry are added to the inventory.
-- **G0 before Stage 2, purpose design (positioning, internal):** brand-purpose-and-vision-design v1.0.2. List P3.
-- **G0 before Stage 5, penetration program (strategy):** purpose-penetration-program-design v1.0.1. List P3.
+- **G0 before Stage 1, alignment diagnosis (positioning, internal):** internal-brand-alignment-diagnosis v1.1.0. List B1. The internal purpose, department mission, and employee understanding facts named in the C13 entry are added to the inventory.
+- **G0 before Stage 2, purpose design (positioning, internal):** brand-purpose-and-vision-design v1.1.0. List P3.
+- **G0 before Stage 5, penetration program (strategy):** purpose-penetration-program-design v1.1.0. List P3.
 
 ### Chain 14: Marketing Organization, Brand Management System and Leader Advisory
-- **G0 before Stage 1, maturity assessment (chain routing between C14 and C15):** marketing-capability-maturity-assessment v1.0.2. List O1.
-- **G0 before Stage 2, operating model (organization design):** marketing-organization-operating-model-design v1.0.2. List O1.
-- **G0 before Stage 3, brand management system (organization design):** brand-management-role-and-process-design v1.0.2. List O1.
-- **G0 before Stage 4, leader advisory (strategy):** marketing-leader-advisory-brief v1.0.1. List S1.
+- **G0 before Stage 1, maturity assessment (chain routing between C14 and C15):** marketing-capability-maturity-assessment v1.1.0. List O1.
+- **G0 before Stage 2, operating model (organization design):** marketing-organization-operating-model-design v1.1.0. List O1.
+- **G0 before Stage 3, brand management system (organization design):** brand-management-role-and-process-design v1.1.0. List O1.
+- **G0 before Stage 4, leader advisory (strategy):** marketing-leader-advisory-brief v1.1.0. List S1.
 - **G0 before Stage 6, decision and commitment (commitment):** rapid-daci-decision-roles v0.1.6, boss-agreement-kit v1.0.3. List S2.
 
 ### Chain 15: Marketing Capability Building and Training Program Design
-- **G0 before Stage 1, shared entry (chain routing between C14 and C15):** marketing-capability-maturity-assessment v1.0.2. List O1. A case arriving from C14 Stage 1 reuses the C14 G0 verdict when the evidence inventory is unchanged.
-- **G0 before Stage 2, curriculum (capability design):** capability-curriculum-design v1.0.2. List O1.
-- **G0 before Stage 4, topic modules (conditional):** sns-pr-program-design v1.0.2 (List C2), employer-brand-and-recruiting-story v1.0.2 (List P3).
+- **G0 before Stage 1, shared entry (chain routing between C14 and C15):** marketing-capability-maturity-assessment v1.1.0. List O1. A case arriving from C14 Stage 1 reuses the C14 G0 verdict when the evidence inventory is unchanged.
+- **G0 before Stage 2, curriculum (capability design):** capability-curriculum-design v1.1.0. List O1.
+- **G0 before Stage 4, topic modules (conditional):** sns-pr-program-design v1.1.0 (List C2), employer-brand-and-recruiting-story v1.1.0 (List P3).
 
 ### Chain 16: Executive Memo and Deck Bulletproofing
-- **G0 before Stage 1, memo build or lock (recommendation framing):** one-page-memo v1.0.8 declares no Required Evidence Inputs. The gate marks the list `【要確認】`. This addendum does not invent memo inputs. When the memo carries a locked upstream decision record whose own G0 returned GO, that Evidence Brief is reused.
+- **G0 before Stage 1, memo build or lock (recommendation framing):** one-page-memo v1.0.9 declares Required Evidence Inputs (gap closed). G0 uses that declared list. This addendum does not invent memo inputs. When the memo carries a locked upstream decision record whose own G0 returned GO, that Evidence Brief is reused.
 - Not gated: Stages 2 to 6 are review and QA stages with their own verdicts.
 
 ### Chain 17: B2B Landing Page Diagnosis and Trust Redesign
-- **G0 before Stage 0b, baseline diagnosis (chain routing back to C3 or onward):** landing-page-cro-and-design-qa-ja v1.0.0 declares no Required Evidence Inputs. The gate marks the list `【要確認】`. Page analytics already declared by landing-page-conversion-diagnosis v1.0.3 remain List F1 when that skill is in the inventory.
-- **G0 before Stage 1, wireframe and copy redesign (offer and message):** b2b-landing-page-wireframe-and-copy-ja v1.0.1 declares no Required Evidence Inputs. The gate marks the list `【要確認】`.
+- **G0 before Stage 0b, baseline diagnosis (chain routing back to C3 or onward):** landing-page-cro-and-design-qa-ja v1.0.1 declares Required Evidence Inputs (gap closed). G0 uses that declared list. Page analytics already declared by landing-page-conversion-diagnosis v1.0.3 remain List F1 when that skill is in the inventory.
+- **G0 before Stage 1, wireframe and copy redesign (offer and message):** b2b-landing-page-wireframe-and-copy-ja v1.0.2 declares Required Evidence Inputs (gap closed). G0 uses that declared list.
 - Not gated: design system, QA, trust simulation, and accessibility stages are craft and QC stages.
 
 ### Chain 18: Owned Media and B2B Newsletter Launch
-- **G0 before Stage 1, platform and role decision (channel):** owned-media-platform-selection-ja v1.0.0 declares no Required Evidence Inputs. The gate marks the list `【要確認】`. The upstream anchors it builds on (content-type-optimizer v1.0.5, media-choice-reach-efficiency-effectiveness v0.1.6, proact-decision-making v0.1.5) contribute Lists C2, C1, and S2.
-- **G0 before Stage 7, monthly health and kill audit (continue, simplify, pause, or rollback decision):** owned-media-list-hygiene-and-kill-audit-ja v1.0.1 declares no Required Evidence Inputs. The gate marks the list `【要確認】`.
+- **G0 before Stage 1, platform and role decision (channel):** owned-media-platform-selection-ja v1.0.1 declares Required Evidence Inputs (gap closed). G0 uses that declared list. The upstream anchors it builds on (content-type-optimizer v1.0.5, media-choice-reach-efficiency-effectiveness v0.1.6, proact-decision-making v0.1.5) contribute Lists C2, C1, and S2.
+- **G0 before Stage 7, monthly health and kill audit (continue, simplify, pause, or rollback decision):** owned-media-list-hygiene-and-kill-audit-ja v1.0.2 declares Required Evidence Inputs (gap closed). G0 uses that declared list.
 
 ### Chain 19: Anti-Slop Pre-Flight Publishing
-- **G0 before Stage 3, hook and post score (conditional, X or Threads; publish disposition):** x-hook-and-post-scorer-ja v1.0.1. List Q1.
-- Not gated: line edit, reader simulation, feed simulation, repurposing, and publishing-qa are craft and QC stages. publishing-qa v0.1.7 carries its own Required Evidence Inputs for the final pre-publish gate and keeps its own verdict.
+- **G0 before Stage 3, hook and post score (conditional, X or Threads; publish disposition):** x-hook-and-post-scorer-ja v1.0.4. List Q1.
+- Not gated: line edit, reader simulation, feed simulation, repurposing, and publishing-qa are craft and QC stages. publishing-qa v0.1.14 carries its own Required Evidence Inputs for the final pre-publish gate and keeps its own verdict.
 
 ### Chain 20: Proof and Case-Study Packaging
-- **G0 before Stage 1, receipt curation and packaging (proof track decision):** receipt-library-curation-and-packaging-ja v1.0.2 declares no Required Evidence Inputs. The gate marks the list `【要確認】`. Its own HOLD for missing track evidence stays; G0 runs first and returns `HOLD: Research Required` when the track evidence is missing or undated.
+- **G0 before Stage 1, receipt curation and packaging (proof track decision):** receipt-library-curation-and-packaging-ja v1.0.3 declares Required Evidence Inputs (gap closed). G0 uses that declared list. Its own HOLD for missing track evidence stays; G0 runs first and returns `HOLD: Research Required` when the track evidence is missing or undated.
 - Not gated: diagram gate, reader simulation, and newsletter writing are craft and QC stages.
 
 ### Chain 21: Visual Explainer and Business Manga QA
@@ -518,22 +520,22 @@ HandoffContract (v6.1 additions)
 
 ## 7. Skill version reference updates
 
-Versions below were re-read from the skill files on main after PR #31 merged. "Gated version" is the version that carries the `## Required Evidence Inputs` section.
+Versions below were re-read from the skill files on main 78fac4b on 2026-12-29 (JST), with publishing-qa at v0.1.14 from this same change. "Gated version" is the version that carries the `## Required Evidence Inputs` section.
 
 | Skill | Version cited in Router v6 | Current version on main | Gated version | Addendum reference |
 |---|---|---|---|---|
 | Standard skill lifecycle protocol | v1.0.0 (Sections 0V4.2 and C12) | v1.0.1 | v1.0.1 | standard skill lifecycle protocol |
 | Process-first rebuild steps | v1.1.0 | v1.1.0 | v1.1.0 | unchanged |
-| decision-research-readiness-gate | Not cited | v1.0.0 | v1.0.0 | decision-research-readiness-gate v1.0.0 |
-| front-door-triage | v0.3.5 | v0.3.5 | v0.3.5 | v0.3.5; Required Evidence Inputs now on main |
+| decision-research-readiness-gate | Not cited | v1.0.1 | v1.0.1 | decision-research-readiness-gate v1.0.1 |
+| front-door-triage | v0.3.5 | v0.4.2 | v0.4.2 | v0.4.2; Required Evidence Inputs now on main |
 | cynefin-problem-routing | v1.0.0 | v1.0.3 | v1.0.3 | v1.0.3 |
 | constraint-closest-to-sales | v0.4.5 | v0.4.8 | v0.4.8 | v0.4.8 |
 | problem-framing | v0.1.3 | v0.1.3 | v0.1.3 | unchanged |
 | corporate-marketing-intake | v1.0.5 (Section 10) | v1.0.6 | v1.0.6 | v1.0.6 |
 | solo-marketer-capacity-triage | v1.0.4 | v1.0.5 | v1.0.5 | v1.0.5 |
-| ficc-strategy-quadrant | v1.3.10 | v1.3.11 | v1.3.11 | v1.3.11 |
+| ficc-strategy-quadrant | v1.3.10 | v1.3.12 | v1.3.12 | v1.3.12 |
 | strategic-decision-check | Not versioned in v6 | v0.1.5 | v0.1.5 | v0.1.5 |
-| decision-journal-and-kill-criteria | v1.0.0 | v1.0.1 | v1.0.1 | v1.0.1 |
+| decision-journal-and-kill-criteria | v1.0.0 | v1.0.2 | v1.0.2 | v1.0.2 |
 | positioning-conflict-resolution | v1.0.0 | v1.0.2 | v1.0.2 | v1.0.2 |
 | funnel-measurement-trust-check | v1.0.1 | v1.0.4 | v1.0.4 | v1.0.4 |
 | landing-page-conversion-diagnosis | v1.0.1 | v1.0.3 | v1.0.3 | v1.0.3 |
@@ -542,16 +544,16 @@ Versions below were re-read from the skill files on main after PR #31 merged. "G
 | quote-and-proposal-audit | v0.1.7 | v0.1.10 | v0.1.10 | v0.1.10 |
 | workflow-iteration | v0.4.3 | v0.4.4 | v0.4.4 | v0.4.4 |
 | monthly-marketing-calendar | v0.3.0 | v0.3.3 | v0.3.3 | v0.3.3 |
-| publishing-qa | v0.1.6 | v0.1.7 | v0.1.7 | v0.1.7 |
-| x-hook-and-post-scorer-ja | v1.0.0 | v1.0.1 | v1.0.1 | v1.0.1 |
+| publishing-qa | v0.1.6 | v0.1.14 | v0.1.14 | v0.1.14 |
+| x-hook-and-post-scorer-ja | v1.0.0 | v1.0.4 | v1.0.4 | v1.0.4 |
 | japanese-x-channel | v0.1.6 | v0.1.6 | v0.1.6 | v0.1.6 |
 | single-item-and-bundle-pricing, two-stage-price-tiered-lineup | v1.0.0 | v1.0.2 | v1.0.2 | v1.0.2 |
-| one-page-memo | v1.0.8 | v1.0.8 | No section | `【要確認】` gap |
-| owned-media-platform-selection-ja | v1.0.0 | v1.0.0 | No section | `【要確認】` gap |
-| owned-media-list-hygiene-and-kill-audit-ja | v1.0.1 | v1.0.1 | No section | `【要確認】` gap |
-| b2b-landing-page-wireframe-and-copy-ja | v1.0.1 | v1.0.1 | No section | `【要確認】` gap |
-| landing-page-cro-and-design-qa-ja | v1.0.0 | v1.0.0 | No section | `【要確認】` gap |
-| receipt-library-curation-and-packaging-ja | v1.0.2 | v1.0.2 | No section | `【要確認】` gap |
+| one-page-memo | v1.0.8 | v1.0.9 | v1.0.9 | v1.0.9; closed gap |
+| owned-media-platform-selection-ja | v1.0.0 | v1.0.1 | v1.0.1 | v1.0.1; closed gap |
+| owned-media-list-hygiene-and-kill-audit-ja | v1.0.1 | v1.0.2 | v1.0.2 | v1.0.2; closed gap |
+| b2b-landing-page-wireframe-and-copy-ja | v1.0.1 | v1.0.2 | v1.0.2 | v1.0.2; closed gap |
+| landing-page-cro-and-design-qa-ja | v1.0.0 | v1.0.1 | v1.0.1 | v1.0.1; closed gap |
+| receipt-library-curation-and-packaging-ja | v1.0.2 | v1.0.3 | v1.0.3 | v1.0.3; closed gap |
 
 Version rule: after PR #31, the gated version on main is the version this addendum cites. If a decision skill still has no `## Required Evidence Inputs` section, the gate uses a provisional list marked `【要確認】` and this addendum does not invent the missing inputs.
 
@@ -563,7 +565,7 @@ Version rule: after PR #31, the gated version on main is the version this addend
 | 2 | Router case where R4 binding level rests on funnel numbers older than 30 days and no live crisis | G0-R returns HOLD; Row H routes to research, not to C1 by default |
 | 3 | Live public incident with thin facts | R1 and Row 1 send the case to C10 immediately; G0-R does not hold entry; G0 before C10 Stage 4 holds only the public statement until the incident fact base is verified |
 | 4 | C2 positioning case with all P1 inputs present and dated within recency | G0 before C2 Stage 4 returns GO; Stage 4 runs |
-| 5 | C18 platform decision whose skill still declares no Required Evidence Inputs, with platform fees read 45 days ago | G0 before C18 Stage 1 builds a provisional list marked `【要確認】` and applies the gate default of 30 days for platform fees, returns HOLD |
+| 5 | C18 platform decision using owned-media-platform-selection-ja v1.0.1, with platform fees read 45 days ago | G0 before C18 Stage 1 uses the Required Evidence Inputs declared by owned-media-platform-selection-ja and applies the 30-day limit for platform fees, returns HOLD |
 | 6 | Held C4 offer stage receives research, G0 returns GO | Chain resumes at C4 Stage 4, not at a later stage |
 | 7 | Same G0 returns HOLD twice | Escalate to the decision owner with the HoldPacket; no final recommendation is issued |
 
@@ -571,7 +573,7 @@ Version rule: after PR #31, the gated version on main is the version this addend
 
 1. PR #29, PR #30, and PR #31 are on main. This addendum can merge after those three.
 2. Open PR #35 is additive and touches different files. Either order is safe for git. If PR #35 lands first, add G0 checks for the new C6 Stages 2b, 5a, 6b, and 9b in a later revision.
-3. Add `## Required Evidence Inputs` to the decision skills that still declare none (one-page-memo, landing-page-cro-and-design-qa-ja, b2b-landing-page-wireframe-and-copy-ja, owned-media-platform-selection-ja, owned-media-list-hygiene-and-kill-audit-ja, receipt-library-curation-and-packaging-ja, and poka-yoke), so the `【要確認】` gaps can be replaced by declared lists.
+3. Add `## Required Evidence Inputs` to poka-yoke, the remaining open gap, so its `【要確認】` list can be replaced by a declared list. The six C16, C17, C18, and C20 gaps are closed.
 4. Sync Row H and the RouteRecord additions into front-door-triage in a later revision.
 5. Run the Section 8 scenarios on the merged library, then the chain dry-runs for C1 to C21 with G0 checks recorded.
 
