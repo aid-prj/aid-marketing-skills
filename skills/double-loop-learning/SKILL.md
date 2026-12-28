@@ -1,7 +1,7 @@
 ---
 name: double-loop-learning
 legacy_id: SK-RP-002
-version: "1.0.1"
+version: "1.0.2"
 description: "Diagnose a recurring problem one layer up with Chris Argyris and Donald Schön's single-loop and double-loop learning: name the mismatch, surface the governing variables (policies, metrics, assumptions, incentives), test each assumption with primary evidence through evidence-verified Five Whys, and rewrite the rule or process that produced the error instead of patching the symptom. Use before strategy work when the same problem keeps returning after fixes, or when a governing assumption has not been verified. Stage 0 of the Root-Problem Strategy Skill Group, after current-reality-tree and before meadows-leverage-points."
 ---
 
@@ -9,7 +9,7 @@ description: "Diagnose a recurring problem one layer up with Chris Argyris and D
 
 ## F1 Header block
 Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
-Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with meta-process-rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with a process-first workflow rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] Chris Argyris and Donald Schön, Organizational Learning: A Theory of Action Perspective (Addison-Wesley, 1978), and Chris Argyris, "Double Loop Learning in Organizations", Harvard Business Review, September to October 1977. [AID] the evidence-verified Five Whys discipline and the Stage 0 routing are AID design choices, labelled as such and never presented as the authors' doctrine.
@@ -43,7 +43,7 @@ Field 5. Assumption test: for each governing assumption reached in Field 4, the 
 
 Field 6. One-layer-up rewrite: the rule, policy, metric, incentive, or process step to change, written as the current rule and the proposed new rule side by side, with the failed assumption it corrects and the evidence from Field 5. The rewrite must change the governing variable, not add effort, reminders, or checks on top of the unchanged rule. Name what will no longer be done.
 
-Field 7. Recurrence guard and pairing: how the rewritten rule will be checked after it is in use (the observable, its record, and the review point), and whether poka-yoke (a device that prevents or catches the error at the step) or meta-process-rebuild (a rebuild of the process design) is needed next, or neither, with the reason.
+Field 7. Recurrence guard and pairing: how the rewritten rule will be checked after it is in use (the observable, its record, and the review point), and whether poka-yoke (a device that prevents or catches the error at the step) or a process-first workflow rebuild (a rebuild of the process design) is needed next, or neither, with the reason.
 
 Field 8. Handoff: the verified root problem and rewritten rule passed to meadows-leverage-points (to check the intervention sits at a strong enough level of the system), then to Stage 1 strategy construction. Where the mismatch came from a current-reality-tree run, name the root cause it handed over.
 
@@ -57,7 +57,7 @@ Credit line, written exactly as the last line of the Field 1 to Field 8 output: 
 - DL4. Does every causal step in Field 4 cite primary evidence with source and date, with unsupported steps marked untested?
 - DL5. Does Field 5 test each governing assumption against primary evidence and give a verdict of holds, fails, or not yet testable?
 - DL6. Does Field 6 rewrite a governing variable one layer up, rather than adding effort, reminders, or checks on the unchanged rule?
-- DL7. Does Field 7 name the recurrence check and the poka-yoke or meta-process-rebuild pairing, or neither with the reason?
+- DL7. Does Field 7 name the recurrence check and the poka-yoke or process-first workflow rebuild pairing, or neither with the reason?
 - DL8. Does Field 8 hand off to meadows-leverage-points, and is the credit line exact and last?
 
 ## F5 Exclusions
@@ -95,7 +95,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 4. Build the causal chain, citing primary evidence at every step (Field 4).
 5. Test each governing assumption and give its verdict (Field 5).
 6. Write the one-layer-up rewrite as current rule and proposed rule (Field 6).
-7. Set the recurrence guard and decide the poka-yoke or meta-process-rebuild pairing (Field 7).
+7. Set the recurrence guard and decide the poka-yoke or process-first workflow rebuild pairing (Field 7).
 8. Hand off to meadows-leverage-points (Field 8). Build the reader layers, run F4 and F9, and record them.
 
 ## Elements

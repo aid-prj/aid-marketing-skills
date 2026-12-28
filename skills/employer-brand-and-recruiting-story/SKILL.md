@@ -1,7 +1,7 @@
 ---
 name: employer-brand-and-recruiting-story
 legacy_id: employer-brand-and-recruiting-story
-version: "1.0.2"
+version: "1.0.3"
 description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown."
 ---
 
@@ -139,5 +139,4 @@ Place internal status tags only inside an optional collapsed block at the end of
 - **Optional visual mode (When rendering is available)**: If the user explicitly requests a summary card or visual slide image and an image renderer is available, optionally generate a clean summary visual alongside the Markdown deliverable. The Markdown artifact always remains the authoritative source of truth.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

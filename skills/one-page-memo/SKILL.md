@@ -1,6 +1,6 @@
 ---
 name: one-page-memo
-version: "1.0.8"
+version: "1.0.9"
 description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval, Chain C9 agency/budget ringi gates, the Chain C11 budget defense gate, C1 Stage 0S solo-marketer capacity triage, and sales-marketing alignment sign-off. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -211,5 +211,4 @@ Every change is saved as a new version beside the old, never shorter than the ve
 - v1.0.6 (2026-12-28): Output Quality UX conciseness patch (benchmark fixes F2, F3, F4, F5).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
