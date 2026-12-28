@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 - FW ID: SK-EX-AD-CREATIVE-RESEARCH
 - Framework name: Competitor Top-Ad and Customer-Quote Creative Research Prompt. Japanese working name: 競合の勝ち広告とお客様の声 調べプロンプト.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v0.1.1 DRAFT (2026-12-28; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one brand or competitor the reader wants to learn from, run the source's research-only prompt in an AI assistant with an ad-library research tool connected (or in the manual fallback form at F2), and produce the research record of F3: five top active Meta ads with their copy, format, run time, and source links; the hooks and angles read from them; three short customer quotes with links; and three creative ideas based on those examples, which the reader then approves or edits.
@@ -106,6 +106,20 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 New version beside old, never shorter. This draft is local only; independent checking is still owed.
 
+## Added step 2026-12-28 (v0.1.1): look at rivals' ads in free public ad libraries
+
+[AID] One step added after the source's sequence, from the sorted daily research of 28 December 2026 (item U4). It does not change the source's prompt, which stays character for character, and it adds no paid tool.
+
+For each rival the reader names, look the rival's ads up in the free public ad libraries, and write down what the library itself shows:
+
+1. **LinkedIn Ad Library.** Free, no login. Search by company, payer, keyword, country and dates. Ads stay listed for one year after they were last shown; the library covers ads from June 2023. (Second-hand: LinkedIn's help page was not opened; another site says the same.)
+2. **Meta Ad Library** and **Google Ads Transparency Center.** Open each one and record what it really shows for ads aimed at Japan before relying on it. Until then, record only what was seen on the day.
+3. **For each library and each rival, write down:** how many ads are running, the forms (image, video, text, carousel), the first dates shown, and who speaks in the ad (the company, or a person).
+4. **Never promise** numbers of viewers, reach or spend from these libraries. If a library shows none, the record says "not shown".
+5. Record the library, the search used, and the day it was opened, beside each entry. A library that could not be opened is recorded as not opened, never filled from memory.
+
+The record of this step stands after Field 7 and before the credit line, headed "Free ad library look". It is research only, like the rest of this skill.
+
 ## Section W: weekly update (execution layer)
 
 This skill sits on fast-moving ground: the Superscale connector's availability and scoring, the assistants' connector support, and the Meta Ad Library's presentation all change. Its last-checked date is in F1. A weekly refresh re-checks: whether Superscale still offers the ad-library ranking the prompt calls for, and under what name; whether the named assistants still take the connector; the Ad Library's fields the fallback relies on (run time visibility); and the source post for edits. Moved ground means a new version and a fresh fidelity check; if the connector disappears, the connector form is marked dated and the fallback becomes the standing form in a new version, never by silent edit. Framework skills carry no such cadence; this one does.
@@ -113,3 +127,7 @@ This skill sits on fast-moving ground: the Superscale connector's availability a
 ## Procedure
 
 Order of work: fix the target and the run's form (Field 1); record the prompt as sent (Field 2); record the top ads (Field 3); record the hooks and angles (Field 4); record the customer quotes (Field 5); record the ideas and the reader's decisions (Field 6); record the link review (Field 7); then run the F4 self-check and record it with the build.
+
+## Version note (2026-12-28)
+
+- v0.1.1 (2026-12-28): added the section "Added step 2026-12-28 (v0.1.1): look at rivals' ads in free public ad libraries". Nothing taken out; the source prompt and Fields 1 to 7 are unchanged.

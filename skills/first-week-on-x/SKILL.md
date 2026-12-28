@@ -6,7 +6,7 @@ description: "Finish the first week on X for any small business: an honest word 
 
 # The first week on X, finished / Xの最初の1週間を仕上げる
 
-SK-GROWTH-X v0.3.4, 24 December 2026. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+SK-GROWTH-X v0.3.5, 28 December 2026. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, town, what they sell). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
 
@@ -126,7 +126,8 @@ The owner sees one sentence of it, near the top: "Everything here starts from th
 | What | Limit or rule | Where to tap | No. |
 |---|---|---|---|
 | Length of a post, without a paid plan | 280. A Japanese character and an emoji count as 2, so Japanese has room for 140. A link counts as 23 | none | 1, 2 |
-| Longer posts, and Articles 「記事」 | Paid plans only | Articles: side menu on x.com > Write | 1, 3 |
+| Longer posts (over 280) | Paid plans only | none | 1 |
+| Articles 「記事」 | Free accounts can publish them too, since 24 December 2026 (US date). Earning from them still needs a paid plan. No length limit is written here: reports disagree | Articles: side menu on x.com > Write | 3, 11 |
 | Pictures | 4 in one post, mixed with a video or a GIF too | Post screen | 1 |
 | Bio 「自己紹介」 | 160 | Profile > Edit profile | 4 |
 | Picture sizes | Profile 400 x 400, header 1500 x 500 | Same place | 4 |
@@ -403,6 +404,7 @@ Read on 24 December 2026, some of them in a stored copy up to three days old (No
 | 8 | Repeated posts, traded engagement, unasked replies, hashtags | Help /rules-and-policies/platform-manipulation |
 | 9 | Automatic replies, AI reply bots, steering the website | Help /rules-and-policies/x-automation |
 | 10 | Paid partnerships: label, UK, goods not allowed | Help /rules-and-policies/paid-partnerships-policy |
+| 11 | Articles open to free accounts, announced 24 December 2026 (US date); reported by SiliconANGLE on 27 December 2026. Earning still needs a paid plan | SiliconANGLE, 27 December 2026 |
 
 **From Maxim Levoshin** (paper of 19 December 2026 and article on X, as told in SK-GROWTH-X-AID): the four lines, the sentence "somebody sends this to…", the kinds of reply, the second better version, thirty posts looked at together, the link in the first reply. It's his record of his own account, not a promise.
 
@@ -431,3 +433,7 @@ It is AID's own case, kept whole. Its methods come from named sources and are go
 **What travels as it is:** the four lines, the sentence "who sends it to whom", the kinds of reply, a second better version after a post that did well, thirty posts looked at together, keep a form that works and change only the subject, a source and a last day for news.
 
 END OF FILE. Word: こえのとどくところ
+
+## Version note
+
+v0.3.5, 28 December 2026. Changed from v0.3.4: in section 2, the row "Longer posts, and Articles" is split in two. Longer posts stay "Paid plans only". Articles now say that free accounts can publish them too, since 24 December 2026 (US date), that earning from them still needs a paid plan, and that no length limit is written because reports disagree. Source 11 is added to section 8. Nothing else changed. Source: the sorted daily research of 28 December 2026, item U1 (checked there at SiliconANGLE; X's own page was not opened). Not tried on a live account.

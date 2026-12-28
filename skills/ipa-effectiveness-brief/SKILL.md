@@ -2,7 +2,7 @@
 name: ipa-effectiveness-brief
 legacy_id: FW-CB-013
 description: "Build an IPA Effectiveness Brief grounded in Binet & Field's evidence on long-term brand building and short-term activation."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # IPA Effectiveness Brief (Binet & Field)
@@ -12,7 +12,7 @@ version: "0.1.6"
 - FW ID: FW-CB-013
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
-- Skill version: 0.1.6 (F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
+- Skill version: 0.1.7 (fault fix of 2026-12-28; 0.1.6 was the template-wide pass of 2026-12-27; F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
 - Master: FW-CB-013 Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
@@ -153,6 +153,15 @@ Commercial objective and horizon; brand building; sales activation; prospect rea
 4. 同じ商圏・カテゴリで競合がどのくらい発信しているかの実感（正式データがなければ「未評価」のまま進める）。
 Plain-language guard: in ① まず3行 and ③ Plain-explanation block, never use bare English acronyms; explain "広告の声の割合と売上の割合の差" in everyday Japanese and never fabricate missing market-share numbers.
 
+## Intake for a company or in-house marketing lead (added v0.1.7, 2026-12-28)
+[AID] The Solo-Owner Minimum Intake above stays for an owner working alone. When the reader is a company or an in-house marketing lead, collect these four plain items instead, before running F3 (missing items are marked 「未確認／未評価」):
+1. 事業目標（売上・数量・シェア・価格・利益のどれか）と、短期と長期それぞれの期間。
+2. 使える年間または月間のマーケティング予算と、社内で動ける人数・時間。
+3. ブランドへの投資と、短期の販促への投資の今の比率（感覚で可、未計測なら未確認）。
+4. カテゴリ全体の広告量に占める自社の割合と、市場での売上割合（正式データがなければ「未評価」のまま進める）。
+The plain-language guard of the solo-owner intake applies here too.
+
+
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
 This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CB-013-amendment-verdict.md.
@@ -188,6 +197,26 @@ A run of `FW-CB-013` is **NOT complete** until the filled framework template bel
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
+**Template and field list (added v0.1.7, 2026-12-28, so the PNG gate above can be finished):**
+
+The template is the held AID framework slide for this line, `FW-CB-013_IPA-effectiveness-brief_JA.pptx` (Japanese), in the AID framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
+
+| Fill area on slide 1 (label on the slide) | What goes in | F3 item |
+|---|---|---|
+| 目標と期限 (goal) | What grows, from how many to how many, by when | 2 |
+| 2つをつなぐ考え (link) | The one idea both jobs say, where the facts support one | 4 |
+| すぐ売る（活性化）/ 誰に、何をする？ | What is done for customers now and people about to buy | 4, 5 |
+| すぐ売る（活性化）/ 何で測る？ いつ？ | The short-term measure and when it is read | 9 |
+| 覚えてもらう（ブランド）/ 誰に、何をする？ | What is kept up for people who are not buying yet | 4, 5 |
+| 覚えてもらう（ブランド）/ 何で測る？ いつ？ | The long-term measure and when it is read | 9 |
+| お金の分け方（案を2つ以上） (split) | Two or more ways to split the money; whoever pays decides | 8 |
+| いま言える判断 (decide) | What to keep, what to add; if not sure, 「保留」 | 11 |
+| 書いた人 / 日付 | Who filled it and the date, if the reader gives them | 1 |
+| Source line at the foot | Kept as printed on the template: Les Binet & Peter Field, 『The Long and the Short of It』 (IPA, 2013) | 13 |
+
+F3 items 3 (evidence for each element), 6 (emotion, fame, creativity), 7 (share of voice against share of market) and 12 (fact sheet) stay in the written brief and are not placed on the slide. A fill area whose facts are missing is recorded as 「未評価」 in the internal working record; the delivered sheet carries no knowledge-state marks (Delivered-Sheet Gate, Condition 4), and the run record says which area was left unfilled. Render the filled slide 1 as the PNG. If the template file cannot be opened, build slide 1 from this field list and the layout line above, and say in the run record that the file was not opened.
+
+
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
@@ -196,3 +225,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Version note (2026-12-28)
+- v0.1.7 (2026-12-28): three faults reported in v0.1.5, fixed. (1) The PNG gate asked for a picture of the filled template but gave no template file and no field list: added "Template and field list", naming the held template file and listing every fill area with its F3 item. (2) Version strings: the title said v0.1.5 and the header v0.1.4 in v0.1.5; in this file the frontmatter and the F1 header now both read 0.1.7, and the title carries no version. (3) The first questions spoke only to an owner working alone: added "Intake for a company or in-house marketing lead" beside the solo-owner intake, which stays. Framework content, F3 and the Master are unchanged. Nothing taken out.
