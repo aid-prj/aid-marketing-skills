@@ -268,6 +268,7 @@ This is the skill's own AID display rule: 大義の中にVision／Mission／Valu
 ## Changelog
 
 
+- v1.21.5 (2026-12-29): Added Canonical Living-Doc Exit Save (`brand-holotype-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule; removed brand-specific tagline from public skill text for brand-agnostic boundary compliance.
 ## Section T4. Settled Locked Template v1.3 & AID Template-Design Override (v1.21.1, naming rule 2026-12-28 10:04 JST: framework name written in full on the sheet; Role rule as settled in v1.21.0, 2026-12-28 04:43 JST; template design as settled in v1.20.0, 2026-12-27 20:22 JST)
 
 **OVERRIDE AUTHORITY (2026-12-27 20:22 JST):** The owner ruled that the original Brand Holotype Model figure (`brand-holotype-original-template.jpg`, source file ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`) is the reference for **structure and content only**, while **AID's own template design** governs visual design (superseding the author-tints and underlined-headings points of v1.19.0). This section strictly overrides Section T2 and any earlier layout, palette, or label rules for the delivered sheet:
@@ -2635,3 +2636,10 @@ This version (v1.14.0) follows v1.13.0. It adds Section T1, under the owner's tw
 ## Amendment 2026-12-27 (delivered-sheet structure: full 大義 on the sheet)
 
 This version (v1.16.0) follows v1.15.0. It adds Section T2, under the owner's finding of 2026-12-27 from the model run of v1.15.0. The delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists. No part of the framework's structure is moved to a notes file, a companion PDF or any second document; notes may stay as a working record. The delivered sheet carries none of （案）, （仮説）, 未確認 and 未判定 (Section T1). The one-sentence A01 and separate-note instructions in F8 and in the preserved historical bodies are marked as overridden by Section T2 and otherwise kept word for word, and a note after F3 scopes F3's separate notes to the working record, with F3 itself character-identical. The palette lock, the first-contact wording, the locked tagline, the template form and the framework content are unchanged. BUILT, NOT PROVEN. [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`brand-holotype-lock.md`):** Save `brand-holotype-lock.md` as the canonical Markdown twin beside the rendered Brand Holotype Model PNG in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `brand-holotype-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `brand-holotype-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the user the existing dependent canonical outputs (`pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream brand-holotype-lock.md changed YYYY-MM-DD)`.
