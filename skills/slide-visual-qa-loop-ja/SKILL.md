@@ -1,10 +1,6 @@
 ---
 name: slide-visual-qa-loop-ja
-<<<<<<< HEAD
 version: "1.0.2"
-=======
-version: "1.0.2"
->>>>>>> gh/main
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Strictly model-agnostic and tool-agnostic."
 ---
 
