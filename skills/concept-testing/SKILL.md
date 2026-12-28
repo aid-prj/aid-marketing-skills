@@ -1,18 +1,29 @@
 ---
 name: concept-testing
-legacy_id: FW-OP-004
-version: "0.1.4"
+version: "0.1.5"
 description: "Test a product idea with possible buyers before making it, after Ulrich and Eppinger: who to ask, how to show it, how to measure and forecast. Use when there is a concept but no product yet."
 ---
 
 # Concept Testing
 
 ## F1 Header block
-FW ID: FW-OP-004 | Framework: Concept Testing | Author credit: Ulrich and Eppinger, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-OP-004 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: concept-testing | Framework: Concept Testing | Author credit: Ulrich and Eppinger, in the exact credit line at F3 | Skill version: v0.1.3 | Master: concept-testing Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven field concept test design, reading, forecast, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design, checking, and evidence gathering steps.
 
 ## F2 Source pin
 Pin: Ulrich and Eppinger, Product Design and Development, sixth edition, McGraw-Hill Education, 2016, Chapter 9 "Concept Testing", pp. 167 to 183, verified first hand (source-gate-v2.md). Labels: [A] primary, [I] interpretation, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Concept Testing** (`concept-testing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test a product idea with possible buyers before making it, after Ulrich and Eppinger: who to ask, how to show it, how to measure and forecast. Use when there is a concept but...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -70,7 +81,7 @@ Master section 7 order: write the purpose, define segments and screener and samp
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `concept-testing` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Concept testing / コンセプトテスト

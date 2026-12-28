@@ -1,16 +1,27 @@
 ---
 name: cialdini-seven-principles-of-persuasion
-legacy_id: FW-CN-005
 description: "Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 # Cialdini Seven Principles of Persuasion
 
-Header block: FW ID FW-CN-005. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.4. Master: FW-CN-005 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload; the local Master is master.md in the FW-CN-005 work folder).
+Header block: FW ID cialdini-seven-principles-of-persuasion. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.4. Master: cialdini-seven-principles-of-persuasion Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload; the local Master is master.md in the cialdini-seven-principles-of-persuasion work folder).
 
 ## Source pin
 Primary pin: Robert Cialdini's own site, cialdini.com/principles, retrieved 2026-12-20, seven principles in order I Reciprocity, II Scarcity, III Authority, IV Commitment and Consistency, V Liking, VI Social Proof, VII Unity, with the one line definitions in Master section 0, and the statement that Contrast is not an eighth principle. Agreeing secondary sources for the edition history (six in Influence 1984, Unity added in Pre-Suasion 2016 and the 2021 expanded Influence) and the Unity gloss are recorded in Master section 0 and are never presented as the author's verbatim words. The book Influence was not held as a verified genuine copy; no book wording is used. Absent evidence is written as not supported, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Cialdini Seven Principles of Persuasion** (`cialdini-seven-principles-of-persuasion`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## What this skill does
 Given a request or message, its reader, the one action it must earn, and the facts available, it audits all seven principles for genuine support in pinned order, writes the message using only supported principles, refuses faked uses, and lists missing facts.
@@ -70,7 +81,7 @@ Runtime self-check (run at the end of every run; the result is recorded with the
 ## Internal gate before judging
 Before any output goes to judging, it is checked against the output specification, the self-check list, the exclusions, the no additions rule, and the reader-layer rules, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
 
-Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CN-005 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+Fix note, 2026-12-21 (governing reader order pass): this version follows cialdini-seven-principles-of-persuasion Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [AID] Before auditing or improving persuasion copy for a solo business, ask for four concrete items (mark missing items 「未確認」):
@@ -82,7 +93,7 @@ Honesty boundary: never suggest fake scarcity, fake countdowns, or unverified so
 
 ## Amendment 2026-12-21 (name amendment: AID to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name みんなのマーケター was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 0, of which 0 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/FW-CN-005-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (AID 0, of which 0 are [AID] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/cialdini-seven-principles-of-persuasion-amendment-verdict.md.
 
 ---
 
@@ -100,7 +111,7 @@ Bumped version to v0.1.4 and added a 4-item Solo-Owner Minimum Intake plus an ex
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CN-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `cialdini-seven-principles-of-persuasion` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Cialdini's 7 principles / チャルディーニの7つの原理

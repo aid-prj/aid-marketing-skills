@@ -1,16 +1,16 @@
 ---
 name: competitor-review-mining-to-copy
-legacy_id: SK-EX-REVIEW-MINING
+legacy_id: this skill
 description: "Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft."
 ---
 
 # Competitor Review Mining to Copy Table
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-REVIEW-MINING-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a ranked complaint-to-differentiator copy table and the first copy written from it.
+Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a ranked complaint-to-differentiator copy table and the first copy written from it.
 
 ## F1 Header block
 
-- FW ID: SK-EX-REVIEW-MINING
+- FW ID: this skill
 - Framework name: Competitor Review Mining to a Ranked Complaint-to-Differentiator Copy Table. Japanese working name: 競合レビュー採掘とコピー表.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
@@ -18,7 +18,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 
 - Last checked against sources: 2026-12-21.
 - Job of this skill: when the reader is launching a product or writing a first batch of ads or sales copy, mine competitors' reviews for customers' exact complaint wording, rank the complaints, pair each top complaint with the reader's real differentiator and its proof, and turn the top rows into the first copy, producing the run record of F3.
 - Scope statement: the mining, ranking, table, and first copy for one offer. Not review gathering for the reader's own business (a different job), not the reader's own review replies, and not ad operation. The neighbouring silo technique S15 (AI pain-point scraping from forums) is a different source and a different job (finding hooks); per the build queue's ruling 2D.8 both stand, neither is the other, and nothing from S15 enters this skill.
-- Disposition of the other Row 6 entries (recorded here per the build queue and gap inventory A9): Q06-02 is the cold email survivor, SK-EX-COLD-EMAIL, already built, with Q06-05 inside it as its template appendix; neither is rebuilt here. Q06-03 is this skill. Q06-01, Q06-04, Q06-06, Q06-07, and Q06-08 convert separately as their own lines in this batch.
+- Disposition of the other Row 6 entries (recorded here per the build queue and gap inventory A9): Q06-02 is the cold email survivor, this skill, already built, with Q06-05 inside it as its template appendix; neither is rebuilt here. Q06-03 is this skill. Q06-01, Q06-04, Q06-06, Q06-07, and Q06-08 convert separately as their own lines in this batch.
 
 ## F2 Source pin and evidence discipline
 
@@ -39,6 +39,18 @@ The queue's Caution, carried with the technique: the method works best when comp
 
 Evidence discipline: complaint wording is quoted from real reviews the reader actually read, with the source named per row; a complaint that does not appear in the reviews is never written. The differentiator column carries only what the reader's offer actually does, and the proof column only proof the reader actually holds. A fact the reader does not supply is recorded as not supplied and never filled.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Competitor Review Mining to Copy Table** (`competitor-review-mining-to-copy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -57,7 +69,7 @@ Field 5. First copy record (source step 4). The first batch of ads or product co
 Field 6. Hold and open line. Every unfilled row, every unsupplied fact, and any stop at Field 1, listed plainly.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-REVIEW-MINING 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
+出典：AID「this skill 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

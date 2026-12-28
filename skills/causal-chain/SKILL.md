@@ -1,7 +1,7 @@
 ---
 name: causal-chain
 legacy_id: MT-007
-version: "0.1.4"
+version: "0.1.5"
 description: "Check one plan's ten links from business result back to action and measurement and name every break. Use when it is unclear how an activity would lead to sales. It does not rewrite the plan."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: references/originals/familiar/strategic_depth_and_quality_standard.md in the installed Marketer, section 1 (the ten links and the break rule), with section 4 (sources of sales), section 7 (benefit, capability, evidence separated), section 9 (controllable levers), section 11 (measurement in four layers), and section 13 (depth self-check) as held context; Methods Index row TT-07. Evidence labels: [A-original] the pinned original; [C] a documented case in a source (none used); [I] interpretation; [P] named practitioner or owner material (none used); [AID] local design choice, including the link states （材料あり / 材料なし / 材料はあるが弱い）. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, and inside the framework output as the link state 材料なし, never filled in. The source supplies no numeric threshold or scoring for a link, and no run states one; numbers in a run are numbers the case material itself supplies and nothing else.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Causal chain （因果チェーン）** (`causal-chain`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check one plan's ten links from business result back to action and measurement and name every break. Use when it is unclear how an activity would lead to sales. It does not...):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
