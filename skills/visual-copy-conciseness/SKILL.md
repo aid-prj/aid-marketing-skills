@@ -1,13 +1,13 @@
 ---
 name: visual-copy-conciseness
-version: "1.0.0"
-description: "Layer 0 universal meta-process that maximizes comprehension-per-second inside any visual (slide, diagram, chart, carousel card, framework sheet) on desktop and at 390px phone width, by removing prose bloat from visual copy before rendering. Applies five objective-derived principles: Load-Bearing Deletion Test, Zero Cross-Zone Repetition, Diagram Grammar Not Document Prose, Dual-Audience Split, and 390px Phone Readability Proof. Authored with the objective-first method. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic."
+version: "1.0.1"
+description: "Layer 0 universal meta-process that maximizes comprehension-per-second inside any visual (slide, diagram, chart, carousel card, framework sheet) on desktop and at 390px phone width, by removing prose bloat from visual copy before rendering. Applies six objective-derived principles: Load-Bearing Deletion Test, Zero Cross-Zone Repetition, Diagram Grammar Not Document Prose, Dual-Audience Split, 390px Phone Readability Proof, and Aspect Ratio Follows Objective. Authored with the objective-first method. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic."
 ---
 
 # Visual Copy Conciseness
 
 ## F1 Header block
-Skill slug: visual-copy-conciseness | Skill: Visual Copy Conciseness | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the text placed inside any visual that a reader takes in at a glance, in any domain and any language: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards.
+Skill slug: visual-copy-conciseness | Skill: Visual Copy Conciseness | Skill version: v1.0.1 (2026-12-29; added Principle 6, Aspect Ratio Follows Objective, with its QC gate row and deliverable-template field) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the text placed inside any visual that a reader takes in at a glance, in any domain and any language: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards.
 Core objective: maximize comprehension-per-second inside any visual, on desktop and at 390px phone width. A cramped visual usually fails because of prose bloat, not because of layout. Shortening the copy first frees space, and that space is then used for larger type, clearer hierarchy, and breathing room.
 Trigger: before rendering any visual whose copy has been drafted, and whenever a rendered visual is cramped, needs zooming on a phone, or repeats itself across zones. Run this skill as a mandatory pre-render step for visuals produced by slide and long-form article skills that wire it in.
 Scope statement: this skill produces only the Visual Copy Conciseness Record at F3. It edits the copy that goes inside a visual and records why each change was made. It does not decide whether a visual should exist at all (that belongs to the upstream visual decision for the deliverable), does not choose colors, fonts, or layout systems, and does not render images. Every project, brand, domain, or language specific enters only through explicit generic input slots: Visual Under Review, Deliverable Objective / Target CTA, Target Reader, Language Pack, Zone Character Targets, Required Text, Brand Palette / Visual Style, and Markdown Twin Convention.
@@ -46,7 +46,7 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 ### Stage 1: Zone map
 List every zone of the visual with its current copy and character count. Mark any zone or phrase that is Required Text.
 
-### Stage 2: Apply the five principles
+### Stage 2: Apply the six principles
 Apply each principle to every zone. Record each change in the before/after copy table with the principle that caused it and the reason.
 
 #### Principle 1. Load-Bearing Deletion Test
@@ -81,6 +81,17 @@ Apply each principle to every zone. Record each change in the before/after copy 
 - **Guiding Principle:** use the space reclaimed by Principles 1 to 4 for larger type and clearer hierarchy. Render the visual and view it at 390px width. If the reader would need to zoom to read any decision-critical text, compress the copy again or split the content, then re-render and re-check. Also confirm desktop readability.
 - **Example Implementation:** after compression, body labels that rendered too small at 390px are enlarged using the freed space, and the render is checked again.
 
+#### Principle 6. Aspect Ratio Follows Objective
+- **Objective:** the shape of each visual serves what the visual must prove for its reader: a real finished presentation slide proves it is an authentic executive slide, and an explanatory diagram or comparison chart is understood effortlessly on a 390px phone without pinch-zooming.
+- **Why It Matters:** reshaping a real finished slide into a portrait card makes it look like a redrawn mock and weakens it as proof. Putting a wide explanatory diagram on a phone shrinks its type until the reader must pinch-zoom, which undoes the gains of Principles 1 to 5.
+- **Guiding Principle:** declare the asset type of each visual, then choose the aspect ratio from the objective that asset type serves.
+  - **Real finished presentation slide outputs** stay **16:9 landscape**. Objective: authentic proof that it is a real executive slide. Use the conciseness principles to maximize type size, and let the paired SHA-256-bound Markdown twin cover small-screen and AI agent reading.
+  - **Explanatory diagrams and comparison charts** use **4:5 portrait (1080x1350)**. Objective: effortless 390px smartphone comprehension without pinch-zooming.
+  - Other asset types record their native ratio and the reason it serves their objective. A platform constraint that fixes a ratio is recorded as a platform limit (HI4).
+  - This principle sets a ratio per asset type. It is not a count quota and never decides whether a visual is included.
+  - Design taste is not defined here. For design taste, explanatory diagrams and comparison charts follow `diagram-clarity-and-taste-gate-ja`, and finished presentation slide outputs follow `corporate-slide-deck-architecture-and-design`.
+- **Example Implementation:** a finished strategy slide shown as proof stays 16:9, with its copy compressed so labels are as large as the canvas allows, and its Markdown twin carries the full wording for phone and agent readers. A before/after comparison chart is laid out at 4:5 portrait (1080x1350) so it fills a phone screen legibly.
+
 #### Hard invariants (labeled with why)
 - **HI1. Required Text stays exact.** Legally or contractually required disclosures, safety notices, required attributions, and verbatim quotations are never cut, paraphrased, or moved from where they must appear. Why non-negotiable: legal and compliance requirement; altering or removing them can mislead readers or breach the law or a license.
 - **HI2. No meaning change.** Compression never changes a fact, number, condition, or claim. Why non-negotiable: a shortened visual that says something false misleads the reader and breaks trust in the deliverable; this is an accuracy boundary for every downstream use.
@@ -94,13 +105,14 @@ Write or update the Markdown twin with the full verbatim grounding, bind it to t
 ```
 # Visual Copy Conciseness Record
 Visual Under Review: <name, type, version, date>
+Asset type and aspect ratio (Principle 6): <asset type: real finished presentation slide / explanatory diagram / comparison chart / other> | <ratio: 16:9 landscape / 4:5 portrait (1080x1350) / other with reason> | <matches objective: yes/no>
 Deliverable Objective / Target CTA: <outcome and target action>
 Target Reader and surfaces: <reader, situation, desktop / projected / 390px phone>
 Language Pack: <language, pack source, confirmed yes/no>
 Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 
 ## 1. Before/After Copy Table (per zone)
-| Zone | Before | After | Principle applied (P1 to P5 / HI) | Reason (meaning kept or lost) | Required Text? (yes/no) | Chars before | Chars after | Zone Character Target (if supplied) |
+| Zone | Before | After | Principle applied (P1 to P6 / HI) | Reason (meaning kept or lost) | Required Text? (yes/no) | Chars before | Chars after | Zone Character Target (if supplied) |
 |---|---|---|---|---|---|---|---|---|
 
 ## 2. Markdown Twin
@@ -138,6 +150,7 @@ QC gate table:
 | 6 | Diagram grammar | Judgment plus check 4 | Zone copy uses fragments, `A → B` chains, or parallel contrasts where the visual shows structure |
 | 7 | Dual-audience split and twin binding | Deterministic for binding | Twin exists with full verbatim grounding; recorded SHA-256 equals the checksum of the final image file (HI3) |
 | 8 | 390px phone readability proof | Measured on render | Rendered visual readable at 390px without zoom; otherwise compress again and re-check |
+| 8a | Aspect ratio follows objective | Deterministic once asset type is declared | Asset type is declared and the aspect ratio matches the objective for that asset type (real finished presentation slide: 16:9 landscape; explanatory diagram or comparison chart: 4:5 portrait, 1080x1350; other: native ratio with recorded reason). A missing asset type or a mismatch is FAIL, with the reason recorded |
 | 9 | Hard invariants | Deterministic plus judgment | Required Text unchanged (HI1), no fact, number, condition, or claim changed (HI2), platform limits respected (HI4) |
 | 10 | No quotas | Deterministic | No fixed count of words, characters, or elements is imposed by this record beyond supplied targets |
 | 11 | Boundary and hygiene | Deterministic | Zero brand or project names, zero vendor or model names, zero personal names, zero internal paths or internal IDs, zero em dashes (U+2014) or horizontal bars (U+2015) |
@@ -188,7 +201,7 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing required input.
 2. Stage 1: map zones, count characters, and mark Required Text.
-3. Stage 2: apply Principles 1 to 5 and protect the hard invariants; fill the before/after copy table.
+3. Stage 2: apply Principles 1 to 6 and protect the hard invariants; fill the before/after copy table.
 4. Stage 3: write the Markdown twin, render, bind by SHA-256, and record the 390px and desktop proof.
 5. Run the F4 self-check and hand off.
 
@@ -211,6 +224,7 @@ After: headline 「企画が先」; box 1 「企画 → 下書き」; box 2 「�
 Record: box 1 and footer repeats removed (P2); です and 必要があります padding removed (P3); row-ending 構成 removed (P3); arrows show order (P3). Twin: full definitions of 企画, 下書き, and 確認 with the image SHA-256 (P4). Proof: rendered at 390px and checked without zoom (P5).
 
 ## Changelog
+- v1.0.1 (2026-12-29): Added Principle 6, Aspect Ratio Follows Objective (real finished presentation slide outputs stay 16:9 landscape; explanatory diagrams and comparison charts use 4:5 portrait, 1080x1350), with an asset type and aspect ratio field in the deliverable template and a QC gate row that fails on a missing asset type or a ratio mismatch. No numeric quota.
 - v1.0.0 (2026-12-29): Initial release of the Layer 0 pre-render visual copy conciseness protocol with five objective-derived principles, labeled hard invariants, Required Evidence Inputs with `HOLD: Research Required`, before/after copy table, and deterministic QC checks.
 
 ## Skills Executed
