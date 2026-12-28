@@ -1,14 +1,14 @@
 ---
 name: corporate-managing-up-and-alignment
 legacy_id: SK-MU-001
-version: "1.0.1"
+version: "1.0.2"
 description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense)
 
 ## F1 Header block
-Skill ID: corporate-managing-up-and-alignment | Skill: Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense) | Author credit: John J. Gabarro and John P. Kotter (1980 / 2005); Mary Abbajay (2018); Melody Wilding (2025); AID Corporate Alignment Layer, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28, V3 fix pass on v1.0.0) | Scope: Ongoing upward alignment, authority clarification, executive reporting translation, and budget defense for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations), wired into Chain C1 (stakeholder alignment and authority check before strategy execution) and Chain C11 (translating measurement results into executive reporting and budget defense).
+Skill ID: corporate-managing-up-and-alignment | Skill: Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense) | Author credit: John J. Gabarro and John P. Kotter (1980 / 2005); Mary Abbajay (2018); Melody Wilding (2025); AID Corporate Alignment Layer, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28, V4 UX pilot polish on v1.0.1) | Scope: Ongoing upward alignment, authority clarification, executive reporting translation, and budget defense for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations), wired into Chain C1 (stakeholder alignment and authority check before strategy execution) and Chain C11 (translating measurement results into executive reporting and budget defense).
 Scope statement: this skill produces only the seven-field Upward Alignment and Managing-Up Record specified at F3 (executive and boss context map, mutual-expectations and early-involvement contract, upward translation table from C11 reporting to executive language and budget defense, boundary and tradeoff conversation playbook, alignment readiness verdict and scope boundaries, Chain C1/C11 wiring and decision-making handoff contract, and boss-ready opening line with immediate next action). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. Boundary with decision-paper skills: `corporate-managing-up-and-alignment` builds and maintains the ongoing upward alignment rhythm; winning a specific approval, budget, pilot, or internal ringi decision hands off to `one-page-memo` and `boss-agreement-kit`, while formal multi-stakeholder decision-role assignment coordinates with `rapid-daci-decision-roles`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -96,7 +96,13 @@ Field 6. Chain Wiring and Decision-Making Handoff Contract:
 
 Field 7. Boss-Ready Opening Line and Immediate Next Action:
 - One concise Japanese opening line calibrated to the executive's Field 1 workstyle that frames the alignment check, C11 executive review, or tradeoff discussion constructively without sounding defensive.
-- One concrete next action for this week inside stated limits, naming who executes it, when, and what specific confirmation or handoff (`rapid-daci-decision-roles`, `one-page-memo`, or `boss-agreement-kit`) follows. When the Field 5 precedence rule applied, this next action is the Field 2 alignment conversation.
+- One concrete next action for this week inside stated limits, naming who executes it, when, and the single deterministic artifact handoff selected via the Executive Artifact Picker below. When the Field 5 precedence rule applied, this next action is the Field 2 alignment conversation.
+- **Executive Artifact Picker (deterministic 3-row selection rule):**
+  | Decision / Communication Context | Primary Artifact | Supporting Skill (only when needed) |
+  | :--- | :--- | :--- |
+  | (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
+  | (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock; `rapid-daci-decision-roles` upstream if authority is disputed |
+  | (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
 - Pre-meeting sequence for that action: peer nemawashi targets from Field 1, then the alignment or decision meeting, then ringi circulation via `one-page-memo` when a formal decision is required.
 
 Credit line, written exactly as the last line of the framework output:
@@ -128,7 +134,7 @@ D1 to D21 carried from the prevention pack and checked on every build (sweep rec
 - D21 (no leakage): leaking internal IDs, evidence tags, or gate jargon into reader layers or delivered PNG sheets.
 
 ## F8 Reader layers
-Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), ② the full F3 output (Fields 1 to 7, exact credit line last), ③ plain-explanation block (結論 / なぜ / 次にやること up to 3 items for this week / 上司・チームへの伝え方, at most 3 numbers from supplied facts). At most 3 jargon terms in ① and ③, each explained in plain words at first use. No evidence tags, rule numbers, or internal codes in ① and ③.
+Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), ② the full F3 output (Fields 1 to 7, exact credit line last), ③ plain-explanation block (結論 / なぜ / 次にやること up to 3 items for this week / 上司・チームへの伝え方, at most 3 numbers from supplied facts). At most 3 jargon terms in ① and ③, each explained in plain words at first use. No evidence tags, rule numbers, or internal codes in ① and ③. **Dual-Layer Display Rule**: keep internal English keys and verdict tokens (`ALIGNED FOR EXECUTION`, `PRE-ALIGNMENT REQUIRED`, `ESCALATE / DECISION PAPER NEEDED`, `decision_rights_ref`, `strategy_verification_status`, `RouteRecord`, `E1-E7`) inside an optional collapsible/footer metadata block; render plain-Japanese labels in user-facing dialogue and ①/③ (`実行合意済み`, `事前すり合わせが必要`, `決裁メモ作成へ進む`, `決裁権限の確認状態`, `戦略検証の状態`).
 
 ## F9 Internal self-check gate
 Before delivery, verify against F3, F4 (MU1 to MU7), F5, F6, F8, D-sweep, and Delivered-Sheet Gate. Record the check in the working record (never in reader output).
