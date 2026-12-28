@@ -1,14 +1,14 @@
 ---
 name: seo-writing-ja
 legacy_id: seo-writing-ja
-version: "1.0.3"
+version: "1.0.4"
 description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
 ---
 
 # SEO Writing, Search Intent and On-Page (Native Japanese)
 
 ## F1 Header block
-Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `seo-writing-je` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -39,8 +39,8 @@ Field 3. Door Routing and Native Japanese Query/Heading Architecture:
   - `framework-name door (フレームワーク名入口)`: allowed ONLY when Field 1 held demand shows real Japanese search volume for the framework name itself (in Provisional Search-Intent Mode with no held volume ledger, default safely to `pain door (痛み入口)`).
   - `framework behind pain door (痛み入口の奥に配置)`: framework name volume is zero/near-zero; assign the verified pain query to the title and H2s, and do not force the framework name as a search device.
   - `GAP`: no verified capability or matching framework supports the query; record the gap and do not shape an article.
-- **Japanese Title & First-Screen SEO Spec (handed to `article-outline-je` and `japanese-note-channel`):**
-  - Two-tier Japanese title-length gate (both tiers carried explicitly into `article-outline-je`, `japanese-note-channel`, and `note-long-form-article-ja`): (a) SEO search title tier: front-load the primary query and reader benefit within the first 28 to 32 full-width characters so mobile SERP truncation preserves both; (b) Note display headline tier: cap total title length at <=45 Japanese characters for Note and desktop cards.
+- **Japanese Title & First-Screen SEO Spec (handed to `article-outline-ja` and `japanese-note-channel`):**
+  - Two-tier Japanese title-length gate (both tiers carried explicitly into `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`): (a) SEO search title tier: front-load the primary query and reader benefit within the first 28 to 32 full-width characters so mobile SERP truncation preserves both; (b) Note display headline tier: cap total title length at <=45 Japanese characters for Note and desktop cards.
   - First-screen intent payoff rule: the opening 120 characters must answer or directly address the searcher's query without slow narrative warm-up.
 - **H2/H3 Search-Intent Coverage & E-E-A-T Primary-Evidence Slots:** map each required searcher sub-question to a concrete Japanese H2/H3 slot and assign the primary E-E-A-T evidence that proves it (first-hand operating data, real workflow output, primary source citation, or named limitation - never generic rewrites of top-10 SERP summaries).
 
@@ -50,7 +50,7 @@ Field 4. On-Page, Internal Linking, and GEO Compatibility Plan:
 - **GEO compatibility bridge (`geo-writing-for-ai-answers`):** identify 2 to 3 self-contained, factual Japanese answer blocks (definition, comparison criterion, or step rule with primary source) that `geo-writing-for-ai-answers` will harden for AI-answer citation without conflicting with human readability.
 
 Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
-- **Mode:** `PRE-OUTLINE SPEC` (feeds `article-outline-je` -> `japanese-note-channel` -> `note-long-form-article-ja`) or `POST-DRAFT SEO CHECK` (checks a drafted Japanese body against Fields 1 to 4 without adding ungrounded claims or robotic keyword repetition).
+- **Mode:** `PRE-OUTLINE SPEC` (feeds `article-outline-ja` -> `japanese-note-channel` -> `note-long-form-article-ja`) or `POST-DRAFT SEO CHECK` (checks a drafted Japanese body against Fields 1 to 4 without adding ungrounded claims or robotic keyword repetition).
 - **SEO readiness verdict:** `READY FOR NEXT STAGE` or `REVISION REQUIRED` (naming exact intent mismatch, missing primary evidence, title truncation risk, or keyword stuffing to fix).
 - **Mandatory downstream C6 editing order (locked to prevent line-edit undo):**
   1. `geo-writing-for-ai-answers` (AI-answer citation readiness)
@@ -96,7 +96,7 @@ Verify F3, F4 (SJ1 to SJ7), F5, F6, F8, and D1 to D6 before release. Record gate
 - Dual-mode output (Markdown default + optional PNG): deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
 
 ## F10 Test hooks
-- T1 (Pre-outline native Japanese B2B query with held keyword-demand ledger): query supplied with dated held keyword-demand volume and observed SERP showing generic glossaries -> selects `pain door`, designs 28-char Japanese mobile title spec, maps H2s to primary workflow proof, hands to `article-outline-je` -> `japanese-note-channel` -> `note-long-form-article-ja`.
+- T1 (Pre-outline native Japanese B2B query with held keyword-demand ledger): query supplied with dated held keyword-demand volume and observed SERP showing generic glossaries -> selects `pain door`, designs 28-char Japanese mobile title spec, maps H2s to primary workflow proof, hands to `article-outline-ja` -> `japanese-note-channel` -> `note-long-form-article-ja`.
 - T2 (Post-draft SEO check): drafted Japanese Note article checked against intent and internal links -> issues `READY FOR NEXT STAGE` and locks downstream sequence `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
 - T3 (Unmeasured query): writer supplies a Japanese term absent from the held ledger -> Field 1 writes `not supplied`, zero volume guessed.
 

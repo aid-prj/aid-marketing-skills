@@ -1,14 +1,14 @@
 ---
 name: content-type-optimizer
 legacy_id: content-type-optimizer
-version: "1.0.3"
+version: "1.0.4"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring."
 ---
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
 ## F1 Header block
-Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
+Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
 Scope statement: this skill produces only the seven-field content-type architecture specified at F3 (expanded strategic anchor, verified platform mechanics, format-level survival verdict table, multi-platform conversion bridge and weekly portfolio mix, 100-point topic prioritization rubric, asset assembly and synchronized release protocol, closed-loop feedback and kill criteria). Its core operating law is strict separation: never mix format/type survival (Field 3) with individual topic/piece scoring (Field 5). It hands surviving content types and the conversion bridge downstream into `hero-hub-help`, `see-think-do-care`, `voice-system-builder`, `monthly-marketing-calendar`, and `decision-journal-and-kill-criteria`. It does not draft articles or social posts. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -61,7 +61,7 @@ Field 5. Topic/Piece-Level Prioritization Rubric (Step 3 - 100-Point Rubric ONLY
 Tier bands: **>=80** Immediate Sprint (Layer 1), **60 to 79** Active Backlog (Layer 2), **<60** Consolidate or Hold.
 
 Field 6. Asset Assembly, Independent Verification & Synchronized Release Protocol (Steps 4 to 6):
-- **Step 4 Assembly:** bind Capability + Source + Hybrid Distribution assets into the assigned Step 2 format (handing off to `hero-hub-help`, `see-think-do-care`, `monthly-marketing-calendar`, `seo-writing-ja`, `article-outline-je`, `japanese-note-channel`, and `note-long-form-article-ja`).
+- **Step 4 Assembly:** bind Capability + Source + Hybrid Distribution assets into the assigned Step 2 format (handing off to `hero-hub-help`, `see-think-do-care`, `monthly-marketing-calendar`, `seo-writing-ja`, `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`).
 - **Step 5 Independent QC:** non-maker verification in strict locked sequence (preventing line-edit undo): AI-answer readiness (`geo-writing-for-ai-answers`) -> AI-tell removal (`stop-ai-slop-jp`, MUST run BEFORE line editing) -> native Japanese prose polish (`line-editing-ja`) -> factual and regulatory verification (`fact-checking-ja`) -> disclosure checks (`platform-disclosure-rules`, `honesty-and-ai-disclosure`) -> release QA (`publishing-qa`).
 - **Step 6 Synchronized Release:** publish the long-form stock anchor first, then release native short-form hooks and log release metadata.
 
