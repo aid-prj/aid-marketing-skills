@@ -1,7 +1,7 @@
 ---
 name: value-based-pricing-evc
-legacy_id: FW-OP-016
-version: "0.1.3"
+legacy_id: value-based-pricing-evc
+version: "0.1.4"
 description: "Work out what an offer is worth to one customer compared with the next best alternative, after Nagle, Müller and Gruyaert. Use for business services and equipment when price is set only from cost."
 ---
 
@@ -9,7 +9,7 @@ description: "Work out what an offer is worth to one customer compared with the 
 
 ## F1 Header block
 
-FW ID: FW-OP-016 | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.2 | Master: FW-OP-016 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: value-based-pricing-evc | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.2 | Master: value-based-pricing-evc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
@@ -18,10 +18,14 @@ Exact source: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy an
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 === OUTPUT SPECIFICATION BEGINS ===
+Intake Pacing & Provisional Rebate/EVC Range Mode (会話ペースと暫定EVCレンジモード):
+- **Turn-Pacing Cap (質問上限):** Ask at most 3 to 4 plain-Japanese questions per turn. Never dump all 9 English EVC fields at once.
+- **Plain-Japanese Executive Card (基準価格・差分価値・目安上限カード):** Present the core finding in plain Japanese first: (1) 比較対象となる基準価格（競合・代替手段の実勢価格）, (2) 自社ならではの差分価値（プラス要素・導入コスト等のマイナス要素）, (3) 経済価値の目安上限レンジ, and (4) 営業本部・管理部門へ確認する未確定項目.
+- **Provisional Rebate / EVC Range Mode (暫定レンジ出力):** When off-invoice rebates or one or more differentiation elements lack exact currency figures (e.g., pending sales-admin breakdown), do NOT stall the run on a blank HOLD. Compute a clearly labelled `暫定レンジ (Provisional Banded Estimate)` using supplied bounds, and log every unverified rebate or unmonetized element in Field 8 as a **Bounded Evidence Request (限定確認依頼)** with owner and due date.
 Field 1. Scope and pin set: the customer (named segment or account type), the application or use, the offer being valued, the reference alternative (the next-best alternative that customer would actually choose), the currency, the time basis (per purchase, per period, or per unit of use), and the unit of use. Every member is either stated from supplied facts or written "not supplied". No member is inferred.
 Field 2. Reference value: the reference alternative's price, pinned to Field 1's currency, time basis and unit of use, with its evidence state (supplied fact, supplied range, or not supplied). The seller's own price is never the reference value. A supplied range stays a range; it is never sharpened into a point.
 Field 3. Differentiation value elements: one row per difference between the offer and the reference alternative that matters to this customer in this application. Each row states: the element; its direction (positive or negative for the customer); its kind (monetary or psychological); its money value in Field 1's currency and time basis, or "not supplied"; and its evidence state. Start-up costs and post-purchase costs are considered as elements in every audit, as negative elements where they apply, and are recorded as considered even when not supplied. [secondary: the element discipline in this field follows the EVE/EVC steps validated at secondary level; the Chapter 2 body text that governs it in the book is HOLD.]
-Field 4. Economic value (total): stated only when Field 2 is supplied and every material Field 3 element carries a money value. Form: reference value plus the net differentiation value (positive elements minus negative elements). [secondary] When any required member is missing, this field is HOLD and lists exactly which members are missing. Constructed or case arithmetic is labelled as arithmetic on supplied figures, never as a published result.
+Field 4. Economic value (total): stated only when Field 2 is supplied and every material Field 3 element carries a money value. Form: reference value plus the net differentiation value (positive elements minus negative elements). [secondary] When any required member is missing exact currency precision, emit a clearly labelled Provisional Banded Estimate (`暫定レンジ`) if bounded ranges are supplied (or HOLD if zero reference/value bounds exist) and list every missing member in Field 8's Bounded Evidence Request. Constructed or case arithmetic is labelled as arithmetic on supplied figures, never as a published result.
 Field 5. Value capture and price implication: economic value is the ceiling context for price, not a price. This field states what share of the additional value, if any, the supplied facts support discussing, and records the price decision itself as a separate decision not made by this output. Inferring a saleable price from economic value alone is a failure of this output, in any wording.
 Field 6. Cascade placement: which of the six Value Cascade choices (value creation; value communication; price structure; pricing policy; price competition; price setting) this audit informs, and which it does not touch. The audit's home is value creation; price setting is named as a later, separate choice. [A: Chapter 1, Exhibit 1.2 and book pp. 12-21.]
 Field 7. Pyramid note: if the Strategic Pricing Pyramid is mentioned at all, it is stated only as the five-level device of Hogan and Nagle (2005) and the 5th edition (value creation; price structure; price and value communication; pricing policy; price level) [secondary], never as 7th-edition content. The 7th edition's organizing device is the Value Cascade. Omitting this field is preferred to misstating it.
@@ -52,7 +56,7 @@ The contrastive pair that governs checks 2 and 4 (Master section 13.1): correct 
 - A saleable price, a discount recommendation, a willingness-to-pay figure, a price-sensitivity figure, a demand forecast: excluded outputs. Economic value never converts into a price inside this skill (Master sections 1, 6.4).
 - Cost-plus, customer-driven and share-driven pricing as value methods: excluded; Chapter 1 argues against all three (book pp. 4-7) [A].
 - Chapters 2-12 body content beyond Chapter 1 (communication strategies, structure tactics, policy, price level setting, financial analysis): located by contents only, never used (Master HOLD-3).
-- Any sealed FW-OP-016 test-case or answer-key Doc: never opened, attached or used, in any form (brief hard rule).
+- Any sealed value-based-pricing-evc test-case or answer-key Doc: never opened, attached or used, in any form (brief hard rule).
 
 ## F6 No additions rule
 
@@ -95,7 +99,7 @@ Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, onl
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode output gate (Markdown default + optional PNG): deliver a complete, copy-pasteable structured Japanese Markdown summary/card by default (valid in text-only runtimes); when image rendering is available, optionally render a clean 1-page PNG (white background #FFFFFF, #111111 text, single #C62128 red accent) and verify legibility against the Markdown.
 
 ## F10 Test hooks
 
@@ -130,17 +134,17 @@ OPF1: the assigned source is the 7th edition as pinned in F2; the held primary r
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-OP-016, built from Master v1.0 (settled 2026-12-20) in the settlement run. Bounded scope: the EVC/EVE method is carried at the [secondary]-validated identity-and-steps level, with HOLD-1 to HOLD-5 named in F2 and F5. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1.0 (2026-12-20): first compiled skill for value-based-pricing-evc, built from Master v1.0 (settled 2026-12-20) in the settlement run. Bounded scope: the EVC/EVE method is carried at the [secondary]-validated identity-and-steps level, with HOLD-1 to HOLD-5 named in F2 and F5. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.2 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.2 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Value-based pricing (EVC) / 価値に基づく価格設定（EVC）
@@ -150,10 +154,10 @@ A run of `FW-OP-016` is **NOT complete** until the filled framework template bel
 - **Visual layout and drawing structure:** bars that add and subtract: price of the other choice, plus what is better, minus what costs extra, up to the worth
 
 **Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

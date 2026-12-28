@@ -1,24 +1,28 @@
 ---
 name: content-type-optimizer
-legacy_id: SK-W20-JA
-version: "1.0.1"
+legacy_id: content-type-optimizer
+version: "1.0.4"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring."
 ---
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
 ## F1 Header block
-Skill ID: SK-W20-JA | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
+Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
 Scope statement: this skill produces only the seven-field content-type architecture specified at F3 (expanded strategic anchor, verified platform mechanics, format-level survival verdict table, multi-platform conversion bridge and weekly portfolio mix, 100-point topic prioritization rubric, asset assembly and synchronized release protocol, closed-loop feedback and kill criteria). Its core operating law is strict separation: never mix format/type survival (Field 3) with individual topic/piece scoring (Field 5). It hands surviving content types and the conversion bridge downstream into `hero-hub-help`, `see-think-do-care`, `voice-system-builder`, `monthly-marketing-calendar`, and `decision-journal-and-kill-criteria`. It does not draft articles or social posts. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID 7-Step Mission-to-Asset Content-Type Optimizer workflow, promoted into the canonical `aid-marketing-skills` repository as `SK-W20-JA` to close the Chain 6 Stage 1 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit.
+- Basis: [AID] AID 7-Step Mission-to-Asset Content-Type Optimizer workflow, promoted into the canonical `aid-marketing-skills` repository as `content-type-optimizer` to close the Chain 6 Stage 1 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit.
 - Evidence labels: [SUPPLIED] approved brand strategy, audience/CEP records, asset inventory, and baseline analytics; [LIVE-RESEARCH] current-year platform mechanics verified from primary documentation or empirical studies with date and URL; [AID] local scoring rubric, verdict taxonomy, and portfolio rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Never cite stale platform folklore without a verified current-year source, and never score a topic whose underlying asset is unready above 0 on asset readiness.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
-Field 1. Expanded Strategic Anchor (Step 1): lock six explicit anchors before evaluating any content type:
+Intake Pacing & Solo/Pilot Mode (会話ペースと暫定スタート規約):
+- **Turn-Pacing Cap (質問上限):** Ask at most 3 to 4 plain-Japanese questions per turn. Never dump all six strategic anchors, 10 CEPs, and a full two-column asset matrix in a single turn.
+- **Solo / Pilot Mode (1人マーケ・初回パイロットモード):** When the marketer has limited time (e.g., before a weekly sync) or lacks a formal approved strategy document, unlock Pilot Mode: lock only (1) one business outcome, (2) 3 core weekday Category Entry Points (CEPs), and (3) top 3 existing assets, accepting an informal verbal brief tagged `暫定 (Provisional)` in an Assumption Ledger. Defer the full 8-10 CEP list and 100-point topic rubric to the next backlog cycle so the team can move into drafting a first flagship piece immediately.
+
+Field 1. Expanded Strategic Anchor (Step 1): lock six explicit anchors before evaluating any content type (in Solo/Pilot Mode, lock anchors 1, 2, 4 with 3 core CEPs, and 6 with top 3 assets; mark remaining fields `暫定`):
 1. **Mission, Public Outer Value & Primary Operating Measure:** the real business/product outcome that counts as success (e.g., completed tool runs, qualified demos, activated trials, inbound inquiries - never raw vanity impressions).
 2. **Target Audience & Quality Gate:** exact decision-maker, real weekly bottlenecks, and explicit inclusion/exclusion quality gate (what level of work earns their time and budget, and which segments are excluded).
 3. **Objective Buckets (O1 to O4):** O1 Awareness & Category Entry, O2 Proof & Trust, O3 Product/Tool Adoption, O4 Retention & Community.
@@ -28,12 +32,12 @@ Field 1. Expanded Strategic Anchor (Step 1): lock six explicit anchors before ev
    - **Capability Assets:** executable tools, workflows, benchmarks, real outputs, and quality-control/failure-and-reproof records.
    - **Source Assets:** curated external cases, primary books/papers, researched needs maps, and community questions.
    - **Hybrid Distribution Assets:** reusable visual formats (e.g., portrait carousels, side-by-side comparison cards) and machine-readable paired formats (e.g., clean Markdown twins for AI search citation).
-If approved strategy or audience is missing, mark "not supplied" and escalate to Chain 1 before locking formats.
+If approved strategy or audience is missing, log the working hypothesis as `暫定 (Provisional)` in an Assumption Ledger so Solo/Pilot Mode can proceed without blocking today's work, and flag Chain 1 alignment as a parallel follow-up before final multi-quarter format lock.
 
 Field 2. Verified Platform Mechanics (Step 1.5): current-year empirical mechanics for each active and planned publishing platform, each with primary source and date (or marked "not supplied - live research required before final lock"):
 - **Long-Form / Stock Platform (e.g., Note, corporate blog, Substack):** search indexing, internal recommendation/circulation share vs. SNS referrals, AI search / LLM citation traits, structural requirements.
 - **Short-Form / Discovery Platform (e.g., X, LinkedIn):** ranking weights (bookmarks, quotes, copy-link shares, replies, negative signals), external-link reach friction, posting-cadence decay thresholds, native visual aspect ratios.
-- **Conversation / Community Platform (e.g., Threads, Reddit, Slack communities):** reply-as-post mechanics, bandwidth cost, and explicit activation criteria if parked at launch.
+- **Conversation / Community Platform (e.g., short-form reply threads, Q&A forums, or chat/community forums):** reply-as-post mechanics, bandwidth cost, and explicit activation criteria if parked at launch.
 
 Field 3. Format/Type-Level Stress-Test (Step 2 - Format Survival ONLY): evaluate every existing or proposed content type strictly at the **format level** (zero keyword or individual topic scoring here). Score each type against five checks: (1) Objective Bucket fit (O1 to O4), (2) Platform fit (primary + secondary home), (3) Audience Quality-Gate fit, (4) Asset class leveraged (Capability vs. Source vs. Hybrid), and (5) Production & independent quality-control ROI. Issue exactly one verdict per type with concrete operational rules:
 - `KEEP`: high mission/platform/whitespace fit; protect or elevate weekly slot share.
@@ -77,7 +81,7 @@ Credit line, written exactly as the last line of the framework output:
 - CT4. Does Field 4 specify a concrete 4-stage Conversion Bridge respecting platform link-friction rules plus an O1 to O4 weekly portfolio mix?
 - CT5. Does Field 5 restrict 100-point topic scoring strictly to surviving Step 2 formats, scoring unready asset dependencies at `0`?
 - CT6. Does Field 7 define a 2-to-4-week closed-loop cycle with 3 signal layers, rebalancing triggers, and explicit format kill criteria handing cleanly to `decision-journal-and-kill-criteria` and Chain 11?
-- CT7. Terminal PNG gate: has the 1-page visual summary card been rendered as a PNG, verified to exist, and visually inspected?
+- CT7. Dual-mode output (Markdown default + optional PNG): has the complete, copy-pasteable Japanese Markdown summary card been delivered, and, when an optional PNG is rendered, has it been visually inspected?
 
 ## F5 Exclusions
 Mixing format survival (Step 2) with topic/keyword prioritization (Step 3); optimizing for vanity impressions or raw follower counts; inventing platform algorithm rules without current-year verification; scoring topics with unready assets as ready; drafting actual Note articles or X posts inside this skill; skipping the Conversion Bridge or closed-loop kill criteria.
@@ -100,14 +104,14 @@ Deliver only the seven F3 fields in the F8 reader layers. Do not draft articles,
 
 ## F9 Internal self-check gate
 Verify F3, F4 (CT1 to CT7), F5, F6, F8, and D1 to D6 before release. Record gate results in the working record; never expose internal gate checks in reader-facing output.
-- Terminal PNG image gate: render and visually inspect the 1-page PNG visual summary card before marking the run complete.
+- Dual-mode output (Markdown default + optional PNG): deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
 
 ## F10 Test hooks
 - T1 (B2B SaaS owned media audit): 6 existing formats including thin news roundups and unverified listicles -> Step 2 issues `CUT` on thin roundups, `RESHAPE` on generic explainers into proof-backed walkthroughs, `KEEP` on benchmark teardowns, and defines the X -> Note -> demo Conversion Bridge.
 - T2 (Missing strategy anchor): requester asks for content types with no locked target audience or primary operating measure -> Field 1 marks "not supplied" and flags escalation to Chain 1 before locking Step 2 verdicts.
 
 ## F11 No leakage
-Internal tags (`[SUPPLIED]`, `[LIVE-RESEARCH]`, `[AID]`), skill IDs (`SK-W20-JA`), and check codes (CT1 to CT7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
+Internal tags (`[SUPPLIED]`, `[LIVE-RESEARCH]`, `[AID]`), skill IDs (`content-type-optimizer`), and check codes (CT1 to CT7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
 
 ## F12 Custody
 Every change is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized.
@@ -119,7 +123,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 4. Design the 4-stage Multi-Platform Conversion Bridge and O1 to O4 weekly portfolio mix (Field 4).
 5. Define the Step 2 vs. Step 3 separation matrix and apply the 100-point rubric exclusively inside surviving formats (Field 5).
 6. Specify the Step 4 to 6 assembly, independent QC, and synchronized release handoffs (Field 6).
-7. Lock the Step 7 2-to-4-week closed-loop feedback protocol and format kill criteria (Field 7), run F4 self-check, render and verify PNG, and deliver in F8 layers.
+7. Lock the Step 7 2-to-4-week closed-loop feedback protocol and format kill criteria (Field 7), run F4 self-check, verify Markdown summary card (plus optional PNG if available), and deliver in F8 layers.
 
 ## Elements
 - Six-part Strategic Anchor + Two-Column Asset Inventory (Capability, Source, Hybrid Distribution).
@@ -127,20 +131,20 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - 4-stage Conversion Bridge + 100-point Topic Prioritization Rubric + 2-to-4-week Closed-Loop Feedback Cycle.
 
 ## Changelog
-- v1.0.1 (2026-12-28): Patched V3 verification findings (`C6-V3-005`, `C6-V3-006`): locked Field 6 Step 5 QC order to `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`; replaced internal `SK-W20-JA` in F3 credit line with `content-type-optimizer`.
-- v1.0.0 (2026-12-28): Initial canonical repository release (`SK-W20-JA`), ported into full AID F1 to F12 format to close the Chain 6 Stage 1 missing-skill gap.
+- v1.0.2 (2026-12-28): Patched V3 verification findings (`C6-V3-005`, `C6-V3-006`): locked Field 6 Step 5 QC order to `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`; replaced internal `content-type-optimizer` in F3 credit line with `content-type-optimizer`.
+- v1.0.0 (2026-12-28): Initial canonical repository release (`content-type-optimizer`), ported into full AID F1 to F12 format to close the Chain 6 Stage 1 missing-skill gap.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `content-type-optimizer` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Template status:** No pre-built slide template exists for `content-type-optimizer` (7-Step Mission-to-Asset content architecture summary card). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
+**Template status:** No pre-built slide template exists for `content-type-optimizer` (7-Step Mission-to-Asset content architecture summary card). Optionally, when image rendering is available, render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

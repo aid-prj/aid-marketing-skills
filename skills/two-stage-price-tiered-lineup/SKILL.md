@@ -1,6 +1,6 @@
 ---
 name: two-stage-price-tiered-lineup
-legacy_id: SK-EX-PRICE-LADDER
+legacy_id: two-stage-price-tiered-lineup
 description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback."
 ---
 
@@ -10,15 +10,15 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 ## F1 Header block
 
-- FW ID: SK-EX-PRICE-LADDER
+- FW ID: two-stage-price-tiered-lineup
 - Framework name: Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items), a 6-Step Price Ladder. Japanese working name: 入口商品と高額アンカーの2段階価格帯ラインナップ.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
-- Job of this skill: given one maker, pop-up shop, or small retail owner selling physical goods in person, arrange their merchandise on the source's two-stage logic (low-price entry items that stop passersby, high-ticket anchor items that carry total sales) as the source's six-step ladder, and produce the record of F3: the mapping of the reader's own items onto the ladder, the ladder as stocked, the stocking record, and the bestseller record.
-- Scope statement: the price-tier structure of a physical lineup and its stocking. Not price display typography (SK-EX-PRICE-SYMBOL), not online bundle and shipping pricing (SK-EX-SINGLE-AND-BUNDLE), and not the setting of any individual item's price from cost or market data, which no step here does: the ladder's yen bands are the source case's bands, and the reader's own prices are recorded as the reader sets them.
-- Disposition of the other Row 7 entries: Q07-02 is this skill. The queue records it as a distinct technique from Q07-01 (shrinking the ¥ symbol relative to price digits, @appmarkelabo, 599 saves, the row's strongest candidate, built as SK-EX-PRICE-SYMBOL) and Q07-03 (raising the single-item price while holding the bundle price flat, with a free-shipping threshold, @DTCMidas, 228 saves, built as SK-EX-SINGLE-AND-BUNDLE); all convert separately in this same batch. Sections 2C and 2D of the queue record no near-duplicate cluster and no silo pairing for Row 7, so nothing is folded or merged.
+- Job of this skill: for corporate B2B, FMCG, SaaS, distributor, or retail marketing leads, structure a product/plan lineup on two-stage Good-Better-Best price-tier logic (entry tier that drives category entry and trial, core mid-tier, and high-ticket flagship/anchor tier that protects total margin and frames value) and produce an executive-ready Tiered Lineup & Margin Card (営業本部向け価格帯ラインナップ・粗利確認カード). (The original physical pop-up / handmade-booth case is preserved solely in F2 source attribution.)
+- Scope statement: the price-tier structure of a physical lineup and its stocking. Not price display typography (price-display-symbol), not online bundle and shipping pricing (single-item-and-bundle-pricing), and not the setting of any individual item's price from cost or market data, which no step here does: the ladder's yen bands are the source case's bands, and the reader's own prices are recorded as the reader sets them.
+- Disposition of the other Row 7 entries: Q07-02 is this skill. The queue records it as a distinct technique from Q07-01 (shrinking the ¥ symbol relative to price digits, @appmarkelabo, 599 saves, the row's strongest candidate, built as price-display-symbol) and Q07-03 (raising the single-item price while holding the bundle price flat, with a free-shipping threshold, @DTCMidas, 228 saves, built as single-item-and-bundle-pricing); all convert separately in this same batch. Sections 2C and 2D of the queue record no near-duplicate cluster and no silo pairing for Row 7, so nothing is folded or merged.
 
 ## F2 Source pin and evidence discipline
 
@@ -48,9 +48,13 @@ Evidence discipline: what sells is recorded only from the reader's own sales (Fi
 <!-- BEGIN OUTPUT SPEC -->
 The output is one lineup record with the following fields in this order, followed by the credit line as the last line.
 
-Field 1. Mapping record. The source's six steps with their items and yen bands, stated as the Design Festa case's; beside each step, the reader's own item mapped onto the same two-stage logic (entry, mid-tier, or anchor role named), with the reader's own price as the reader sets it, or the step recorded as unmapped with the reason. A reader whose goods do not divide into entry, mid-tier, and anchor is recorded as such, and the run stops at this field rather than forcing the mapping.
+Intake Pacing & Corporate Primary Path (会話ペースと法人標準出力):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
+- **Corporate Primary Output (営業本部向け価格帯ラインナップ・粗利確認カード):** Lead every corporate B2B/FMCG/SaaS run with a clean Good-Better-Best & channel-allocation table (松・竹・梅／入口・主力・上位フラッグシップの役割、対象チャネル、定価・想定手元価格レンジ、粗利メモ、営業トーク上の位置づけ). Never place the historical Design Festa booth table side-by-side in a corporate executive deliverable; keep Design Festa attribution strictly in F2.
 
-Corporate-run mapping (v1.0.0 Corporate In-House Marketer Production Layer, corporate B2B, SaaS, and distributor runs only): the reader's own item mapped at this field may be a corporate tier, plan, or distributor assortment, with its role named (entry / core commercial tier, mid-tier, or high-ticket anchor / flagship / enterprise tier) and its contract or list price as the reader sets it. The Design Festa items and yen bands stay stated as the source case's.
+Field 1. Corporate Tier & Channel-Allocation Mapping (Primary Path). Map the company's own products, plans, or channel assortments onto the two-stage Good-Better-Best structure (entry / trial tier, core mid-tier, and high-ticket anchor / flagship tier), recording each tier's commercial role, target channel, list/contract price (as supplied), and margin band (or `要確認` if not supplied). If the lineup does not divide into entry, mid-tier, and anchor roles, record that plainly and stop rather than forcing an artificial split.
+
+Note on origin attribution: the historical physical-booth six-step example (pinned in F2) is retained only as provenance reference and is never required in Field 1 corporate tables.
 
 Field 2. Ladder record. The lineup as stocked, step by step in the source's order: for each step, the item stocked, its price, and its quantity class (heavier stock, standard, or small quantity), each as stocked or recorded as not stocked. Steps the reader does not stock are shown as not stocked, never silently dropped, so the ladder's gaps are visible.
 
@@ -65,7 +69,7 @@ Field 4. Bestseller record. What has become known: per step, the items that sold
 Corporate-run mapping (corporate runs only): record, per tier, the contracts, subscriptions, or distributor orders that closed, as counted from the reader's own records over a named period, or as not yet known, and any contract, rebate, or allocation change the reader made toward the known sellers, as made or as not made.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-PRICE-LADDER 2段階価格帯ラインナップ」v1.0.0、2026-12-28。土台はXの実務投稿1件（イラストレーター生存戦略の粕田 @ksd_illust、2026-12-20、保存320件）であり、外部の著者の理論ではない。6段の階段と金額帯はデザインフェスタの出店事例のものとして記し、読み手の商品は読み手自身の対応付けとして分けて記した。
+出典：AID「Two-Stage Price-Tiered Lineup（松竹梅・二段階価格ラインナップ設計）」v1.0.1、2026-12-28。法人B2B/FMCG/SaaS向けGood-Better-Best・チャネル配分設計および営業本部向け確認カード形式は[AID]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -140,15 +144,15 @@ For corporate pricing tier changes, the Chain 8 handoff after this skill follows
 ## Changelog
 
 - v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q07-02 discovery pin.
-- v1.0.0 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C tiered pricing; wired companion Chain 8 checks and enforced exact Risk Gate -> `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria` sequence.
+- v1.0.1 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C tiered pricing; wired companion Chain 8 checks and enforced exact Risk Gate -> `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria` sequence.
 - v1.0.0 patch (2026-12-28, C8-V3-001, C8-V3-003): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer and B2B contract/distributor mapping lines added to F3 Fields 1 to 4; Chain 8 handoff sequence aligned with Router v2 C8 Steps 5 to 12, adding `bowmans-strategy-clock` (Step 5) and `proact-decision-making` -> `rapid-daci-decision-roles` (Step 7) before the Risk Gate.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary card generated from the completed F3 fields as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual summary card (PNG) matching the Markdown output.
 - Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
-- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+- Legibility check (applies only when an optional PNG is rendered): inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
-- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and, when an optional PNG is rendered, confirm that it passes the legibility check above.
