@@ -1,7 +1,7 @@
 ---
 name: workflow-reporting
 legacy_id: WF-07
-version: "0.1.4"
+version: "0.1.5"
 description: "Report campaign results against pre-launch expectations (or flagged retroactive baselines), with limits and next-step inputs. Use after a campaign has run."
 ---
 
@@ -13,6 +13,18 @@ Scope statement: this skill produces only the Master's six-field report at F3 (d
 
 ## F2 Source pin
 Pin: the WF-07 row approved in AID internal authoring review on 2026-12-20 with amendments, an AID authoring record (approval record and drafted row, local, see source-gate.md). AID-original: no external author, book, or framework. Labels: [APPR] approved row, [AID] AID-original design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Reporting** (`workflow-reporting`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Report campaign results against pre-launch expectations (or flagged retroactive baselines), with limits and next-step inputs. Use after a campaign has run):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

@@ -8,15 +8,27 @@ description: "Step 4 of the AID campaign workflow: make approved creative into f
 
 ## F1 Header block
 
-FW ID: WF-04 | Framework: 04 Production (Agency Workflow, step 4 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.2 | Master: WF-04 Master v1.2 (settled 2026-12-20; v1.1 cure 2026-12-20), basis Claude's standing WF amendments (2026-12-20) and the drafted WF-04 row in this lane | Master template of record: Framework Study Master v1.4.
+FW ID: WF-04 | Framework: 04 Production (Agency Workflow, step 4 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.2 | Master: WF-04 Master v1.2 (settled 2026-12-20; v1.1 cure 2026-12-20), basis writing AI assistant's standing WF amendments (2026-12-20) and the drafted WF-04 row in this lane | Master template of record: Framework Study Master v1.4.
 
-Scope statement (on the skill's face): this skill produces only the Master's own output, the one production hand specified at F3. The Master limits this step to making the approved creative into finished, checked assets and handing them to 05 Media; it re-decides no creative or strategy, restates no part of FW-PR-001's video procedure, and does the media step's job nowhere. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
+Scope statement (on the skill's face): this skill produces only the Master's own output, the one production hand specified at F3. The Master limits this step to making the approved creative into finished, checked assets and handing them to 05 Media; it re-decides no creative or strategy, restates no part of workflow-production's video procedure, and does the media step's job nowhere. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-Pin: Claude's standing WF amendments (2026-12-20; record wf-approval-claude-2026-12-20.md) and the drafted WF-04 row built under them (framework-row.md in this lane). This step is AID-original. No book, no external author, and no published production framework is a source, and the content of the steps before and after (WF-03's creative procedure, FW-PR-001's video procedure, 05 Media's procedure) is not restated here; those lines keep their own Masters.
+Pin: writing AI assistant's standing WF amendments (2026-12-20; record wf-approval-claude-2026-12-20.md) and the drafted WF-04 row built under them (framework-row.md in this lane). This step is AID-original. No book, no external author, and no published production framework is a source, and the content of the steps before and after (WF-03's creative procedure, workflow-production's video procedure, 05 Media's procedure) is not restated here; those lines keep their own Masters.
 Evidence labels: [A] the amendments' and held chain records' own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (the standing amendments; framework-row.md in this lane).
 Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap in what was received is returned to 03, never filled by guessing or by remaking the creative here.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Production** (`workflow-production`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 4 of the AID campaign workflow: make approved creative into finished, checked files for each place it will run. Use when drafts are approved):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -56,7 +68,7 @@ Each item is answered yes or no against the finished output. Any no triggers tha
 
 - Re-deciding creative or strategy: the creative is 03's decision and the bounds are the strategy hand's; this step makes within them or returns.
 - Fixing a claim that runs past the bounds by rewriting it here: a claim past the bounds returns to 03.
-- Video production under FW-PR-001: that line governs the making of a video end to end under its own brief package and storyboard approvals; this step does not restate, replace, or re-run it.
+- Video production under workflow-production: that line governs the making of a video end to end under its own brief package and storyboard approvals; this step does not restate, replace, or re-run it.
 - Media selection, placement, and buying: step 05. This step only makes assets in the forms media stated it needs.
 - Launch and publishing: step 06. Nothing in this step goes public.
 - Measurement and reporting: later steps. This step does not choose, sharpen, or replace the observable set at strategy.
@@ -92,7 +104,7 @@ The skill produces only the output specified at F3, in the reader layers of F8. 
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-Line specific notes: D9 binds hardest on FW-PR-001's video procedure and on the neighbouring steps' own content, which is never restated here; D13 binds on creative, strategy, and media content; D17 and D19 bind on claims and rights, which come from the received material or are marked not supplied or unconfirmed; D5 is read in this line's prescribed form (opening decision line first, plain block after the framework output, per the build brief and section 16 of the Master).
+Line specific notes: D9 binds hardest on workflow-production's video procedure and on the neighbouring steps' own content, which is never restated here; D13 binds on creative, strategy, and media content; D17 and D19 bind on claims and rights, which come from the received material or are marked not supplied or unconfirmed; D5 is read in this line's prescribed form (opening decision line first, plain block after the framework output, per the build brief and section 16 of the Master).
 
 ## F8 Reader layers (fixed shape; Master sections 15 and 16)
 
@@ -151,7 +163,7 @@ EL8 Deviation: any difference from the approved creative; an unapproved improvem
 
 - C-1: the basis is an approved AID authoring record (the standing amendments) plus the assigned chain position, not an external text. This skill's filling rules are AID design, labelled as such in the Master, and are never presented as an external author's doctrine.
 - C-2: no documented source case exists. Constructed teaching material in the Master is labelled constructed and is never presented as a real client's production.
-- C-3: WF-03 is not built, and FW-PR-001 is a separate narrower line for video. This skill takes the WF-03 hand off as assigned and states the FW-PR-001 boundary on its face; it restates neither line's procedure.
+- C-3: WF-03 is not built, and workflow-production is a separate narrower line for video. This skill takes the WF-03 hand off as assigned and states the workflow-production boundary on its face; it restates neither line's procedure.
 
 ## Solo mode (AID extension, chartered by Master v1.2 amendment 2026-12-21)
 
@@ -168,6 +180,6 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## Changelog
 
 v0.1.0 (2026-12-20): first compiled skill for WF-04, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
-v0.2.0 (2026-12-20): reissued against Master v1.1 under the Gemini-substitute authoring approval, round 2. F3 is re-spliced verbatim from Master v1.1 section 2S and now carries twelve fields, the exclusions surfaced field standing immediately after Production decision, so shape rule S2 is instructed at the head of the output specification. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20 recorded in the Master v1.1 settlement changelog).
+v0.2.0 (2026-12-20): reissued against Master v1.1 under the research AI assistant-substitute authoring approval, round 2. F3 is re-spliced verbatim from Master v1.1 section 2S and now carries twelve fields, the exclusions surfaced field standing immediately after Production decision, so shape rule S2 is instructed at the head of the output specification. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20 recorded in the Master v1.1 settlement changelog).
 
 v0.3.0 (2026-12-21): reissued against Master v1.2 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.2 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
