@@ -1,14 +1,14 @@
 ---
 name: ai-output-quality-and-voice-control
 legacy_id: SK-AI-003
-version: "1.0.0"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic corporate AI output quality and Japanese brand-voice control system. Prevents AI-sounding prose upstream (stance and primary-fact brief, 1 to 3 real company voice reference samples, negative-constraint list, uneven-weight skeleton, surface format rules) and runs separated downstream review passes (structure/facts via fact-checking-ja, fabricated-experience check, translationese pass, read-aloud rhythm and symmetric-block check, stock-phrase cleanup via stop-ai-slop-jp then line-editing-ja and publishing-qa) with findings-only human decisions and drift logging."
 ---
 
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)
 
 ## F1 Header block
-Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field AI Output Quality Standard and Review Protocol specified at F3 (Voice Reference Pack, Pre-Draft Brief Template, paste-ready Drafting Instruction Block, Negative-Constraint List, Structural Skeleton and Surface Format Contract, separated Downstream Review Points and Pass Order, Acceptance Thresholds by Content Type, and Sample Set with Drift Logging and Boss-Ready Line). It is strictly model-agnostic and tool-agnostic: every upstream brief, voice anchor, and downstream check works by what the writer supplies, asks, and verifies inside whatever AI chat or editor the marketer already uses. It never names, ranks, compares, or recommends specific AI models or vendors, and never uses AI-detector tools as a quality gate. It keeps `stop-ai-slop-jp` (v0.1.8) fixed output contracts untouched, placing upstream prevention, fabricated-experience inventory, translationese checks, and measurable rhythm checks inside this skill while wiring canonical native Japanese downstream checks (`fact-checking-ja`, `stop-ai-slop-jp`, `line-editing-ja`, `publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -74,6 +74,7 @@ Field 7. Acceptance Thresholds by Content Type (`thresholds_by_content_type`):
   - **Detector exclusion rule**: automated AI-text detector scores are NEVER used as an acceptance gate.
 
 Field 8. Sample Set, Drift Logging, and Continuous Refresh Loop (`sample_set`, Drift Log, Boss-Ready Line):
+- **Single-Pass Combined Sample QA Checklist Option (UX-C12-04)**: for Stage 5 pilot samples under time constraints, allow running a single combined QA pass covering `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa` on the sample set instead of four separate sequential stops, while preserving each pass's pass/fail criteria.
 - **Sample Set (Stage 5 handoff)**: name the concrete sample pieces tested through Stage 5 (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`). Any sample failing Field 7 thresholds returns to Stage 4 to tighten Fields 1, 4, or 5 before team rollout.
 - **Drift Logging protocol**: log recurring editorial fixes, newly emerging Japanese AI-phrasing patterns, translationese drift, and surface-specific quality failures (strictly tool-agnostic; no vendor/model scoring). Any editorial fix recurring **2 or more times** is promoted permanently into Field 1 (rejected/approved pair), Field 4 (`banned_patterns`), or Field 7 thresholds, and fed back into Chain C12's weekly Monday 9:00 AM JST **Living-Chain Refresh Protocol** (and the 2 to 4 week `voice-system-builder` review cycle where active).
 - **Exit handoff**: feeds the checked standard and passed sample set into C12 Stage 6 `AIAdoptionGovernancePack` (handing off to C11 at the review date and to C6 for governed owned-media production).
@@ -90,7 +91,7 @@ Credit line, written exactly as the last line of the framework output:
 - AQ4. Does Field 5 enforce outline-first uneven section weight and per-surface format contracts?
 - AQ5. Does Field 6 enforce the exact separated downstream pass order (D1 structure/facts via `fact-checking-ja` -> D2 invented-experience check -> D3 translationese -> D4 read-aloud rhythm & symmetric blocks -> D5 `stop-ai-slop-jp` BEFORE `line-editing-ja`, then `publishing-qa`), outputting findings and suggested fixes for human decision rather than blind full-text rewrites?
 - AQ6. Are zero AI model names, zero vendor names, zero AI-detector gates, and canonical native Japanese slugs (`fact-checking-ja` and `line-editing-ja`) used throughout, while keeping `stop-ai-slop-jp` v0.1.8's fixed contract untouched?
-- AQ7. Does Field 8 include the Drift Logging protocol feeding recurring patterns back into C12's weekly Living-Chain Refresh Protocol, and is the terminal PNG visually verified?
+- AQ7. Does Field 8 include the Drift Logging protocol feeding recurring patterns back into C12's weekly Living-Chain Refresh Protocol, and is the copy-pasteable Japanese Markdown record delivered (with the optional PNG summary card visually verified only when requested and rendered)?
 
 ## F5 Exclusions
 Naming, ranking, comparing, or recommending specific AI models or model vendors; using automated AI-detector tools as a quality gate; issuing blind full-text rewrites instead of findings and suggested fixes for human decision; modifying `stop-ai-slop-jp` v0.1.8's fixed output contract; citing non-Japanese-native editing or fact-checking variants instead of canonical `fact-checking-ja` and `line-editing-ja` for Japanese corporate text; inventing primary facts, experiences, customer quotes, or voice reference samples; drafting single-article campaign copy in place of C6; bypassing Stage 3 Locked AI Governance Mandate.
@@ -112,7 +113,7 @@ Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), �
 
 ## F9 Internal self-check gate
 Before delivery, verify against F3, F4 (AQ1 to AQ7), F5, F6, F8, D-sweep, and Delivered-Sheet Gate. Record the check in the working record (never in reader output).
-- Terminal PNG image gate: the filled visual summary card has been rendered as a PNG file, exists on disk, and passed visual inspection (readable Japanese text, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, single `#C62128` accent, resolved facts and next actions only). If PNG rendering fails, stop and report `BLOCKED/INCOMPLETE`.
+- Terminal output check (Dual-Mode): the verified 8-field AI Output Quality Standard and Review Protocol is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual summary card is requested and rendering is available, verify readability, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
 
 ## F10 Test hooks
 - T1 (Mood-word prompt failure): Team prompts "人間らしく書いて" with no company examples or primary facts -> Field 1 requires 1 to 3 real company texts (marking missing slots `[GAP: NEEDS CLEAN GOLDEN EXAMPLE]`) and Field 2 requires stance + primary facts before drafting.
@@ -132,7 +133,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 3. Lock company-specific bans plus the corporate default Negative-Constraint List (Field 4), Structural Skeleton Rule (uneven section weight), and Surface Format Contract (Field 5).
 4. Configure the separated findings-only Downstream Review Passes in exact order: D1 structure/facts (`fact-checking-ja`) -> D2 fabricated-experience check -> D3 translationese -> D4 read-aloud rhythm and symmetric-block break -> D5 `stop-ai-slop-jp` BEFORE `line-editing-ja`, then `publishing-qa` (Field 6).
 5. Set per-surface Acceptance Thresholds (Field 7), name the Stage 5 Sample Set, and initialize the Drift Log connected to C12's weekly Living-Chain Refresh Protocol (Field 8).
-6. Run F4 self-check (AQ1 to AQ7), verify zero model/vendor names and canonical `-ja` slugs, render and visually verify the terminal PNG summary card, and deliver in F8 layers.
+6. Run F4 self-check (AQ1 to AQ7), verify zero model/vendor names and canonical `-ja` slugs, deliver the copy-pasteable Japanese Markdown record (render and visually verify the optional PNG summary card only when requested), and deliver in F8 layers.
 
 ## Elements
 1. Voice Reference Pack (1 to 3 real company-published texts)
@@ -145,19 +146,23 @@ Every change is a new version saved beside the old, never shorter than the versi
 8. Sample Set, Drift Logging, and weekly C12 Refresh Loop
 
 ## Changelog
+- v1.0.3 (2026-12-28, BC-R3-001): Switched the operational native Japanese QA wiring from `line-editing-je` / `fact-checking-je` to the canonical native Japanese QA slugs `line-editing-ja` / `fact-checking-ja` (L5, L12, L17, L58, L59, L62, L67, L77, L78, L92, L93, L97, L107, L120, L134), matching Procedure step 6. `-je` stays scoped to English written by Japanese writers. Merge dependency: `feat/ja-writing-and-voice-skills-20261228` (`cd522970`), which carries `line-editing-ja` / `fact-checking-ja` v1.0.1, merges into main first. Earlier changelog entries below are kept as history.
+- v1.0.1 (2026-12-28, UX-C12-02, UX-C12-04): Aligned Stage 4->5 handoff slugs strictly to canonical `line-editing-je` and `fact-checking-je`; added Single-Pass Combined Sample QA Checklist option for Stage 5 pilot samples; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG.
+- v1.0.2 (2026-12-28, BC-R2-003, BC-R2-010): Marked the terminal PNG optional in AQ7 and Procedure step 6; kept canonical `-ja` slugs in Procedure step 6 per the canonical `-ja` / `-je` ruling (`BC-R2-004` stays `-ja`; merge dependency on the native Japanese QA skills branch); restored the original v1.0.0 changelog wording.
 - v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 4 (`SK-AI-003`). Built strictly model-agnostic and tool-agnostic around upstream humanization controls, separated findings-only downstream passes (wiring `fact-checking-ja`, `stop-ai-slop-jp`, `line-editing-ja`, and `publishing-qa`), and Drift Logging connected to C12's weekly Living-Chain Refresh Protocol.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `ai-output-quality-and-voice-control` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
+- **Default (Text-First Corporate Mode):** A run of `ai-output-quality-and-voice-control` is **complete** once the 8-field quality standard and review checklist are delivered in copy-pasteable Japanese Markdown ready for team handbook/ringi paste. Cap interactive intake at 3-4 plain-Japanese questions per turn.
+- **Optional PNG Export:** Render the 1-page visual-summary card (`PNG`) only when requested for slides and image rendering is available in the runtime. Never block quality-standard delivery on PNG generation.
 
 **Template status:** Render a structured 1-page visual-summary card (`PNG`) showing the upstream brief requirements, 5-pass downstream QC order, per-surface acceptance thresholds, and concrete next actions (resolved facts and explicit next actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core quality gate or headline standard.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

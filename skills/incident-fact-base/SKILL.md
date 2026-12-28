@@ -1,6 +1,7 @@
 ---
 name: incident-fact-base
 legacy_id: SK-CR-002
+version: "1.0.2"
 description: "Build a live corporate incident fact sheet separating confirmed operational facts, unconfirmed claims, chronological timeline, impact scope, and legal/PR holds BEFORE any public crisis statement or apology is drafted."
 ---
 
@@ -11,11 +12,11 @@ description: "Build a live corporate incident fact sheet separating confirmed op
 - Skill ID: SK-CR-002
 - Skill name: Incident Fact Base (Live Operational Verification Sheet). Japanese working name: インシデント事実基盤シート（確認済事実・未確認情報・時系列の分離）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28).
-- Master equivalent: AID original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-ja`, which verifies marketing articles rather than live operational records).
+- Skill version: v1.0.2 (2026-12-28).
+- Master equivalent: AID original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-je`, which verifies marketing articles rather than live operational records).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a live corporate incident (product defect, recall trigger, data/security breach, service outage, executive/employee misconduct, regulatory inquiry, or viral reputational allegation), produce a timestamped, auditable fact sheet separating what is operationally confirmed from what is unconfirmed, disputed, or legally held, strictly BEFORE `corporate-crisis-communication` drafts any statement or `error-recovery-and-apology` drafts any apology.
-- Scope statement: mandatory Stage 1/2 verification gate in Chain 10 (Incident and Crisis Response). Does NOT draft public statements, apologies, or social replies (that is `corporate-crisis-communication` or `moderation-and-crisis`). Does NOT handle routine marketing article verification (that is `fact-checking-ja`).
+- Scope statement: mandatory Stage 1/2 verification gate in Chain 10 (Incident and Crisis Response). Does NOT draft public statements, apologies, or social replies (that is `corporate-crisis-communication` or `moderation-and-crisis`). Does NOT handle routine marketing article verification (that is `fact-checking-je`).
 
 ## F2 Source pin and evidence discipline
 
@@ -79,13 +80,13 @@ Field 7. Handoff gate verdict and Fact Owner sign-off:
 ## F5 Exclusions
 
 - Not a public statement or press-release writer (that is `corporate-crisis-communication`).
-- Not a marketing article fact-checker (that is `fact-checking-ja` or `fact-checking-je`).
+- Not a marketing article fact-checker (that is `fact-checking-je`).
 - Not legal counsel; flags statutory disclosure triggers for Legal sign-off without issuing legal opinions.
 - Not a competitive-response planner for rival price cuts or launches (route those to Chain 8 or Chain 1 + `scenario-planning`).
 
 ## F6 No additions rule
 
-Do not draft press releases, apologies, social replies, or root-cause postmortems inside this sheet. Output only the 7 fields of F3 and the PNG summary card.
+Do not draft press releases, apologies, social replies, or root-cause postmortems inside this sheet. Output only the 7 fields of F3: deliver the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 
 ## F7 Deviation classes
 
@@ -114,7 +115,7 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-12-28 to replace misuse of `fact-checking-ja` in Chain 10 and enforce verified operational fact separation before corporate crisis communications. New version beside old, never shorter.
+Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-12-28 to replace misuse of `fact-checking-je` in Chain 10 and enforce verified operational fact separation before corporate crisis communications. New version beside old, never shorter.
 
 ## Procedure
 
@@ -123,12 +124,12 @@ Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-
 3. Quarantine all unverified allegations, rumours, and guesses into Field 3 with verification owners and target times.
 4. Build the JST chronological timeline (Field 4) and stakeholder impact / fault-status record (Field 5).
 5. Record all Legal/PR holds and statutory disclosure checks (Field 6).
-6. Issue the binding handoff gate verdict for `corporate-crisis-communication` (Field 7) and render the PNG summary card.
+6. Issue the binding handoff gate verdict for `corporate-crisis-communication` (Field 7) and deliver the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 
 ## Elements
 
 - Inputs: operational logs, QA/security reports, support escalations, external allegations/media inquiries, `cynefin-problem-routing` output.
-- Outputs: 7-field Live Incident Fact Base + binding handoff gate (**HOLDING STATEMENT ONLY** / **FULL STATEMENT AUTHORISED** / **REDIRECT TO NON-CRISIS CHAIN**) + PNG summary card.
+- Outputs: 7-field Live Incident Fact Base + binding handoff gate (**HOLDING STATEMENT ONLY** / **FULL STATEMENT AUTHORISED** / **REDIRECT TO NON-CRISIS CHAIN**) + optional PNG summary card (Text-First Crisis Mode: structured Japanese Markdown record completes the run).
 - Upstream skills: `front-door-triage`, `cynefin-problem-routing`, `evidence-inference-hypothesis-rules`.
 - Downstream skills: `corporate-crisis-communication`, `error-recovery-and-apology` (only when Confirmed Own Error), `moderation-and-crisis` / `complaint-handling` (Tier 3 only), `after-action-review` (post-closure).
 
@@ -136,13 +137,16 @@ Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-
 
 - v1.0.0 (2026-12-28): Initial production release (`SK-CR-002`), establishing operational incident verification strictly before public crisis statements in Chain 10.
 - v1.0.0 patch (2026-12-28, C10-V3-002): added the optional Rule E2 `paused_chain` / `paused_stage` record to Field 1, carried forward unchanged in Field 7.
+- v1.0.1 (2026-12-28, UX-C10-02): Converted terminal PNG hard gate to dual-mode Text-First Crisis Mode (copy-pasteable Japanese Markdown default + optional PNG when requested and rendering is available); aligned `fact-checking-je` slug.
+- v1.0.2 (2026-12-28, BC-R2-003, BC-R2-009): Marked the PNG summary card optional in F6 and Procedure step 6 (copy-pasteable Japanese Markdown record is the default); removed the duplicated `fact-checking-je` slug in the scope exclusions.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Text-First Crisis Output + Optional Visual Summary Card (PNG) / 最終出力：テキスト優先出力＋任意ビジュアル要約カード（PNG）
 
-- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- **Text-First Crisis Mode (Default Completion Gate):** A run of this skill is **complete** once the verified 7-field Incident Fact Base and binding handoff gate are delivered in copy-pasteable Japanese Markdown (ready for immediate Legal, Executive, and PR paste). Cap interactive intake at 3-4 plain-Japanese questions per turn.
+- **Optional PNG Visual Summary Card:** Render a visual summary card (PNG) only when explicitly requested for post-approval briefing or slides and image rendering is available in the runtime. Never block urgent crisis delivery on PNG generation.
 - Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
 - Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
-- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and, when an optional PNG summary card is rendered, confirm it passes the legibility check above.

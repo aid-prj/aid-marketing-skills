@@ -1,14 +1,15 @@
 ---
 name: presenting-results
 legacy_id: SK-B24
+version: "0.1.4"
 description: "Check and prepare a presentation of results and a recommendation so that each statement matches the evidence. Use before reporting to a client or boss."
 ---
 
 # Presenting Results and Recommendations
 
 ## F1 Header block
-FW ID: SK-B24 | Framework: Presenting results and recommendations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B24 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field presentation check at F3 (presentation intake, result inventory, presentation check and verdict per element, the presentation or the held notice, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: WF-07 Reporting (passed) owns the periodic report against pre-launch observables with its three-route ending; this skill is the per-engagement presentation of a delivered result and its recommendation. FW-DM-026 Boss-Agreement Kit (passed, P3) owns the upward agreement ask; this skill presents the result the agreement is asked on. SK-A08 (passed) specifies the figures; this skill decides the presentation order and wording around them. This skill never states what the records do not support, and it does not publish anything.
+FW ID: SK-B24 | Framework: Presenting results and recommendations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: SK-B24 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field presentation check at F3 (presentation intake, result inventory, presentation check and verdict per element, the presentation or the held notice, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: workflow-reporting Reporting (passed) owns the periodic report against pre-launch observables with its three-route ending; this skill is the per-engagement presentation of a delivered result and its recommendation. boss-agreement-kit Boss-Agreement Kit (passed, P3) owns the upward agreement ask; this skill presents the result the agreement is asked on. `writing-with-numbers` specifies the figures; this skill decides the presentation order and wording around them. This skill never states what the records do not support, and it does not publish anything.
 
 ## F2 Source pin
 Pin: AID Skills Map v0.3, Part B B-24 entry and Part D re-rank at rank 23, plus the lane charter for this line (decision first; numbers only with window and source; a failed or reversed result presented as failed or reversed, never buried; the recommendation labelled with its basis and the decision named as the decision maker's; completion and comprehension counts never merged). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: the Pyramid Principle text; the one-page-decision-memo skill as a text; Storytelling with Data. No rule rests on any of them. Labels: [AID] AID-original. Absent evidence: "not supplied".
@@ -34,7 +35,7 @@ Credit line, written exactly as the last line of every output: 出典：AIDPrese
 - CL7. Does Field 6 state what was made, carried, rewritten, refused, and held, the unknowns, and the non-actions, and is the credit line exact and last?
 
 ## F5 Exclusions
-Leading with a post-hoc figure while the agreed measure missed or reversed; burying, softening, or silently dropping a failed or reversed result; stating a number with no window or no source; inventing a number, window, source, target, or result; merging completion and comprehension counts or substituting one for the other; stating the decision as already made; issuing a presentation from a record too thin to present; the periodic report (WF-07); the upward agreement ask (FW-DM-026); specifying a figure or chart (SK-A08); measuring or remeasuring a result; making the decision; any rule resting on the Pyramid Principle text, on the one-page-decision-memo skill as a text, or on Storytelling with Data (none held); publishing, posting, or scheduling.
+Leading with a post-hoc figure while the agreed measure missed or reversed; burying, softening, or silently dropping a failed or reversed result; stating a number with no window or no source; inventing a number, window, source, target, or result; merging completion and comprehension counts or substituting one for the other; stating the decision as already made; issuing a presentation from a record too thin to present; the periodic report (workflow-reporting); the upward agreement ask (boss-agreement-kit); specifying a figure or chart (SK-A08); measuring or remeasuring a result; making the decision; any rule resting on the Pyramid Principle text, on the one-page-decision-memo skill as a text, or on Storytelling with Data (none held); publishing, posting, or scheduling.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A run whose record is too thin to present is a complete output: Field 4 is a held notice.
@@ -57,7 +58,13 @@ No tags, IDs, gate language, or builder commentary in reader output.
 ## F12 Custody
 New version beside old, never shorter. Master Index not edited.
 
+## Fast-Track Executive Budget Defense Path (UX-C11-02)
+When an executive budget or renewal decision is due within 24 hours (especially after `corporate-small-n-measurement`), do NOT force the marketer through four separate 6-field post-measurement stops. Hand `corporate-small-n-measurement` Fields 5-6 directly to `one-page-memo` (C11 Budget Defense Gate), running `writing-with-numbers` inline as a concise numeric sanity check. Cap interactive intake at 3-4 plain-Japanese questions per turn.
+
 ## Procedure
 Master section 7 order: quote the request and record the engagement and its result record, build the per-element inventory, give one verdict per element and the presentation verdict, write the presentation or the held notice, run the honesty check, record the decision with limits.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, Master order class fix): v0.1.1 changes only the F8 reader order statement, restated as layer 1, layer 2, layer 3 to match Master v1.1 (reader order patch, 2026-12-21). The built case outputs already follow this order; no output is changed.
+Fix note, 2026-12-21 (fidelity fix batch 1, Master order class fix): v0.1.1 changes only the F8 reader order statement, restated as layer 1, layer 2, layer 3 to match Master v1.1 (reader order patch, 2026-12-21). The built case outputs already follow this order; no output is changed.
+
+## Changelog (v0.1.4)
+- v0.1.4 (2026-12-28, UX-C11-02): Added Fast-Track Executive Budget Defense path handing small-N measurement verdicts directly to `one-page-memo` (C11 Budget Defense Gate) with inline `writing-with-numbers` numeric sanity check; scrubbed legacy internal codes.
