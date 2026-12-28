@@ -1,13 +1,13 @@
 ---
 name: social-image-and-carousel-packet
-version: "1.0.0"
+version: "1.0.1"
 description: "Strictly model-agnostic, tool-agnostic vendor-neutral Execution Packet builder for social banners, single images, multi-slide carousels and swipe sequences, Story and Reel covers, and short-video thumbnails. Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift."
 ---
 
 # Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails)
 
 ## F1 Header block
-Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
+Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a complete, vendor-neutral visual Execution Packet for social banners, single images, multi-slide carousels and swipe-picture sequences, vertical Story/Reel cover images, and short-video thumbnails. It is strictly model-agnostic and tool-agnostic: it outputs structured visual briefs, fixed template slots, and deterministic Japanese text layers that work with any image generator or layout tool the marketer already uses. It never renders pixels itself, never names AI models or design vendors, and never instructs an image generator to bake Japanese text into raster pixels. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -54,7 +54,7 @@ Field 5. Carousel / Swipe Sequence Plan (when `carousel_swipe`, else mark N/A) (
 - Explicit visual progression note (how each slide signals swipe continuity without cluttering the locked template).
 
 Field 6. Phone-Size Readability and Safe-Zone Check (`phone_readability_and_safe_zones`):
-- Safe-zone diagram in plain text/percentages: keep critical text and focal subjects clear of platform UI overlays (e.g., for `9:16` Story/Reel covers: top 14%, bottom 20%, right 15%; for `4:5` grid thumbnails: verify the central `1:1` crop holds the complete headline and focal subject).
+- Safe-zone diagram in plain text/percentages: keep critical text and focal subjects clear of platform UI overlays (e.g., for `9:16` Story/Reel covers: top 14%, bottom 22%, right 15%; for `4:5` grid thumbnails: verify the central `1:1` crop holds the complete headline and focal subject).
 - Smartphone-width glance test (320px to 390px viewport):
   1. Can the main headline be read in under 2 seconds at actual phone size without pinching to zoom?
   2. Does the whole composition feel natural and on-brand at a glance (not just passing individual contrast checks)?
@@ -66,7 +66,7 @@ Field 7. Retake Criteria and Chain Handoff (`retake_and_handoff`):
 - Companion copy handoff: link to `social-native-post-and-caption-writing` for matching caption copy.
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Social Image and Carousel Packet (v1.0.0) | Track B Execution Output`
+`Source: AID Social Image and Carousel Packet (v1.0.1) | Track B Execution Output`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -130,6 +130,7 @@ Credit line (verbatim at bottom of working record):
 - Retake Criteria and Chain Handoff (`retake_and_handoff`)
 
 ## Changelog
+- v1.0.1 (2026-12-28): Aligned the 9:16 bottom safe zone to 22% so Story/Reel covers and short-form vertical video frames share one margin.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral social image, banner, carousel, cover, and thumbnail Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
