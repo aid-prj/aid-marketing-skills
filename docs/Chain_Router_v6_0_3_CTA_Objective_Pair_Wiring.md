@@ -1,8 +1,8 @@
-# Chain Router v6.0.2 CTA Objective Pair Wiring (Additive Addendum to Router v6)
+# Chain Router v6.0.3 CTA Objective Pair Wiring (Additive Addendum to Router v6)
 
-**Document:** Chain_Router_v6_0_2_CTA_Objective_Pair_Wiring
+**Document:** Chain_Router_v6_0_3_CTA_Objective_Pair_Wiring
 **Date:** 2026-12-29 (JST)
-**Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), version 6.0.2, which this addendum extends. Section 2.7 of that file lists the two skills as cross-chain Layer 0 triggers. This file supplies the stage-to-stage handoff contracts that Section 2.7 does not carry.
+**Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), version 6.0.3, which this addendum extends. Section 2.7 of that file lists the two skills as cross-chain Layer 0 triggers. This file supplies the stage-to-stage handoff contracts that Section 2.7 does not carry.
 **Type:** Additive addendum. It follows the house pattern of docs/Chain_Router_v6_1_Layer0_Feedback_PlainLanguage_ObjectiveFirst_Wiring.md: name the trigger, name the inputs and outputs, and state where control goes on each verdict. Routing rows stay unchanged. Cross-chain skills return control to the same chain stage unless a hold or a rebuild is required.
 **Scope:** Brand-agnostic, model-agnostic, and tool-agnostic. Any organization's voice, visual identity, or local rules enter only through generic input slots (`Brand Voice and House Style`, `Project Overlay Rules`).
 
@@ -13,7 +13,7 @@ Router v6 routes an incoming marketing problem to one pre-built chain across C1 
 1. `deliverable-objective-and-cta-definition` (`skills/deliverable-objective-and-cta-definition/SKILL.md`, v1.0.0). Pre-draft gate. Locks one Deliverable Objective and exactly one Target CTA before outlining or drafting.
 2. `cta-achievement-reader-test` (`skills/cta-achievement-reader-test/SKILL.md`, v1.0.0). Post-draft gate. Ten skeptical variations of the Target Reader read the finished draft cold. PASS needs at least 9 of 10 `ACHIEVED` verdicts against the locked Target CTA. FAIL returns a Root-Cause Friction Map.
 
-Before Router v6.0.2, those skills appeared only in Chain 6 Note stages and as optional Chain 19 Stage 5A. Section 2.7 listed twelve other Layer 0 skills and did not list this pair. The standing quality bar is that every reader-facing deliverable meant to make the reader do something defines its objective and Target CTA up front, and then passes the 10-reader CTA test before the final publishing or approval gate.
+Before Router v6.0.3, those skills appeared only in Chain 6 Note stages and as optional Chain 19 Stage 5A. Section 2.7 listed twelve other Layer 0 skills and did not list this pair. The standing quality bar is that every reader-facing deliverable meant to make the reader do something defines its objective and Target CTA up front, and then passes the 10-reader CTA test before the final publishing or approval gate.
 
 This addendum wires the pair as cross-chain gates `L0-G9` and `L0-G10`. Gate IDs `L0-G1` to `L0-G8` are already used by earlier Layer 0 wiring addenda.
 
@@ -21,7 +21,7 @@ This addendum wires the pair as cross-chain gates `L0-G9` and `L0-G10`. Gate IDs
 
 | Source | Path / Ref | Version |
 |---|---|---|
-| Router v6 | `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` | v6.0.2 (Section 2.7, Chain 6 stages 5 and 8, Chain 19 Stage 5A) |
+| Router v6 | `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` | v6.0.3 (Section 2.7, Chain 6 stages 5 and 8, Chain 19 Stage 5A) |
 | Layer 0 Feedback, Plain-Language and Objective-First Wiring (house pattern) | `docs/Chain_Router_v6_1_Layer0_Feedback_PlainLanguage_ObjectiveFirst_Wiring.md` | merged in PR #72 |
 | Content Entry Pair Wiring | `docs/Chain_Router_Content_Entry_Pair_Wiring.md` | merged in PR #62 |
 | Deliverable Objective and CTA Definition | `skills/deliverable-objective-and-cta-definition/SKILL.md` | v1.0.0 (2026-12-29) |
