@@ -1,6 +1,6 @@
 ---
 name: threads-organic-growth-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 1 brand-agnostic domain capability for planning and gating organic Japanese Threads posts and weekly Threads slot plans. Applies Threads-native format mechanics (multi-image carousels, planned link-free multi-part threads, author replies to comments, exactly 1 native Topic Tag, and the native Text Attachment as a controlled test), a KEEP / RESHAPE / MERGE / CUT format triage that rejects verbatim cross-posts from other feeds and bare link drops, and a zero-emoji humor tie-breaker that defaults any uncertain emoji or symbol to zero. All brand specifics enter through generic slots: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, and Evidence Store. Halts with HOLD: Research Required when required inputs are missing. Produces DRAFT ONLY output. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
 ---
 
@@ -89,6 +89,8 @@ Verdict rules: KEEP means use as a core format. RESHAPE means use only with the 
 7. Place any T-5 controlled test at the controlled-test frequency in Cadence Slots, with its comparison format and review date.
 
 ### Stage 4: Drafting rules per format
+**Mandatory content entry pair before drafting (v1.0.1):** before any slot is drafted, outlined, or briefed for copy, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Drafting starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair. Format triage and slot planning may run before the pair.
+
 - Line 1 carries the concrete scene or problem.
 - Plain everyday Japanese; no internal jargon.
 - Every number, result, or failure is traced to the Evidence Store, or labeled "made example".
@@ -296,6 +298,7 @@ Illustrative result (abridged):
 - Live sample of 24 Japanese Threads humor, observation, and 大喜利 posts (read 2026-12-29): purposive sample, observed, not causal; 13 of 24 used no emoji; 4 of 4 benchmark 大喜利 prompts from one large account used no emoji; 0 of 24 contained a wry-face emoji; engagement counts not visible logged out.
 
 ## Changelog
+- v1.0.1 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before Stage 4 drafting. Cross-reference only, no duplicated rules.
 - v1.0.0 (2026-12-29): Initial release of the Layer 1 Japanese Threads organic growth mechanics, KEEP / RESHAPE / MERGE / CUT format triage, link and Topic Tag rules, Text Attachment controlled test, humor and emoji tie-breaker, generic cadence slots, QC gate table, and DRAFT ONLY packet contract.
 
 ## Skills Executed
