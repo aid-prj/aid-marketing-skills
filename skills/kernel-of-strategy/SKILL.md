@@ -1,6 +1,6 @@
 ---
 name: kernel-of-strategy
-version: "0.1.7"
+version: "0.1.8"
 description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding policy and coherent actions. Use when a plan is a list of goals or wishes and not yet a strategy."
 ---
 
@@ -88,6 +88,7 @@ Diagnosis: an explanation of the nature of the challenge that identifies the cri
 
 ## Changelog
 
+- v0.1.8 (2026-12-29): Added Canonical Living-Doc Exit Save (`strategy-and-target-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.1.0 (2026-12-20): first build against Master v1.0. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
@@ -204,3 +205,10 @@ This self-contained design specification governs every visual deliverable (frame
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
 - v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`strategy-and-target-lock.md`):** Save the locked strategy kernel (diagnosis, guiding policy, and coherent actions) to `strategy-and-target-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `strategy-and-target-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `strategy-and-target-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.

@@ -1,6 +1,6 @@
 ---
 name: switch-interview-four-forces
-version: "0.1.7"
+version: "0.1.8"
 description: "Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently bought, switched or almost did."
 ---
 
@@ -168,8 +168,14 @@ Working order and rules that bind every run:
 - C-4: Demand-Side Sales 101 (2020) is HOLD SOURCE and is never used by this skill.
 - Pending roles (different-maker key writer, key review, graders, independent extraction) remain PENDING on the Master's record; this skill claims no Master acceptance, calibration, or pass.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`evidence-and-customer-bank.md`):** Append verified Four Forces interview quotes, switching triggers, anxieties, and dates to `evidence-and-customer-bank.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `evidence-and-customer-bank.md` when present. When new relevant input arrives, detect the delta against the loaded `evidence-and-customer-bank.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
 
+- v0.1.8 (2026-12-29): Added Canonical Living-Doc Exit Save (`evidence-and-customer-bank.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9. Normalized 1 carried em dash in F3 example line to a hyphen.
 - v0.1.0 (2026-12-20): first compiled skill for switch-interview-four-forces, built fresh against Master v1.0 (settled 2026-12-20) under the line's build brief. F3 spliced programmatically from the Master's §2S block and re-verified by extraction comparison; F4 is INV1–INV7 verbatim from Master §13.1.
 

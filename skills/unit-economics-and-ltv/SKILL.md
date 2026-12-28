@@ -1,7 +1,7 @@
 ---
 name: unit-economics-and-ltv
 legacy_id: unit-economics-and-ltv
-version: "0.1.8"
+version: "0.1.9"
 description: "Work out cost per new customer, churn and lifetime value and read them against David Skok's guidelines. Use for subscriptions and repeat businesses asking whether growth pays. For payback by customer group, use customer-equity-cohort-payback."
 ---
 
@@ -177,3 +177,12 @@ This self-contained design specification governs every visual deliverable (frame
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`pricing-and-economics-lock.md`):** Save the locked LTV, CAC, margin, and payback guardrails to `pricing-and-economics-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `pricing-and-economics-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `pricing-and-economics-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+## Changelog
+
+- v0.1.9 (2026-12-29): Added Canonical Living-Doc Exit Save (`pricing-and-economics-lock.md`) and Load -> Detect Delta -> Versioned Update contract.

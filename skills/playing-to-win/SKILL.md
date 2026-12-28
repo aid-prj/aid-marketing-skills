@@ -1,6 +1,6 @@
 ---
 name: playing-to-win
-version: "0.5.2"
+version: "0.5.3"
 description: "Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a business must choose a market and a way to win in it."
 ---
 
@@ -167,8 +167,16 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 EL1 Winning Aspiration: the scoped result that counts as winning, as one testable statement plus a metric hypothesis. EL2 Where to Play: the included and excluded markets, customers, offering, channels and activity boundary. EL3 How to Win: the conditional proposition for why the specified buyers would choose this configuration over the relevant alternatives. EL4 Must-Have Capabilities: what the organization must be able to do repeatedly, with current state, gaps, owner and lead time. EL5 Enabling Management Systems: the mechanisms, owners, cadence and observations that sustain and test the capabilities. The five are one configuration: changing any field reopens the fit of the others (Master section 6, edges E1-E8).
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`strategy-and-target-lock.md`):** Save the locked Playing to Win choice cascade (winning aspiration, where to play, how to win, capabilities, and management systems) to `strategy-and-target-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `strategy-and-target-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `strategy-and-target-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.
+
 ## Changelog
 
+- v0.5.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`strategy-and-target-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.4.0 (2026-12-20): first skill built against a Master of record (playing-to-win Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [AID] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 

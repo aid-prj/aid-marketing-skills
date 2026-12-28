@@ -1,6 +1,6 @@
 ---
 name: north-star-metric
-version: "0.1.8"
+version: "0.1.9"
 description: "Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them guides daily work."
 ---
 
@@ -203,8 +203,14 @@ Next gate and retained holds
 [AID] A non-writer reviewer should compare N1–N3 with the exact PDF sections, then assess whether the AID gate preserves the count-versus-value distinction, timing uncertainty, harms and separate leading/causal status. This drafting pass is not that review.
 [AID] Earlier unread-edition, source/figure/case-context, independent quote/edge/adjudication, exposure and leading-validity/effectiveness holds remain. Public hosting grants no assumed redistribution/training licence. No full source, chart, worksheet, illustration, case, key, benchmark, installed skill, score or formal result is added. Original Working, canonical Research, Index, source folders, ACLs and official AID North Star remain unchanged; no outside action occurred.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`kpi-and-decision-journal.md`):** Save the locked North Star Metric definition and review cadence to `kpi-and-decision-journal.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `kpi-and-decision-journal.md` when present. When new relevant input arrives, detect the delta against the loaded `kpi-and-decision-journal.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
 
+- v0.1.9 (2026-12-29): Added Canonical Living-Doc Exit Save (`kpi-and-decision-journal.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1 (2026-12-20): first compiled skill for north-star-metric, built from Master v1.0 in the settlement run. The base supplement (value-received gate v0.1) is carried in full in the annex, neither duplicated nor dropped, and its gate is operationalized at Procedure step 6. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 - v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with north-star-metric and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
