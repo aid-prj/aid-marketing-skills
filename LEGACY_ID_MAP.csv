@@ -385,3 +385,8 @@ SK-SN-001,strategic-narrative-and-pr-story,Strategic Narrative and PR Story Arch
 SK-SOLO-001,solo-marketer-capacity-triage,Solo-Marketer Capacity Triage,skills/SK-SOLO-001/SKILL.md,skills/solo-marketer-capacity-triage/SKILL.md,corporate solo-marketer capacity triage skill
 SK-SM-001,sales-marketing-handoff-alignment,"Sales and Marketing Handoff Alignment (B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)",skills/SK-SM-001/SKILL.md,skills/sales-marketing-handoff-alignment/SKILL.md,execution skill
 FW-EXP-008,brand-lift-study-design,Brand Lift Study Design (legacy alias: google-brand-lift),skills/FW-EXP-008/SKILL.md,skills/brand-lift-study-design/SKILL.md,framework
+SK-SE-001,social-execution-packet-spec,Social Execution Packet Spec (Shared Vendor-Neutral Output Contract),skills/SK-SE-001/SKILL.md,skills/social-execution-packet-spec/SKILL.md,execution skill
+SK-SE-002,social-native-post-and-caption-writing,Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation),skills/SK-SE-002/SKILL.md,skills/social-native-post-and-caption-writing/SKILL.md,execution skill
+SK-SE-003,social-image-and-carousel-packet,Social Image and Carousel Packet (Banners; Single Images; Carousels; Covers & Thumbnails),skills/SK-SE-003/SKILL.md,skills/social-image-and-carousel-packet/SKILL.md,execution skill
+SK-SE-004,short-form-vertical-video-packet,Short-Form Vertical Video Packet (6-30s 9:16 Hook; Story Arc; Beats & Continuity),skills/SK-SE-004/SKILL.md,skills/short-form-vertical-video-packet/SKILL.md,execution skill
+SK-SE-005,generated-asset-acceptance-check,Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate),skills/SK-SE-005/SKILL.md,skills/generated-asset-acceptance-check/SKILL.md,execution skill
