@@ -1,16 +1,16 @@
 ---
 name: copywriting
 legacy_id: FW-CN-009
-version: "0.1.6"
+version: "0.1.7"
 description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use FW-CN-018."
 ---
 
 # Copywriting, skill
 
-Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.1.1. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
+Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.1.7. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
 
 ## Source pin
-The primary is the originator's own published file: Corey Haines, github.com/coreyhaines31/marketingskills, skills/copywriting/SKILL.md, version 2.4.1, pinned commit c649eb2177f4c0b00537f44ae49584013108ef8e, MIT licence, retrieved first-hand 2026-12-20 and as source-skill-pinned.md. The pinned file states that the diagnosis, the three-question gate, and decompose-and-lock are adapted from Profound's improved-copywriting skill (skills-marketing-library, MIT), re-expressed for this skill; that statement is preserved here. Evidence labels follow the Master: [A] author source, [C] author case, [I] interpretation, [P] practitioner or secondary, [AID] local design. Absent evidence is written not supplied, never filled in.
+The primary is the originator's own published file: Corey Haines, github.com/coreyhaines31/marketingskills, skills/copywriting/SKILL.md, version 2.4.1, pinned commit c649eb2177f4c0b00537f44ae49584013108ef8e, MIT licence, retrieved first-hand 2026-12-20 and as source-skill-pinned.md. The pinned file states that the diagnosis, the three-question gate, and decompose-and-lock are adapted from Profound's improved-copywriting skill (skills-marketing-library, MIT), re-expressed for this skill; that statement is preserved here. Evidence labels follow the Master: [A] author source, [C] author case, [I] interpretation, [P] practitioner or secondary, [W] local design. Absent evidence is written not supplied, never filled in.
 
 ## Mandatory output rules
 BEGIN OUTPUT SPEC (Master section 2S, verbatim in the skill)
@@ -20,12 +20,16 @@ Output order in every run: first the 1 box (section 16 layer 1), then the full f
 3. Copy by unit: the copy, unit by unit, each unit named. In situation A, each unit is drafted from candidates and locked. In situation B, lines that already work are kept as written and marked kept; only lines that fail the three-question gate are changed, and each change is shown with its reason. In situation C, only the requested lines are returned, changed, with a one-line reason each, and every other line is stated as untouched.
 4. Alternatives: for a full page run (situations A and B), two or three options for the headline and for the primary CTA, each with a one-line rationale held to the same claim standard as the copy. For a point edit (situation C), this field carries the single line: not applicable to a point edit.
 5. Not done line: what this run deliberately did not change or do, named: sections left untouched, claims not written, and any excluded work (see the exclusions) that the brief asked for and this framework does not do.
-6. Credit line, exactly: Credit: AID.
+6. Credit line, exactly: Credit: copywriting.
 END OUTPUT SPEC
 
 ## How to run
 1. Check for the product marketing context the source names (a product-marketing.md context file in the project setup); read it first where it exists, including its Learnings, and ask only for what it does not cover.
 2. Gather context: page purpose (page type, the one primary action), audience (ideal customer, problem, objections, their own words), product and offer (what is sold, the difference, the transformation, proof points), and traffic context.
+   - **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+     - **Objective:** Every piece of copy a reader sees is recognizably on-brand from the first version.
+     - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
+     - **Guiding Principle:** Before writing or revising any copy, including headlines, body text, calls to action, and point edits, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. Neither the product marketing context nor a supplied writing sample replaces the written brand sheet.
 3. Diagnose before writing, and state the diagnosis in one line with its evidence. A blank or slop: a one-line ask, or generic company-speak with no point of view; build the argument from the brief, with latitude on angle and never on facts. B real voice present: a draft with an angle, opinion, or recognizable voice; restore it, keep its argument and vocabulary, and fix only the buried lead, vague lines, AI tells, and structure. C point edit: change only what was asked, plus the minimum around it needed to fit, and return the rest untouched. In B and C, read taste out of the input: vocabulary is a voice choice, where words were spent is a priority choice, what was left out is a scope choice, the angle is the positioning. A supplied writing sample beats the default voice.
 4. Decompose and lock: break the page into named units (headline, subhead, CTA, each section heading and body, proof lines). Per unit, draft two or three candidates, keep the best, fix its worst flaw, lock it. In B, working lines are locked from the start. Assemble and read the whole page once for flow.
 5. Gate every written or kept line with the three questions: can the reader picture it; can it be proven true or false; could a competitor write this exact sentence. Three passes, keep. Two, sharpen the weak point. One or none, rewrite from the facts or flag [NEED: ...] naming what is missing.
@@ -41,7 +45,7 @@ Context gathering; diagnosis (A, B, C); decompose and lock; the three-question g
 Copy-editing as a separate polish pass; email copywriting; the offer itself (designing what is sold and its terms); page structure and conversion strategy beyond the copy; popup and modal copy; A/B test design; visual design and page building, beyond the CTA destination rule; any framework, formula, or headline system from the source's linked references that the pinned SKILL.md file does not itself state. Output may not import anything on this list. Where a case asks for excluded work, the not done line names it as not done and the run still delivers the copy within this framework.
 
 ## No additions rule
-The skill produces only the output in the mandatory output rules. No extra sections, no hand-offs, no tactic or execution brief in front of the framework output. The plain layers are the chartered explanatory layer of the AID template: they sit in their own bounded containers, they are explanatory and not the Master's framework content, nothing in them is presented as the Master's content, they do not distort the framework output, and their next steps stay inside the Master's scope as checks and evidence gathering.
+The skill produces only the output in the mandatory output rules. No extra sections, no hand-offs, no tactic or execution brief in front of the framework output. The plain layers are the chartered explanatory layer of the shared template: they sit in their own bounded containers, they are explanatory and not the Master's framework content, nothing in them is presented as the Master's content, they do not distort the framework output, and their next steps stay inside the Master's scope as checks and evidence gathering.
 
 ## Plain layer drafting rules
 Layer 1 opens with the decision. Layer 3 (結論, なぜ, 次にやること, スタッフへの伝え方) claims no more than layer 2: no upgraded certainty, no added fact or number, no added cause, no promised outcome. Every hard term is explained in its sentence at first use. No placeholder survives. A word whose everyday meaning in the reader's own trade could reverse the intended meaning is written out as the event itself. Next steps in the plain layer are only checks, approvals, and evidence gathering that the framework itself calls for; where a step names a decision only the owner can make, it is named as the owner's decision and later steps wait on it.
@@ -72,21 +76,21 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-CN-009` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `FW-CN-009` in the AID 249-framework slide index (A text tool: the result is the text on a page or in an ad). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `FW-CN-009` in the shared 249-framework slide index (A text tool: the result is the text on a page or in an ad). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow standard summary-card visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the standard summary-card visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[W]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -118,7 +122,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Summary-Card Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -135,5 +139,6 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 4 (summary-card design tokens + AQ8d + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the Summary-Card Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.7 (2026-12-29): Required a written brand sheet before generating reader-facing creative, and replaced organization-specific wording with generic wording.

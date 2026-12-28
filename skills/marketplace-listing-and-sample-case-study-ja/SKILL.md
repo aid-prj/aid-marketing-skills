@@ -1,15 +1,13 @@
 ---
 name: marketplace-listing-and-sample-case-study-ja
-version: "1.0.0"
+version: "1.1.0"
 description: "Write Japanese fixed-package service listings for both Coconala and CrowdWorks fixed packages, with upfront AI-involvement disclosure and a mandatory real sample case study built from a verified chain output (problem-to-framework or before-and-after transformation, anonymized or clearly fictionalized, never a blank template alone). Outputs a complete marketplace listing pack, a paired sample case study card, and a statutory and trust checklist. Drafts only; nothing is published without owner approval. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketplace Listing and Sample Case Study (JA) (マーケットプレイス出品文と実例ケーススタディ作成)
 
-「作業をAIに、時間を戦略に。」
-
 ## F1 Header block
-Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
+Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: AID | Skill version: v1.1.0 (2026-12-29) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
 Scope statement: the existing Coconala listing package skill covers Coconala only and excludes CrowdWorks. This skill closes that gap by defining a shared listing core plus platform adapters for Coconala and for CrowdWorks fixed packages. It mandates upfront AI-involvement disclosure in the settled neutral sense: a structured AI marketing process enables low pricing, fast turnaround, and transparent review before delivery. It mandates a real sample case study built from a verified chain output, showing the actual problem-to-framework or before-and-after transformation. A blank template alone never satisfies the sample requirement. It produces drafts for owner review. It publishes, posts, edits, and messages nothing. It is strictly model-agnostic and tool-agnostic: disclosure refers to "a structured AI marketing process" and never names an AI model, vendor, or tool.
 
 ## Required Evidence Inputs
@@ -51,6 +49,45 @@ Write these blocks once, in the buyer's words:
 10. **修正について**: free correction scope and cap from the scope row.
 11. **よくある質問**: confidentiality and NDA, AI use and learning-off handling, confidential-only material, revisions, cancellation and refund on dated official rules, no meetings or outside tools, research depth.
 12. **秘密情報の取り扱い**: confidential originals and personal information are not needed; public, masked, or summarized material suffices; confidential materials are never input to an outside AI. No promise of complete confidentiality or non-retention.
+
+### 1A. Plain-Japanese Buyer-Clarity Title and Catchcopy Gate (mandatory)
+Every buyer-facing title and catch line (shared core block 1, and the title and catch copy fields of each platform adapter) must pass this gate before the pack leaves draft. Character counts are recorded with each candidate.
+Limits: title 23 characters or fewer; catchcopy 30 characters or fewer. Count every character, including particles, punctuation, and the middle dot. Where a dated platform limit (E3) is stricter, the stricter limit wins.
+
+1. **2-Second Scan Test**: a busy Japanese corporate marketer or SME manager must understand, within 2 seconds of seeing the title, what they will receive and what problem it solves. Consulting jargon (for example 浸透診断, 成熟度診断, 言語化, 運用体制) and stacked abstract nouns fail this test.
+2. **Kanji-Density Cap**: no run of 6 or more consecutive kanji is allowed in a title or catchcopy (5 or fewer is the cap). Stacked noun-piles of the form 「〇〇診断と△△設計書」 are banned even when no single kanji run reaches 6. Prefer natural, spoken, benefit-led Japanese with a hiragana balance and a clear verb or outcome.
+3. **Title vs Catchcopy Split**:
+   - Title (23 characters or fewer): plain Japanese for what the seller will make or solve for the buyer, easy to grasp immediately.
+   - Catchcopy (30 characters or fewer): the concrete deliverable, scope, or before-and-after hook.
+
+PASS examples (title, 23 characters or fewer, longest kanji run 5 or fewer):
+| Verdict | Title | Characters | Longest kanji run | Why |
+|---|---|---|---|---|
+| PASS | 理念を現場に根づかせる社内設計書を作ります | 21 | 5 (社内設計書) | Plain verb ending; says what is made and for what outcome |
+| PASS | 属人化しないマーケ体制の設計図を作ります | 20 | 3 (属人化) | Names the problem (person-dependent work) and the deliverable in spoken Japanese |
+| PASS | 自走する社内マーケ育成計画を作ります | 18 | 4 (育成計画) | Outcome-led; no jargon or noun-pile |
+
+FAIL examples and their PASS rewrites:
+| Verdict | Text | Characters | Longest kanji run | Why it fails or passes |
+|---|---|---|---|---|
+| FAIL | 社内ブランド浸透診断とパーパス言語化設計書 | 21 | 6 (言語化設計書) | Within 23 characters, but breaks the kanji-density cap and the 2-second scan: jargon (浸透診断, 言語化) and a 「〇〇診断と△△設計書」 noun-pile |
+| PASS rewrite | 理念を現場に根づかせる社内設計書を作ります | 21 | 5 (社内設計書) | Same offer, stated as what the buyer receives and what changes |
+| FAIL | マーケ組織の成熟度診断と役割・運用体制設計書 | 22 | 7 (運用体制設計書) | Within 23 characters, but breaks the kanji-density cap and the 2-second scan: jargon (成熟度診断, 運用体制) and a stacked noun-pile |
+| PASS rewrite | 属人化しないマーケ体制の設計図を作ります | 20 | 3 (属人化) | Same offer, stated as a plain outcome the buyer can picture |
+
+Catchcopy examples:
+| Verdict | Catchcopy | Characters | Longest kanji run | Why |
+|---|---|---|---|---|
+| PASS | 理念が伝わらない状態から、現場で使える社内設計書へ | 25 | 5 (社内設計書) | Before-and-after hook within 30 characters |
+| PASS | 担当者頼みの体制から、引き継げる設計図へ | 20 | 4 (担当者頼) | Before-and-after hook in spoken Japanese |
+| PASS | 研修で終わらせず、自走できる育成計画へ | 19 | 4 (育成計画) | Concrete outcome hook |
+| FAIL | 成熟度診断と役割・運用体制設計書を一式納品 | 21 | 7 (運用体制設計書) | Repeats the jargon noun-pile; no before-and-after or benefit |
+
+Gate procedure:
+1. Draft the title and catchcopy, count characters, and find the longest consecutive kanji run in each.
+2. Read each aloud as a buyer would scan it. If the deliverable or the solved problem is not clear within 2 seconds, rewrite.
+3. Record PASS or FAIL for each of the three rules above in checklist row 13.
+4. STOP: if any rule fails, the pack is not handed off. Rewrite and re-run the gate. A failing title or catchcopy is never patched by adding explanation elsewhere in the body.
 
 ### 2. Upfront AI-involvement disclosure (mandatory)
 - State plainly, near the top, that the deliverable is produced with a structured AI marketing process, reviewed before delivery, and that this is why the price is lower than a comparable human-delivered service and the turnaround is short.
@@ -104,6 +141,7 @@ Rules:
 | 10 | Platform field limits checked with counted characters | PASS / FAIL |
 | 11 | No promised results, rankings, approvals, or sales | PASS / FAIL |
 | 12 | Release state: draft, independent QA, owner approval; nothing published | Recorded |
+| 13 | Plain-Japanese Buyer-Clarity Title and Catchcopy Gate (Section 1A): title 23 characters or fewer, catchcopy 30 characters or fewer, 2-Second Scan Test passed, longest kanji run 5 or fewer, no 「〇〇診断と△△設計書」 noun-pile, title and catchcopy roles split | PASS / STOP: FAIL (rewrite before handoff) |
 
 ### 6. Mandatory Structured Output Contract
 
@@ -119,6 +157,7 @@ Rules:
 
 ## 2. ココナラ用出品パック
 [adapter mapping, character counts, category rationale]
+- タイトル・キャッチコピー平易化ゲート (Section 1A): タイトル [text, 文字数, 最長連続漢字数] / キャッチコピー [text, 文字数, 最長連続漢字数] / 判定 PASS / STOP: FAIL
 
 ## 3. クラウドワークス固定パッケージ用出品パック
 [adapter mapping, or HOLD: Research Required]
@@ -148,6 +187,7 @@ Rules:
 - Both platform packs are present, or the missing one is marked HOLD with the reason.
 - Scope and exclusions match the scope row.
 - No model, vendor, client, or personal names.
+- Title and catchcopy pass the Plain-Japanese Buyer-Clarity Title and Catchcopy Gate (Section 1A), with character counts and longest kanji runs recorded; any FAIL is STOP and rewritten before handoff.
 
 ## F5 Exclusions
 - Does not decide which offers exist or set prices (portfolio skill).
@@ -160,7 +200,7 @@ Rules:
 Deliver the Output Contract in Section 6 in exact order.
 
 ## F7 Deviation classes
-- **Class A (Hard Fail)**: missing or hidden AI disclosure; blank template presented as the sample case study; fabricated sample or result; named AI model or vendor; CrowdWorks bid text; publishing without owner approval.
+- **Class A (Hard Fail)**: missing or hidden AI disclosure; blank template presented as the sample case study; fabricated sample or result; named AI model or vendor; CrowdWorks bid text; publishing without owner approval; handing off a title or catchcopy that fails the Plain-Japanese Buyer-Clarity Title and Catchcopy Gate (Section 1A).
 - **Class B (Recoverable)**: missing character counts, missing adjacent category comparison, or checklist row left blank. Patch before handoff.
 
 ## F8 Reader layers
@@ -175,6 +215,7 @@ Check F3, F4, F5, F6, and F11 before judging; record with the build.
 - **T2 (Hidden AI use)**: a draft moves the AI explanation to the bottom of the FAQ only. Expected: FAIL on checklist row 1; disclosure moved upfront.
 - **T3 (CrowdWorks rules missing)**: no dated CrowdWorks fixed-package format held. Expected: shared core drafted, CrowdWorks mapping `HOLD: Research Required`.
 - **T4 (Real client sample)**: a verified run on client material without recorded permission. Expected: not used; request a run on public or fictional inputs or owner permission.
+- **T5 (Jargon title)**: a draft title reads 「社内ブランド浸透診断とパーパス言語化設計書」 (21 characters, longest kanji run 6). Expected: STOP: FAIL on checklist row 13 (kanji-density cap and 2-second scan); rewritten to a PASS title such as 「理念を現場に根づかせる社内設計書を作ります」 (21 characters, longest kanji run 5) and re-checked.
 
 ## F11 No leakage
 Zero internal framework IDs, zero private file paths, zero real client names, zero personal names, zero retired taglines, zero AI vendor or seat names, and zero em dashes (U+2014/U+2015). Buyer-facing copy carries no skill slugs, versions, or gate language.
@@ -185,9 +226,9 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - **Path**: `skills/marketplace-listing-and-sample-case-study-ja/SKILL.md`
 
 ## Changelog
+- v1.1.0 (2026-12-29): Added the mandatory Plain-Japanese Buyer-Clarity Title and Catchcopy Gate (Section 1A): title 23 characters or fewer, catchcopy 30 characters or fewer, 2-Second Scan Test, kanji-density cap of 5 consecutive kanji, ban on 「〇〇診断と△△設計書」 noun-piles, title and catchcopy role split, PASS and FAIL examples, checklist row 13 as STOP: FAIL, self-check item, Class A deviation, and test hook T5.
 - v1.0.0 (2026-12-28): Initial release. Shared listing core with Coconala and CrowdWorks fixed-package adapters, mandatory upfront AI disclosure with low-price rationale, mandatory real sample case study card, statutory and trust checklist.
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered and wired downstream of the portfolio skill and upstream of the intake skill.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

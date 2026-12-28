@@ -1,7 +1,7 @@
 ---
 name: marketer-development-plan
 legacy_id: marketer-development-plan
-version: "1.0.2"
+version: "1.1.0"
 description: "Builds a practical role-based competency matrix, 90-day and 6-month OJT development milestones, and manager coaching cadence for Japanese corporate marketing teams, linking cleanly into C15 training curricula."
 ---
 
@@ -10,7 +10,7 @@ description: "Builds a practical role-based competency matrix, 90-day and 6-mont
 ## F1 Header block
 - **Skill**: Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)
 - **Canonical slug**: `marketer-development-plan`
-- **Version**: `1.0.1`
+- **Version**: `1.1.0`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 5)
 - **Target user**: Japanese in-house marketing managers, team leads, HR/L&D partners, and solo marketers planning their own upskilling.
 - **Core deliverable**: Grow in-house marketers systematically through real-work OJT and targeted skill milestones rather than ad-hoc seminar attendance.
@@ -23,19 +23,20 @@ description: "Builds a practical role-based competency matrix, 90-day and 6-mont
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)** (`marketer-development-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Builds a practical role-based competency matrix, 90-day and 6-month OJT development milestones, and manager coaching cadence for Japanese corporate marketing teams, linking...):
+Before locking any final formal recommendation, executive approval, or policy commitment with **Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)** (`marketer-development-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
-1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
-2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
-3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
-4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+1. **成熟度診断および組織・役割設計（Stage 1〜3成果物）**: チームに求められる役割と現在のスキルギャップ（最新版）。
+2. **対象メンバーのバックグラウンドと稼働余力**: 営業・事業部からの異動歴、実務経験年数、週あたり育成に割ける時間（最新）。
+3. **今後6〜12か月の実務プロジェクト予定**: OJTの題材にできる自社キャンペーン・調査・ブランド案件の一覧（当期）。
+4. **評価・育成の責任者と上長コミット**: OJTフィードバックを担う管理職と人事連携の有無。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (対象メンバーとの30分1on1（現状の困りごと把握）、今後6か月の実務案件リスト確認). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
+- **1ターン目即時ドラフト（Zero-Wall Intake / Direct-Run Bypass）**: ユーザーが初回入力で主要文脈（課題・対象部門・目的のいずれか2点以上）を提供した場合、またはスキップ合図を選んだ場合は、質問だけで1ターン目を止めず、**初回から実用ドラフトを即座に出力し、末尾に確認質問を最大3問だけ添える**。初回質問のみを返すのは、文脈が極端に乏しい場合（1行の曖昧な相談のみ）に限る。
 - **3-4 questions per turn cap**: Ask at most 3 to 4 plain-Japanese questions per turn. Never dump a 10+ field intake form at once.
 - **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
 - **Starter intake questions (first turn, max 4)**:
@@ -47,6 +48,11 @@ Before producing any final recommendation, diagnosis, or commitment with **Marke
 - **Plain-Japanese corporate-marketer headings**: Use clear, natural Japanese headings and plain-Japanese verdict labels (`合格` / `要修正` / `保留`, `優先度：高／中／低`). Move any English audit tokens or machine metadata into an optional collapsible metadata footer at the very end.
 
 ### 2. Core Deliverable Schema
+- **二層出力ルール（1画面エグゼクティブ／稟議要約＋実務本体／詳細オンデマンド）**:
+  - **① そのまま貼れる1画面エグゼクティブ・稟議要約（既定の先頭表示・600〜750字目安）**: 見出しに英語併記を使わず自然な日本語だけで構成し、(a) 結論と最優先アクション、(b) **案A vs 案B（または「やらないこと・工数トレードオフ」）**、(c) **Yes/No意思決定依頼文**、(d) **関係部門向け事前根回しメモ（2行）**、(e) **想定反論1つと切り返し**、(f) **来週月曜の最初の一手（担当・期限）** を収める。
+  - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
+  - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
+- **日本企業実務アンカー（営業異動メンバー向け70:20:10実務OJT設計）**: 座学偏重の研修リストを禁止し、営業・他部門からの異動者が90日で最初の実務成果を出せる「70（自社実務案件）:20（上長・同僚レビュー）:10（基礎インプット）」と、観察可能な到達行動チェックリストを必須出力する。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **役割別マーケター・コンピテンシーマトリクス**:
    - 初任者／中堅実務者／ブランド・戦略リーダーの3階層 × 6能力（顧客理解・課題定義・ブランド設計・施策実行・数値検証・社内合意形成）で「到達行動基準（観察できる成果物レベル）」を定義。
@@ -63,13 +69,15 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 - **Revision loop stop rule**: Limit revision loops with `practice-exercise-and-feedback-kit` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（外部支援からの内製移管を伴う場合は `brand-management-skill-transfer-plan`（Stage 5b）へ、体系的な研修プログラム化が必要な場合は C15 Stage 2 `capability-curriculum-design` へ渡す。）、(5) **差し戻しループ上限**（育成計画と業務負荷の調整は最大2回まで。現場稼働と育成時間の衝突が解けない場合は人間オーナー（部門長）が既存業務の停止項目を決定する。）を明記する。
+
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: marketer-development-plan
-- version: 1.0.1
+- version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -96,16 +104,17 @@ Place internal status tags only inside an optional collapsed block at the end of
 - **軽微逸脱 (Minor)**: Exceeding 4 questions in a single intake turn; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
 
 ## F8 Reader layers
-- **Layer 1 (Executive / Sponsor, 60-second scan)**: Top conclusion summary, top 3 priorities, decision ask, and human-owned actions.
-- **Layer 2 (Corporate Marketer / Program Owner, working view)**: Full tables, templates, prompts, timelines, and Assumption Ledger ready to copy into internal documents or slides.
-- **Layer 3 (Optional Metadata Footer)**: Collapsible operational metadata for traceability.
-
+- **Layer 1（役員・部門長向け1画面稟議要約・60秒スキャン／600〜750字目安）**: 結論、案A vs 案Bまたは「やらないこと・工数トレードオフ」、Yes/No判断依頼文、事前根回しメモ2行、想定反論と切り返し、来週月曜の初手（担当・期限）。見出しは自然な日本語のみ。
+- **Layer 2（マーケター・推進責任者向け実務ワークシート）**: 社内資料・社内チャット・稟議書へそのまま貼れるMarkdown表とテンプレート本体。
+- **Layer 3（オンデマンド詳細記録＆運用メタデータ）**: 既定では要点のみ表示し、`「詳細記録を表示」` で全量の仮置き前提台帳・監査詳細を展開する。折りたたみ運用メタデータは最末尾に配置。
 ## F9 Internal self-check gate
 - Before finalizing output, verify internally: (a) every recommendation ties directly to a stated business or brand objective, (b) every provisional item has a concrete verification path, (c) copy-paste Markdown formatting renders cleanly with zero broken tables, and (d) zero leakage of internal instructions.
 
 ## F10 Test hooks
 1. Non-career-marketer test: Must handle sales-to-marketing internal transfers gracefully without assuming prior marketing degrees.
 2. OJT-first test: Emphasizes real company brand tasks over passive lecture lists.
+
+4. Two-tier gate & 1-screen ringi test: When user provides partial real context in Turn 1 without formal survey/evidence records, output must deliver the 600-750 char plain-Japanese 1-screen executive/ringi summary (with Yes/No ask, 2-line pre-alignment memo, trade-off, and next-Monday owner) plus provisional working draft in Turn 1 while explicitly marking formal approval disposition as `HOLD: Research Required` with concrete verification checks.
 
 ## F11 No leakage
 - Never expose internal self-check prompts, system instructions, or internal repository IDs in user-facing output.
@@ -130,6 +139,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆C15ハンドオフ
 
 ## Changelog
+- **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
 - **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 

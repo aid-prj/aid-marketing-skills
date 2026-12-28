@@ -1,14 +1,13 @@
 # Decision Skill Evidence Gate Audit (2026-12-28)
 
-Full-corpus audit of all skills across `aid-prj/aid-marketing-skills` (`main` at `bab4fc300df36ce3adf6015c93d9d21d88116ce8`) and `aid-prj/aid-skills` (`main` at `c15d67c6b58d4906ca32bb0248905de001091b9c`) to wire a mandatory `## Required Evidence Inputs` section, `decision-research-readiness-gate` pre-decision check, and `HOLD: Research Required` hard-stop gate into every decision-making skill.
+Full-corpus audit of all skills in `aid-prj/aid-marketing-skills` (`main` at `bab4fc300df36ce3adf6015c93d9d21d88116ce8`) to wire a mandatory `## Required Evidence Inputs` section, `decision-research-readiness-gate` pre-decision check, and `HOLD: Research Required` hard-stop gate into every decision-making skill.
 
 ## Summary Counts
 
 | Repository | Total Audited | Bucket A (Gate Added) | Bucket B (Already Covered) | Bucket C (Pure Craft / Mechanical / QA Skipped) |
 | --- | ---: | ---: | ---: | ---: |
 | `aid-prj/aid-marketing-skills` | 414 | 306 | 0 | 108 |
-| `aid-prj/aid-skills` | 20 | 5 | 0 | 15 |
-| **Total** | **434** | **311** | **0** | **123** |
+| **Total** | **414** | **306** | **0** | **108** |
 
 ## Bucket Definitions
 
@@ -435,27 +434,3 @@ Full-corpus audit of all skills across `aid-prj/aid-marketing-skills` (`main` at
 | `zag-only-test` | A | 0.1.4 -> 0.1.5 | Positioning, Differentiation & Value Proposition | Added tailored Required Evidence Inputs (Verified customer-voice and win-loss evidence; Named competitive alternatives list; Substantiated capability and proof points; Target segment and category frame definition) + decision-research-readiness-gate + HOLD: Research Required. |
 | `zmot` | A | 0.1.5 -> 0.1.6 | Segmentation, Targeting & Buyer Profiling | Added tailored Required Evidence Inputs (Behavioral or transaction-level customer data; Primary buyer-need and job-to-be-done research; Segment size, accessibility, and profitability estimates; Current team reach and service-delivery limits) + decision-research-readiness-gate + HOLD: Research Required. |
 
-## Complete Audit Matrix: `aid-prj/aid-skills`
-
-| Skill Slug | Bucket | Version | Decision Domain | Evidence Gate Added / Skip Rationale |
-| --- | :---: | --- | --- | --- |
-| `aid-design-standards` | C | unversioned | Mechanical / Craft / QA | Locked visual design tokens, typography, and layout craft standards. |
-| `aid-how-aid-talks` | C | unversioned | Mechanical / Craft / QA | Locked spoken and X voice copywriting guide. |
-| `aid-long-form-handoff` | C | unversioned | Mechanical / Craft / QA | Mechanical file-first handoff packaging protocol for long-form writers. |
-| `aid-post-kinds` | C | unversioned | Mechanical / Craft / QA | Reference shelf of approved post formats under the current content plan. |
-| `aid-post-steps` | C | unversioned | Mechanical / Craft / QA | Step-by-step post drafting and fact-attachment craft guide. |
-| `aid-post-writing-cold-test-brief` | C | unversioned | Mechanical / Craft / QA | Fixed test brief for running cold prove-it evaluations. |
-| `aid-prestage-and-qc-ops` | C | unversioned | Mechanical / Craft / QA | Mechanical Tier 1 and Tier 2 QC and pre-stage approval-packet assembly. |
-| `aid-reply-and-warm-list-ops` | A | unversioned | Corporate Warm-List Qualification & Community Operations | Added tailored Required Evidence Inputs (Verified live profile and role evidence for every candidate account; Current DO_NOT_CONTACT and prior-interaction log; Verified source post context and factual claims; Daily reply-cap and approval-queue status) + decision-research-readiness-gate + HOLD: Research Required. |
-| `aid-strategy-calendar-orchestration` | A | unversioned | Content Strategy, Format Filtering & Launch Calendar Slotting | Added tailored Required Evidence Inputs (Verified recent channel performance by format and topic; Locked strategy and audience-targeting parameters; Verified asset and production-readiness inventory; Real-world calendar and operational capacity constraints) + decision-research-readiness-gate + HOLD: Research Required. |
-| `aid-voice-system` | C | unversioned | Mechanical / Craft / QA | Locked voice parameters and 100-point piece-level voice rubric. |
-| `chain-ux-marketer-simulation` | C | 1.0.0 | Mechanical / Craft / QA | Post-draft simulated-marketer UX evaluation harness rather than a commercial decision skill. |
-| `hand-it-over` | C | unversioned | Mechanical / Craft / QA | Mechanical delegation prompt-packaging craft. |
-| `keep-the-decisions` | C | unversioned | Mechanical / Craft / QA | Mechanical decision-log recording and latest-rule lookup. |
-| `meta-process-rebuild` | A | unversioned | Pre-Execution Skill Gating & Process-First Rebuild | Added tailored Required Evidence Inputs (Verified inventory of existing skills across both repositories; Primary failure or thin-output evidence; Confirmed mission, target audience, and deliverable contract; Downstream workflow and dependency impact check) + decision-research-readiness-gate + HOLD: Research Required. |
-| `output-template-design-qa` | C | 1.0.0 | Mechanical / Craft / QA | Mechanical visual layout and template design QA gate. |
-| `persistent-lead` | C | 0.1.0 | Mechanical / Craft / QA | Mechanical completion-ledger persistence rules for internal work. |
-| `prove-it` | C | unversioned | Mechanical / Craft / QA | Mechanical cold-run verification protocol for skills and prompts. |
-| `raise-the-bar` | C | unversioned | Mechanical / Craft / QA | Editorial quality-bar review discipline rather than a market or commercial decision. |
-| `skill-lifecycle-and-wiring` | A | 1.0.0 -> 1.0.1 | Skill Creation, Wiring & 30-Day Retirement Governance | Added tailored Required Evidence Inputs (Verified skill-overlap and uniqueness audit; Real-job usage and execution-log evidence; Verified workflow/chain wiring map; Cold-test and quality-gate pass record) + decision-research-readiness-gate + HOLD: Research Required. |
-| `take-the-good-part` | A | unversioned | External Source Evaluation & Adoption Routing | Added tailored Required Evidence Inputs (Primary source content read in full; Source credibility and evidence-strength check; Current internal baseline for the affected skill or workflow; Safety, scope, and model/tool-agnosticism check) + decision-research-readiness-gate + HOLD: Research Required. |

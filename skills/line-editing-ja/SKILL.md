@@ -126,7 +126,6 @@ New version beside old, never shorter. Supersedes v1.0.1 with the modular Japane
 - `natural-japanese` (coji, MIT): adapted certainty-calibration preservation rules and the auxiliary naturalness diagnostic framework, paired with AID's human-style 30-point reader bar.
 
 ## Skills Executed
-- Internal lifecycle and wiring check v1.0.0, skills library: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required Evidence Inputs

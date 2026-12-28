@@ -1,18 +1,18 @@
 ---
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
-version: "1.0.2"
+version: "1.0.6"
 description: "Universal, strictly model-agnostic and tool-agnostic corporate marketing slide deck architecture and design skill. Enforces Logical Structure First, Visuals Second across all 8 logical architecture principles (3 pre-design decisions, 5 locked premises, text skeleton first, horizontal storyline test, reader-subject action titles, standalone conclusion lines on data pages, executive summary and map first, 10-point storyline-first review), vertical proof per slide, logic-driven layout selection, and mode-matched Japanese corporate density. Outputs a copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet by default."
 ---
 
 # Corporate Slide Deck Architecture and Design (Universal Corporate Deck System)
 
 ## F1 Header block
-Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
+Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
 Scope statement: this skill designs the complete logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing slide deck. It is strictly model-agnostic and tool-agnostic: the resulting Japanese Markdown Execution Packet works identically in any presentation editor, slide suite, or AI deck workflow with zero vendor or model lock-in. It enforces Logical Structure First, Visuals Second as a hard gate: no slide layout or visual specification is finalized until the plain-text storyline passes the horizontal and vertical proof tests. It never fabricates missing numbers (provisional values are explicitly tagged and tracked in an Assumption Ledger) and hands off finished slides to `readable-slide-design-check` for the final `PASS` / `FIX` / `HOLD` acceptance gate. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] Corporate Slide Architecture and Japanese Document Craft Synthesis (2026-12-28), distilling 8 transferable logical architecture principles and Japanese corporate visual-density standards.
+- Basis: [ORIGINAL] Corporate Slide Architecture and Japanese Document Craft Synthesis (2026-12-28), distilling 8 transferable logical architecture principles and Japanese corporate visual-density standards.
 - Evidence discipline:
   1. Logical structure precedes visual polish: polished slide styling masks logic defects during review, so the storyline must be agreed as a plain-text skeleton before slides are laid out.
   2. Real corporate decks fail most often when they are built for the presenter rather than the absent final approver, when detached pages (pricing, comparisons, schedules) lack standalone conclusions, or when topic-only headings hide logical leaps.
@@ -20,7 +20,7 @@ Scope statement: this skill designs the complete logical architecture, storyline
   4. All rules are strictly principles-only, model-agnostic, and tool-agnostic, with zero vendor, platform, or creator lock-in.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: AID`
+Credit line (required once in every delivery): `Credit: corporate-slide-deck-architecture-and-design`
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
 - **3 to 4 questions per turn cap**: never overwhelm a user with a long multi-field questionnaire. Ask at most 3 to 4 plain-Japanese questions per turn, prioritizing the final approver, the single decision ask, and the reading mode.
@@ -30,6 +30,8 @@ Credit line (required once in every delivery): `Credit: AID`
 
 ### 2. Hard Gate: Logical Structure First, Visuals Second (All 8 Logic Principles)
 Complete Steps 2.1 through 2.8 in order before specifying slide layouts or visual styling.
+
+**Mandatory content entry pair before Step 2.1 (v1.0.4):** before Step 2.1 (Three Pre-Design Decisions) and before any outline or layout, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Step 2.1 starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
 
 #### 2.1 Three Pre-Design Decisions (Logic Principle 1: 着手前の3決定)
 Lock these three decisions before outlining any slide:
@@ -149,6 +151,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
   - From `presenting-results`: import verified KPI variance, attribution notes, and next-period actions into monthly KPI review or executive readout slides.
 - **Mandatory outbound contract**:
   - First run `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate on the Markdown Execution Packet (and again after visual rendering), looping on any `差し戻し` / `要修正` until `合格` (or `論理合格・描画後確認待ち` pre-render).
+  - **Hard rule on failure (v1.0.5):** whenever the deck, its Execution Packet, or any slide fails a QA gate or receives substantive feedback, apply the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.0 instead of editing the failed output in place. This skill is maintained separately from this library's main branch and is named in prose here; its rules are not restated here.
   - Then hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -193,7 +196,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - Never expose internal self-check scratchpads, raw framework IDs, or personal/client/vendor names in user-facing output.
 
 ## F12 Custody
-- Owned and maintained by AID under the corporate marketing execution skill suite. Paired directly with `readable-slide-design-check` for end-to-end slide quality assurance.
+- Owned and maintained by the maintainer of the shared skill library under the corporate marketing execution skill suite. Paired directly with `readable-slide-design-check` for end-to-end slide quality assurance.
 
 ## Procedure
 1. **Intake (max 3-4 plain-Japanese questions/turn)**: capture deck type, final approver, single decision ask, reading mode, and available evidence (or enter Provisional Estimate Mode).
@@ -215,6 +218,9 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - Assumption Ledger (`前提・仮値台帳`) & Handoff Contracts
 
 ## Changelog
+- v1.0.6 (2026-12-29): Replaced brand-specific names in the header, body, and credit line with generic wording.
+- v1.0.5 (2026-12-29): Added a hard rule routing QA failures and substantive feedback to the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.0; synced the F1 header version. Cross-reference only, no duplicated rules.
+- v1.0.4 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before Step 2.1 (Three Pre-Design Decisions); removed a pre-existing internal wiring line so the file passes the public boundary check. Cross-reference only, no duplicated rules.
 - v1.0.2 (2026-12-28): Wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery simulated executive review gate before final deck export/handoff (loop until `合格` / `論理合格・描画後確認待ち`, then complete rendered visual check via `readable-slide-design-check`).
 - v1.0.1 (2026-12-28): Polish pass. Restored legacy_id SK-SD-001; added Dual-Layer Display Rule with plain-Japanese packet labels and optional English metadata footer; added one-shot rule for same-response full packet with `骨子確認前の仮配置` layout tags; added Field 10 readiness check on `one-page-memo` inbound handoff with provisional skeleton and `【要確認】` carry-over; aligned handoff to run `readable-slide-design-check` on the Markdown packet now and again on rendered slides, with `論理合格・描画後確認待ち` and `描画後確認` states.
 - v1.0.0 (2026-12-28): Initial release of universal, model-agnostic, tool-agnostic corporate slide deck architecture and design skill incorporating all 8 logical architecture principles, mode-matched Japanese corporate density rules, logic-driven layout selection, dual-mode Markdown-first output, and inbound/outbound handoff contracts.
@@ -224,5 +230,4 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - **Optional visual summary card**: only when an image-rendering runtime is explicitly available and requested, optionally render a single compact storyline-map preview card alongside the Markdown packet.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

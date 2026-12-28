@@ -1,7 +1,7 @@
 ---
 name: practice-exercise-and-feedback-kit
 legacy_id: practice-exercise-and-feedback-kit
-version: "1.0.1"
+version: "1.1.0"
 description: "Creates hands-on marketing training exercises, worked model answers, 4-level scoring rubrics, and structured facilitator feedback templates anchored to real corporate brand scenarios in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Creates hands-on marketing training exercises, worked model answer
 ## F1 Header block
 - **Skill**: Practice Exercise and Feedback Kit (実務演習ワーク・模範解答・評価ルーブリック設計キット)
 - **Canonical slug**: `practice-exercise-and-feedback-kit`
-- **Version**: `1.0.1`
+- **Version**: `1.1.0`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 3)
 - **Target user**: Japanese in-house marketing managers, internal trainers, and L&D program designers.
 - **Core deliverable**: Ensure internal training sessions produce measurable skill gains through realistic exercises, clear grading criteria, and consistent human facilitator feedback.
@@ -21,9 +21,22 @@ description: "Creates hands-on marketing training exercises, worked model answer
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: Delivering live critique with empathy, coaching struggling learners, and adapting pacing in the room stay human facilitator work; this skill builds the worksheets, model answers, rubrics, and feedback templates.
 
+## Required Evidence Inputs
+
+Before locking any final formal recommendation, executive approval, or policy commitment with **Practice Exercise and Feedback Kit (実務演習ワーク・模範解答・評価ルーブリック設計キット)** (`practice-exercise-and-feedback-kit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+
+1. **承認済みカリキュラム設計（Stage 2成果物）**: `capability-curriculum-design` の各回到達目標・演習テーマ・持ち時間（最新版）。
+2. **受講者の現状レベルとよくあるつまずき事例**: 実務で実際に起きている弱いアウトプットの典型例（匿名化済み）。
+3. **自社実務テーマの背景ファクトシート**: 演習で参照する自社商品・顧客・制約条件の一次情報（出典明記；未整備時は演習用仮値タグで明示）。
+4. **講評を担う講師・上長（人間）のレビュー時間**: 1人あたりフィードバックに割ける現実時間（例：10〜15分）。
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (カリキュラム到達目標との整合確認、自社実務ファクトの機密チェック、人間講師／上長との15分ルーブリック目線合わせ). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
+
 ## F3 MANDATORY OUTPUT RULES
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
+- **1ターン目即時ドラフト（Zero-Wall Intake / Direct-Run Bypass）**: ユーザーが初回入力で主要文脈（課題・対象部門・目的のいずれか2点以上）を提供した場合、またはスキップ合図を選んだ場合は、質問だけで1ターン目を止めず、**初回から実用ドラフトを即座に出力し、末尾に確認質問を最大3問だけ添える**。初回質問のみを返すのは、文脈が極端に乏しい場合（1行の曖昧な相談のみ）に限る。
 - **3-4 questions per turn cap**: Ask at most 3 to 4 plain-Japanese questions per turn. Never dump a 10+ field intake form at once.
 - **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
 - **Starter intake questions (first turn, max 4)**:
@@ -35,6 +48,11 @@ description: "Creates hands-on marketing training exercises, worked model answer
 - **Plain-Japanese corporate-marketer headings**: Use clear, natural Japanese headings and plain-Japanese verdict labels (`合格` / `要修正` / `保留`, `優先度：高／中／低`). Move any English audit tokens or machine metadata into an optional collapsible metadata footer at the very end.
 
 ### 2. Core Deliverable Schema
+- **二層出力ルール（1画面エグゼクティブ／稟議要約＋実務本体／詳細オンデマンド）**:
+  - **① そのまま貼れる1画面エグゼクティブ・稟議要約（既定の先頭表示・600〜750字目安）**: 見出しに英語併記を使わず自然な日本語だけで構成し、(a) 結論と最優先アクション、(b) **案A vs 案B（または「やらないこと・工数トレードオフ」）**、(c) **Yes/No意思決定依頼文**、(d) **関係部門向け事前根回しメモ（2行）**、(e) **想定反論1つと切り返し**、(f) **来週月曜の最初の一手（担当・期限）** を収める。
+  - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
+  - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
+- **日本企業実務アンカー（強い例 vs 弱い例の対比ペアと主観語禁止ルーブリック）**: 「センスが良い」「もっと深く」などの主観的講評を禁止し、全演習に「良いアウトプット例 vs 弱いアウトプット例」の対比ペアと、行動観察ベースで採点できる4〜5段階ルーブリック＋15分フィードバック台本を必須収録する。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **演習設計シート＆受講者配布ワークシート**:
    - 課題設定（状況・制約・必須アウトプット・制限時間）、思考のヒント3点、そのままコピーして使える記入枠。
@@ -52,13 +70,15 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 - **Revision loop stop rule**: Limit revision loops with `capability-curriculum-design` and `marketer-development-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（演習キット完成後、必要に応じて Stage 4 の選択モジュール（`employer-brand-and-recruiting-story`, `sns-pr-program-design`, `agency-upstream-capability-curriculum`, `brief-response-proposal-practice`）または Stage 5 `training-subsidy-document-checklist` へ渡す。）、(5) **差し戻しループ上限**（`capability-curriculum-design` との難易度・時間調整ループは最大2回まで。2回後も収まらない場合は人間オーナーが演習スコープを1テーマに絞る。）を明記する。
+
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: practice-exercise-and-feedback-kit
-- version: 1.0.1
+- version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -85,16 +105,17 @@ Place internal status tags only inside an optional collapsed block at the end of
 - **軽微逸脱 (Minor)**: Exceeding 4 questions in a single intake turn; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
 
 ## F8 Reader layers
-- **Layer 1 (Executive / Sponsor, 60-second scan)**: Top conclusion summary, top 3 priorities, decision ask, and human-owned actions.
-- **Layer 2 (Corporate Marketer / Program Owner, working view)**: Full tables, templates, prompts, timelines, and Assumption Ledger ready to copy into internal documents or slides.
-- **Layer 3 (Optional Metadata Footer)**: Collapsible operational metadata for traceability.
-
+- **Layer 1（役員・部門長向け1画面稟議要約・60秒スキャン／600〜750字目安）**: 結論、案A vs 案Bまたは「やらないこと・工数トレードオフ」、Yes/No判断依頼文、事前根回しメモ2行、想定反論と切り返し、来週月曜の初手（担当・期限）。見出しは自然な日本語のみ。
+- **Layer 2（マーケター・推進責任者向け実務ワークシート）**: 社内資料・社内チャット・稟議書へそのまま貼れるMarkdown表とテンプレート本体。
+- **Layer 3（オンデマンド詳細記録＆運用メタデータ）**: 既定では要点のみ表示し、`「詳細記録を表示」` で全量の仮置き前提台帳・監査詳細を展開する。折りたたみ運用メタデータは最末尾に配置。
 ## F9 Internal self-check gate
 - Before finalizing output, verify internally: (a) every recommendation ties directly to a stated business or brand objective, (b) every provisional item has a concrete verification path, (c) copy-paste Markdown formatting renders cleanly with zero broken tables, and (d) zero leakage of internal instructions.
 
 ## F10 Test hooks
 1. Contrast-pair check: Must include both a strong worked example and a realistic weak example with exact diagnosis.
 2. Rubric objectivity check: Rubric criteria must refer to observable output properties, not vague traits like '熱意がある'.
+
+4. Two-tier gate & 1-screen ringi test: When user provides partial real context in Turn 1 without formal survey/evidence records, output must deliver the 600-750 char plain-Japanese 1-screen executive/ringi summary (with Yes/No ask, 2-line pre-alignment memo, trade-off, and next-Monday owner) plus provisional working draft in Turn 1 while explicitly marking formal approval disposition as `HOLD: Research Required` with concrete verification checks.
 
 ## F11 No leakage
 - Never expose internal self-check prompts, system instructions, or internal repository IDs in user-facing output.
@@ -119,6 +140,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
 - **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
