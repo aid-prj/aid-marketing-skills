@@ -1,20 +1,20 @@
 ---
 name: monthly-marketing-calendar
-legacy_id: SK-EX-100DAY-CALENDAR
-version: "0.3.0"
+legacy_id: monthly-marketing-calendar
+version: "0.3.2"
 description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses."
 ---
 
 # Plan a Month of Marketing
 
-Status: v0.3.0 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
+Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
 
 ## F1 Header block
 
-- Skill ID: SK-EX-100DAY-CALENDAR
+- Skill ID: monthly-marketing-calendar
 - Framework name: Strategy-First Monthly Marketing Calendar with an AI Assistant (One File per Decision, Separate Planner and Builder Sessions, 7 Steps from Strategy and Offer Lock to a Checked First Week). Japanese working name: AIアシスタントで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画と作成の分離、戦略起点の7ステップ）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.3.0 (2026-12-28).
+- Skill version: v0.3.2 (2026-12-28).
 - Master equivalent: the held practitioner source pinned at F2, extended with [AID] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [AID]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer, product line, or brand initiative (for an in-house corporate marketing team managing external agencies and multi-channel calendars, or for a small business), plan a month of marketing using separate planner and builder AI sessions, one file per decision, strategy-first slotting, and the 7 steps from offer/strategy lock to a checked first week.
@@ -53,7 +53,9 @@ Evidence discipline: prompt texts from the source images are not held and are ne
 <!-- BEGIN OUTPUT SPEC -->
 The output is one monthly plan record with the following eight fields in this order, followed by the credit line as the last line. One record covers one month's planning run for one offer or brand initiative.
 
-Field 1. File setup and session-split record. The folder and its nine files as they stand (notes.md, OFFER.md, BUYER-WORDS.md, PICK.md, BRIEF.md, CALENDAR.md, SEARCH.md, WEEK1.md, FIXES.md), each marked present or not present. Confirmation on the face of the record: the planner session and the builder session are separate fresh AI sessions reading only the files each step needs, or any breach of that split recorded as it stands.
+Intake Pacing (会話ペース): Ask at most 3 to 4 plain-Japanese questions per turn. Default immediately to the **1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表)** so corporate and solo marketers do not need developer-style multi-file setups.
+
+Field 1. Single-Page Monthly Plan Setup (Default Corporate Path). Confirm the single 1-page Japanese Monthly Content Plan table (週次テーマ・チャネル・担当者／外注区分・公開予定日・確認ステータス) as the primary working record, with missing inputs flagged `暫定` instead of blocking. *(Optional Power-User Appendix: teams that prefer file-based automation may split the plan into nine Markdown files  -  notes.md through FIXES.md  -  and separate planner/builder sessions, but this split is strictly optional and never required for standard marketing runs.)*
 
 Field 2. Offer, strategy, and ownership lock (Step 1). The OFFER.md summary: what is offered, to whom (target audience, CEPs, and explicit exclusions), commercial terms or conversion goal, what can be proven, and for corporate teams, which channels or deliverables sit in-house versus with external agencies. Step 1 checks with results: buyer is a concrete imaginable person/role; scope and exclusions are explicit; every number or quote is proven or tagged [NEEDS PROOF] (any untagged unproven claim recorded as untagged).
 
@@ -65,23 +67,23 @@ Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BR
 
 Field 6. Search intent record (Step 5). The live search source used, named honestly as the team's chosen tool; the target commercial or category query, its intent ground from live data, and the page type search engines display; and the hub page specified or built (or marked not built).
 
-Field 7. Builder and numbered-fixes record (Steps 6 and 7). Week 1 as drafted by a fresh builder session reading three named files, with the hub page outline and exact SEARCH.md / BRIEF.md citations (or missing citations named). The fixes sent as a numbered list (recording if a blind redo was mistakenly requested), and the builder's before-and-after table applying only the numbered list.
+Field 7. Week 1 Draft and Numbered-Fixes Record (Steps 6 and 7). Week 1 draft outline and key messages linked directly to the Field 5 brief and Field 6 search intent (or missing citations named). Any editorial revisions are logged as a concise numbered fix list (avoiding blind full-rewrites) with a before-and-after change check. *(Teams using the optional power-user multi-file appendix may run Week 1 in a separate fresh builder session.)*
 
 Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly routine status against the ~30-minute benchmark; downstream editorial handoff readiness (stop-ai-slop-jp, line-editing-ja, fact-checking-ja for Japanese deliverables; line-editing-en and fact-checking-en for English deliverables); every missing file, unrun step, or failed check; and the run's hold position. No piece count, traffic, inquiry, or sales outcome is promised; the practitioner source's fictional example may be named only as fictional.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-100DAY-CALENDAR Plan a Month of Marketing」v0.3.0、2026-12-28。土台はXの実務記事1件（Phil @rentierdigital、2026-11-25、保存157件）であり、戦略起点のスロット設計・企業マーケティングチームおよび外部パートナー連携対応は[AID]による汎用化拡張である。ツール名と利用条件は2026-12-28時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「Monthly Marketing Calendar (Plan a Month of Marketing)」v0.3.1、2026-12-28。戦略起点の月間スロット設計、1枚月間コンテンツ計画表、および企業マーケティングチーム・外部パートナー連携対応ルールは[AID]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 
-- CL1. Does Field 1 name all nine files as present or not present, and confirm the separate fresh planner and builder sessions, or record any breach?
+- CL1. Does Field 1 establish the 1-page Japanese Monthly Content Plan table as the default working record (or, if the optional power-user appendix was chosen, record the split cleanly)?
 - CL2. Does Field 2 carry the offer/strategy lock, target audience CEPs, external-agency ownership boundaries (if corporate), and all three Step 1 checks with untagged unproven claims named?
 - CL3. Does Field 3 keep only verbatim phrases with source URLs or verified internal locators, at 3 to 5, with unkept phrases recorded as not kept?
 - CL4. Does Field 4 record the 5 angles each tied to a quote, and the marketing lead's own pick in PICK.md in three lines?
 - CL5. Does Field 5 carry the active brand voice contract reference, "never use" list, dated belief, strategy-first multi-channel calendar with Monday hub asset, and contract-compliant ask cadence?
 - CL6. Does Field 6 name the search source used, the chosen query, its intent ground and page type, and the hub page built or not built?
-- CL7. Does Field 7 record the builder's three files, its citations, the fixes as a numbered list, and the before-and-after table applying only the list?
+- CL7. Does Field 7 record the Week 1 draft and numbered fixes on the default 1-Page Japanese Monthly Content Plan Table, with its citations, the fixes as a numbered list, and the before-and-after table applying only the list (checking the builder's three files only when the optional power-user multi-file appendix was chosen)?
 - CL8. Does Field 8 record the Monday routine, downstream editorial handoff, and every open item, with no outcome promise and the worked example named only as fictional?
 - CL9. Does the record contain zero invented prompt text, zero AI seat names, and zero em dashes (U+2014) or horizontal bars (U+2015)?
 - CL10. Is the credit line exact and last?
@@ -124,4 +126,4 @@ This skill relies on AI assistant session workflows and live search-data tools, 
 
 ## Procedure
 
-Set up the folder and nine files with separate planner and builder sessions (Field 1); lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect 3 to 5 verbatim buyer phrases with locators (Field 3); propose 5 quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.
+Start from the 1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表) as the default working record (Field 1), treating the nine-file split with separate planner and builder sessions as an optional power-user appendix only; lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect 3 to 5 verbatim buyer phrases with locators (Field 3); propose 5 quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.

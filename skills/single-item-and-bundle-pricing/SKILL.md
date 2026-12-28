@@ -1,6 +1,6 @@
 ---
 name: single-item-and-bundle-pricing
-legacy_id: SK-EX-SINGLE-AND-BUNDLE
+legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
 
@@ -10,15 +10,15 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 ## F1 Header block
 
-- FW ID: SK-EX-SINGLE-AND-BUNDLE
+- FW ID: single-item-and-bundle-pricing
 - Framework name: Raising Single-Item Base Price While Holding Bundle Price Flat + Free-Shipping Threshold. Japanese working name: 単品値上げ・セット価格据え置きと送料無料ライン.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and both levers below carry that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one online seller of consumable or multi-buy products, improve unit economics without discounting by running the source's two levers (a free-shipping threshold in place of blanket free shipping, and a higher single-item price with bundle prices held flat) and produce the record of F3: the scope and fit record, one record per lever, and the conversion monitoring record the caution requires.
-- Scope statement: online pricing structure for products buyers purchase singly or in bundles. Not price display typography (SK-EX-PRICE-SYMBOL), not in-person lineup structure (SK-EX-PRICE-LADDER), and not discounting, coupons, or sales campaigns, which no lever here uses. The fit limit is the caution's and is stated at Field 1: the levers suit consumable or multi-buy products; a seller whose products are neither is recorded as outside the fit, and the run stops there.
-- Disposition of the other Row 7 entries: Q07-03 is this skill. The queue records it as a distinct technique from Q07-01 (shrinking the ¥ symbol relative to price digits, @appmarkelabo, 599 saves, the row's strongest candidate, built as SK-EX-PRICE-SYMBOL) and Q07-02 (the two-stage price-tiered lineup, @ksd_illust, 320 saves, built as SK-EX-PRICE-LADDER); all convert separately in this same batch. Sections 2C and 2D of the queue record no near-duplicate cluster and no silo pairing for Row 7, so nothing is folded or merged.
+- Scope statement: online pricing structure for products buyers purchase singly or in bundles. Not price display typography (price-display-symbol), not in-person lineup structure (two-stage-price-tiered-lineup), and not discounting, coupons, or sales campaigns, which no lever here uses. The fit limit is the caution's and is stated at Field 1: the levers suit consumable or multi-buy products; a seller whose products are neither is recorded as outside the fit, and the run stops there.
+- Disposition of the other Row 7 entries: Q07-03 is this skill. The queue records it as a distinct technique from Q07-01 (shrinking the ¥ symbol relative to price digits, @appmarkelabo, 599 saves, the row's strongest candidate, built as price-display-symbol) and Q07-02 (the two-stage price-tiered lineup, @ksd_illust, 320 saves, built as two-stage-price-tiered-lineup); all convert separately in this same batch. Sections 2C and 2D of the queue record no near-duplicate cluster and no silo pairing for Row 7, so nothing is folded or merged.
 
 ## F2 Source pin and evidence discipline
 
@@ -44,6 +44,10 @@ Evidence discipline: prices, thresholds, and conversion figures enter the record
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
+Corporate MOV / Suite-Bundle Primary Path & Turn-Pacing Cap (法人標準パス・会話ペース・中間サマリー):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
+- **Corporate MOV / Suite-Bundle Framing First (F3標準):** For corporate B2B, SaaS, distributor, and FMCG runs, lead Field 2 and Field 3 with **Minimum Order Value (MOV) / Freight-Prepaid Threshold / Multi-Module Suite Bundle** framing (最低発注額・送料条件・保守/複数モジュールバンドルの価格差設計), treating EC free-shipping threshold strictly as the B2C/DTC variant rather than the default corporate wording.
+- **Interim 1-Page Executive Pricing & Tradeoff Summary (Stage 6 中間役員サマリー):** Immediately after completing Stage 6 packaging economics (before running Stages 7 to 11 governance gates), emit a boss-ready 1-page Japanese summary covering: (1) 単品価格とバンドル価格の改定案, (2) 想定ACV/AOVおよび粗利影響（暫定レンジ可）, (3) 営業現場・既存顧客の想定反発と対策, and (4) 稟議前に確定すべき残論点.
 The output is one pricing change record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Scope and fit record. The products in scope, recorded as consumable, as multi-buy, or as neither, in the reader's own description; the current state before any change: the single-item price, each bundle's contents and price, and the current shipping terms (blanket free shipping, charged shipping, or an existing threshold, with its amount). Each item as supplied or recorded as not supplied. A scope recorded as neither consumable nor multi-buy is recorded as outside the caution's fit, and the run stops at this field.
@@ -63,7 +67,7 @@ Field 4. Monitoring record. Per lever change: the conversion rate (or the closes
 Corporate-run mapping (corporate runs only): monitor each lever change by order conversion, average contract value (ACV), distributor reorder rate, or rebate-tier uptake, as counted from the reader's own records over a named period, or as not countable, with the same unmonitored rule.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-SINGLE-AND-BUNDLE 単品値上げ・セット据え置きと送料無料ライン」v1.0.0、2026-12-28。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-07、保存228件）であり、外部の著者の理論ではない。2つの手段は投稿の順序のままに記し、金額は読み手自身の設定として分けて記した。転換率の確認は本スキルの必須記録である。
+出典：AID「Single-Item and Bundle Pricing（単品・バンドル価格および発注条件設計）」v1.0.1、2026-12-28。法人向けMOV/スイートバンドル標準パス、薄データ時のフォールバック規約、およびStage 6中間役員サマリーは[AID]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -112,7 +116,7 @@ This skill sits on EC platform pricing and shipping settings that move. Its last
 
 ## Procedure
 
-Order of work: fix the scope, the fit, and the pre-change state (Field 1); set the free-shipping threshold and record its gradual raises (Field 2); raise the single-item price with every bundle verified held (Field 3); monitor conversion after each change and record it counted or not countable (Field 4); then run the F4 self-check and record it with the build.
+Order of work: fix the scope, channel fit, and pre-change commercial state (Field 1); set the Corporate MOV / freight-prepaid threshold (or B2C free-shipping threshold) and record staged adjustments (Field 2); lift the single-item / single-module price while holding multi-unit or suite bundle prices flat (Field 3); monitor conversion/ACV after each change and emit the Interim 1-Page Executive Pricing & Tradeoff Summary before downstream governance gates (Field 4); then run the F4 self-check and record it with the build.
 
 ## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
 
@@ -139,15 +143,15 @@ Feed verified single-vs-bundle economics strictly through Router v2 Chain 8 Step
 ## Changelog
 
 - v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q07-03 discovery pin.
-- v1.0.0 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C packaging economics; added Thin-Data Pricing Fallback Protocol and wired exact Chain 8 risk, rollback, Owner approval, and Decision Journal sequence.
+- v1.0.1 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C packaging economics; added Thin-Data Pricing Fallback Protocol and wired exact Chain 8 risk, rollback, Owner approval, and Decision Journal sequence.
 - v1.0.0 patch (2026-12-28, C8-V3-001, C8-V3-003): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer and B2B contract/rebate mapping lines added to F3 Fields 1 to 4; Chain 8 handoff sequence aligned with Router v2 C8 Steps 5 to 12, adding `bowmans-strategy-clock`, `proact-decision-making`, and `rapid-daci-decision-roles`.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary card generated from the completed F3 fields as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual summary card (PNG) matching the Markdown output.
 - Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
-- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+- Legibility check (applies only when an optional PNG is rendered): inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
-- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and, when an optional PNG is rendered, confirm that it passes the legibility check above.

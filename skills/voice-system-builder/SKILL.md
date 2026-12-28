@@ -1,14 +1,14 @@
 ---
 name: voice-system-builder
-legacy_id: SK-VOICE-SYSTEM
-version: "1.0.0"
+legacy_id: voice-system-builder
+version: "1.0.1"
 description: "Engineer a testable brand voice and writing-style system for any brand or in-house marketing team: six explicit parameters, a 5+1 strategy-aligned golden corpus, a 100-point rubric, blind cold testing, and a 2 to 4 week closed-loop upgrade cycle."
 ---
 
 # Voice System Builder
 
 ## F1 Header block
-Skill ID: SK-VOICE-SYSTEM | Skill: Voice System Builder (generic reusable master skill) | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
+Skill ID: voice-system-builder | Skill: Voice System Builder (generic reusable master skill) | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
 Scope statement: this skill produces only the six-field Voice System Contract and verification plan at F3. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope as voice definition, testing, and upgrade steps. This skill never generates published marketing copy; it builds the governing voice contract that drafting, line-editing, and release-gate skills enforce. It pairs with stop-ai-slop-jp and line-editing-ja for Japanese drafts, with humanizer and line-editing-en for English drafts, and with fact-checking-ja or fact-checking-en for claim verification.
 
 ## F2 Source pin and evidence discipline
@@ -18,6 +18,10 @@ Scope statement: this skill produces only the six-field Voice System Contract an
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
+Operating Mode Selector & Turn-Pacing Cap (運用モードと会話ペース):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
+- **Mode A: Fast-Start Voice Card (初回クイック版  -  15分で記事執筆へ接続):** Default for first-time runs, solo marketers, and time-boxed pilots. Lock only (1) 3 plain-Japanese Do / Don't voice rules (例: 断定しすぎない・具体数値を先に置く・専門用語に日本語補足を添える), (2) 1 approved reference paragraph (社内で「このトーンならOK」と合意された1段落、未整備なら仮作成して`暫定`マーク), and (3) a 5-item banned-phrase list. This unlocks Stage 6 drafting immediately without waiting for a full corpus.
+- **Mode B: Full Enterprise Voice System (本格運用・2-4週間後の拡張版):** Run Fields 1 through 6 below in full (6 parameters, 5+1 Golden Corpus, 100-point Voice Rubric, and Blind Cold-Test) during the 2 to 4 week scale-up cycle once live articles are in market.
 Field 1. Strategy and Anchor Lock: the brand or organization name; the current strategy anchor and primary objective; the target audience and their real-world Category Entry Points (CEPs, such as recurring work triggers); explicit audience exclusions (who this voice is NOT written for); and the active publishing surfaces covered by this contract (for example: long-form story articles, framework or playbook articles, institutional statements, short-form social posts). Any missing strategy anchor or unsettled target audience is recorded as a HOLD in this field.
 
 Field 2. Six Explicit, Testable Voice Parameters (locked before selecting golden examples):
@@ -59,7 +63,7 @@ Field 6. Closed-Loop Improvement Cadence (2 to 4 Week Cycle):
 - Upgrade rule: any editorial fix that recurs two or more times becomes a permanent rule update in Field 2 (parameters) or a new annotated entry in Field 3 (golden corpus or counter-example pair), bumped to a new minor version with a fresh blind cold test.
 - Open items and holds: every unsettled brand word, unpopulated golden corpus slot, and pending owner approval listed with its owner and next check.
 
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：AID「SK-VOICE-SYSTEM Voice System Builder」v1.0.0、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：AID「voice-system-builder Voice System Builder」v1.0.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

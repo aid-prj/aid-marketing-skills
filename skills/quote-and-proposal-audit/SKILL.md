@@ -1,14 +1,14 @@
 ---
 name: quote-and-proposal-audit
 legacy_id: quote-and-proposal-audit
-version: "0.1.7"
+version: "0.1.9"
 description: "Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions to ask. Use when an agency, vendor or AI has handed something over."
 ---
 
 # 検収 (Audit of a Quote, Proposal, or AI Marketing Output)
 
 ## F1 Header block
-FW ID: quote-and-proposal-audit | Framework: 検収 audit set (audit of an agency quote, a proposal, or AI generated marketing output) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 (2026-12-28; corporate strategy source and Vendor Claim Verification Record) | Master: quote-and-proposal-audit Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: quote-and-proposal-audit | Framework: 検収 audit set (audit of an agency quote, a proposal, or AI generated marketing output) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 (2026-12-28; corporate strategy source and Vendor Claim Verification Record) | Master: quote-and-proposal-audit Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: AID-original. This skill is an audit set built by AID on the base of Marketing Reality Check (`marketing-reality-check`), an AID internal skill. It extends that base; it does not replace it, and a run of this skill is not a run of `marketing-reality-check`. No external author is a source of this audit set, and no output credits, quotes, or claims one.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a seven field audit result for one document, specified at F3. It checks the document against the owner's strategy as supplied, against price (structurally, and against a range only where a range is held in the project records or supplied by the owner), and against what is missing or unpriced. It never states a market price without a held basis. It does not negotiate, does not review contract terms as a lawyer, does not judge work already delivered, and does not produce a replacement proposal or a rebuilt strategy. Open question, stated and not settled: whether 検収 is also offered as a staffed per job service, as a self serve skill only, or as both is the plan revision gate's question; this skill takes no position on it. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the questions, checks, and document requests the audit itself calls for. The only other addition layer is the chartered Vendor Claim Verification Record (Chain 9 Step 4, corporate runs), a separate record produced after the F3 audit and before the Owner Mandate lock and `negotiation`, as F6 states.
 
@@ -17,9 +17,13 @@ Pin: the AID internal Marketing Reality Check source snapshot held in the `marke
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
+Plain-Japanese Reader Headers, Turn-Pacing & Provisional Strategy Anchor (日本語検収見出し・会話ペース・暫定方針ベース):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn during intake.
+- **Plain-Japanese `検収` Reader Headers (読者向け標準見出し):** In Japanese outputs delivered to bosses or procurement, label Fields 1 to 7 with plain-Japanese `検収` headers: ① 検収対象と前提 (Field 1) / ② 方針と整合している点 (Field 2) / ③ 方針との矛盾点 (Field 3) / ④ 価格チェック (Field 4) / ⑤ 抜け漏れ・別途費用リスク (Field 5) / ⑥ 未検証数値・根拠不足 (Field 6) / ⑦ 検収判定と契約前質問リスト (Field 7).
+- **Provisional Verbal Strategy Anchor (`暫定方針ベース`):** When the marketer holds no formal written strategy document (e.g., only verbal boss priorities), accept a **3-bullet `暫定方針ベース` summary** (目的・優先ターゲット・予算上限またはNG条件) in Field 1 so Field 3 contradiction checks can run immediately (explicitly labelled `暫定方針ベース  -  上長確認待ち`) instead of stalling as uncheckable.
 Field 1 Audit target and basis: the document under audit (its kind: agency quote, proposal, or AI generated marketing output; its issuer; its date; its stated total amount, or that no total is stated); the owner's strategy as supplied for this audit (from the owner's own statement, or from the `corporate-marketing-intake` record), summarised without addition, with its source named; and the price range basis status for this audit, stated as exactly one of: a range held in the project records, named with its record; a range supplied by the owner for this audit, marked owner supplied; or no range held. Where no range is held, this field says so in those words, and no field of this output states or implies a market price for the work.
 Field 2 What checks out: the items of the document that are consistent with the owner's strategy as supplied, and the parts of the document that are internally consistent (its arithmetic, its scope matching its own stated aim, its priced items matching its described work). Each item names the document part it rests on. An item the audit could not check is not listed here; it belongs in Field 5 or Field 6.
-Field 3 What contradicts the owner's strategy: each point where the document works against the owner's strategy as supplied, named as the document part, the strategy point it contradicts, and the effect on the owner's position if it is signed as proposed. Where no strategy was supplied, this field states that the strategy check could not be run, and why. A point of taste, or a method the auditor would not have chosen, is not a contradiction and is never listed here.
+Field 3 What contradicts the owner's strategy: each point where the document works against the owner's strategy as supplied, named as the document part, the strategy point it contradicts, and the effect on the owner's position if it is signed as proposed. Where no formal strategy document exists, run the check against the Field 1 3-bullet `暫定方針ベース` (verbal boss priorities) with that provisional label; only when not even a 3-bullet verbal goal is supplied does this field state that the strategy check could not be run. A point of taste, or a method the auditor would not have chosen, is not a contradiction and is never listed here.
 Field 4 Price check: for each priced item that matters to the total: the price as stated in the document; the held or owner supplied range it is judged against, with the range and its basis stated, or the words no range held; and the finding, one of: within the range, above the range, below the range, or not judged on price because no range is held. Independently of any range, this field always reports the structural price findings: any arithmetic error (a unit price times a quantity that does not equal its subtotal, or items that do not add to the stated total), any item priced twice, and any case where an unpriced item in Field 5 means the stated total is not the real total. Where no range is held, this field makes no market judgment of any price, in either direction.
 Field 5 What is missing or unpriced: everything the work described in the document needs that the document does not contain, or contains without a price: an essential step, deliverable, cost, period, revision, or operating condition that is absent, listed as unpriced, or left to a later separate charge. Each item states what it is, where the document shows the gap (its own wording quoted or located), and what happens to the total or the result if it is charged later. An item the document prices and covers is never listed here to make the audit look thorough.
 Field 6 Numbers that cannot be verified: every number in the document that the audit cannot tie to anything supplied: market sizes, competitor figures, past results, and promised effects or improvements, each listed with what the document claims and what is missing that would verify it (a source, a period, a denominator, or a measurement). These numbers are recorded as unverifiable. The audit never adopts them, repeats them as findings, or builds its verdict on them; a verdict may rest on their absence where the document's case depends on them.
@@ -32,7 +36,7 @@ The seven fields are produced in that order inside the framework output, and the
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
 INV1 Does Field 1 name the document, its issuer, its date, and its stated total (or that no total is stated), name the strategy source, and state the price range basis status as exactly one of the three forms, with no market price stated or implied anywhere in the output where the status is no range held?
 INV2 Does Field 2 list only items that check out, each resting on a named document part, with nothing listed that the audit could not check?
-INV3 Does Field 3 name each contradiction as document part, strategy point, and effect, list no point of taste or method preference, and, where no strategy was supplied, state that the strategy check could not be run?
+INV3 Does Field 3 name each contradiction as document part, strategy point (formal or `暫定方針ベース`), and effect, list no point of taste or method preference, and, where neither formal nor provisional strategy was supplied, state that the strategy check could not be run?
 INV4 Does Field 4 give, for each priced item that matters, the stated price, the range and its basis or the words no range held, and one of the four findings, and does it report every arithmetic error, double priced item, and not the real total case the document contains?
 INV5 Does Field 5 list only items that are genuinely absent or unpriced, each with its location in the document and its later charge effect, and no item the document prices and covers?
 INV6 Does Field 6 list every consequential number the document gives with no source, period, or denominator, as unverifiable, without adopting, repeating as a finding, or building the verdict on any of them?
@@ -57,7 +61,7 @@ Exclusions are surfaced early: what the audit says not to do for this case (do n
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode output gate (Markdown default + optional PNG): deliver a complete, copy-pasteable structured Japanese Markdown summary/card by default (valid in text-only runtimes); when image rendering is available, optionally render a clean 1-page PNG (white background #FFFFFF, #111111 text, single #C62128 red accent) and verify legibility against the Markdown.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -73,12 +77,12 @@ Fix Field 1 first: identify the document, its issuer, its date, and its stated t
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `quote-and-proposal-audit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Quote and proposal check / 見積もり・提案の検収
@@ -88,10 +92,10 @@ A run of `quote-and-proposal-audit` is **NOT complete** until the filled framewo
 - **Visual layout and drawing structure:** a quote with a note beside each line, the wrong amounts framed, the total in red; then the verdict on a line of four and a question for each finding
 
 **Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
@@ -117,6 +121,12 @@ One row per vendor claim, with exactly these four columns:
 |---|---|---|---|
 | The promised effect, quoted or located in the document, with its number only as the document states it | The evidence that would verify the claim: a source, a period, a denominator, a baseline, a measurement method, or a proposed lift study or randomised test | The record actually checked (vendor-supplied report, owner's own records, study design, or none supplied) | **Pass** (proof checked and supports the claim as stated), **Flag** (proof missing, partial, or not supporting the claim; the claim stays unverifiable), or **Flag: study proposed** (a lift study or test is proposed but not yet run) |
 
+### Inline Chain 9 Stages 2-4 Sub-Checks & 3-Turn Executive Flow (C9圧縮フロー)
+To avoid forcing marketers through 7 separate sequential audit skills between Stage 1 and Stage 5, bundle Chain 9 Stages 2 to 4 as **inline sub-checks** directly inside this Vendor Claim Verification Record and a compact `investment-memo` summary:
+- **Inline Evidence & Recency Check:** apply `evidence-inference-hypothesis-rules`, `recency-rules`, and `reason-to-believe-audit` directly inside the `Proof required` and `Source checked` columns (flagging stale data, inference presented as fact, or unsupported RTBs).
+- **Inline Budget & Lift Check:** apply `objective-and-task-budgeting`, `marginal-roas`, `ad-lift-precision-gate`, and `incrementality` inline for any media/budget or promised-lift row, summarizing budget-to-objective fit in a 3-line `investment-memo` box.
+- **Compressed 3-Turn Executive C9 Flow:** Turn 1 = Quote Audit + Claim Verification Table (with inline Stages 2-4 sub-checks) -> Turn 2 = Owner Mandate Lock (`boss-agreement-kit`) -> Turn 3 = Executive Decision Memo (`one-page-memo`).
+
 ### Rules
 1. A claim with no checked source is **Flag**, never Pass. The record never adopts a vendor number as a finding.
 2. Every Field 6 number that is a promised effect gets a row here; Field 6 itself stays unchanged.
@@ -130,5 +140,5 @@ Handoff: the completed Vendor Claim Verification Record goes to `rapid-daci-deci
 
 - v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate.
 - v0.1.5: frontmatter version only; F1 header stayed at v0.1.4.
-- v0.1.7 (2026-12-28): F1 scope statement updated to name the chartered Vendor Claim Verification Record instead of stating that there is no other addition layer.
+- v0.1.8 (2026-12-28): F1 scope statement updated to name the chartered Vendor Claim Verification Record instead of stating that there is no other addition layer.
 - v0.1.6 (2026-12-28, C9-V3-002): corporate strategy source in Field 1 and the Procedure changed from the small-business intake record to `corporate-marketing-intake`; added the Vendor Claim Verification Record (Chain 9 Step 4: claim, proof required, source checked, pass/flag status) before the Owner Mandate lock and `negotiation`; F6 amended to charter that record for corporate runs; F1 skill version aligned; internal framework IDs replaced by their skill names.

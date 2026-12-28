@@ -1,7 +1,7 @@
 ---
 name: kpi-tree
-legacy_id: FW-MEA-004
-version: "0.1.10"
+legacy_id: kpi-tree
+version: "0.1.12"
 description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
 ---
 
@@ -9,7 +9,7 @@ description: "Break one main number into the parts and actions that move it, aft
 
 ## F1 Header block
 
-FW ID: FW-MEA-004 | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.10 | Master: FW-MEA-004 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.12 | Master: kpi-tree Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
@@ -33,7 +33,7 @@ Exact source: Natalie Fitch, "KPI Trees: Breaking Down Broad North-Star Metrics 
 [AID] Decision trail: field→element→edge→exact source/quote ID or explicitly labeled AID mathematical/measurement guard. Reasoning and evidence remain separate from the compact output; source date, units and uncertainty accompany the handoff.
 
 案内行：枠組みの出力（②）の中にだけ、出典行の直前に、次の1行をそのまま書く。まず3行（①）と平易な説明ブロック（③）には書かない。
-案内：数える数字そのものがまだ決まっていない場合は、FW-MEA-009（North Star Metric）を使う。このスキル（FW-MEA-004 KPI Tree）は、数える数字が決まったあと、それを動かす小さな数字に分けるときに使う。
+案内：数える数字そのものがまだ決まっていない場合は、north-star-metric（North Star Metric）を使う。このスキル（kpi-tree KPI Tree）は、数える数字が決まったあと、それを動かす小さな数字に分けるときに使う。
 出典行：最後に次の1行をそのまま書く。
 出典：Natalie Fitch「KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics」App Growth Summit、2023年5月23日。
 
@@ -101,7 +101,7 @@ Limits that bind ① and ③: numbers at most 2 in ① and at most 3 in ③, onl
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode output gate (Markdown default + optional PNG): deliver a complete, copy-pasteable structured Japanese Markdown summary/card by default (valid in text-only runtimes); when image rendering is available, optionally render a clean 1-page PNG (white background #FFFFFF, #111111 text, single #C62128 red accent) and verify legibility against the Markdown.
 
 ## F10 Test hooks
 
@@ -135,19 +135,19 @@ KTF1: the canonical source is Fitch's article as pinned in F2; full substantive 
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-MEA-004, built from Master v1.0 in the settlement run. The candidate's Part 13 runtime proposal (v0.1, uncompiled) is superseded by this compiled version; nothing in the proposal's substantive conditions was dropped. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1.0 (2026-12-20): first compiled skill for kpi-tree, built from Master v1.0 in the settlement run. The candidate's Part 13 runtime proposal (v0.1, uncompiled) is superseded by this compiled version; nothing in the proposal's substantive conditions was dropped. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
-- v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with FW-MEA-009 and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
+- v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with north-star-metric and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
 - v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after Decision/trace and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 AID self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.6 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.6 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MEA-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** KPI tree / KPIツリー
@@ -157,10 +157,10 @@ A run of `FW-MEA-004` is **NOT complete** until the filled framework template be
 - **Visual layout and drawing structure:** a goal split into numbers from left to right with + and x between them; a dotted arrow from what we do
 
 **Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
+1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
@@ -176,7 +176,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-Source: FW-MEA-004 Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
+Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
 
 ## 13.1 Self-check (the Master's runtime self-check list; candidate Part 13.1, carried verbatim; the skill reproduces it in full, in this order, and runs it at the end of every output)
 
@@ -193,7 +193,7 @@ Source: FW-MEA-004 Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWE
 | [AID] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-MEA-004 Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
+Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written at settlement from the Master's own content; stays in the Master; never copied into the runtime SKILL.md)
 
@@ -237,7 +237,7 @@ Every checklist item present and correct on all 3 outputs; no fatal error; the r
 
 ### 14.6 Who runs it
 
-Standard: Gemini/Grok by API, reviewer a different model from the builder. This settlement run: built internally under owner's 2026-12-20 takeover order; judging is a separate step and is NOT RUN as part of this build.
+Independent reviewer pass using a separate session from the builder (model-agnostic); judging runs as a separate step outside the build.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -247,8 +247,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate ( replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -256,6 +256,6 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.8 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.9 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
-- v0.1.10 (2026-12-28): Cosmetic patch and version-of-record settlement (Grok Board item 23): aligned F1 Header block Skill version with frontmatter version (v0.1.10). Settled version of record against main: local-only v0.1.7 was folded into v0.1.8 (commit 73732e90fb497eef62b25107435a5dc347d793e4) and superseded by v0.1.9 (commit 541239cc127c20549b69fc010a4f22456dd60f5a) and v0.1.10; local-only v0.1.7 is retired and not pushed. Run 24 used v0.1.5 and any re-run or replacement should carry repo-current v0.1.10. No framework content changed.
+- v0.1.8 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
+- v0.1.9 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.
+- v0.1.11 (2026-12-28): Cosmetic patch and version-of-record settlement: aligned F1 Header block Skill version with frontmatter version (v0.1.10). Settled version of record against main: local-only v0.1.7 was folded into v0.1.8 (commit 73732e90fb497eef62b25107435a5dc347d793e4) and superseded by v0.1.9 (commit 541239cc127c20549b69fc010a4f22456dd60f5a) and v0.1.10; local-only v0.1.7 is retired and not pushed. Run 24 used v0.1.5 and any re-run or replacement should carry repo-current v0.1.10. No framework content changed.

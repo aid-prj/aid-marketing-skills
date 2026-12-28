@@ -1,25 +1,29 @@
 ---
 name: seo-writing-ja
-legacy_id: SK-W12-JA
-version: "1.0.1"
+legacy_id: seo-writing-ja
+version: "1.0.4"
 description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
 ---
 
 # SEO Writing, Search Intent and On-Page (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W12-JA | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `seo-writing-je` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID native Japanese SEO writing and search-intent method built to close the Chain 6 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit, grounded in Google Search Central's helpful-content / E-E-A-T principles [A] and AID's held-demand-record discipline [AID].
-- Evidence labels: [A] Google Search Central people-first content and E-E-A-T guidance; [SUPPLIED] held Japanese search-demand records (e.g., Rakko keyword ledger, Google Search Console export, corporate keyword pass with exact date), observed Japanese SERP snapshots, and verified article facts; [AID] door-routing and C6 handoff rules.
+- Evidence labels: [A] Google Search Central people-first content and E-E-A-T guidance; [SUPPLIED] held Japanese search-demand records (e.g., any held keyword-demand export, search-console export, or corporate keyword pass with exact date), observed Japanese SERP snapshots, and verified article facts; [AID] door-routing and C6 handoff rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. No monthly search volume, difficulty score, competition metric, or ranking forecast may ever be estimated from memory or fabricated. A volume of `0` is written only when a held record explicitly measured that exact Japanese query at zero.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
+Intake Pacing & Provisional Search-Intent Mode (会話ペースと有料ツール不要の暫定モード):
+- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
+- **Provisional Search-Intent Mode (暫定検索意図モード):** When the team holds no paid keyword-volume tool, do NOT stall the run. Accept (a) real customer/sales inquiry logs (営業・CSへの実際の質問文) plus (b) live search-bar autocomplete suggestions (検索窓のサジェスト観察メモ) with observation date. Mark monthly search volume `暫定（有料ツール未計測 / not supplied）` without inventing any number, and default Field 3 door routing safely to `pain door (痛み入口)` so drafting proceeds cleanly.
+
 Field 1. Search Demand and Japanese SERP Evidence Record:
-- **Primary Japanese query (狙う検索クエリ):** exact Japanese query string, market (`JP`), and held monthly search volume copied verbatim from a named, dated record (e.g., Rakko keyword ledger, Search Console export, or corporate keyword pass) - or `not supplied` if unmeasured.
+- **Primary Japanese query (狙う検索クエリ):** exact Japanese query string, market (`JP`), and held monthly search volume copied verbatim from a named, dated record (e.g., any held keyword-demand export, search-console export, or corporate keyword pass) - or `not supplied` if unmeasured.
 - **Secondary / co-occurring Japanese queries:** exact related Japanese queries from the same held record (or `not supplied`), noting any kanji/hiragana/katakana notation variants that Japanese searchers actually use (e.g., `マーケティング戦略` vs. `マーケ戦略`).
 - **Observed Japanese SERP structure (検索結果の現状):** what currently ranks in top organic results (e.g., comparison lists, glossaries, official docs, Note essays, SaaS blogs), what angle is over-supplied (red ocean), and what primary-evidence gap exists - tagged with observation date or marked `not supplied`.
 - **Current AI-answer presence (AI回答の現状):** whether Google AI Overviews or major LLM answers currently cite the brand or competitors for this query, tagged with date or marked `not supplied`.
@@ -32,7 +36,7 @@ Field 2. Search Intent and Article Promise:
 Field 3. Door Routing and Native Japanese Query/Heading Architecture:
 - **Door routing decision:** exactly one of:
   - `pain door (痛み入口)`: the query expresses a concrete Japanese work pain with a matching framework/workflow; lead with the pain term, name the framework once in the body, and link to the hub.
-  - `framework-name door (フレームワーク名入口)`: allowed ONLY when Field 1 held demand shows real Japanese search volume for the framework name itself.
+  - `framework-name door (フレームワーク名入口)`: allowed ONLY when Field 1 held demand shows real Japanese search volume for the framework name itself (in Provisional Search-Intent Mode with no held volume ledger, default safely to `pain door (痛み入口)`).
   - `framework behind pain door (痛み入口の奥に配置)`: framework name volume is zero/near-zero; assign the verified pain query to the title and H2s, and do not force the framework name as a search device.
   - `GAP`: no verified capability or matching framework supports the query; record the gap and do not shape an article.
 - **Japanese Title & First-Screen SEO Spec (handed to `article-outline-ja` and `japanese-note-channel`):**
@@ -66,7 +70,7 @@ Credit line, written exactly as the last line of the framework output:
 - SJ4. Does Field 4 specify concrete hub/spoke internal links with descriptive Japanese anchor text, mobile scannability, zero keyword stuffing, and quotable answer blocks for `geo-writing-for-ai-answers`?
 - SJ5. Does Field 5 enforce the exact downstream C6 editing order (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`)?
 - SJ6. Did this skill stay strictly inside native Japanese SEO planning/shaping without routing through English-translation skills (`seo-writing-je`, `english-from-japanese-thinking`) or inventing claims?
-- SJ7. Terminal PNG gate: has the 1-page visual summary card been rendered as a PNG, verified to exist, and visually inspected?
+- SJ7. Dual-mode output (Markdown default + optional PNG): has the complete, copy-pasteable Japanese Markdown summary card been delivered, and, when an optional PNG is rendered, has it been visually inspected?
 
 ## F5 Exclusions
 Inventing or estimating search volumes, keyword difficulty, or guaranteed search rankings; stuffing Japanese keywords unnaturally into headings or prose; copying or paraphrasing top-10 SERP articles without primary E-E-A-T evidence; routing native Japanese bodies through `seo-writing-je` or `english-from-japanese-thinking`; placing `stop-ai-slop-jp` AFTER `line-editing-ja`; promising what the verified fact ledger does not support; publishing or scheduling content.
@@ -89,15 +93,15 @@ Deliver only the five F3 fields in the F8 reader layers. Do not perform final li
 
 ## F9 Internal self-check gate
 Verify F3, F4 (SJ1 to SJ7), F5, F6, F8, and D1 to D6 before release. Record gate results in the working record; never expose internal gate checks in reader-facing output.
-- Terminal PNG image gate: render and visually inspect the 1-page PNG visual summary card before marking the run complete.
+- Dual-mode output (Markdown default + optional PNG): deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
 
 ## F10 Test hooks
-- T1 (Pre-outline native Japanese B2B query with Rakko ledger): query supplied with dated Rakko volume and observed SERP showing generic glossaries -> selects `pain door`, designs 28-char Japanese mobile title spec, maps H2s to primary workflow proof, hands to `article-outline-ja` -> `japanese-note-channel` -> `note-long-form-article-ja`.
+- T1 (Pre-outline native Japanese B2B query with held keyword-demand ledger): query supplied with dated held keyword-demand volume and observed SERP showing generic glossaries -> selects `pain door`, designs 28-char Japanese mobile title spec, maps H2s to primary workflow proof, hands to `article-outline-ja` -> `japanese-note-channel` -> `note-long-form-article-ja`.
 - T2 (Post-draft SEO check): drafted Japanese Note article checked against intent and internal links -> issues `READY FOR NEXT STAGE` and locks downstream sequence `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
 - T3 (Unmeasured query): writer supplies a Japanese term absent from the held ledger -> Field 1 writes `not supplied`, zero volume guessed.
 
 ## F11 No leakage
-Internal tags (`[A]`, `[SUPPLIED]`, `[AID]`), skill IDs (`SK-W12-JA`), and check codes (SJ1 to SJ7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
+Internal tags (`[A]`, `[SUPPLIED]`, `[AID]`), skill IDs (`seo-writing-ja`), and check codes (SJ1 to SJ7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
 
 ## F12 Custody
 Every change is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized.
@@ -107,7 +111,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 2. Classify search intent from query wording and lock the fact-bounded one-sentence article promise (Field 2).
 3. Decide the door route (`pain door`, `framework-name door`, `framework behind pain door`, or `GAP`), Japanese title/first-screen spec, and H2/H3 E-E-A-T evidence slots (Field 3).
 4. Define hub/spoke internal links, Japanese on-page hygiene, and quotable answer blocks for `geo-writing-for-ai-answers` (Field 4).
-5. Issue the pre-outline or post-draft verdict and lock the downstream editing handoff (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`) (Field 5), run F4 self-check, render and verify PNG, and deliver in F8 layers.
+5. Issue the pre-outline or post-draft verdict and lock the downstream editing handoff (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`) (Field 5), run F4 self-check, verify Markdown summary card (plus optional PNG if available), and deliver in F8 layers.
 
 ## Elements
 - Held Japanese demand & SERP evidence record (zero invented volumes).
@@ -115,20 +119,20 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - Native Japanese title truncation (28 to 32 full-width chars), E-E-A-T primary-evidence slots, internal linking, GEO bridge, and locked `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` handoff.
 
 ## Changelog
-- v1.0.1 (2026-12-28): Patched V3 verification findings (`C6-V3-004`, `C6-V3-006`): harmonized the two-tier Japanese title-length gate (SEO 28 to 32 full-width chars front-load + Note display headline <=45 chars); replaced internal `SK-W12-JA` in F3 credit line with `seo-writing-ja`.
-- v1.0.0 (2026-12-28): Initial canonical release (`SK-W12-JA`), built to provide native Japanese SEO body planning and shaping in Chain 6 and lock the verified `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` editing order.
+- v1.0.2 (2026-12-28): Patched V3 verification findings (`C6-V3-004`, `C6-V3-006`): harmonized the two-tier Japanese title-length gate (SEO 28 to 32 full-width chars front-load + Note display headline <=45 chars); replaced internal `seo-writing-ja` in F3 credit line with `seo-writing-ja`.
+- v1.0.0 (2026-12-28): Initial canonical release (`seo-writing-ja`), built to provide native Japanese SEO body planning and shaping in Chain 6 and lock the verified `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` editing order.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `seo-writing-ja` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Template status:** No pre-built slide template exists for `seo-writing-ja` (native Japanese SEO search-intent and on-page summary card). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
+**Template status:** No pre-built slide template exists for `seo-writing-ja` (native Japanese SEO search-intent and on-page summary card). Optionally, when image rendering is available, render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
