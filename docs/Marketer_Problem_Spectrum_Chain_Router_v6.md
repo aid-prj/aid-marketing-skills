@@ -5,7 +5,6 @@
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
-**Locked tagline:** 作業をAIに、時間を戦略に。
 
 ## 0V6. What changed from v5
 
@@ -96,7 +95,6 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 | C3 to C5 V3 reverification | /workspace/cha66-router-v3-c3-c5-pass/C3_to_C5_V3_Reverified_2026-12-28.md | C3, C4, C5 PASS on branch versions |
 | aid-marketing-skills | All remote branches, including the C12 marketing AI adoption feature branch dated 20261228 (still at 47acd74, no C12 skill committed yet) | marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines and ai-output-quality-and-voice-control are not present on any branch at inspection |
 | aid-marketing-skills | main 47acd74 | platform-disclosure-rules v0.1.3, stop-ai-slop-jp v0.1.8, publishing-qa v0.1.2, fact-checking-ja v1.0.1, line-editing-ja v1.0.1 (the English-scoped editing and fact-check pair on main is reserved for English written by Japanese writers) |
-| aid-skills | feat/sk-meta-process-20261228; feat/sk-skill-lifecycle-wiring-20261228 | meta-process-rebuild v1.1.0 (Step 0 skill gate, zero winging); skill-lifecycle-and-wiring v1.0.0 (build, wiring, and update rules used by the C12 refresh protocol) |
 
 **Slug rule for v4:** the v3 slug rule still applies to C1 to C11. The three C12 skills named by slug (marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines, ai-output-quality-and-voice-control) are the chartered C12 slugs at v1.0.0. They were not yet committed to any branch at v4 inspection, so they are written in code format as chartered slugs and listed in Section 10 as chartered, not yet committed. Under the zero winging rule, C12 cannot run until all three exist.
 
@@ -409,10 +407,10 @@ RouteRecord
 2. **Content architecture:** content-type-optimizer v1.0.0 (built) -> hero-hub-help -> see-think-do-care, with the conversion bridge named.
 3. **Voice system:** voice-system-builder.
 4. **Calendar:** monthly-marketing-calendar v0.3.0.
-5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
+5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> deliverable-objective-and-cta-definition v1.0.0 (pre-draft gate for conversion-oriented or action-oriented pieces: locks one Deliverable Objective, exactly one Target CTA, the Value Exchange, the success criterion of at least 9 of 10 ACHIEVED, and the Anti-Goals; HOLD: Research Required when the Target Reader from the Brand Holotype Model or the business context is missing) -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
 6. **Writing:** note-long-form-article-ja v0.2.0, content-production-set or framework-explainer-ja (conditional).
 7. **AI answer readiness:** geo-writing-for-ai-answers.
-8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa.
+8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> cta-achievement-reader-test v1.0.0 (post-draft CTA Achievement Gate for conversion-oriented or action-oriented pieces: 10 skeptical Brand Holotype Model reader variations, binary ACHIEVED or NOT_ACHIEVED against the locked Target CTA, PASS at 9 of 10 or more; FAIL returns a Root-Cause Friction Map to the upstream skill and requires a fresh cold re-test across all 10 personas) -> publishing-qa.
 9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa.
 10. **Measures and commitment:** behaviour-first-kpi-rules, decision-journal-and-kill-criteria, ContentEnginePack to C11 on a 2 to 4 week loop.
 
@@ -498,7 +496,7 @@ RouteRecord
 - **Standing Living-Chain Refresh Protocol (weekly, Monday 9:00 AM JST):**
   1. **Monitor.** The weekly C12 continuous research routine runs every Monday at 9:00 AM JST. It monitors three areas: Japanese AI governance (government and industry generative AI guidelines, disclosure and stealth-marketing rules, platform AI policies), corporate marketing AI adoption (adoption patterns, internal rule practices, adoption challenges reported by Japanese companies), and model shifts (new or changed generative AI model capabilities, limits, and pricing that change what marketing teams can safely delegate). Every finding is recorded with its source and date; unsourced findings are not used.
   2. **Compare.** Each finding is compared with the current versions of the C12 skills (marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines, ai-output-quality-and-voice-control) and the shared checks (platform-disclosure-rules, stop-ai-slop-jp, fact-checking-ja, line-editing-ja, publishing-qa). The routine writes a weekly C12 Refresh Log with one verdict per finding: NO CHANGE, SKILL UPDATE REQUIRED, or NEW SKILL REQUIRED.
-  3. **Trigger.** When a standard or capability moves, the routine triggers an immediate skill update, without waiting for the next weekly run and without asking first. The update follows skill-lifecycle-and-wiring v1.0.0 (feature branch, hygiene check, independent proof run, wiring) and meta-process-rebuild v1.1.0 Step 0. A missing skill is built before any C12 case uses it.
+  3. **Trigger.** When a standard or capability moves, the routine triggers an immediate skill update, without waiting for the next weekly run and without asking first. The update follows standard skill governance (feature branch, hygiene check, independent proof run, downstream wiring, and pre-execution skill-gate check). A missing skill is built before any C12 case uses it.
   4. **Zero winging.** No C12 stage runs on memory or an ad-hoc prompt. If a C12 skill is missing or outdated against the latest Refresh Log, the case stops at that stage until the skill is built or updated.
   5. **Re-verify.** After any C12 skill update, C12 reruns V2 contract checks on the affected handoffs and, when a stage order or gate changed, the Section 8 C12 scenario. Guideline changes that affect a locked Owner Mandate are reported to the owner before the next rollout step.
   6. **Status.** This protocol is written here as a standing rule. Scheduling the routine itself is an owner decision and is not set up by this document.
@@ -625,6 +623,7 @@ RouteRecord
   3. **Stage 3, hook and post score (conditional, X or Threads):** x-hook-and-post-scorer-ja scores the post or thread and its hook. PASS advances; REVISE BEFORE PUBLISH applies fixes and re-scores. Skipped for Note articles and pages.
   4. **Stage 4, feed skepticism simulation (conditional, X or Threads):** social-feed-skepticism-simulator-ja tests scroll-past friction, quote-post criticism, and trial intent. 合格 advances; 要修正 fixes and re-runs; 差し戻し returns to the angle. Skipped for Note articles and pages.
   5. **Stage 5, owned-hub repurposing (conditional):** note-to-owned-hub-repurposing-ja turns a cleared flagship article into the hub edition, proof receipt card, and newsletter digest, with canonical rules. HOLD on canonical conflict or invented claims. Skipped when no hub repurposing is planned.
+  5A. **Stage 5A, CTA achievement test (recommended, conversion-oriented or action-oriented pieces):** cta-achievement-reader-test runs 10 distinct skeptical variations of the Brand Holotype Model Target Reader cold against the single Target CTA locked before drafting by deliverable-objective-and-cta-definition. PASS (at least 9 of 10 ACHIEVED, 90% or more) advances; FAIL returns a Root-Cause Friction Map to the upstream skill that owns the gap, then a fresh cold re-test across all 10 personas. HOLD: Research Required when the Target Reader or the locked Target CTA is missing. Skipped when the piece asks for no reader action.
   6. **Stage 6, final gate and exit:** publishing-qa runs the final pre-publish gate; owner approval before publishing. The chain never publishes.
 - **Revision loop stop rule:** at most 2 fix passes per simulation stage; then hold and escalate to the owner.
 - **Verification bar:** Stage 2 >= 27/30, no dimension below 4/5, at least 3 of 4 personas 試す (Yes), zero 試さない (No); Stage 3 >= 27/30, no dimension below 4/5, Trial Intent >= 4/5, zero BLOCK; Stage 4 >= 27/30, no dimension below 4/5, zero unresolved fatal dunk vectors, at least 3 of 4 試す, zero 試さない; Stage 5 >= 27/30.
@@ -739,7 +738,7 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 
 Status values: **Unverified**, **Meta-Audited** (V1 and V2 passed), **Dry-Run Verified** (V1, V2, V3 passed), **Production Ready** (Dry-Run Verified and every skill on the path merged to main).
 
-- **V1:** meta-process-rebuild v1.1.0 Step 0 skill gate and Steps 1 to 5.
+- **V1:** Pre-execution skill gate (Step 0) and process-first rebuild steps 1 to 5.
 - **V2:** every adjacent pair has a HandoffContract (Section 7.1); upstream fields satisfy downstream inputs; reject routes are named and have a supplier.
 - **V3:** run the chain end to end from the router on its Section 8 scenario. Pass conditions: router selects the intended chain; every stage loads and executes its named skill with slug and version; every handoff passes; exit artifact matches the exit gate and the next chain is named; aid_doc_check.py v2.0 exits 0; no [MISSING] or [PLANNED] skill on the path.
 - **Clarification:** a dry-run scenario that supplies no records may add a fact return packet, provided the packet is labelled as test-case data and is never presented as a real company's records. The packet tests the intake return loop; it does not replace a later run on real records.
