@@ -1,7 +1,7 @@
 ---
 name: incident-fact-base
 legacy_id: SK-CR-002
-version: "1.0.1"
+version: "1.0.2"
 description: "Build a live corporate incident fact sheet separating confirmed operational facts, unconfirmed claims, chronological timeline, impact scope, and legal/PR holds BEFORE any public crisis statement or apology is drafted."
 ---
 
@@ -12,7 +12,7 @@ description: "Build a live corporate incident fact sheet separating confirmed op
 - Skill ID: SK-CR-002
 - Skill name: Incident Fact Base (Live Operational Verification Sheet). Japanese working name: インシデント事実基盤シート（確認済事実・未確認情報・時系列の分離）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.1 (2026-12-28).
+- Skill version: v1.0.2 (2026-12-28).
 - Master equivalent: AID original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-je`, which verifies marketing articles rather than live operational records).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a live corporate incident (product defect, recall trigger, data/security breach, service outage, executive/employee misconduct, regulatory inquiry, or viral reputational allegation), produce a timestamped, auditable fact sheet separating what is operationally confirmed from what is unconfirmed, disputed, or legally held, strictly BEFORE `corporate-crisis-communication` drafts any statement or `error-recovery-and-apology` drafts any apology.
@@ -80,13 +80,13 @@ Field 7. Handoff gate verdict and Fact Owner sign-off:
 ## F5 Exclusions
 
 - Not a public statement or press-release writer (that is `corporate-crisis-communication`).
-- Not a marketing article fact-checker (that is `fact-checking-je` or `fact-checking-je`).
+- Not a marketing article fact-checker (that is `fact-checking-je`).
 - Not legal counsel; flags statutory disclosure triggers for Legal sign-off without issuing legal opinions.
 - Not a competitive-response planner for rival price cuts or launches (route those to Chain 8 or Chain 1 + `scenario-planning`).
 
 ## F6 No additions rule
 
-Do not draft press releases, apologies, social replies, or root-cause postmortems inside this sheet. Output only the 7 fields of F3 and the PNG summary card.
+Do not draft press releases, apologies, social replies, or root-cause postmortems inside this sheet. Output only the 7 fields of F3: deliver the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 
 ## F7 Deviation classes
 
@@ -124,7 +124,7 @@ Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-
 3. Quarantine all unverified allegations, rumours, and guesses into Field 3 with verification owners and target times.
 4. Build the JST chronological timeline (Field 4) and stakeholder impact / fault-status record (Field 5).
 5. Record all Legal/PR holds and statutory disclosure checks (Field 6).
-6. Issue the binding handoff gate verdict for `corporate-crisis-communication` (Field 7) and render the PNG summary card.
+6. Issue the binding handoff gate verdict for `corporate-crisis-communication` (Field 7) and deliver the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 
 ## Elements
 
@@ -138,6 +138,7 @@ Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-
 - v1.0.0 (2026-12-28): Initial production release (`SK-CR-002`), establishing operational incident verification strictly before public crisis statements in Chain 10.
 - v1.0.0 patch (2026-12-28, C10-V3-002): added the optional Rule E2 `paused_chain` / `paused_stage` record to Field 1, carried forward unchanged in Field 7.
 - v1.0.1 (2026-12-28, UX-C10-02): Converted terminal PNG hard gate to dual-mode Text-First Crisis Mode (copy-pasteable Japanese Markdown default + optional PNG when requested and rendering is available); aligned `fact-checking-je` slug.
+- v1.0.2 (2026-12-28, BC-R2-003, BC-R2-009): Marked the PNG summary card optional in F6 and Procedure step 6 (copy-pasteable Japanese Markdown record is the default); removed the duplicated `fact-checking-je` slug in the scope exclusions.
 
 ## Terminal output: Dual-Mode Text-First Crisis Output + Optional Visual Summary Card (PNG) / 最終出力：テキスト優先出力＋任意ビジュアル要約カード（PNG）
 

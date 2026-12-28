@@ -1,7 +1,7 @@
 ---
 name: corporate-small-n-measurement
 legacy_id: SK-MS-001
-version: "1.0.1"
+version: "1.0.2"
 description: "Measure and make disciplined directional decisions on low-sample corporate B2B, enterprise, ABM, distributor, or pilot initiatives where randomised holdouts or geo-experiments lack statistical power, feeding cleanly into decision-journal-and-kill-criteria before workflow-iteration."
 ---
 
@@ -12,7 +12,7 @@ description: "Measure and make disciplined directional decisions on low-sample c
 - Skill ID: SK-MS-001
 - Skill name: Corporate Small-N Measurement & Directional Decision Rules. Japanese working name: 法人向け小標本計測・方向性判断ルール.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.1 (2026-12-28).
+- Skill version: v1.0.2 (2026-12-28).
 - Master equivalent: AID original corporate measurement standard adapting small-sample Bayesian/directional decision discipline, pre-post matched-cohort controls, and leading-indicator triangulation for B2B/enterprise marketing (replacing shop-only `small-n-measurement` for corporate teams in Chain 11).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a corporate marketing, pricing, retention, or ABM initiative with too few accounts, deals, regions, or events for a powered randomised experiment (for example 5 to 80 enterprise accounts, 10 to 40 distributors, or a 6-week pilot), produce an honest, non-overclaimed directional reading with explicit uncertainty bounds, confounder audit, and a structured recommendation that feeds into `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration`.
@@ -87,7 +87,7 @@ Field 7. Pre-launch design debt log (for next cycle):
 
 ## F6 No additions rule
 
-Do not invent p-values, confidence intervals from invalid assumptions, or inflated ROI projections. Output only the 7 fields of F3 and the PNG summary card.
+Do not invent p-values, confidence intervals from invalid assumptions, or inflated ROI projections. Output only the 7 fields of F3: deliver the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 
 ## F7 Deviation classes
 
@@ -126,12 +126,12 @@ Canonical AID standalone skill `SK-MS-001` (`corporate-small-n-measurement`), cr
 3. Triangulate leading behavioural indicators and field evidence along the `kpi-tree` (Field 3).
 4. Audit the 4 corporate confounders including single-whale removal (Field 4).
 5. Assign the honest directional evidence grade and uncertainty statement (Field 5).
-6. Hand off to `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration` and log any measurement design debt (Fields 6–7), then render the PNG summary card.
+6. Hand off to `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration` and log any measurement design debt (Fields 6–7), then deliver the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 
 ## Elements
 
 - Inputs: `workflow-reporting` output, raw test/baseline counts, leading behavioural metrics, sales/CS field notes, originating `decision-journal-and-kill-criteria` Commitment Record.
-- Outputs: 7-field Corporate Small-N Measurement Record + pre-iteration journal handoff + PNG summary card.
+- Outputs: 7-field Corporate Small-N Measurement Record + pre-iteration journal handoff, delivered as the copy-pasteable Japanese Markdown record (render the optional PNG summary card only when requested).
 - Upstream skills: `workflow-reporting`, `ad-lift-precision-gate`, `kpi-tree`, `behaviour-first-kpi-rules`.
 - Downstream skills: `decision-journal-and-kill-criteria` (Review Record), `presenting-results`, `one-page-memo` (Fast-Track C11 Budget Defense Gate), `writing-with-numbers`, `workflow-iteration`, `double-loop-learning` (E7).
 
@@ -140,6 +140,7 @@ Canonical AID standalone skill `SK-MS-001` (`corporate-small-n-measurement`), cr
 - v1.0.0 (2026-12-28): Initial production release (`SK-MS-001`), establishing corporate low-sample measurement and directional decision rules for Chain 11.
 - v1.0.0 patch (2026-12-28, C11-V3-001): corrected the broken-assumption escalation code from E5 to E7 (Router v2 Rule E7: C11 -> C1 Stage 0) in Field 6 and Elements.
 - v1.0.1 (2026-12-28, UX-C11-03, UX-C11-04): Converted terminal PNG hard gate to dual-mode (copy-pasteable Japanese executive summary table default + optional PNG for slides); added plain-Japanese first-use statistical glosses and hid internal skill slugs from reader-facing text.
+- v1.0.2 (2026-12-28, BC-R2-003): Marked the PNG summary card optional in F6, Procedure step 6, and Outputs (copy-pasteable Japanese Markdown record is the default).
 
 ## Terminal output: Dual-Mode Executive Summary Table + Optional Visual Summary Card (PNG) / 最終出力：要約表（標準）＋任意ビジュアル要約カード（PNG）
 

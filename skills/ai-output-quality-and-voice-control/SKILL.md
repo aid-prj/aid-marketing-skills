@@ -1,14 +1,14 @@
 ---
 name: ai-output-quality-and-voice-control
 legacy_id: SK-AI-003
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic corporate AI output quality and Japanese brand-voice control system. Prevents AI-sounding prose upstream (stance and primary-fact brief, 1 to 3 real company voice reference samples, negative-constraint list, uneven-weight skeleton, surface format rules) and runs separated downstream review passes (structure/facts via fact-checking-je, fabricated-experience check, translationese pass, read-aloud rhythm and symmetric-block check, stock-phrase cleanup via stop-ai-slop-jp then line-editing-je and publishing-qa) with findings-only human decisions and drift logging."
 ---
 
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)
 
 ## F1 Header block
-Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field AI Output Quality Standard and Review Protocol specified at F3 (Voice Reference Pack, Pre-Draft Brief Template, paste-ready Drafting Instruction Block, Negative-Constraint List, Structural Skeleton and Surface Format Contract, separated Downstream Review Points and Pass Order, Acceptance Thresholds by Content Type, and Sample Set with Drift Logging and Boss-Ready Line). It is strictly model-agnostic and tool-agnostic: every upstream brief, voice anchor, and downstream check works by what the writer supplies, asks, and verifies inside whatever AI chat or editor the marketer already uses. It never names, ranks, compares, or recommends specific AI models or vendors, and never uses AI-detector tools as a quality gate. It keeps `stop-ai-slop-jp` (v0.1.8) fixed output contracts untouched, placing upstream prevention, fabricated-experience inventory, translationese checks, and measurable rhythm checks inside this skill while wiring canonical native Japanese downstream checks (`fact-checking-je`, `stop-ai-slop-jp`, `line-editing-je`, `publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -91,7 +91,7 @@ Credit line, written exactly as the last line of the framework output:
 - AQ4. Does Field 5 enforce outline-first uneven section weight and per-surface format contracts?
 - AQ5. Does Field 6 enforce the exact separated downstream pass order (D1 structure/facts via `fact-checking-je` -> D2 invented-experience check -> D3 translationese -> D4 read-aloud rhythm & symmetric blocks -> D5 `stop-ai-slop-jp` BEFORE `line-editing-je`, then `publishing-qa`), outputting findings and suggested fixes for human decision rather than blind full-text rewrites?
 - AQ6. Are zero AI model names, zero vendor names, zero AI-detector gates, and canonical native Japanese slugs (`fact-checking-je` and `line-editing-je`) used throughout, while keeping `stop-ai-slop-jp` v0.1.8's fixed contract untouched?
-- AQ7. Does Field 8 include the Drift Logging protocol feeding recurring patterns back into C12's weekly Living-Chain Refresh Protocol, and is the terminal PNG visually verified?
+- AQ7. Does Field 8 include the Drift Logging protocol feeding recurring patterns back into C12's weekly Living-Chain Refresh Protocol, and is the copy-pasteable Japanese Markdown record delivered (with the optional PNG summary card visually verified only when requested and rendered)?
 
 ## F5 Exclusions
 Naming, ranking, comparing, or recommending specific AI models or model vendors; using automated AI-detector tools as a quality gate; issuing blind full-text rewrites instead of findings and suggested fixes for human decision; modifying `stop-ai-slop-jp` v0.1.8's fixed output contract; citing non-Japanese-native editing or fact-checking variants instead of canonical `fact-checking-je` and `line-editing-je` for Japanese corporate text; inventing primary facts, experiences, customer quotes, or voice reference samples; drafting single-article campaign copy in place of C6; bypassing Stage 3 Locked AI Governance Mandate.
@@ -133,7 +133,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 3. Lock company-specific bans plus the corporate default Negative-Constraint List (Field 4), Structural Skeleton Rule (uneven section weight), and Surface Format Contract (Field 5).
 4. Configure the separated findings-only Downstream Review Passes in exact order: D1 structure/facts (`fact-checking-je`) -> D2 fabricated-experience check -> D3 translationese -> D4 read-aloud rhythm and symmetric-block break -> D5 `stop-ai-slop-jp` BEFORE `line-editing-je`, then `publishing-qa` (Field 6).
 5. Set per-surface Acceptance Thresholds (Field 7), name the Stage 5 Sample Set, and initialize the Drift Log connected to C12's weekly Living-Chain Refresh Protocol (Field 8).
-6. Run F4 self-check (AQ1 to AQ7), verify zero model/vendor names and canonical `-ja` slugs, render and visually verify the terminal PNG summary card, and deliver in F8 layers.
+6. Run F4 self-check (AQ1 to AQ7), verify zero model/vendor names and canonical `-ja` slugs, deliver the copy-pasteable Japanese Markdown record (render and visually verify the optional PNG summary card only when requested), and deliver in F8 layers.
 
 ## Elements
 1. Voice Reference Pack (1 to 3 real company-published texts)
@@ -147,7 +147,8 @@ Every change is a new version saved beside the old, never shorter than the versi
 
 ## Changelog
 - v1.0.1 (2026-12-28, UX-C12-02, UX-C12-04): Aligned Stage 4->5 handoff slugs strictly to canonical `line-editing-je` and `fact-checking-je`; added Single-Pass Combined Sample QA Checklist option for Stage 5 pilot samples; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG.
-- v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 4 (`SK-AI-003`). Built strictly model-agnostic and tool-agnostic around upstream humanization controls, separated findings-only downstream passes (wiring `fact-checking-je`, `stop-ai-slop-jp`, `line-editing-je`, and `publishing-qa`), and Drift Logging connected to C12's weekly Living-Chain Refresh Protocol.
+- v1.0.2 (2026-12-28, BC-R2-003, BC-R2-010): Marked the terminal PNG optional in AQ7 and Procedure step 6; kept canonical `-ja` slugs in Procedure step 6 per the canonical `-ja` / `-je` ruling (`BC-R2-004` stays `-ja`; merge dependency on the native Japanese QA skills branch); restored the original v1.0.0 changelog wording.
+- v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 4 (`SK-AI-003`). Built strictly model-agnostic and tool-agnostic around upstream humanization controls, separated findings-only downstream passes (wiring `fact-checking-ja`, `stop-ai-slop-jp`, `line-editing-ja`, and `publishing-qa`), and Drift Logging connected to C12's weekly Living-Chain Refresh Protocol.
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
 

@@ -1,7 +1,7 @@
 ---
 name: stop-ai-slop-jp
 legacy_id: stop-ai-slop-jp
-version: "0.1.9"
+version: "0.1.10"
 description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use the English AI-slop review skill."
 ---
 
@@ -9,7 +9,7 @@ description: "Review a Japanese draft and remove the marks of AI writing, after 
 
 ## F1 Header block
 
-Skill slug: stop-ai-slop-jp | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.9 | Master: stop-ai-slop-jp Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
+Skill slug: stop-ai-slop-jp | Framework: stop-ai-slop-jp | Author credit: Daichi Nagashima, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.10 | Master: stop-ai-slop-jp Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record at upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F, section G, F4 amendment).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the review of one Japanese draft specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -174,7 +174,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (Drive ID `16N4pjX2qqftR9usBtV8FLlD9TsIfzuyeMamuP-SAIcM`), reproduced verbatim in original wording and order:
+Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (source-file ID `16N4pjX2qqftR9usBtV8FLlD9TsIfzuyeMamuP-SAIcM`), reproduced verbatim in original wording and order:
 
 # **14. Fidelity test pack (written FIRST from the primary; stays in this Master; never copied into the runtime skill)**
 
@@ -242,9 +242,10 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
 - v0.1.7 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and AID design tokens (aid_design_standards v1.2).
 - v0.1.8 (2026-12-28): Structural grey values in the AID Design Specification block aligned to aid_design_standards v1.2.
 - v0.1.9 (2026-12-28, UX-C12-04): Scrubbed named AI-provider/seat references in Sec 14.6 and version notes; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; scrubbed legacy internal codes.
+- v0.1.10 (2026-12-28, BC-R2-009): Neutralized `Drive ID` provenance locators to generic source-file ID locators.

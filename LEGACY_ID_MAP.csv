@@ -105,7 +105,7 @@ FW-EXP-003,holdouts-and-ghost-ads,Holdouts and Ghost Ads,skills/FW-EXP-003/SKILL
 FW-EXP-004,multi-armed-bandits,Multi-Armed Bandits,skills/FW-EXP-004/SKILL.md,skills/multi-armed-bandits/SKILL.md,framework
 FW-EXP-006,synthetic-control,Synthetic Control,skills/FW-EXP-006/SKILL.md,skills/synthetic-control/SKILL.md,framework
 FW-EXP-007,conversion-lift,Conversion Lift,skills/FW-EXP-007/SKILL.md,skills/conversion-lift/SKILL.md,framework
-FW-EXP-008,google-brand-lift,Google Brand Lift,skills/FW-EXP-008/SKILL.md,skills/google-brand-lift/SKILL.md,framework
+FW-EXP-008,brand-lift-study-design,Brand Lift Study Design (legacy alias: google-brand-lift),skills/FW-EXP-008/SKILL.md,skills/brand-lift-study-design/SKILL.md,framework
 FW-EXP-009,trimmed-match,Trimmed Match,skills/FW-EXP-009/SKILL.md,skills/trimmed-match/SKILL.md,framework
 FW-EXP-010,switchback-experiments,Switchback Experiments,skills/FW-EXP-010/SKILL.md,skills/switchback-experiments/SKILL.md,framework
 FW-EXP-011,cuped,CUPED,skills/FW-EXP-011/SKILL.md,skills/cuped/SKILL.md,framework

@@ -1,7 +1,7 @@
 ---
 name: holdouts-and-ghost-ads
 legacy_id: holdouts-and-ghost-ads
-version: "0.1.7"
+version: "0.1.8"
 description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
 ---
 
@@ -9,7 +9,7 @@ description: "Measure what ads add by keeping a random group from seeing them an
 
 ## F1 Header block
 
-Skill slug: holdouts-and-ghost-ads | Framework: Holdouts and Ghost Ads | Author credit: Johnson, Lewis and Nubbemeyer (2017), credited in the exact form of the credit line prescribed in the Master's §2S; holdout design elements are secondary, as the credit line itself states | Skill version: v0.1.7 | Master: holdouts-and-ghost-ads Master v1.0 (settled 2026-12-20), local record a working file | Master template of record: Framework Study Master v1.4.
+Skill slug: holdouts-and-ghost-ads | Framework: Holdouts and Ghost Ads | Author credit: Johnson, Lewis and Nubbemeyer (2017), credited in the exact form of the credit line prescribed in the Master's §2S; holdout design elements are secondary, as the credit line itself states | Skill version: v0.1.8 | Master: holdouts-and-ghost-ads Master v1.0 (settled 2026-12-20), local record a working file | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field design, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -177,7 +177,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: holdouts-and-ghost-ads Master v1.0 (Drive ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsTYXlwLg`), reproduced verbatim in original wording and order:
+Source: holdouts-and-ghost-ads Master v1.0 (source-file ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsTYXlwLg`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack (written first, from the first hand source; stays in the Master; never copied into the runtime skill)**
 
@@ -255,9 +255,10 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and AID design tokens (aid_design_standards v1.2).
 - v0.1.6 (2026-12-28): Structural grey values in the AID Design Specification block aligned to aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Scrubbed named AI-provider/seat references in Sec 14.6 and version notes; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; scrubbed legacy internal codes.
+- v0.1.8 (2026-12-28, BC-R2-009): Neutralized `Drive ID` provenance locators to generic source-file ID locators.
