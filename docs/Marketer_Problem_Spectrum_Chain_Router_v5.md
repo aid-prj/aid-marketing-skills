@@ -1,0 +1,796 @@
+# Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v5
+
+**Document:** Marketer_Problem_Spectrum_Chain_Router_v5
+**Date:** 2026-12-28 (JST)
+**Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v4 (kept unchanged at /workspace/cha68-router-v4-c12/Marketer_Problem_Spectrum_Chain_Router_v4.md)
+**Type:** Pre-stage architecture blueprint only. No repository change was made for this document. main was not touched (aid-marketing-skills main stays at 47acd74). This file is staged beside Router v4 and is not yet committed to any repository branch. No marketing content was generated and nothing was published.
+**Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
+**Locked tagline:** 作業をAIに、時間を戦略に。
+
+## 0V5. What changed from v4
+
+### 0V5.1 Changes in v5
+
+| Change | v4 state | v5 resolution | Where |
+|---|---|---|---|
+| Library size | 12 pre-built chains (C1 to C12) | 15 pre-built chains (C1 to C15). C1 stays the default chain | Sections 2, 3, 4, 5, 7, 8, 9, 10 |
+| New Chain C13 | Internal brand, purpose alignment, and organizational penetration had no owning chain | Chain C13 Internal Brand, Purpose Alignment and Organizational Penetration added, 7 skills, Stage 1 to Stage 6 | Sections 3, 4 (C13), 7.2, 7.5 |
+| New Chain C14 | Marketing organization, brand management system, and leader advisory had no owning chain | Chain C14 Marketing Organization, Brand Management System and Leader Advisory added, 6 skills, Stage 1 to Stage 6 | Sections 3, 4 (C14), 7.2, 7.5 |
+| New Chain C15 | Marketing capability building and training program design had no owning chain | Chain C15 Marketing Capability Building and Training Program Design added, 7 C15 skills plus the shared Stage 1 entry marketing-capability-maturity-assessment, which C15 shares with C14 | Sections 3, 4 (C15), 7.2, 7.5 |
+| C13 to C15 routing rows | No rows | Rows 10A (C13), 10B (C14), and 10C (C15) added directly after Row 10 (C2) and before Row 11. Existing row numbers 1 to 14 and Row 6A are unchanged, so every verified reference to those rows stays valid | Section 2.3 |
+| Solo and dual-role overload entry | No Stage 0S or Row 2A; a router-led run could send an overloaded solo, 兼務, or 1 to 2 person marketer into Confused decomposition (UX-C1-RV-001) | Row 2A added directly after Row 1 and before Row 2, routing to C1 Stage 0S solo-marketer-capacity-triage before Confused decomposition and before full intake, matching front-door-triage v0.3.2 | Sections 2.1, 2.3, 2.4, 4 (C1), 7.3, 8 |
+| Social execution output suite | C5 Stage 6 and C6 Stage 9 named no social execution packet skill | Five social execution skills wired into C5 Stage 6 and C6 Stage 9, with the upstream video inputs listed, and collected in the cross-cutting suite table | Sections 4 (C5, C6, C15), 4A |
+| Universal slide deck pair | No slide handoff anywhere | corporate-slide-deck-architecture-and-design followed by readable-slide-design-check wired as the universal executive slide-deck handoff from one-page-memo, ficc-strategy-quadrant, boss-agreement-kit, and corporate-managing-up-and-alignment, placed at the C1 decision exit and the C9 and C11 approval and budget gates | Sections 4 (C1, C9, C11), 4A |
+| Native Japanese copy QA | C12 Stage 5 and its contracts named the English-scoped editing and fact-check skills for native Japanese samples | C12 Stage 5, the C12 refresh comparison, and contracts C12-10 to C12-12 now use line-editing-ja and fact-checking-ja. The English-scoped pair stays reserved for English written by Japanese writers. C6 and the social execution suite already use the native Japanese pair; article-outline-ja stays in C6 | Sections 4 (C6, C12), 4A, 7.4, 10 |
+| Brand lift design | C11 Stage 4 already named brand-lift-study-design | Confirmed unchanged: C11 Stage 4 uses brand-lift-study-design | C11 |
+| Source credit hygiene | Two volume source credits named a keyword research service | Credits restated as "keyword research service" without the service name; volumes unchanged | Sections 0V4.2, 4 (C12) |
+
+All verified C1 to C12 chain definitions, defect closures (Sections 0V4, 0.1, and 0A), and locked rules (design rule, tagline, crisis first, intake return loop, E1 to E11, tie-breaks) are carried over from v4 without change, except the C12 native Japanese QA slug correction above.
+
+### 0V5.2 Sources inspected for v5
+
+| Source | Ref | What was read |
+|---|---|---|
+| Router v4 | /workspace/cha68-router-v4-c12/Marketer_Problem_Spectrum_Chain_Router_v4.md | Full text, used as the base; left unchanged |
+| Chain 1 V4 UX simulation | /workspace/aid-chain-verifier/Chain1_V4_UX_Simulation_2026-12-28.md | UX-C1-RV-001: add Row 2A and C1 Stage 0S so router-led runs match front-door-triage |
+| front-door-triage v0.3.2 and solo-marketer-capacity-triage v1.0.4 | Chain 1 verification snapshot | Row 2A wording and placement before Row 2; Stage 0S placement inside C1; C9 entry check |
+| C13 to C15 verification | C13 to C15 V1 to V4 verification report dated 2026-12-28 (aid-chain-verifier records) | 20-skill inventory with stage labels; shared C14/C15 Stage 1; external router item for C13 to C15 |
+| C13 to C15 skill files | aid-marketing-skills C13 to C15 feature branch at 292378b7 | Chain home and stage labels, inbound and outbound handoffs of all 20 skills |
+| Service-to-chain map | Internal service-to-chain map dated 2026-12-28, Section 5 | Proposed C13, C14, C15 stage sequences, triggers, and exit artifacts; agency names not carried into this document |
+| Social execution suite verification | Social execution suite V3 verification report dated 2026-12-28, Round 3 addendum (aid-chain-verifier records) | Placement in C5 Stage 6 and C6 Stage 9; track split; native Japanese QA for Track A; upstream video inputs |
+| Slide deck pair verification | Slide deck pair V3 and V4 verification report dated 2026-12-28 (aid-chain-verifier records) | W5-V2-003: wire the post-approval slide step into the C1 decision exit and the C9 and C11 approval and budget gates |
+
+**Slug rule for v5:** every slug written in code format below exists as a skill folder on main or on a feature branch, except the capability in Section 10 still marked [PLANNED]. Several slugs live only on unmerged feature branches (for example line-editing-ja, fact-checking-ja, and article-outline-ja on the Japanese writing branch; the social execution suite; the slide deck pair; one-page-memo; solo-marketer-capacity-triage; corporate-managing-up-and-alignment; the 20 C13 to C15 skills). The branch readiness rule below still applies.
+
+## 0V4. What changed from v3 (v4 record, kept for history)
+
+### 0V4.1 Changes in v4
+
+| Change | v3 state | v4 resolution | Where |
+|---|---|---|---|
+| New Chain C12 | Cluster P17 (generative AI adoption, AI rules, AI-written text quality; 9 terms, 12,240 monthly searches) had no owning chain | Chain C12 Marketing AI Adoption, Governance and Output Quality added, with a full stage-by-stage contract and a standing Living-Chain Refresh Protocol | Sections 3, 4 (C12), 7.2, 7.4 |
+| C12 routing row | No row for internal AI adoption or governance | Row 6A added directly after Row 6 (C9) and before Row 7. Existing row numbers 1 to 14 are unchanged, so every verified reference to Rows 6 to 13 stays valid | Section 2.3 |
+| C12 boundaries | Not written | Pure external AI-vendor contract, quote, or proposal audits stay in C9 (Row 6, checked before Row 6A). Single-article editorial work stays in C6 (Row 11) | Section 2.3 tie-breaks |
+| C12 test scenario | Eleven scenarios | C12 scenario added; the eleven v3 scenarios and their expected results are unchanged | Section 8 |
+| C7 status sync | C7 step 2, Section 9 and Section 10 listed the corporate account health portfolio view as [PLANNED] | Synced to the verified closure of C7-V3-002: client-health-monitoring v0.2.1 Mode 2 (Corporate Account Health Portfolio View), C7 to C11 branch 3cf20b6. C7 stage order unchanged | C7, Sections 9, 10 |
+| C9 status sync | C9 step 4 and Sections 9 and 10 listed the vendor claim verification record as [PLANNED] | Synced to the verified closure of C9-V3-002 and C9-V3-R02: the Vendor Claim Verification Record chartered in quote-and-proposal-audit v0.1.7, C7 to C11 branch 3cf20b6. C9 stage order unchanged | C9, Sections 9, 10 |
+| Router skill sync | front-door-triage v0.2.1 routes to C1 to C11 only | Recorded as an open wiring item: front-door-triage must add Row 6A and the C12 boundary rules before C12 can be routed by the skill itself | Sections 9, 11 |
+
+All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Section 0A), and locked rules (design rule, tagline, crisis first, intake return loop, E1 to E10, tie-breaks) are carried over from v3 without change, except the two status syncs above.
+
+### 0V4.2 Sources inspected for v4
+
+| Source | Ref | What was read |
+|---|---|---|
+| Router v3 | /workspace/cha66-router-v3-c3-c5-pass/Marketer_Problem_Spectrum_Chain_Router_v3.md | Full text, used as the base |
+| Keyword cluster report | keyword cluster report dated 2026-12-28 (keyword-clusters-to-chains records) and classified_nonzero_terms.csv | Cluster P17: 9 terms, 12,240 monthly searches. Volume source credit: keyword research service |
+| C7 to C11 final V3 sign-off | /workspace/aid-chain-verifier/C7_to_C11_V3_Reverified_2026-12-28.md, Section 6 (commit 3cf20b6) | C7-V3-002, C9-V3-R02, C7-V3-R01 closed; 0 Blocker, 0 Major across C7 to C11 |
+| C3 to C5 V3 reverification | /workspace/cha66-router-v3-c3-c5-pass/C3_to_C5_V3_Reverified_2026-12-28.md | C3, C4, C5 PASS on branch versions |
+| aid-marketing-skills | All remote branches, including the C12 marketing AI adoption feature branch dated 20261228 (still at 47acd74, no C12 skill committed yet) | marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines and ai-output-quality-and-voice-control are not present on any branch at inspection |
+| aid-marketing-skills | main 47acd74 | platform-disclosure-rules v0.1.3, stop-ai-slop-jp v0.1.8, publishing-qa v0.1.2, fact-checking-ja v1.0.1, line-editing-ja v1.0.1 (the English-scoped editing and fact-check pair on main is reserved for English written by Japanese writers) |
+| aid-skills | feat/sk-meta-process-20261228; feat/sk-skill-lifecycle-wiring-20261228 | meta-process-rebuild v1.1.0 (Step 0 skill gate, zero winging); skill-lifecycle-and-wiring v1.0.0 (build, wiring, and update rules used by the C12 refresh protocol) |
+
+**Slug rule for v4:** the v3 slug rule still applies to C1 to C11. The three C12 skills named by slug (marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines, ai-output-quality-and-voice-control) are the chartered C12 slugs at v1.0.0. They were not yet committed to any branch at v4 inspection, so they are written in code format as chartered slugs and listed in Section 10 as chartered, not yet committed. Under the zero winging rule, C12 cannot run until all three exist.
+
+## 0. What changed from v2 (v3 record, kept for history)
+
+### 0.1 Defect closure in v3
+
+| Defect | v2 problem | v3 resolution | Where |
+|---|---|---|---|
+| C2 blueprint sync | C2 stage 4 named the positioning reconciliation rule as planned | C2 stage 4 names positioning-conflict-resolution v1.0.0 as the written tie-break rule; boss-agreement-kit v1.0.0 noted | C2 |
+| C3-E repeat-fix deadlock | The Section 8 C3 scenario (landing page redesigned twice) was escalated to C1 by the repeat-fix tie-break and by C3 stage 1, with no written route back to C3 | C1-to-C3 return rule: when C1 confirms the root problem is strictly conversion execution rather than positioning or offer fit, C1 logs a C1 clearance and returns the case directly to C3 Stage 1. The repeat-fix escalation guard stays in force for cases without a logged clearance | Section 2.6 E10, C3 stage 1 |
+| C3-M1 diagnosis guard | landing-page-conversion-diagnosis did not say what to do when C1 had already reviewed the repeated fixes | Skill v1.0.1 adds the Post-C1 Re-Entry Clause | C3 stage 5 |
+| C3-M2 slug | funnel-measurement-trust-check and landing-page-section-blueprint cited ab-testing-and-experimentation, not a repository slug | Both skills v1.0.1 cite ab-testing | C3 stages 2 and 7 |
+| C3 blueprint sync | Measurement-trust gate planned; two landing page skills Draft | funnel-measurement-trust-check v1.0.1 named at stage 2; landing-page-conversion-diagnosis v1.0.1 and landing-page-section-blueprint v1.0.1 (Mode A surgical fix) named | C3 |
+| C4-W order | discovery synthesis sat before the willingness-to-pay talk it needs | monetizing-innovation willingness-to-pay talks moved into stage 3, strictly before discovery-synthesis-and-validation v1.0.0; stage 4 keeps monetizing-innovation offer design | C4 |
+| C4-R Complex ambiguity | front-door-triage v0.2.0 Complex flow contradicted itself | front-door-triage v0.2.1 (router skill branch, 78b8519) reconciles Complex: it proceeds through R3 to R6 and carries probe_first_mode into Rows 6 to 13 when a specific row matches | Section 2 |
+| C5-B brief rule | Brief reconciliation rule planned | Brief Reconciliation Rule written into C5 stage 2 | C5 |
+| C5-U economics wiring | C5 stage 7 did not name unit-economics-cac-roas-backwards | unit-economics-cac-roas-backwards v1.0.0 (Brand Campaign payback guardrail mode) wired into stage 7 beside unit-economics-and-ltv | C5 |
+| C8-V3-002 | Thin-Data Pricing Fallback Protocol embedded in a stage 4 skill, so stage 3 branches never met it | Protocol placed at C8 stage 3, before any branch to two-stage-price-tiered-lineup or single-item-and-bundle-pricing; proact-decision-making kept at stage 7 | C8 |
+| C9-V3-001 | boss-agreement-kit ran after negotiation, against its Owner Mandate rule | rapid-daci-decision-roles with boss-agreement-kit v1.0.0 mandate lock placed before negotiation; strategic-decision-check and owner approval before vendor signing | C9 |
+| C10-V3-001 | corporate-crisis-communication ran before incident-fact-base and deadlocked on a missing fact base | incident-fact-base (step 2) and rapid-daci-decision-roles (step 3) placed strictly before corporate-crisis-communication (step 4) | C10 |
+| Status tables stale | Sections 9 and 10 listed shipped v1.0.0 skills as planned or Draft | Status tables updated to live branch slugs and versions | Sections 9, 10 |
+
+### 0.2 Sources inspected for v3
+
+| Source | Ref | What was read |
+|---|---|---|
+| Router v2 | /workspace/cha61-router-v2-c1-v3/Marketer_Problem_Spectrum_Chain_Router_v2.md | Full text, used as the base |
+| C2 to C5 V3 verification | /workspace/cha65-c2-c5-v3-verify/C2_to_C5_V3_Verification_2026-12-28.md | Verdicts and fix list for C2 to C5 |
+| C7 to C11 V3 verification | /workspace/aid-chain-verifier/C7_to_C11_V3_Verification_2026-12-28.md | Defects C8-V3-002, C9-V3-001, C10-V3-001 and status drift |
+| aid-marketing-skills | C2 to C5 skill branch, b27d012 | positioning-conflict-resolution, funnel-measurement-trust-check, discovery-synthesis-and-validation v1.0.0; landing-page-conversion-diagnosis, landing-page-section-blueprint, validate-before-building, unit-economics-cac-roas-backwards, weekly-creative-review-loop (three patched to v1.0.1) |
+| aid-marketing-skills | C7 to C11 skill branch, d4a2534 | churn-cause-diagnosis, corporate-crisis-communication, incident-fact-base, corporate-small-n-measurement v1.0.0; three-part-retention-loop, four-email-win-back-sequence, two-stage-price-tiered-lineup, single-item-and-bundle-pricing, boss-agreement-kit v1.0.0 |
+| aid-marketing-skills | router skill branch, 78b8519 | front-door-triage v0.2.1, corporate-marketing-intake v1.0.0, content-type-optimizer, article-outline-ja, seo-writing-ja v1.0.0 |
+| aid-marketing-skills | root-problem branch 4f78747; Japanese writing branch 4a835d2 | cynefin-problem-routing, decision-journal-and-kill-criteria v1.0.0; voice-system-builder, line-editing-ja, fact-checking-ja, framework-explainer-ja v1.0.0 |
+
+## 0A. What changed from v1, and sources inspected (v2 record, kept for history)
+
+### 0.1 Defect closure from the Chain 1 V3 dry-run
+
+| Defect | v1 problem | v2 resolution | Where |
+|---|---|---|---|
+| D1 Router order conflict | v1 ran the thin-facts gate (R1) before the Cynefin lens (R2) | Router order now matches front-door-triage v0.2.0 exactly: R0 Record, R1 Crisis screen, R2 Cynefin lens (five domains including Confused), R3 Thin-facts gate, R4 constraint-closest-to-sales and problem-framing, R5 Harm check, R6 Measurement check, R7 eleven-chain routing table, R8 RouteRecord | Section 2.1 |
+| D2 No corporate evidence intake with a resume route | v1 sent thin-facts cases to little-data-intake (small-business scope) and named no return | R3 sends corporate in-house cases to corporate-marketing-intake v1.0.0 and keeps little-data-intake only for local small businesses. Returned facts re-enter at R3. Inside Chain 1, the same intake is the evidence supplier for the reject routes of Stage 0 and the Market Reality Bridge, and returns the case to the stage that rejected it | Sections 2.1, 2.5, 7.3 |
+| D3 Confused domain has no route | v1 RouteRecord allowed four domains; the Chain 1 contract only checked "not Chaotic" | Confused is a recorded domain. Router row 2 decomposes it into confused_components. Components that are diagnostic questions of one problem stay one case and continue through R3. The Chain 1 contract has an explicit Confused row with its handoff fields and its reclassification rule | Sections 2.1, 2.3, 7.3 |
+| D4 Stage order conflict | v1 Section 7.3 sent RAPID straight to strategic-decision-check, placed pre-mortem after it, placed the journal before owner approval, and omitted the Market Reality Bridge and the Risk and Economics Gate | Section 7.3 is rewritten to the workflow-strategy v0.4.0 order: Market Reality Bridge between Stage 0 and Stage 1, Risk and Economics Gate (pre-mortem, unit economics) before strategic-decision-check, Owner approval before decision-journal-and-kill-criteria | Section 7.3 |
+| D5 Readiness blocker | Chain 1 skills sit on unmerged branches | Unchanged in substance: every skill built or patched for these chains is still on a feature branch. v2 records this as the only remaining production readiness gate for Chain 1 after its V3 pass | Section 9 |
+
+### 0.2 Sources inspected
+
+| Source | Ref | What was read |
+|---|---|---|
+| Router v1 | /workspace/cha55-chain-router/Marketer_Problem_Spectrum_Chain_Router_v1.md | Full text |
+| C2 to C6 meta-audit | /workspace/cha57-meta-audit-c2-c6/meta_audit_c2_c6_2026-12-28.md | Verdicts, Bucket A and B lists, upgraded sequences C2 v2 to C6 v2 |
+| Router and C7 to C11 meta-audit | /workspace/cha58-meta-audit-c7-c11/meta_audit_c7_c11_router_2026-12-28.md | Verdicts, upgraded router sequence v1.1, upgraded sequences C7 to C11, patch list |
+| Chain 1 V3 dry-run | /workspace/cha60-chain1-v3-benchmark/Chain1_V3_DryRun_and_OneShot_Benchmark_2026-12-28.md | Handoff table H1 to H16, defects D1 to D5 |
+| aid-marketing-skills | feat/router-and-c6-verified-skills-20261228 (da6f6f3) | front-door-triage v0.2.0, corporate-marketing-intake v1.0.0, content-type-optimizer v1.0.0, article-outline-ja v1.0.0, seo-writing-ja v1.0.0 |
+| aid-marketing-skills | feat/root-problem-strategy-skill-group-20261228 (4f78747) | workflow-strategy v0.4.0, cynefin-problem-routing v1.0.0, decision-journal-and-kill-criteria v1.0.0, ficc-strategy-quadrant v1.3.8, current-reality-tree, double-loop-learning, meadows-leverage-points v1.0.0 |
+| aid-marketing-skills | main (47acd74) | None of the branch-only skills above is on main |
+
+**Slug rule:** every slug written in code format below exists as a skill folder on one of the branches above or on main, except the capabilities in Section 10 that are still marked [PLANNED], which are written in plain words because no skill file exists for them yet.
+
+**Branch readiness rule (unchanged):** a skill that exists only on an unmerged branch is not READY for production use. A chain can pass its dry-run on branch versions, but it is production ready only after those branches are merged to main.
+
+## 1. Design principles
+
+1. **One problem, one chain.** The router returns exactly one chain ID, or one of the non-chain route words (STOP, INTAKE FIRST, DECOMPOSE). It never returns a blend and never asks the Marketer to assemble steps.
+2. **Crisis first.** A live incident is never held at intake.
+3. **Diagnose before routing when the problem is unclear.** A vague, recurring, disputed, or multi-symptom problem goes to Chain 1 (default), which finds the root problem and then hands off to the specialist chain.
+4. **Specialist chains assume the root problem is known.** If a specialist chain discovers that the stated problem is a symptom, it escalates back to Chain 1 Stage 0.
+5. **Every chain ends in a named exit artifact and a named next chain.** No chain ends in "done" without a handoff.
+6. **Human decisions stay human.** Approvals, budget commitments, public statements, and price changes are named as the owner's decision, and later steps wait on them.
+7. **Every commitment is recorded.** Every chain that commits a change writes a decision-journal-and-kill-criteria Commitment Record after owner approval, so C11 can compare results with the locked prediction.
+8. **Every chain must be verified before it ships** (Section 6).
+
+## 2. Front-Door Router (front-door-triage v0.3.2 for Row 2A; v0.3.0 or later for Row 6A; Rows 10A to 10C are added by this router and await the front-door-triage sync)
+
+### 2.1 Router sequence (R0 to R8, identical to front-door-triage v0.2.0)
+
+| Step | Check | Skill | Outcome if triggered |
+|---|---|---|---|
+| R0 | Record the problem in the requester's own words; organization type (corporate in-house or local small business); role and decision authority; deadline, horizon, and limits; every fact marked supplied or not supplied | front-door-triage Field 1 | Continue |
+| R1 | **Crisis screen first.** Is there a live reputational incident, product or safety issue, public backlash, legal or PR threat, or sudden disruptive competitor move needing stabilization within days? | front-door-triage Field 2 | Yes: C10 immediately, even when facts are thin. If it interrupts a running chain, record paused_chain and paused_stage |
+| R2 | **Solo / 兼務 overload pre-check, then domain lens.** First: is the requester a solo marketer, 兼務 (dual-role) marketer, or 1 to 2 person marketing team presenting 3 or more competing operational tasks under acute capacity, reporting, or imminent-deadline strain? If not, classify as Clear, Complicated, Complex, Chaotic, or Confused | front-door-triage Field 2, then cynefin-problem-routing v1.0.0 | Overload pre-check yes: Row 2A fires here, and the case goes straight to C1 Stage 0S (solo-marketer-capacity-triage) before Confused decomposition and before the R3 full intake; R3 to R6 are not used to hold it first. Otherwise: Chaotic: C10. Chaotic: C10. Confused: decompose into confused_components (Section 2.5). Complex: probe_first_mode true, proceed through R3 to R6, and carry probe_first_mode into R7 (v0.2.1). Clear or Complicated: continue |
+| R3 | **Thin-facts gate** (skipped before Stage 0S when Row 2A fired at R2; runs after Stage 0S if facts are still thin). Would a diagnosis rest on a guess about the business, customers, capacity, or current numbers? | corporate-marketing-intake v1.0.0 (corporate in-house) or little-data-intake (local small business only) | Too thin: INTAKE FIRST. Hold chain selection, list intake_return_facts. Returned facts re-enter at R3 |
+| R4 | **Diagnostic lens.** Inspect all seven levels of constraint-closest-to-sales in order, each with one evidence status; lock scope, what the problem is not, and what counts as solved | constraint-closest-to-sales v0.4.5, problem-framing v0.1.3 | binding_level and certainty recorded; signals set from evidence, never from requester wording alone |
+| R5 | **Harm check.** Would adding demand, spend, or activity harm the business or waste its money? | front-door-triage Field 4 | STOP, stated as the answer itself |
+| R6 | **Measurement check.** Is a decided change already running, with only its result unread? (direct yes or no question) | front-door-triage Field 4 | Yes: MEASUREMENT ONLY through C11 |
+| R7 | **Deterministic chain selection.** First matching row of Section 2.3 wins; the selected pre-built chain runs intact, with no 2 to 4 skill cap | Router | Exactly one chain, C1 to C15 |
+| R8 | **RouteRecord.** Emit every field in Section 2.4 | front-door-triage Field 5 | Chain starts |
+
+### 2.2 Five diagnostic signals (front-door-triage v0.2.0 definitions)
+
+| Signal | Question | Values |
+|---|---|---|
+| S1 Urgency or crisis horizon | Is there a days-level live incident or acute threat? | Crisis / Standard cycle |
+| S2 Problem layer (anchored by the R4 binding level) | Which layer holds the problem? | Root or strategy unclear / Brand or positioning / Funnel or conversion (L3, L4, L6) / New launch / Campaign or media / Owned content, SEO or GEO / Retention or expansion (L5) / Pricing or commercial offer (L2) / Agency or budget audit / Crisis / Measurement |
+| S3 Strategy lock status | Does an approved, current strategy and target audience exist? | Locked / Missing or stale |
+| S4 Evidence and domain status | Cynefin domain from R2 plus binding level certainty from R4 | Domain, and verified first / provisional / unresolved |
+| S5 Scope ownership | Is the work internal, or a review of an external proposal? | Internal strategy or execution / External agency, vendor, or budget proposal review |
+
+The v1 signal names (problem clarity, business stage, funnel layer) are retired in v2 because they were scored from requester wording. Problem clarity is now carried by S4 (domain and certainty) and by the R4 binding level.
+
+### 2.3 Deterministic routing table (first matching row wins; Rows 1 to 14 identical to front-door-triage, Row 6A added in v4, Row 2A matching front-door-triage v0.3.2, Rows 10A to 10C added in v5)
+
+| Row | Condition | Route |
+|---|---|---|
+| 1 | Live reputational or safety incident, public backlash, or Chaotic threat with a days-level deadline | **C10** Incident, Crisis and Competitive Threat Response |
+| 2A | Solo, 兼務, or 1 to 2 person marketing team presenting 3 or more competing operational tasks under capacity, reporting, or deadline overload (R0/R2 Solo / 兼務 Overload Pre-Check), and not a live crisis | **C1 Stage 0S** solo-marketer-capacity-triage first, to set a stop-doing list and capacity cap before Confused decomposition, full intake, or any chain execution |
+| 2 | Cynefin domain is Confused | **DECOMPOSE** into confused_components and re-enter R0 per component (Section 2.5) |
+| 3 | Non-crisis thin facts | **INTAKE FIRST**: corporate-marketing-intake (corporate) or little-data-intake (local small business); return re-enters R3 |
+| 4 | R5 harm check triggers | **STOP** |
+| 5 | Decided change already running and only its result unread (R6) | **C11** Measurement, Reporting and Iteration (MEASUREMENT ONLY) |
+| 6 | External agency pitch, vendor proposal, media plan, or marketing budget audit (S5 external) | **C9** Agency, Vendor, Budget and Proposal Audit |
+| 6A | Internal corporate marketing AI adoption, AI governance or AI guidelines, or an AI output-quality system for the marketing team (S5 internal); not a pure external AI-vendor contract audit (Row 6) and not single-article editorial work (Row 11) | **C12** Marketing AI Adoption, Governance and Output Quality |
+| 7 | Binding constraint at L2 (offer or price fit, discounting, packaging, unit economics) | **C8** Pricing, Commercial Offer and Revenue Economics |
+| 8 | Binding constraint at L5 (churn, renewal drop, flat repeat, weak expansion) | **C7** Retention, Churn and Customer Expansion |
+| 9 | New product, new category, or new market entry launch | **C4** New Product, Category and Market Entry Launch |
+| 10 | Brand undifferentiated, positioning broken, portfolio or architecture overlap, or Brand Holotype Model rebuild required | **C2** Brand Positioning, Architecture and Differentiation Rebuild |
+| 10A | Internal brand, purpose, vision, or credo is not reaching employees; departments describe the brand differently; inner and outer branding are inconsistent; internal purpose penetration is the problem (not external market positioning, which stays Row 10) | **C13** Internal Brand, Purpose Alignment and Organizational Penetration |
+| 10B | Marketing organization setup or redesign, marketing operating model, brand management system or brand manager role, or leader advisory and second opinion for a marketing head (not a training program, which is Row 10C) | **C14** Marketing Organization, Brand Management System and Leader Advisory |
+| 10C | Marketing capability building, team training program, curriculum and practice design, employer brand or recruiting story for marketing talent, SNS PR program as a capability pilot, upstream briefing capability, or training subsidy document preparation | **C15** Marketing Capability Building and Training Program Design (shared Stage 1 entry marketing-capability-maturity-assessment with C14) |
+| 11 | Strategy locked AND problem is owned content, Note or blog, SEO or GEO, or organic distribution | **C6** Owned Content, SEO/GEO and Organic Distribution Engine |
+| 12 | Strategy locked AND problem is a funnel or conversion bottleneck (L3, L4, L6 drop-off) | **C3** Funnel, Growth and Conversion Bottleneck Fix |
+| 13 | Strategy locked AND problem is campaign, creative, or paid media execution | **C5** Campaign, Creative and Media Execution |
+| 14 | Default: root problem unclear, strategy missing or stale, multi-level conflict, repeated problem after two or more fixes without a logged C1 clearance, or Complex domain with no overriding specific match in Rows 6 to 13 | **C1 (Default)** Root-Problem to Strategy and Decision |
+
+**Tie-break rules:**
+- Crisis beats everything. Audit beats diagnosis; if the audit shows the proposal solves the wrong problem, C9 hands to C1 (E5).
+- If the same problem has returned after two or more fixes, route to C1 even when the requester names a specialist layer.
+- Rows 11 to 13 require a locked strategy (S3). If the strategy is missing or stale, row 14 sends the case to C1.
+- Complex never routes straight to an execution chain (C5, C6) without probes. Per front-door-triage v0.2.1, Complex proceeds through R3 to R6; if a specific row 6 to 13 clearly matches, that chain runs carrying probe_first_mode true (safe-to-fail probes before linear cause trees); otherwise Row 14 sends it to C1 with probe_first_mode true.
+- Rows 11 to 13 with S3 unstated: if core case facts are verified and only formal strategy lock is unstated, route with S3 provisional under an active E1 guard (front-door-triage v0.2.1).
+- Repeated problem: if the same problem returned after two or more fixes and the case carries no logged C1 clearance, route to C1. If the case carries a logged C1 clearance naming the specialist chain, route to that chain (E10).
+- C12 boundary, external vendor (v4): a pure external AI-vendor contract, quote, proposal, or AI tool purchase audit is S5 external and matches Row 6, so it stays in C9. If that audit later leads to an internal rollout, guideline, or output-quality system, C9 hands the internal work to C12 as a new case that re-enters R0.
+- C12 boundary, single article (v4): writing, editing, or fixing one article, Note post, or page, including making one AI-drafted article read naturally, is single-article editorial work and stays in C6 at Row 11 (strategy locked) or goes to C1 at Row 14 when the strategy is missing or stale. Row 6A matches only when the problem is the team's adoption, its rules, or a repeatable output-quality system across articles and channels.
+- C12 and strategy lock (v4): Row 6A does not require a locked marketing strategy, because the problem is how the team adopts and governs AI, not which market strategy to run. If a C12 case turns out to be an unclear root problem or a strategy request, C12 escalates to C1 (E1).
+- C12 and Complex (v4): Row 6A counts as a specific match for the Complex rule. A Complex C12 case runs C12 carrying probe_first_mode true, with a safe-to-fail pilot before any team-wide rollout.
+- Row 2A solo overload (v5): Row 2A is checked directly after Row 1, so a live crisis still goes to C10 first. When Row 2A matches, the case is not classified as Confused and is not split into separate R0 re-entry loops. C1 Stage 0S runs solo-marketer-capacity-triage before full intake. If facts are still thin after Stage 0S, R3 sends the case to corporate-marketing-intake (INTAKE FIRST) and the returned facts re-enter R3. After Stage 0S, the case continues in C1 at Stage 0 when the root problem is still unclear, or moves to the specialist chain named by the Stage 0S record (for example C14 when the real problem is marketing organization design, or C9 when Stage 0S records an outsourcing decision with a vendor quote to audit). A solo marketer who is not overloaded is routed by the normal rows.
+- C13 boundary (v5): Row 10A matches internal alignment and penetration. External market positioning, brand definition for buyers, or brand architecture stays Row 10 (C2). When C13 finishes, outer alignment hands to C2 or C5.
+- C14 and C15 boundary (v5): Row 10B matches organization, operating model, brand management system, and leader advisory. Row 10C matches capability building and training. Both chains start at the shared Stage 1 entry marketing-capability-maturity-assessment. When the maturity record shows the binding need is the other chain, the case moves there after Stage 1 without rerunning the assessment. A solo capacity overload is still Row 2A first.
+- C15 and C6 boundary (v5): building the team's own capability to plan and run SNS PR is Row 10C (C15). Producing and distributing owned content itself stays Row 11 (C6). C15 Stage 4b hands finished SNS PR packets to the social execution output suite.
+- A sudden rival move that is not Chaotic (for example a rival price cut with no public incident) is not a crisis. It continues through R3 to R7 and routes by its binding level (C8 for price, C1 when the response needs strategy). Only a Chaotic or days-level public incident goes to C10 at row 1.
+
+### 2.4 Router output record (R8, front-door-triage v0.2.0 fields plus the case record)
+
+~~~
+RouteRecord
+  problem_as_stated: text (requester's words)
+  organization_type: corporate in-house | local small business
+  facts: list of {fact, supplied | not supplied}
+  route_decision: STOP | MEASUREMENT ONLY | INTAKE FIRST | DECOMPOSE | CHAIN
+  chain_id: C1..C15 | DECOMPOSE | NONE
+  cynefin_domain: Clear | Complicated | Complex | Chaotic | Confused
+  probe_first_mode: true | false
+  confused_components: list of decomposed sub-problems | none
+  binding_level: L1..L7 + certainty (verified first | provisional | unresolved)
+  intake_skill: corporate-marketing-intake | little-data-intake | none
+  intake_return_facts: list of facts required to re-enter R3 | none
+  paused_chain: chain ID interrupted by a crisis | none
+  paused_stage: stage interrupted by a crisis | none
+  signals: {S1, S2, S3, S4, S5}
+  matched_row: 1..14, or 2A, 6A, 10A, 10B, 10C
+  stage_0s_required: true when matched_row is 2A | false otherwise
+  entry_handoff: artifacts passed into the selected chain's entry gate
+  owner_decisions_pending: list
+~~~
+
+### 2.5 Confused handling and the corporate intake return loop
+
+**Confused (row 2).** Decomposition produces confused_components. Two cases follow:
+1. **Components belong to different problem layers** (for example "fix pricing, brand, and SEO at once" with conflicting causes). Each component re-enters R0 and is routed on its own evidence. No single chain is forced.
+2. **Components are diagnostic questions of one problem** (for example "where did the sales go", "why did customers stop buying", "why did three fixes fade"). They stay one case. The case continues to R3. If facts are thin, R3 sends it to corporate-marketing-intake. After the returned facts re-enter R3, R2 is re-read for the case: if the components now classify (for example as Complicated), the domain is updated and R7 routes the case, normally to C1 by row 14. If they still cannot be classified, the case stays Confused and R3 issues a further intake_return_facts list.
+
+**Corporate intake return loop.** corporate-marketing-intake returns one of three verdicts: READY FOR ROUTING, READY WITH PROVISIONAL GAPS, or TOO THIN TO ROUTE - RETURN LIST ISSUED. The first two re-enter the router at R3. The third keeps the case held at R3 with the exact return list. The same intake is also the evidence supplier inside a running chain: when a Chain 1 reject route says "collect evidence", the request goes to corporate-marketing-intake, and the returned facts go back to the stage that rejected, not to the start.
+
+### 2.6 Cross-chain escalation rules (front-door-triage v0.2.0, plus two carried from v1)
+
+| Rule | From | To | Trigger |
+|---|---|---|---|
+| E1 Strategy missing mid-chain | C3, C5, C6 | C1 | No locked strategy found, or the stated problem turns out to be a symptom |
+| E2 Crisis interrupts | Any chain | C10 | A live incident appears mid-chain; record paused_chain and paused_stage; resume after C10 closes |
+| E3 Launch or campaign reveals price or retention failure | C4, C5 | C8 or C7 | L2 or L5 failure found |
+| E4 Brand overlap blocks work | C5, C6 | C2 | Brand architecture or positioning blocks campaign or content |
+| E5 Proposal assumes unverified strategy | C9 | C1 | Hold sign-off and route to C1 |
+| E6 Execution enters measurement | C3 to C8, C12 | C11 | The change is live |
+| E7 Measurement finds a broken assumption | C11 | C1 Stage 0 (double-loop-learning) | A kill criterion fired or a governing assumption broke |
+| E8 Strategy to execution (v1 E3) | C1 | C2 to C8 | C1 exit names the intervention area |
+| E9 Loop guard (v1 E7) | Any | Owner review | The same case passes through C1 three times without a new verified root cause |
+| E10 C1 clearance return (v3) | C1 | C3 (or the specialist chain named by the intervention area) | A repeated funnel or conversion case escalated to C1; C1 confirms the root problem is strictly conversion execution rather than positioning or offer fit, logs a C1 clearance (C1 exit record naming C3, the confirmed binding step, and the prior failed fixes reviewed), and returns the case directly to C3 Stage 1. If C1 finds a positioning or offer-fit root problem, it hands to C2 or C8 instead |
+
+| E11 C12 boundary handoffs (v4) | C9, C6 | C12 | C9 has audited an external AI-vendor contract and the remaining work is internal adoption, guidelines, or an output-quality system; or C6 finds that repeated AI-sounding articles come from missing team rules or no quality system rather than from one article. The receiving work re-enters R0 as a C12 case |
+| E12 Solo capacity found mid-chain (v5) | C1 (after Stage 0), C9 entry check, C14 | C1 Stage 0S | Stage 0 finds that the binding constraint for a solo, 兼務, or 1 to 2 person marketer is operating capacity, request intake, reporting load, or no reviewer; or C9 receives an outsourcing question with no external quote, proposal, or budget request yet; or the C14 maturity record shows solo capacity is the binding limit |
+| E13 Shared maturity entry (v5) | C14 Stage 1 | C15 Stage 2 | marketing-capability-maturity-assessment finds the binding need is capability building or training rather than organization design; the reverse move from C15 to C14 Stage 2 applies when the binding need is organization design |
+| E14 Internal to outer alignment (v5) | C13 | C2, C5, C11 | Internal purpose is settled and external expression must match it (C2, C5); penetration measures go to C11 at the review date |
+| E15 Organization and capability to measurement (v5) | C13, C14, C15 | C11 | The approved program, operating model, or curriculum is running and its result must be read |
+
+## 3. Chain library overview
+
+| Chain | Name | Spectrum covered | Entry condition |
+|---|---|---|---|
+| C1 | Root-Problem to Strategy and Decision (default) | Unclear, recurring, disputed, or multi-symptom problems; annual or mid-term strategy decisions | Row 14, or escalation from another chain |
+| C2 | Brand Positioning, Architecture and Differentiation Rebuild | Brand looks the same as rivals, inconsistent definition, multi-brand confusion | Row 10 |
+| C3 | Funnel, Growth and Conversion Bottleneck Fix | Traffic without leads, leads without deals, weak landing pages, stalled pipeline | Row 12 |
+| C4 | New Product, Category and Market Entry Launch | New offer, new segment, new region, new business model | Row 9 |
+| C5 | Campaign, Creative and Media Execution | Approved strategy needs a campaign, creative, media plan, and launch | Row 13 |
+| C6 | Owned Content, SEO/GEO and Organic Distribution Engine | Owned media, note, X, search, AI answers, editorial calendar | Row 11 |
+| C7 | Retention, Churn and Customer Expansion | Churn, falling renewals, low repeat, no upsell or cross-sell | Row 8 |
+| C8 | Pricing, Commercial Offer and Revenue Economics | Price change, discount leakage, tiering, packaging, margin | Row 7 |
+| C9 | Agency, Vendor, Budget and Proposal Audit | External quote, proposal, AI-made plan, budget request to check before signing | Row 6 |
+| C10 | Incident, Crisis and Competitive Threat Response | Public backlash, false claims, outage communication, sudden rival move | Row 1, R1, or E2 |
+| C11 | Measurement, Reporting and Iteration | A decided change ran and its result must be read and acted on | Row 5, or E6 |
+| C12 | Marketing AI Adoption, Governance and Output Quality | Internal generative AI adoption in the marketing team, AI introduction challenges, company AI guidelines and rules, AI-sounding text across the team's output | Row 6A, or E11 |
+| C13 | Internal Brand, Purpose Alignment and Organizational Penetration | Purpose or vision not reaching employees, departments describing the brand differently, inner and outer branding inconsistent | Row 10A |
+| C14 | Marketing Organization, Brand Management System and Leader Advisory | New or weak marketing organization, brand management system to introduce, newly appointed marketing head seeking a sounding board | Row 10B, or E13 |
+| C15 | Marketing Capability Building and Training Program Design | Team training, curriculum and practice design, employer brand for marketing talent, capability pilots, subsidy document preparation | Row 10C, or E13 |
+
+## 4. The chains
+
+"Conditional" means the stage runs only when its condition holds. Stage-level contracts for C2 to C11 are written during each chain's V2 rerun on these v2 definitions. Stage-level contracts for C13 to C15 are in Section 7.5. Cross-cutting output suites are in Section 4A.
+
+### Chain 1 (Default): Root-Problem to Strategy and Decision, closed loop per workflow-strategy v0.4.0
+
+- **Trigger:** "Sales are down and we do not know why." "We tried three fixes and it came back." "The boss wants a strategy by next quarter."
+- **Ordered stages:**
+  0S. **Stage 0S, solo and dual-role capacity triage (conditional):** solo-marketer-capacity-triage. **Row 2A entry:** when the router matched Row 2A, Stage 0S runs first, before Confused decomposition and before full intake, and sets the stop-doing list and capacity cap; if facts are still thin, corporate-marketing-intake follows. **Conditional placement inside C1:** when the case entered C1 by another row, Stage 0S runs after Stage 0 root-problem diagnosis and before the Market Reality Bridge, only when the requester is a solo, 兼務, or 1 to 2 person marketer and Stage 0 finds the binding constraint is operating capacity, request intake, internal reporting load, or the absence of a reviewer. Output: SoloMarketerCapacityRecord with one verdict. Informal consultation with a boss routes to boss-agreement-kit; formal executive sign-off routes to corporate-managing-up-and-alignment.
+  1. **Pre-Stage 0, problem-type and evidence gate:** cynefin-problem-routing (re-read of the R2 domain on the returned facts; Confused components classified; Complex sets probes first; Chaotic returns to C10) -> front-door-triage thin-facts gate (corporate-marketing-intake return loop if facts are still thin) -> problem-framing + evidence intake (research-protocol, recency-rules, switch-interview-four-forces, the-mom-test, evidence-inference-hypothesis-rules).
+  2. **Stage 0, root-problem diagnosis:** current-reality-tree -> double-loop-learning -> meadows-leverage-points. Alongside as needed: toyota-a3, kepner-tregoe-rational-processes, theory-of-constraints, poka-yoke, issue-tree-hypotheses.
+  3. **Stage 0-to-1, Market Reality Bridge:** jobs-based-competition, substitution-in-use, constraint-closest-to-sales, strategy-canvas, porters-five-forces, marketing-reality-check.
+  4. **Stage 1, strategy and decision construction:** ficc-strategy-quadrant (mandatory first, never bypassed) -> kernel-of-strategy and/or playing-to-win -> proact-decision-making -> rapid-daci-decision-roles.
+  5. **Stage 1-to-2, Risk and Economics Gate:** pre-mortem, playing-to-win ("what would have to be true"), scenario-planning, unit-economics-and-ltv and/or unit-economics-cac-roas-backwards, rollback.
+  6. **Stage 2, pre-commitment quality gate:** strategic-decision-check (six elements, verdict set by the weakest element, no averaging) -> Owner approval -> decision-journal-and-kill-criteria (Commitment Record).
+  7. **Post-decision feedback loop:** workflow-reporting, after-action-review, pdca-pdsa-cycle, workflow-iteration compare results with the journal; a broken assumption or fired kill criterion returns to Stage 0 double-loop-learning.
+- **Exit gate:** StrategyDecisionRecord: verified root problem, governing assumption, intervention level, market diagnosis, strategy kernel, decision roles, risk and economics record, Decision Quality verdict, owner approval, journal entry with kill criteria.
+- **Next-chain handoff:** E8 to the specialist chain named by the intervention area (C2 to C8, or C13 to C15). If the decision is "do nothing yet", C11 with the review date.
+- **Executive slide deck (post-approval, optional):** when the owner needs a decision deck, the locked ficc-strategy-quadrant text output or the locked one-page-memo goes to corporate-slide-deck-architecture-and-design, then readable-slide-design-check, before executive distribution (Section 4A.2). A provisional or HOLD memo yields only a bannered provisional deck skeleton.
+
+### Chain 2: Brand Positioning, Architecture and Differentiation Rebuild (v3 sequence: v2 sequence with positioning-conflict-resolution v1.0.0 named)
+
+1. **Entry gate:** RouteRecord or StrategyDecisionRecord; research-protocol and evidence-inference-hypothesis-rules confirm buyer, reputation, and rival evidence; if missing, corporate-marketing-intake.
+2. **Current brand reading:** identity-reputation-gap, kantar-meaningful-different-salient, and keller-customer-based-brand-equity or brand-identity-prism as needed.
+3. **Competitive frame:** jobs-to-be-done-demand -> jobs-based-competition -> substitution-in-use (conditional) -> marketing-myopia (conditional) -> strategy-canvas (conditional) -> points-of-parity-and-difference.
+4. **Positioning choice:** obviously-awesome-positioning, ries-trout-positioning, differentiate-or-die, repositioning-the-competition (conditional), zag-only-test (conditional), then positioning-conflict-resolution v1.0.0, the written tie-break rule (four-tier evidence-weighted hierarchy; verdict RECONCILED, OWNER TRADE-OFF REQUIRED, or HOLD - BUYER EVIDENCE REQUIRED).
+5. **Brand definition:** brand-holotype (Brand Holotype Model) -> brand-holotype-check on the drafted sheet -> positioning-statement -> brand-mantra.
+6. **Architecture (conditional, two or more names):** brand-relationship-spectrum, naming-process-eat-my-words or naming-scout (conditional), brand-extension-fit (conditional, proposed extension only).
+7. **Memory entry points:** category-entry-points.
+8. **Decision and commitment:** proact-decision-making -> rapid-daci-decision-roles -> pre-mortem -> strategic-decision-check -> boss-agreement-kit v1.0.0 -> owner approval -> decision-journal-and-kill-criteria.
+9. **Plan bridge and exit:** perception-flow, then BrandDefinitionPack to C5 and C6; category entry point measures and share-of-search to C11.
+
+### Chain 3: Funnel, Growth and Conversion Bottleneck Fix (v3 sequence: v2 sequence with built skills named and the C1-to-C3 return rule)
+
+1. **Entry and repeat check:** RouteRecord with step numbers. **Repeat-fix escalation guard:** if the problem returned after two or more fixes and the case carries no logged C1 clearance, escalate to C1 (E1). **C1-to-C3 return rule (E10):** when C1 confirms the root problem is strictly conversion execution (page, form, or inquiry step) rather than positioning or offer fit, C1 logs a C1 clearance and returns the case directly to C3 Stage 1; a returned case with a logged C1 clearance passes this check and does not re-loop to C1. If C1 finds a positioning or offer-fit root problem, the case goes to C2 or C8, not C3.
+2. **Measurement-trust gate:** funnel-measurement-trust-check v1.0.1 (TRUSTED, PROVISIONAL with a named filtered slice, or UNTRUSTED which stops diagnosis), with evidence-inference-hypothesis-rules for claim labels; its Field 5 power status decides A/B test versus guarded release at stage 9.
+3. **Locate the constraint:** constraint-closest-to-sales -> consumer-decision-journey -> kpi-tree with the root metric defined from the binding level -> aarrr-pirate-metrics (conditional).
+4. **Confirm the bottleneck:** compare step conversion evidence; theory-of-constraints only when the constraint is operational capacity.
+5. **Branch by binding level:** page or message: landing-page-conversion-diagnosis v1.0.1 (branches A page and offer, B form friction, C post-submit inquiry follow-up; prior-failed-fix guard with Post-C1 Re-Entry Clause), levels-of-awareness-and-sophistication, zmot (conditional), com-b (conditional). Inquiry handling: lead-qualification, pre-purchase-questions-and-quotes. Price: C8. Awareness or brand: E1 to C1 or E4 to C2.
+6. **Measure first:** behaviour-first-kpi-rules.
+7. **Fix design:** fix specification for the binding step (landing-page-section-blueprint v1.0.1, Mode A surgical single-constraint fix with non-touch list), copywriting, east (conditional).
+8. **Risk and release:** pre-mortem, rollback, publishing-qa, owner approval.
+9. **Test design:** ab-testing, or sequential-testing-msprt, cuped, or small-n-measurement when traffic is low.
+10. **Commitment and exit:** decision-journal-and-kill-criteria, BottleneckReport to C11.
+
+### Chain 4: New Product, Category and Market Entry Launch (v3 sequence: willingness-to-pay talks moved before discovery synthesis)
+
+1. **Entry and framing:** RouteRecord with new offer; working-backwards (moved to the start), research-protocol.
+2. **Adjacency and demand:** adjacency-profit-from-the-core -> jobs-to-be-done-demand -> jobs-based-competition -> outcome-driven-innovation (conditional).
+3. **Customer discovery and willingness to pay:** the-mom-test -> discovery-interview -> switch-interview-four-forces -> monetizing-innovation willingness-to-pay talks (designed and run here, strictly before synthesis) -> discovery-synthesis-and-validation v1.0.0, which needs both interview records and willingness-to-pay evidence, scores the motion-specific evidence thresholds, and pre-registers numeric PASS and KILL thresholds. INSUFFICIENT EVIDENCE returns to targeted discovery; DISCONFIRMED stops or reframes in C1.
+4. **Offer and price before build:** monetizing-innovation offer design from the willingness-to-pay evidence gathered in stage 3 -> value-proposition-canvas -> resonating-focus-value-proposition (B2B).
+5. **Validation:** validate-before-building v1.0.0 (imports the stage 3 pre-registered thresholds; stops if none exist) or pretotyping, concept-testing, scored against the thresholds fixed in advance.
+6. **Economics:** unit-economics-and-ltv, investment-memo.
+7. **Decision memo:** amazon-six-pager-and-pr-faq.
+8. **Decision and commitment:** proact-decision-making -> rapid-daci-decision-roles -> scenario-planning (conditional) -> pre-mortem -> strategic-decision-check -> boss-agreement-kit v1.0.0 -> owner approval -> decision-journal-and-kill-criteria -> rollback.
+9. **Exit:** LaunchDecisionMemo to C5 and C6 for launch execution. After launch, C11 reads results; product-market-fit-survey and diffusion-and-crossing-the-chasm run once users and buyers exist. workflow-launch is removed from C4 because launch execution belongs to C5 and C6.
+
+### Chain 5: Campaign, Creative and Media Execution (v3 sequence: Brief Reconciliation Rule written, economics skill wired)
+
+1. **Entry check:** approved workflow-strategy hand with recorded owner approval; return if missing.
+2. **Brief:** account-planning (governing communication brief), get-who-to-by (one-line form), gacc-marketing-brief (conditional, per content piece), ipa-effectiveness-brief (conditional), under the **Brief Reconciliation Rule**: account-planning is the governing communication brief, get-who-to-by is its one-line form, and gacc-marketing-brief governs only one content piece. When briefs conflict, the conflict resolves strictly in this priority order: (1) Locked Strategy / Brand Holotype Model, (2) Unit Economics Payback Guardrail, (3) Channel Platform Constraints, (4) Creative Preference. A lower-priority brief never overrides a higher-priority one; the losing line is rewritten to match, and an unresolved conflict at level 1 returns to the strategy owner.
+3. **Plan layer:** perception-flow sets channel intent and perception moves.
+4. **Creative:** insight-definition -> product-truth-big-idea -> workflow-creative -> copywriting.
+5. **Creative pre-test:** system1-creative-pre-test, google-abcd (conditional, video), reason-to-believe-audit, pact-copy-testing (conditional), then owner approval of the creative.
+6. **Production:** workflow-production, then publishing-qa (articles and pages) or the production finished-form check (ads and video). **Social execution output suite (when the campaign includes social posts, images, carousels, or short vertical video):** social-execution-packet-spec assembles the shared packet from the C5 Stage 4 and 5 brief and the C2 Stage 5 Brand Holotype Model, then social-native-post-and-caption-writing (Track A copy), social-image-and-carousel-packet (Track B images and carousels), and short-form-vertical-video-packet (Track C short vertical video, after its upstream inputs communication-design-for-video, product-video-plan, and storyboard-and-shot-list). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check (PASS / FIX / HOLD) as the finished-form check, and again at the stage 8 pre-launch gate.
+7. **Budget, then media:** objective-and-task-budgeting -> unit-economics-cac-roas-backwards v1.0.0 (Mode 4 Brand Campaign payback guardrail for awareness campaigns; Mode 2 B2B pipeline or Mode 3 subscription where they fit), with unit-economics-and-ltv alongside for subscription or repeat businesses -> media-choice-reach-efficiency-effectiveness -> reach-and-recency -> workflow-media -> owner approval of placements.
+8. **Pre-launch gate:** pre-mortem, strategic-decision-check, platform-disclosure-rules and honesty-and-ai-disclosure (conditional), rollback.
+9. **Launch and commitment:** workflow-launch -> decision-journal-and-kill-criteria -> CampaignPack to C11. weekly-creative-review-loop v1.0.0 for the in-run weekly loop, anchored to the stage 7 economic ceiling.
+
+### Chain 6: Owned Content, SEO/GEO and Organic Distribution Engine (v2 sequence, with the router and C6 skill build now in the repository branch)
+
+1. **Entry and baseline:** approved strategy and audience; category-entry-points, share-of-search, search demand records, current AI-answer presence.
+2. **Content architecture:** content-type-optimizer v1.0.0 (built) -> hero-hub-help -> see-think-do-care, with the conversion bridge named.
+3. **Voice system:** voice-system-builder.
+4. **Calendar:** monthly-marketing-calendar v0.3.0.
+5. **Per article planning:** seo-writing-ja v1.0.0 for native Japanese search intent, note title, and opening -> article-outline-ja v1.0.0 -> japanese-note-channel for form and final title, before writing.
+6. **Writing:** note-long-form-article-ja v0.2.0, content-production-set or framework-explainer-ja (conditional).
+7. **AI answer readiness:** geo-writing-for-ai-answers.
+8. **Editing and checks:** stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa.
+9. **Distribution:** japanese-x-channel -> weekly-social-content-loop v0.2.0 -> first-week-on-x (conditional) -> disclosure checks -> owner approval -> scheduled-queue-qa. **Social execution output suite:** weekly-social-content-loop supplies the weekly slot plan, then social-execution-packet-spec assembles the packet from the approved C6 Stage 8 article, then social-native-post-and-caption-writing (Track A, beside japanese-x-channel), social-image-and-carousel-packet (Track B), and short-form-vertical-video-packet (Track C). Track A copy QA: stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja. Tracks B and C: generated-asset-acceptance-check. Then platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval -> scheduled-queue-qa.
+10. **Measures and commitment:** behaviour-first-kpi-rules, decision-journal-and-kill-criteria, ContentEnginePack to C11 on a 2 to 4 week loop.
+
+### Chain 7: Retention, Churn and Customer Expansion (v2 sequence from the C7 to C11 audit)
+
+1. **Entry check:** constraint-closest-to-sales confirms L5 is binding; otherwise E1 to C1.
+2. **Who is leaving:** renewal and cohort records by segment; rfm-segmentation only where purchase recency fits; client-health-monitoring v0.2.1 per at-risk account (Mode 1, single account) and, for two or more accounts, client-health-monitoring v0.2.1 Mode 2 (Corporate Account Health Portfolio View across the Owner's own corporate account portfolio records), which hands the portfolio grid to churn-cause-diagnosis (C7-V3-002 closed at 3cf20b6).
+3. **Why they leave:** switch-interview-four-forces with the-mom-test question preparation on lost or downgraded customers; complaint-handling records; churn-cause-diagnosis v1.0.0. Price causes to C8; fit or symptom causes to C1.
+4. **Is loyalty abnormal:** double-jeopardy, only when category penetration and rival loyalty figures exist.
+5. **Value of retention:** customer-equity-cohort-payback, unit-economics-and-ltv.
+6. **Retention and expansion design:** three-part-retention-loop v1.0.0 and four-email-win-back-sequence v1.0.0 (promoted to corporate production; the separate corporate retention loop skill was not built); renewals-and-expansion per renewal talk; referrals-testimonials-case-studies only as a separate step after a finished job; brand-relationship-quality when attachment is the issue.
+7. **Decision and risk gate:** proact-decision-making, strategic-decision-check, pre-mortem, rollback.
+8. **Measures:** north-star-metric, kpi-tree, behaviour-first-kpi-rules, with thresholds supplied by the owner.
+9. **Owner approval, then commitment record:** owner approval -> decision-journal-and-kill-criteria with review date.
+10. **Handoff:** C11 at the review date.
+
+### Chain 8: Pricing, Commercial Offer and Revenue Economics (v3 sequence: Thin-Data Pricing Fallback Protocol placed at stage 3)
+
+1. **Entry check:** constraint-closest-to-sales confirms L2; otherwise E1 to C1.
+2. **Leakage:** price-waterfall.
+3. **Value and willingness to pay:** value-based-pricing-evc; van-westendorp-price-sensitivity only with survey data; price-elasticity-and-thresholds only with past price changes; otherwise the **Thin-Data Pricing Fallback Protocol** (embedded in single-item-and-bundle-pricing v1.0.0, run here at stage 3 before any stage 4 branch) applies: no invented elasticity, value-based-pricing-evc floor and ceiling from verifiable records, a named Bounded Evidence Request, and thin-data status logged for strategic-decision-check.
+4. **Offer structure:** good-better-best-tiering; decoy-effect as honesty check; single-item-and-bundle-pricing v1.0.0 for distributor, contract, single-offer and bundle pricing (corporate mapping), and two-stage-price-tiered-lineup v1.0.0 for tiered lines; both entered only after the stage 3 fallback check. good-better-best-tiering stays the tiering method.
+5. **Position check:** bowmans-strategy-clock.
+6. **Economics check:** unit-economics-and-ltv for margin and churn effect.
+7. **Decision build:** proact-decision-making -> rapid-daci-decision-roles (unchanged order; both pricing skills' handoff lines should match this order).
+8. **Risk gate:** pre-mortem, scenario-planning when rival response is uncertain.
+9. **Decision quality:** strategic-decision-check.
+10. **Undo plan:** rollback.
+11. **Owner approval, then commitment record:** owner approval -> decision-journal-and-kill-criteria.
+12. **Customer communication:** difficult-conversations when a rise is announced.
+13. **Handoff:** C5 or C6 to communicate, then C11 at the review date.
+
+### Chain 9: Agency, Vendor, Budget and Proposal Audit (v3 sequence: mandate lock before negotiation)
+
+1. **Proposal check:** quote-and-proposal-audit against the owner's own strategy statement (corporate strategy source, not little-data-intake); change-requests-and-scope-creep only when an agreed scope exists.
+2. **Credibility check:** marketing-reality-check, evidence-inference-hypothesis-rules, recency-rules; reason-to-believe-audit only for a brand claim.
+3. **Budget check:** objective-and-task-budgeting, marginal-roas (conditional), investment-memo.
+4. **Measurement claims:** ad-lift-precision-gate if a lift study is proposed; incrementality if a randomised test ran; otherwise record the promised lift as unverifiable through the evidence rules (Vendor Claim Verification Record chartered in quote-and-proposal-audit v0.1.7, run after the credibility and budget checks and before the stage 5 Owner Mandate lock; C9-V3-002 closed).
+5. **Roles and mandate lock (before negotiation):** rapid-daci-decision-roles together with boss-agreement-kit v1.0.0 records the decider and locks the Owner Mandate (budget ceiling and red lines, named Approver and Driver, minimum measurement proof), matching the boss-agreement-kit v1.0.0 Owner Mandate rule.
+6. **Negotiation:** negotiation within the locked mandate.
+7. **Decision quality:** strategic-decision-check before vendor signing; pre-mortem if accepted.
+8. **Owner approval:** owner approval of the negotiated terms; no signature before approval. boss-agreement-kit v1.0.0 may be reused here for the final approval memo.
+9. **Commitment record:** after owner approval and signing, decision-journal-and-kill-criteria with the vendor's promised results and review date.
+10. **Handoff:** C5 if accepted; E5 to C1 if the proposal solves the wrong problem; C11 at review.
+11. **Approval deck (conditional):** when the audit verdict or negotiation mandate needs a ringi or executive deck, the locked one-page-memo or boss-agreement-kit memo, with corporate-managing-up-and-alignment stakeholder notes where used, goes to corporate-slide-deck-architecture-and-design, then readable-slide-design-check (Section 4A.2).
+
+### Chain 10: Incident, Crisis and Competitive Threat Response (v3 sequence: fact base and roles before crisis communication)
+
+1. **Classify the event:** cynefin-problem-routing. A Chaotic public incident continues in C10. A sudden rival move that is not Chaotic goes to the competitive threat branch (step 6), or to C1 if the response needs strategy.
+2. **Fact base:** incident-fact-base v1.0.0 from operational records, with evidence-inference-hypothesis-rules separating confirmed and unconfirmed claims.
+3. **Speaker and approval:** rapid-daci-decision-roles, locking the fact owner and the approver.
+4. **Stabilise and statement:** corporate-crisis-communication v1.0.0 for company statements, strictly after the fact base and roles so it never starts without them; moderation-and-crisis for comment-level spread; complaint-handling for individual complaints; owner approval before anything public. fact-checking-ja only for the wording of a drafted statement.
+5. **Statement check:** honesty-and-ai-disclosure; error-recovery-and-apology or difficult-conversations once facts are established.
+6. **Competitive threat branch:** dynamic-capabilities, scenario-planning; repositioning-the-competition or hypercompetition-new-7s only for a planned positioning response; hand to C8 for a price response or C1 for strategy.
+7. **Post-mortem:** after-action-review, double-loop-learning, poka-yoke only when a process device is the fix.
+8. **Handoff:** resume the paused chain recorded in paused_chain and paused_stage (E2), or C1 Stage 0 if a structural weakness is found.
+
+### Chain 11: Measurement, Reporting and Iteration (v2 sequence from the C7 to C11 audit)
+
+1. **Entry check:** confirm pre-launch observables, whether a causal design was set before launch, and whether a Commitment Record exists.
+2. **Read against expectations:** workflow-reporting v0.1.3 (closed-loop layer).
+3. **Causal reading (conditional):** only designs set up before launch: incrementality with holdouts-and-ghost-ads, conversion-lift, or geo-experiments; difference-in-differences when a comparison group exists; corporate-small-n-measurement v1.0.0 when counts are small. Otherwise state the causal limit. Design choice follows the causal design selection rule [PLANNED].
+4. **Brand signals (conditional):** share-of-search, brand-lift-study-design.
+5. **Journal review:** decision-journal-and-kill-criteria Review Record compares results with the locked prediction, audits assumptions, and checks kill criteria, before any iteration decision. If no record exists, record that and continue.
+6. **Decide the change:** workflow-iteration v0.4.3 with pdca-pdsa-cycle and after-action-review, using the journal review; owner approval.
+7. **Present:** presenting-results, writing-with-numbers (moved before owner approval if the owner wants the presentation first).
+8. **Handoff:** originating chain for the next cycle; E7 to C1 Stage 0 double-loop-learning when an assumption broke or a kill criterion fired.
+9. **Results deck (conditional):** when results or a budget defense go to an executive or ringi meeting as slides, the locked one-page-memo (or presenting-results) goes to corporate-slide-deck-architecture-and-design, then readable-slide-design-check (Section 4A.2).
+
+### Chain 12: Marketing AI Adoption, Governance and Output Quality (v4, new; grounded in cluster P17)
+
+- **Demand basis:** Keyword research cluster P17, Generative AI adoption, AI rules and AI-written text quality, 9 terms, 12,240 monthly searches: AI 文章作成 (5,400), AI 文章 (2,900), 生成AI ガイドライン (1,600), AI 導入 (1,000), AIっぽい文章 (1,000), 生成AI 導入 (170), 生成AI ルール (70), AI 文章 人間らしく (50), AI導入 課題 (50). Volume source credit: keyword research service. Volumes count searches, not buyers.
+- **Trigger:** "We want to introduce generative AI to the marketing team but do not know where to start." "We have no company rules for generative AI." "Our AI drafts sound AI-written and nobody trusts them." "AI adoption stalled because of internal resistance."
+- **Not C12:** a pure external AI-vendor contract, quote, or proposal audit (C9); writing or fixing one article (C6); a live public incident caused by AI output, such as a spreading false claim (C10 first, then C12 for the rule fix).
+- **Ordered stages:**
+  0. **Stage 0, entry and thin-facts intake:** RouteRecord with matched_row 6A. When facts are thin (current AI tools in use, who uses them, what is produced, existing rules, known incidents, approval owners), corporate-marketing-intake runs and its returned facts go back to Stage 0. Local small businesses are outside C12 and use little-data-intake at R3.
+  1. **Stage 1, adoption readiness:** marketing-ai-adoption-readiness v1.0.0 assesses readiness across the marketing team's tasks, skills, data handling, current AI use, and adoption challenges, and names which marketing tasks are candidates for AI, which stay human, and which risks block adoption. Output: AI Adoption Readiness Record.
+  2. **Stage 2, governance and guidelines:** corporate-ai-marketing-guidelines v1.0.0 drafts the internal generative AI guideline for marketing: permitted and prohibited uses, confidential and personal data rules, human review duties, approved tools, and incident handling. platform-disclosure-rules checks disclosure duties for AI-assisted public posts, sponsorship, and stealth-marketing rules, and honesty-and-ai-disclosure (conditional) checks customer-facing AI disclosure wording. Output: Draft AI Marketing Guideline with disclosure rules.
+  3. **Stage 3, governance mandate lock (before rollout):** rapid-daci-decision-roles names one decider and the approver for the guideline, and boss-agreement-kit v1.0.0 locks the Owner Mandate (scope of rollout, red lines, named Approver and Driver, review duties). Then owner approval of the guideline and rollout scope. No rollout, tool purchase commitment, or team-wide use starts before this lock. After approval, decision-journal-and-kill-criteria records the commitment with review date and kill criteria. Output: Locked AI Governance Mandate.
+  4. **Stage 4, output quality and voice control:** ai-output-quality-and-voice-control v1.0.0 sets the repeatable quality system for AI-assisted marketing text: voice reference (aligned with the brand definition and, where one exists, the C6 voice system), banned AI-sounding patterns, human review points, and acceptance thresholds per content type. Output: AI Output Quality Standard.
+  5. **Stage 5, quality checks on sample output:** stop-ai-slop-jp removes AI-sounding patterns, line-editing-ja line-edits the native Japanese sample, fact-checking-ja checks facts, names, numbers, and quotations against sources, and publishing-qa runs the final pre-publish gate. Samples that fail return to Stage 4 to tighten the standard. Output: Checked Sample Set with a pass record.
+  6. **Stage 6, exit and handoff:** AIAdoptionGovernancePack to C11 at the review date, and to C6 when the approved guideline and quality standard govern owned content production. E1 to C1 if the case turns out to be a strategy problem.
+- **Standing Living-Chain Refresh Protocol (weekly, Monday 9:00 AM JST):**
+  1. **Monitor.** The weekly C12 continuous research routine runs every Monday at 9:00 AM JST. It monitors three areas: Japanese AI governance (government and industry generative AI guidelines, disclosure and stealth-marketing rules, platform AI policies), corporate marketing AI adoption (adoption patterns, internal rule practices, adoption challenges reported by Japanese companies), and model shifts (new or changed generative AI model capabilities, limits, and pricing that change what marketing teams can safely delegate). Every finding is recorded with its source and date; unsourced findings are not used.
+  2. **Compare.** Each finding is compared with the current versions of the C12 skills (marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines, ai-output-quality-and-voice-control) and the shared checks (platform-disclosure-rules, stop-ai-slop-jp, fact-checking-ja, line-editing-ja, publishing-qa). The routine writes a weekly C12 Refresh Log with one verdict per finding: NO CHANGE, SKILL UPDATE REQUIRED, or NEW SKILL REQUIRED.
+  3. **Trigger.** When a standard or capability moves, the routine triggers an immediate skill update, without waiting for the next weekly run and without asking first. The update follows skill-lifecycle-and-wiring v1.0.0 (feature branch, hygiene check, independent proof run, wiring) and meta-process-rebuild v1.1.0 Step 0. A missing skill is built before any C12 case uses it.
+  4. **Zero winging.** No C12 stage runs on memory or an ad-hoc prompt. If a C12 skill is missing or outdated against the latest Refresh Log, the case stops at that stage until the skill is built or updated.
+  5. **Re-verify.** After any C12 skill update, C12 reruns V2 contract checks on the affected handoffs and, when a stage order or gate changed, the Section 8 C12 scenario. Guideline changes that affect a locked Owner Mandate are reported to the owner before the next rollout step.
+  6. **Status.** This protocol is written here as a standing rule. Scheduling the routine itself is an owner decision and is not set up by this document.
+- **Exit gate:** AIAdoptionGovernancePack: readiness record, approved guideline with disclosure rules, locked governance mandate, owner approval, output quality standard, checked sample set, journal entry with kill criteria, latest Refresh Log reference.
+- **Next-chain handoff:** C11 at the review date; C6 for owned content production under the approved rules; C1 if the root problem is strategy.
+
+### Chain 13: Internal Brand, Purpose Alignment and Organizational Penetration (v5, new)
+
+- **Trigger:** "Our philosophy is not reaching employees." "Departments describe the brand differently." "We need people to tell the brand story in their own words." "Inner and outer branding are inconsistent."
+- **Not C13:** external market positioning, buyer-facing brand definition, or brand architecture (C2, Row 10); a recruiting story for marketing talent inside a training program (C15 Stage 4a).
+- **Ordered stages:**
+  0. **Entry and intake:** RouteRecord with matched_row 10A; corporate-marketing-intake when facts about purpose, department missions, or employee understanding are thin.
+  1. **Stage 1, alignment diagnosis:** internal-brand-alignment-diagnosis maps the gaps between stated purpose, department missions, management signals, and daily employee behavior. Output: Alignment Gap Map and Top-3 Intervention Shortlist.
+  2. **Stage 2, purpose design:** brand-purpose-and-vision-design (Stage 2a) drafts purpose and vision options, then purpose-statement-validity-check (Stage 2b) gates them (合格 / 要修正 / 保留). Revision loop stop rule: at most 2 passes between the two skills; if the statement is still not 合格 after the second pass, escalate to the owner for a decision.
+  3. **Stage 3, stakeholder workshop preparation:** stakeholder-workshop-design-kit builds the agenda, pre-reads, prompts, and synthesis templates. Live facilitation stays human-led.
+  4. **Stage 4, narrative and credo:** employee-narrative-interview-and-credo prepares interview guides and synthesizes narratives into a credo draft. Live interviews stay human-led.
+  5. **Stage 5, penetration program:** purpose-penetration-program-design stages the path from recognition to behavior, with internal measures, 1on1 prompts, and an evangelist plan.
+  6. **Stage 6, penetration measurement and commitment:** internal-brand-penetration-measurement builds the empathy and action state grid; owner approval; decision-journal-and-kill-criteria with review date.
+- **Exit gate:** InternalBrandAlignmentPack: alignment gap map, checked purpose and vision statement, workshop kit, narrative and credo record, penetration program, measurement grid, owner approval, journal entry.
+- **Next-chain handoff:** C11 at the review date (E15); C2 or C5 so external expression matches the internal purpose (E14). Executive decks follow Section 4A.2.
+
+### Chain 14: Marketing Organization, Brand Management System and Leader Advisory (v5, new)
+
+- **Trigger:** "We just set up a marketing organization and do not know where to start." "We want to introduce brand management but nobody has done it." "I was just appointed marketing head and want a sounding board." "We need a second opinion on our marketing organization."
+- **Not C14:** a training program or curriculum for the team (C15, Row 10C); solo capacity overload (Row 2A, C1 Stage 0S first).
+- **Ordered stages:**
+  0. **Entry and intake:** RouteRecord with matched_row 10B; corporate-marketing-intake when team, role, or budget facts are thin.
+  1. **Stage 1, maturity assessment (shared entry with C15):** marketing-capability-maturity-assessment. If the binding need is capability building or training, move to C15 Stage 2 (E13) without rerunning the assessment.
+  2. **Stage 2, operating model:** marketing-organization-operating-model-design sets roles, decision rights, interfaces with sales, product, and management, and treats marketing spend as investment.
+  3. **Stage 3, brand management system:** brand-management-role-and-process-design sets the brand manager role, annual cycle, ownership, handover rules, and the Brand Decision History Log.
+  4. **Stage 4, leader advisory:** marketing-leader-advisory-brief prepares the decision memo, options, sounding-board questions, and second-opinion checklist.
+  5. **Stage 5, development:** marketer-development-plan (Stage 5), then brand-management-skill-transfer-plan (Stage 5b). Development that needs a formal curriculum hands to C15 Stage 2.
+  6. **Stage 6, decision and commitment:** rapid-daci-decision-roles -> boss-agreement-kit -> owner approval -> decision-journal-and-kill-criteria.
+- **Exit gate:** MarketingOrganizationPack: maturity record, operating model, brand management system, leader advisory brief, development and skill transfer plans, owner approval, journal entry.
+- **Next-chain handoff:** C15 for curriculum delivery; C11 at the review date (E15); C1 Stage 0S when solo capacity is the binding limit (E12). Executive decks follow Section 4A.2.
+
+### Chain 15: Marketing Capability Building and Training Program Design (v5, new)
+
+- **Trigger:** "We need to train our marketing team." "We want our people to learn new business development." "Our team should be able to run brand strategy itself."
+- **Not C15:** organization or operating model design (C14, Row 10B); producing owned content itself (C6, Row 11).
+- **Ordered stages:**
+  0. **Entry and intake:** RouteRecord with matched_row 10C; corporate-marketing-intake for learner, goal, and schedule facts when thin.
+  1. **Stage 1, shared entry with C14:** marketing-capability-maturity-assessment, the shared Stage 1 entry of C14 and C15. If the binding need is organization design, move to C14 Stage 2 (E13). A case arriving from C14 Stage 1 or from marketer-development-plan reuses the existing maturity record.
+  2. **Stage 2, curriculum:** capability-curriculum-design sets outcomes, phases, sessions, and practice tasks on the company's own brand themes.
+  3. **Stage 3, practice materials:** practice-exercise-and-feedback-kit builds exercises, model answers, and feedback rubrics. Revision loop stop rule with Stage 2: at most 2 passes, then escalate to the program owner.
+  4. **Stage 4, topic modules (conditional, as needed):** employer-brand-and-recruiting-story (Stage 4a), sns-pr-program-design (Stage 4b, which hands SNS PR packets to the social execution output suite), agency-upstream-capability-curriculum (Stage 4c), brief-response-proposal-practice (Stage 4d).
+  5. **Stage 5, administration support and commitment:** training-subsidy-document-checklist prepares the document list only; official eligibility checks and filing stay human. Owner approval; decision-journal-and-kill-criteria.
+- **Live instruction boundary:** live teaching, coaching, and feedback on participant work stay human-led.
+- **Exit gate:** CapabilityProgramPack: maturity record, curriculum, practice kit, selected topic modules, subsidy document checklist, owner approval, journal entry.
+- **Next-chain handoff:** C11 for evaluation at the review date (E15); C14 when organization design is the binding need; C6 or C5 through the social execution output suite for SNS PR execution.
+
+## 4A. Cross-cutting output suites (v5)
+
+These suites are not chains. The router never routes a case to a suite. A chain stage calls the suite, and the suite returns its checked output to that stage.
+
+### 4A.1 Social execution output suite (5 skills)
+
+| Skill | Role | Where called |
+|---|---|---|
+| social-execution-packet-spec | Shared packet specification: packet ID, chain and stage, platform, track (copy, image_carousel, short_video), brand-lock invariants | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
+| social-native-post-and-caption-writing | Track A: native Japanese social posts and captions, series variation audit | C5 Stage 4 and 6, C6 Stage 9 |
+| social-image-and-carousel-packet | Track B: banners, single images, carousels, covers, thumbnails; text-free plate plus real-text layer | C5 Stage 6, C6 Stage 9 |
+| short-form-vertical-video-packet | Track C: 6 to 30 second 9:16 video packet; upstream inputs communication-design-for-video, product-video-plan, storyboard-and-shot-list | C5 Stages 4 to 6, C6 Stage 9 |
+| generated-asset-acceptance-check | Acceptance gate for Tracks B and C (HOLD > FIX > PASS) | C5 Stage 6 and Stage 8, C6 Stage 9 |
+
+- **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model), C5 Stages 4 and 5, C6 Stage 8.
+- **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
+- **Tracks B and C QA:** builder -> generated-asset-acceptance-check -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
+- **C6 Stage 9 queue:** weekly-social-content-loop supplies the weekly slot plan before packet assembly; after owner approval, cleared items go to scheduled-queue-qa.
+- **Language rule:** native Japanese copy QA uses line-editing-ja and fact-checking-ja (Japanese writing branch, merge before or with the suite). The English-scoped pair is reserved for English written by Japanese writers.
+
+### 4A.2 Universal executive slide deck pair (2 skills)
+
+| Skill | Role |
+|---|---|
+| corporate-slide-deck-architecture-and-design | Designs the logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing deck |
+| readable-slide-design-check | Paired acceptance gate (PASS / FIX / HOLD; a Markdown-only packet can receive logic pass with visual check pending) |
+
+- **Universal handoff sources:** one-page-memo (locked Field 9 memo), ficc-strategy-quadrant (locked text output), boss-agreement-kit, and corporate-managing-up-and-alignment. presenting-results and sales-marketing-handoff-alignment are optional inbound sources.
+- **Order:** locked source -> corporate-slide-deck-architecture-and-design -> readable-slide-design-check -> executive or ringi distribution.
+- **Readiness rule:** only a locked one-page-memo whose readiness verdict is READY FOR DECISION MEETING or READY FOR BOSS-AGREEMENT-KIT ATTACHMENT becomes a formal deck. A provisional preview or HOLD memo yields only a bannered provisional deck skeleton, and formal ringi use waits for memo lock.
+- **Chain placement:** C1 decision exit (post-approval), C9 approval and negotiation gate, C11 results and budget defense. C13, C14, and C15 use the same pair whenever their exit packs go to an executive meeting as slides.
+
+## 5. Coverage check
+
+| In-house corporate marketer problem | Route |
+|---|---|
+| Live incident with a days-level deadline | C10 (R1, row 1) |
+| Overloaded solo, 兼務, or 1 to 2 person marketer with 3 or more competing tasks | C1 Stage 0S solo-marketer-capacity-triage (Row 2A), before Confused decomposition and full intake |
+| Tangled bundle of sub-problems | DECOMPOSE (row 2), then per component |
+| Too few facts to diagnose, corporate | INTAKE FIRST (corporate-marketing-intake), re-enter R3 |
+| Too few facts to diagnose, local small business | INTAKE FIRST (little-data-intake), re-enter R3 |
+| More marketing would harm the business | STOP |
+| Reading results of a running change | C11 |
+| External proposal or quote | C9 |
+| Price, discount, tiering, packaging, margin | C8 |
+| Churn, renewal, repeat, upsell | C7 |
+| New product, segment, or market | C4 |
+| Positioning, brand definition, architecture | C2 |
+| Owned media, SEO, AI answers, social distribution | C6 |
+| Lead, conversion, pipeline, landing page | C3 |
+| Campaign, creative, paid media | C5 |
+| Unknown cause, recurring problem, strategy request | C1 |
+| Internal marketing AI adoption, AI guidelines or rules, AI output-quality system | C12 (row 6A) |
+| External AI-vendor contract, quote, or proposal audit | C9 (row 6) |
+| One article that sounds AI-written | C6 (row 11) |
+| Internal brand, purpose, or vision not reaching employees | C13 (row 10A) |
+| Marketing organization, brand management system, or leader advisory | C14 (row 10B) |
+| Marketing capability building, training program, or subsidy document preparation | C15 (row 10C) |
+| Executive or ringi slide deck after a locked memo or approval | Not a route: the owning chain hands the locked source to corporate-slide-deck-architecture-and-design, then readable-slide-design-check |
+| Social posts, images, carousels, or short vertical video inside a campaign or content plan | Not a route: C5 Stage 6 or C6 Stage 9 calls the social execution output suite |
+
+## 6. Chain Verification Protocol (unchanged from v1, with one clarification)
+
+Status values: **Unverified**, **Meta-Audited** (V1 and V2 passed), **Dry-Run Verified** (V1, V2, V3 passed), **Production Ready** (Dry-Run Verified and every skill on the path merged to main).
+
+- **V1:** meta-process-rebuild v1.1.0 Step 0 skill gate and Steps 1 to 5.
+- **V2:** every adjacent pair has a HandoffContract (Section 7.1); upstream fields satisfy downstream inputs; reject routes are named and have a supplier.
+- **V3:** run the chain end to end from the router on its Section 8 scenario. Pass conditions: router selects the intended chain; every stage loads and executes its named skill with slug and version; every handoff passes; exit artifact matches the exit gate and the next chain is named; aid_doc_check.py v2.0 exits 0; no [MISSING] or [PLANNED] skill on the path.
+- **Clarification:** a dry-run scenario that supplies no records may add a fact return packet, provided the packet is labelled as test-case data and is never presented as a real company's records. The packet tests the intake return loop; it does not replace a later run on real records.
+
+## 7. Contracts
+
+### 7.1 Contract schema (unchanged)
+
+~~~
+HandoffContract
+  chain_id: C1..C15
+  from_stage: stage number and skill slug
+  to_stage: stage number and skill slug
+  output_artifact: name
+  output_fields: list of required fields the upstream stage must produce
+  input_required: list of fields the downstream skill needs
+  acceptance_check: rule that decides the handoff passes
+  reject_route: where the work returns if the check fails
+  owner_gate: owner decision required before the next stage, or none
+~~~
+
+### 7.2 Chain-level contracts (entry and exit)
+
+| Chain | Entry artifact (required fields) | Exit artifact (required fields) | Hands to |
+|---|---|---|---|
+| C1 | RouteRecord (problem_as_stated, facts, cynefin_domain, confused_components, binding_level, signals, matched_row, stage_0s_required), plus intake fact sheet when R3 ran, plus SoloMarketerCapacityRecord when Stage 0S ran | StrategyDecisionRecord (root_problem, governing_assumption, leverage_level, market_diagnosis, strategy_kernel, decision_roles, risk_economics_record, dq_verdict, owner_approval, journal_entry, kill_criteria) | C2 to C8 or C13 to C15 by intervention area, or C11; executive deck through Section 4A.2 |
+| C2 | StrategyDecisionRecord or RouteRecord with brand problem known, buyer and reputation evidence | BrandDefinitionPack (holotype_sheet, holotype_check, positioning_statement, mantra, parity_difference, architecture, entry_points, journal_entry) | C5, C6, C11 |
+| C3 | RouteRecord with funnel problem known, trusted step numbers | BottleneckReport (binding_step, evidence, fix_spec, test_plan, measure, kill_criteria) | C11, C8 |
+| C4 | RouteRecord with new offer, adjacency facts | LaunchDecisionMemo (demand_evidence, validation_result, economics, pr_faq, dq_verdict, owner_approval, rollback_plan, kill_criteria) | C5, C6, C11 |
+| C5 | Approved strategy hand (decision line, perceptions, gap, approval) | CampaignPack (brief, plan_layer, tested_creative, finished_assets, budget, media_plan, launch_record, journal_entry) | C11 |
+| C6 | Approved strategy, audience, voice inputs, baseline demand | ContentEnginePack (content_types, voice_system, calendar, checked_articles, distribution_set, measures, journal_entry) | C11 |
+| C7 | Customer and renewal records, L5 confirmed | RetentionPlan (segments, churn_causes, cohort_payback, loop_design, renewal_pack, dq_verdict, owner_approval, journal_entry) | C11, C8 |
+| C8 | Price and discount data, cost data, L2 confirmed | PricingDecisionRecord (leakage_map, price_range, tier_design, economics, dq_verdict, rollback_plan, owner_approval, kill_criteria) | C5, C6, C11 |
+| C9 | Proposal or quote, owner's strategy statement | AuditVerdict (verdict, question_list, budget_reading, mandate, dq_verdict, internal_case, owner_decision, journal_entry) | C5, C1, C11 |
+| C10 | Incident facts (may be unconfirmed), time limit, paused_chain | ResponseRecord (event_class, statement_or_silence, approver, competitive_response, post_mortem, rule_changed) | Paused chain, C1 |
+| C11 | Pre-launch observables, results data, Commitment Record | ResultsReport (results_vs_expected, limits, journal_comparison, iteration_decision, owner_approval) | Originating chain, C1 |
+| C12 | RouteRecord with matched_row 6A, current AI use and rules facts (intake fact sheet when Stage 0 ran) | AIAdoptionGovernancePack (readiness_record, approved_guideline, disclosure_rules, governance_mandate, owner_approval, output_quality_standard, checked_sample_set, journal_entry, kill_criteria, refresh_log_ref) | C11, C6, C1 |
+| C13 | RouteRecord with matched_row 10A, purpose, department mission, and employee understanding facts (intake fact sheet when thin) | InternalBrandAlignmentPack (alignment_gap_map, checked_purpose_statement, workshop_kit, narrative_credo_record, penetration_program, measurement_grid, owner_approval, journal_entry) | C11, C2, C5 |
+| C14 | RouteRecord with matched_row 10B, team, role, and budget facts (intake fact sheet when thin) | MarketingOrganizationPack (maturity_record, operating_model, brand_management_system, leader_advisory_brief, development_plan, skill_transfer_plan, owner_approval, journal_entry) | C15, C11, C1 Stage 0S |
+| C15 | RouteRecord with matched_row 10C or E13 from C14, learner, goal, and schedule facts, maturity record when already run | CapabilityProgramPack (maturity_record, curriculum, practice_kit, topic_modules, subsidy_document_checklist, owner_approval, journal_entry) | C11, C14, social execution output suite |
+
+### 7.3 Stage-level contracts for Chain 1 (matched to workflow-strategy v0.4.0 and front-door-triage v0.2.0)
+
+| # | From | To | Output artifact and fields | Acceptance check | Reject route |
+|---|---|---|---|---|---|
+| C1-01 | R0 Record | R1 Crisis screen | Case record (problem_as_stated, organization_type, facts) | Request recorded in requester's words; facts marked | Back to requester |
+| C1-02 | R1 Crisis screen | R2 cynefin-problem-routing | Crisis verdict | Not a live days-level incident | C10 |
+| C1-03 | R2 cynefin-problem-routing | R3 Thin-facts gate (Confused row) | DomainRecord (domain, confused_components, probe_first flag, reclassification signal) | Domain recorded; if Confused, components listed and marked as one problem or several layers | Several layers: re-enter R0 per component. Chaotic: C10 |
+| C1-04 | R3 Thin-facts gate | corporate-marketing-intake | intake_return_facts list, intake_skill = corporate-marketing-intake | Corporate case; minimum facts named | none |
+| C1-05 | corporate-marketing-intake | R3 re-entry | Intake fact sheet (Fields 1 to 6, readiness verdict) | Verdict READY FOR ROUTING or READY WITH PROVISIONAL GAPS; every figure sourced | TOO THIN: stay held at R3 with return list |
+| C1-06 | R3 re-entry | R4 constraint-closest-to-sales + problem-framing | Returned facts, re-read domain | Facts sufficient for diagnosis without guessing | Back to corporate-marketing-intake |
+| C1-07 | R4 | R5 Harm check | binding_level with certainty, scope lock | Seven levels inspected in order | Back to R4 |
+| C1-08 | R5 Harm check | R6 Measurement check | Harm verdict | No harm from added activity | STOP |
+| C1-09 | R6 Measurement check | R7 Routing table | Measurement verdict | Not a running change with unread result | C11 |
+| C1-10 | R7 Routing table | R8 RouteRecord | chain_id, matched_row, signals | Exactly one chain; C1 by row 14 for an unclear root problem | Back to R7 |
+| C1-10S | R8 RouteRecord (matched_row 2A) | C1 Stage 0S solo-marketer-capacity-triage | RouteRecord with stage_0s_required true, requester role, competing tasks | Solo, 兼務, or 1 to 2 person team with 3 or more competing tasks under overload; not a live crisis | Not overload: continue normal C1 entry. Strict vendor quote audit with no capacity bottleneck: C9 |
+| C1-11S | C1 Stage 0S solo-marketer-capacity-triage | R3 thin-facts gate, C1 Stage 0, or the specialist chain named by the Stage 0S record | SoloMarketerCapacityRecord (capacity inventory, binding bottleneck, stop-doing and defer list, core versus context split, reporting cadence, verdict) | Stop-doing list and capacity cap set; exactly one verdict | RETURN TO STAGE 0: C1 Stage 0. Facts still thin: corporate-marketing-intake |
+| C1-11 | R8 RouteRecord | C1 Pre-Stage 0 cynefin-problem-routing (re-read) | RouteRecord + intake fact sheet | Domain re-read on returned facts; components classified | Back to R2 |
+| C1-12 | Pre-Stage 0 cynefin re-read | problem-framing + evidence intake | DomainRecord (classified domain, component classes) | Domain Clear or Complicated, or Complex with probes done | Complex: probes first. Confused: corporate-marketing-intake |
+| C1-13 | problem-framing + evidence intake | Stage 0 current-reality-tree | ProblemFrame (problem, not_problem, solved_when, scope) + evidence ledger | Scope stated; evidence labelled observed, inference, or hypothesis | Back to corporate-marketing-intake |
+| C1-14 | current-reality-tree | double-loop-learning | RootCauseSet (undesirable_effects, if_then_links, converging branches, root_causes) | 1 or 2 root causes with evidenced links | corporate-marketing-intake pulls more effects, returns to current-reality-tree |
+| C1-15 | double-loop-learning | meadows-leverage-points | GoverningVariableSet (variables, assumption verdict, rewritten_rule) | Governing assumption tested with primary evidence | corporate-marketing-intake or research-protocol, returns to double-loop-learning |
+| C1-16 | meadows-leverage-points | Market Reality Bridge | InterventionChoice (level, reason, stronger intervention) | Intervention level matches the root problem; Stage 0 exit verified | Back to double-loop-learning |
+| C1-17 | Market Reality Bridge | Stage 1 ficc-strategy-quadrant | MarketDiagnosis (job and rivals, substitutes, binding level, competitive curve, industry, commercial reality) | Market diagnosis supplied with sources | corporate-marketing-intake, returns to the bridge |
+| C1-18 | ficc-strategy-quadrant | kernel-of-strategy and/or playing-to-win | QuadrantStrategy (four boxes, arrows, audit) | Quadrant complete on verified diagnosis | Back to Stage 0 or bridge |
+| C1-19 | Strategy substance | proact-decision-making | StrategyKernel (diagnosis, guiding_policy, actions, where_to_play, how_to_win) | Kernel coherent | Back to strategy substance |
+| C1-20 | proact-decision-making | rapid-daci-decision-roles | DecisionBuild (objectives, alternatives, consequences, tradeoffs, chosen alternative) | At least 2 real alternatives including continue as is | Back to proact-decision-making |
+| C1-21 | rapid-daci-decision-roles | Risk and Economics Gate | DecisionRoles (recommend, agree, input, decide, perform) | One decider named | Owner names decider |
+| C1-22 | Risk and Economics Gate (pre-mortem, unit economics, scenario-planning, rollback) | Stage 2 strategic-decision-check | RiskEconomicsRecord (failure_reasons, plan_changes, warning_signs, load_bearing_assumptions, unit_economics, rollback) | Failure modes, assumptions, and economics supplied | Back to decision build, or corporate-marketing-intake for missing figures |
+| C1-23 | strategic-decision-check | Owner Approval Gate | DQVerdict (six elements, weakest element, verdict) | Verdict set by weakest element; ready to commit, or the owner decides on a named condition | Back to the failing element |
+| C1-24 | Owner Approval Gate | decision-journal-and-kill-criteria | OwnerApproval (decision, approver, date) | Approval recorded by the named decider | Hold; no journal commitment entry without approval |
+| C1-25 | decision-journal-and-kill-criteria | Next-chain handoff | JournalEntry (prediction, assumptions, confidence, leading indicators, review_date, kill_criteria) | All commitment fields filled; review date fixed | Back to journal |
+| C1-26 | Next-chain handoff | Specialist chain or C11 | StrategyDecisionRecord complete | Exit artifact matches Section 7.2; next chain named | Back to Stage 2 |
+
+Post-decision loop (after launch, outside the commitment path): C11 journal review -> workflow-iteration -> if a governing assumption broke or a kill criterion fired, return to Stage 0 double-loop-learning with the broken assumption and evidence attached.
+
+### 7.4 Stage-level contracts for Chain 12 (v4)
+
+| # | From | To | Output artifact and fields | Acceptance check | Reject route |
+|---|---|---|---|---|---|
+| C12-01 | R8 RouteRecord (row 6A) | Stage 0 entry | RouteRecord (problem_as_stated, organization_type, facts, signals) | Internal corporate case; not a pure external AI-vendor audit; not single-article editorial work | External audit: C9. Single article: C6. Crisis: C10 |
+| C12-02 | Stage 0 entry | corporate-marketing-intake (only when facts are thin) | intake_return_facts list | Thin facts named; otherwise skip to Stage 1 | none |
+| C12-03 | corporate-marketing-intake | Stage 0 re-entry | Intake fact sheet (current AI tools, users, outputs, existing rules, incidents, approval owners, readiness verdict) | READY FOR ROUTING or READY WITH PROVISIONAL GAPS | TOO THIN: stay held with return list |
+| C12-04 | Stage 0 | Stage 1 marketing-ai-adoption-readiness | Case facts sufficient for readiness assessment | No guess needed about current AI use or team tasks | Back to corporate-marketing-intake |
+| C12-05 | Stage 1 marketing-ai-adoption-readiness | Stage 2 corporate-ai-marketing-guidelines | AI Adoption Readiness Record (candidate_tasks, human_only_tasks, adoption_challenges, data_risks, readiness_verdict) | Every candidate task has an evidence status; risks named | Back to Stage 0 intake for missing facts |
+| C12-06 | Stage 2 corporate-ai-marketing-guidelines + platform-disclosure-rules | Stage 3 rapid-daci-decision-roles + boss-agreement-kit | Draft AI Marketing Guideline (permitted_uses, prohibited_uses, data_rules, human_review_duties, approved_tools, incident_handling, disclosure_rules) | Every readiness risk has a rule; disclosure duties checked | Back to Stage 2 |
+| C12-07 | Stage 3 roles and mandate lock | Owner Approval Gate | Governance Mandate (decider, approver, driver, rollout_scope, red_lines, review_duties) | One decider named; mandate locked before any rollout | Owner names decider |
+| C12-08 | Owner Approval Gate | decision-journal-and-kill-criteria, then Stage 4 | OwnerApproval (guideline version, rollout scope, approver, date) | Approval recorded by the named decider | Hold; no rollout and no journal commitment without approval |
+| C12-09 | Stage 4 ai-output-quality-and-voice-control | Stage 5 stop-ai-slop-jp | AI Output Quality Standard (voice_reference, banned_patterns, review_points, thresholds_by_content_type, sample_set) | Standard consistent with the approved guideline; samples named | Back to Stage 3 if the standard conflicts with the locked mandate |
+| C12-10 | Stage 5 stop-ai-slop-jp | line-editing-ja | Sample set with AI-sounding patterns removed | No banned pattern remains | Back to stop-ai-slop-jp |
+| C12-11 | line-editing-ja | fact-checking-ja | Line-edited sample set | Edits keep meaning; writer can defend each sentence | Back to line-editing-ja |
+| C12-12 | fact-checking-ja | publishing-qa | Fact-check ledger (VERIFIED, UNVERIFIED, REMOVED per claim) | No unverified claim left unmarked | Back to Stage 4 or the sample author |
+| C12-13 | publishing-qa | Stage 6 exit | Checked Sample Set (pass record per sample) | Every sample passes the quality standard and publishing gate | Failed samples return to Stage 4 to tighten the standard |
+| C12-14 | Stage 6 exit | C11, C6, or C1 | AIAdoptionGovernancePack complete | Exit artifact matches Section 7.2; next chain named | Back to Stage 6 |
+| C12-R | Living-Chain Refresh Protocol (Monday 9:00 AM JST) | C12 skills and shared checks | C12 Refresh Log (finding, source, date, verdict) | Every SKILL UPDATE REQUIRED or NEW SKILL REQUIRED verdict has a skill update started | Case held at the affected stage until the skill is current |
+
+### 7.5 Stage-level contracts for Chains 13 to 15 (v5)
+
+| # | From | To | Output artifact and fields | Acceptance check | Reject route |
+|---|---|---|---|---|---|
+| C13-01 | R8 RouteRecord (row 10A) | Stage 1 internal-brand-alignment-diagnosis | RouteRecord, intake fact sheet when thin | Internal alignment problem; not external positioning | External positioning: C2 |
+| C13-02 | Stage 1 internal-brand-alignment-diagnosis | Stage 2a brand-purpose-and-vision-design | Alignment Gap Map (purpose_gaps, department_gaps, behavior_gaps, top3_interventions, assumption_ledger) | Gaps evidenced or marked provisional | corporate-marketing-intake for missing facts |
+| C13-03 | Stage 2a brand-purpose-and-vision-design | Stage 2b purpose-statement-validity-check | Purpose and vision options (heritage, strengths, aspiration, stakeholder recognition) | At least 2 differentiated options | Back to Stage 2a |
+| C13-04 | Stage 2b purpose-statement-validity-check | Stage 3 stakeholder-workshop-design-kit | Validity verdict (合格 / 要修正 / 保留) with rewrites | 合格, or owner decision after 2 revision passes | 要修正: back to Stage 2a (max 2 passes) |
+| C13-05 | Stage 3 stakeholder-workshop-design-kit | Stage 4 employee-narrative-interview-and-credo | Workshop kit and synthesis | Agenda, prompts, and synthesis template complete | Back to Stage 3 |
+| C13-06 | Stage 4 employee-narrative-interview-and-credo | Stage 5 purpose-penetration-program-design | Narrative synthesis and credo draft | Narratives sourced or marked provisional; no invented quotes | Back to Stage 4 |
+| C13-07 | Stage 5 purpose-penetration-program-design | Stage 6 internal-brand-penetration-measurement | Penetration program (stages, measures, 1on1 prompts, evangelist plan) | Each stage has an observable measure | Back to Stage 5 |
+| C13-08 | Stage 6 internal-brand-penetration-measurement | Owner approval, journal, exit | InternalBrandAlignmentPack | Exit artifact matches Section 7.2; next chain named | Back to Stage 6 |
+| C14-01 | R8 RouteRecord (row 10B) | Stage 1 marketing-capability-maturity-assessment | RouteRecord, intake fact sheet when thin | Organization, brand management, or leader advisory problem | Training program: C15. Solo overload: Row 2A |
+| C14-02 | Stage 1 marketing-capability-maturity-assessment | Stage 2 marketing-organization-operating-model-design, or C15 Stage 2 | Maturity record (level, gaps, 90-day plan) | Binding need named: organization (C14) or capability (C15) | Capability need: E13 to C15 Stage 2 |
+| C14-03 | Stage 2 marketing-organization-operating-model-design | Stage 3 brand-management-role-and-process-design | Operating model (roles, decision rights, interfaces, investment buckets) | Decision rights and interfaces named | Back to Stage 2 |
+| C14-04 | Stage 3 brand-management-role-and-process-design | Stage 4 marketing-leader-advisory-brief | Brand management system (role, annual cycle, handover rules, decision history log) | Handover and continuity rules present | Back to Stage 3 |
+| C14-05 | Stage 4 marketing-leader-advisory-brief | Stage 5 marketer-development-plan | Leader advisory brief (options, questions, blind-spot checks) | Options and questions supplied | Back to Stage 4 |
+| C14-06 | Stage 5 marketer-development-plan and Stage 5b brand-management-skill-transfer-plan | Stage 6 decision and commitment | Development plan and skill transfer plan | Graduation gates observable | Back to Stage 5; formal curriculum to C15 Stage 2 |
+| C14-07 | Stage 6 rapid-daci-decision-roles, boss-agreement-kit, owner approval, decision-journal-and-kill-criteria | Exit | MarketingOrganizationPack | Exit artifact matches Section 7.2; next chain named | Hold without owner approval |
+| C15-01 | R8 RouteRecord (row 10C) or E13 from C14 | Stage 1 marketing-capability-maturity-assessment (shared with C14) | RouteRecord, learner and goal facts, existing maturity record when present | Capability or training problem | Organization need: E13 to C14 Stage 2 |
+| C15-02 | Stage 1 marketing-capability-maturity-assessment | Stage 2 capability-curriculum-design | Maturity record and needs | Learners, goals, and gaps named or provisional | corporate-marketing-intake |
+| C15-03 | Stage 2 capability-curriculum-design | Stage 3 practice-exercise-and-feedback-kit | Curriculum (outcomes, phases, sessions, practice tasks) | Practice share and pre-work limits respected | Back to Stage 2 (max 2 passes) |
+| C15-04 | Stage 3 practice-exercise-and-feedback-kit | Stage 4 topic modules (conditional) or Stage 5 | Practice kit (exercises, model answers, rubrics) | Rubrics objective | Back to Stage 3 |
+| C15-05 | Stage 4 modules | Stage 5 training-subsidy-document-checklist | Selected topic modules | Each module tied to a curriculum outcome | Back to Stage 2 |
+| C15-06 | Stage 5 training-subsidy-document-checklist | Owner approval, journal, exit | CapabilityProgramPack | Statutory items marked for official confirmation; filing stays human | Back to Stage 5 |
+
+## 8. Dry-run test scenarios
+
+The eleven v1 scenarios are unchanged. Expected router results are restated against the v2 routing table (Section 2.3). v4 adds the C12 scenario. v5 adds the Row 2A scenario and the C13, C14, and C15 scenarios.
+
+| Chain | Scenario (short) | Expected router result |
+|---|---|---|
+| C1 | B2B frozen prepared foods, sales down 3 quarters, three fixes faded, strategy rebuild requested | R2 Confused (thin cause evidence), R3 INTAKE FIRST to corporate-marketing-intake; after returned facts, row 14, C1 |
+| C2 | Software firm with three brand names after acquisitions | Row 10, C2 |
+| C3 | Industrial equipment, inquiries down 40 percent, page redesigned twice, sales agrees the issue is inquiry capture | Row 14, C1 by the repeat-fix tie-break (page redesigned twice, no logged C1 clearance); then E10 returns the case to C3 Stage 1 if C1 confirms the root problem is strictly conversion execution and logs a C1 clearance |
+| C4 | Staffing firm weighing a new subscription for small businesses | Row 9, C4 |
+| C5 | Housing equipment maker, strategy approved, campaign to build | Row 13, C5 |
+| C6 | SaaS firm, owned media flat, strategy and readers decided | Row 11, C6 |
+| C7 | B2B cloud service, renewal rate down 8 points | Row 8, C7 |
+| C8 | Office supplies maker, distributor discounts growing | Row 7, C8 |
+| C9 | Chemical maker, agency proposal claiming inquiries double | Row 6, C9 |
+| C10 | Food maker, foreign-object post spreading, facts unconfirmed | R1 crisis screen, row 1, C10 |
+| C11 | Medical device maker, search ads and white paper one month in | Row 5, C11 |
+| C12 | Industrial parts maker, marketing team started using generative AI for drafts, no company AI guideline, drafts sound AI-written, internal facts supplied | Row 6A, C12 (S5 internal; not an external vendor audit, not one article). Boundary checks: an AI tool vendor quote to audit routes to C9 at Row 6; one AI-drafted Note article to fix routes to C6 at Row 11 |
+| C1 Stage 0S (Row 2A) | Solo 兼務 marketer juggling social posts, a landing page refresh, an agency quote, and an executive deck 30 minutes before a meeting | R1 no crisis; R2 overload pre-check fires; Row 2A; C1 Stage 0S solo-marketer-capacity-triage before Confused decomposition and before full intake |
+| C13 | Manufacturer, 500 employees, company philosophy not reaching employees, departments describe the brand differently, no recent survey | Row 10A, C13 |
+| C14 | Traditional firm, 3-person marketing team moved from sales, newly appointed marketing manager asks how to organize marketing and brand management | Row 10B, C14, starting at shared Stage 1 marketing-capability-maturity-assessment |
+| C15 | Marketing manager and HR development co-lead plan a 3-month applied marketing training program with subsidy document preparation | Row 10C, C15, shared Stage 1 marketing-capability-maturity-assessment, then capability-curriculum-design |
+
+## 9. Verification Matrix
+
+| Object | V1 Structural audit | V2 Contract check | V3 Dry-run | Status | Remaining items |
+|---|---|---|---|---|---|
+| Router | v2 order implemented in front-door-triage v0.2.0; v0.2.1 patched RTR-V3-001 to RTR-V3-006 | front-door-triage v0.3.2 carries Row 2A and Row 6A | Router scenarios run separately | Branch only; Rows 10A to 10C not yet in front-door-triage | Add Rows 10A to 10C and C13 to C15 boundary rules to front-door-triage; merge |
+| C1 | Patched in workflow-strategy v0.4.0 | Section 7.3 matches v0.4.0 | V3 rerun passed 26 of 26 | Dry-Run Verified on branch versions | Merge |
+| C2 | v1 weak links closed in v2 sequence | v2 gaps closed by positioning-conflict-resolution | V3 on v2: 20 of 20 Pass | Dry-Run Verified on branch versions | Merge; boss-agreement-kit v1.0.0 on the C7 to C11 branch |
+| C3 | v1 weak links closed by built skills | Return rule E10 added in v3 | v2 run NOT PASS (repeat-fix deadlock); v3 rerun recorded separately | See C3 to C5 reverification record | Merge |
+| C4 | v1 weak links closed by built skills | Order fixed in v3 | v2 run NOT PASS (2 Partial); v3 rerun recorded separately | See C3 to C5 reverification record | Merge |
+| C5 | v1 weak links closed by built skills and written rule | Brief rule and economics wiring fixed in v3 | v2 run NOT PASS (2 Partial); v3 rerun recorded separately | See C3 to C5 reverification record | Merge |
+| C6 | v1 weak links | v2 sequence with built skills | Reported separately | See router and C6 verification | Merge |
+| C7 | v2 sequence | Reported separately | Final sign-off at 3cf20b6: PASS | C7-V3-002 closed by client-health-monitoring v0.2.1 Mode 2 | Merge |
+| C8 | v2 sequence | Stage 3 fallback placed in v3 | Reported separately | Branch only | Merge |
+| C9 | v2 sequence | Order fixed in v3 | Final sign-off at 3cf20b6: PASS | C9-V3-002 and C9-V3-R02 closed by quote-and-proposal-audit v0.1.7 Vendor Claim Verification Record | Merge |
+| C10 | v2 sequence | Order fixed in v3 | Reported separately | paused_chain handoff (C10-V3-002) open in skills | Merge |
+| C11 | v2 sequence | Reported separately | Reported separately | E5 to E7 label (C11-V3-001) open in skill | Merge |
+| C12 | Run after v4 | Section 7.4 written in v4; Stage 5 QA slugs corrected to native Japanese in v5 | Passed in library verification after v4 | Branch only | Merge, with the Japanese writing branch for line-editing-ja and fact-checking-ja |
+| C13 | PASS | CONDITIONAL PASS (polish items open in skills) | PASS | V4 PASS 25.5 / 30; branch only | Merge; router rows 10A added here |
+| C14 | PASS | CONDITIONAL PASS (polish items open in skills) | PASS | V4 PASS 26.0 / 30; branch only | Merge; router row 10B added here |
+| C15 | PASS | CONDITIONAL PASS (shared Stage 1 note open in skills) | PASS | V4 PASS 24.5 / 30; branch only | Merge; router row 10C and shared Stage 1 entry added here |
+| Social execution output suite | PASS | CONDITIONAL PASS (external router placement) | PASS | Branch only | Merge order: Japanese writing branch and C12 before or with the suite; placement added here |
+| Universal slide deck pair | PASS | CONDITIONAL PASS (external router wiring) | PASS | V4 PASS; branch only | Wiring added here (Section 4A.2) |
+
+## 10. Skill status across the spectrum
+
+| Skill or capability | Status at inspection | Where used |
+|---|---|---|
+| front-door-triage v0.2.1 | Patched, router skill branch only (78b8519) | Router |
+| corporate-marketing-intake v1.0.0 | Built, branch only | Router R3, C1 evidence return |
+| cynefin-problem-routing v1.0.0 | Built, branch only (4f78747) | Router R2, C1, C10 |
+| decision-journal-and-kill-criteria v1.0.0 | Built, branch only (4f78747) | C1 to C9, C11 |
+| content-type-optimizer, article-outline-ja, seo-writing-ja v1.0.0 | Built, branch only | C6 |
+| voice-system-builder, line-editing-ja, fact-checking-ja, framework-explainer-ja v1.0.0 | Branch only | C6, C10 |
+| positioning-conflict-resolution v1.0.0 | Built, C2 to C5 branch | C2 |
+| funnel-measurement-trust-check v1.0.1 | Built, patched on C2 to C5 branch (b27d012) | C3 |
+| landing-page-conversion-diagnosis v1.0.1 | Upgraded and patched, C2 to C5 branch (b27d012) | C3 |
+| landing-page-section-blueprint v1.0.1 | Upgraded and patched, C2 to C5 branch (b27d012) | C3 |
+| discovery-synthesis-and-validation v1.0.0 | Built, C2 to C5 branch | C4 |
+| validate-before-building v1.0.0 | Upgraded, C2 to C5 branch | C4 |
+| Brief Reconciliation Rule | Written into C5 stage 2 (chain rule, not a skill) | C5 |
+| unit-economics-cac-roas-backwards v1.0.0 | Upgraded, C2 to C5 branch | C5, C4, C8 |
+| weekly-creative-review-loop v1.0.0 | Upgraded, C2 to C5 branch | C5 |
+| churn-cause-diagnosis v1.0.0 | Built, C7 to C11 branch | C7 |
+| three-part-retention-loop, four-email-win-back-sequence v1.0.0 | Upgraded, C7 to C11 branch | C7 |
+| client-health-monitoring v0.2.1 Mode 2 (Corporate Account Health Portfolio View) | Built, C7 to C11 branch (3cf20b6); C7-V3-002 closed | C7 |
+| two-stage-price-tiered-lineup, single-item-and-bundle-pricing v1.0.0 | Upgraded, C7 to C11 branch; Thin-Data Pricing Fallback Protocol embedded in single-item-and-bundle-pricing | C8 |
+| profit-per-owner-hour-plowhorse-check v0.1.2 | Not promoted; not on the C8 path | none on C8 path |
+| Corporate B2B offer and packaging | Covered by single-item-and-bundle-pricing v1.0.0 corporate mapping | C8 |
+| boss-agreement-kit v1.0.0 | Upgraded, C7 to C11 branch | C2, C4, C5, C8, C9 |
+| Vendor Claim Verification Record (quote-and-proposal-audit v0.1.7) | Built, C7 to C11 branch (3cf20b6); C9-V3-002 closed | C9 |
+| corporate-crisis-communication, incident-fact-base v1.0.0 | Built, C7 to C11 branch | C10 |
+| corporate-small-n-measurement v1.0.0 | Built, C7 to C11 branch | C11 |
+| Causal design selection rule | [PLANNED], not built | C11 |
+| marketing-ai-adoption-readiness v1.0.0 | Chartered for C12; not yet committed to any branch at v4 inspection | C12 Stage 1 |
+| corporate-ai-marketing-guidelines v1.0.0 | Chartered for C12; not yet committed to any branch at v4 inspection | C12 Stage 2 |
+| ai-output-quality-and-voice-control v1.0.0 | Chartered for C12; not yet committed to any branch at v4 inspection | C12 Stage 4 |
+| platform-disclosure-rules v0.1.3 | On main | C12 Stage 2, C5, C6 |
+| stop-ai-slop-jp v0.1.8 | On main | C12 Stage 5, C6 |
+| fact-checking-ja v1.0.1, line-editing-ja v1.0.1 | Japanese writing branch; native Japanese copy QA | C12 Stage 5, C6 Stage 8, social execution suite Track A, C10 |
+| English-scoped editing and fact-check pair (suffix reserved for English written by Japanese writers) | On main; not used on native Japanese chains | Only English text written by Japanese writers |
+| publishing-qa v0.1.2 | On main | C12 Stage 5, C3, C5, C6 |
+| rapid-daci-decision-roles, boss-agreement-kit v1.0.0 | Branch only | C12 Stage 3, C2, C4, C5, C8, C9 |
+| Living-Chain Refresh Protocol | Written as a standing rule in C12 (chain rule, not a skill); weekly routine not scheduled by this document | C12 |
+| solo-marketer-capacity-triage v1.0.4 | Built, branch only | Router Row 2A, C1 Stage 0S, C9 entry check |
+| C13 skills (7): internal-brand-alignment-diagnosis, brand-purpose-and-vision-design, purpose-statement-validity-check, stakeholder-workshop-design-kit, employee-narrative-interview-and-credo, purpose-penetration-program-design, internal-brand-penetration-measurement, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C13 |
+| C14 skills (6): marketing-capability-maturity-assessment, marketing-organization-operating-model-design, brand-management-role-and-process-design, marketing-leader-advisory-brief, marketer-development-plan, brand-management-skill-transfer-plan, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C14; marketing-capability-maturity-assessment shared with C15 Stage 1 |
+| C15 skills (7): capability-curriculum-design, practice-exercise-and-feedback-kit, employer-brand-and-recruiting-story, sns-pr-program-design, agency-upstream-capability-curriculum, brief-response-proposal-practice, training-subsidy-document-checklist, all v1.0.0 | Built, C13 to C15 branch (292378b7) | C15 |
+| Social execution output suite (5): social-execution-packet-spec v1.0.2, social-native-post-and-caption-writing v1.0.2, social-image-and-carousel-packet v1.0.1, short-form-vertical-video-packet v1.0.1, generated-asset-acceptance-check v1.0.2 | Built, branch only | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
+| corporate-slide-deck-architecture-and-design v1.0.1, readable-slide-design-check | Built, branch only (architecture skill); readable-slide-design-check paired gate | Section 4A.2, C1, C9, C11, C13 to C15 |
+| one-page-memo v1.0.5, ficc-strategy-quadrant v1.3.10 | Built, branch only | C1, slide deck inbound |
+| corporate-managing-up-and-alignment | Built, branch only | C1 Stage 0S formal sign-off, slide deck inbound, C13, C14 |
+| article-outline-ja v1.0.1 | Built, branch only | C6 Stage 5 |
+
+## 11. Next steps
+
+1. Add Rows 10A, 10B, and 10C and the C13 to C15 boundary rules to front-door-triage, and rerun the router scenarios including the Row 2A, C13, C14, and C15 scenarios.
+2. Commit this Router v5 pre-stage on a clean feature branch after review; never push directly to main.
+3. Respect merge order: the Japanese writing branch (line-editing-ja, fact-checking-ja) and the router and C6 branch (article-outline-ja) land before or with the social execution suite and C6 dependents; reconcile LEGACY_ID_MAP.csv append collisions sequentially with zero duplicates.
+4. Apply the open non-blocking polish items in the C13 to C15 skills (shared Stage 1 note, one-sided handoff pairs, revision loop stop rules).
+5. Build the remaining planned capability: causal design selection rule (C11).
+6. Owner decides whether to schedule the weekly Monday 9:00 AM JST C12 continuous research routine.
+7. Owner reviews and merges the feature branches to main, which is the production readiness gate.
