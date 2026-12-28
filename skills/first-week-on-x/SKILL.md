@@ -1,18 +1,23 @@
 ---
 name: first-week-on-x
 legacy_id: SK-GROWTH-X
-description: "Finish the first week on X for any small business: an honest word on whether it fits, the profile, one pinned post, three posts, whom to answer and how, and an amount one person can keep. Starts from the business's own strategy and voice. Use for 'should we be on X?', 'start our X' or 'what do I post on X?'. Xの最初の1週間を、その商売の言葉で仕上げる。"
+version: "0.4.0"
+description: "Finish the first week on X for an in-house corporate marketing team or any business: an honest word on whether it fits, the profile, one pinned post, three posts, whom to answer and how, and an amount one person can keep. Starts from the business's own strategy and voice. Use for 'should we be on X?', 'start our X' or 'what do I post on X?'. Xの最初の1週間を、その商売の言葉で仕上げる。"
 ---
 
 # The first week on X, finished / Xの最初の1週間を仕上げる
 
-SK-GROWTH-X v0.3.5, 28 December 2026. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+SK-GROWTH-X v0.4.0, 28 December 2026. Skill version: v0.4.0. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, town, what they sell). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
 
 **What this is not:** a promise of followers, a machine that replies, or a plan of nine posts a day.
 
 **There are two pages with this name.** This one is for every business, and it is enough for the work. The other, `SK-GROWTH-X-AID`, is the older plan, made for one account only: AID's own. It may not be in your folder, and nothing here needs it. Open it only when somebody works on that account, or wants to know where a method comes from. Section 9 says how to read it for another business. The two say different things? For any business but AID, this page goes first.
+
+**Who this page is for (v0.4.0).** In-house corporate marketing teams that run a company or brand account on X, including teams that manage external agencies, and any other business that wants its first week on X finished. Where this page says shop, town, till, or counter, an in-house corporate team reads company, market, inquiry log, and the reader's own work moment. The reader of the posts is the person named in section 0b, often an in-house marketer or a business buyer, not only a walk-in customer. Small-business examples below are illustrations of the method, not the only audience.
+
+**Links and follows in the first week.** No bare external link stands in a main post or in the first self-reply under it. The post is whole without a click. A destination, when one is needed, is named in words or left to the profile link field, never pasted as a bare URL in the post or the first self-reply. During launch Days 1 to 7, recommend at most 1 to 2 new follows per day, only accounts that fit the audience in section 0b, and never bulk-follow or follow-and-unfollow. Every follow is a recommendation for a person to approve; this skill does not follow anyone.
 
 **The ideas this page rests on**
 - **On X one is met in conversation.** A small account is found through what it says to others, as much as through its own posts. So answering is half the work, not what's left over.
@@ -144,7 +149,7 @@ You can search? Open the source and look whether it still says so. The page wins
 
 **Look on your screen.** We didn't find these on an official page: scheduling without a paid plan (outside guides describe it on a computer), polls, drafts, which numbers a free account sees, the Japanese names of the pin and the disclosure. There? Use it. Not there? The post goes out by hand.
 
-**About links.** X's help page on For You says nothing about them. An older study of one account advises putting the link in the first reply. We do that for another reason: the post has to be whole without it.
+**About links.** X's help page on For You says nothing about them. No bare external link stands in the main post, and none stands in the first self-reply. The post has to be whole without a click. The profile link field may still hold the page where one orders, books, or reads more.
 
 ## 3. Steps
 
@@ -228,7 +233,7 @@ A post of words alone is fine when the words are the thing: an answer, a sentenc
 2. Then five first lines. Take the one at which the person of "who, and when" would think "that's me". Strangers read it: does it make sense without knowing you? The second line keeps what the first one promised.
 3. Say "〔who〕 sends this to 〔whom〕, because 〔…〕". Nobody? Take another subject. It stays in your record.
 4. Count: 280, Japanese 140. Too long? Take one idea out, not words from every sentence.
-5. The end: the last useful thing, or nothing. The way to order stands in the profile, and in the first reply when somebody needs it.
+5. The end: the last useful thing, or nothing. The way to order stands in the profile link field. No bare external link stands in the post or in the first self-reply.
 
 Hashtags: none, or one that people really follow (the town's market day, the name of the craft).
 
@@ -269,6 +274,9 @@ In the record: "carries *says beforehand when it won't work*. Turned round (*we 
 
 **You draft, a person sends.** Each answer is read, changed and sent by hand. Write three ready answers for what customers ask most (price, days or delivery, "can you also…?"), two sentences each at most, from the list of what may be stated. And for strangers: **two facts or steps from that list worth adding,** each with the phrase it fits. They are material. The owner says them anew each time.
 
+
+**Follow discipline, Days 1 to 7.** Answer everybody who wrote to this account first. New follows are separate from replies: during launch Days 1 to 7, recommend at most 1 to 2 new follows per day, chosen only from accounts that match the audience in section 0b, and never bulk-follow, trade follows, or follow and unfollow. List each recommended follow with the reason it fits. A person approves and follows by hand.
+
 ### 3.6 What to look at
 
 Seven days after the first post, three things: who wrote and whether everybody got an answer. Which post brought somebody who doesn't follow you. And the slip by the till, phone or order book: who asked or bought, and what they had seen. **Enquiries and orders come first.** Views only show where people stopped.
@@ -291,7 +299,7 @@ Texts for customers are in the customers' language. Your words to the owner are 
 
 **English.** Short sentences, plain verbs, "you". One idea in a sentence. No "unlock", "elevate", "game-changer", "we are passionate". No "it's not X, it's Y". No dashes as pauses.
 
-**日本語。** 声に出して読める文にする。一文は60字まで（「もとになる決めごと」の一文は別）。「です・ます」でそろえる。「〜を実現」「〜をご提供」「〜に寄り添う」「こだわり」「想い」だけで済ませない。何をしているかを書く。「AではなくB」を続けない。「——」を使わない。英語から訳した言い方になったら、近所の人に話す言い方で書き直す。画面の名前は、この説明の表にある日本語を使う。表に日本語が無い名前は「画面で見てください」と書き、自分で訳さない。
+**日本語。** 声に出して読める文にする。一文は60字まで（「もとになる決めごと」の一文は別）。「です・ます」でそろえる。「〜を実現」「〜をご提供」「〜に寄り添う」「こだわり」「想い」だけで済ませない。何をしているかを書く。「AではなくB」を続けない。ダッシュ（U+2014 と U+2015）を使わない。英語から訳した言い方になったら、近所の人に話す言い方で書き直す。画面の名前は、この説明の表にある日本語を使う。表に日本語が無い名前は「画面で見てください」と書き、自分で訳さない。
 
 **Last look: there, where it will be met.** Take the best piece. Think of the person of "who, and when", on their phone, with other posts above and below. Would they stop, and what have they got a moment later? You found posts that did well on the same problem? Put yours beside the best one: which of the two would this person take, and why? The other one? Then find what it gives them that this business could honestly give too, and write yours again. Nothing found? Put it beside the simplest other way: one plain sentence of advice from a friend. It has to give more than that.
 
@@ -331,7 +339,7 @@ POST 1, [weekday]
 [the text, ready to paste]
 Picture: [which photo, what must not be in it, words on it. Or none]   Alt text: [1 sentence each]
 Label: [only for a UK business, or if somebody paid or gave something: "Paid Partnership" on, under Content Disclosure]
-First reply, only if needed: [link or way to order]
+First self-reply, only if needed: [no bare external link; name the way to order in words, or leave this line out]
 
 POST 2 …   POST 3 …
 
@@ -356,7 +364,7 @@ WHAT COMES NEXT  A [next week's posts]  B [read the numbers]  C [another place f
 ```
 もとになる決めごと（一文）／Xは合う場所か（二文）／今日やること
 プロフィール（名前・自己紹介80字まで・リンク）／固定する投稿（四行、140字まで）
-投稿1（曜日）：本文140字まで／写真／代替テキスト／最初の返信（要る時だけ）／表示（要る時だけ）
+投稿1（曜日）：本文140字まで／写真／代替テキスト／最初の返信（要る時だけ。外部リンクは置かない）／表示（要る時だけ）
 だれに返事をするか（探す言葉五つ・知らない人に足せること二つ・そのまま使える返事三つ・さわらないもの）
 続けられる1週間（ふだんの週・忙しい週、分の合計）／7日後に見るもの／その日に使う型（店だけ）
 推測したこと／お店の人だけが知っていること／次の仕事のために取っておく／次にできること A・B・C
@@ -406,7 +414,7 @@ Read on 24 December 2026, some of them in a stored copy up to three days old (No
 | 10 | Paid partnerships: label, UK, goods not allowed | Help /rules-and-policies/paid-partnerships-policy |
 | 11 | Articles open to free accounts, announced 24 December 2026 (US date); reported by SiliconANGLE on 27 December 2026. Earning still needs a paid plan | SiliconANGLE, 27 December 2026 |
 
-**From Maxim Levoshin** (paper of 19 December 2026 and article on X, as told in SK-GROWTH-X-AID): the four lines, the sentence "somebody sends this to…", the kinds of reply, the second better version, thirty posts looked at together, the link in the first reply. It's his record of his own account, not a promise.
+**From Maxim Levoshin** (paper of 19 December 2026 and article on X, as told in SK-GROWTH-X-AID): the four lines, the sentence "somebody sends this to…", the kinds of reply, the second better version, thirty posts looked at together, the link in the first reply (recorded as his practice; v0.4.0 does not carry it: no bare external link in the main post or the first self-reply). It's his record of his own account, not a promise.
 
 **AID's own judgment:** the table in 3.1, the amounts and minutes in 3.2, the forms in 3.4, five phrases, seven days.
 
@@ -435,5 +443,8 @@ It is AID's own case, kept whole. Its methods come from named sources and are go
 END OF FILE. Word: こえのとどくところ
 
 ## Version note
+
+v0.4.0, 28 December 2026. Changed from v0.3.5: audience scope generalized from small-business-only framing to in-house corporate marketing teams and any other business; bare external links banned in the main post and in the first self-reply; Day 1 to 7 follow discipline added (at most 1 to 2 new follows per day, no bulk-follow); the Japanese dash ban rewritten so the banned characters themselves do not appear in this file. Frontmatter version and Skill version both v0.4.0. Earlier source rules otherwise kept.
+
 
 v0.3.5, 28 December 2026. Changed from v0.3.4: in section 2, the row "Longer posts, and Articles" is split in two. Longer posts stay "Paid plans only". Articles now say that free accounts can publish them too, since 24 December 2026 (US date), that earning from them still needs a paid plan, and that no length limit is written because reports disagree. Source 11 is added to section 8. Nothing else changed. Source: the sorted daily research of 28 December 2026, item U1 (checked there at SiliconANGLE; X's own page was not opened). Not tried on a live account.

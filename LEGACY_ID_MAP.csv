@@ -358,3 +358,4 @@ WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workfl
 SK-VOICE-SYSTEM,voice-system-builder,Voice System Builder,skills/SK-VOICE-SYSTEM/SKILL.md,skills/voice-system-builder/SKILL.md,execution skill
 SK-W13-JA,line-editing-ja,Line Editing (Native Japanese),skills/SK-W13-JA/SKILL.md,skills/line-editing-ja/SKILL.md,execution skill
 SK-W14-JA,fact-checking-ja,Fact-Checking and Citations (Native Japanese),skills/SK-W14-JA/SKILL.md,skills/fact-checking-ja/SKILL.md,execution skill
+SK-W19-JA,framework-explainer-ja,"Framework Explainers (Native Japanese)",skills/SK-W19-JA/SKILL.md,skills/framework-explainer-ja/SKILL.md,execution skill
