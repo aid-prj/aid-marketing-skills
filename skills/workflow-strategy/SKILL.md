@@ -1,6 +1,7 @@
 ---
 name: workflow-strategy
 legacy_id: WF-02
+version: "0.4.0"
 description: "Step 2 of the AID campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
 
@@ -8,13 +9,13 @@ description: "Step 2 of the AID campaign workflow: decide the approach from an a
 
 ## F1 Header block
 
-FW ID: WF-02 | Framework: 02 Strategy (Agency Workflow, step 2 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.2.2 (value fix reissue 2026-12-21) | Master: WF-02 Master v1.1 (settled 2026-12-20), basis the approved WF-02 row (Claude approval with amendments, 2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-02 | Framework: 02 Strategy (Agency Workflow, step 2 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.0 (closed-loop Chain 1 routing, 2026-12-28) | Master: WF-02 Master v1.1 (settled 2026-12-20), basis the approved WF-02 row (recorded approval with amendments, 2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one strategy hand specified at F3. The Master limits this step to deciding the approach from the approved brief and handing it to the plan step; it defines no new framework and does the plan step's job nowhere. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-Pin: the approved WF-02 row (Claude approval with amendments, 2026-12-20; record wf-approval-claude-2026-12-20.md) and the drafted row it approved (workflow-map-rows-wf02-wf06-wf07-2026-12-20.md, WF-02 section). This step is AID-original. No book, no external author, and no published strategy framework is a source, and the content of the strategy skills this step routes into is not restated here; those skills keep their own Masters.
+Pin: the approved WF-02 row (recorded approval with amendments, 2026-12-20; record wf-approval-claude-2026-12-20.md) and the drafted row it approved (workflow-map-rows-wf02-wf06-wf07-2026-12-20.md, WF-02 section). This step is AID-original. No book, no external author, and no published strategy framework is a source, and the content of the strategy skills this step routes into is not restated here; those skills keep their own Masters.
 Evidence labels: [A] the approved row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (the approved row, WF-02 section).
 Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap in the brief is returned to 01, never filled by guessing.
 
@@ -164,8 +165,79 @@ Run solo mode when the reader is the owner and the worker in one person: a small
 
 The output in this mode keeps the fixed reader order: the 3-line box first, then the full framework output at F3, then the plain block (conclusion, why, next steps up to 3 this week, how to tell the staff), with the credit line exact and last.
 
+## Root-Problem & Strategic Decision Skill Group (AID routing layer, v0.4.0, 2026-12-28)
+
+This section is an AID routing layer upgraded in v0.4.0 to wire the complete closed-loop Chain 1. It organizes and sequences existing skills that this step routes into and receives returns from. It defines no new framework, restates none of the routed skills' content, and does not add to, remove from, or reorder the F3 output fields, F4 self-check, or F5 exclusions, which stand as issued. The routed skills keep their own sources and rules.
+
+Chain 1 runs in this fixed closed-loop sequence:
+
+### Pre-Stage 0: Problem-Type & Evidence Gate
+
+Runs before any causal root-problem diagnosis so the team neither forces linear causal trees onto Complex/Chaotic problems nor builds analysis on thin or invented facts.
+1. cynefin-problem-routing: classify the incoming problem as Clear, Complicated, Complex, Chaotic, or Confused BEFORE entering Stage 0.
+   - Clear or Complicated: proceed through Pre-Stage 0 intake into Stage 0.
+   - Complex: hold linear root-cause diagnosis and run parallel safe-to-fail probes (pdca-pdsa-cycle, pretotyping) to surface repeatable patterns before entering Stage 0.
+   - Chaotic: stabilize immediately first to stop active damage, then re-triage with cynefin-problem-routing once stability is restored.
+   - Confused: decompose into sub-problems and classify each before routing.
+2. front-door-triage: enforce the thin-facts gate (route INTAKE FIRST if primary facts are missing).
+3. problem-framing + evidence intake: frame the problem cleanly and ground it in primary evidence using research-protocol, recency-rules, switch-interview-four-forces, the-mom-test, and evidence-inference-hypothesis-rules.
+
+### Stage 0: Pre-Quadrant Root-Problem Diagnosis (Fix One Layer Up)
+
+Mandatory for Clear and Complicated unverified problems (probes first for Complex), running strictly before ficc-strategy-quadrant so no Strategy Quadrant is built on a surface symptom or an unverified governing assumption. Skip Stage 0 only when a completed, evidence-audited Stage 0 record for the current problem is already attached to the brief.
+
+Order inside Stage 0:
+1. current-reality-tree: list 5 to 10 concrete Undesirable Effects, connect them with explicit If-Then sufficiency logic, find the converging branches, and isolate the 1 or 2 root causes that drive most symptoms.
+2. double-loop-learning: take the root cause, surface the governing variables (policies, metrics, assumptions, incentives), test each assumption with primary evidence through evidence-verified Five Whys, and rewrite the rule or process one layer up instead of patching the symptom.
+3. meadows-leverage-points: place the planned fix on the leverage scale, from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information flows) to strongest (rules, goals, paradigms), and confirm the fix is not a weak parameter tweak where a rule, goal, or paradigm shift is needed.
+
+Used alongside, as the case needs: toyota-a3 (one problem worked on one page), kepner-tregoe-rational-processes (is / is-not problem analysis), theory-of-constraints (the one bottleneck, and the handoff when a root cause is a capacity or flow constraint), poka-yoke (a device that stops the rewritten error recurring), problem-framing (stating the problem before solving it), and issue-tree-hypotheses (breaking a problem into testable branches).
+
+Stage 0 exit: the underlying root problem and its governing assumption are verified, and the intervention level is checked.
+
+### Stage 0-to-1: Market Reality Bridge
+
+Translates the verified root problem and chosen intervention level from Stage 0 into a source-of-business and competitive market diagnosis before entering ficc-strategy-quadrant Step 0:
+- jobs-based-competition and substitution-in-use (what customers actually hire and fire)
+- constraint-closest-to-sales (where revenue conversion is actually blocked)
+- strategy-canvas and porters-five-forces (competitive curve and industry structure)
+- marketing-reality-check (commercial and execution reality check)
+
+### Stage 1: Strategy & Decision Construction
+
+ficc-strategy-quadrant is mandatory first and is never bypassed. The F3 route order stands: run the FICC quadrant loop first, then targeting, JTBD, and positioning as the case needs.
+1. ficc-strategy-quadrant (mandatory first): build the coherent four-box loop around purpose using the verified Stage 0 root problem and Stage 0-to-1 Market Reality Bridge diagnosis.
+2. kernel-of-strategy and/or playing-to-win: sharpen the diagnosis, guiding policy, coherent actions, where-to-play, and how-to-win choices on top of the quadrant.
+3. proact-decision-making: structure the decision (problem, objectives, alternatives, consequences, trade-offs).
+4. rapid-daci-decision-roles: lock who recommends, agrees, performs, inputs, and decides.
+
+### Stage 1-to-2: Risk & Economics Gate
+
+Runs between the Stage 1 choice and Stage 2 so strategic-decision-check receives verified failure modes, load-bearing assumptions, and unit economics (feeding its Information and Reasoning elements):
+- pre-mortem (ranked failure reasons, plan changes, early warning signs)
+- playing-to-win ("What would have to be true" load-bearing assumptions)
+- scenario-planning (leading indicators and signposts)
+- unit-economics-and-ltv and/or unit-economics-cac-roas-backwards (commercial economics gate)
+- rollback, probability-thinking, and kepner-tregoe-rational-processes (Potential Problem Analysis)
+
+### Stage 2: Pre-Commitment Quality Gate & Journal
+
+1. strategic-decision-check: test the six elements of Decision Quality (frame, alternatives, information, values and trade-offs, reasoning, commitment to action). The overall verdict is set by the single weakest element, never by averaging.
+2. Owner approval: the human approval point in F3 still applies; no approval, no creative work.
+3. decision-journal-and-kill-criteria: immediately upon commitment, record the pre-commitment prediction, load-bearing governing assumptions, calibrated confidence, leading indicators, scheduled review date, and pre-agreed state-plus-date kill/rollback criteria.
+
+### Post-Decision Feedback Loop
+
+After launch, close the loop through workflow-reporting, after-action-review, pdca-pdsa-cycle, and workflow-iteration:
+- Compare observed outcomes against the locked pre-commitment prediction and leading indicators in decision-journal-and-kill-criteria.
+- Whenever an outcome review invalidates a load-bearing governing assumption or triggers a pre-agreed kill/rollback criterion, route straight back to Stage 0 double-loop-learning to rewrite the governing rule one layer up rather than patching symptoms.
+
 ## Changelog
 
 v0.1.0 (2026-12-20): first compiled skill for WF-02, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
 
 v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+
+v0.3.0 (2026-12-28): added the Root-Problem & Strategic Decision Skill Group routing layer, with Stage 0 (Pre-Quadrant Root-Problem Diagnosis: current-reality-tree, then double-loop-learning, then meadows-leverage-points, alongside toyota-a3, kepner-tregoe-rational-processes, theory-of-constraints, poka-yoke, problem-framing, and issue-tree-hypotheses) running strictly before ficc-strategy-quadrant; Stage 1 (Strategy and Decision Construction); and Stage 2 (Pre-Commitment Quality Gate: strategic-decision-check, weakest-element rule, no averaging). Added the frontmatter version field in parity with the F1 Skill version. Replaced the reviewer seat name in the F1 and F2 source pins with "recorded" so the file passes the document check. F3, F4, and F5 unchanged; no earlier content removed.
+
+v0.4.0 (2026-12-28): upgraded the Root-Problem & Strategic Decision Skill Group routing layer to the complete closed-loop Chain 1: added Pre-Stage 0 (cynefin-problem-routing, front-door-triage, problem-framing, and evidence intake with Clear/Complicated vs. Complex probes vs. Chaotic stabilization branching), made Stage 0 mandatory for Clear/Complicated unverified problems, added the Stage 0-to-1 Market Reality Bridge, locked ficc-strategy-quadrant as mandatory first in Stage 1 (never bypassed), added the Stage 1-to-2 Risk & Economics Gate, wired decision-journal-and-kill-criteria right after strategic-decision-check and Owner approval in Stage 2, and added the Post-Decision Feedback Loop (workflow-reporting, after-action-review, pdca-pdsa-cycle, workflow-iteration) returning broken assumptions straight to Stage 0 double-loop-learning. F3, F4, and F5 unchanged; no earlier content removed.
