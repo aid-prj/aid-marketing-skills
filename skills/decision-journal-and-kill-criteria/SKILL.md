@@ -1,7 +1,7 @@
 ---
 name: decision-journal-and-kill-criteria
 legacy_id: SK-RP-005
-version: "1.0.1"
+version: "1.0.2"
 description: "Record pre-commitment predictions, load-bearing governing assumptions, confidence levels, leading indicators, review dates, and pre-agreed kill/rollback criteria right after strategic-decision-check and Owner approval, then compare actual outcomes against predictions at review and route broken governing assumptions straight back into Stage 0 double-loop-learning."
 ---
 
@@ -97,7 +97,13 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Elements
 Commitment Record; falsifiable prediction; load-bearing governing assumption; calibrated confidence; leading indicator; state-plus-date kill criterion; rollback trigger; Review Record; resulting check; Stage 0 double-loop-learning return loop.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`kpi-and-decision-journal.md`):** Save the dated decision record, governing assumptions, and kill criteria to `kpi-and-decision-journal.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `kpi-and-decision-journal.md` when present. When new relevant input arrives, detect the delta against the loaded `kpi-and-decision-journal.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
+- v1.0.2 (2026-12-29): Added Canonical Living-Doc Exit Save (`kpi-and-decision-journal.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v1.0.0 (2026-12-28): first build of the standalone post-commitment Decision Journal and Kill Criteria skill closing Chain 1 in aid-marketing-skills.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)

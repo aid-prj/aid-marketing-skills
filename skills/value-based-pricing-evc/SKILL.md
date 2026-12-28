@@ -1,7 +1,7 @@
 ---
 name: value-based-pricing-evc
 legacy_id: value-based-pricing-evc
-version: "0.1.5"
+version: "0.1.6"
 description: "Work out what an offer is worth to one customer compared with the next best alternative, after Nagle, Müller and Gruyaert. Use for business services and equipment when price is set only from cost."
 ---
 
@@ -144,8 +144,14 @@ E1 Pin set: customer, application, offer, reference alternative, currency, time 
 
 OPF1: the assigned source is the 7th edition as pinned in F2; the held primary range is the authorized preview (front matter, contents, Chapter 1) only. OPF2: Chapter 1 establishes strategic pricing as coordination toward sustainable profitability, the three principles (value based, proactive, profit-driven), the three flawed paradigms, and the six-choice Value Cascade [A]. OPF3: the EVE/EVC identity and steps, and the Forbis and Mehta origin, are [secondary]-validated (five independent sources on the identity; the McKinsey chapter reproducing the 1979 staff paper is the closest-to-primary secondary held). OPF4: Chapter 2's body, the 1981 paper's own text, and everything past Chapter 1 are HOLD, as registered in Master section 13.2. Facts checked 2026-12-20 (source pack and preview read). Recheck on any source recovery (a lawful Chapter 2 read reopens HOLD-1 and requires a Master revision before any skill change).
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`pricing-and-economics-lock.md`):** Save the locked Economic Value to Customer (EVC) pricing guardrails to `pricing-and-economics-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `pricing-and-economics-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `pricing-and-economics-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
 
+- v0.1.6 (2026-12-29): Added Canonical Living-Doc Exit Save (`pricing-and-economics-lock.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1.0 (2026-12-20): first compiled skill for value-based-pricing-evc, built from Master v1.0 (settled 2026-12-20) in the settlement run. Bounded scope: the EVC/EVE method is carried at the [secondary]-validated identity-and-steps level, with HOLD-1 to HOLD-5 named in F2 and F5. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 ---

@@ -2,7 +2,7 @@
 name: unit-economics-cac-roas-backwards
 legacy_id: SK-EX-UNIT-ECONOMICS
 description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis."
-version: "1.0.2"
+version: "1.0.3"
 ---
 
 # Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)
@@ -176,7 +176,13 @@ To serve Japanese in-house corporate marketing teams across Chains C4, C5, and C
 4. **Mode 4 - Upper-Funnel Brand / Awareness Campaign Guardrail:** When a Chain C5 campaign is an upper-funnel brand or reach investment (per `workflow-strategy` and `perception-flow`), DO NOT force short-term last-click ROAS as a kill metric. Instead, use this skill to calculate the incremental revenue/pipeline lift required over the planning horizon to pay back the total campaign budget set by `objective-and-task-budgeting`, and explicitly note the attribution horizon.
 5. **Chain C5 & C8 Handoff Contract:** Feed the locked economic ceilings (Max CAC, Max CPL/Cost-per-SQL, Target ROAS, and Payback Guardrail) directly into `objective-and-task-budgeting`, `reach-and-recency`, `workflow-media`, `pre-mortem`, and `strategic-decision-check` BEFORE Owner budget sign-off.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`pricing-and-economics-lock.md`):** Save the locked backwards CAC/ROAS ceilings and unit-economics guardrails to `pricing-and-economics-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `pricing-and-economics-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `pricing-and-economics-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
+- v1.0.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`pricing-and-economics-lock.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1.1 to production v1.0.0; expanded from shop-order-value-only to 4 corporate modes (E-Commerce, B2B Pipeline CPL/SQL/CAC backwards math, SaaS/Subscription payback & LTV:CAC, and Brand Campaign payback guardrail); wired handoffs to `objective-and-task-budgeting`, `workflow-media`, and `strategic-decision-check`; cleaned legacy internal ID and seat-name references.
 - v0.1.1 (2026-12-28): Batch 1 class fix applied (verbatim D1-D21; Section 14 NOT HELD note).
 - v0.1 (2026-12-21): Initial execution discovery draft.

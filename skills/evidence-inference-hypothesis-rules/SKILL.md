@@ -6,7 +6,7 @@ description: "Sort every claim in a plan into observed, inference, hypothesis or
 
 # Evidence / inference / hypothesis rules
 
-Header block: FW ID MT-001. Framework name: Evidence / inference / hypothesis rules. Author credit, exact form: Method: Evidence, inference and hypothesis rules, from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-01. Skill version v1.3. Master: MT-001 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
+Header block: FW ID MT-001. Framework name: Evidence / inference / hypothesis rules. Author credit, exact form: Method: Evidence, inference and hypothesis rules, from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-01. Skill version v1.3.1. Master: MT-001 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
 
 ## Source pin
 Pinned source: references/originals/kikaku/02_Research_Protocol.md in the installed Marketer, Evidence discipline section, plus Methods Index row TT-01. Evidence labels used in the framework output only: Observed, Inference, Hypothesis, Unknown. Absent evidence is written as Unknown or as not supplied, never filled in.
@@ -63,3 +63,12 @@ Runtime self-check (run at the end of every run; the result is recorded with the
 Before any output goes to judging, it is checked against the output specification, the self-check list, the exclusions, the no additions rule, and the reader-layer rules, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows MT-001 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`evidence-and-customer-bank.md`):** Append verified Observed claims and their source dates to `evidence-and-customer-bank.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `evidence-and-customer-bank.md` when present. When new relevant input arrives, detect the delta against the loaded `evidence-and-customer-bank.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+## Changelog
+
+- v1.3.1 (2026-12-29): Added Canonical Living-Doc Exit Save (`evidence-and-customer-bank.md`) and Load -> Detect Delta -> Versioned Update contract.

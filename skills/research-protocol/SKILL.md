@@ -10,7 +10,7 @@ description: "Decide what to research for one marketing decision, find the evide
 - FW ID: MT-002
 - Framework name: Research protocol (K02)
 - Author credit, exact form: Method: Research protocol (K02), from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-02.
-- Skill version: v0.1.2
+- Skill version: v0.1.3
 - Master: MT-002 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
@@ -130,5 +130,11 @@ Placement; external first; kill permission; chain and weak links; foundation bef
 - MT-001 (TT-01) carries the four classes as a standalone method with its own ledger and status output. This skill uses the same classes inside its evidence field only, per exclusion 1. No conflict is open.
 - 08_Marketing_Foundation.md is not held. The foundation step rests on the protocol's own paragraph only.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`evidence-and-customer-bank.md`):** Append verified research findings, customer quotes, and source dates to `evidence-and-customer-bank.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `evidence-and-customer-bank.md` when present. When new relevant input arrives, detect the delta against the loaded `evidence-and-customer-bank.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
+- v0.1.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`evidence-and-customer-bank.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1.0, 2026-12-20: built from Master v1.0.
