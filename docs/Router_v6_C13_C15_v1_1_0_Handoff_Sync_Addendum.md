@@ -36,7 +36,7 @@ These four changes come from the skills themselves (v1.1.0). They apply to every
 - **Contract:**
   - **Working draft tier:** missing evidence is allowed. Every estimate is marked `【仮値・本人感覚】` and listed in an Assumption Ledger.
   - **Formal approval tier:** if any required evidence input is missing or stale, the stage returns `HOLD: Research Required` and does not pass to owner approval.
-- **Effect:** the owner approval and exit rows (C13-08, C14-07, C15-06) gain one more acceptance check: no open `【仮値・本人感覚】` item on a decision-critical field, or an explicit owner decision to accept it. A `HOLD: Research Required` result routes back to the stage that owns the missing evidence, not forward.
+- **Effect:** the owner approval and exit rows (C13-08, C14-07, C15-06) gain one more acceptance check: no open `【仮値・本人感覚】` item on a decision-critical field. A `HOLD: Research Required` result routes back to the stage that owns the missing evidence, not forward.
 
 ### 2.4 Five-field handoff contract block
 
@@ -49,23 +49,23 @@ These four changes come from the skills themselves (v1.1.0). They apply to every
 | Confirmed facts | Each fact with its source and date |
 | Open assumptions | Items still marked `【仮値・本人感覚】`, with who can confirm them |
 | Next stage | The next stage per Section 7.5, or the skip rule that applies (including reuse of the shared C14/C15 Stage 1 maturity record) |
-| Loop cap | Revision passes used, out of a maximum of 2; at the cap, escalate to the human owner |
+| Loop cap | Maximum of 2 revision passes; at the cap, escalate to the human owner |
 
 - **Effect:** the reject routes in Section 7.5 that say "back to Stage N" now carry a hard limit of 2 passes before owner escalation, matching C13-04 and C15-03, which already had it.
 
 ## 3. Shared Stage 1 reuse (C14 and C15)
 
-Rows C14-02 and C15-01 already share `marketing-capability-maturity-assessment`. With v1.1.0, the handoff block's Next stage field states the reuse directly: if a maturity record younger than the current planning cycle exists from C14, C15 Stage 1 reuses it and only fills gaps. This closes the "shared Stage 1 note open in skills" item on the C15 row of Section 9.
+Rows C14-02 and C15-01 already share `marketing-capability-maturity-assessment`. With v1.1.0, the handoff block's Next stage field states the reuse directly: if the main need is capability building or training, the maturity assessment reuses its maturity record as-is and hands it to C15 Stage 2 `capability-curriculum-design` (E13), which confirms reuse of the existing record. This closes the "shared Stage 1 note open in skills" item on the C15 row of Section 9.
 
 ## 4. Status updates to Sections 9 and 10
 
 | Chain | Section 9 column "V2/V3 status" | Section 9 column "V4 status" | Section 10 status |
 |---|---|---|---|
-| C13 | Polish items closed in skills v1.1.0 (PR #33) | Prior V4 result 25.5 / 30 was on v1.0.0; re-verification on v1.1.0 is pending | 7 skills at v1.1.0, on `main` |
-| C14 | Polish items closed in skills v1.1.0 (PR #33) | Prior V4 result 26.0 / 30 was on v1.0.0; re-verification on v1.1.0 is pending | 6 skills at v1.1.0, on `main` |
-| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Prior V4 result 24.5 / 30 was on v1.0.0; re-verification on v1.1.0 is pending | 7 skills at v1.1.0, on `main` |
+| C13 | Polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 25.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 7 skills at v1.1.0, on `main` |
+| C14 | Polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 26.0 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 29 / 30 | 6 skills at v1.1.0, on `main` |
+| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 24.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 7 skills at v1.1.0, on `main` |
 
-The skill version references in Section 10 rows for C13, C14, and C15 ("all v1.0.0", "branch only") are superseded by this table. No new score is claimed here: the v4 bar (at least 27 / 30, no dimension below 4 / 5, at least 3 dimensions at 5 / 5, primary action 試す) must be confirmed by a fresh V1 to V4 verification run on the v1.1.0 skills before these chains are marked PASS at that bar.
+The skill version references in Section 10 rows for C13, C14, and C15 ("all v1.0.0", "branch only") are superseded by this table. This table records only the Round 1 and Round 2 scores: the v4 bar (at least 27 / 30, no dimension below 4 / 5, at least 3 dimensions at 5 / 5, primary action 試す) must be confirmed by a fresh V1 to V4 verification run on the v1.1.0 skills before these chains are marked PASS at that bar.
 
 ## 5. Next step
 
