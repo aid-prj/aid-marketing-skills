@@ -1,7 +1,7 @@
 ---
 name: practice-exercise-and-feedback-kit
 legacy_id: practice-exercise-and-feedback-kit
-version: "1.1.1"
+version: "1.1.2"
 description: "Creates hands-on marketing training exercises, worked model answers, 4-level scoring rubrics, and structured facilitator feedback templates anchored to real corporate brand scenarios in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Creates hands-on marketing training exercises, worked model answer
 ## F1 Header block
 - **Skill**: Practice Exercise and Feedback Kit (実務演習ワーク・模範解答・評価ルーブリック設計キット)
 - **Canonical slug**: `practice-exercise-and-feedback-kit`
-- **Version**: `1.1.1`
+- **Version**: `1.1.2`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 3)
 - **Target user**: Japanese in-house marketing managers, internal trainers, and L&D program designers.
 - **Core deliverable**: Ensure internal training sessions produce measurable skill gains through realistic exercises, clear grading criteria, and consistent human facilitator feedback.
@@ -62,7 +62,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 表形式（評価観点4〜5項目 × レベル4：自走合格／レベル3：実務適用可／レベル2：要修正／レベル1：前提不足）。誰が採点しても基準がブレない観察可能な行動基準で記述。
 4. **人間講師・上長向けフィードバック台本テンプレート**:
    - 受講者の意欲を折らずに本質を突く「良い点の根拠 -> 最重要の1点改善 -> 次の実務で試す一手」の3段講評フォーマットと、よくある質問への回答例。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 演習結果から見えた弱点を `marketer-development-plan` や次回の `capability-curriculum-design` 改訂へ戻す引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 演習結果から見えた弱点を `marketer-development-plan` や次回の `capability-curriculum-design` 改訂へ戻す引き継ぎブロック（任意の Stage 3L `native-language-skill-authoring` への経路は F3.3 に記載）。
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `capability-curriculum-design`, `marketer-development-plan`
@@ -71,7 +71,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 - **Revision loop stop rule**: Limit revision loops with `capability-curriculum-design` and `marketer-development-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（演習キット完成後、必要に応じて Stage 4 の選択モジュール（`employer-brand-and-recruiting-story`, `sns-pr-program-design`, `agency-upstream-capability-curriculum`, `brief-response-proposal-practice`）または Stage 5 `training-subsidy-document-checklist` へ渡す。）、(5) **差し戻しループ上限**（`capability-curriculum-design` との難易度・時間調整ループは最大2回まで。2回後も収まらない場合は人間オーナーが演習スコープを1テーマに絞る。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（演習キット完成後、必要に応じて Stage 4 の選択モジュール（`employer-brand-and-recruiting-story`, `sns-pr-program-design`, `agency-upstream-capability-curriculum`, `brief-response-proposal-practice`）または Stage 5 `training-subsidy-document-checklist` へ渡す。任意の Stage 3L `native-language-skill-authoring` への経路は F3.3 の Optional outbound to に記載。）、(5) **差し戻しループ上限**（`capability-curriculum-design` との難易度・時間調整ループは最大2回まで。2回後も収まらない場合は人間オーナーが演習スコープを1テーマに絞る。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
@@ -79,7 +79,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: practice-exercise-and-feedback-kit
-- version: 1.1.1
+- version: 1.1.2
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -141,6 +141,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.1.2 (2026-12-29)**: referenced the existing optional Stage 3L route to `native-language-skill-authoring` in the deliverable handoff and the five-field next-stage field; no rules added.
 - **1.1.1 (2026-12-29)**: added optional outbound to `native-language-skill-authoring` (Stage 3L) when the practice kit includes reusable prompt or skill templates, matching Router v6 C15-04.
 - **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
 - **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).

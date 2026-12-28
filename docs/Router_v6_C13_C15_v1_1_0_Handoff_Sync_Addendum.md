@@ -63,9 +63,18 @@ Rows C14-02 and C15-01 already share `marketing-capability-maturity-assessment`.
 |---|---|---|---|
 | C13 | Polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 25.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 7 skills at v1.1.0, on `main` |
 | C14 | Polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 26.0 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 29 / 30 | 6 skills at v1.1.0, on `main` |
-| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 24.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 7 skills at v1.1.0, on `main` |
+| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 24.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 6 skills at v1.1.0 and `practice-exercise-and-feedback-kit` at v1.1.2, on `main` |
 
-The skill version references in Section 10 rows for C13, C14, and C15 ("all v1.0.0", "branch only") are superseded by this table. This table records only the Round 1 and Round 2 scores: the v4 bar (at least 27 / 30, no dimension below 4 / 5, at least 3 dimensions at 5 / 5, primary action 試す) must be confirmed by a fresh V1 to V4 verification run on the v1.1.0 skills before these chains are marked PASS at that bar.
+The skill version references in Section 10 rows for C13, C14, and C15 ("all v1.0.0", "branch only") are superseded by this table. The table above records only the Round 1 and Round 2 scores; the Round 3b retest is recorded below: the v4 bar (at least 27 / 30, no dimension below 4 / 5, at least 3 dimensions at 5 / 5, primary action 試す) must be confirmed by a fresh V1 to V4 verification run on the v1.1.0 skills before these chains are marked PASS at that bar.
+
+### Round 3b retest
+
+| Chain | Round 1 (v1.0.0, `292378b7`) | Round 2 (v1.1.0, `d44a41c9`) | Round 3 (`main` `d129f2f4`) | Round 3b (`main` `84d0d72`) | Round 3b D1-D6 | Round 3b floor | Round 3b verdict |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| C13 | 25.5 / 30 | 28 / 30 | 27 / 30 FAIL (floor 3/5) | 28 / 30 | 5, 4, 5, 5, 5, 4 | 4/5 | PASS |
+| C14 | 26.0 / 30 | 29 / 30 | 29 / 30 PASS | 29 / 30 | 5, 4, 5, 5, 5, 5 | 4/5 | PASS |
+| C15 | 24.5 / 30 | 28 / 30 | 28 / 30 PASS | 28 / 30 | 5, 4, 5, 5, 5, 4 | 4/5 | PASS |
+| Mean | 25.33 / 30 | 28.33 / 30 | 28.00 / 30 | 28.33 / 30 | n/a | 4/5 | 3/3 PASS |
 
 ## 5. Next step
 
