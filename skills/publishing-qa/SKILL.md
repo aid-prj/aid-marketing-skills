@@ -1,14 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-version: "0.1.10"
+version: "0.1.11"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.10 (2026-12-29; added Note prompt-article pre-publish checks for verbatim cold-run proof, starter integrity, single preview, starter-linked closing CTA, Japanese punctuation spacing, and the CTA-achievement reader test record; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.11 (2026-12-29; added the Strategy- and Framework-Driven Visual Architecture check for long-form Note articles and the 3-Part Dual-Audience Quality Bar, with no numeric media quota; 2026-12-29; added Note prompt-article pre-publish checks for verbatim cold-run proof, starter integrity, single preview, starter-linked closing CTA, Japanese punctuation spacing, and the CTA-achievement reader test record; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
@@ -95,7 +95,8 @@ Before issuing a `READY` or `STOP` decision, verify the following pre-publish re
 1. **Final candidate text and platform slot record:** exact release-candidate copy, title, tags, and target platform (X, Note, or owned hub).
 2. **Passed upstream verification records:** `fact-checking-ja` (source/rights and numbers/comparisons), `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`), and for X/Threads `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`) + `x-hook-and-post-scorer-ja`.
 3. **Finished image and disclosure records:** owner-approved finished PNG assets (locked palette `#FFFFFF` / `#111111` / `#C62128`) plus `platform-disclosure-rules` / `honesty-and-ai-disclosure` sign-off where applicable.
-4. **For a Note article that teaches a prompt, starter, or workflow:** the starter cold-run record with its verbatim output, the starter integrity and preview counts, and the `cta-achievement-reader-test` record for this exact release candidate (see Note Prompt-Article Pre-Publish Checks).
+4. **For a long-form Note article: the Objective-Driven Visual Decision Plan and the media type, render or embed state, alt text, Markdown twin or text summary, Visual Objective, and provenance or slide review record of every planned in-body asset, plus the 3-Part Dual-Audience Quality Bar record** (see Strategy- and Framework-Driven Visual Architecture Check and 3-Part Dual-Audience Quality Bar).
+5. **For a Note article that teaches a prompt, starter, or workflow:** the starter cold-run record with its verbatim output, the starter integrity and preview counts, and the `cta-achievement-reader-test` record for this exact release candidate (see Note Prompt-Article Pre-Publish Checks).
 
 If any required upstream verification record is missing or stale relative to the latest draft edit, issue **`HOLD: Research Required`** (mapped to `STOP` in Field 7) and name the missing gate.
 
@@ -110,6 +111,31 @@ For every Japanese Note article that teaches a prompt, starter, or workflow, `pu
 
 The `output-quality-reader-simulator-ja` record required by the Mandatory Reader Simulation Pre-Publish Gate stays mandatory. The two records are separate: the reader simulation record does not satisfy the CTA-achievement reader test record, and the CTA-achievement reader test record does not satisfy the reader simulation record.
 
+## Strategy- and Framework-Driven Visual Architecture Check for Long-Form Note Articles (v0.1.11, 2026-12-29)
+For every long-form Japanese Note article, `publishing-qa` may NOT issue `READY` until the in-body media architecture check below passes. A header image alone never satisfies this check: Field 2 confirms the image slots named in the piece plan, and this check confirms the in-body media decisions. In-body media is decided from strategy, never from a count, and diagrams and other media are never added to fill a quota. Every asset earns its place from Strategy, then Framework, then Deliverable Objective, then Target CTA.
+
+Required record: the article's **Objective-Driven Visual Decision Plan**, derived top-down from Strategy, Framework, Deliverable Objective, and Target CTA (the Deliverable Objective and Target CTA come from the upstream deliverable objective and CTA definition step), with a yes or no decision and reason for every key framework concept and CTA friction point, including "no media" decisions, and, for every included asset, its media type and why that type beats the alternatives.
+
+Media types the plan may include: (a) custom diagrams and charts (framework structure, workflow, data or comparison charts); (b) finished slide outputs from a slide-authoring skill, only with a passed slide quality review record; (c) verified, properly attributed reference images from the web, each with its source URL, rights, license, or permission check, and attribution line, and with no misleading use; (d) embedded video through embed types the publishing platform supports, each with a text summary as its Markdown twin and its Visual Objective.
+
+`STOP` if any of the following holds:
+1. The Objective-Driven Visual Decision Plan is missing, or is not current to this release candidate.
+2. A planned (included) asset is unrendered or not embedded, or is not in its finished form at its planned placement anchor.
+3. A planned visual lacks alt text (in Note's own alt field), or a planned visual or embed lacks its clean Markdown twin or text summary.
+4. A planned asset lacks its Visual Objective (which strategic or framework point it proves, and which CTA bottleneck it removes).
+5. A decorative or quota-filling asset remains, that is, media that does not advance the Deliverable Objective or the Target CTA, or an included asset has no recorded media type and reason it beats the alternatives.
+6. A slide output lacks a passed slide quality review record, or a reference image lacks its source URL, rights check, or attribution line, or is used misleadingly.
+
+If a reference image's provenance or rights cannot be verified, issue **`HOLD: Research Required`** (mapped to `STOP` in Field 7) naming the image.
+
+Never `STOP` on a raw numeric count of in-body media assets. A plan that justifiably decides zero media, with every candidate decision and reason recorded, passes this check. Visual styling is checked against the brand-supplied Brand Palette / Visual Style input only; this skill hard-codes no color, palette, brand, or tool.
+
+## 3-Part Dual-Audience Quality Bar (v0.1.11, 2026-12-29)
+For every deliverable, `publishing-qa` records the 3-Part Dual-Audience Quality Bar before `READY`. Each part lists checkable items and judgment-graded items; a failed checkable item is `STOP`, and a judgment item is graded with its reason in the QA record.
+1. **Aesthetically pleasing:** clean visual hierarchy, breathing room, and intentional media. Checkable: paragraph, blank-line, and heading rhythm within the applicable editorial standard; every included asset sits at its planned placement anchor and follows the Brand Palette / Visual Style input. Judgment-graded: overall hierarchy and whether each asset looks intentional.
+2. **Intellectually pleasing:** rigorous framework, strategy, and evidence for the human reader. Checkable: every included asset traces to a candidate in the Objective-Driven Visual Decision Plan and to Strategy, Framework, Deliverable Objective, or Target CTA; numbers carry passed fact-check records (Field 5); every reference image carries its provenance record. Judgment-graded: rigor of the argument and fit of each asset to its bottleneck.
+3. **Agentically functional:** structured machine-readable facts, a clean Markdown twin for every visual and embed, and unambiguous inputs, outputs, and executable prompts for AI agents. Checkable: Markdown twin or text summary present per asset and per embed; attribution present for every reference image; for a Note article that teaches a prompt, starter, or workflow, the starter block states its inputs, its stop condition, and its named final output, and matches the cold-run starter. Judgment-graded: whether the twins and structured facts are unambiguous to an agent.
+
 ## Must-Follow Pre-Publish Hygiene and Epistemic Gate (v0.1.7, 2026-12-28)
 Every candidate piece MUST pass all five deterministic checks below before `READY` may be issued; any failure triggers an immediate `STOP`:
 1. **9-13 Zero Bare Note Link Gate (X):** Confirm ZERO bare Note URLs appear in the main X post OR in the first self-reply.
@@ -118,6 +144,7 @@ Every candidate piece MUST pass all five deterministic checks below before `READ
 4. **Fact vs. Reconstruction Disclosure and Epistemic Tagging:** Confirm every case study or research piece explicitly separates primary facts from framework reconstruction, carries dated primary-source citations, and strictly separates `確認済み` (verified), `仮説` (hypothesis), and `未確認` (unverified, never printed as settled fact); zero unverified duration or lift claims.
 5. **Corporate-Marketer Audience and AID Hygiene Lock:** Confirm examples target Japanese corporate marketers exclusively (zero cake, bakery, local-shop, or SMB drift), `Brand Holotype Model` is written in full, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
 
-## Changelog (v0.1.10)
+## Changelog (v0.1.11)
+- v0.1.11 (2026-12-29): Added the Strategy- and Framework-Driven Visual Architecture Check for long-form Note articles: STOP when the Objective-Driven Visual Decision Plan is missing, or a planned in-body visual is unrendered, lacks alt text, lacks its Markdown twin, or lacks its Visual Objective, or a decorative or quota-filling asset remains; never STOP on a raw numeric count of media assets, so a justified zero-media plan passes; a header image alone does not satisfy the check. Broadened the media menu to custom diagrams and charts, slide outputs with a passed slide quality review, verified and attributed web reference images (HOLD: Research Required when provenance is unverified), and platform-supported video embeds with a text summary; added the 3-Part Dual-Audience Quality Bar (aesthetically pleasing, intellectually pleasing, agentically functional).
 - v0.1.10 (2026-12-29): Added Note Prompt-Article Pre-Publish Checks: verbatim starter cold-run proof, starter integrity, single 3-line preview, starter-linked closing CTA, Japanese punctuation spacing, and the `cta-achievement-reader-test` record, kept separate from the mandatory `output-quality-reader-simulator-ja` record; removed the internal lifecycle slug and internal repository name from the Skills Executed record for the public repository boundary.
 - v0.1.7 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Must-Follow 100 five-point pre-publish STOP gate (9-13 zero bare Note link in main X post or first self-reply, zero Markdown pipe tables in Note, zero off-platform funnel gates in Note, Fact vs. Reconstruction disclosure and 確認済み/仮説/未確認 epistemic discipline, and corporate-marketer-only + AID hygiene lock).
