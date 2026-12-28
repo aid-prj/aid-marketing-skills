@@ -1,7 +1,7 @@
 ---
 name: brief-response-proposal-practice
 legacy_id: brief-response-proposal-practice
-version: "1.1.0"
+version: "1.0.3"
 description: "Provides a hands-on practice kit for writing crystal-clear 1-page marketing briefs and rigorously evaluating/refining strategic proposal responses using a structured Brief Rubric, Proposal Critique Scorecard, and Red-Team Drills in Japanese Markdown."
 ---
 
