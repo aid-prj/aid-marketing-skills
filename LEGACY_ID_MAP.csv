@@ -355,3 +355,6 @@ WF-05,workflow-media,Workflow: Media,skills/WF-05/SKILL.md,skills/workflow-media
 WF-06,workflow-launch,Workflow: Launch,skills/WF-06/SKILL.md,skills/workflow-launch/SKILL.md,workflow
 WF-07,workflow-reporting,Workflow: Reporting,skills/WF-07/SKILL.md,skills/workflow-reporting/SKILL.md,workflow
 WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workflow-iteration/SKILL.md,workflow
+SK-VOICE-SYSTEM,voice-system-builder,Voice System Builder,skills/SK-VOICE-SYSTEM/SKILL.md,skills/voice-system-builder/SKILL.md,execution skill
+SK-W13-JA,line-editing-ja,Line Editing (Native Japanese),skills/SK-W13-JA/SKILL.md,skills/line-editing-ja/SKILL.md,execution skill
+SK-W14-JA,fact-checking-ja,Fact-Checking and Citations (Native Japanese),skills/SK-W14-JA/SKILL.md,skills/fact-checking-ja/SKILL.md,execution skill
