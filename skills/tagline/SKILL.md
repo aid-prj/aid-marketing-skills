@@ -2,10 +2,10 @@
 name: tagline
 legacy_id: SK-TAGLINE
 description: "Derive and test a brand tagline directly from a completed Brand Holotype Model (FW-BR-001) and Perception Flow (FW-JO-001) benefit proposal, stating the positive benefit in the customer's voice ('I can ___'). Use at Stage 3 of the Brand-to-Copy Chain after Perception Flow."
-version: "0.1.2"
+version: "0.1.3"
 ---
 
-# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.1
+# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.3
 
 ## F1 Header block
 
@@ -177,6 +177,21 @@ Keep in the Working Record (never on the Delivered Sheet):
 - Deliver the top candidate strictly as a **Challenger**.
 - Non-maker verification (blind or structured outsider review against the F6 criteria, with the Incumbent included fairly) and explicit owner sign-off are required before any Challenger replaces an Incumbent.
 
+### F9b Revalidation Mode: locked tagline after an upstream change
+
+A locked tagline is not exempt from a later upstream change. Run this mode when Strategy, Mission, Manifesto, Brand Name, Target, Positioning, Brand Holotype Model, Perception Flow, or Brand Voice changes after the tagline was locked, or when a freshness check marks the locked tagline possibly stale, or when the tagline is listed as held.
+
+1. Record dates. Write the date the tagline was locked and the date of the latest upstream change. If the lock date is earlier, the tagline is Revalidation Required.
+2. Check the upstream sheets for freshness. The Brand Holotype Model and the Perception Flow used for the re-run must be dated on or after the latest upstream change. If either is older, missing, or not filled, or the Perception Flow reality check is not held, do not draft from the stale sheet. Record `HOLD: Research Required` for the formal chain result, name the missing or stale sheet, and continue only with a clearly labelled desk revalidation against the current upstream living docs.
+3. Re-derive the customer-voice benefit ("I can ___") from the current upstream, not from the old one. Write the old benefit and the new benefit side by side and name what changed. If a newer upstream input arrives during the re-run, add it before scoring.
+4. Put the incumbent through the same six tests (F6) as every new candidate, judged honestly. Add one test: Upstream Fit. Does the line carry the current core message, or only the earlier message?
+5. Keep the incumbent as the baseline and add challengers, including any candidate that naturally expresses a newly stated content edge, only when that edge can be said as a positive benefit in the reader's voice. Score each with its plain meaning, test results, and a simulated or real reader check of "got the meaning" and "drawn to look further". Where a profile bio can carry the call to action, also check the bio carrying each of the top candidates.
+6. Deliver a ranked shortlist of 3 for the owner, each with a plain-language line and one recommendation. Never declare a winner. The owner chooses. The incumbent stands until independent review and owner approval.
+7. Until the owner chooses, the tagline stays on hold. Record it in the holds list with the phrase, hold date, and reason, and do not apply it to new deliverables.
+8. After the owner chooses, update the holds list, and list every rule or check that requires the old line (closing-line rules, bio rules, release checks) so they are updated together.
+
+Output addition for the Delivered Sheet: a short Revalidation block with the lock date, the upstream change date, the baseline result, and the options. The incumbent-stands rule in F9 still applies.
+
 ## F10 Exclusions and routing
 
 - **Need to define the brand first?** Run `brand-holotype` (`FW-BR-001`).
@@ -197,6 +212,8 @@ Before saving or delivering any output from this skill, verify:
 6. **Positive-benefit check passed:** every delivered tagline candidate states the positive customer-voice benefit (`"I can ___"`), never the problem.
 
 ## F12 Changelog
+
+- v0.1.3 (2026-12-29): Added F9b Revalidation Mode. A locked tagline is re-checked after an upstream change: compare dates, refuse stale upstream sheets, re-derive the reader benefit, score the incumbent on the same tests plus upstream fit, and give the owner a ranked shortlist without declaring a winner.
 
 
 - v0.1.2 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
