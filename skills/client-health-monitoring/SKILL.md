@@ -7,11 +7,11 @@ description: "Watch one existing client's records on delivery, replies, payment 
 # Client Health Monitoring
 
 ## F1 Header block
-FW ID: SK-B29 | Framework: Client health monitoring | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-B29 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B29 | Framework: Client health monitoring | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.0 (2026-12-28; adds Mode 2 Corporate Account Health Portfolio View) | Master: SK-B29 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field watch output at F3, for one existing client in one watch window, on that client's own records only, plus the plain block at F8. It watches the standing of existing client relationships from the records that exist (delivery state, response state, payment state, agreed measures) and raises a named concern with its evidence, or records that the evidence is too thin to judge. Boundaries: SK-B30 Renewals and expansion (not yet built) will own renewals and expansion; this skill takes no renewal or expansion step and makes no prediction about either. WF-07 Reporting (passed) owns periodic reporting against pre-launch observables; this skill is the between-reports watch and hands its watch record to that reporting as an input. A concern is raised only on recorded signals with their dates and windows, never on a feeling or a single missed signal read as decline. Silence from a client is a fact to record, not a story to invent; any contact that follows a concern follows SK-B28's follow-up rules and SK-B05's time contract, and this skill writes no such contact. No monitoring output contacts the client by itself; it hands the concern and its evidence to the owner. Health is reported per client from that client's own records only, never benchmarked against another client's figures; SK-B36's cross-client rule binds. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry plus the lane charter, no external hold was verified, and no health score formula, churn probability, or benchmark figure appears anywhere in this skill.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3, Part B entry B-29, with the Part D re-ranking row for B-29, the Part B ranked summary row, the Part B introduction, and the B-28, B-30, and B-36 entries in the same file as boundary records only, held locally and read first-hand. Labels: [A] Map-held, [AID] local design. Absent evidence written "not supplied". Credit AID only; no external author. Not held: customer health scores (Gainsight practice), Customer Success (Mehta, Steinman, Murphy), and NPS (Index FW-MEA-016), named in the entry as candidates only. External search, 2026-12-20: vendor and secondary summaries only, marked SECONDARY, no primary text verified, no figure used.
+Pin: AID Skills Map v0.3, Part B entry B-29, with the Part D re-ranking row for B-29, the Part B ranked summary row, the Part B introduction, and the B-28, B-30, and B-36 entries in the same file as boundary records only, held locally and read first-hand. Labels: [A] Map-held, [AID] local design. Absent evidence written "not supplied". Credit AID only; no external author. Not held: customer health scores (Gainsight practice), Customer Success (Mehta, Steinman, Murphy), and NPS, named in the entry as candidates only. External search, 2026-12-20: vendor and secondary summaries only, marked SECONDARY, no primary text verified, no figure used.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -37,7 +37,7 @@ Credit line, written exactly as the last line of every output: 出典：AIDClien
 A health score, colour grade, or any computed standing number; a churn probability or any prediction that a client will leave, stay, renew, or expand; a benchmark figure, an average across clients, or any other client's records or figures; a verdict from one signal, from one family alone with nothing to check it against, or from a feeling or staff impression; a reason invented for a client's silence; any message to the client, or any client contact, written or made by this run; a renewal or expansion step (SK-B30 will own them); a periodic report (WF-07 owns it); a follow-up drafted here (SK-B28 owns the one follow-up, SK-B05 owns its time contract); sending, publishing, posting, or scheduling anything; any rule resting on an entrant text named in the Map entry (not held).
 
 ## F6 No additions rule
-Only the F3 output in F8 layers. No extra sections or tactic briefs. A no-concern record, a raised concern, a thin-evidence record, a stop, and a refusal are complete outputs.
+Only the F3 output in F8 layers for Mode 1 single-account runs. No extra sections or tactic briefs. A no-concern record, a raised concern, a thin-evidence record, a stop, and a refusal are complete outputs. For corporate multi-account runs, the Corporate Account Health Portfolio View (Mode 2, v0.2.0, 2026-12-28) appended after the Procedure is chartered here: it adds the portfolio record of Portfolio Fields 1 to 5, built only from Mode 1 assessments and supplied records, and changes nothing in the Mode 1 output.
 
 ## F7 Deviation classes
 D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the six fields, D17 on any assessment stated without its Field 2 sufficiency result and Field 3 signals behind it, D19 on every signal (must be recorded in Field 1 with a date or window, never remembered, averaged, or invented), D20 on uniform care across cases, including the refusal case, where the disciplined output is the one that gives no verdict and shows the thin record instead.
@@ -59,3 +59,34 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: read the request and records once without assessing, inventory the client and window in Field 1, run the sufficiency check in Field 2, inventory signals family by family in Field 3, assess only as far as Field 2 allows in Field 4, hand the result to the owner in Field 5, decide in Field 6.
+
+## Corporate Account Health Portfolio View (v0.2.0, 2026-12-28)
+
+This production upgrade adds a second, corporate mode to `client-health-monitoring` for Chain 7 Step 2 (Who is leaving), closing the corporate account health portfolio view gap. Mode 1, the single-account watch of F3 Fields 1 to 6, keeps full custody: its fields, self-check, exclusions, credit line, and procedure are unchanged and still govern every single-account run. Mode 2 runs only when the request covers more than one account (a corporate B2B, SaaS, or distributor account base) and asks which accounts or segments are leaving or at risk across the portfolio.
+
+### Mode selection
+- **Mode 1, Single-Account Watch:** one existing client, one watch window, F3 Fields 1 to 6 exactly as written above.
+- **Mode 2, Corporate Account Health Portfolio View:** two or more accounts in one watch window. Each account is first watched with the Mode 1 rules on that account's own records (delivery state, response state, payment state, agreed measures), and the portfolio view then arranges those per-account watch results by cohort or segment. Mode 2 never replaces a Mode 1 watch; it collects them.
+
+### Mode 2 output: portfolio record (corporate runs only)
+Portfolio Field 1. Portfolio scope: the account base covered, the watch window with its start and end dates as supplied, the cohort or segment definition used (for example contract tier, industry, acquisition cohort, region, or renewal month), as supplied by the owner, and the records supplied per account, or recorded as not supplied. An account with no supplied records is listed as not supplied and is not tiered.
+
+Portfolio Field 2. Cohort and segment health grid: one row per cohort or segment, with columns `Cohort / Segment | Accounts in segment | NO CONCERN RECORDED | CONCERN RAISED | TOO THIN TO JUDGE | STOP | Renewal or downgrade events recorded in window`. Every count is a count of Mode 1 assessments or of recorded events from the supplied records. No health score, colour grade, probability, or benchmark figure is computed, and no account is ranked against another account.
+
+Portfolio Field 3. Churn-risk tiering by recorded signals: each account carries the tier that follows from its own Mode 1 assessment: **Tier 1 Raised Concern** (Mode 1 CONCERN RAISED, with its dated signals named), **Tier 2 Watch Incomplete** (Mode 1 TOO THIN TO JUDGE or STOP, with the missing records named), or **Tier 3 No Concern Recorded** (Mode 1 NO CONCERN RECORDED). Tiers describe recorded standing only; they are not predictions that an account will leave, stay, renew, or expand.
+
+Portfolio Field 4. Handoff to `churn-cause-diagnosis` (Chain 7 Step 2 to Step 3): the grid, the Tier 1 accounts and segments with their dated signals, and the Tier 2 accounts with their missing records, handed to `churn-cause-diagnosis` as the portfolio input for cause diagnosis. The portfolio view does not diagnose causes; price causes found downstream route to Chain 8 and fit or symptom causes to Chain 1, as `churn-cause-diagnosis` decides.
+
+Portfolio Field 5. Handoff to the owner: the portfolio record handed to the owner named as supplied or not supplied. This run writes no message to any account, makes no contact, takes no renewal or expansion step, and writes no periodic report. Any decision only the owner can make is named as the owner's.
+
+Credit line: the Mode 2 portfolio record ends with the same exact F3 credit line as Mode 1.
+
+### Mode 2 boundaries
+- Mode 2 counts and groups Mode 1 results; it does not loosen any Mode 1 rule for an individual account.
+- Cross-account figures appear only as counts of accounts and recorded events per cohort or segment. Averages of one account's measures across other accounts, and any comparison used to grade one account against another, stay excluded.
+- Absent evidence is written "not supplied". No figure is invented to fill a grid cell.
+
+## Changelog
+
+- v0.1.2: Single-account watch skill (Mode 1), F3 Fields 1 to 6.
+- v0.2.0 (2026-12-28, C7-V3-002): Added Mode 2, Corporate Account Health Portfolio View (cohort and segment health grid, churn-risk tiering by recorded Mode 1 assessments, handoff to `churn-cause-diagnosis` in Chain 7 Step 2); Mode 1 single-account custody preserved; F6 amended to charter Mode 2 for corporate multi-account runs; internal framework index reference in F2 replaced by its framework name.
