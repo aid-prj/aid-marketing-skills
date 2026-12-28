@@ -1,14 +1,14 @@
 ---
 name: positioning-conflict-resolution
 legacy_id: SK-BR-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---
 
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
 
 ## F1 Header block
-Skill ID: SK-BR-001 | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
+Skill ID: SK-BR-001 | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
 Scope statement: this skill takes the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die` (plus buyer and competitive evidence from `jobs-to-be-done-demand`, `jobs-based-competition`, and `kantar-meaningful-different-salient`), classifies every divergence as either a complementary layer split or a genuine strategic collision, resolves collisions using a fixed four-tier evidence-weighted tie-break hierarchy, and produces one reconciled positioning contract that feeds directly into `brand-holotype` (Brand Holotype Model). It does not invent new positioning doctrines, does not author the eight elements of the Brand Holotype Model itself, and never blends incompatible claims into a diluted compromise. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -22,7 +22,7 @@ Scope statement: this skill takes the completed outputs of `obviously-awesome-po
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
-Field 1. Input Inventory and Evidence Lock: list the three upstream positioning outputs (`obviously-awesome-positioning`, `ries-trout-positioning`, `differentiate-or-die`) and the supporting buyer evidence records (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss logs, or interview summaries). Record each item's status (`supplied` or `not supplied`), date, and core decision line verbatim. If fewer than two positioning outputs are supplied, stop and return to the missing upstream positioning skill.
+Field 1. Input Inventory and Evidence Lock: list the three upstream positioning outputs (`obviously-awesome-positioning`, `ries-trout-positioning`, `differentiate-or-die`) and the supporting buyer evidence records (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss logs, or interview summaries). Record each item's status (`supplied` or `not supplied`), date, and core decision line verbatim. 1-Upstream + Internal-Option Mode (UX-C2-01): if at least one completed upstream positioning output is supplied alongside one or more explicit internal drafts or rival positioning options, proceed directly with side-by-side reconciliation instead of stopping. Only return upstream when zero positioning options are supplied.
 
 Field 2. Divergence Classification Table: compare the three outputs across five fixed dimensions: (a) Market Category Frame, (b) Competitive Alternative / Rival Leader Named, (c) Target Buyer / Mental Ladder Context, (d) Core Differentiating Idea / Owned Concept, and (e) Proof / Reason to Believe. Classify every difference strictly as:
 - `ALIGNED`: outputs agree in substance.
@@ -48,10 +48,14 @@ Field 5. Brand Holotype Model Handoff Mapping: map Field 4 directly into the pre
 Field 6. Resolution Verdict and Gate Status: issue exactly one verdict:
 - `RECONCILED - READY FOR BRAND HOLOTYPE MODEL`: all collisions resolved by Tiers 1 to 3 with verified buyer evidence; proceed to `brand-holotype`.
 - `OWNER TRADE-OFF REQUIRED`: Tier 4 strategic bet requires explicit Owner choice before `brand-holotype` runs.
-- `HOLD - BUYER EVIDENCE REQUIRED`: Tier 1 cannot run because buyer/switching evidence is missing; return to `corporate-marketing-intake` or `research-protocol`.
+- `HOLD - BUYER EVIDENCE REQUIRED`: Tier 1 cannot run for final sign-off because buyer/switching evidence is thin or missing; keep final sign-off gated and return to `corporate-marketing-intake` or `research-protocol`, **AND** emit a clearly bannered **Provisional Positioning Comparison + Top 3 Buyer Verification Questions** (`[暫定プレビュー：購買切替データ未取得のため最終承認は保留]`) so the marketer can run next week's internal alignment meeting without walking in empty-handed.
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: AID - Positioning Conflict Resolution (SK-BR-001)` (for Japanese delivered sheets without internal IDs: `提供：AID`).
+`Author credit: AID - Positioning Conflict Resolution` (for Japanese delivered sheets: `提供：AID`).
+
+### Reader-Facing Japanese Presentation & Field-Sales Translation (UX-C2-03)
+- Lead every Japanese output with a plain-Japanese executive summary (`結論と合意ポイント`) in business Japanese; move English audit codes (`ALIGNED`, `COMPLEMENTARY LAYER`, `GENUINE COLLISION`, `CI1-CI7`) into an optional collapsible audit footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
+- **営業本部向け翻訳メモ（3行固定）:** Close the reader-facing summary with a 3-line plain-Japanese talking-point block for field sales: (1) なぜ値引きではなくこの立ち位置で勝てるのか, (2) 競合と比較されたときの1行反論トーク, (3) 次の商談で顧客に確認する1つの質問.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -76,7 +80,7 @@ No extra fields beyond Fields 1 to 6. No invented scoring rubrics or arbitrary p
 ## F7 Deviation classes
 - Class A (Hard fail): Blending two conflicting positioning claims into a compromise; letting internal preference override Tier 1 buyer evidence; authoring Brand Holotype Model elements inside this skill; abbreviating Brand Holotype Model.
 - Class B (Structural fail): Skipping a tier in Field 3; omitting explicit sacrifices in Field 4; proceeding to `brand-holotype` when Tier 1 buyer evidence is absent.
-- Class C (Formatting fail): Missing visual summary PNG card; leaking internal tags or skill IDs onto the delivered sheet.
+- Class C (Formatting fail): Missing copy-pasteable Markdown summary (or unverified optional PNG card when requested); leaking internal tags or skill IDs onto the delivered sheet.
 
 ## F8 Reader layers
 - **Working record (internal):** Full Fields 1 to 6 with source tags, collision trace, and F4 self-check log.
@@ -103,7 +107,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 4. Run every `GENUINE COLLISION` through Tiers 1 to 4 in Field 3 without skipping or blending.
 5. Lock the six-line Reconciled Positioning Contract in Field 4 (or record the Tier 4 Owner Trade-Off Packet).
 6. Map Field 4 into the `brand-holotype` (Brand Holotype Model) input contract in Field 5.
-7. Issue the Field 6 verdict, run F4 self-check (CI1 to CI7), and render and visually verify the terminal PNG summary card.
+7. Issue the Field 6 verdict, run F4 self-check (CI1 to CI7), and deliver the dual-mode terminal output (copy-pasteable Japanese Markdown summary by default; optional visually verified PNG card when requested in a rendering-capable runtime).
 
 ## Elements
 - Five fixed comparison dimensions across the three positioning frameworks.
@@ -114,17 +118,12 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 ## Changelog
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-BR-001`), built to close the Chain C2 positioning reconciliation gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `positioning-conflict-resolution` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `positioning-conflict-resolution`. Render a structured 1-page visual-summary card (`PNG`) containing the headline resolution verdict, the five-dimension alignment/collision summary, the six-line Reconciled Positioning Contract, and the Brand Holotype Model handoff status.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `positioning-conflict-resolution` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

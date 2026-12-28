@@ -1,7 +1,7 @@
 ---
 name: discovery-synthesis-and-validation
 legacy_id: SK-LN-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Synthesize the-mom-test and discovery-interview transcripts plus willingness-to-pay evidence into a demand verdict with explicit evidence thresholds and pre-registered go/no-go validation gates before building."
 ---
 
@@ -56,11 +56,16 @@ Field 5. Pre-Registered Validation Gate Specification (for `validate-before-buil
 
 Field 6. Demand Verdict and Routing Handoff: issue exactly one verdict:
 - `VALIDATED DEMAND - PROCEED TO VALIDATION TEST`: all Field 4 thresholds pass; hand off Field 5 pre-registered thresholds directly to `validate-before-building` (or `pretotyping`) and `working-backwards` PR/FAQ refinement.
-- `INSUFFICIENT EVIDENCE - RUN TARGETED DISCOVERY`: sample size, buyer-role coverage, or willingness-to-pay evidence is below Field 4 thresholds; name the exact missing interview count and questions for `the-mom-test` and `monetizing-innovation`.
+- `INSUFFICIENT EVIDENCE - RUN TARGETED DISCOVERY`: sample size, buyer-role coverage, or willingness-to-pay evidence is below Field 4 full-build thresholds. Keep full-build approval gated and name the exact missing interview count (`N`) and questions for `the-mom-test` and `monetizing-innovation`, **AND (UX-C4-01)** always emit both: (a) a **Provisional Field 5 PASS/KILL Threshold Table** explicitly tagged `[PROVISIONAL - NEEDS N MORE INTERVIEWS]` and (b) a **1-Page Japanese Discovery Sprint Request (`追加検証2週間・予算申請メモ`)** ready for next week's product-planning committee (`商品企画会議`).
 - `DISCONFIRMED - STOP OR REFRAME IN C1`: sufficient qualified sample was collected, but recurring pain, active workaround, or willingness-to-pay failed thresholds; stop build spend and escalate to Owner / Chain C1 (`workflow-strategy`).
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: AID - Discovery Synthesis and Validation Threshold Gate (SK-LN-001)` (for Japanese delivered sheets without internal IDs: `提供：AID`).
+`Author credit: AID - Discovery Synthesis and Validation Threshold Gate` (for Japanese delivered sheets: `提供：AID`).
+
+### Plain-Japanese Executive Lead, Turn Pacing & Collapsible Audit Footer (UX-C4-03)
+- **3-to-4 Plain-Japanese Questions/Turn Cap:** Gather interview records and WTP evidence in at most 3 to 4 plain-Japanese questions per turn, with an explicit `未収集（仮置きで進む）` skip cue.
+- **Japanese Executive Lead First:** Open every Japanese output with a plain-Japanese summary (`顧客検証の現在地・仮PASS/KILL基準・次の2週間アクション`) translating commitment levels into everyday business Japanese (例: 口頭の好意＝レベル0、行動・時間・予算コミット＝レベル2〜3).
+- **Collapsible English Audit Footer:** Move English audit metrics (`k_active / k`, `Level 0-3 commitment`, `DISCONFIRMED`, `CI1-CI7`) to an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -84,7 +89,7 @@ No extra fields beyond Fields 1 to 6. No feature roadmaps, UI wireframes, or unr
 ## F7 Deviation classes
 - Class A (Hard fail): Counting verbal compliments ("sounds great!") as demand proof; omitting disconfirming cases; passing to build without pre-registered numeric PASS/KILL thresholds; using vanity clicks as the sole validation pass metric.
 - Class B (Structural fail): Reporting uncounted generalizations ("several users") instead of `k / N`; skipping willingness-to-pay evaluation; mixing B2B enterprise and B2C thresholds without Owner rationale.
-- Class C (Formatting fail): Missing visual summary PNG card; leaking internal tags or skill IDs onto the delivered sheet.
+- Class C (Formatting fail): Missing copy-pasteable Markdown summary (or unverified optional PNG card when requested); leaking internal tags or skill IDs onto the delivered sheet.
 
 ## F8 Reader layers
 - **Working record (internal):** Full Fields 1 to 6 with participant IDs, verbatim quotes, exact `k / N` counts, and F4 self-check log.
@@ -111,7 +116,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 4. Synthesize willingness-to-pay and ranked commitment levels (Levels 0 to 3) in Field 3.
 5. Score the corpus against the motion-appropriate Field 4 thresholds.
 6. Pre-register the falsifiable validation hypothesis and numeric PASS/KILL gate in Field 5.
-7. Issue the Field 6 demand verdict and handoff, run F4 self-check (CI1 to CI7), and render and visually verify the terminal PNG summary card.
+7. Issue the Field 6 demand verdict and handoff, run F4 self-check (CI1 to CI7), and deliver the dual-mode terminal output (copy-pasteable Japanese Markdown summary by default; optional visually verified PNG card when requested in a rendering-capable runtime).
 
 ## Elements
 - Behavioural quality filter (excluding compliments and hypothetical intent from `N`).
@@ -123,17 +128,12 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 ## Changelog
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-LN-001`), built to close the Chain C4 discovery-synthesis and validation-threshold gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `discovery-synthesis-and-validation` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `discovery-synthesis-and-validation`. Render a structured 1-page visual-summary card (`PNG`) containing the headline demand verdict, the corpus and threshold scorecard (`k / N`), the top validated pain and willingness-to-pay summary, and the pre-registered PASS/KILL validation gate.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `discovery-synthesis-and-validation` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

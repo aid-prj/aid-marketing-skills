@@ -2,7 +2,7 @@
 name: landing-page-conversion-diagnosis
 legacy_id: SK-EX-LP-DIAGNOSIS
 description: "Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step competitor offer comparison table with form-friction and post-submit sales-handoff bottleneck checks."
-version: "1.0.1"
+version: "1.0.2"
 ---
 
 # Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix
@@ -36,7 +36,7 @@ The source's technique, in the source's own order (this is the whole of what thi
 
 The source writes from 100+ web-marketing engagements; that basis is the source's own and is carried as such, never as this skill's claim.
 
-Tools the source names: Excel (or a spreadsheet), search ads （リスティング広告）.
+Tools the source names: spreadsheet, search ads （リスティング広告）.
 
 Tool dependency judgment (the wide-acceptance rule): a spreadsheet is a generic, widely available category and no step requires a named product; search ads are the traffic source the diagnosis presupposes, a standard platform service the reader already uses if this case applies. Pass.
 
@@ -156,11 +156,11 @@ NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Dri
 To serve Japanese in-house corporate marketing teams (B2B, B2C, SaaS, enterprise lead generation, and e-commerce) inside Chain C3, v1.0.0 extends the original search-ad diagnosis without altering or shortening the pinned 3-step competitor comparison table method:
 
 1. **Mandatory Pre-Entry Gate:** Before running this diagnosis, confirm that `funnel-measurement-trust-check` returned `TRUSTED` or `PROVISIONAL` (so a tracking break or channel-mix expansion is not misdiagnosed as a page failure) and that `constraint-closest-to-sales` identified the binding bottleneck step.
-2. **Prior-Failed-Fix Loop Guard:** Check whether the target page or form has already been redesigned two or more times in the last 12 months without conversion lift. If yes, record those prior failed fixes explicitly and flag the case for Chain C1 (`workflow-strategy` / `double-loop-learning`) root-problem escalation instead of prescribing another cosmetic redesign. **Post-C1 Re-Entry Clause:** If Chain C1 has already cleared the root problem (confirming it is strictly conversion execution at the page, form, or inquiry step, not positioning or offer fit) and explicitly returned the case to Chain C3 with a logged C1 clearance (the C1 exit record naming C3, the confirmed binding step, and the prior failed fixes reviewed), do not re-loop to Chain C1. Record the logged C1 clearance beside the prior failed fixes and proceed into C3 Stage 1 and the diagnosis branches below. Without a logged C1 clearance, the escalation to Chain C1 still applies.
+2. **Prior-Failed-Fix Loop Guard:** Check whether the target page or form has undergone **two or more true structural redesigns** (offer, value proposition, or full page architecture) in the last 12 months without conversion lift. **Cosmetic-Edit Distinction (UX-C3-02):** minor colour, banner, or button-copy tweaks do NOT trigger Chain C1 escalation; keep those in Chain C3. Only if two or more structural redesigns failed without lift, record those prior failed fixes explicitly and flag the case for Chain C1 (`workflow-strategy` / `double-loop-learning`) root-problem escalation instead of prescribing another cosmetic redesign. **Post-C1 Re-Entry Clause:** If Chain C1 has already cleared the root problem (confirming it is strictly conversion execution at the page, form, or inquiry step, not positioning or offer fit) and explicitly returned the case to Chain C3 with a logged C1 clearance (the C1 exit record naming C3, the confirmed binding step, and the prior failed fixes reviewed), do not re-loop to Chain C1. Record the logged C1 clearance beside the prior failed fixes and proceed into C3 Stage 1 and the diagnosis branches below. Without a logged C1 clearance, the escalation to Chain C1 still applies.
 3. **Three Corporate Diagnosis Branches (select based on where the verified drop sits):**
    - **Branch A - Page & Offer Gap (High-Intent Traffic -> CTA Click):** Run the pinned 3-step competitor comparison table fix (list named competitors with scale/positioning; list deciding-factor offers, proof, pricing transparency, and risk-reversal terms; mark the distribution and name the exact missing deciding-factor gap). Applies to search ads, organic search, comparison traffic, and high-intent B2B solution pages.
    - **Branch B - Form, Trial & Purchase Friction (CTA Click -> Form Submit / Order):** Audit field count and corporate approval friction (mandatory phone/budget/department fields, missing privacy/security reassurance, unclear next-step expectation after submit, broken mobile/enterprise-browser rendering, or mismatched offer promise between ad/link and form header).
-   - **Branch C - Post-Submit Inquiry & Lead-Follow-Up Drop (Form Submit / MQL -> SQL / Meeting / Closed Won):** When the page converts visitors into inquiries but pipeline stalls, diagnose response-time SLA (hours/days to first human follow-up), lead-routing drops between marketing automation and CRM/sales, qualification mismatch (wrong buyer seniority or missing problem-fit criteria), and missing pre-meeting proof assets. Do NOT rewrite the landing page when the binding drop is in Branch C.
+   - **Branch C - Post-Submit Inquiry & Lead-Follow-Up Drop (Form Submit / MQL -> SQL / Meeting / Closed Won):** When the page converts visitors into inquiries but pipeline stalls, diagnose response-time SLA (hours/days to first human follow-up), lead-routing drops between marketing automation and CRM/sales, qualification mismatch (wrong buyer seniority or missing problem-fit criteria), and missing pre-meeting proof assets. Do NOT rewrite the landing page when the binding drop is in Branch C. **Direct Handoff (UX-C3-02):** Route Branch C findings directly into `sales-marketing-handoff-alignment` (**Mode A: Lead Follow-Up & SLA Repair**) with the verified response-time and routing-drop evidence attached.
 4. **Handoff Contract to `landing-page-section-blueprint`:** Output the single diagnosed binding gap (never a wish-list of ten unrelated edits), the exact branch (A, B, or C), and the verified competitor/customer evidence anchor so `landing-page-section-blueprint` runs in **Mode A (Surgical Single-Constraint Fix Specification)** rather than a blind whole-page rewrite.
 
 ## Changelog
@@ -169,17 +169,12 @@ To serve Japanese in-house corporate marketing teams (B2B, B2C, SaaS, enterprise
 - v0.1.1 (2026-12-28): Batch 1 class fix applied (verbatim D1-D21; Section 14 NOT HELD note).
 - v0.1 (2026-12-21): Initial execution discovery draft.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `landing-page-conversion-diagnosis` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `landing-page-conversion-diagnosis`. Render a structured 1-page visual-summary card (`PNG`) containing the headline diagnosis branch (Page/Offer Gap, Form Friction, or Lead Follow-Up), the 3-step competitor deciding-factor gap table, the single binding constraint isolated, and the surgical handoff to landing-page-section-blueprint.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `landing-page-conversion-diagnosis` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

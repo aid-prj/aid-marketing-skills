@@ -2,7 +2,7 @@
 name: landing-page-section-blueprint
 legacy_id: SK-EX-LP-BLUEPRINT
 description: "Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page blueprint for new corporate pages, complete with publishing-qa, Owner approval, and release/kill gate handoff."
-version: "1.0.1"
+version: "1.0.2"
 ---
 
 # 834-Word Landing Page Section Blueprint
@@ -37,6 +37,9 @@ The queue's Caution, carried as a governing adaptation rule of this skill (label
 
 Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. Reviews, UGC, and comparison claims are the reader's real ones; a review or a customer result that does not exist is recorded as not supplied and is never written by the AI. No section, formula element, or number enters this skill from anywhere but the pinned source, except the labelled caution rule above.
 
+
+### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
+- Lead Japanese outputs with a plain-Japanese section-by-section blueprint summary (`LP構成案の要点`) before technical wireframing notes, and place English audit tags in an optional collapsible footer.
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -129,17 +132,12 @@ To prevent Chain C3 bottleneck fixes from turning into blind whole-page redesign
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; added Mode A Surgical Single-Constraint Fix Specification (default for Chain C3) alongside Mode B Full 4-Part Hero + 15-Block Blueprint; added explicit non-touch list, `publishing-qa` and Owner approval pre-release gates, A/B power routing, and `decision-journal-and-kill-criteria` / `rollback` handoff.
 - v0.1 (2026-12-21): Initial execution discovery draft.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `landing-page-section-blueprint` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `landing-page-section-blueprint`. Render a structured 1-page visual-summary card (`PNG`) containing the selected mode (Mode A Surgical Fix vs. Mode B Full Blueprint), the exact block(s) changed and non-touch scope, the before/after proof delta, and the pre-release QA, Owner approval, and kill-gate checklist.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `landing-page-section-blueprint` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

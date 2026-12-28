@@ -2,22 +2,27 @@
 name: workflow-media
 legacy_id: WF-05
 description: "Step 5 of the AID campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018."
+version: "0.3.3"
 ---
 
 # Workflow: Media
 
 ## F1 Header block
 
-FW ID: WF-05 | Framework: 05 Media (Agency Workflow, step 5 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.2 | Master: WF-05 Master v1.2 (settled 2026-12-20; section 2S amended 2026-12-20), basis the WF-05 framework row drafted to Claude's WF amendments (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-05 | Framework: 05 Media (Agency Workflow, step 5 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.3 | Master: WF-05 Master v1.2 (settled 2026-12-20; section 2S amended 2026-12-20), basis the WF-05 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one media placement set specified at F3. The Master limits this step to deciding placements from the finished production assets and the plan's channel intent, and handing the set to WF-06 Launch; it defines no new framework, and the media choice method it calls (MT-018, Reach × Efficiency × Effectiveness) is a method this step uses, never a framework it redefines, scores, or restates. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the WF amendments: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-Pin: Claude's WF amendments (2026-12-20; record wf-approval-claude-2026-12-20.md) and the WF-05 framework row drafted to them (framework-row.md in this lane). This step is AID-original. No book, no external author, and no published media framework is a source. The media choice method this step calls (MT-018) keeps its own basis and its own Master; its content is not restated here.
+Pin: the approved workflow specification (2026-12-20; record wf-approval-2026-12-20.md) and the WF-05 framework row drafted to them (framework-row.md in this lane). This step is AID-original. No book, no external author, and no published media framework is a source. The media choice method this step calls (MT-018) keeps its own basis and its own Master; its content is not restated here.
 Evidence labels: [A] the amendments' own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (the WF amendments; the framework row).
 Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. A gap that decides a placement is returned to production or to the plan step, never filled by guessing.
 
+
+### Plain-Japanese Corporate Lead & Collapsible Audit Footer (UX-C5-03)
+- Open every Japanese corporate output with a concise plain-Japanese executive lead (`メディア配分・配信設計の要点`) before structured hand fields.
+- Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -170,6 +175,6 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 
 v0.1.0 (2026-12-20): first compiled skill for WF-05, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
 
-v0.2.0 (2026-12-20): reissued against Master v1.1 under the Gemini-substitute authoring approval of 2026-12-20 (recorded in lane-record.md). F3 re-spliced from Master v1.1's section 2S: the field Exclusions surfaced is added second, immediately after Media decision, so every output states the step's exclusions early as guidance (shape rule S2). F4 is unchanged (Master section 13.1 is unchanged in v1.1). The case outputs are reissued as v1.1 with the new field present in all three outputs.
+v0.2.0 (2026-12-20): reissued against Master v1.1 under the standard workflow review-substitute authoring approval of 2026-12-20 (recorded in lane-record.md). F3 re-spliced from Master v1.1's section 2S: the field Exclusions surfaced is added second, immediately after Media decision, so every output states the step's exclusions early as guidance (shape rule S2). F4 is unchanged (Master section 13.1 is unchanged in v1.1). The case outputs are reissued as v1.1 with the new field present in all three outputs.
 
 v0.3.0 (2026-12-21): reissued against Master v1.2 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.2 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.

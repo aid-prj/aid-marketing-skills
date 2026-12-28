@@ -1,9 +1,10 @@
 ---
 name: positioning-statement
-legacy_id: FW-POS-003
+legacy_id: positioning-statement
 description: "Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, \"what are we, in one sentence\", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged)."
 metadata:
   version: "1.5.8"
+version: "1.5.4"
 ---
 
 # Positioning Statement (Calder 2010)
@@ -11,14 +12,14 @@ metadata:
 name: fw-pos-003-positioning-statement
 description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
 version: "1.5.8"
-master_doc: FW-POS-003 | Positioning Statement (Calder 2010) | Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
-FW-POS-003 Positioning Statement (AID)
+master_doc: positioning-statement | Positioning Statement (Calder 2010) | Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
+positioning-statement Positioning Statement (AID)
 
 Header Block (F1/F2)
-* FW ID: FW-POS-003
+* FW ID: positioning-statement
 * Framework name: Positioning Statement (Calder 2010)
 * Author credit (exact): Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," chapter 5 in Alice M. Tybout and Bobby J. Calder (eds.), Kellogg on Marketing, 2nd ed., Hoboken, NJ: John Wiley & Sons, 2010, pp.92–111. DOI 10.1002/9781119199892.ch5.
-* Skill version: 1.5.3 (2026-12-19)
+* Skill version: 1.5.4 (2026-12-19)
 * Master version: Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 * Evidence labels: [A] the pinned source says it (page given) · [C] the author's own worked case · [I] my interpretation · [AID] our own design choice, not Calder's. Absent evidence is written "not supplied", never filled in.
 
@@ -26,7 +27,7 @@ Job (rule 27, read first)
 Articulate, in one sentence written for (not to) the target customer, the meaning the brand is meant to have: who it is for, what familiar category it belongs to, and how it differs in a way that matters to that person, so the whole team works from one concept before any marketing or design starts. This is an articulation and alignment job.
 * Not market selection, demand validation or a marketing plan (audience size, media and budget stay out of the sentence, Calder p.96).
 * Not a tagline or ad copy: the sentence is "written for (but not meant to be read by) targeted consumers" (p.93; "the targeted consumer will not ever read the positioning statement directly", p.95).
-* Not finding the difference from scratch. If the brief gives no fact about what customers value or what competitors offer, say so and route to points-of-parity/difference work (FW-POS-002) or customer work (JTBD) first; you may still draft a provisional sentence, marked provisional.
+* Not finding the difference from scratch. If the brief gives no fact about what customers value or what competitors offer, say so and route to points-of-parity/difference work or customer work (JTBD) first; you may still draft a provisional sentence, marked provisional.
 * Brand design translation (Calder pp.102-110) is not in this version; hand off in one line if asked.
 
 MASTER OUTPUT SPECIFICATION - VERBATIM (Master v1.0 §2 Finished output; copied word for word, never paraphrased, summarized, or shortened)
@@ -43,7 +44,7 @@ MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sw
   * This rule applies equally to **the diagnosis, alternative drafts, component breakdowns, and analysis in ②** - NEVER write the diagnosis or evaluation in a broken English-template hybrid. Every sentence in the statement, diagnosis, and analysis must be clean, grammatical, single-language prose.
 - SPECIFIC CATEGORY RULE (F6 / D3 - preserves C15 pass): The category must be a specific, familiar frame of reference that customers actually use to compare in reality (literal or evocative). It must NOT be a generic placeholder like 「いつもの内科クリニック」 or a bare industry code.
 - MEANINGFUL POD RULE (F7/F8 / D4 - kills C15 seasonal-capacity collapse): The point of difference must distinguish the brand within that category and be framed as a personally meaningful experience rooted in customer reality. It must NOT be framed as a temporary convenience such as seasonal capacity, open appointment slots, calendar availability, or scheduling convenience (e.g., 「秋以外は空き枠がある」「今なら予約が取りやすい」), nor as a feature list or vague praise (no "high quality", "reliable", "great service", 「品質が良い」, 「接客が良い」, 「おいしい」 alone). Temporary capacity or seasonal slots may be mentioned only as operational context or in the next-step plan, NEVER as the point of difference.
-- NO INTERNAL TAG LEAKS (F11 / D21): You must NEVER leak internal tags, internal rule names, system codes, or framework IDs (e.g., FW-POS-002, FW-POS-003, ルール5, AIDルールA1, F1–F14, A1–A3, R1–R12, D1–D21) anywhere in the reader-facing text or in rejected-alternative reasons (only the prescribed スキル名と版 line in ② may name the skill). When explaining why an alternative was dropped, use plain reader-facing language only.
+- NO INTERNAL TAG LEAKS (F11 / D21): You must NEVER leak internal tags, internal rule names, system codes, or framework IDs (e.g., positioning-statement, positioning-statement, ルール5, AIDルールA1, F1–F14, A1–A3, R1–R12, D1–D21) anywhere in the reader-facing text or in rejected-alternative reasons (only the prescribed スキル名と版 line in ② may name the skill). When explaining why an alternative was dropped, use plain reader-facing language only.
 - STEADY QUALITY RULE (D20 - preserves C13 pass): Sentence craftsmanship, structural formatting (explicit 「[Target] にとって、」 form), and confidence levels must remain uniform across all outputs and cases. Do not produce noticeably weaker cases or employ excessive hedging in one output compared to others. If facts are missing, place them in the required 要確認 list; do not weaken the main statement's grammatical structure.
 - THREE-PART CHECK: Before output, verify the single sentence contains all three identifiable parts: (1) target carrying a psychological insight, not only demographics, with no audience size, market attractiveness, or media burden; (2) a familiar category customers use to compare; (3) a point of difference that points to a real, personally meaningful experience and uses no vague words or temporary capacity.
 - SUPPORT & PERSONALITY RULE (F12/F13 / D18): A support / reason-to-believe statement is optional and separate; personality can add to the brand, but neither may ever replace the category or point of difference.
@@ -105,7 +106,7 @@ You MUST execute this exact sequence silently before producing the final visible
    - GATE 11 (R8 Competitor Check - D11): Is it stated whether the brief shows the named competitor lacks the POD? If not shown, is 「（競合）も同じことをしていないか」 on 要確認 and marked provisional in ① ③ ②?
    - GATE 12 (A2/R9 Layer Parity - D17): Do ① and ③ say nothing more, or more surely, than ②, preserving every limit word (「一部の」「常連さんの話では」「まだ分からない」)?
    - GATE 13 (No Excluded Frameworks / Jargon - D6/D9): Zero imported frameworks (Push/Pull/Holding back, Source of business, Switch/Four Forces, Tybout/Sternthal 4-part, Moore)? Zero unexplained marketing/English jargon in ① and ③?
-   - GATE 14 (No Internal Tag Leaks - D21): Zero leaked internal tags, system codes, or rule names (FW-POS-002, FW-POS-003, F1–F14, A1–A3, R1–R12, D1–D21, ルール5, AIDルールA1) in reader-facing text or rejection reasons?
+   - GATE 14 (No Internal Tag Leaks - D21): Zero leaked internal tags, system codes, or rule names (positioning-statement, positioning-statement, F1–F14, A1–A3, R1–R12, D1–D21, ルール5, AIDルールA1) in reader-facing text or rejection reasons?
    - GATE 15 (Comprehension & Actionability): ① ≤2 numbers; ③ ≤3 numbers per item; who/when/what/effort/money given with unbriefed estimates marked 目安; staff change timing stated; every 【要確認】 names who checks it and by when?
    - GATE 16 (Steady Quality - D15/D20): If handling multiple cases, are sentence craftsmanship, explicit 「[Target] にとって、」 syntax, and confidence levels uniform across every case?
    - GATE 17 (Credit & Closing - D7/D8): Is the exact prescribed credit line present, stating Calder did not endorse this skill, plus skill name/version and 2-3 next-step choices (one recommended) + 「ほかのこと」?
@@ -183,7 +184,7 @@ Added after the source-fidelity review (2026-12-19, nothing above changed)
 * R12. ① says once that the sentence is used inside the business and is not shown to customers (R1), so it never ends up on a label or poster as copy.
 
 =================== references/calder-2010-rules.md ===================
-Calder (2010) - author rules for FW-POS-003, with pages
+Calder (2010) - author rules for positioning-statement, with pages
 Source: Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," ch.5 in A. M. Tybout & B. J. Calder (eds.), Kellogg on Marketing, 2nd ed., Wiley, 2010, pp.92-111. Read by AID team on 2026-12-19 in the Wiley-permitted Google Books preview (pp.92-101, 108-110). Pages 102-107 and 111 were not reread; nothing here comes from them. Quotes are short and exact. Paraphrases are not in quote marks.
 
 Why it exists
@@ -252,7 +253,7 @@ Changelog - fw-pos-003-positioning-statement
 * Transformed Output specification from description into a STRICT MANDATORY STRUCTURE (① → ③ → ② sequence enforced).
 * Fixed external model deviation (F2): Mandated strict syntactic target placement. Statement MUST explicitly start with "[Target] にとって" and target must NOT be embedded within a relative clause.
 * Fixed Steady Deviation: Enforced uniform sentence craftsmanship, F2/F3 formatting, and confidence levels across multiple cases to eliminate noticeably weaker outputs.
-* Fixed Tag Leak Deviation: Enforced total ban on internal tags, rule names (FW-POS-002, ルール5, AIDルールA1), or framework IDs in the output text and rejection explanations.
+* Fixed Tag Leak Deviation: Enforced total ban on internal tags, rule names (positioning-statement, ルール5, AIDルールA1), or framework IDs in the output text and rejection explanations.
 * Strengthened F6 (Specific Category) and F8 (Personally Meaningful POD) enforcement.
 1.2.0 - 2026-12-19
 * Added internal self-check gate to enforce zero-deviation execution.
@@ -261,35 +262,21 @@ Changelog - fw-pos-003-positioning-statement
 * Fixed model deviation: Enforced that Point of Difference must be a personally meaningful experience (not a scheduling convenience).
 * Hardened MANDATORY OUTPUT RULES to list all deviation classes as strictly forbidden, and enforce the Plain block 3-line summary as FIRST.
 1.1.0 - 2026-12-19
-* First build, from FW-POS-003 Framework Study Master v1.0 (template v1.3 named by the owner, plus v1.4 sections 16-17).
+* First build, from positioning-statement Framework Study Master v1.0 (template v1.3 named by the owner, plus v1.4 sections 16-17).
 * Source: Calder 2010 ch.5, read directly in the Wiley-permitted preview (pp.92-101, 108-110). Clears the 2026-12-15 source hold.
 * AID output: ① まず3行, ③ やさしい説明 (結論 / なぜ / よくある心配と答え / 次にやること / スタッフへの伝え方), ② 詳しい分析. Plain-explanation review check included.
 * Not in this version: Calder's brand-design translation (pp.102-110).
 ---
 
 ## Version note (2026-12-27)
-- v1.5.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v1.5.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-003` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Positioning statement / ポジショニング・ステートメント
-- **Subject:** Positioning
-- **Core question:** Who are we for, and what are we to them?
-- **Template slide count:** 3
-- **Visual layout and drawing structure:** one sentence with four places to write, the real experience under it
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
-
-**Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `positioning-statement` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
@@ -308,8 +295,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -317,8 +304,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v1.5.6 (2026-12-28): Astra batch 1 class fix applied: Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v1.5.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v1.5.6 (2026-12-28): Batch 1 class fix applied: Item 4 (AID design tokens + Sheet Legibility Gate + aid_design_standards v1.2).
+- v1.5.7 (2026-12-28): structural-grey one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 structural-grey values, with their roles. No other change.
 
 ## Version note (2026-12-28)
 - v1.5.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.

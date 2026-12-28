@@ -1,16 +1,16 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.5"
-description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use FW-BR-001."
+version: "0.1.6"
+description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype-check."
 ---
 
 # Brand Holotype Model 8-element check
 
 ## F1 Header block
 
-- Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to FW-BR-001 Brand Holotype Model.
-- Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled FW-BR-001 Master.
+- Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to brand-holotype-check Brand Holotype Model.
+- Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled brand-holotype-check Master.
 - Skill version: v0.1.4 (2026-12-20).
 Master version: v1.0.
 - Job: given a drafted set of eight Brand Holotype Model elements for one brand, check each element against its definition, check the causal fit and contradictions between elements, and return a verdict per element plus a fix list. This skill checks a draft. It does not author one.
@@ -18,7 +18,7 @@ Master version: v1.0.
 ## F2 Source pin and evidence discipline
 
 - Source pin: 「Brand Holotype & Perception Flow Operating Framework」, native operating framework file, references/originals/native/brand_holotype_perception_flow_framework.md. Operative sections for this skill: section 1 (the eight elements, §1.1 to §1.8), section 2 (coherence and the stable layer), section 9 (terminology), section 10 (output structure), section 11 (quality checks).
-- Element ground truth: the settled FW-BR-001 Master and skill v1.8.1 govern what each element must hold. This skill's Master (MT-012 Master v1.0) governs the check.
+- Element ground truth: the settled brand-holotype-check Master and skill v1.8.1 govern what each element must hold. This skill's Master (MT-012 Master v1.0) governs the check.
 - Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Labels live in builder records, never in reader-facing output.
 - Absent evidence is written 未確認 or 欠落, never filled in. No numeric score exists in the source; none is produced.
 
@@ -100,7 +100,7 @@ Order in every output: ① まず3行 box first, then ② the full check output,
 ## F9 Internal self-check gate
 
 Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. The F4 self-check runs at the end of every output; its result is recorded with the build records and never appears in the output. A failed or unrun gate never reaches a judge.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 
@@ -108,7 +108,7 @@ The Master's §14 test pack runs against this skill unchanged. The pack itself i
 
 ## F11 No leakage
 
-Internal tags, rule numbers, other skills' framework IDs (beyond the F1 header's naming of FW-BR-001 as this method's companion), and builder commentary never appear in reader-facing output. In outputs, the framework under check is named only inside the prescribed credit line.
+Internal tags, rule numbers, other skills' framework IDs (beyond the F1 header's naming of brand-holotype-check as this method's companion), and builder commentary never appear in reader-facing output. In outputs, the framework under check is named only inside the prescribed credit line.
 
 ## F12 Custody
 
@@ -144,25 +144,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `MT-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Brand Holotype Model check / ブランド・ホロタイプ・モデルの点検
-- **Subject:** Brand
-- **Core question:** Is our brand definition complete, all eight parts?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** eight boxes with a mark each, one on top, three in the middle, four below, lines between those that must lead to each other, broken where they don't; second drawing: one large sentence, I can ... because ..., over the list of what to fix
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `brand-holotype-check` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

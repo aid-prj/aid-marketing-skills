@@ -1,26 +1,32 @@
 ---
 name: funnel-measurement-trust-check
 legacy_id: SK-FN-001
-version: "1.0.1"
+version: "1.0.3"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
 
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## F1 Header block
-Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
+Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
 Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID original measurement-integrity protocol built from the 2026-12-28 Chain C3 meta-audit findings, which established that starting funnel diagnosis without verifying event definitions, tracking continuity, period comparability, and sample power causes teams to "fix" broken tracking or run underpowered tests on phantom conversion drops.
 - Statistical power discipline: standard two-proportion sample-size estimation (two-sided alpha = 0.05, power = 0.80 as baseline unless the Owner sets a stricter threshold) applied to the candidate step's verified weekly volume, baseline conversion rate, and minimum detectable effect (MDE).
-- Evidence labels: [SUPPLIED] verified analytics exports, tag manager/GA4 event definitions, CRM stage logs, ad platform reports, and engineering release logs with dates; [PUBLIC] live page inspection of tags, redirects, and form behaviour checked with date; [AID] trust thresholds and routing rules.
-- Evidence discipline: an unverified assumption that "GA4 is probably fine" is never treated as trusted. Any uninspected step is marked `not verified` (Japanese reader text: 未検証 in internal working records only; never stamped onto delivered sheets) and prevents a full `TRUSTED` verdict.
+- Evidence labels: [SUPPLIED] verified analytics exports, tag manager and web analytics platform event definitions, CRM stage logs, ad platform reports, and engineering release logs with dates; [PUBLIC] live page inspection of tags, redirects, and form behaviour checked with date; [AID] trust thresholds and routing rules.
+- Evidence discipline: an unverified assumption that "the web analytics platform is probably fine" is never treated as trusted. Any uninspected step is marked `not verified` (Japanese reader text: 未検証 in internal working records only; never stamped onto delivered sheets) and prevents a full `TRUSTED` verdict.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
+### Lite Measurement Triage Mode (UX-C3-01 - Solo / Non-Technical Marketers)
+- When the user is a solo or non-technical marketer without direct access to tag managers, ITP logs, or CRM webhook records, run **3 plain-Japanese triage checks** (max 3-4 questions in 1 turn) instead of demanding all 6 engineering-grade audits up front:
+  1. 問い合わせ数や注文数の「一番信頼できる元の数字」（CRM・受注表・メール件数など）は何か？
+  2. 比較している2つの期間で、ページ・フォーム・広告配信の大きな変更はあったか？
+  3. アクセス数（分母）が増減したのか、実際の申込数（分子）が減ったのか？
+- If these 3 checks show no obvious break, issue `PROVISIONAL - DIRECTIONAL SLICE` so funnel diagnosis can proceed immediately with assumptions logged.
 Field 1. Funnel Scope and Step Definition Map: list every funnel step in scope from entry to commercial outcome (for example: ad click or organic visit -> landing page view -> CTA click -> form start -> form submit / MQL -> SQL / meeting -> closed won / order). For each step, record:
-- Exact system of record (GA4, Adobe Analytics, server log, CRM, marketing automation, cart/checkout).
+- Exact system of record (web analytics platform, server log, CRM, marketing automation, cart/checkout).
 - Exact event name or stage trigger.
 - Numerator and denominator formula.
 - Comparison windows being evaluated (for example, current 28 days vs. prior 28 days or YoY).
@@ -45,7 +51,7 @@ Field 4. Denominator and Definition Drift Audit: test the reported funnel drop a
 - Did any stage definition change (for example, MQL scoring threshold, form field count, or bot filter)?
 - Are cross-system totals reconciled within an acceptable variance band (flag any >10% unexplained discrepancy between analytics conversions and CRM/order records)?
 
-Field 5. Sample Size and Statistical Power Gate: for the candidate bottleneck step, record:
+Field 5. Sample Size and Statistical Power Gate (Plain-Japanese Quick-Lookup Rule / UX-C3-03: **月間CVが100件未満ならA/Bテスト不可・1点改善＋前後比較へ** - state this plain-Japanese rule first before optional alpha/MDE math): for the candidate bottleneck step, record:
 - Verified baseline conversion rate `p0` and weekly denominator volume `n_week`.
 - Target minimum detectable effect (MDE, relative and absolute).
 - Required sample size per variant (two-sided alpha = 0.05, power = 0.80) and resulting test duration in weeks for a 50/50 split.
@@ -56,10 +62,13 @@ Field 5. Sample Size and Statistical Power Gate: for the candidate bottleneck st
 Field 6. Measurement Trust Verdict and Routing Handoff: issue exactly one verdict and the concrete next-step handoff:
 - `TRUSTED - PROCEED TO CONSTRAINT DIAGNOSIS`: definitions match, no material instrumentation or mix distortion found; hand off verified step table to `constraint-closest-to-sales` and `kpi-tree`.
 - `PROVISIONAL - PROCEED WITH EXPLICIT CAVEATS`: minor gaps or mix shifts identified and isolated (for example, segment by high-intent channel only); state the exact filtered slice allowed into `constraint-closest-to-sales`.
-- `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis, issue the prioritized tracking-fix ticket list, and set the re-audit date.
+- `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis as a final judgment, issue the prioritized tracking-fix ticket list, and set the re-audit date. Alongside that ticket list and re-audit date, always append a clearly bannered **Provisional Bottleneck Hypothesis Preview** headed `[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`: list the candidate bottleneck hypotheses the available (untrusted) numbers and qualitative signals suggest, each tagged as a hypothesis with the tracking fix that would confirm or reject it, so the team can prepare internal alignment before the re-audit without treating any number as final.
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: AID - Funnel Measurement Trust Check (SK-FN-001)` (for Japanese delivered sheets without internal IDs: `提供：AID`).
+`Author credit: AID - Funnel Measurement Trust Check` (for Japanese delivered sheets: `提供：AID`).
+
+### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
+- Lead every Japanese output with a plain-Japanese 3-line summary (`計測の信頼度と今すぐ取る一手`) and place English statistical/audit tokens (`alpha = 0.05`, `MDE`, `POWERED FOR A/B TEST`, `CI1-CI7`) inside an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -68,7 +77,7 @@ Credit line (fixed, verbatim, at the close of every output):
 - CI3: Did Field 3 separate true conversion drops from channel-mix or attribution-model shifts?
 - CI4: Did Field 4 reconcile web analytics conversion counts against CRM or order records and flag any >10% gap?
 - CI5: Did Field 5 compute explicit sample size and test duration from verified volume rather than assuming an A/B test is viable?
-- CI6: Does Field 6 issue one exact verdict, stopping diagnosis whenever numbers are untrusted?
+- CI6: Does Field 6 issue one exact verdict, stopping diagnosis as a final judgment whenever numbers are untrusted, and, when the verdict is `UNTRUSTED` (>10% CRM mismatch, tracking break, or denominator distortion), append the bannered **Provisional Bottleneck Hypothesis Preview** (`[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`) alongside the prioritized tracking-fix ticket list and re-audit date?
 - CI7: Is the delivered sheet completely free of internal IDs, evidence tags, seat names, and knowledge-state caveats?
 
 ## F5 Exclusions
@@ -83,7 +92,7 @@ No extra fields beyond Fields 1 to 6. No speculative buyer-psychology claims bef
 ## F7 Deviation classes
 - Class A (Hard fail): Clearing a funnel for diagnosis when >10% unexplained analytics-to-CRM discrepancy or broken conversion tracking exists; recommending an A/B test on an underpowered step without flagging sample duration; inventing missing analytics figures.
 - Class B (Structural fail): Omitting denominator drift check; failing to separate channel-mix shift from step conversion drop; skipping any of the six Field 2 failure modes.
-- Class C (Formatting fail): Missing visual summary PNG card; leaking internal tags or skill IDs onto the delivered sheet.
+- Class C (Formatting fail): Missing copy-pasteable Markdown summary (or unverified optional PNG card when requested); leaking internal tags or skill IDs onto the delivered sheet.
 
 ## F8 Reader layers
 - **Working record (internal):** Full Fields 1 to 6 with raw export dates, discrepancy percentages, power math, and F4 self-check log.
@@ -94,7 +103,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to 
 
 ## F10 Test hooks
 - Test 1 (Mix-shift illusion): Site-wide CVR fell from 2.4% to 1.6% after a new YouTube/display campaign doubled top-of-funnel sessions while search CVR held steady at 3.1%. Verify Field 3 and Field 4 catch the denominator expansion and prevent an unnecessary LP redesign.
-- Test 2 (Broken CRM sync): GA4 shows 180 form submits but CRM shows 92 MQLs (49% gap) after a form-domain migration. Verify Field 6 returns `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`.
+- Test 2 (Broken CRM sync): The web analytics platform shows 180 form submits but CRM shows 92 MQLs (49% gap) after a form-domain migration. Verify Field 6 returns `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`.
 - Test 3 (Low-volume B2B step): Enterprise LP gets 300 visits/week at 2.0% CVR (6 leads/week) and team wants to A/B test a 15% relative lift. Verify Field 5 flags `UNDERPOWERED FOR A/B TEST` and prohibits a noisy split test.
 
 ## F11 No leakage
@@ -109,7 +118,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 3. Audit all six tracking failure modes in Field 2 and channel/attribution comparability in Field 3.
 4. Run the denominator drift and cross-system reconciliation check in Field 4.
 5. Calculate sample size, required duration, and A/B power status for the candidate step in Field 5.
-6. Issue the Field 6 trust verdict and routing handoff, run F4 self-check (CI1 to CI7), and render and visually verify the terminal PNG summary card.
+6. Issue the Field 6 trust verdict and routing handoff, run F4 self-check (CI1 to CI7), and deliver the dual-mode terminal output (copy-pasteable Japanese Markdown summary by default; optional visually verified PNG card when requested in a rendering-capable runtime).
 
 ## Elements
 - Six-mode tracking and instrumentation integrity checklist.
@@ -118,20 +127,17 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Three-state trust verdict (`TRUSTED`, `PROVISIONAL`, `UNTRUSTED`).
 
 ## Changelog
+- v1.0.3 (2026-12-28): Batch A Round 2 `BA-R2-001`: under the `UNTRUSTED` verdict, append a bannered Provisional Bottleneck Hypothesis Preview alongside the tracking-fix ticket list and re-audit date (Field 6), mirrored in CI6. F1 header version synced to frontmatter. Replaced the vendor name in the Dual-Mode default line with a generic chat reference (`BA-R2-003`).
+- v1.0.2 (2026-12-28): Library V4 Patch Pack A: Dual-Mode Output (Markdown default + optional PNG) and analytics vendor scrub.
 - v1.0.1 (2026-12-28): Slug fix from the C2 to C5 V3 dry-run: replaced the non-repository slug `ab-testing-and-experimentation` with the repository slug `ab-testing` in the scope statement and F5 exclusions. No other change.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-FN-001`), built to close the Chain C3 funnel measurement-trust gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `funnel-measurement-trust-check` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `funnel-measurement-trust-check`. Render a structured 1-page visual-summary card (`PNG`) containing the headline trust verdict, the funnel step reconciliation table, any flagged tracking/mix distortions, and the A/B statistical power gate status.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `funnel-measurement-trust-check` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
