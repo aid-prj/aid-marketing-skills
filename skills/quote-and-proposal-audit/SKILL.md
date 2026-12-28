@@ -1,14 +1,14 @@
 ---
 name: quote-and-proposal-audit
 legacy_id: quote-and-proposal-audit
-version: "0.1.8"
+version: "0.1.9"
 description: "Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions to ask. Use when an agency, vendor or AI has handed something over."
 ---
 
 # 検収 (Audit of a Quote, Proposal, or AI Marketing Output)
 
 ## F1 Header block
-FW ID: quote-and-proposal-audit | Framework: 検収 audit set (audit of an agency quote, a proposal, or AI generated marketing output) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 (2026-12-28; corporate strategy source and Vendor Claim Verification Record) | Master: quote-and-proposal-audit Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: quote-and-proposal-audit | Framework: 検収 audit set (audit of an agency quote, a proposal, or AI generated marketing output) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 (2026-12-28; corporate strategy source and Vendor Claim Verification Record) | Master: quote-and-proposal-audit Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: AID-original. This skill is an audit set built by AID on the base of Marketing Reality Check (`marketing-reality-check`), an AID internal skill. It extends that base; it does not replace it, and a run of this skill is not a run of `marketing-reality-check`. No external author is a source of this audit set, and no output credits, quotes, or claims one.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a seven field audit result for one document, specified at F3. It checks the document against the owner's strategy as supplied, against price (structurally, and against a range only where a range is held in the project records or supplied by the owner), and against what is missing or unpriced. It never states a market price without a held basis. It does not negotiate, does not review contract terms as a lawyer, does not judge work already delivered, and does not produce a replacement proposal or a rebuilt strategy. Open question, stated and not settled: whether 検収 is also offered as a staffed per job service, as a self serve skill only, or as both is the plan revision gate's question; this skill takes no position on it. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the questions, checks, and document requests the audit itself calls for. The only other addition layer is the chartered Vendor Claim Verification Record (Chain 9 Step 4, corporate runs), a separate record produced after the F3 audit and before the Owner Mandate lock and `negotiation`, as F6 states.
 
@@ -79,9 +79,9 @@ Fix Field 1 first: identify the document, its issuer, its date, and its stated t
 ## Version note (2026-12-27)
 - v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
@@ -95,7 +95,7 @@ Fix Field 1 first: identify the document, its issuer, its date, and its stated t
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

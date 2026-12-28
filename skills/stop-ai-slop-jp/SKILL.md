@@ -140,9 +140,9 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item
 ## Version note (2026-12-27)
 - v0.1.5 (2026-12-27): added the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Template status:** No pre-built slide template exists for `stop-ai-slop-jp` in the AID 249-framework slide index (A text tool: the result is the repaired text). Optionally, when image rendering is available, render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
@@ -150,7 +150,7 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
