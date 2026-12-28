@@ -1,14 +1,14 @@
 ---
 name: funnel-measurement-trust-check
 legacy_id: SK-FN-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
 
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## F1 Header block
-Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
+Skill ID: SK-FN-001 | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
 Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -62,7 +62,7 @@ Field 5. Sample Size and Statistical Power Gate (Plain-Japanese Quick-Lookup Rul
 Field 6. Measurement Trust Verdict and Routing Handoff: issue exactly one verdict and the concrete next-step handoff:
 - `TRUSTED - PROCEED TO CONSTRAINT DIAGNOSIS`: definitions match, no material instrumentation or mix distortion found; hand off verified step table to `constraint-closest-to-sales` and `kpi-tree`.
 - `PROVISIONAL - PROCEED WITH EXPLICIT CAVEATS`: minor gaps or mix shifts identified and isolated (for example, segment by high-intent channel only); state the exact filtered slice allowed into `constraint-closest-to-sales`.
-- `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis, issue the prioritized tracking-fix ticket list, and set the re-audit date.
+- `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis as a final judgment, issue the prioritized tracking-fix ticket list, and set the re-audit date. Alongside that ticket list and re-audit date, always append a clearly bannered **Provisional Bottleneck Hypothesis Preview** headed `[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`: list the candidate bottleneck hypotheses the available (untrusted) numbers and qualitative signals suggest, each tagged as a hypothesis with the tracking fix that would confirm or reject it, so the team can prepare internal alignment before the re-audit without treating any number as final.
 
 Credit line (fixed, verbatim, at the close of every output):
 `Author credit: AID - Funnel Measurement Trust Check` (for Japanese delivered sheets: `提供：AID`).
@@ -77,7 +77,7 @@ Credit line (fixed, verbatim, at the close of every output):
 - CI3: Did Field 3 separate true conversion drops from channel-mix or attribution-model shifts?
 - CI4: Did Field 4 reconcile web analytics conversion counts against CRM or order records and flag any >10% gap?
 - CI5: Did Field 5 compute explicit sample size and test duration from verified volume rather than assuming an A/B test is viable?
-- CI6: Does Field 6 issue one exact verdict, stopping diagnosis whenever numbers are untrusted?
+- CI6: Does Field 6 issue one exact verdict, stopping diagnosis as a final judgment whenever numbers are untrusted, and, when the verdict is `UNTRUSTED` (>10% CRM mismatch, tracking break, or denominator distortion), append the bannered **Provisional Bottleneck Hypothesis Preview** (`[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`) alongside the prioritized tracking-fix ticket list and re-audit date?
 - CI7: Is the delivered sheet completely free of internal IDs, evidence tags, seat names, and knowledge-state caveats?
 
 ## F5 Exclusions
@@ -127,6 +127,8 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Three-state trust verdict (`TRUSTED`, `PROVISIONAL`, `UNTRUSTED`).
 
 ## Changelog
+- v1.0.3 (2026-12-28): Batch A Round 2 `BA-R2-001`: under the `UNTRUSTED` verdict, append a bannered Provisional Bottleneck Hypothesis Preview alongside the tracking-fix ticket list and re-audit date (Field 6), mirrored in CI6. F1 header version synced to frontmatter. Replaced the vendor name in the Dual-Mode default line with a generic chat reference (`BA-R2-003`).
+- v1.0.2 (2026-12-28): Library V4 Patch Pack A: Dual-Mode Output (Markdown default + optional PNG) and analytics vendor scrub.
 - v1.0.1 (2026-12-28): Slug fix from the C2 to C5 V3 dry-run: replaced the non-repository slug `ab-testing-and-experimentation` with the repository slug `ab-testing` in the scope statement and F5 exclusions. No other change.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-FN-001`), built to close the Chain C3 funnel measurement-trust gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
@@ -134,7 +136,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `funnel-measurement-trust-check` operates in **Dual-Mode Output**:
-1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)

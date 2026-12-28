@@ -2,14 +2,14 @@
 name: workflow-creative
 legacy_id: WF-03
 description: "Step 3 of the AID campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed."
-version: "0.4.3"
+version: "0.4.4"
 ---
 
 # Workflow: Creative
 
 ## F1 Header block
 
-FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.3 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.4 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one creative hand specified at F3. The Master limits this step to turning the approved strategy hand into a creative product in draft form and handing it to the production step; it re-decides no strategy and produces nothing itself. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 
@@ -127,7 +127,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (how the skill runs; Master section 7 order)
 
-Step 1: read the strategy step's strategy hand as received, confirm the owner's strategy approval is recorded in it, and check it for gaps. A missing approval stops the step at HOLD: write the HOLD return and end. A decisive gap returns the same way.
+Step 1: read the strategy step's strategy hand as received, confirm the owner's strategy approval is recorded in it, and check it for gaps. A missing approval stops the step at HOLD: write the HOLD return and end, unless the Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01) is invoked for a verbal executive mandate, in which case draft creative under `PROVISIONAL STRATEGY LOCK - OWNER SIGN-OFF REQUIRED BEFORE LAUNCH` and gate final launch on Owner sign-off. A decisive gap returns the same way.
 Step 2: restate the decision exactly as received, in one line. If it cannot be expressed as received, return to the strategy step with the reason.
 Step 3: write the one creative idea in one line, serving the decision.
 Step 4: write the expression in producible draft detail: exact words, pictures described, layout or sequence in words, form and size as the hand names.
@@ -135,7 +135,7 @@ Step 5: write the perception move, element by element, from the hand's perceptio
 Step 6: run the stop or refuse check by name against the expression, then the claim check against the brief facts. Remove or refuse what fails; never soften a refusal.
 Step 7: carry the observable forward unchanged, name and remove any element that changes the counting, and write the rejected directions, the approval point, and time and cost as stated. Assemble in the section 2S order, run the F4 self-check, and record it through F9.
 Working rules that bind every run:
-- A strategy hand without its approval recorded stops at HOLD (Master edge C-E1); no creative work starts on it.
+- A strategy hand without its approval recorded stops at HOLD (Master edge C-E1); no creative work starts on it, unless the Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01) is invoked for a verbal executive mandate, in which case draft creative under `PROVISIONAL STRATEGY LOCK - OWNER SIGN-OFF REQUIRED BEFORE LAUNCH` and gate final launch on Owner sign-off.
 - The expression serves the decision exactly as received (Master edge C-E2); re-deciding is a return to the strategy step.
 - Nothing stopped or refused appears in the expression in any form (Master edge C-E3).
 - Every claim traces to a brief fact (Master edge C-E4).
@@ -145,7 +145,7 @@ Working rules that bind every run:
 
 ## Elements (labels and definitions carried from Master section 3)
 
-EL1 Approved strategy hand: the strategy step's hand with the owner's strategy approval recorded; a missing approval stops the step at HOLD.
+EL1 Approved strategy hand: the strategy step's hand with the owner's strategy approval recorded; a missing approval stops the step at HOLD, unless the Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01) is invoked for a verbal executive mandate, in which case draft creative under `PROVISIONAL STRATEGY LOCK - OWNER SIGN-OFF REQUIRED BEFORE LAUNCH` and gate final launch on Owner sign-off.
 EL2 Decision carried in: the strategy decision restated exactly, in one line; the idea serves it, never replaces it.
 EL3 Creative idea: the one idea carrying the decision, in one line; executions belong to the expression.
 EL4 Expression: the creative product in producible draft detail; the finished artifact is the production step's output, not this step's.
@@ -179,3 +179,5 @@ v0.2.0 (2026-12-20): reissued against Master v1.1 under the standard workflow re
 v0.3.0 (2026-12-20): reissued against Master v1.2 in the same round, on the substitute judge's round 2 verdict. F3 is re-spliced verbatim from Master v1.2 section 2S and now carries twelve fields, the exclusions surfaced field standing immediately after Decision carried in, so shape rule S2 is instructed at the head of the output specification. The credit line order is unchanged (the standing form governs, per the parent decision of 2026-12-20).
 
 v0.4.0 (2026-12-21): reissued against Master v1.3 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.3 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+
+v0.4.4 (2026-12-28): Batch A Round 2 BA-R2-002. Procedure Step 1, the Working rules HOLD rule (Master edge C-E1), and EL1 now carry the explicit exception for the Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01): creative drafting proceeds under PROVISIONAL STRATEGY LOCK, and final launch stays gated on Owner sign-off. The HOLD stop otherwise stands.
