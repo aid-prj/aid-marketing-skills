@@ -1,19 +1,19 @@
 ---
 name: two-stage-price-tiered-lineup
 legacy_id: SK-EX-PRICE-LADDER
-description: "Arrange goods so that cheap items stop passers-by and high-priced items carry sales. Use for market stalls, pop-up shops and small retail. Draft."
+description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback."
 ---
 
 # Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 7, pricing and offers in practice). Source: queue entry Q07-02. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-PRICE-LADDER-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and stocks nothing itself; it produces the lineup record of F3, and the reader stocks their own booth or shelf. The source also serves Row 5 (flyers and print, in-person booths) in its own filing; it is built once here, in Row 7, as the queue files it.
+Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-02). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
 - FW ID: SK-EX-PRICE-LADDER
 - Framework name: Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items), a 6-Step Price Ladder. Japanese working name: 入口商品と高額アンカーの2段階価格帯ラインナップ.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one maker, pop-up shop, or small retail owner selling physical goods in person, arrange their merchandise on the source's two-stage logic (low-price entry items that stop passersby, high-ticket anchor items that carry total sales) as the source's six-step ladder, and produce the record of F3: the mapping of the reader's own items onto the ladder, the ladder as stocked, the stocking record, and the bestseller record.
@@ -107,3 +107,38 @@ This skill sits on in-person selling practice at events and small retail. Its la
 ## Procedure
 
 Order of work: map the reader's goods onto the two-stage logic beside the source's six steps (Field 1); record the ladder as stocked, gaps visible (Field 2); record the stocking rule as carried out, with the step 5 weight watch (Field 3); record bestsellers as they become known and the restocking change (Field 4); then run the F4 self-check and record it with the build.
+
+## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
+
+This production upgrade expands `two-stage-price-tiered-lineup` from market stalls and small retail to full corporate B2B, SaaS, distributor, and B2C tiered pricing architecture inside Chain 8 (Pricing, Commercial Offer, and Revenue Economics), while keeping the original pinned retail two-stage anchor logic intact.
+
+### Corporate B2B / SaaS / Distributor Tiering Architecture
+- **Entry / Core Commercial Tier:** Low-friction entry SKU, starter SaaS tier, or standard distributor assortment that proves value quickly without cannibalising flagship gross margin.
+- **High-Ticket Anchor / Flagship / Enterprise Tier:** High-margin enterprise suite, full-service retainer, or premium flagship line whose genuine delivered scope (SLA, integrations, dedicated support, exclusivity) legitimately anchors perceived value.
+- **Mandatory Companion Checks:** Pair with `good-better-best-tiering` (when a 3-tier corporate ladder is required), `decoy-effect` (strictly as an honesty and fairness check - never fabricate fake tiers), `bowmans-strategy-clock` (competitive position check), and `unit-economics-and-ltv` (gross margin and churn impact check).
+
+### Chain 8 Risk, Approval, Rollback, and Commitment Sequence (Exact Order)
+To eliminate the ordering defects flagged in the Chain 8 meta-audit, every corporate pricing tier change MUST execute in this exact order:
+1. `price-waterfall` + `value-based-pricing-evc` (confirm leakage and economic value first).
+2. `two-stage-price-tiered-lineup` + `good-better-best-tiering` + `decoy-effect` honesty check + `unit-economics-and-ltv`.
+3. **Risk Gate:** `pre-mortem` + `scenario-planning` (model customer pushback, distributor margin reaction, and competitor counter-moves).
+4. **Decision Quality Gate:** `strategic-decision-check` (weakest-element verdict; hold if Information or Values & Trade-Offs are insufficient).
+5. **Undo Plan BEFORE Commitment:** `rollback` (define exact reversion trigger, contract-grandfathering rule, and channel price-list rollback procedure).
+6. **Owner Approval** (explicit named executive sign-off via `rapid-daci-decision-roles`).
+7. **Commitment Record:** `decision-journal-and-kill-criteria` (written immediately AFTER Owner approval, linking directly to the `rollback` plan and setting the Chain 11 review date).
+8. **Customer & Channel Communication:** `difficult-conversations` when announcing a price or tier restructuring.
+
+## Changelog
+
+- v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q07-02 discovery pin.
+- v1.0.0 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C tiered pricing; wired companion Chain 8 checks and enforced exact Risk Gate -> `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria` sequence.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.

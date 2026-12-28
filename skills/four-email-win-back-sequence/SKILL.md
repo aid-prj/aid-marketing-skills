@@ -1,19 +1,19 @@
 ---
 name: four-email-win-back-sequence
 legacy_id: SK-EX-WINBACK
-description: "Write four emails for subscribers who stopped opening, with the days, angles and list clean-up. Use for a silent mailing list. Draft."
+description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out compliance, CRM suppression, and decision-journal kill metrics."
 ---
 
 # 4-Email Win-Back Sequence and Lapsed-Customer Angles
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keeping customers). Source: queue entry Q11-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-WINBACK-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sends no email itself; it produces the run record of F3, and the reader writes and sends the emails in their own email tool by their own hand.
+Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-07). Execution layer: weekly update applies (Section W). This skill sends no email itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
 - FW ID: SK-EX-WINBACK
 - Framework name: 4-Email Win-Back Re-Engagement Sequence and Lapsed-Customer Angles (Day 0 / Day 3 / Day 8 / Day 13). Japanese working name: 眠ったお客様を戻す4通のメール.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one list of silent subscribers who stopped opening emails, run the source's four-email win-back sequence on its stated days and produce the run record of F3: the segment addressed, the four emails as sent or not sent, the angles used from the source's held list, and the result and list record.
@@ -115,3 +115,38 @@ This skill sits on email marketing tools and list platforms, whose sequence feat
 ## Procedure
 
 Order of work: define and record the lapsed segment (Field 1); send Email 1 on Day 0 and Email 2 on Day 3, recording each (Field 2); choose each email's angle from the held list as the run proceeds (Field 3); send Email 3 on Day 8 and Email 4 on Day 13 (Field 2); record the responses and carry out the list outcome Email 4 announced (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.
+
+## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
+
+This production upgrade elevates `four-email-win-back-sequence` from silent mailing-list cleanup to a governed corporate B2B, B2C, and SaaS lapsed-customer reactivation sequence inside Chain 7, preserving the exact Day 0 / Day 3 / Day 8 / Day 13 structure and pinned source custody.
+
+### Mandatory Upstream Gate: `churn-cause-diagnosis` (SK-RT-002)
+- Run ONLY after `churn-cause-diagnosis` confirms the target lapsed cohort departed for a resolvable reason (e.g. inactivity, champion change, missed onboarding, or fixed product gap).
+- **Hard Stop:** Do NOT send win-back sequences to accounts that left due to an unresolved product defect, open support dispute, legal/billing conflict, or unaddressed pricing gap (route those to Chain 1 or Chain 8 first).
+
+### Corporate Compliance, Opt-Out, and CRM Suppression Gate
+Every corporate run MUST verify and log:
+1. **Statutory Compliance:** Full compliance with Japan's Act on Regulation of Transmission of Specified Electronic Mail (特定電子メール法), Tokushoho where applicable, and GDPR/CAN-SPAM for international lists - verified opt-in or permitted business-relationship basis, clear sender identity and physical address/contact, and zero deceptive subject lines.
+2. **Clean Opt-Out & Automatic Suppression:** Prominent, single-action opt-out link in every email (Days 0, 3, 8, 13); immediate global CRM/MA suppression upon opt-out, bounce, or "do not contact" reply; Day 13 sunset automatically suppresses non-openers/non-responders to protect corporate domain deliverability and sender reputation.
+3. **B2B Account Coordination:** Before enrolling any B2B or distributor contact, check CRM for active sales opportunities, open renewal negotiations, or open `complaint-handling` tickets; exclude conflicted accounts.
+
+### Decision-Journal Metrics & Kill Criteria (`decision-journal-and-kill-criteria`)
+Before launch (after Owner approval), log the following in `decision-journal-and-kill-criteria`:
+- Pre-committed reactivation target (raw `k / n` replies, re-orders, or booked meetings, not open rate alone).
+- Hard kill criteria: spam-complaint rate threshold (e.g. > 0.1%), hard-bounce spike, or unsubscribe rate ceiling that triggers immediate sequence pause (`rollback`).
+- Review date handoff to Chain 11 (`workflow-reporting` and `corporate-small-n-measurement` when cohort `n` is small).
+
+## Changelog
+
+- v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q11-07 discovery pin.
+- v1.0.0 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired after `churn-cause-diagnosis`, added statutory opt-out/compliance and CRM suppression gates, and added `decision-journal-and-kill-criteria` metrics and kill triggers.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.

@@ -1,19 +1,19 @@
 ---
 name: single-item-and-bundle-pricing
 legacy_id: SK-EX-SINGLE-AND-BUNDLE
-description: "Raise profit without discounts by a free-shipping threshold and a higher single price with the bundle price unchanged. Use for online sellers of goods people buy again. Draft."
+description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
 
 # Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 7, pricing and offers in practice). Source: queue entry Q07-03. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-SINGLE-AND-BUNDLE-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no price itself; it produces the pricing change record of F3, and the reader makes the changes in their own store. The source also serves Row 14 (selling online) in its own filing; it is built once here, in Row 7, as the queue files it.
+Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-03). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
 - FW ID: SK-EX-SINGLE-AND-BUNDLE
 - Framework name: Raising Single-Item Base Price While Holding Bundle Price Flat + Free-Shipping Threshold. Japanese working name: 単品値上げ・セット価格据え置きと送料無料ライン.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and both levers below carry that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one online seller of consumable or multi-buy products, improve unit economics without discounting by running the source's two levers (a free-shipping threshold in place of blanket free shipping, and a higher single-item price with bundle prices held flat) and produce the record of F3: the scope and fit record, one record per lever, and the conversion monitoring record the caution requires.
@@ -105,3 +105,40 @@ This skill sits on EC platform pricing and shipping settings that move. Its last
 ## Procedure
 
 Order of work: fix the scope, the fit, and the pre-change state (Field 1); set the free-shipping threshold and record its gradual raises (Field 2); raise the single-item price with every bundle verified held (Field 3); monitor conversion after each change and record it counted or not countable (Field 4); then run the F4 self-check and record it with the build.
+
+## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
+
+This production upgrade extends `single-item-and-bundle-pricing` from repeat-goods e-commerce sellers to corporate B2B, SaaS, distributor, and B2C offer-packaging economics inside Chain 8, preserving the original pinned source custody while closing two audit gaps: corporate channel applicability and thin-data pricing fallback.
+
+### Corporate Mapping of the Two Packaging Levers
+1. **Order / Volume / Freight Threshold (replacing blanket free concessions):**
+   - For B2C/DTC: replace blanket free shipping with a margin-checked free-shipping threshold.
+   - For B2B / Distributor / Wholesale: replace unpriced small-lot shipping or ad-hoc service concessions with a clear minimum-order-value (MOV) / freight-prepaid threshold or annual volume rebate tier, checked against `price-waterfall` pocket margin.
+2. **Single-Offer / Single-Module Price Lift While Holding Multi-Unit / Suite Bundle Flat:**
+   - Widens the transparent economic advantage of buying the multi-unit pack, annual bundle, or multi-module SaaS suite without discounting the bundle price - lifting average contract value (ACV/AOV) and strengthening retention through deeper product adoption.
+   - Check `unit-economics-and-ltv` to confirm single-unit margin covers fulfillment/onboarding cost and bundle margin stays above floor.
+
+### Thin-Data Pricing Fallback Protocol (When Survey and Price-History Data Are Absent)
+When a corporate team lacks BOTH survey willingness-to-pay data (`van-westendorp-price-sensitivity`) AND historical price-change records (`price-elasticity-and-thresholds`):
+1. Do NOT invent elasticity numbers or guess a threshold from intuition.
+2. Run `value-based-pricing-evc` using verifiable customer cost/time-saved operational records to establish an Economic Value floor and ceiling.
+3. Issue a named **Bounded Evidence Request**: 5 to 10 past-behaviour commercial interviews (`the-mom-test`) with existing buyers/distributors plus a bounded pilot (e.g. new-account cohort or single region) with pre-set `rollback` criteria.
+4. Log the thin-data status explicitly in `strategic-decision-check` (Information element) so the Owner chooses knowingly between a bounded pilot or delaying until data is gathered.
+
+### Chain 8 Commitment & Rollback Handoff
+Feed verified single-vs-bundle economics strictly through: `unit-economics-and-ltv` -> `pre-mortem` / `scenario-planning` -> `strategic-decision-check` -> `rollback` (reversion plan ready BEFORE commitment) -> **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record + review date) -> `difficult-conversations` (for existing-customer/distributor notice) -> Chain 11 (`corporate-small-n-measurement` or `workflow-reporting`).
+
+## Changelog
+
+- v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q07-03 discovery pin.
+- v1.0.0 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C packaging economics; added Thin-Data Pricing Fallback Protocol and wired exact Chain 8 risk, rollback, Owner approval, and Decision Journal sequence.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.

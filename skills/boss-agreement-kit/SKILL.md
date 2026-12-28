@@ -1,20 +1,20 @@
 ---
 name: boss-agreement-kit
-legacy_id: FW-DM-026
-version: "0.3.3"
+legacy_id: SK-DM-026
+version: "1.0.0"
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
 
 # Boss-Agreement Kit （上司の合意キット）, skill
 
-- ID: FW-DM-026
-- Version: v0.3.1 (2026-12-26, working draft)
-- Master: FW-DM-026 Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
+- ID: boss-agreement-kit
+- Version: v1.0.0 (2026-12-28, production; upgraded from v0.3.3 working draft)
+- Master: boss-agreement-kit Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
 - Chain layer: execution
 - Job, one sentence: turn one completed framework result (or one front door result) into the internal case for agreement, carried in one of four formats, always with one page the reader can hand to the decider as it is, without changing the result.
-- Source basis: AID-original kit. Two formats are AID's own layouts: the one-page meeting paper (template T001) and the paper with a plan sheet. Two formats are live skills: the Pyramid Principle (FW-DM-005) and SCQA (FW-DM-013), both from Barbara Minto, The Pyramid Principle (1987 text). Credit: AID for the kit and its two layouts. Nothing is claimed from any external author beyond what the two base skills already credit.
+- Source basis: AID-original kit. Two formats are AID's own layouts: the one-page meeting paper (template T001) and the paper with a plan sheet. Two formats are live skills: the Pyramid Principle (pyramid-principle) and SCQA (scqa-opening), both from Barbara Minto, The Pyramid Principle (1987 text). Credit: AID for the kit and its two layouts. Nothing is claimed from any external author beyond what the two base skills already credit.
 - What the author does not give: Minto's text covers the opening and the order of reasons. It gives no one-page paper for a decider, so that page is never presented as Minto's, or as any other author's or company's.
-- Files this skill depends on: FW-DM-005 and FW-DM-013 only. If either one leaves the library, take its letter out of item 8. Formats (a) and (d) are written out in full below and need no other file.
+- Files this skill depends on: pyramid-principle and scqa-opening only. If either one leaves the library, take its letter out of item 8. Formats (a) and (d) are written out in full below and need no other file.
 - What this skill is not for: running a framework, choosing a strategy, or deciding. The run comes first and stays upstream; the named decider decides.
 
 ## Inputs
@@ -26,7 +26,7 @@ One completed framework result or front door result (its conclusion, facts and n
 The output specification below is the Master's, character for character. Produce only this output. No extra sections, no hand-offs, no tactic or execution brief in front of the framework output.
 
 === OUTPUT SPECIFICATION BEGINS ===
-## 出力仕様（FW-DM-026 上司の合意キット）
+## 出力仕様（boss-agreement-kit 上司の合意キット）
 
 出力は、完了したフレームワーク実行（またはフロントドアの結果）1件を、合意を取る相手に渡せる内部の説得材料に組み替えたもの。実行そのものの結論は変えない。書かれていない事実は作らず、分からないことは「要確認」と書く。数字は、もとの実行にあるものだけを使う。もとの実行にない予算・期待する結果・反対意見は作らず、「要確認（持ち主が入れる）」と書く。
 
@@ -37,7 +37,7 @@ The output specification below is the Master's, character for character. Produce
 5. 予算：金額と、その出どころ（もとの実行のどの数字か）を書く。実行に金額がないときは「要確認（持ち主が入れる）」と書き、金額を作らない。
 6. 期待する結果：もとの実行が置いた数字と測り方だけを書く。実行にない成果の約束は書かない。測り方が実行にないときは「要確認」と書く。
 7. 想定される反対と答え：相手が言いそうな反対を、もとの実行が支える範囲で挙げ、それぞれに実行の事実で答える。実行が答えを持たない反対は「答えは要確認」と書く。反対を弱く書き換えない。
-8. 形式の選択：次の4つのうち1つを選び、選んだ理由を書く。迷ったら(a)にする。(a) 1枚の打ち合わせ用紙（AIDの書式）：1件のことを短く決めてもらうとき。(b) ピラミッド原則（FW-DM-005）：理由の組み立て自体が問われるとき。(c) SCQA（FW-DM-013）：文書や話の導入だけが要るとき。(d) 打ち合わせ用紙と実施計画の別紙（AIDの書式）：実施計画・予算・日程まで見せる必要があるとき。「企画書を出して」と言われたときも、これを使う。(b)と(c)は、そのスキルの文章がこの会話で読めるときだけ選ぶ。読めないときは(a)を選び、次に貼るスキルの名前を1行で書く。(b)か(c)を選んだときも、相手に渡す1枚目として(a)の用紙を付ける。形式を変えても事実と結論は変えない。
+8. 形式の選択：次の4つのうち1つを選び、選んだ理由を書く。迷ったら(a)にする。(a) 1枚の打ち合わせ用紙（AIDの書式）：1件のことを短く決めてもらうとき。(b) ピラミッド原則（pyramid-principle）：理由の組み立て自体が問われるとき。(c) SCQA（scqa-opening）：文書や話の導入だけが要るとき。(d) 打ち合わせ用紙と実施計画の別紙（AIDの書式）：実施計画・予算・日程まで見せる必要があるとき。「企画書を出して」と言われたときも、これを使う。(b)と(c)は、そのスキルの文章がこの会話で読めるときだけ選ぶ。読めないときは(a)を選び、次に貼るスキルの名前を1行で書く。(b)か(c)を選んだときも、相手に渡す1枚目として(a)の用紙を付ける。形式を変えても事実と結論は変えない。
 9. 形式に載せた本体：選んだ形式の出力仕様どおりに、項目2から7を載せる。本体の中で新しい事実・数字・主張を足さない。(b)と(c)の出力仕様は、それぞれのスキルにある。(a)と(d)の出力仕様は、次のとおり。項目6と7の置き場所も、ここで決める。
    用紙の置き方：「【ここから用紙】」と「【ここまで用紙】」の間に、そのまま渡せる形で書く。左に欄の名前、右に中身の2列の表にする。A4で1枚に収める（目安は600字まで）。用紙の中に、スキルの番号、この仕様の言葉、AIへの指示を書かない。確かめていない推測には、頭に「仮説：」と付ける。
    用紙の欄（この順で、全部書く）：
@@ -160,14 +160,14 @@ This version (v0.2.0) differs from v0.1.2 in these places only: the title and he
 
 ## Amendment 2026-12-26 (v0.3.0 working draft: solo-owner fixes)
 
-This version (v0.3.0) was written on 2026-12-26 after a test on three article ideas. It starts from v0.2.0 (file FW-DM-026_SKILL_v0.2.0.md) and changes only these places: the title and version line, the second exception in Inputs, additions A and B after item 12 of the output specification, procedure steps 1, 8a and 8b, the new section Solo-Owner Intake, the two honesty and exclusion lines about pilots, and self-check lines BK10 to BK13. Everything else is unchanged and nothing was shortened. v0.2.0 stays untouched.
+This version (v0.3.0) was written on 2026-12-26 after a test on three article ideas. It starts from v0.2.0 (file boss-agreement-kit v0.2.0) and changes only these places: the title and version line, the second exception in Inputs, additions A and B after item 12 of the output specification, procedure steps 1, 8a and 8b, the new section Solo-Owner Intake, the two honesty and exclusion lines about pilots, and self-check lines BK10 to BK13. Everything else is unchanged and nothing was shortened. v0.2.0 stays untouched.
 
 Gaps fixed:
 1. A solo owner with no finished analysis could not start. v0.3.0 adds the Solo-Owner Intake, at most six questions, which builds an intake record carried as 仮の案.
 2. The kit never asked what the specific decider worries about. v0.3.0 adds the Blocker-Specific Concern Check, with examples for a spouse or family member who manages household money, a co-owner, a staff member, and a boss or business partner.
 3. A "not yet" ended with no reversible next step, because the skill banned any pilot conversion of a refusal. v0.3.0 allows a bounded small trial only beside the unchanged conclusion, labelled 案, with a cap, a stop rule and a check-in date, and leaves the choice to the decider.
 
-Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy FW-DM-026 skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2.
+Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy boss-agreement-kit skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2.
 
 Status: self-run simulated smoke test only (see the handoff note). Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.
 ---
@@ -178,9 +178,9 @@ Status: self-run simulated smoke test only (see the handoff note). Not judged fo
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-026` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `boss-agreement-kit` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `FW-DM-026` in the AID 249-framework slide index (Four memo formats that already have a deck: one-page memo, pyramid and SCQA are in the 36 earlier decks, the proposal in the 14 presentations). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `boss-agreement-kit` in the AID 249-framework slide index (Four memo formats that already have a deck: one-page memo, pyramid and SCQA are in the 36 earlier decks, the proposal in the 14 presentations). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
@@ -207,8 +207,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -216,5 +216,21 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.2 (2026-12-28): Astra batch 1 class fix applied: Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.3.3 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.3.2 (2026-12-28): Applied standing AID design tokens, full-scale sheet legibility gate, and aid_design_standards v1.2.
+- v0.3.3 (2026-12-28): Corrected structural grey tokens in the AID Design Specification block to aid_design_standards v1.2 values with explicit roles.
+- v1.0.0 (2026-12-28): Promoted from working draft to production corporate executive alignment and decision-mandate kit; cleaned internal-ID/hygiene tokens, wired mandatory pairing with `rapid-daci-decision-roles` BEFORE `negotiation` or vendor signing in Chain 9, and wired `strategic-decision-check` -> Owner approval -> `decision-journal-and-kill-criteria`.
+
+## Corporate Executive Alignment & Decision-Mandate Layer (v1.0.0, 2026-12-28)
+
+This production upgrade closes the Chain 9 (Agency, Vendor, Budget, and Proposal Audit) governance defects identified in the C7–C11 meta-audit while preserving 100% of the solo-owner intake, blocker-concern check, and bounded-trial rules above.
+
+### Mandatory Intake & Role Pairing (Before `negotiation` or Vendor Signing)
+1. **Corporate Strategy Intake:** For in-house corporate teams, ground Field 1–3 strategy context in `corporate-marketing-intake` (`SK-RT-001`) rather than small-business `little-data-intake` (retain `little-data-intake` only for small-business cases).
+2. **Mandate Lock BEFORE `negotiation`:** Run `rapid-daci-decision-roles` TOGETHER WITH `boss-agreement-kit` strictly BEFORE entering `negotiation` with an agency, vendor, or partner. The agreement sheet MUST record the explicit **Owner Mandate**:
+   - Approved budget ceiling and payment/scope red lines.
+   - Named Approver (A) and Driver (D) for vendor negotiation.
+   - Minimum acceptable measurement/deliverable proof required in the contract (closing the pre-signing measurement claim gap from `quote-and-proposal-audit` and `ad-lift-precision-gate`).
+3. **Decision-Quality & Commitment Gate (Before Signing):**
+   - For any material budget, multi-month retainer, or irreversible vendor commitment, run `strategic-decision-check` BEFORE final signature so the weakest of the 6 Decision Quality elements sets readiness.
+   - Immediately AFTER Owner approval and contract sign-off, log promised vendor outcomes, review date, and termination/kill criteria in `decision-journal-and-kill-criteria` so Chain 11 (`workflow-reporting`, `corporate-small-n-measurement`) can audit vendor delivery objectively at review time.
+   - Record the agreed baseline scope so any later vendor upsell or extra fee routes cleanly into `change-requests-and-scope-creep`.

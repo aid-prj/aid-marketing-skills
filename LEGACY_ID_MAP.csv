@@ -355,3 +355,7 @@ WF-05,workflow-media,Workflow: Media,skills/WF-05/SKILL.md,skills/workflow-media
 WF-06,workflow-launch,Workflow: Launch,skills/WF-06/SKILL.md,skills/workflow-launch/SKILL.md,workflow
 WF-07,workflow-reporting,Workflow: Reporting,skills/WF-07/SKILL.md,skills/workflow-reporting/SKILL.md,workflow
 WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workflow-iteration/SKILL.md,workflow
+SK-RT-002,churn-cause-diagnosis,Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation),skills/churn-cause-diagnosis/SKILL.md,skills/churn-cause-diagnosis/SKILL.md,standalone skill
+SK-CR-001,corporate-crisis-communication,Corporate Crisis Communication (Executive PR Legal and Multi-Stakeholder Statement Governance),skills/corporate-crisis-communication/SKILL.md,skills/corporate-crisis-communication/SKILL.md,standalone skill
+SK-CR-002,incident-fact-base,Incident Fact Base (Live Operational Verification Sheet),skills/incident-fact-base/SKILL.md,skills/incident-fact-base/SKILL.md,standalone skill
+SK-MS-001,corporate-small-n-measurement,Corporate Small-N Measurement and Directional Decision Rules,skills/corporate-small-n-measurement/SKILL.md,skills/corporate-small-n-measurement/SKILL.md,standalone skill
