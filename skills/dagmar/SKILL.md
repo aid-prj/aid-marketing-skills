@@ -1,17 +1,28 @@
 ---
 name: dagmar
-legacy_id: FW-CB-016
-version: "0.1.5"
+version: "0.1.6"
 description: "Set a measurable communication objective with Russell H. Colley's DAGMAR: audience, starting point, one communication task, amount of change and period. Use when an ad goal is only to sell more or be known."
 ---
 
 # DAGMAR
 
 ## F1 Header block
-- FW ID: FW-CB-016. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.4. Master: FW-CB-016 Master v1.0, settled 2026-12-20; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
+- Canonical slug: dagmar. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.4. Master: dagmar Master v1.0, settled 2026-12-20; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only, Master section 0 and Settlement record: S1 Journalism University DAGMAR teaching text; S2 Investopedia DAGMAR; S3 Wikipedia DAGMAR marketing; S4 Umbrex DAGMAR Model Guide. All read 2026-12-20. No primary is held. Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] practitioner, [AID] local design. Framework rules here are secondary and are never presented as Colley's verbatim wording. Absent evidence is written "not supplied", never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **DAGMAR** (`dagmar`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Set a measurable communication objective with Russell H. Colley's DAGMAR: audience, starting point, one communication task, amount of change and period. Use when an ad goal is...):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -101,9 +112,9 @@ description: "Set a measurable communication objective with Russell H. Colley's 
 - E1 Defined audience; E2 Awareness; E3 Comprehension; E4 Conviction; E5 Action; E6 Benchmark; E7 Degree of change; E8 Time period; E9 Measurement method. Definitions are as in Master section 3; the skill does not restate them in outputs beyond what F3 requires.
 
 ## Changelog
-- v0.1.0 (2026-12-20): first build from FW-CB-016 Master v1.0.
+- v0.1.0 (2026-12-20): first build from dagmar Master v1.0.
 
-Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
+Fix note, 2026-12-21 (fidelity fix track 1, cure cycle 1): v0.1.1 changes only the reader order statement. The order is restated as ① 3-line box, ② full framework output, ③ plain block, matching the Master's reader order patch note of 2026-12-20 and its section 16. No other text is changed.
 ---
 
 ## Version note (2026-12-27)
@@ -112,7 +123,7 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `dagmar` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** DAGMAR / DAGMAR（ダグマー）

@@ -1,18 +1,29 @@
 ---
 name: cuped
-legacy_id: FW-EXP-011
-version: "0.1.4"
+version: "0.1.5"
 description: "Make an A/B test more precise with data from before it began, by the CUPED method of Deng, Xu, Kohavi and Walker. Use when an experiment has past data for the same users and the result is too noisy."
 ---
 
 # CUPED
 
 ## F1 Header block
-FW ID: FW-EXP-011 | Framework: CUPED (Controlled-experiment Using Pre-Experiment Data) | Author credit: Deng, Xu, Kohavi and Walker, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-EXP-011 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: cuped | Framework: CUPED (Controlled-experiment Using Pre-Experiment Data) | Author credit: Deng, Xu, Kohavi and Walker, in the exact credit line at F3 | Skill version: v0.1.3 | Master: cuped Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field CUPED adjustment, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and computing steps.
 
 ## F2 Source pin
 Pin: Deng, Xu, Kohavi and Walker, WSDM 2013, verified first-hand, locators in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **CUPED** (`cuped`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Make an A/B test more precise with data from before it began, by the CUPED method of Deng, Xu, Kohavi and Walker. Use when an experiment has past data for the same users and...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -71,7 +82,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `cuped` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** CUPED (less noise with earlier data) / CUPED（前の数字で、ぶれを減らす）

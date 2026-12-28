@@ -1,20 +1,32 @@
 ---
 name: decision-journal-and-kill-criteria
-legacy_id: SK-RP-005
-version: "1.0.0"
+legacy_id: this skill
+version: "1.0.1"
 description: "Record pre-commitment predictions, load-bearing governing assumptions, confidence levels, leading indicators, review dates, and pre-agreed kill/rollback criteria right after strategic-decision-check and Owner approval, then compare actual outcomes against predictions at review and route broken governing assumptions straight back into Stage 0 double-loop-learning."
 ---
 
 # Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review)
 
 ## F1 Header block
-Skill ID: SK-RP-005 | Skill: Decision Journal and Kill Criteria (Annie Duke, Thinking in Bets and Quit; Farnam Street Decision Journal practice) | Author credit: Annie Duke and Farnam Street Decision Journal practice, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable post-commitment decision logging and outcome-vs-prediction review for any organization, brand, or Japanese corporate in-house marketing team.
+Skill ID: this skill | Skill: Decision Journal and Kill Criteria (Annie Duke, Thinking in Bets and Quit; Farnam Street Decision Journal practice) | Author credit: Annie Duke and Farnam Street Decision Journal practice, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable post-commitment decision logging and outcome-vs-prediction review for any organization, brand, or Japanese corporate in-house marketing team.
 Scope statement: this skill produces only the Decision Journal and Kill Criteria record specified at F3, in two timed parts: the Commitment Record (written immediately after strategic-decision-check and Owner approval, before launch) and the Review Record (written at the scheduled review date or when a kill criterion fires). It closes Chain 1 by preventing hindsight bias and sunk-cost drift, and by routing any invalidated governing assumption straight back into Stage 0 double-loop-learning. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] Annie Duke, Thinking in Bets (Portfolio, 2018) on separating decision quality from outcome quality ("resulting") and recording pre-decision beliefs, and Annie Duke, Quit (Portfolio, 2022) on pre-agreed kill criteria (state-plus-date exit triggers set before commitment); [P] Shane Parrish / Farnam Street Decision Journal practice on logging predictions, key assumptions, confidence, and scheduled review dates before outcomes are known. [AID] wiring the Commitment Record immediately after strategic-decision-check plus Owner approval and routing broken governing assumptions back into Stage 0 double-loop-learning via workflow-reporting and workflow-iteration are AID design choices, labelled as such and never presented as an external author's doctrine.
 - Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, approved strategy outputs, and observed results provided for the run; [AID] a local design choice.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred. A pre-commitment prediction is locked at commitment and never edited retroactively during review.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review)** (`decision-journal-and-kill-criteria`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Record pre-commitment predictions, load-bearing governing assumptions, confidence levels, leading indicators, review dates, and pre-agreed kill/rollback criteria right after...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

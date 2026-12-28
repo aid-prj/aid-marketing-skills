@@ -1,19 +1,30 @@
 ---
 name: design-thinking
-legacy_id: FW-BI-019
-version: "0.1.3"
-description: "Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or experience for real users with a small, quick test. For a whole project from discovery to delivery, use FW-PR-015."
+version: "0.1.4"
+description: "Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or experience for real users with a small, quick test. For a whole project from discovery to delivery, use design-thinking."
 ---
 
 # Design Thinking (d.school five-mode model)
 
 ## F1 Header block
-FW ID: FW-BI-019 | Framework: Design Thinking, the Stanford d.school five-mode model (Empathize, Define, Ideate, Prototype, Test) | Author credit: Stanford d.school, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: FW-BI-019 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: design-thinking | Framework: Design Thinking, the Stanford d.school five-mode model (Empathize, Define, Ideate, Prototype, Test) | Author credit: Stanford d.school, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: design-thinking Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the framing and prototype test plan for one design challenge specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Stanford d.school, Design Thinking Bootleg (2018), official d.school PDF, retrieved and verified 2026-12-20 (90 pages, readable text layer; five mode cards, process modules page, Point of View and How Might We cards held). Framework content is [P] from that deck. Lineage material about Herbert Simon and IDEO is secondary and is never used as framework content. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No author verbatim wording is claimed in outputs; the Master's section 14 paraphrases stay in the Master.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Design Thinking (d.school five-mode model)** (`design-thinking`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -26,7 +37,7 @@ Field 6 Test plan and loop decision: how the prototype is placed in the appropri
 Field 7 Refusals: every tempting move refused for this case, named with its reason. This field always names, where they were tempting in the case, starting from a solution before empathy work, treating the five modes as a one way checklist with no loop back, building a finished or polished prototype before testing, and importing a different design thinking variant (for example IDEO's three spaces, a double diamond, or a six stage list) as if it were this model. If none was tempting, the field states the standing refusals that apply to this case.
 Field 8 Hold and next evidence: what is unknown, what would change the Point of View or the selection, and the one empathy or test step that resolves it. No adoption, sales, satisfaction, or outcome claim is made in any field.
 Credit line: last, exactly as follows.
-出典：Design Thinking（FW-BI-019）は Stanford d.school「Design Thinking Bootleg」（2018）に基づきます。
+出典：Design Thinking（design-thinking）は Stanford d.school「Design Thinking Bootleg」（2018）に基づきます。
 <!-- END OUTPUT SPEC -->
 The eight fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
@@ -79,7 +90,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-019` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `design-thinking` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Design thinking (d.school) / デザイン思考（d.school）

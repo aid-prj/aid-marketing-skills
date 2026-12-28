@@ -1,7 +1,7 @@
 ---
 name: corporate-crisis-communication
-legacy_id: SK-CR-001
-version: "1.0.1"
+legacy_id: this skill
+version: "1.0.2"
 description: "Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive approval workflow, strictly grounded in incident-fact-base."
 ---
 
@@ -9,20 +9,20 @@ description: "Draft and govern company-wide corporate crisis communications: hol
 
 ## F1 Header block
 
-- Skill ID: SK-CR-001
+- Skill ID: this skill
 - Skill name: Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance). Japanese working name: 企業クライシス・コミュニケーション設計（声明・チャネル順序・承認統制）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.1 (2026-12-28).
 - Master equivalent: AID original corporate crisis-communication operating standard synthesising Situational Crisis Communication Theory (W. Timothy Coombs), Japanese corporate crisis PR sequencing (holding statement -> verified update -> closure), `rapid-daci-decision-roles`, and `difficult-conversations`.
 - Last checked against sources: 2026-12-28.
-- Job of this skill: given a completed `incident-fact-base` (`SK-CR-002`), produce a governed company-wide crisis communication pack: the permitted statement tier (Holding Statement vs. Full Statement), stakeholder-ordered channel sequence, single-spokesperson lock, FAQ / red-line Q&A guardrails, and Legal/PR/Executive sign-off checklist.
+- Job of this skill: given a completed `incident-fact-base` (`this skill`), produce a governed company-wide crisis communication pack: the permitted statement tier (Holding Statement vs. Full Statement), stakeholder-ordered channel sequence, single-spokesperson lock, FAQ / red-line Q&A guardrails, and Legal/PR/Executive sign-off checklist.
 - Scope statement: company-wide corporate incidents (Tier 1 and Tier 2) in Chain 10. Explicitly distinct from comment-level `moderation-and-crisis`, single-ticket `complaint-handling`, and sponsorship-level `platform-disclosure-rules`. Sends and publishes NOTHING itself; every draft requires named Owner + Legal/PR approval before release.
 
 ## F2 Source pin and evidence discipline
 
 Pinned methodological foundations:
 
-1. `incident-fact-base` (`SK-CR-002`): hard upstream input. Every factual sentence in any statement MUST trace to Field 2 (Confirmed Facts) of `incident-fact-base`. Zero items from Field 3 (Unconfirmed Claims) or Field 6 (Legal/PR Holds) may appear as confirmed facts.
+1. `incident-fact-base` (`this skill`): hard upstream input. Every factual sentence in any statement MUST trace to Field 2 (Confirmed Facts) of `incident-fact-base`. Zero items from Field 3 (Unconfirmed Claims) or Field 6 (Legal/PR Holds) may appear as confirmed facts.
 2. Situational Crisis Communication Theory (W. Timothy Coombs): matches communication posture to verified responsibility level (victim/unconfirmed -> instructing & adjusting information only; accidental/preventable confirmed own error -> full remediation and `error-recovery-and-apology`).
 3. `rapid-daci-decision-roles`: locks Driver (PR/Comms Lead), Approver (Executive Owner + Legal), Contributors (Ops/QA/CS/HR), and Informed (all staff) so conflicting statements never leak across channels.
 4. `difficult-conversations` and `error-recovery-and-apology`: governs plain, non-defensive factual language; `error-recovery-and-apology` is invoked ONLY when `incident-fact-base` Field 5 confirms Own Error.
@@ -32,9 +32,21 @@ Evidence discipline:
 - Never promise root-cause certainty, compensation terms, or restoration times that Ops/Legal have not confirmed in Field 2.
 - Always sequence internal/direct affected stakeholders BEFORE or simultaneously with public press/social posts so employees and B2B clients do not learn of a crisis first from social media.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance)** (`corporate-crisis-communication`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive...):
+
+1. **Verified chronological incident fact base**: Timestamped primary logs, screenshots, customer reports, and internal operational records separating confirmed facts from rumor (live / updated within hours).
+2. **Legal, regulatory, and contractual obligation check**: Confirmed disclosure deadlines, liability boundaries, and compliance guidance from legal or leadership (current incident).
+3. **Stakeholder impact and channel-spread assessment**: Verified count and severity of affected customers, active public/media threads, and sentiment trajectory (live / dated today).
+4. **Approved escalation chain and spokesperson authority**: Named incident commander, legal/executive sign-off path, and official response channels (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (timestamped primary-fact verification, legal/compliance boundary check, and live stakeholder-impact assessment). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero unverified claims. Credit line at the end of the sheet: `AID | Corporate Crisis Communication (SK-CR-001)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero unverified claims. Credit line at the end of the sheet: `AID | Corporate Crisis Communication (this skill)`.
 
 Field 1. Governance lock and statement tier:
 - Reference to `incident-fact-base` ID and JST verification timestamp.
@@ -122,11 +134,11 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `SK-CR-001` (`corporate-crisis-communication`), created 2026-12-28 to close the Chain 10 corporate crisis-communications gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
+Canonical AID standalone skill `this skill` (`corporate-crisis-communication`), created 2026-12-28 to close the Chain 10 corporate crisis-communications gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
 
 ## Procedure
 
-1. Verify a current `incident-fact-base` (`SK-CR-002`) exists and read its Field 7 gate verdict.
+1. Verify a current `incident-fact-base` (`this skill`) exists and read its Field 7 gate verdict.
 2. Lock DACI roles, single spokesperson, statement tier, and JST release/update timestamps (Field 1).
 3. Sequence stakeholders from regulators and internal staff to affected clients, corporate site, and social pointer (Field 2).
 4. Draft the primary statement strictly from `incident-fact-base` Field 2 (Field 3) and stakeholder adaptations (Field 4).
@@ -135,14 +147,14 @@ Canonical AID standalone skill `SK-CR-001` (`corporate-crisis-communication`), c
 
 ## Elements
 
-- Inputs: completed `incident-fact-base` (`SK-CR-002`), stakeholder list, corporate channel list, Legal/PR hold notes.
+- Inputs: completed `incident-fact-base` (`this skill`), stakeholder list, corporate channel list, Legal/PR hold notes.
 - Outputs: 7-field Corporate Crisis Communication Pack (pending Owner & Legal approval) + optional PNG summary card (Text-First Crisis Mode: copy-pasteable Japanese Markdown pack completes the run).
 - Upstream skills: `incident-fact-base`, `cynefin-problem-routing`, `rapid-daci-decision-roles`.
 - Downstream skills: `error-recovery-and-apology` (when Own Error confirmed), `moderation-and-crisis` / `complaint-handling` (under Field 5 guardrails), `after-action-review`, `double-loop-learning`.
 
 ## Changelog
 
-- v1.0.0 (2026-12-28): Initial production release (`SK-CR-001`), providing company-wide corporate crisis communication governance in Chain 10.
+- v1.0.0 (2026-12-28): Initial production release (`this skill`), providing company-wide corporate crisis communication governance in Chain 10.
 - v1.0.0 patch (2026-12-28, C10-V3-002): added the explicit Rule E2 `paused_chain` / `paused_stage` return handoff to Field 7.
 - v1.0.1 (2026-12-28, UX-C10-02, UX-C10-04): Converted terminal PNG hard gate to dual-mode Text-First Crisis Mode (copy-pasteable Japanese Markdown default + optional post-approval PNG); added plain-Japanese first-use executive glosses and hid internal severity codes from reader-facing output.
 

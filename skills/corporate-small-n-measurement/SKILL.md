@@ -1,7 +1,7 @@
 ---
 name: corporate-small-n-measurement
-legacy_id: SK-MS-001
-version: "1.0.2"
+legacy_id: this skill
+version: "1.0.3"
 description: "Measure and make disciplined directional decisions on low-sample corporate B2B, enterprise, ABM, distributor, or pilot initiatives where randomised holdouts or geo-experiments lack statistical power, feeding cleanly into decision-journal-and-kill-criteria before workflow-iteration."
 ---
 
@@ -9,7 +9,7 @@ description: "Measure and make disciplined directional decisions on low-sample c
 
 ## F1 Header block
 
-- Skill ID: SK-MS-001
+- Skill ID: this skill
 - Skill name: Corporate Small-N Measurement & Directional Decision Rules. Japanese working name: 法人向け小標本計測・方向性判断ルール.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28).
@@ -32,9 +32,21 @@ Evidence discipline:
 - Never claim "statistically significant" or "proven incremental lift" from an unrandomised or underpowered small-N read; label every conclusion **Directional Signal (Low N)**, **Inconclusive / Noise**, or **Clear Failure / Kill Triggered**.
 - Check at least 4 corporate confounders before attributing movement: seasonality/fiscal-quarter timing, sales-rep or distributor effort shift, concurrent pricing/promo change, and single-whale account distortion.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Corporate Small-N Measurement & Directional Decision Rules** (`corporate-small-n-measurement`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Measure and make disciplined directional decisions on low-sample corporate B2B, enterprise, ABM, distributor, or pilot initiatives where randomised holdouts or geo-experiments...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero overclaimed causality. Credit line at the end of the sheet: `AID | Corporate Small-N Measurement (SK-MS-001)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero overclaimed causality. Credit line at the end of the sheet: `AID | Corporate Small-N Measurement (this skill)`.
 
 Field 1. Causal Design Selection Gate (why Small-N applies):
 - Explicit check of the Chain 11 Causal Design Selection Rule:
@@ -117,7 +129,7 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `SK-MS-001` (`corporate-small-n-measurement`), created 2026-12-28 to close the Chain 11 corporate small-sample measurement gap and codify the Causal Design Selection Rule and pre-iteration journal handoff. New version beside old, never shorter.
+Canonical AID standalone skill `this skill` (`corporate-small-n-measurement`), created 2026-12-28 to close the Chain 11 corporate small-sample measurement gap and codify the Causal Design Selection Rule and pre-iteration journal handoff. New version beside old, never shorter.
 
 ## Procedure
 
@@ -137,7 +149,7 @@ Canonical AID standalone skill `SK-MS-001` (`corporate-small-n-measurement`), cr
 
 ## Changelog
 
-- v1.0.0 (2026-12-28): Initial production release (`SK-MS-001`), establishing corporate low-sample measurement and directional decision rules for Chain 11.
+- v1.0.0 (2026-12-28): Initial production release (`this skill`), establishing corporate low-sample measurement and directional decision rules for Chain 11.
 - v1.0.0 patch (2026-12-28, C11-V3-001): corrected the broken-assumption escalation code from E5 to E7 (Router v2 Rule E7: C11 -> C1 Stage 0) in Field 6 and Elements.
 - v1.0.1 (2026-12-28, UX-C11-03, UX-C11-04): Converted terminal PNG hard gate to dual-mode (copy-pasteable Japanese executive summary table default + optional PNG for slides); added plain-Japanese first-use statistical glosses and hid internal skill slugs from reader-facing text.
 - v1.0.2 (2026-12-28, BC-R2-003): Marked the PNG summary card optional in F6, Procedure step 6, and Outputs (copy-pasteable Japanese Markdown record is the default).

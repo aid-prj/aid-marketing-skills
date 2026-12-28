@@ -1,7 +1,7 @@
 ---
 name: decoy-effect
 legacy_id: decoy-effect
-version: "0.1.7"
+version: "0.1.8"
 description: "Check whether adding a third option makes one of two others look better, and whether it is honest. Use when designing a price list or plan table."
 ---
 
@@ -16,6 +16,18 @@ description: "Check whether adding a third option makes one of two others look b
 ## What this skill does
 
 Given two existing options that trade off against each other and a named target, it builds the attribute table for the two original options and one added candidate, runs the two dominance checks attribute by attribute (target against candidate, competitor against candidate), gives the verdict (the candidate is a decoy, or it is not and the run stops), and, for a presented decoy, records the before and after measurement of the target's choice share, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (filling the attribute table, running the two checks, counting the shares).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Decoy effect (asymmetric dominance)** (`decoy-effect`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check whether adding a third option makes one of two others look better, and whether it is honest. Use when designing a price list or plan table):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

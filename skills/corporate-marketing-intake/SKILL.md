@@ -1,7 +1,7 @@
 ---
 name: corporate-marketing-intake
-legacy_id: SK-RT-001
-version: "1.0.5"
+legacy_id: this skill
+version: "1.0.6"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
@@ -15,6 +15,18 @@ Scope statement: this skill produces only the six-field corporate intake fact sh
 - Basis: [AID] AID original intake protocol built from the 2026-12-28 Front-Door Router and Chains C7 to C11 meta-audit findings, which established that small-business map/review intake (`little-data-intake`) cannot supply the internal CRM, renewal, pricing/discount, pipeline, budget, or proposal records required to enter corporate problem-spectrum chains (C1 to C11). No external author doctrine is claimed.
 - Evidence labels: [SUPPLIED] internal records, documents, or figures provided by the requester or organization with source and date; [PUBLIC] verified public filings, live product pages, or published pricing checked with date; [AID] local intake structure and readiness thresholds.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented, never guessed, and never filled from industry averages. A boss's wish or internal rumour is recorded in Field 1 as a stakeholder statement, never promoted as verified evidence. **Provisional Estimate Mode**: when a requester has a same-day or imminent meeting deadline and supplies rough operational figures from memory or field reports, carry those figures explicitly tagged `【仮値・本人感覚】` (provisional estimate, never upgraded to verified `[SUPPLIED]` records) so routing can proceed provisionally while verified pulls remain logged in Field 5.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)** (`corporate-marketing-intake`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial...):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
