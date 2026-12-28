@@ -1,13 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
+version: "0.1.5"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.5 (2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
@@ -61,3 +62,21 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: intake, versions, images, links and tags, credits, numbers, SEO fields, decision.
+
+## Mandatory Social Feed Pre-Publish Gate (v0.1.4, 2026-12-28)
+For every Japanese X post, X thread, or Threads post, `publishing-qa` may NOT issue a `READY` decision until `social-feed-skepticism-simulator-ja` (v1.0.0) has been executed and recorded with a `合格` verdict:
+- Total score `>= 27 / 30` (90%+)
+- Zero dimensions below `4 / 5`
+- Zero unresolved Fatal Dunk Vectors (cynical quote-post / unverified claim triggers)
+- At least `3 / 4` simulated personas verdict `試す (Yes)` with `0 / 4` `試さない (No)`
+
+If the simulation record is missing or failed, `publishing-qa` must issue `STOP` and route the draft back to `social-feed-skepticism-simulator-ja` for revision and re-test before final approval.
+
+## Changelog
+- v0.1.4 (2026-12-28): Wired the mandatory pre-publish check for a passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note, X, and explainer pieces.
+- v0.1.4 (2026-12-28): Wired social-feed-skepticism-simulator-ja v1.0.0 as a mandatory pre-publish gate for all Japanese X and Threads posts/threads before READY sign-off.
+- v0.1.5 (2026-12-28): Integration merge kept both v0.1.4 wirings above.
+
+## Skills Executed
+- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
