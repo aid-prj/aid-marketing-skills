@@ -1,13 +1,13 @@
 ---
 name: generated-asset-acceptance-check
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for returned social images, carousels, and short-form video clips. Runs character-by-character Japanese text proofing against source copy, uncanny-valley and physical-discomfort inspection, timing/continuity/brand-drift checks, rights and real-person likeness checks, and AI disclosure verification before publishing-qa and owner approval."
 ---
 
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
 
 ## F1 Header block
-Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
+Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
 Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic: it evaluates the returned asset and its editable text/layout layers regardless of which engine or production workflow created them. It enforces human whole-composition judgment alongside structured checks because automated element-level checks (font size, contrast) can pass while an asset remains unusable or uncanny. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -56,7 +56,7 @@ Field 6. Deterministic Verdict and Precedence (`verdict_and_precedence`):
   - **`HOLD` (Hard Stop - Do Not Publish):** triggers if ANY of the following holds:
     1. Rights, likeness consent, or third-party IP violation / unverified status.
     2. Missing required AI disclosure or deceptive synthetic depiction of a real product/person.
-    3. Product shape, packaging, or logo is visibly altered/distorted with no clean real composite.
+    3. Product shape, packaging, or logo is visibly altered/distorted, unless an editable layer and a clean real product or logo asset both exist for deterministic replacement (then `FIX`).
     4. Baked garbled Japanese text with no editable text layer.
     5. Severe uncanny-valley defect ("気持ち悪い") or promise-breaking clickbait mismatch.
   - **`FIX` (Targeted Single-Weakest-Point Patch):** triggers when no `HOLD` condition applies, but one or more localized defects exist (editable text typo, safe-zone clip, single weak video timestamp, minor colour/series drift, subtitle pacing tweak). A `FLAT_RASTER_ONLY` asset whose baked Japanese text has zero typos is `FIX`, not `PASS`, because a separate editable text layer is still required.
@@ -75,7 +75,7 @@ Field 8. Downstream Release Handoff (`release_handoff`):
 - On `FIX` / `HOLD`: block release, return Field 7 Patch List to production, and require re-inspection of the updated asset before any publishing gate.
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Generated Asset Acceptance Check (v1.0.1) | Pre-Release Acceptance Gate`
+`Source: AID Generated Asset Acceptance Check (v1.0.2) | Pre-Release Acceptance Gate`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -141,6 +141,7 @@ Credit line (verbatim at bottom of working record):
 - Downstream Release Handoff (`release_handoff`)
 
 ## Changelog
+- v1.0.2 (2026-12-28): Field 6 HOLD #3 aligned with Field 4: a distorted product or logo is `HOLD` unless an editable layer and a clean real product or logo asset both exist (then `FIX`).
 - v1.0.1 (2026-12-28): Split distorted product/logo verdict: `FIX` only when an editable layer and a clean real product or logo asset exist; otherwise `HOLD`. `FLAT_RASTER_ONLY` with baked Japanese text and zero typos is `FIX`, not `PASS`.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral PASS / FIX / HOLD acceptance gate for generated social images, carousels, and short-form video clips.
 

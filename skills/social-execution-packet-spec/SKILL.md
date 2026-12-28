@@ -1,13 +1,13 @@
 ---
 name: social-execution-packet-spec
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic shared Execution Packet specification for social copy, social images and carousels, and short-form vertical video. Plugs into Chain C5 Stage 6 and Chain C6 Stage 9 with an explicit external-adapter boundary rule, observable-terms visual briefing, brand-lock invariants, deterministic Japanese text placement, and concrete keep/remove single-weakest-point retake criteria."
 ---
 
 # Social Execution Packet Spec (Shared Vendor-Neutral Output Contract)
 
 ## F1 Header block
-Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
+Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
 Scope statement: this skill defines and assembles the vendor-neutral Execution Packet that connects strategy, voice, and brand standards to finished social copy, social images and carousels, and short-form vertical video. It is strictly model-agnostic and tool-agnostic: the deliverable is a plain-text structured Execution Packet with zero engine syntax, zero reference-tag dialect, and zero vendor parameters. Engine-specific adapter notes live strictly outside core skills as optional runtime translation sheets. This skill does not write platform-specific copy (see `social-native-post-and-caption-writing`), build image/carousel slide specs (see `social-image-and-carousel-packet`), build short-video shot sheets (see `short-form-vertical-video-packet`), or run post-generation asset QA (see `generated-asset-acceptance-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -76,12 +76,12 @@ Field 10. Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`):
   - Inbound: C2 Stage 5 (`brand-holotype`), C5 Stage 4-5 (creative brief, video/image plan), C6 Stage 8 (approved long-form article or campaign asset).
   - Specialist packet builders: `social-native-post-and-caption-writing` (Track A), `social-image-and-carousel-packet` (Track B), `short-form-vertical-video-packet` (Track C).
   - Downstream QA, split by track:
-    - Track A (`copy`, `social-native-post-and-caption-writing`): `stop-ai-slop-jp` -> `line-editing-je` -> `fact-checking-je` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
+    - Track A (`copy`, `social-native-post-and-caption-writing`): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
     - Tracks B/C (`image_carousel`, `short_video`): `generated-asset-acceptance-check` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
   - Chain C6 Stage 9 queue: `weekly-social-content-loop` supplies the weekly slot plan / queue before packet assembly; after Owner approval, cleared items go to `scheduled-queue-qa` (post-owner-approval scheduling gate).
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Social Execution Packet Spec (v1.0.1) | Vendor-Neutral Output Contract`
+`Source: AID Social Execution Packet Spec (v1.0.2) | Vendor-Neutral Output Contract`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -149,6 +149,7 @@ Credit line (verbatim at bottom of working record):
 - Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`)
 
 ## Changelog
+- v1.0.2 (2026-12-28): Field 10 Track A copy QA restored to `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` for native Japanese copy. `line-editing-je` and `fact-checking-je` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
 - v1.0.1 (2026-12-28): Field 10 downstream QA split by track. Track A copy routes to `stop-ai-slop-jp` -> `line-editing-je` -> `fact-checking-je`; Tracks B/C route to `generated-asset-acceptance-check`. Added Chain C6 Stage 9 handoffs to `weekly-social-content-loop` and `scheduled-queue-qa`.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral Social Execution Packet Spec for C5 Stage 6 and C6 Stage 9.
 
