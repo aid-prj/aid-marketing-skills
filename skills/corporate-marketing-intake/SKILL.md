@@ -1,14 +1,14 @@
 ---
 name: corporate-marketing-intake
 legacy_id: SK-RT-001
-version: "1.0.3"
+version: "1.0.4"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
 ## F1 Header block
-Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Chain C1 V4 UX polish on v1.0.2) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
+Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28, Chain C1 V4 Round 2 polish on v1.0.3) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
 Scope statement: this skill produces only the six-field corporate intake fact sheet specified at F3 (request and organizational context, verified commercial baseline, customer and channel evidence, stakeholder and governance constraints, open unknowns and evidence-gap register, intake readiness verdict and re-entry handoff). It is invoked by `front-door-triage` at R3 whenever a corporate marketing case fails the thin-facts gate. It does not diagnose constraints, run root-cause trees, choose a marketing strategy, or recommend tactics. For local small businesses (single shops, clinics, local trades), route to `little-data-intake` instead. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -18,6 +18,8 @@ Scope statement: this skill produces only the six-field corporate intake fact sh
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
+- **Entry Step Roadmap (directors, 1 line):** at the first intake turn, right after the opening, show busy directors the remaining path in one plain-Japanese line: 「このあと、3問の確認、戦略の整理、1枚メモの仮ドラフトの順で進めます。」 Do not add steps, codes, or skill names to that line.
+
 **Interactive Pacing Rule (mandatory for live turns):** Never dump all sub-items of Fields 1 to 4 in one turn. Ask at most **3 to 4 plain-Japanese questions per turn**, starting with the **3-question Fast-Track Core**:
 1. 今回決めたいことと期限（いつまでに、誰の判断が必要か）
 2. 決める人とその人の気がかり（上司や関係者が気にしている点）
@@ -124,6 +126,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Strict separation from `little-data-intake` (local small business) and from R4 diagnosis (`constraint-closest-to-sales`).
 
 ## Changelog
+- v1.0.4 (2026-12-28): Applied Chain C1 V4 Round 2 polish (`R2-M-001`): added a compact 1-line plain-Japanese entry step roadmap for directors at the first intake turn (3問の確認、戦略の整理、1枚メモの仮ドラフト). No intake field, readiness verdict, or gate changed.
 - v1.0.3 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-002`, `UX-C1-RV-006`): aligned CI2 with Provisional Estimate Mode so requester-supplied rough figures explicitly tagged `【仮値・本人感覚】` are permitted while untagged estimates, invented figures, and industry-average figures stay prohibited; renumbered the duplicate Procedure step 4 and shifted later steps.
 - v1.0.2 (2026-12-28): Applied Chain C1 V4 UX pilot patches (`UX-C1-01`, `UX-C1-02`, `UX-C1-05`): added Provisional Estimate Mode (`【仮値・本人感覚】`) enabling `READY WITH PROVISIONAL GAPS` on same-day deadlines, enforced 3 to 4 plain-Japanese questions per turn starting with the 3-question Fast-Track Core, added Dual-Layer Display Rule for plain-Japanese labels, and removed legacy skill ID references from body.
 - v1.0.1 (2026-12-28): Patched V3 verification findings (`RTR-V3-004`..`006`): replaced legacy skill ID in F3 credit line with `corporate-marketing-intake`; standardized router re-entry target at R3 across Field 6, T2, and Procedure; aligned PNG summary card wording with Delivered-Sheet Gate Condition 4.

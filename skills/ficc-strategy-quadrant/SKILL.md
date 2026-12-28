@@ -1,8 +1,9 @@
 ---
 name: ficc-strategy-quadrant
+legacy_id: ficc-strategy-quadrant
 description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
 metadata:
-  version: "1.3.7"
+  version: "1.3.9"
 ---
 
 # FICC Strategy Quadrant (戦略クアドラント)
@@ -10,6 +11,7 @@ metadata:
 ## Changelog
 
 
+- v1.3.9 (2026-12-28): Applied Chain C1 V4 Round 2 polish (`R2-M-003`, `UX-C1-RV-003` residual): restored the `legacy_id` frontmatter field as the canonical slug `ficc-strategy-quadrant` (the legacy framework ID stays mapped only in LEGACY_ID_MAP.csv, which is unchanged); added the Dual-Layer Display Rule; rendered the column headers, row labels, invariant questions, and section 8 verdict block of the three mandatory audit tables in plain Japanese in user-facing output, with the internal codes and English labels kept only in the optional metadata footer. Version set to 1.3.9 so this polish stays above the divergent v1.3.8 on the root-problem strategy branch at merge. All 13 mandatory sections, audit content, and verdict meanings unchanged.
 - v1.3.7 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-003`): replaced the coded mandatory audit headings of sections 5, 6, and 7 with plain-Japanese user-facing headings (つながりの点検, 全体の前提の点検, 項目ごとの出典と主張の点検) and moved the internal audit codes to an optional metadata footer; removed the internal framework ID from frontmatter and the terminal gate.
 - v1.3.6 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Gate 1 fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT：COMMIT WITH CONDITIONS / COHERENT：READY TO EXECUTE / HOLD：DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
@@ -216,6 +218,8 @@ The following are strictly FORBIDDEN in every output of this skill:
 
 Every output MUST include all 13 sections in this exact order. Do NOT skip, merge, or turn them into a generic strategy narrative. Length follows the case.
 
+**Dual-Layer Display Rule:** in user-facing output, including ①, ③, and any delivered sheet, write the column headers, row labels, questions, and verdict labels of sections 5, 6, 7, and 8 in the plain Japanese shown below. Keep the internal audit codes (E1 to E7, V1 to V5), the English column headers, and the English verdict labels only in the optional metadata footer, which stays separate from user-facing output and never appears on a delivered sheet. The Japanese labels carry the same meaning as the codes they replace; the audit content, the five elements of the verdict, and the three verdict outcomes are unchanged.
+
 1. **Header & Scope Record:** brand or offering; layer; horizons (short / medium-long, if supplied); and, only when supplied, decision owner and as-of date.
 2. **Diagnosis Used:** the findings the strategy rests on, each with its source; "provisional" if written here; plus the Step-0 list of case figures.
 3. **P：Purpose (大義・ビジネス目的):** the purpose, marked authorised or proposed; the result of the four test questions; how it changes the market and competitors read (E5).
@@ -226,43 +230,43 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
    * T：ターゲット: who, defined by 欲求 and use situation (with payer/user distinction if applicable), with count or estimate.
 5. **つながりの点検（必須の表）:**
 
-| Edge ID | Relation / FICC Label | Status (holds / holds if / broken & changed / unknown + conditional) | Evidence / Reason | Exception / Reopen Condition |
+| つながりの番号 | 関係（戦略クアドラントの呼び方） | 状態（成り立つ / 条件つきで成り立つ / 崩れて変更 / 不明・条件つき） | 根拠・理由 | 例外・見直しの条件 |
 |---|---|---|---|---|
-| E1 | C → R 「模倣できない」 (constrains) |  |  |  |
-| E2 | R → B 「提供可能にする」 (enables) |  |  |  |
-| E3 | B → T 「欲求を刺激する」 (must-match) |  |  |  |
-| E4 | T → C 「購入・検討する」 (defines) |  |  |  |
-| E5 | P → {C,R,B,T} (defines) |  |  |  |
-| E6 | Enterprise → Business (must-match) |  |  |  |
-| E7 | Portfolio → Starting element (sequence) |  |  |  |
+| つながり1 | 競合・収益源 → 独自機能・資源 「模倣できない」（制約する） |  |  |  |
+| つながり2 | 独自機能・資源 → ベネフィット 「提供可能にする」（可能にする） |  |  |  |
+| つながり3 | ベネフィット → ターゲット 「欲求を刺激する」（必ず一致させる） |  |  |  |
+| つながり4 | ターゲット → 競合・収益源 「購入・検討する」（定める） |  |  |  |
+| つながり5 | 大義 → 4つの選択（競合・収益源、独自機能・資源、ベネフィット、ターゲット）（定める） |  |  |  |
+| つながり6 | 全社 → 事業（必ず一致させる） |  |  |  |
+| つながり7 | 事業の集まり全体 → 組み立てを始める要素（順序） |  |  |  |
 
 6. **全体の前提の点検（必須の表）:**
 
-| ID | Invariant Question | Result (Yes / No / Hold) | Justification / Condition |
+| 前提の番号 | 確かめる問い | 結果（はい / いいえ / 保留） | 理由・条件 |
 |---|---|---|---|
-| V1 | One explicit scope and horizon governs the whole map? |  |  |
-| V2 | All four choices defensible under P without contradiction? |  |  |
-| V3 | Delivery, relevance, and competitive explanations form one evidence-consistent configuration? |  |  |
-| V4 | Observed fact, interpretation, and unresolved assumption distinguished throughout? |  |  |
-| V5 | Reversible next step and reopening observation clearly identified? |  |  |
+| 前提1 | 全体を通じて、対象範囲と期間が一つに定まっているか |  |  |
+| 前提2 | 4つの選択はすべて、大義のもとで矛盾なく説明できるか |  |  |
+| 前提3 | 提供できる理由、お客さまにとっての意味、競合に対する説明が、証拠と矛盾しない一つの組み合わせになっているか |  |  |
+| 前提4 | 観察された事実、解釈、まだ解けていない仮定が、全体を通じて区別されているか |  |  |
+| 前提5 | やり直せる次の一手と、見直しのきっかけになる観察が、はっきり示されているか |  |  |
 
 7. **項目ごとの出典と主張の点検（必須の表）:**
 
-| Field | Exact Statement / Claim | Authority / Tag ([A]/[C]/[I]/[AID]) | Source, Date & Scope | Type (Fact / Interpretation / Assumption) | Uncertainty / Contradiction |
+| 項目 | 記載した文・主張 | 出典の区分 | 出典・日付・範囲 | 種類（事実 / 解釈 / 仮定） | 不確かさ・矛盾 |
 |---|---|---|---|---|---|
-| Scope/Horizon |  |  |  |  |  |
+| 対象範囲・期間 |  |  |  |  |  |
 | P |  |  |  |  |  |
 | C |  |  |  |  |  |
 | R |  |  |  |  |  |
 | B |  |  |  |  |  |
 | T |  |  |  |  |  |
 
-8. **Required Verdict Block (MANDATORY):**
-   * Overall Strategy Verdict: PROVISIONALLY COHERENT - COMMIT WITH CONDITIONS / COHERENT - READY TO EXECUTE / HOLD - DECISIVE GAP OR OWNER CONFLICT (choose one).
-   * Strongest Link: name edge ID + one-line reason.
-   * Weakest / Most Likely to Break Link: name edge ID + condition + smallest settling observation.
-   * Decision Confidence (plain words): High / Medium / Low + one-line reason.
-   * Reopening Trigger: the exact observation or change that forces reopening which edge(s).
+8. **判定（必須）:**
+   * 戦略全体の判定: 条件つきで一貫している（条件を付けて進める） / 一貫している（実行してよい） / 保留（決定的な欠け、または責任者の食い違い）（いずれか一つを選ぶ）。
+   * 最も強いつながり: つながりの番号と、理由を一文で書く。
+   * 最も弱い、または崩れやすいつながり: つながりの番号、条件、確かめるための最小の観察を書く。
+   * 判断の確からしさ（平易な言葉）: 高い / 中くらい / 低い と、理由を一文で書く。
+   * 見直しのきっかけ: どのつながりを見直すことになるか、その観察または変化を具体的に書く。
 9. **The Strategy in One Paragraph:** the purpose and the four choices read as one sentence chain, so the reader can see it is one strategy.
 10. **The Option Not Chosen, and Why:** the runner-up loop and the figures/facts that decided against it.
 11. **Action, Uncertainty, Gaps & Final Summary Table:**
@@ -383,6 +387,18 @@ Custody codes for the three mandatory audit tables. Keep this footer optional an
 - Section 5 つながりの点検 = E1-E7 Link Audit
 - Section 6 全体の前提の点検 = V1-V5 Invariant Audit
 - Section 7 項目ごとの出典と主張の点検 = Per-Field Source-and-Claims Audit
+
+Code and English-label map for the Dual-Layer Display Rule (internal record only):
+
+- Section 5 column つながりの番号 = Edge ID; 関係（戦略クアドラントの呼び方） = Relation / FICC Label; 状態 = Status; 根拠・理由 = Evidence / Reason; 例外・見直しの条件 = Exception / Reopen Condition
+- つながり1 = E1 (C → R); つながり2 = E2 (R → B); つながり3 = E3 (B → T); つながり4 = E4 (T → C); つながり5 = E5 (P → {C, R, B, T}); つながり6 = E6 (Enterprise → Business); つながり7 = E7 (Portfolio → Starting element)
+- Section 6 column 前提の番号 = ID; 確かめる問い = Invariant Question; 結果 = Result; 理由・条件 = Justification / Condition
+- 前提1 = V1; 前提2 = V2; 前提3 = V3; 前提4 = V4; 前提5 = V5
+- Section 7 column 項目 = Field; 記載した文・主張 = Exact Statement / Claim; 出典の区分 = Authority / Tag; 出典・日付・範囲 = Source, Date & Scope; 種類 = Type; 不確かさ・矛盾 = Uncertainty / Contradiction; 対象範囲・期間 = Scope/Horizon
+- Section 8 判定（必須） = Required Verdict Block (MANDATORY)
+- 条件つきで一貫している（条件を付けて進める） = PROVISIONALLY COHERENT - COMMIT WITH CONDITIONS
+- 一貫している（実行してよい） = COHERENT - READY TO EXECUTE
+- 保留（決定的な欠け、または責任者の食い違い） = HOLD - DECISIVE GAP OR OWNER CONFLICT
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
