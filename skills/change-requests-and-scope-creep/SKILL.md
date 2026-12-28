@@ -1,6 +1,6 @@
 ---
 name: change-requests-and-scope-creep
-legacy_id: this skill
+legacy_id: SK-B19
 description: "Handle a request that goes beyond what was agreed: check the record, give options and get agreement. Use when a client asks for a bit more."
 ---
 

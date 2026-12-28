@@ -1,6 +1,6 @@
 ---
 name: corporate-crisis-communication
-legacy_id: this skill
+legacy_id: SK-CR-001
 version: "1.0.2"
 description: "Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive approval workflow, strictly grounded in incident-fact-base."
 ---

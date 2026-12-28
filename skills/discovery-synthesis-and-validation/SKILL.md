@@ -1,6 +1,6 @@
 ---
 name: discovery-synthesis-and-validation
-legacy_id: this skill
+legacy_id: SK-LN-001
 version: "1.0.2"
 description: "Synthesize the-mom-test and discovery-interview transcripts plus willingness-to-pay evidence into a demand verdict with explicit evidence thresholds and pre-registered go/no-go validation gates before building."
 ---

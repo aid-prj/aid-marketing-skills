@@ -1,6 +1,6 @@
 ---
 name: cynefin-problem-routing
-legacy_id: this skill
+legacy_id: SK-RP-004
 version: "1.0.3"
 description: "Classify an incoming business or marketing problem into Clear, Complicated, Complex, Chaotic, or Confused using Dave Snowden's Cynefin framework BEFORE entering Stage 0 root-cause diagnosis. Routes Clear and Complicated problems into Stage 0 (current-reality-tree, double-loop-learning, meadows-leverage-points), Complex problems into safe-to-fail probes (pdca-pdsa-cycle, pretotyping) before causal diagnosis, and Chaotic problems into immediate stabilization first."
 ---

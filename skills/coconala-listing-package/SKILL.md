@@ -1,6 +1,6 @@
 ---
 name: coconala-listing-package
-legacy_id: this skill
+legacy_id: SK-COCONALA-LISTING
 description: "Write a complete listing for a service on Coconala: title, catch copy, who it is for, service text, price check, FAQ and image plan. Use when offering a skill on ココナラ. Draft."
 ---
 

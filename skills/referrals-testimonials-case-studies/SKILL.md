@@ -1,6 +1,6 @@
 ---
 name: referrals-testimonials-case-studies
-legacy_id: this skill
+legacy_id: SK-B31
 description: "Ask one client for a referral, testimonial or case study and record exactly what they allow. Use after a finished job. To write the case study, use this skill."
 ---
 

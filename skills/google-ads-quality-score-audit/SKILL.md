@@ -1,6 +1,6 @@
 ---
 name: google-ads-quality-score-audit
-legacy_id: this skill
+legacy_id: SK-EX-AD-QS-AUDIT
 description: "Audit a running Google Ads account on 30 points about ads, keywords and landing pages and list fixes in order. Use when clicks are expensive or Quality Score is low. Draft."
 ---
 

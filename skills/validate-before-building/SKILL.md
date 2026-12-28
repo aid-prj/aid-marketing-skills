@@ -1,6 +1,6 @@
 ---
 name: validate-before-building
-legacy_id: this skill
+legacy_id: SK-EX-VALIDATE-FIRST
 description: "Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and discovery-synthesis-and-validation pre-registered PASS/KILL commitment thresholds."
 version: "1.0.2"
 ---

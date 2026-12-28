@@ -1,6 +1,6 @@
 ---
 name: meta-ads-small-test-playbook
-legacy_id: this skill
+legacy_id: SK-EX-AD-META-TEST
 description: "Plan a small test of Facebook and Instagram ads by seven rules, scaled to the budget. Use for a first Meta campaign of a shop or service. Draft."
 ---
 

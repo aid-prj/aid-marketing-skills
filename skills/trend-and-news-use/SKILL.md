@@ -1,6 +1,6 @@
 ---
 name: trend-and-news-use
-legacy_id: this skill
+legacy_id: SK-S13
 description: "Decide whether a trend or news item may be used in a post: real connection, facts, possible harm. Use before reacting to something in the news."
 ---
 

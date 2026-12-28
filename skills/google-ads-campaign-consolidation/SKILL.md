@@ -1,6 +1,6 @@
 ---
 name: google-ads-campaign-consolidation
-legacy_id: this skill
+legacy_id: SK-EX-AD-CONSOLIDATE
 description: "Merge many small Google Ads campaigns into one main campaign, then raise the budget in two phases. Use when a budget is split too thin across campaigns. Draft."
 ---
 

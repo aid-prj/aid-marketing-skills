@@ -1,13 +1,13 @@
 ---
 name: social-image-and-carousel-packet
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic vendor-neutral Execution Packet builder for social banners, single images, multi-slide carousels and swipe sequences, Story and Reel covers, and short-video thumbnails. Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift."
 ---
 
 # Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails)
 
 ## F1 Header block
-Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
+Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a complete, vendor-neutral visual Execution Packet for social banners, single images, multi-slide carousels and swipe-picture sequences, vertical Story/Reel cover images, and short-video thumbnails. It is strictly model-agnostic and tool-agnostic: it outputs structured visual briefs, fixed template slots, and deterministic Japanese text layers that work with any image generator or layout tool the marketer already uses. It never renders pixels itself, never names AI models or design vendors, and never instructs an image generator to bake Japanese text into raster pixels. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -66,7 +66,7 @@ Field 7. Retake Criteria and Chain Handoff (`retake_and_handoff`):
 - Companion copy handoff: link to `social-native-post-and-caption-writing` for matching caption copy.
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Social Image and Carousel Packet (v1.0.1) | Track B Execution Output`
+`Source: AID Social Image and Carousel Packet (v1.0.2) | Track B Execution Output`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -141,3 +141,28 @@ When presenting a campaign visual series or carousel plan for approval, accompan
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered sheets strictly to the visual brief, text layer, and proofing table.
 4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent), `#FFFFFF` (ground).
+
+## Required Evidence Inputs
+Before building a visual Execution Packet, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **Approved source copy and verified claim sheet:** exact Japanese headlines, body points, numbers, and dates traceable to an approved source draft.
+2. **Locked Brand Holotype Model and palette specification:** exact ground (`#FFFFFF`), primary foreground (`#111111`), single accent (`#C62128`), typography hierarchy, and real product/logo asset references.
+3. **Target placement and platform dimension specification:** confirmed aspect ratio, pixel dimensions, and UI safe-zone margins (dated within 90 days of platform spec check).
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the missing asset or spec before drafting the packet.
+
+## Must-Follow Card 1 Promise, Uniform Anatomy, and 4-Card Teardown Specimen (v1.0.2, 2026-12-28)
+1. **Card 1 Deliverable-Promise Title:**
+   - Card 1 MUST carry a **6-to-12 full-width character bold Japanese headline** paired with a **1-line concrete asset subtitle** naming the exact deliverable (checklist, teardown, matrix, or worksheet) rather than an abstract essay title.
+2. **Uniform Card Anatomy and Dual-Coded Spatial Layout:**
+   - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the locked `#FFFFFF` / `#111111` / `#C62128` palette.
+   - **Recurring series stamps (from Card 2 onward):** stamp account handle (`@aid_prj` or locked brand handle) top-left, series code top-right, and page number (`1 / N`, `2 / N`, ...) bottom-right inside consistent template margins.
+   - **Corporate-marketer audience lock:** restrict all specimen examples and visual comparisons strictly to corporate B2B/B2C marketing craft (headlines, LP hero blocks, Brand Holotype Model sheets); zero bakery, local-shop, or SMB examples.
+3. **4-Card `1536 x 2048` Teardown Specimen Blueprint:**
+   - Standardize 4-card vertical teardown packets (`1536 x 2048`, 3:4 portrait) to:
+     - **Card 1:** Hook + 6-to-12 char deliverable-promise title + 1-line asset subtitle.
+     - **Card 2:** Core constraint or diagnostic problem structure (visual diagram + short JA labels).
+     - **Card 3:** Underlying mechanism or framework breakdown (filled Brand Holotype Model or structural comparison; zero text wall).
+     - **Card 4:** 3-step Monday corporate-marketer takeaway + calm attribution line (zero bare external URL baked into the image).
+
+## Changelog (v1.0.2)
+- v1.0.2 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Card 1 6-to-12 char deliverable-promise title + 1-line asset subtitle, dual-coded spatial layout and uniform card stamps (handle top-left, series top-right, 1/N bottom-right from card 2 onward), 4-card 1536x2048 teardown specimen blueprint, and corporate-marketer audience lock.

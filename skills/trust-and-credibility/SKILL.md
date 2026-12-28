@@ -1,6 +1,6 @@
 ---
 name: trust-and-credibility
-legacy_id: this skill
+legacy_id: SK-B06
 description: "Check which claims of experience, results or qualifications the records support, and write them honestly. Use for profiles, about pages and proposals of a new or small business."
 ---
 

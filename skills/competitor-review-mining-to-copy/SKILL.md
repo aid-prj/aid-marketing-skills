@@ -1,6 +1,6 @@
 ---
 name: competitor-review-mining-to-copy
-legacy_id: this skill
+legacy_id: SK-EX-REVIEW-MINING
 description: "Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft."
 ---
 

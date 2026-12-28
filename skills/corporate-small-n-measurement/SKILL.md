@@ -1,6 +1,6 @@
 ---
 name: corporate-small-n-measurement
-legacy_id: this skill
+legacy_id: SK-MS-001
 version: "1.0.3"
 description: "Measure and make disciplined directional decisions on low-sample corporate B2B, enterprise, ABM, distributor, or pilot initiatives where randomised holdouts or geo-experiments lack statistical power, feeding cleanly into decision-journal-and-kill-criteria before workflow-iteration."
 ---

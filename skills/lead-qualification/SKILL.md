@@ -1,6 +1,6 @@
 ---
 name: lead-qualification
-legacy_id: this skill
+legacy_id: SK-B33
 description: "Decide whether an inquiry fits what you can deliver and write a yes or a kind no. Use when a new inquiry comes in."
 ---
 

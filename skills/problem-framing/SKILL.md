@@ -1,6 +1,6 @@
 ---
 name: problem-framing
-legacy_id: this skill
+legacy_id: SK-B08
 description: "Define what a project's problem is and is not, what would count as solved and what is in scope. Use when a client asks for a solution before the problem is clear."
 ---
 

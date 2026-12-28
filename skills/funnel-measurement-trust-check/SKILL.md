@@ -1,6 +1,6 @@
 ---
 name: funnel-measurement-trust-check
-legacy_id: this skill
+legacy_id: SK-FN-001
 version: "1.0.4"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
