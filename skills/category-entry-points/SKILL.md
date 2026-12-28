@@ -1,7 +1,7 @@
 ---
 name: category-entry-points
 legacy_id: category-entry-points
-version: "0.1.5"
+version: "0.1.7"
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: Jenni Romaniuk, Category Entry Points in a B2B World: Linking Buying Situations to Brand Sales, The B2B Institute at LinkedIn, first published June 2022; the report's own PDF was downloaded on 2026-12-20 and its text layer extracted and read first hand in full. Foundation: Jenni Romaniuk and Byron Sharp, Conceptualizing and measuring brand salience, Marketing Theory 4(4), 2004, pp. 327 to 342, held locally in the expansion sources. Evidence labels: [A] the pinned report, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only prescribed numbers are the expected score formula, the plus or minus 5 percentage point deviation band, and the long-short list size of about 5 to 8; no run states a recall target or a sales effect, and counts in a run come only from the case facts or a measured survey the case supplies.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Category Entry Points** (`category-entry-points`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -111,3 +123,14 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`cep-map-lock.md`):** Save the locked Category Entry Points map to `cep-map-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `cep-map-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `cep-map-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `cep-map-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream cep-map-lock.md changed YYYY-MM-DD)`.
+
+## Changelog
+
+- v0.1.7 (2026-12-29): Added Canonical Living-Doc Exit Save (`cep-map-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.

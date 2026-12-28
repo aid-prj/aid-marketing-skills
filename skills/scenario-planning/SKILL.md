@@ -1,19 +1,30 @@
 ---
 name: scenario-planning
-legacy_id: FW-DIA-016
-version: "1.2.1"
+version: "1.2.2"
 description: Scenario Planning (Schwartz, The Art of the Long View). Builds a small set of plausible futures from a focal decision, splits forces into predetermined elements and critical uncertainties, and tests the decision against every scenario. Use when a decision with a long horizon must be made under genuine uncertainty.
 ---
 
 # Scenario Planning, Skill
 
-Header: FW ID FW-DIA-016. Framework name: Scenario Planning. Author credit: Framework: Scenario Planning (Schwartz, The Art of the Long View, 1991; Shell tradition after Wack). Skill version: v1.2. Master: FW-DIA-016 Master v1.0 (local file master.md in this line; Master Doc ID not supplied, local build only).
+Header: FW ID scenario-planning. Framework name: Scenario Planning. Author credit: Framework: Scenario Planning (Schwartz, The Art of the Long View, 1991; Shell tradition after Wack). Skill version: v1.2. Master: scenario-planning Master v1.0 (local file master.md in this line; Master Doc ID not supplied, local build only).
 
 ## Source pin
 Primary source: Peter Schwartz, The Art of the Long View, 1st edition, Currency Doubleday, 1991, verified by title page, contents with printed page numbers, and readable text layer. Evidence labels: [A] held primary, [C] authors documented case, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written not supplied. Wack and Shell provenance is [P] secondary only; no Wack wording is quoted.
 
 ## When to use
 A named decision with a long horizon faces forces whose direction is genuinely open, and a single forecast would hide that openness. Not for short horizon operational choices, and not where the user asks which future will happen.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Scenario Planning, Skill** (`scenario-planning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Scenario Planning (Schwartz, The Art of the Long View). Builds a small set of plausible futures from a focal decision, splits forces into predetermined elements and critical...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 Every Scenario Planning output contains, in this order inside the framework part: 1. Focal decision or issue, decision maker, and horizon. 2. Key factors in the local environment. 3. Driving forces in the wider environment. 4. Predetermined elements, each with the reason it is treated as already in motion. 5. Critical uncertainties, each ranked by importance to the focal decision and by uncertainty. 6. Scenario logics: the axes or combinations chosen from the highest ranked critical uncertainties, and why those axes were chosen. 7. Scenarios: three or four named scenarios, each a plausible and internally consistent story with a plot, covering the predetermined elements in every scenario and differing only in how the critical uncertainties resolve. 8. Implications: what each scenario means for the focal decision. 9. Robust moves, contingent bets, and moves to refuse: moves that hold in all scenarios, moves that pay only in one scenario and are labelled as bets, and moves the scenario set argues against. 10. Leading indicators and signposts: observable signals, each tied to the scenario it points to. 11. Evidence and unknowns: case facts used, fields marked not supplied, and assumptions marked provisional. 12. Credit line, exact: Framework: Scenario Planning (Schwartz, The Art of the Long View, 1991; Shell tradition after Wack).
@@ -61,7 +72,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `scenario-planning` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Scenario planning / シナリオ・プランニング

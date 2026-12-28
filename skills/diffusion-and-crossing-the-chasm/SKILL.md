@@ -1,19 +1,30 @@
 ---
 name: diffusion-and-crossing-the-chasm
-legacy_id: FW-TI-019
-version: "0.1.5"
+version: "0.1.6"
 description: "Judge which adopter group a new offer has reached and what stops the next one, after Everett M. Rogers and Geoffrey A. Moore. Use when early customers came and growth then stopped."
 ---
 
 # Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm
 
 ## F1 Header block
-FW ID: FW-TI-019 | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-019 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: diffusion-and-crossing-the-chasm | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: diffusion-and-crossing-the-chasm Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: graded. Rogers's definitions, five perceived attributes, five-step decision process and five adopter categories rest on a published document reproducing Rogers's own text (sourced within it to Rogers 1995), read first hand and cross-checked against independent records; the book itself is not held and no page is claimed. Moore's chasm, whole product and beachhead rest on three independent secondary records that agree and are marked SECONDARY in the Master; Crossing the Chasm is not held, and no element of this skill presents secondary material as Moore's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an adoption position judgement for one named offer in one named market, specified at F3: the continuity judgement, the category placements of the buyers so far from their recorded timing and reasons, the five perceived attributes as buyers receive them, the next group's stopping stage, the chasm judgement, the missing whole product pieces by name, and one narrow beachhead segment with the checks that would make a crossing honest. It does not forecast or schedule adoption, does not classify any person by character, does not use the category percentages as arithmetic on a headcount, does not design campaigns, prices, or copy, and does not attribute Moore's additions to Rogers or Rogers's research basis to Moore. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the record keeping, group asking, and reference and piece checks the framework itself calls for. Master section 7.1 adds one AID extension, the triage for continuous and local offers, marked [AID] there and in the Procedure below: a continuous offer runs the short form centred on the five attributes, the stopping stage and the missing whole-product pieces, with the chasm apparatus recorded as not applicable, and a discontinuous offer runs the full form. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Rogers basis as recorded in source-gate.md (the reproduced-text document of Rogers 1995; Everett M. Rogers, Diffusion of Innovations, first published 1962, fifth edition 2003, bibliographic record cross-checked; book not held, no page claimed). Moore basis: SECONDARY via the Wikipedia entry "Crossing the Chasm", the Rise in Reading chapter summary, and the Useful Consulting Frameworks reference, read 2026-12-20 and cross-checked against each other (Geoffrey A. Moore, Crossing the Chasm, HarperBusiness, 1991; revised 1999; third edition 2014). Evidence labels: [A, as reproduced] Rogers's text as held, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice; Moore material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The five category shares are the model's ideal types and are never used in a run as measurements, quotas, or arithmetic on the run's headcount; counts in a run are counts of the case's own recorded buyers only.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm** (`diffusion-and-crossing-the-chasm`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge which adopter group a new offer has reached and what stops the next one, after Everett M. Rogers and Geoffrey A. Moore. Use when early customers came and growth then stopped):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ Triage for continuous and local offers (Master section 7.1, [AID] extension): de
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-019` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `diffusion-and-crossing-the-chasm` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Diffusion and crossing the chasm / 普及の5グループとキャズム（溝）

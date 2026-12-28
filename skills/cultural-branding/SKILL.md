@@ -1,19 +1,30 @@
 ---
 name: cultural-branding
-legacy_id: FW-TI-026
-version: "0.1.4"
+version: "0.1.5"
 description: "Write a cultural brief for a brand from a tension in society, after Douglas B. Holt. Use when a brand wants to stand for something in its culture rather than for a benefit."
 ---
 
 # Cultural Branding
 
 ## F1 Header block
-FW ID: FW-TI-026 | Framework: Cultural Branding | Author credit: Douglas B. Holt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-026 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: cultural-branding | Framework: Cultural Branding | Author credit: Douglas B. Holt, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: cultural-branding Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Douglas B. Holt is held in this line. The basis is the secondary record in source-gate.md: Holt's 2003 article-form statements of the argument as reported in secondary copies, a review of "How Brands Become Icons" (2004), a chapter summary of that book, a critical review article on Holt 2004 and Holt and Cameron 2010, and practitioner cross-checks marked [P]. Every framework element in this skill is [secondary], no element is presented as Holt's verbatim words, and no run contains a quotation attributed to Holt's books.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a cultural brief for one business, one named group, and one cultural contradiction in one place and period: the evidenced tension, the myth market, the identity myth as a story, the populist world with the business's evidenced real connection, the cultural codes, the three-part cultural brief, and the next checks. It does not do mind-share positioning, does not write brand essence or personality lists, does not borrow a populist world the business has not lived in, does not use the 2010 cultural strategy model, and does not promise icon status, popularity, uptake, or sales; those are excluded or are other work. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the material gathering, uptake checks, and tension re-readings the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc was a blank template and its Sources folder was empty). Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked [secondary] wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Holt's "How Brands Become Icons" (Harvard Business School Press, 2004) and "Cultural Strategy" (Holt and Cameron, 2010) are cited as lineage only; neither was read in this line and no page in either is claimed. No numeric rule for the framework is supplied by the agreed core, and no run states one.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Cultural Branding** (`cultural-branding`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a cultural brief for a brand from a tension in society, after Douglas B. Holt. Use when a brand wants to stand for something in its culture rather than for a benefit):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -85,7 +96,7 @@ Gather material about the named group (their own words about the ideal and about
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-026` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `cultural-branding` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Cultural branding / カルチュラル・ブランディング

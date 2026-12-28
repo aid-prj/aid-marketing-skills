@@ -1,7 +1,7 @@
 ---
 name: system1-creative-pre-test
 legacy_id: system1-creative-pre-test
-version: "0.1.7"
+version: "0.1.8"
 description: "Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must decide to run, fix or stop."
 ---
 
@@ -20,6 +20,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Evidence labels: [A] originator stated in a held primary source, [C] source's case, [P] named practitioner material, [I] interpretation, [AID] AID construction. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" or, for a measured state, "Not measured, no score" (in Japanese reader text: まだ測れていない), never filled in, never inferred from team opinion, likes, clicks, views, or follower counts.
 - Recorded disagreement carried from the Master: the facial coding reading of the method is rejected; the originator's published self-report method (emotion picked from Ekman's set or neutral, with strength, second-by-second on rewatching) governs.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **System1 Creative Pre-Test** (`system1-creative-pre-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must...):
+
+1. **Verified creative brief, target audience, and single business objective**: Approved communication objective, target buyer definition, and planned media placement/format (current campaign).
+2. **Historical creative or brand-lift benchmark data**: Category or account norm scores, past test-to-market validity records, and baseline brand/conversion metrics (dated within 12 months).
+3. **Test stimuli and sample-size feasibility**: Finished or rough test assets, realistic respondent recruitment pool, and budget/timeline for fielding (current cycle).
+4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

@@ -1,7 +1,6 @@
 ---
 name: geo-experiments
-legacy_id: FW-EXP-002
-version: "0.1.4"
+version: "0.1.5"
 description: "Design a test that runs ads in some areas and not in others, after Vaver, Koehler and Au, with a check of precision before it starts. Use when people cannot be split one by one but regions can."
 ---
 
@@ -9,7 +8,7 @@ description: "Design a test that runs ads in some areas and not in others, after
 
 ## F1 Header block
 
-FW ID: FW-EXP-002 | Framework: Geo Experiments | Author credit: Vaver and Koehler (2011), Kerman, Wang and Vaver (2017), and Au (2018), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first skill for this line) | Master: FW-EXP-002 Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not recorded in this local lane | Master template of record: Framework Study Master v1.4.
+Canonical slug: geo-experiments | Framework: Geo Experiments | Author credit: Vaver and Koehler (2011), Kerman, Wang and Vaver (2017), and Au (2018), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first skill for this line) | Master: geo-experiments Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not recorded in this local lane | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field geo experiment design, precision gate, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Evidence labels: [A] the pinned papers, with page locators in the Master; [AID] local design choice. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in.
 - Vendor tooling is not a source: no platform's geo lift product, defaults, or interface appears as a rule anywhere in this skill.
 - Short verbatim quotes appear only in the Master, each with its page locator; outputs use no quotes.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Geo Experiments** (`geo-experiments`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design a test that runs ads in some areas and not in others, after Vaver, Koehler and Au, with a check of precision before it starts. Use when people cannot be split one by one...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
@@ -130,7 +141,7 @@ Geos; assignment; spend differential; response metric; pretest period; test and 
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first skill for FW-EXP-002, built against Master v1.0 (settled 2026-12-20) under the prevention pack. F3 spliced from the Master's §2S block by script and verified by extraction comparison at Gate 1; F4 is the Master's §13.1 list, run and recorded with the build and never shown in outputs, per the F4 amendment.
+- v0.1.0 (2026-12-20): first skill for geo-experiments, built against Master v1.0 (settled 2026-12-20) under the prevention pack. F3 spliced from the Master's §2S block by script and verified by extraction comparison at Gate 1; F4 is the Master's §13.1 list, run and recorded with the build and never shown in outputs, per the F4 amendment.
 ---
 
 ## Version note (2026-12-27)
@@ -139,7 +150,7 @@ Geos; assignment; spend differential; response metric; pretest period; test and 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `geo-experiments` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Geo experiment / 地域実験（ジオ実験）

@@ -1,18 +1,29 @@
 ---
 name: bullseye-framework
-legacy_id: FW-MED-006
-version: "0.1.4"
+version: "0.1.5"
 description: "Find the channel that works by listing many, testing a few cheaply and focusing on one, after Weinberg and Mares's Bullseye. Use when a new business does not know where to look for customers."
 ---
 
 # Bullseye Framework
 
 ## F1 Header block
-FW ID: FW-MED-006 | Framework: Bullseye | Author credit: Gabriel Weinberg and Justin Mares, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MED-006 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 267.
+Canonical slug: bullseye-framework | Framework: Bullseye | Author credit: Gabriel Weinberg and Justin Mares, in the exact credit line at F3 | Skill version: v0.1.3 | Master: bullseye-framework Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 267.
 Scope statement: this skill produces only the Master's six-field Bullseye output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the brainstorm, test designs, and evidence records the framework itself calls for, never as channel execution plans or spending commitments beyond a test the framework prescribes.
 
 ## F2 Source pin
 Pin: Gabriel Weinberg and Justin Mares, Traction: How Any Startup Can Achieve Explosive Customer Growth, Portfolio / Penguin edition, 2015, ISBN 978-0-69841187-6. Chapters read in full: Chapter One (Traction Channels), Chapter Three (Bullseye), Chapter Four (Traction Testing); Preface and Chapter Two for context. Verification: the retrieved PDF's own title and copyright pages matched to this edition, method in source-gate-record.md. Labels: [A] the pinned book, [C] an author's documented case, [I] interpretation, [P] practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in. Version variant recorded, never used: the 2014 edition's five step packaging.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Bullseye Framework** (`bullseye-framework`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find the channel that works by listing many, testing a few cheaply and focusing on one, after Weinberg and Mares's Bullseye. Use when a new business does not know where to look...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +33,7 @@ Field 3. Middle ring, what's probable: the channel strategies promoted from the 
 Field 4. Test evidence record: for every middle ring test that has run, the recorded result against the same three questions: the cost to acquire a customer as observed or as bounded by the test, the number of customers the channel appears able to supply against the Field 1 goal, and whether the customers gained are the kind wanted right now, each marked as observed from the test, as an educated guess recorded before the test, or as not supplied. No result is stated that the brief does not contain. Traffic, applause, or effort spent are never recorded as customer evidence.
 Field 5. Inner ring decision, what's working: exactly one of three states. (a) Core channel named: one tested channel is named the core channel, with the Field 4 evidence that makes it the one that can move the needle, and the direction that all traction effort and resources go to it; other channels appear only where they support the core channel's strategy, never as parallel strategies of their own. (b) UNRESOLVED hold: no test evidence exists yet, or no tested channel is promising; no core channel is named, the missing tests or the rerun are named, and the run stops here without a winner. (c) Rerun directed: tests ran and none was promising; the process repeats from the outer ring with the test data carried in, and if repeated runs find nothing, the output states the book's own check, that the product may require more tweaking. A core channel named on enthusiasm, familiarity, or industry habit instead of Field 4 evidence fails this field outright.
 Field 6. Exclusions and rerun trigger: what this run refuses, stated as guidance for this case: no channel outside the middle ring is scaled before testing; no secondary channel is kept running as its own strategy after a core channel is named; no winner is predicted before tests. The rerun trigger is named: rerun Bullseye when the core channel saturates, its costs rise until it no longer moves the needle, or the business enters a new growth stage; the other channel ideas from Field 2 are kept on record for that rerun.
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：FW-MED-006 Gabriel Weinberg and Justin Mares『Traction』（Portfolio / Penguin、2015）Chapter 3 Bullseye。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：bullseye-framework Gabriel Weinberg and Justin Mares『Traction』（Portfolio / Penguin、2015）Chapter 3 Bullseye。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -72,7 +83,7 @@ Master section 7 order: record the goal or hold, brainstorm the full outer ring,
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MED-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `bullseye-framework` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Bullseye / ブルズアイ（Bullseye）

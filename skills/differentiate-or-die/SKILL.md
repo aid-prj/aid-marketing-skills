@@ -1,19 +1,30 @@
 ---
 name: differentiate-or-die
-legacy_id: FW-POS-015
-version: "0.1.4"
+version: "0.1.5"
 description: "Choose one differentiating idea and its proof, after Jack Trout with Steve Rivkin, and screen out claims such as quality and service that do not differentiate. Use when a business says only that it is good."
 ---
 
 # Differentiate or Die
 
 ## F1 Header block
-FW ID: FW-POS-015 | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-POS-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: differentiate-or-die | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: differentiate-or-die Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: partial primary plus secondary. Held primary: Trout with Rivkin, Differentiate or Die: Survival in Our Era of Killer Competition, Second Edition, John Wiley & Sons, 2008; the front matter, the complete Preface, the full Contents with printed page numbers, and the opening of Chapter 1 were read first hand. The four steps' standard wording and the three kinds of sacrifice rest on cross-checked published summaries of the book and are marked SECONDARY wherever this skill uses them; nothing secondary is presented as the author's verbatim words, and no direct quote in a run comes from a secondary source.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a differentiation decision for one named offering, specified at F3. It states the category context, chooses ONE differentiating idea on a named route from the book's chapter map, screens out the claims the book refuses as differentiating ideas, assembles the credentials, aligns every communication on the one idea, names the sacrifice as the owner's decision, and sets the maintenance check. It does not design products, prices, advertisements, names, or logos; it does not run market research; it never promises a sales, price, or survival effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the context gathering, credential gathering, and alignment and maintenance checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Jack Trout with Steve Rivkin, Differentiate or Die: Survival in Our Era of Killer Competition, Second Edition, John Wiley & Sons, 2008 (copyright 2000, 2008; ISBN 978-0-470-22339-0); primary text read 2026-12-20 as recorded in source-gate-v2.md. Cross-checks [P]: Summaries.com's published summary of the first edition; Soundview's summary as reproduced in Chris Murray, The Marketing Gurus; Branding Strategy Insider (2007). Evidence labels: [A] the pinned book's held text, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, including the cross-checked summaries, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No effect size, lift figure, or survival rate for differentiation is supplied by the pinned material, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Differentiate or Die** (`differentiate-or-die`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose one differentiating idea and its proof, after Jack Trout with Steve Rivkin, and screen out claims such as quality and service that do not differentiate. Use when a...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ State the category and the competing set from the case facts; write what buyers 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `differentiate-or-die` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Differentiate or Die / Differentiate or Die

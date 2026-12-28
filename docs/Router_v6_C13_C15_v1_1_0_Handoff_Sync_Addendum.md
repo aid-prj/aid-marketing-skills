@@ -1,0 +1,79 @@
+# Router v6 Addendum: Chains 13 to 15 Skill Upgrade (v1.1.0) and Handoff Contract Sync
+
+Date: 2026-12-29
+Applies to: `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`, Section 7.5 (stage-level contracts for Chains 13 to 15), Section 9 (verification matrix rows C13 to C15), and Section 10 (skill status rows for C13 to C15).
+Trigger: PR #33 merged to `main`, which upgraded all 20 skills in Chains 13 to 15 from v1.0.0 to v1.1.0.
+
+This addendum does not add a new chain and does not change routing rows 10A, 10B, or 10C. It records what the v1.1.0 skills now guarantee at each stage handoff, so the router's contracts match the skills on `main`. It does not edit the v6 router file and does not touch the open router PRs (#34, #35, #40, #60, #61).
+
+## 1. User needs this strengthens
+
+| Row | Chain | User need (in the marketer's words) | What v1.1.0 changes for that need |
+|---|---|---|---|
+| 10A | C13 Internal Brand, Purpose Alignment and Organizational Penetration | 「理念やパーパスを作ったのに社内に浸透しない。部署ごとに言っていることが違う」 | A usable first draft on the first turn instead of a questionnaire; a one-screen summary the owner can take into an internal approval meeting; friction anchors for sales-versus-brand KPI conflict and late objections from senior managers |
+| 10B | C14 Marketing Organization, Brand Management System and Leader Advisory | 「マーケ組織をどう設計すればいいか、ブランド担当の役割や引き継ぎが決まっていない」 | Same first-turn draft and one-screen decision summary; investment framed in 3 buckets; a 90-day scope limit against organization bloat; a decision history log that survives job rotation |
+| 10C | C15 Marketing Capability Building and Training Program Design | 「マーケ人材を育てたいが、研修が座学で終わって現場で使われない」 | Lecture-to-exercise ratio and pre-work cap kept; objective scorecards for proposal practice; a short sprint with a stop line for a solo marketer's SNS PR pilot; subsidy items flagged for official confirmation |
+
+## 2. Contract changes that now apply to every C13 to C15 stage
+
+These four changes come from the skills themselves (v1.1.0). They apply to every row C13-01 to C13-08, C14-01 to C14-07, and C15-01 to C15-06 in Section 7.5. The existing acceptance checks and reject routes stay as written.
+
+### 2.1 First-turn working draft (no blank intake wall)
+
+- **Objective:** a busy marketer who already gave real context should get something usable at once, not a list of questions first.
+- **Contract:** when the RouteRecord or the user's message already carries enough context, Stage 1 of each chain returns a working draft on the first turn and asks at most 3 targeted follow-up questions. The intake fact sheet is used only when context is thin.
+- **Effect on rows C13-01, C14-01, C15-01:** "intake fact sheet when thin" now means the fact sheet is skipped when context is sufficient. The draft carries its open assumptions forward (see 2.3).
+
+### 2.2 Two-layer output
+
+- **Objective:** the decision maker reads one screen; the practitioner keeps the working detail.
+- **Contract:** each stage output has (a) a one-screen plain-Japanese summary with two options and the trade-off, a yes or no decision ask, a short pre-alignment note for stakeholders, one expected objection with a counter, and a named owner for next week; and (b) the working worksheet. The full record is produced on request.
+- **Effect on exit rows C13-08, C14-07, C15-06:** the exit pack includes the one-screen summary of the final stage, so the owner approval step reads the summary first.
+
+### 2.3 Two-tier evidence gate
+
+- **Objective:** let work start on honest estimates, but never let an estimate pass as approved fact.
+- **Contract:**
+  - **Working draft tier:** missing evidence is allowed. Every estimate is marked `【仮値・本人感覚】` and listed in an Assumption Ledger.
+  - **Formal approval tier:** if any required evidence input is missing or stale, the stage returns `HOLD: Research Required` and does not pass to owner approval.
+- **Effect:** the owner approval and exit rows (C13-08, C14-07, C15-06) gain one more acceptance check: no open `【仮値・本人感覚】` item on a decision-critical field, or an explicit owner decision to accept it. A `HOLD: Research Required` result routes back to the stage that owns the missing evidence, not forward.
+
+### 2.4 Five-field handoff contract block
+
+- **Objective:** the next stage, whether run by a person or by any AI assistant, can pick up the work without re-reading the whole conversation.
+- **Contract:** every stage output ends with this block:
+
+| Field | Content |
+|---|---|
+| 判定トークン (verdict token) | The stage verdict, for example 合格 / 要修正 / 保留, or `HOLD: Research Required` |
+| Confirmed facts | Each fact with its source and date |
+| Open assumptions | Items still marked `【仮値・本人感覚】`, with who can confirm them |
+| Next stage | The next stage per Section 7.5, or the skip rule that applies (including reuse of the shared C14/C15 Stage 1 maturity record) |
+| Loop cap | Revision passes used, out of a maximum of 2; at the cap, escalate to the human owner |
+
+- **Effect:** the reject routes in Section 7.5 that say "back to Stage N" now carry a hard limit of 2 passes before owner escalation, matching C13-04 and C15-03, which already had it.
+
+## 3. Shared Stage 1 reuse (C14 and C15)
+
+Rows C14-02 and C15-01 already share `marketing-capability-maturity-assessment`. With v1.1.0, the handoff block's Next stage field states the reuse directly: if a maturity record younger than the current planning cycle exists from C14, C15 Stage 1 reuses it and only fills gaps. This closes the "shared Stage 1 note open in skills" item on the C15 row of Section 9.
+
+## 4. Status updates to Sections 9 and 10
+
+| Chain | Section 9 column "V2/V3 status" | Section 9 column "V4 status" | Section 10 status |
+|---|---|---|---|
+| C13 | Polish items closed in skills v1.1.0 (PR #33) | Prior V4 result 25.5 / 30 was on v1.0.0; re-verification on v1.1.0 is pending | 7 skills at v1.1.0, on `main` |
+| C14 | Polish items closed in skills v1.1.0 (PR #33) | Prior V4 result 26.0 / 30 was on v1.0.0; re-verification on v1.1.0 is pending | 6 skills at v1.1.0, on `main` |
+| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Prior V4 result 24.5 / 30 was on v1.0.0; re-verification on v1.1.0 is pending | 7 skills at v1.1.0, on `main` |
+
+The skill version references in Section 10 rows for C13, C14, and C15 ("all v1.0.0", "branch only") are superseded by this table. No new score is claimed here: the v4 bar (at least 27 / 30, no dimension below 4 / 5, at least 3 dimensions at 5 / 5, primary action 試す) must be confirmed by a fresh V1 to V4 verification run on the v1.1.0 skills before these chains are marked PASS at that bar.
+
+## 5. Next step
+
+Run the chain verification protocol (Section 6) on C13, C14, and C15 against the v1.1.0 skills on `main`, and record the result as a follow-up to this addendum. Fold this addendum into the next full router version.
+
+## 6. Skills Applied
+
+| Skill | How it was applied | Result |
+|---|---|---|
+| `objective-first-rule-refactoring` | Each contract change in Section 2 states its objective before the rule, so a stage runner can judge edge cases from the outcome instead of the mechanic | PASS |
+| `plain-language-as-intelligence-test` | User needs in Section 1 are written in the marketer's own words; contract fields are explained in plain terms | PASS |

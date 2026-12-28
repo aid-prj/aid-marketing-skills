@@ -2,7 +2,7 @@
 name: landing-page-section-blueprint
 legacy_id: SK-EX-LP-BLUEPRINT
 description: "Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page blueprint for new corporate pages, complete with publishing-qa, Owner approval, and release/kill gate handoff."
-version: "1.0.2"
+version: "1.0.3"
 ---
 
 # 834-Word Landing Page Section Blueprint
@@ -11,15 +11,15 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 ## F1 Header block
 
-- FW ID: SK-EX-LP-BLUEPRINT
+- FW ID: this skill
 - Framework name: 834-Word Landing Page Section Blueprint. Japanese working name: LPセクション設計図（約834語）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every block below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer (a product or service the reader sells) and the reader's real facts about it, lay the offer's landing page out in the source's exact section order (a four-part hero, then fifteen blocks below the fold), write or place the reader's copy into each section, and produce the run record of F3.
-- Scope statement: the section structure and copy order of one landing page of about 834 words. Not the page's build workflow (SK-EX-LP5 owns that), not ad operation, and not a design skill. The page itself is built and published by the reader's own route; both are outside this skill.
-- Disposition of the other Row 2 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.6 and gap inventory A9): Q02-01 is the build survivor and is SK-EX-LP5, a separate line. Q02-02 is this skill, the copy-structure complement. Q02-03 (trust logos) and Q02-04 (dual CTA) are conversion parts converting separately as their own lines in this batch. Q02-05 (4-Step AI Website Build) is a distinct alternate build workflow, not built. Q02-06 (first-view patterns) is a first-view complement converting separately in this batch. Q10-04 converts as the Row 10 to Row 2 bridge in this batch, not as a second LP build.
+- Scope statement: the section structure and copy order of one landing page of about 834 words. Not the page's build workflow (this skill owns that), not ad operation, and not a design skill. The page itself is built and published by the reader's own route; both are outside this skill.
+- Disposition of the other Row 2 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.6 and gap inventory A9): Q02-01 is the build survivor and is this skill, a separate line. Q02-02 is this skill, the copy-structure complement. Q02-03 (trust logos) and Q02-04 (dual CTA) are conversion parts converting separately as their own lines in this batch. Q02-05 (4-Step AI Website Build) is a distinct alternate build workflow, not built. Q02-06 (first-view patterns) is a first-view complement converting separately in this batch. Q10-04 converts as the Row 10 to Row 2 bridge in this batch, not as a second LP build.
 
 ## F2 Source pin and evidence discipline
 
@@ -40,6 +40,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 ### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
 - Lead Japanese outputs with a plain-Japanese section-by-section blueprint summary (`LP構成案の要点`) before technical wireframing notes, and place English audit tags in an optional collapsible footer.
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **834-Word Landing Page Section Blueprint** (`landing-page-section-blueprint`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page...):
+
+1. **Verified funnel and page-level analytics baseline**: Traffic source breakdown, bounce/scroll depth, form-start to form-submit rate, and lead-to-close rate (last 30 to 90 days).
+2. **Qualitative visitor-friction evidence**: Session recordings, heatmaps, chat/inquiry transcripts, or user-testing observations showing where visitors hesitate or drop off (dated within 90 days).
+3. **Traffic-message match audit**: Actual upstream ad copy, search queries, or referral posts paired side-by-side with the live landing page (checked within 30 days).
+4. **Technical and follow-up speed baseline**: Verified mobile page-load speed, form error logs, and actual inquiry response-time SLA from CRM (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (funnel/form analytics export, visitor-friction or inquiry-log review, upstream message-match check, and mobile/SLA audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -56,7 +68,7 @@ Field 4. Length and order check. The word count of the page copy as written, aga
 Field 5. Hold and open line. Every block not filled, every fact not supplied, and every caution-rule adaptation made, listed plainly.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-LP-BLUEPRINT LPセクション設計図」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-07-31、保存1,447件）であり、外部の著者の理論ではない。セクションの順序と見出しの型は投稿のままに記し、発見記録の注意（人工的な希少性の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
+出典：AID「this skill LPセクション設計図」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-07-31、保存1,447件）であり、外部の著者の理論ではない。セクションの順序と見出しの型は投稿のままに記し、発見記録の注意（人工的な希少性の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -72,7 +84,7 @@ Field 5. Hold and open line. Every block not filled, every fact not supplied, an
 
 ## F5 Exclusions
 
-Inventing a review, a UGC item, a comparison claim, a scarcity limit, or any fact the reader did not supply; reordering the sections silently; writing the page's build workflow (SK-EX-LP5's job); designing the page's visuals; operating ads or analytics; publishing or posting the page anywhere; presenting the caution rule as a source step.
+Inventing a review, a UGC item, a comparison claim, a scarcity limit, or any fact the reader did not supply; reordering the sections silently; writing the page's build workflow (this skill's job); designing the page's visuals; operating ads or analytics; publishing or posting the page anywhere; presenting the caution rule as a source step.
 
 ## F6 No additions rule
 

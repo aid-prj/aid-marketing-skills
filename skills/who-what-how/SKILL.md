@@ -1,19 +1,30 @@
 ---
 name: who-what-how
-legacy_id: FW-SC-012
-version: "0.1.4"
+version: "0.1.5"
 description: "Settle who the brand is for, what it promises and how it delivers, in P&G's order, and name every item that does not follow the promise. Use for a one-page brand plan or before a product or package change."
 ---
 
 # P&G Who, What, and How
 
 ## F1 Header block
-FW ID: FW-SC-012 | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.3 | Master: FW-SC-012 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: who-what-how | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.3 | Master: who-what-how Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The triad is settled from three independent published accounts read in full (Japan Inc; AlleyWatch, 2016, a former P&G brand manager; a report of Marc Pritchard, P&G Chief Brand Officer, on the WARC podcast The Effective CMO). A held primary (Lafley and Charan, The Game-Changer, 2008, Chapter 3) supports the Who element's depth rules only, labelled [A] in the Master. No element is presented as P&G's verbatim internal wording, and no single author is claimed for the framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a settled Who, What, How set for one named brand, specified at F3. It settles the target consumer first, then the equity and benefit, then the delivery across product, packaging, communication, and retail experience, and it names every delivery item that does not trace to the promise. It does not choose media before the Who and What are settled; it does not set price, portfolio, or company strategy; it never imports the Playing to Win cascade or OGSM. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions and matching checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: secondary basis as above, read in full on 2026-12-20; held primary for Who depth: A. G. Lafley and Ram Charan, The Game-Changer, Crown Business, 2008, Chapter 3, "The Customer Is Boss", local text layer read first hand on 2026-12-20. Evidence labels: [A] the pinned primary, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; the triad's elements carry SECONDARY on the Master's face. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold or effect size for this framework is supplied by any source read, and no run states one; counts in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **P&G Who, What, and How** (`who-what-how`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Settle who the brand is for, what it promises and how it delivers, in P&G's order, and name every item that does not follow the promise. Use for a one-page brand plan or before...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the brand and its owner. Write the Who from the case facts (who buys and us
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-012` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `who-what-how` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Who, What, How / Who・What・How

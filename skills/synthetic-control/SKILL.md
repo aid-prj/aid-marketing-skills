@@ -1,7 +1,6 @@
 ---
 name: synthetic-control
-legacy_id: FW-EXP-006
-version: "0.1.4"
+version: "0.1.5"
 description: "Estimate the effect on one treated area or shop by weighting untreated ones into a comparison, after Abadie and co-authors. Use when only one place changed and long data from others exist."
 ---
 
@@ -9,7 +8,7 @@ description: "Estimate the effect on one treated area or shop by weighting untre
 
 ## F1 Header block
 
-FW ID: FW-EXP-006 | Framework: Synthetic Control | Author credit: Abadie and Gardeazabal (2003); Abadie, Diamond and Hainmueller (2010); Abadie (2021), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first skill for this line) | Master: FW-EXP-006 Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not applicable (local only lane) | Master template of record: Framework Study Master v1.4.
+Canonical slug: synthetic-control | Framework: Synthetic Control | Author credit: Abadie and Gardeazabal (2003); Abadie, Diamond and Hainmueller (2010); Abadie (2021), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first skill for this line) | Master: synthetic-control Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not applicable (local only lane) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the seven field synthetic control design, fit verdict, diagnostics, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -18,6 +17,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: [A] Abadie and Gardeazabal (2003), American Economic Review 93(1), pp. 113-132, lineage and origin case only. [A] Abadie, Diamond and Hainmueller (2010), Journal of the American Statistical Association 105(490), pp. 493-505, the method and its placebo inference. [A] Abadie (2021), Journal of Economic Literature 59(2), pp. 391-425, the author's feasibility, data requirement, and diagnostics guidance. All verified first-hand 2026-12-20 per the source gate record in this folder.
 - Evidence labels: [A] the pinned primary texts, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 - Short quotes appear only in the Master, each with its locator. Outputs paraphrase; no output presents a paraphrase in quote marks.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Synthetic Control** (`synthetic-control`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Estimate the effect on one treated area or shop by weighting untreated ones into a comparison, after Abadie and co-authors. Use when only one place changed and long data from...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
@@ -49,7 +60,7 @@ Each item is answered yes or no against the finished output. Any "no" on INV1 to
 
 ## F5 Exclusions (named; from the Master, §13.3)
 
-- Difference-in-differences (FW-EXP-014): a separate framework, not imported, not blended, never a fallback when the fit fails.
+- Difference-in-differences (synthetic-control): a separate framework, not imported, not blended, never a fallback when the fit fails.
 - Before and after comparison of the treated unit alone, and comparison against a single hand-picked unit or the unweighted average of all other units, presented as this framework.
 - Regression counterfactuals with negative or non-summing weights, and any extrapolation outside the donors' range.
 - Choosing or revising donors, predictors, predictor weights, or the intervention date after seeing post-intervention outcomes.
@@ -132,7 +143,7 @@ Treated unit; donor pool; outcome series; predictors; weights W; predictor weigh
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first skill for FW-EXP-006, built against Master v1.0 (settled 2026-12-20) under the prevention pack. F3 spliced from the Master's §2S block and verified by extraction comparison at Gate 1; F4 is the Master's §13.1 list, run and recorded with the build and never shown in outputs, per the F4 amendment.
+- v0.1.0 (2026-12-20): first skill for synthetic-control, built against Master v1.0 (settled 2026-12-20) under the prevention pack. F3 spliced from the Master's §2S block and verified by extraction comparison at Gate 1; F4 is the Master's §13.1 list, run and recorded with the build and never shown in outputs, per the F4 amendment.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -143,7 +154,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `synthetic-control` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Synthetic control / 合成コントロール法

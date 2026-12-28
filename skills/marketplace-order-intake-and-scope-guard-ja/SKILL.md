@@ -1,12 +1,10 @@
 ---
 name: marketplace-order-intake-and-scope-guard-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Govern pre-purchase and post-purchase buyer intake for fixed-package marketplace orders (Coconala, CrowdWorks fixed packages): build the intake questionnaires, state explicit out-of-scope guardrails (今回含まないこと), apply confidential-data and NDA handling rules that stop or escalate when a buyer submits restricted or confidential-only material, detect scope creep, and enforce revision caps. Outputs an intake questionnaire, a Go / Hold / Clarify triage verdict, and a scope-boundary notice. Drafts only; no buyer message is sent without owner approval. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketplace Order Intake and Scope Guard (JA) (マーケットプレイス受注ヒアリングとスコープ管理)
-
-「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
 Skill: Marketplace Order Intake and Scope Guard (JA) | Canonical slug: marketplace-order-intake-and-scope-guard-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: every fixed-package marketplace order, from a buyer's pre-purchase question through post-purchase intake, until the order is cleared to production or stopped.
@@ -187,5 +185,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered and wired between listing and delivery QC.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

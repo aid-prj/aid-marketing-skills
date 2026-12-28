@@ -1,7 +1,7 @@
 ---
 name: kpi-tree
 legacy_id: kpi-tree
-version: "0.1.12"
+version: "0.1.14"
 description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
 ---
 
@@ -14,6 +14,18 @@ FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth
 ## F2 Source pin and evidence discipline
 
 Exact source: Natalie Fitch, "KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics", App Growth Summit, May 23, 2023, English public author article, https://appgrowthsummit.com/mobile-app-growth-articles/kpi-trees-breaking-down-broad-north-star-metrics-into-focused-actionable-builder-metrics/ . Full prose archived locally (source-fitch-2023-ags.txt, retrieved 2026-12-20). Evidence labels: [A] author source, [C] source case, [I] interpretation, [AID] AID safeguard or audit. Quote register: exactly one verbatim quote is carried, KT-Q1 "holding the other three builder KPIs constant" (source: the paragraph beginning "Since all four builder KPIs"; claim scope: the source's hypothesized upstream effect is explicitly conditional on other builders staying fixed). Absent evidence is written "Not assessed" or "not supplied", never filled in. Bounds that bind every run: the article's diagrams were never transcribed, so no node or branch may be claimed from a diagram; generic KPI-tree origin is unverified, and this method is never assigned to Lean Analytics or to Ben Yoskovitz; the ProductMap guide's attribution is a curator mismatch, not authorship (Master section 0). Japanese element terms are unverified; element labels stay in the Master's English forms (R, D, L, I, H, J).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **KPI Tree (KPIツリー)** (`kpi-tree`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a...):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -133,8 +145,14 @@ R, root outcome: the decision-relevant focus metric, defined by unit, cohort and
 
 KTF1: the canonical source is Fitch's article as pinned in F2; full substantive text read; diagrams not captured as exact branch structures. KTF2: the Building/Using procedure and KT-Q1 are a conditional practitioner heuristic. KTF3: the source's examples are hypothetical, with no observed effects. KTF4: the Part 3 fictional identity is AID arithmetic, not a causal model. Facts checked 2026-12-15 (candidate) and source snapshot re-verified 2026-12-20 (audit). Recheck on any source, edition, instrument or data-definition change.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`kpi-and-decision-journal.md`):** Save the locked KPI tree, driver definitions, and targets to `kpi-and-decision-journal.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `kpi-and-decision-journal.md` when present. When new relevant input arrives, detect the delta against the loaded `kpi-and-decision-journal.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
 
+- v0.1.14 (2026-12-29): Added Canonical Living-Doc Exit Save (`kpi-and-decision-journal.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1.0 (2026-12-20): first compiled skill for kpi-tree, built from Master v1.0 in the settlement run. The candidate's Part 13 runtime proposal (v0.1, uncompiled) is superseded by this compiled version; nothing in the proposal's substantive conditions was dropped. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 - v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with north-star-metric and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.

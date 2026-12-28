@@ -1,7 +1,6 @@
 ---
 name: north-star-metric
-legacy_id: FW-MEA-009
-version: "0.1.7"
+version: "0.1.9"
 description: "Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them guides daily work."
 ---
 
@@ -9,11 +8,23 @@ description: "Choose one measure that shows the value customers get and the inpu
 
 ## F1 Header block
 
-FW ID: FW-MEA-009 | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.6 | Master: FW-MEA-009 Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+Canonical slug: north-star-metric | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.6 | Master: north-star-metric Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
 Exact source: Amplitude (2024), The North Star Playbook: The guide to discovering your product's North Star, revised publisher edition, 63 pages, (c)2024 at printed p.63; credits include John Cutler as original co-author, with contributors and experts Abbie Kouzmanoff, Ibrahim Bashir and Ted Clark. Read in place 2026-12-15 and 2026-12-16; not held as a file. Edition discipline (binding): the PDF currently served at Amplitude's playbook route and held in the line folder is a later 73-page AI-era edition; it is NOT this skill's source, and no locator is ever re-pointed to it. The 2019 original, the older 104-page Cutler-Scherschligt edition, the Summer 2026 AI edition and Hacking Growth (2017) are not sources and are never blended in. The companion How-to Guide (S2) is used only at identity and printed pp.17-19. Evidence labels: [A] author source, [C] source case, [I] interpretation, [P] provisional, [AID] AID safeguard or audit. Quote register (each quote at most 15 words, one native occurrence per ID): Q1 "three core qualities" (S1, Chapters 1-7 scope locator, Master Part 0); Q2 "single critical rate, count, or ratio" (S1 Ch.1, printed p.8); Q3 "handful of factors" (S1 Ch.3, printed p.27; S2 pp.17-18 heuristic); Q4 "predicts medium- to long-term sustainable growth" (S1 Ch.2, printed p.16). Absent evidence is written "not supplied" or "Not assessed", never filled in. Bounds that bind every run: source illustrations and plots were not independently visually audited, so no relationship may be claimed from a diagram; published Japanese terms for the elements are unverified, so element labels stay in the Master's English and AID forms (EL1-EL7); a strict 3-5 input count was not recovered from the source and is never imposed.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **North Star Metric （ノーススター指標)** (`north-star-metric`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them...):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -43,7 +54,7 @@ Exact source: Amplitude (2024), The North Star Playbook: The guide to discoverin
 | --- | --- |
 | [AID] Decision trail | Keep compact recommendation separate from evidence notes. Every factual field traces claim/source/locator/date/unit/scope/uncertainty;preserve alternatives and reversing observation. Strong unsupported ideas belong under What would have to be true;Not assessed is unscored. |
 案内行（Master v1.2 amendment, 2026-12-21。枠組みの出力（②）の中にだけ、出典行の直前に、次の1行をそのまま書く。まず3行（①）と平易な説明ブロック（③）には書かない）：
-案内：数える数字がすでに決まっていて、それを動かす小さな数字への分解が仕事の場合は、FW-MEA-004（KPI Tree）を使う。このスキル（FW-MEA-009 North Star Metric）は、どの数字を一番大事な数字にするかがまだ決まっていないときに使う。
+案内：数える数字がすでに決まっていて、それを動かす小さな数字への分解が仕事の場合は、north-star-metric（KPI Tree）を使う。このスキル（north-star-metric North Star Metric）は、どの数字を一番大事な数字にするかがまだ決まっていないときに使う。
 出典行（決済時に規定。最後に次の1行をそのまま書く）：
 出典：Amplitude『The North Star Playbook』2024年改訂版（63ページ）、John Cutler ほか共著。
 
@@ -119,7 +130,7 @@ Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, 
 
 ## F10 Test hooks
 
-The Master's section 12 and section 14 packs run against this skill unchanged. The packs themselves are not copied into this skill. The Part 12 and 12.1 inventories, the SM1-SM7 smokes and the source-first review's fixtures are exposed developer material and are never used as scored tests (Master sections 12, 12.1, 14.4). Sealed FW-MEA-009 test-case and answer-key Docs are never opened, attached or used, in any form.
+The Master's section 12 and section 14 packs run against this skill unchanged. The packs themselves are not copied into this skill. The Part 12 and 12.1 inventories, the SM1-SM7 smokes and the source-first review's fixtures are exposed developer material and are never used as scored tests (Master sections 12, 12.1, 14.4). Sealed north-star-metric test-case and answer-key Docs are never opened, attached or used, in any form.
 
 ## F11 No leakage
 
@@ -147,12 +158,12 @@ EL1 Value/strategy scope lock (AID): the product/customer boundary, the actual v
 
 FACT-SOURCE: the pinned source is the 2024 revised 63-page Playbook at the URL in Master Part 0; scope Chapters 1-7, printed pp. 6-61 (definition pp. 6-11, checklist pp. 14-19, metric/input definitions pp. 23-33, traps pp. 34-42, revision pp. 43-47, work/bets pp. 48-58); checked 2026-12-15, supplement read 2026-12-16. Allowed finding: scoped publication and specification identity only; not measured effectiveness or current market state. Independent all-quote/locator review (Q-ALL) remains PENDING; the settlement's mechanical verification (Master, settlement record) is structural only. Every mutable applied definition needs owner, version, date and a recheck trigger.
 
-## Annex: base supplement, carried in full (custody; FW-MEA-009 value-received gate for a rising metric, v0.1)
+## Annex: base supplement, carried in full (custody; north-star-metric value-received gate for a rising metric, v0.1)
 
-FW-MEA-009 - value-received gate for a rising metric v0.1
+north-star-metric - value-received gate for a rising metric v0.1
 OWNER-PRIVATE Working | Rank 29 | case-free source-scoped supplement | 2026-12-16
 Lineage and exact scope
-[AID] Latest Working found: Measurement – North Star Metric – Working draft v0.2, [internal link] ; tab t.0; revision AIABs5_ns5byZA9CYvWQtEeekvYpmQBC_igEcOXDDe-qICgto8nxT5VU516rJsW_LMME9mzR5gueJWqb6XJm7xz3xQVN7i8rVAenMLweRmA; modified 2026-12-15T06:30:13.777Z. Exact-ID/title discovery found v0.1, v0.2 and the review card; no later FW-MEA-009 artifact modified after 2026-12-16T02:00Z was found. This is bounded discovery, not a global ownership lock.
+[AID] Latest Working found: Measurement – North Star Metric – Working draft v0.2, [internal link] ; tab t.0; revision AIABs5_ns5byZA9CYvWQtEeekvYpmQBC_igEcOXDDe-qICgto8nxT5VU516rJsW_LMME9mzR5gueJWqb6XJm7xz3xQVN7i8rVAenMLweRmA; modified 2026-12-15T06:30:13.777Z. Exact-ID/title discovery found v0.1, v0.2 and the review card; no later north-star-metric artifact modified after 2026-12-16T02:00Z was found. This is bounded discovery, not a global ownership lock.
 [AID] v0.2 records authorized narrow repairs M9-F1a/M9-F1b/M9-EX-SM3 from [internal link] and retains source/adjudication/exposure holds. Existing Parts 7–8 already require a value boundary, later-outcome/lag/falsifier and separate evidence states. This supplement adds an explicit decision gate and discrepancy record; it does not claim those principles were absent or create a duplicate Master.
 Primary implementation source and bounded notes
 [AID] Authorized study lineage identifies Amplitude's North Star Playbook. Freshly opened exact official publisher PDF: https://info.amplitude.com/rs/138-CDN-550/images/Amplitude-The-North-Star-Playbook.pdf . The retrieved file has 63 PDF pages and ©2024 at printed p.63; this copyright year is not a newly authenticated publication date. Relevant main text was read on 2026-12-16.
@@ -192,11 +203,17 @@ Next gate and retained holds
 [AID] A non-writer reviewer should compare N1–N3 with the exact PDF sections, then assess whether the AID gate preserves the count-versus-value distinction, timing uncertainty, harms and separate leading/causal status. This drafting pass is not that review.
 [AID] Earlier unread-edition, source/figure/case-context, independent quote/edge/adjudication, exposure and leading-validity/effectiveness holds remain. Public hosting grants no assumed redistribution/training licence. No full source, chart, worksheet, illustration, case, key, benchmark, installed skill, score or formal result is added. Original Working, canonical Research, Index, source folders, ACLs and official AID North Star remain unchanged; no outside action occurred.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`kpi-and-decision-journal.md`):** Save the locked North Star Metric definition and review cadence to `kpi-and-decision-journal.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `kpi-and-decision-journal.md` when present. When new relevant input arrives, detect the delta against the loaded `kpi-and-decision-journal.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
 
-- v0.1 (2026-12-20): first compiled skill for FW-MEA-009, built from Master v1.0 in the settlement run. The base supplement (value-received gate v0.1) is carried in full in the annex, neither duplicated nor dropped, and its gate is operationalized at Procedure step 6. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1.9 (2026-12-29): Added Canonical Living-Doc Exit Save (`kpi-and-decision-journal.md`) and Load -> Detect Delta -> Versioned Update contract.
+- v0.1 (2026-12-20): first compiled skill for north-star-metric, built from Master v1.0 in the settlement run. The base supplement (value-received gate v0.1) is carried in full in the annex, neither duplicated nor dropped, and its gate is operationalized at Procedure step 6. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
-- v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with FW-MEA-004 and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
+- v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with north-star-metric and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
 - v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after the evidence/gate record and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 AID self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
 ---
 
@@ -206,7 +223,7 @@ Next gate and retained holds
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MEA-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `north-star-metric` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** North Star Metric / ノーススター指標

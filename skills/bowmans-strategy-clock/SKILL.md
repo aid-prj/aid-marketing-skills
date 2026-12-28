@@ -1,19 +1,30 @@
 ---
 name: bowmans-strategy-clock
-legacy_id: FW-SC-023
-version: "0.1.4"
+version: "0.1.5"
 description: "Place one offer on Bowman's strategy clock from the value buyers see and its relative price, and choose where to move. Use when price and quality feel out of step with rivals."
 ---
 
 # Bowman's Strategy Clock
 
 ## F1 Header block
-FW ID: FW-SC-023 | Framework: Bowman's Strategy Clock (the Strategy Clock of Cliff Bowman and David Faulkner) | Author credit: Faulkner and Bowman (1995) and Bowman and Faulkner (1997), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-023 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: bowmans-strategy-clock | Framework: Bowman's Strategy Clock (the Strategy Clock of Cliff Bowman and David Faulkner) | Author credit: Faulkner and Bowman (1995) and Bowman and Faulkner (1997), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: bowmans-strategy-clock Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held for this framework. The basis is five secondary sources read first hand on 2026-12-20 (Wikipedia and EBSCO reference entries on Bowman's Strategy Clock; the Strategist.ie library record; Marketing Teacher; Umbrex and Rework summaries), in agreement on the authors, the two axes, the eight positions, and the failure verdict on positions 6 to 8. No element of this skill is presented as the authors' verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a clock placement for one named offer and one named buyer group, specified at F3. It places the current position from buyer-side evidence and relative prices, names a target position with the condition that position stands on, checks the three failure positions by name, and sets a recheck. It does not set price amounts, design the offer, plan promotion, forecast share or profit, or place an offer from the firm's internal costs or quality claims. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the buyer evidence gathering, price comparisons, and rechecks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate-v2.md and on the Master's face: Faulkner and Bowman, The Essence of Competitive Strategy (1995), and Bowman and Faulkner, Competitive and Corporate Strategy (1997), as reported by the five secondary sources above; the books themselves are not held and were not read. Evidence labels: [A] a pinned primary (none is held for this line, and no rule is labelled [A]), [C] a documented case in a source (none supplied), [I] interpretation, [P] named practitioner or reference material, which is where every framework rule in this skill sits, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric scale, threshold, or share figure for the clock is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Bowman's Strategy Clock** (`bowmans-strategy-clock`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Place one offer on Bowman's strategy clock from the value buyers see and its relative price, and choose where to move. Use when price and quality feel out of step with rivals):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the offer and the buyer group; one output carries one of each, and a second
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-023` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `bowmans-strategy-clock` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Bowman's Strategy Clock / ボウマンの戦略クロック

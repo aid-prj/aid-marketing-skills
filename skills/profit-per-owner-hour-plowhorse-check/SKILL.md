@@ -1,27 +1,38 @@
 ---
 name: profit-per-owner-hour-plowhorse-check
-legacy_id: FW-OQA-028
 description: "Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit."
-version: "0.1.2"
+version: "0.1.3"
 ---
 
 # Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し)
 
-Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official FW ID: FW-OQA-028.
+Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical slug: profit-per-owner-hour-plowhorse-check.
 
 ## F1 Header block
 
-- ID: FW-OQA-028
+- ID: profit-per-owner-hour-plowhorse-check
 - Working name: Profit per Owner Hour and Plowhorse Check. Japanese working name: オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し.
 - Author credit: AID only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
 - Skill version: v0.1.2 DRAFT (2026-12-26).
-- Companion to: FW-OQA-017 Theory of Constraints v0.2.0, addition M. When FW-OQA-017 finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
+- Companion to: profit-per-owner-hour-plowhorse-check Theory of Constraints v0.2.0, addition M. When profit-per-owner-hour-plowhorse-check finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
 - Job of this skill: for one owner who runs several products, menu items or sales channels, compare them by the money left per hour of the owner's own time, find the Plowhorse (busy, many owner hours, low money left per hour), check what would be lost by changing it, and give one recommendation per item with a small test first.
 - Scope statement: one business, the owner's own rough weekly figures. Not full bookkeeping, not tax, not price setting beyond a test, not a promise of any profit.
 
 ## F2 Evidence discipline
 
 Figures come only from the owner's own numbers, marked as recorded, as the owner's estimate, or as a feeling (感覚). A missing figure is written 要確認, with what the owner would count to get it. No figure is invented. Shared work (making the product, buying, bookkeeping) is not split across items unless the owner gives a split; it is listed separately. No result is promised.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し)** (`profit-per-owner-hour-plowhorse-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -101,7 +112,7 @@ Internal tags, rule numbers and builder notes never appear in reader output.
 
 ## F12 Custody
 
-Every change is a new version saved as a new file beside the old. This draft waits in AID / Working for internal review.
+Every change is a new version saved as a new file beside the old. This draft waits in working folder for internal review.
 
 ## Procedure
 
@@ -121,9 +132,9 @@ Every change is a new version saved as a new file beside the old. This draft wai
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OQA-028` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `profit-per-owner-hour-plowhorse-check` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `FW-OQA-028` in the AID 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `profit-per-owner-hour-plowhorse-check` in the AID 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.

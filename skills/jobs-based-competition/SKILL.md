@@ -1,18 +1,29 @@
 ---
 name: jobs-based-competition
-legacy_id: FW-MB-006
-version: "0.1.4"
+version: "0.1.5"
 description: "List everything a customer could use for the same job, after Clayton M. Christensen: rivals in and outside the category, workarounds and doing nothing. Use when asking who the real competitors are."
 ---
 
 # Jobs-Based Competition
 
 ## F1 Header block
-FW ID: FW-MB-006 | Framework: Jobs-Based Competition | Author credit: Clayton M. Christensen and co-authors, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MB-006 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: jobs-based-competition | Framework: Jobs-Based Competition | Author credit: Clayton M. Christensen and co-authors, in the exact credit line at F3 | Skill version: v0.1.3 | Master: jobs-based-competition Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field job-defined competitive set examination at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin
 Pin: Christensen, Cook, and Hall, "Marketing Malpractice: The Cause and the Cure", Harvard Business Review, December 2005, Reprint R0512D, read in full text first-hand 2026-12-20; Clayton Christensen Institute, Jobs to Be Done Theory page, read first-hand 2026-12-20. Book wording HOLD for Competing Against Luck (HarperBusiness, 2016): no lawful copy held, no book wording or book page numbers used. Labels: [A] authors' published material, [secondary] marked summaries, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Jobs-Based Competition** (`jobs-based-competition`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: List everything a customer could use for the same job, after Clayton M. Christensen: rivals in and outside the category, workarounds and doing nothing. Use when asking who the...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -37,7 +48,7 @@ Credit line, written exactly as the last line of every output: 出典：Clayton 
 - JC8. Is the credit line exact and the last line of the output?
 
 ## F5 Exclusions
-The jobs-to-be-done diagnosis itself (FW-TI-001); Ulwick's outcome-driven innovation and outcome metrics; Moesta's four forces and switch timeline as an output structure; Porter's Five Forces; category market sizing and market share arithmetic; purpose brand building and brand extension rules; positioning statements; pricing; channel, advertising, or SNS execution plans; success guarantees.
+The jobs-to-be-done diagnosis itself (jobs-based-competition); Ulwick's outcome-driven innovation and outcome metrics; Moesta's four forces and switch timeline as an output structure; Porter's Five Forces; category market sizing and market share arithmetic; purpose brand building and brand extension rules; positioning statements; pricing; channel, advertising, or SNS execution plans; success guarantees.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.

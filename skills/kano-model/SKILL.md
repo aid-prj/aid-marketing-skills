@@ -1,21 +1,32 @@
 ---
 name: kano-model
-legacy_id: FW-OP-003
-version: "0.1.4"
+version: "0.1.5"
 description: "Sort features into must-have, more-is-better and delightful with Kano's paired questions. Use when deciding which parts of a product or service to keep, improve or add."
 ---
 
 # Kano Model
 
-- Framework: Kano Model (the theory of Attractive Quality), FW-OP-003
+- Framework: Kano Model (the theory of Attractive Quality), kano-model
 - Authors: Noriaki Kano, Nobuhiko Seraku, Fumio Takahashi and Shin-ichi Tsuji, in the exact form the Master prescribes: 狩野紀昭ほか『魅力的品質と当り前品質』(1984年)
 - Skill version: v0.1.4
-- Master: FW-OP-003 Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
+- Master: kano-model Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, Kano, "Life Cycle and Creation of Attractive Quality", retrieved in full as a PDF, for the theory, the six patterns, the questionnaire style, the Others rules, the life cycle, and the documented cases [A]; the 1984 paper's abstract held via CiNii (DOI 10.20684/quality.14.2_147) [A]; cross-checked secondary for the paired question wording, the 5 by 5 evaluation table, the mode and tie rule, the Better and Worse coefficients, and the priority reading, from Berger and colleagues (Center for Quality of Management Journal, 1993) and independent method guides [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
 
 Given a named offering, its quality elements, and paired answers (or paired answer tallies) from a named respondent group, it converts every answer pair by the fixed evaluation table, counts A, O, M, I, R, Q per element, reads each element's category by the mode rule, computes the Better and Worse coefficients, and writes the priority reading in M, then O, then A order, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (securing a Must-Be element, re-surveying, checking a flagged question).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Kano Model** (`kano-model`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Sort features into must-have, more-is-better and delightful with Kano's paired questions. Use when deciding which parts of a product or service to keep, improve or add):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 
@@ -89,7 +100,7 @@ Signed: AID.
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OP-003` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `kano-model` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Kano model / 狩野モデル

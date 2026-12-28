@@ -1,7 +1,7 @@
 ---
 name: gacc-marketing-brief
 legacy_id: gacc-marketing-brief
-version: "0.1.7"
+version: "0.1.8"
 description: "Write a one-page brief for one piece of content with Emily Kramer's GACC: goals, audience, creative, channels. Use before making a blog post, video, page or email, so it has a purpose and a place to go."
 ---
 
@@ -19,6 +19,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Secondary cross checks, marked secondary: (S1) eChai MKT1 library summary; (S2) Ziflow creative brief guide (GACC elements in its own wider template); (S3) MKT1 fuel and engine newsletter free portion. They are used only where they agree with the held primary.
 - Evidence labels: [P] the held primary free portion, [S] marked secondary, [I] interpretation, [AID] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - GACCS and its Stakeholders field are not a source for this skill (Master section 13.3).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **GACC (The GACC Marketing Brief)** (`gacc-marketing-brief`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a one-page brief for one piece of content with Emily Kramer's GACC: goals, audience, creative, channels. Use before making a blog post, video, page or email, so it has a...):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 

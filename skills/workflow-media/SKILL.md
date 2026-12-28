@@ -2,7 +2,7 @@
 name: workflow-media
 legacy_id: WF-05
 description: "Step 5 of the AID campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018."
-version: "0.3.3"
+version: "0.3.4"
 ---
 
 # Workflow: Media
@@ -23,6 +23,18 @@ Absent evidence is written "not supplied" (in Japanese reader text: まだ決ま
 ### Plain-Japanese Corporate Lead & Collapsible Audit Footer (UX-C5-03)
 - Open every Japanese corporate output with a concise plain-Japanese executive lead (`メディア配分・配信設計の要点`) before structured hand fields.
 - Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Media** (`workflow-media`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 5 of the AID campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->

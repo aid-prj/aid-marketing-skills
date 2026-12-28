@@ -1,7 +1,7 @@
 ---
 name: small-n-measurement
 legacy_id: small-n-measurement
-version: "0.1.5"
+version: "0.1.6"
 description: "Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a change helped."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: the Master itself is the source of record, an AID-original Master settled 2026-12-20 on the authority of an AID decision of 2026-12-20 and the audit reconciliation (findings A2, A8; proposal P12). Evidence labels: [AID] local design and settled practice; no [A], [C], or [P] material exists for this framework and none may be invented. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない, or わからない, never filled in. The size floor (before count 20 or more for a clear reading, 10 to 19 weakened at best, under 10 no conclusion about direction) is an AID design rule and is always presented as one, never as a finding from any study.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Small-N Measurement (one before-and-after test)** (`small-n-measurement`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

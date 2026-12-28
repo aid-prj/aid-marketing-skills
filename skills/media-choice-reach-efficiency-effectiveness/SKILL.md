@@ -1,7 +1,7 @@
 ---
 name: media-choice-reach-efficiency-effectiveness
 legacy_id: MT-018
-version: "0.1.5"
+version: "0.1.6"
 description: "Choose among media or touchpoints for one objective by reach times efficiency times effectiveness. Use when comparing flyers, search ads, social media, events and others. It sets no goal and makes no material."
 ---
 
@@ -18,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: custody extract TT-18, naming references/originals/native/brand_holotype_perception_flow_framework.md; held primary read at section 4, Channel Selection, lines 252 to 258, and the subsection メディア／媒体・接点とKPI, lines 176 to 178.
 - Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule in the Master carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, and never converted into a score.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Media choice, Reach × Efficiency × Effectiveness** (`media-choice-reach-efficiency-effectiveness`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose among media or touchpoints for one objective by reach times efficiency times effectiveness. Use when comparing flyers, search ads, social media, events and others. It...):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

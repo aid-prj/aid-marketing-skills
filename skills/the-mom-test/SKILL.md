@@ -1,7 +1,7 @@
 ---
 name: the-mom-test
 legacy_id: the-mom-test
-version: "0.1.5"
+version: "0.1.7"
 description: "Prepare questions for a customer talk that bring facts instead of compliments, after Rob Fitzpatrick. Use before showing an idea to friends or customers."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc saved locally is an unfilled template stating no study was done yet, and its Sources subfolder was empty; Rob Fitzpatrick, The Mom Test (2013), is the framework's own book and is cited as lineage only; it was not read in this line and no page in it is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric rule for the method is supplied by the agreed core, and no run states one: no listening ratio, interview count, or threshold appears in any output as a rule.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **The Mom Test, customer interview discipline** (`the-mom-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Prepare questions for a customer talk that bring facts instead of compliments, after Rob Fitzpatrick. Use before showing an idea to friends or customers):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -96,3 +108,12 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`evidence-and-customer-bank.md`):** Append verified customer facts, concrete past behaviors, and dates from interviews to `evidence-and-customer-bank.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `evidence-and-customer-bank.md` when present. When new relevant input arrives, detect the delta against the loaded `evidence-and-customer-bank.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+## Changelog
+
+- v0.1.7 (2026-12-29): Added Canonical Living-Doc Exit Save (`evidence-and-customer-bank.md`) and Load -> Detect Delta -> Versioned Update contract.

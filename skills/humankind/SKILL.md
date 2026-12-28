@@ -1,7 +1,6 @@
 ---
 name: humankind
-legacy_id: FW-BR-014
-version: "0.1.4"
+version: "0.1.5"
 description: "Set a brand's human purpose and specify and score one Act that serves it, after Leo Burnett's HumanKind. Use when judging whether a campaign or action really changes people's behaviour rather than only advertising."
 ---
 
@@ -9,7 +8,7 @@ description: "Set a brand's human purpose and specify and score one Act that ser
 
 ## F1 Header block
 
-FW ID: FW-BR-014 | Framework: HumanKind | Author credit: Leo Burnett (Tom Bernardin and Mark Tutssel), HumanKind, 2010, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BR-014 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: humankind | Framework: HumanKind | Author credit: Leo Burnett (Tom Bernardin and Mark Tutssel), HumanKind, 2010, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: humankind Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the HumanKind specification and judgment for one brand and one proposed Act, as specified at F3. The Master limits the framework to setting a brand's human purpose, specifying an Act that serves it, and judging work on the published 1 to 10 scale; it chooses no segment, category, price, product or media, and it promises no sales or growth result. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container after the full framework output in the reader order set at F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as the checks and first steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - The book HumanKind (powerHouse Books, 2010) is NOT held and supplies no rule. No rule in this skill is presented as the book's verbatim text. Short phrases carried in the Master's section 14 with their locators are the only quoted wording.
 - Evidence labels: [A] the originator's published accounts (P1, P2, and P3 for the officer's statements), [C] an author's documented case, [I] interpretation, [P] named practitioner or secondary material, [AID] local design. Every sourced rule carries its source ID. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - HOLD, never used: the HumanKind Quotient survey instrument and any numeric quotient; the Global Product Committee's internal procedure; the Human Lab behaviour lexicons and other tools named in P3; any book only content.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **HumanKind** (`humankind`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Set a brand's human purpose and specify and score one Act that serves it, after Leo Burnett's HumanKind. Use when judging whether a campaign or action really changes people's...):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -155,7 +166,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BR-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `humankind` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** HumanKind / ヒューマンカインド

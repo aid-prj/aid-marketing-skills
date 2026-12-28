@@ -1,19 +1,30 @@
 ---
 name: kaizen
-legacy_id: FW-OQA-004
-version: "0.1.5"
+version: "0.1.6"
 description: "Improve one work process in small steps after Masaaki Imai: standard, waste seen on site, small cycles, new standard. Use for daily operations that are slow, wasteful or uneven."
 ---
 
 # Kaizen
 
 ## F1 Header block
-FW ID: FW-OQA-004 | Framework: Kaizen, the continuous small-step improvement practice of Masaaki Imai | Author credit: Masaaki Imai, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-OQA-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: kaizen | Framework: Kaizen, the continuous small-step improvement practice of Masaaki Imai | Author credit: Masaaki Imai, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: kaizen Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text of Imai's is held for this line. The basis is the Kaizen Institute's own published articles (the Institute Imai founded) cross-checked against independent published summaries of Kaizen: The Key to Japan's Competitive Success (1986) and Gemba Kaizen (1997); the books' bibliographic identity was verified from the Google Books record. Every framework element in this skill is marked SECONDARY in the Master, nothing is presented as Imai's verbatim words, no direct quote of his is used, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a kaizen plan for one named process, specified at F3. It settles the baseline standard (or records that none exists and writes the observation step first), lists waste from observation at the actual workplace, designs small PDCA improvement cycles with predictions and measurement contracts, standardises adopted gains in writing with a named checker, and names the participation forms used. It does not deliver large one-off changes, purchases, or reorganisations; it does not design just-in-time, jidoka, or 5S programmes; it never scores or ranks a person. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, standard writing, small trials, measurements, and standardisation steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in the Master section 0 and in source-gate-v2.md: Kaizen Institute articles "Mastering Kaizen and Lean Management" and "Standardize to improve creativity and innovation" (kaizen.com, read 2026-12-20); the Knowledge Garden summary of Kaizen (1986); the JFlinch chapter review of Kaizen (1986); the LeanSuite summary of Kaizen (1986); Gemba Kaizen summaries at GuriWise, Insight Books, and Harmony AI (read 2026-12-20). Evidence labels: [A] a pinned primary (none is held in this line, and the label is never used for a framework rule), [C] a documented case in a source (none held), [I] interpretation, [P] named practitioner or owner material (the Kaizen Institute articles), [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, improvement rate, or effect size for kaizen is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Kaizen** (`kaizen`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Improve one work process in small steps after Masaaki Imai: standard, waste seen on site, small cycles, new standard. Use for daily operations that are slow, wasteful or uneven):
+
+1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
+2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
+3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
+4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Name the process and observe it at the actual workplace as actually run. Write t
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-OQA-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `kaizen` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Kaizen / カイゼン

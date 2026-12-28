@@ -1,7 +1,6 @@
 ---
 name: feature-vs-design-complexity
-legacy_id: FW-AD-011
-version: "0.1.6"
+version: "0.1.7"
 description: "Diagnose whether one ad picture is cluttered or richly designed, after Pieters, Wedel and Batra: feature complexity and design complexity judged separately, plus how easily the brand is identified. Use when someone says an ad visual is too busy or too plain."
 ---
 
@@ -9,7 +8,7 @@ description: "Diagnose whether one ad picture is cluttered or richly designed, a
 
 ## F1 Header block
 
-FW ID: FW-AD-011 | Framework: Feature vs. Design Complexity | Author credit: Pieters, Wedel & Batra, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 | Master: FW-AD-011 Master v1.2 (settled 2026-12-20, amended 2026-12-21), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: feature-vs-design-complexity | Framework: Feature vs. Design Complexity | Author credit: Pieters, Wedel & Batra, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 | Master: feature-vs-design-complexity Master v1.2 (settled 2026-12-20, amended 2026-12-21), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the two-complexity diagnosis of one advertisement visual specified at F3. The Master limits the framework to that diagnosis: feature complexity and design complexity judged separately on the article's measures, brand identifiability checked on its own principles, and revision decisions for that one visual. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and revision decisions for this one visual. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Evidence labels: [A] verified author statement, [C] source's case, [P] named later or secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its page locator in the article.
 - The source's evidence is 249 full-page magazine advertisements, eye-tracked. Its extension to other media is the authors' stated future direction, not tested evidence; outputs on other media carry the diagnosis without quoting study effect sizes as predictions.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in. A JPEG file size is stated only when the run actually measured a supplied file at stated pixel dimensions, captured from the real file at the prescribed capture setting (the libjpeg encoder as shipped in standard tooling, at quality 85, at identical pixel dimensions) with that setting in its capture record; it is never estimated, remembered, taken from a record about the file, or invented.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Feature vs. Design Complexity** (`feature-vs-design-complexity`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose whether one ad picture is cluttered or richly designed, after Pieters, Wedel and Batra: feature complexity and design complexity judged separately, plus how easily the...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -117,7 +128,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-AD-011, built from Master v1.0 under the prevention pack, including section F plain-layer rules, section G shape gate, and the F4 amendment.
+- v0.1.0 (2026-12-20): first compiled skill for feature-vs-design-complexity, built from Master v1.0 under the prevention pack, including section F plain-layer rules, section G shape gate, and the F4 amendment.
 - v0.1.1 (2026-12-21): follows Master v1.1 (self-application fix). The measurement capture step is now stated in F2, the recheck field of F3, SC2, and procedure step 2 (a size is read from the real file, with format, encoder, and quality recorded; a version with no file yet carries the capture procedure instead of a number). F8 reader order corrected to the Master's governing order (1 box, 2 framework output, 3 plain block); v0.1.0's F8 still listed the plain block before the framework output. No other rule changed.
 - v0.1.2 (2026-12-21): follows Master v1.2 (re-run fix). The capture procedure now prescribes one fixed capture setting (the libjpeg encoder as shipped in standard tooling, quality 85, identical pixel dimensions) in F2, the recheck field of F3, SC2, and procedure step 2; a capture not made at the prescribed setting is not comparable and a recheck captures both versions at the prescribed setting. No other rule changed.
 ---
@@ -128,7 +139,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-AD-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `feature-vs-design-complexity` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Feature and design complexity / 広告の2つの複雑さ

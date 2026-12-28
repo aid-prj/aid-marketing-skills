@@ -1,13 +1,24 @@
 ---
 name: duplication-of-purchase
-legacy_id: FW-MB-011
-version: "1.0.4"
+version: "1.0.5"
 description: "Read which brands share customers from purchase data, after Byron Sharp's How Brands Grow, chapter 6, and spot groups that share more or less than expected. Use when buying data for several brands is available."
 ---
 
 # Duplication of Purchase
-Header: FW ID FW-MB-011. Framework name: Duplication of Purchase. Author credit: Byron Sharp, How Brands Grow (2010), mainly Chapter 6. Skill version: v1.0.3. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
+Header: FW ID duplication-of-purchase. Framework name: Duplication of Purchase. Author credit: Byron Sharp, How Brands Grow (2010), mainly Chapter 6. Skill version: v1.0.3. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: SECONDARY basis. Governing record 257-secondary.md (Grade A). Held anchors: Romaniuk, "The Duplicate Purchase Law" in How B2B Brands Grow, and the Duplication chapter (pp. 27 to 32) of How B2B Tech Brands Grow, consistency checking only. The 2010 full text is not held. Evidence labels: [A] held Romaniuk chapters only; SECONDARY for every secondary-derived rule; [I] inference; [AID] local design choice. Absent evidence is written "not supplied", never filled in. No quotation of Sharp is ever produced.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Duplication of Purchase** (`duplication-of-purchase`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read which brands share customers from purchase data, after Byron Sharp's How Brands Grow, chapter 6, and spot groups that share more or less than expected. Use when buying...):
+
+1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
+2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
+3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
+4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 Output order for the reader: output 1 plain conclusion first, output 2 framework output second, output 3 plain next steps last. The framework output (output 2) contains, in this order:
@@ -51,7 +62,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MB-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `duplication-of-purchase` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Duplication of purchase / 購買重複の法則

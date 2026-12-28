@@ -2,7 +2,7 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.14"
+version: "0.2.16"
 ---
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13
@@ -39,6 +39,18 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 ### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C2-03)
 - Lead every Japanese corporate output with a plain-Japanese executive summary (`パーセプションフロー設計の要点`) before detailed stage tables.
 - Keep internal English audit codes (`INV1-INV7`, `D1-D21`) out of reader-facing Japanese body prose; place verification logs in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 | Field | Type | Allowed unknowns | Dependencies | Next decision |
@@ -327,7 +339,7 @@ EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 per
 
 ## Step 9. Reality check (named step, added in v0.2.12, 2026-12-28)
 
-**Where it sits.** After the flow is drafted and its locked sheet is drawn (Procedure steps 1 to 8), and before any downstream step consumes the flow. Downstream steps include Stage 3 of the Brand-to-Copy Chain (`tagline`, SK-TAGLINE), which reads stimulus ① and the benefit proposal, and any plan, content or copy step that takes the state or stimulus records. No downstream step consumes a Perception Flow whose reality check record is missing.
+**Where it sits.** After the flow is drafted and its locked sheet is drawn (Procedure steps 1 to 8), and before any downstream step consumes the flow. Downstream steps include Stage 3 of the Brand-to-Copy Chain (`tagline`, this skill), which reads stimulus ① and the benefit proposal, and any plan, content or copy step that takes the state or stimulus records. No downstream step consumes a Perception Flow whose reality check record is missing.
 
 **Why it is here.** Owner's standing conditional, 2026-12-28: "if it works and we get a better result, put it into the skill and chain." The first run (AID Perception Flow reality check, 2026-12-28) worked: 17 claims were extracted verbatim from AID's own Perception Flow run, and the check independently reproduced the flow's own weakest seam. Observed behaviour covered the front end (State 1 friction, State 3 doubts) and stopped at the flow's middle (the three-way comparison, the dry run, judging output against the deliverable it replaces), which stayed assumption throughout. The non-maker check of that run counted 2 claims fully confirmed, 4 partly confirmed, 11 with no signal found and 0 contradicted, and recommended folding the check in with the six changes below. Changes 1 to 3 are conditions: without them the check does not enter the skill, because a gate whose counts flatter is worse than no gate.
 
@@ -394,8 +406,16 @@ One row per part. The verdict cell carries `single-source` where it applies, and
 
 The step is complete when the reality check record exists, every part has one verdict, the summary counts parts, and the input status (aligned sheet, ledger) is stated. The check does not block the sheet delivery, and it does not by itself change the flow. It does block downstream use: a downstream step that finds no reality check record for the flow it is about to consume stops and sends the flow back to this step. Where the record shows a weakest seam, the downstream step reads it before using the flow.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`pfm-lock.md`):** Save the locked Perception Flow Model sheet to `pfm-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `pfm-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `pfm-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream pfm-lock.md changed YYYY-MM-DD)`.
+
 ## Changelog
 
+- v0.2.16 (2026-12-29): Added Canonical Living-Doc Exit Save (`pfm-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.2.12 (2026-12-28): named Step 9, Reality check, added on the owner's standing conditional of 2026-12-28 and the non-maker check of the first reality check run. Placed after the flow is drafted and its locked sheet is drawn (Procedure step 8) and before any downstream step consumes the flow; Procedure step 9 and a downstream release line under the completion condition point to it. The step carries the six required changes: part-level verdicts with the summary counting parts; single-source marking of any EXISTS verdict resting on one source; the fourth outcome WEAKENED BY SECONDARY EVIDENCE, counted separately; the aligned sheet as an input, with the gap stated on the record's face when it is not held; the Rakko ledger of record reused and named, never re-measured; and UNTESTABLE AT THIS STAGE for behaviour that cannot exist yet, excluded from the NO SIGNAL FOUND count. It also carries the first run's copy finding: stimulus ① copy is checked against the ledger's short forms. The check record is a working record and puts nothing on the delivered sheet. Locked template v1.4, its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, template-spec.md, the renderer and the renders are unchanged.
 - v0.2.11 (2026-12-28): heading of `template-spec.md` corrected from v1.3 to v1.4 (owner nit, 2026-12-28 04:43 JST). No other change; template v1.4 and its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3` unchanged.
 - v0.2.10 (2026-12-27 20:23 JST): owner correction on top-right 枠外 box (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`). Reduced 枠外 field value font size from 9.0 pt to 8.5 pt (exact Sheet Legibility Gate A4 legibility floor, line leading 9.2 pt) and set 枠外 sub-labels to 7.0 pt (exact Sheet Legibility Gate A4 sub-label floor, up from 6.8 pt), shrinking the 枠外 box from 524 x 103 pt (2183 x 429 px) to 468 x 90.5 pt (1950 x 377 px; 21.5% smaller area) while keeping all 8 枠外 fields and content intact. Adjusted grid top from y 138 to y 128 and state row height from 50.0 pt to 51.25 pt.

@@ -1,15 +1,14 @@
 ---
 name: multi-armed-bandits
-legacy_id: FW-EXP-004
-version: "0.1.4"
-description: "Plan a test that shifts traffic to better versions while it runs, after Scott and Russo. Use when there are several versions and you want to lose less during the test. For a clean comparison, use FW-EXP-001."
+version: "0.1.5"
+description: "Plan a test that shifts traffic to better versions while it runs, after Scott and Russo. Use when there are several versions and you want to lose less during the test. For a clean comparison, use multi-armed-bandits."
 ---
 
 # Multi-Armed Bandits
 
 ## F1 Header block
 
-FW ID: FW-EXP-004 | Framework: Multi-Armed Bandits | Author credit: Scott (2010) and Russo et al. (2018), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first skill for this line) | Master: FW-EXP-004 Master v1.0 (2026-12-20), local record a working file) | Master template of record: Framework Study Master v1.4.
+Canonical slug: multi-armed-bandits | Framework: Multi-Armed Bandits | Author credit: Scott (2010) and Russo et al. (2018), in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first skill for this line) | Master: multi-armed-bandits Master v1.0 (2026-12-20), local record a working file) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the seven fields specified at F3. The Master limits the framework to adaptive allocation among live arms under one covered policy. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container after the framework output in the reader order set by F8, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -18,6 +17,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin: Scott, S. L. (2010), "A modern Bayesian look at the multi-armed bandit", Applied Stochastic Models in Business and Industry 26, pp.639-658, DOI 10.1002/asmb.874, held PDF verified first-hand (title page, readable text, printed pages 639-658). Russo, D. J. et al., "A Tutorial on Thompson Sampling", Foundations and Trends in Machine Learning 11(1), pp.1-96 (2018), DOI 10.1561/2200000070; held version is the authors' preprint of November 18, 2017, verified first-hand (title page, 43 pages, readable text). Thompson (1933) is origin only, cited inside both held sources; it is not held and nothing is quoted from it.
 - Evidence labels: [A] held primary, [I] inference, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 - Direct quotes appear only where the Master records them with locators from the held PDFs.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Multi-Armed Bandits** (`multi-armed-bandits`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan a test that shifts traffic to better versions while it runs, after Scott and Russo. Use when there are several versions and you want to lose less during the test. For a...):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -47,8 +58,8 @@ Each item is answered yes or no against the finished output. Any "no" on SC1 to 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- Fixed equal-allocation A/B testing and RCT design (FW-EXP-001): a different framework, not a bandit policy.
-- Sequential testing and always-valid p-values including mSPRT (FW-EXP-015): error-controlled continuous reading, not adaptive allocation.
+- Fixed equal-allocation A/B testing and RCT design (multi-armed-bandits): a different framework, not a bandit policy.
+- Sequential testing and always-valid p-values including mSPRT (multi-armed-bandits): error-controlled continuous reading, not adaptive allocation.
 - Contextual bandits (allocation depending on visitor context): excluded; this skill covers the non-contextual problem only.
 - Adversarial bandits and EXP3: excluded.
 - Gittins index policies: named as a literature comparator only, excluded from the operational policy set.
@@ -136,7 +147,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `multi-armed-bandits` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Multi-armed bandit / 多腕バンディット

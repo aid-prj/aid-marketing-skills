@@ -1,7 +1,7 @@
 ---
 name: corporate-managing-up-and-alignment
 legacy_id: SK-MU-001
-version: "1.0.4"
+version: "1.0.5"
 description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -20,6 +20,18 @@ Scope statement: this skill produces only the seven-field Upward Alignment and M
 - Tool and model neutrality rule: every workflow step, template, and script operates independently of any specific software vendor or AI model.
 - Evidence labels: [SUPPLIED] verified internal facts from `corporate-marketing-intake`, `corporate-small-n-measurement` / C11 reporting records, executive briefs, review notes, or organizational charts with source and date; [GK], [AB], [MW], and [AID] for method provenance.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never guessed or filled from assumptions. Never fabricate executive motives, unverified office rumors, or invented financial returns.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense)** (`corporate-managing-up-and-alignment`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -177,5 +189,4 @@ Every change is a new version saved beside the old, never shorter than the versi
 - v1.0.3 (2026-12-28): Output Quality UX conciseness patch (benchmark fixes F3, F5).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

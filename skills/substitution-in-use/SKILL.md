@@ -1,13 +1,24 @@
 ---
 name: substitution-in-use
-legacy_id: FW-MB-009
-version: "1.0.3"
+version: "1.0.4"
 description: "Define a market by which products customers would swap in a given situation, after Day, Shocker and Srivastava. Use to draw the boundary of a market from use situations and customer judgment."
 ---
 
 # Substitution in Use
-Header: FW ID FW-MB-009. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.2. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
+Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.2. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: held primary basis. Srivastava, Leone and Shocker (1981), Journal of Marketing 45 (Summer), 38-48, and Srivastava, Alpert and Shocker (1984), Journal of Marketing 48 (Spring), 32-45, read in full on 2026-12-20 (verification method and routes in source-gate-record.md). Day, Shocker and Srivastava (1979), Journal of Marketing 43 (Fall), 8-19, is not held in full and enters only as quoted inside the two held papers, marked "cited in P2" or "cited in P3" wherever used. Evidence labels: [A] the held papers; [I] inference; [AID] local design choice. Absent evidence is written "not supplied", never filled in. No wording is ever presented as the 1979 paper's own beyond what the held papers quote from it, and no number from the authors' financial services application is presented as a general constant.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Substitution in Use** (`substitution-in-use`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Define a market by which products customers would swap in a given situation, after Day, Shocker and Srivastava. Use to draw the boundary of a market from use situations and...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 Reader order in every output: first the 3-line box, second the full framework output below ending with the credit line, third the plain block. The full framework output contains, in this order:
@@ -49,7 +60,7 @@ Chain layer: strategy. Basis in the built text: the skill's decision output is a
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MB-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `substitution-in-use` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Substitution in use / 使う場面で見る代わりの品

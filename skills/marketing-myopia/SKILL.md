@@ -1,18 +1,17 @@
 ---
 name: marketing-myopia
-legacy_id: FW-MB-001
-version: "0.6.4"
+version: "0.6.5"
 description: "Redefine a business by the customer need it serves rather than the product it makes, after Theodore Levitt. Use when a business describes itself only by its product and may miss what will replace it."
 ---
 
 # Marketing Myopia
 
 ## Header Block (F1)
-- **FW ID**: FW-MB-001
+- **FW ID**: marketing-myopia
 - **Framework Name**: Marketing Myopia
 - **Author Credit (exact prescribed form)**: Theodore Levitt
 - **Skill Version**: v0.6.3 (rebuilt 2026-12-20; Quality cure rebuild by AID after the second checker's FAIL on v0.6.0; supersedes v0.6.0; the operative outputs now carry ONLY the Master's output contract (D0–D6 plus the Section 8 audit of exactly CL1–CL8 and INV1–INV7); the F1–F5 failure-mode audit and the R1.1–R1.3 / Boundary probes are internal procedure that never prints - see the v0.6.1 Change Note below. Custody: never shorter than v0.6.0 except for the removed print blocks, accounted in the Change Note.)
-- **Master Doc ID & Master Version**: `an internal record` - FW-MB-001 Marketing Myopia - Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16; Plain explanation （AID） layer added 2026-12-19 as Master v1.4).
+- **Master Doc ID & Master Version**: `an internal record` - marketing-myopia Marketing Myopia - Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16; Plain explanation （AID） layer added 2026-12-19 as Master v1.4).
 - **Status**: BUILT; Fidelity self-check run at build and recorded with this build (see the v0.6.1 Change Note). NOT JUDGED (v0.6.1 awaits Gate 3 re-judging; v0.6.0 was judged: internal leg PASS, outside leg FAIL on the print-contract points cured here). The Master's open gaps G1–G5 (independent quote/locator audit, author-edge extraction and cold build, full case grids, comparative/smoke runs, inline worked-pair variance CF1) remain open / NOT RUN exactly as the Master records them; nothing in this skill claims them closed.
 - **Framework job (rule 27), one sentence**: Test whether a business defines itself by its product or by the customer need it serves, and state the need-based definition and the substitutes and threats that definition reveals. Diagnosis of business definition.
 
@@ -78,8 +77,20 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 8. Name
 
 ---
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Marketing Myopia** (`marketing-myopia`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Redefine a business by the customer need it serves rather than the product it makes, after Theodore Levitt. Use when a business describes itself only by its product and may...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## MANDATORY OUTPUT RULES, verbatim (F3)
-*Copied word for word from FW-MB-001 Marketing Myopia - Research Master v1.4, Part 2 "Finished output". Do not paraphrase, summarize, or reorder. The [AID] tags are part of the Master's text and are reproduced as written.*
+*Copied word for word from marketing-myopia Marketing Myopia - Research Master v1.4, Part 2 "Finished output". Do not paraphrase, summarize, or reorder. The [AID] tags are part of the Master's text and are reproduced as written.*
 
 2. Finished output
 | Field | Type / allowed unknown | Dependencies | Downstream use |
@@ -107,7 +118,7 @@ Every reader-facing output produced by this skill obeys the Master template §16
 
 ## Exclusions, Named (F5)
 The following are excluded by the Master and prohibited in any output of this skill. The runtime's "Forbidden Language and Illegal Moves (Strict Exclusions)" section, carried in full inside the runtime below, is the operative enforcement list; this section names the exclusions at skill level.
-1. **Strategy choice and its neighbours as output**: investment choices, diversification mandates, pricing, positioning, implementation plans, and legal market definitions. This skill diagnoses a business definition and hands off to strategy (FW-SC-001); it never decides. (Master Parts 1, 9, 10.)
+1. **Strategy choice and its neighbours as output**: investment choices, diversification mandates, pricing, positioning, implementation plans, and legal market definitions. This skill diagnoses a business definition and hands off to strategy (marketing-myopia); it never decides. (Master Parts 1, 9, 10.)
 2. **Five Forces industry-structure analysis and JTBD/customer research as substitute outputs**: both are neighbouring jobs to route to, never frameworks to import into this diagnosis. (Master Part 1, Misuse and neighbours.)
 3. **Noun-only verdicts**: declaring myopia or product-led orientation from a product name, technical specialization, R&D spending, mass-production efficiency, market success, or silence. (Master Parts 3, 6.4; failure modes NM3/BR1.)
 4. **Invented evidence**: fabricated quotations, invented figures, attributed intentions or mental states without supplied evidence ("mind-reading"), and historical anecdotes (railroads, Hollywood, oil) used as proof about the case at hand. (Master Parts 3, 8.)
@@ -128,7 +139,7 @@ This skill produces only the outputs specified in F3 (D0–D6 with the decision 
 *The runtime below is carried from v0.6.0 (which carried the v0.5.0 runtime in full, with the D16 CL9 removal and the D5 ① まず3行 box), with exactly the surgical changes recorded in the v0.6.1 Change Note: the printed output contract is reduced to the Master's own (D0–D6; Section 8 = CL1–CL8 + INV1–INV7 only), and the R1.1–R1.3 probes, the Boundary Comparison & Evidence Test and the F1–F5 / NM / BR failure-mode checks are retained as internal procedure that never prints. Nothing else was removed, shortened or reworded.*
 
 BEGIN_RUNTIME
-[AID] Version: FW-MB-001 / Rank 13 / v0.6.1 (Master v1.4 aligned). All operational rules are AID design; author interpretations are separately identified in the source ledger. No practitioner authority is imported.
+[AID] Version: marketing-myopia / Rank 13 / v0.6.1 (Master v1.4 aligned). All operational rules are AID design; author interpretations are separately identified in the source ledger. No practitioner authority is imported.
 Activation and operating contract
 [AID] Use when a dated business or business-unit definition needs comparison with customer needs and the alternatives it admits. Produce a diagnosis for strategy; do not choose investments, diversification, targets or positioning, define a legal market, prescribe implementation, infer organizational capability or guarantee growth. Route unknown demand/circumstance to customer research/JTBD; route industry economics/structure to Five Forces and response feasibility to strategy/operations. If only a one-off factual clarification is needed, use that directly. If there is no meaningful business-definition question, route away.
 [AID] Required inputs:
@@ -454,13 +465,13 @@ Checked in full on every build and every output of this skill:
 
 ### v0.5.0 front matter and changelog (preserved verbatim)
 
-FW-MB-001 Marketing Myopia (Levitt) - skill v0.5.0 (Rebuilt against Research Master v1.4)
-Built: 2026-12-19. Base: v0.4.0 (internal build 2026-12-17 + AID layer 2026-12-19) aligned strictly to FW-MB-001 Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16 + Plain explanation layer 2026-12-19).
+marketing-myopia Marketing Myopia (Levitt) - skill v0.5.0 (Rebuilt against Research Master v1.4)
+Built: 2026-12-19. Base: v0.4.0 (internal build 2026-12-17 + AID layer 2026-12-19) aligned strictly to marketing-myopia Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16 + Plain explanation layer 2026-12-19).
 Status: rebuilt with results-sheet deviations fixed. G1 quote/locator check, G2 author-edge extraction/cold build, G3 full case grids, and G4 comparative/smoke runs remain open / NOT RUN.
 Line tags: [A] Levitt's own words (15 words or fewer, with HBR page; note that Master v1.4 admits no A quotations until G1 closes, so any [A] line in the source layer below remains provisional pending G1). [I] interpretation of Levitt in own words. [C] commentary by others. [P] the owner's own practice. [AID] AID's operating design.
 Rule 27: what this framework is for
 [AID] Job line: Test whether a business defines itself by its product or by the customer need it serves, and state the need-based definition and the substitutes and threats that definition reveals. Diagnosis of business definition.
-[AID] Diagnosis only. Marketing Myopia tells you whether a business defines itself by its product or by the customer need it serves, and what that need-based definition reveals (substitutes, new rivals, threats, beliefs to change). It does not choose a strategy; it hands a tested definition to the strategy stage (FW-SC-001 FICC Strategy Quadrant, source of business). The test compares this skill with plain AI on that diagnosis job only.
+[AID] Diagnosis only. Marketing Myopia tells you whether a business defines itself by its product or by the customer need it serves, and what that need-based definition reveals (substitutes, new rivals, threats, beliefs to change). It does not choose a strategy; it hands a tested definition to the strategy stage (marketing-myopia FICC Strategy Quadrant, source of business). The test compares this skill with plain AI on that diagnosis job only.
 Changelog (v0.5.0)
 * Rebuilt against Research Master v1.4 (diagnostic candidate 0.2.0-dev.1) as mandatory structure.
 * Enforced exact required output order: D0 Scope & Fact/Claim Ledger -> D1 Current Definition -> D2 Orientation Diagnosis -> D3 Useful-Width Need Definition -> D4 Substitutes, Rivals & Threats (including Boundary Comparison, Evidence Test, Rival Explanation & Falsifier) -> D5 Beliefs to Reconsider (Stop/Start Assumptions) -> D6 Strategy Hand-off -> Pre-Answer Audit (CL1–CL9 + Invariants INV1–INV7 + Common Failure Modes F1–F5 / NM1–NM7 / BR1–BR5) -> Plain-Explanation Block (AID).
@@ -667,7 +678,7 @@ g. スタッフ・上司への伝え方 (How to explain it in 2 to 3 sentences)
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MB-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `marketing-myopia` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Marketing Myopia / マーケティング近視眼

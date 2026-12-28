@@ -1,14 +1,13 @@
 ---
 name: structural-move-appraisal
-legacy_id: FW-SC-006
-version: "0.7.1"
-description: "Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or a standard. To diagnose the industry first, use FW-DIA-001."
+version: "0.7.2"
+description: "Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or a standard. To diagnose the industry first, use structural-move-appraisal."
 ---
 
 # Five Forces as Strategy (Porter): Structural move appraisal - skill
 
 ## Header block (F1)
-- **FW ID**: FW-SC-006
+- **FW ID**: structural-move-appraisal
 - **Framework name**: Five Forces as Strategy (Strategy Core). Runtime name: five-forces-as-strategy (Structural move appraisal).
 - **Author credit (exact form prescribed by the Master)**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E. This is an AID structural-appraisal application, not a new Porter framework.
 - **Skill version**: v0.7 (2026-12-20, AID rebuild build under an AID decision of 2026-12-20 that AID does all secondary model tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 - custody record at the end of this file).
@@ -29,6 +28,18 @@ description: "Judge whether one planned move would change an industry's five for
 4. **Self-check list**: the Master's check list is the Part 6.3 invariants V1–V6 together with the Part 13.1 five release checks; the base runtime's closing check is the same list in runtime form. All are carried verbatim in the F4 section and the Runtime section. No item is added and none is dropped.
 5. **Case discipline**: the Master's published cases (Paccar, music labels, Sysco, IBM PC) teach the model; they never establish adoption causality and never serve as assessment material. Paccar, Kenworth, Peterbilt and recognizable customized-truck analogues are teaching-only.
 6. **Holds inherited from the Master, recorded not resolved**: the Master's own independent quote audit and Model-2 extraction remain pending inside the Master. This skill claims nothing beyond the Master's evidence status; every quote the skill itself relies on was re-verified against the held PDF at this build (Gate 1 record).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Five Forces as Strategy (Porter): Structural move appraisal - skill** (`structural-move-appraisal`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES (F3) - the Master's output specification, verbatim
 Master Part 2, Finished output (field table and blank template, word for word):
@@ -105,7 +116,7 @@ Release checks, Master Part 13.1 (word for word):
 The base runtime's closing check, the same list in runtime form, is carried word for word at the end of the Runtime section. This list is run at the end of every output (F9). Nothing may be added to it and nothing dropped.
 
 ## Exclusions (F5) - named
-1. **FW-DIA-001 Five Forces diagnosis output (line 11)**: this skill appraises a supplied move against a dated diagnosis; it does not re-issue the diagnosis output, and it does not borrow the diagnosis skill's fields.
+1. **structural-move-appraisal Five Forces diagnosis output (line 11)**: this skill appraises a supplied move against a dated diagnosis; it does not re-issue the diagnosis output, and it does not borrow the diagnosis skill's fields.
 2. **Sixth forces**: industry growth rate, technology or innovation, government, and complements are never forces; each is traced only through N, S, B, T and R (E0).
 3. **Scores and forecasts**: no summed force score, no force average, no attractiveness total, no margin percentage or ROI derived from a force label, no company-return forecast, no superiority claim.
 4. **Strategy selection and execution**: no choosing among alternatives the case did not supply, no rollout or implementation prescription, no campaign or conversion prediction, no tactic or execution brief in place of the appraisal.
@@ -191,7 +202,7 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `structural-move-appraisal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Five Forces as Strategy / 戦略としてのファイブフォース

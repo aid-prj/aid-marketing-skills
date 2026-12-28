@@ -1,7 +1,7 @@
 ---
 name: constraint-closest-to-sales
 legacy_id: constraint-closest-to-sales
-version: "0.4.7"
+version: "0.4.8"
 description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
 ---
 
@@ -22,6 +22,18 @@ description: "Find the one thing that holds sales back, looking first at what li
 - Layer tags used in this skill: [A] = the original's own text or a rule the original states; [AID] = AID developer interpretation or developer policy (the four-status evidence scheme, the applicability handling, the precedence mechanics, the inspection prompts, the falsification contract's operative form). [AID] material is never presented, in the skill or in any output, as text the original contains.
 - Attribution bar: the Goldratt / Theory of Constraints credit is UNCONFIRMED and is not this method's source. Goldratt, the Theory of Constraints, and The Goal are never named as this method's source, credit, or lineage, in the skill or in any output. No external source is used, and none may be used to upgrade the method's authority: no external validation, effect evidence, or performance claim exists for constraint-closest-to-sales.
 - Evidence discipline: absent evidence is written "not supplied", never filled in. A low metric is not automatically a supported constraint. Zero recorded failures without reliable observation is not evidence of absence. Stated preference is not completed purchase; reach, clicks, and likes are not sales. A transaction record can establish behavior while its causal explanation remains an inference; evidence type and causal confidence are recorded separately. No numerical confidence scale, cutoff, or threshold is invented anywhere in this skill.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Diagnose from the constraint closest to sales (7 levels)** (`constraint-closest-to-sales`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 

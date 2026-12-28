@@ -1,7 +1,7 @@
 ---
 name: client-health-monitoring
 legacy_id: client-health-monitoring
-version: "0.2.2"
+version: "0.2.3"
 description: "Watch one existing client's records on delivery, replies, payment and agreed measures for signs of trouble (Mode 1), or build a corporate account health portfolio view across the Owner's own account portfolio records (Mode 2). Use for a regular look at current clients or accounts."
 ---
 
@@ -13,6 +13,18 @@ Scope statement: in Mode 1, this skill produces only the Master's six-field watc
 
 ## F2 Source pin
 Pin: AID Skills Map v0.3, Part B entry B-29, with the Part D re-ranking row for B-29, the Part B ranked summary row, the Part B introduction, and the B-28, B-30, and B-36 entries in the same file as boundary records only, held locally and read first-hand. Labels: [A] Map-held, [AID] local design. Absent evidence written "not supplied". Credit AID only; no external author. Not held: customer health scores (Gainsight practice), Customer Success (Mehta, Steinman, Murphy), and NPS, named in the entry as candidates only. External search, 2026-12-20: vendor and secondary summaries only, marked SECONDARY, no primary text verified, no figure used.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Client Health Monitoring** (`client-health-monitoring`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Watch one existing client's records on delivery, replies, payment and agreed measures for signs of trouble (Mode 1), or build a corporate account health portfolio view across...):
+
+1. **Verified cohort retention and churn-rate baseline**: CRM or billing cohort curves showing renewal, repeat-purchase, and churn timing by segment (last 4 quarters).
+2. **Primary churn-cause and exit/win-back evidence**: Dated cancellation interviews, support tickets, NPS verbatims, or account-review notes explaining why customers stay or leave (dated within 6 months).
+3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
+4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

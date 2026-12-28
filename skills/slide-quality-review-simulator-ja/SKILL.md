@@ -1,13 +1,13 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.1"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
 # Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター)
 
 ## F1 Header block
-Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
+Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29; wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step; 2026-12-29; removed internal boundary references) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
 Scope statement: this skill simulates a strict Japanese executive presentation craft reviewer (日本企業の経営層・決裁者向け資料を添削する厳格なプレゼン資料レビューアー) who inspects a deck or slide outline from the perspective of a busy decision-maker and an absent-presenter ringi reader. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates slides created in any presentation editor, PDF export, image set, or Markdown slide blueprint. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 7-dimension 35-point scorecard, a deck-level narrative diagnosis, a slide-by-slide Before -> After tear-down with protected keep-items (`守る箇所`), and a Top-3 80/20 fix priority list. When reviewing a Markdown outline prior to visual rendering, it evaluates logic, wording, ordering, and planned layout and marks passing runs as `論理合格・描画後確認待ち`, requiring a post-render pass once slides are drawn. It does not impersonate any living individual or replace legal/compliance sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -147,10 +147,11 @@ Credit: AID
 ## 7. 再チェック・合格ゲート＆次工程ハンドオフ
 - **今回のアクション**: <`差し戻し` -> 構成再設計 / `要修正` -> Top 3と赤入れ表を反映して再シミュレーション / `合格` -> 最終視覚確認へ>
 - **再実行条件**: <修正後にもう一度本スキルを実行し、全観点4点以上・5点満点4観点以上・合計32点以上（91%以上）・赤旗0件を確認>
-- **下流ゲート**: 描画済みスライドは `readable-slide-design-check`（およびテンプレート整備時は `output-template-design-qa`）で最終視覚検収を完了してから配布する。
+- **下流ゲート**: 描画済みスライドは `readable-slide-design-check`（およびテンプレート整備時は各ブランドのテンプレート視覚検収ゲート）で最終視覚検収を完了してから配布する。
 ```
 
 ### 6. Inbound and Outbound Wiring Contract
+- **Mandatory Pre-Render Copy Step (`visual-copy-conciseness` v1.0.2)**: before any slide, diagram, chart, or slide outline copy is rendered, run `visual-copy-conciseness` v1.0.2, the Layer 0 visual copy conciseness skill, on the drafted copy of each slide. It applies the Load-Bearing Deletion Test, Zero Cross-Zone Repetition, Diagram Grammar Not Document Prose, Dual-Audience Split, 390px Phone Readability Proof, and Aspect Ratio Follows Objective, and returns its before/after copy table per zone. When this simulator reviews a Markdown blueprint or text outline before rendering, it checks that this pre-render copy step ran and that its record is attached; a missing record is flagged in the tear-down and the outline is not marked ready for rendering. The step sets no word or character quota, and legally required text stays exact. Under its Aspect Ratio Follows Objective principle, real finished presentation slide outputs stay 16:9 landscape, and explanatory diagrams and comparison charts use 4:5 portrait (1080x1350). This simulator still runs its own post-render review.
 - **Mandatory Pre-Delivery Gate Role**: this skill MUST fire before finalizing, exporting, or distributing ANY slide deck, pitch deck, proposal deck, recruiting briefing deck, or presentation outline.
 - **Upstream Callers**:
   - `corporate-slide-deck-architecture-and-design` (mandatory pre-delivery gate before final handoff/export)
@@ -160,7 +161,7 @@ Credit: AID
   - `pyramid-principle` (mandatory gate whenever Step 9 produces presentation slides)
   - `front-door-triage` and Chain Router v5 Section 4A.2 (Universal Executive Slide Deck Trio)
 - **Downstream Handoff**:
-  - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `readable-slide-design-check` for final deterministic visual/layout acceptance and (when auditing reusable templates) `output-template-design-qa`.
+  - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `readable-slide-design-check` for final deterministic visual/layout acceptance and (when auditing reusable templates) the brand's template visual QA gate.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did the output include `Credit: AID` once?
@@ -207,6 +208,7 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - **Path**: `skills/slide-quality-review-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.3 (2026-12-29): Wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step before slide rendering, checked when reviewing pre-render outlines. Noted that real finished presentation slide outputs stay 16:9 landscape under the Aspect Ratio Follows Objective principle of `visual-copy-conciseness` v1.0.2. Also removed internal boundary references (internal template QA slug and internal lifecycle record) so the file passes the public boundary check.
 - v1.0.1 (2026-12-28): Raised `合格` / `論理合格・描画後確認待ち` bar from `>= 28/35` (floor 3/5) to `>= 32/35` (91%, floor `>= 4/5`, `>= 4` dimensions at `5/5`, zero Fatal/Major Red Flags) across anchors, verdict table, self-checks, and test hooks (`C16-V2-002`).
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator with 3-second executive scan protocol, 7-dimension 35-point rubric, 8 instant red-flag triggers, surgical Before -> After tear-down with `守る箇所` protection, and mandatory pre-delivery wiring across all slide-producing skills, `front-door-triage`, and Chain Router v5.
 
@@ -215,5 +217,4 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - **Optional visual summary**: only when explicitly requested in a rendering-capable runtime, optionally export a compact 1-page scorecard card using `#FFFFFF` canvas, `#111111` primary ink, and a single `#C62128` accent.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

@@ -1,19 +1,30 @@
 ---
 name: adjacency-profit-from-the-core
-legacy_id: FW-SC-033
-version: "0.1.4"
+version: "0.1.5"
 description: "Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or customer group."
 ---
 
 # Adjacency / Profit from the Core
 
 ## F1 Header block
-FW ID: FW-SC-033 | Framework: Adjacency / Profit from the Core (growth from a strong core into adjacent businesses) | Author credit: Chris Zook with James Allen, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-SC-033 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: adjacency-profit-from-the-core | Framework: Adjacency / Profit from the Core (growth from a strong core into adjacent businesses) | Author credit: Chris Zook with James Allen, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: adjacency-profit-from-the-core Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary is held in this line. The framework is carried by cross-checked secondary sources read first hand on 2026-12-20 (Bain & Company official insight page; Economist Intelligence Unit white paper written in co-operation with Bain; Strategist.ie library record; Management Magazine NZ interview with Chris Zook; Umbrex summary; published summaries of the authors' 2003 Harvard Business Review article). No element of this skill is presented as the author's verbatim words, and no run uses a direct quote from the book.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a growth-from-the-core decision for one named business, specified at F3. It defines the core, judges its full potential, lists adjacency candidates, judges each candidate's distance from the core on five shared dimensions, sequences the few chosen moves under the core protection rules, and checks the three redefinition triggers. It does not design a chosen move, set prices, plan marketing, value a candidate financially, or justify an unrelated diversification. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definition checks, evidence gathering, and trigger checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as listed at F1 and in the Master; the book of record is Chris Zook with James Allen, Profit from the Core: Growth Strategy in an Era of Turbulence, Harvard Business School Press, 2001 (updated edition 2010), NOT held and NOT read in this line. Evidence labels: [A] a held primary (none in this line), [S] secondary source, with the carrying source named, [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 未確認 or わからない, never filled in. Study figures reported by secondary sources (the 5.5 percent study hurdles, 13 percent of screened companies, about one in four adjacency initiatives succeeding) describe the study population only and are never applied to a case as a threshold, a target, or a promise.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Adjacency / Profit from the Core** (`adjacency-profit-from-the-core`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -84,7 +95,7 @@ Define the core on facts first (profitable customers, differentiated capabilitie
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-033` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `adjacency-profit-from-the-core` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Profit from the Core / 本業からの広げ方（Profit from the Core）

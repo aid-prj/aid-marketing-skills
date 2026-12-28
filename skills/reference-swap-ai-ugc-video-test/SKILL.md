@@ -6,14 +6,14 @@ description: "Make five short user-style videos with a changed person by AI, pos
 
 # Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner
 
-Status: DRAFT v0.1.1, built 2026-12-21 from the execution discovery (Row 4, short video and photos). Source: queue entry Q04-05. Fidelity self-check written beside this file (fidelity-self-check-reference-swap-ai-ugc-video-test-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill generates and posts nothing itself; it produces the swap test record of F3, and the reader runs the generation, the organic posting, and any ad spend in their own accounts.
+Status: DRAFT v0.1.2, built 2026-12-21 from the execution discovery (Row 4, short video and photos). Source: queue entry Q04-05. Fidelity self-check written beside this file (fidelity-self-check-reference-swap-ai-ugc-video-test-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill generates and posts nothing itself; it produces the swap test record of F3, and the reader runs the generation, the organic posting, and any ad spend in their own accounts.
 
 ## F1 Header block
 
 - Skill slug: reference-swap-ai-ugc-video-test
 - Framework name: Reference-Swap AI UGC Video Test & Organic-to-Paid Ad Filter. Japanese working name: 参照差し替えAI UGC動画のオーガニックテスト.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1.1 DRAFT (2026-12-28; decoupled from named video models and tools, see Changelog).
+- Author credit: reference-swap-ai-ugc-video-test only, in the exact credit line at F3.
+- Skill version: v0.1.2 DRAFT (2026-12-28; decoupled from named video models and tools, see Changelog).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and the two steps below carry that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one reference UGC video and one character sheet, produce five short UGC videos with the person swapped by the source's prompt, post all five organically first, and run only the best-performing organic videos as paid ads on the reader's ad platform, producing the record of F3: the swap inputs and prompt as run, the five videos and their organic results, the paid selection, and the disclosure record.
@@ -43,6 +43,23 @@ Tool dependency judgment (the wide-acceptance rule): the paid social ad platform
 
 Evidence discipline: "best-performing" is judged on the reader's own organic results as the platform displays them (Field 3), over a period the reader records; the source names no metric, threshold, or period, and this skill invents none. A video whose organic figures the reader cannot see is recorded as not measurable, and the paid selection does not rest on it. Ad spend is the reader's decision and money; the skill records the selection and the spend as the reader's, and never presents the test as a guarantee of ad performance.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner** (`reference-swap-ai-ugc-video-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Make five short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft):
+
+1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
+2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
+3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
+4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
+
+5. **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+   - **Objective:** Every swapped video a viewer sees, organically or as a paid ad, is recognizably on-brand from the first version.
+   - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
+   - **Guiding Principle:** Before preparing the swap prompt or producing any of the five videos, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. Neither the reference video nor the character sheet replaces the written brand sheet.
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -57,7 +74,7 @@ Field 3. Organic results record. All five posted organically first (step 2), eac
 Field 4. Paid selection and disclosure record. The videos selected to run as paid ads on the reader's ad platform, being only the best-performing organic videos from Field 3, with the figures the selection rests on; the spend, recorded as the reader's decision and amount; and the disclosure state: the persona consent carried from Field 1, and AI-generation disclosure for the posted and advertised videos, recorded as made, as not required on the rule the reader checked (named), or as open. A selection resting on an open disclosure state is recorded as held, not run, under this skill.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「reference-swap-ai-ugc-video-test 参照差し替えAI UGC動画のオーガニックテスト」v0.1.1、2026-12-28。土台はXの実務投稿1件（Simone Canc @simonecanciello、2026-11-27、保存101件）の2ステップであり、差し替えプロンプトは投稿の文字列のままに記した。投稿の第3ステップ（外部サービスによるファネル構築）と収入のうたい文句は本スキルに含めない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：reference-swap-ai-ugc-video-test「reference-swap-ai-ugc-video-test 参照差し替えAI UGC動画のオーガニックテスト」v0.1.1、2026-12-28。土台はXの実務投稿1件（Simone Canc @simonecanciello、2026-11-27、保存101件）の2ステップであり、差し替えプロンプトは投稿の文字列のままに記した。投稿の第3ステップ（外部サービスによるファネル構築）と収入のうたい文句は本スキルに含めない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -75,7 +92,7 @@ Running any video as a paid ad before its organic posting and results; selecting
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No [AID] addition is admitted in this skill. Field 4's disclosure record is the queue caution carried as a record, not an added technique step; it gates the paid selection the source prescribes and changes neither step.
+Only the F3 output, in the F8 layers. No [W] addition is admitted in this skill. Field 4's disclosure record is the queue caution carried as a record, not an added technique step; it gates the paid selection the source prescribes and changes neither step.
 
 ## F7 Deviation classes
 
@@ -107,8 +124,9 @@ This skill sits on a paid AI video generator and an ad platform, both of which m
 
 ## Procedure
 
-Order of work: fix the reference video, the character sheet, their rights and consent states, the tool, and the cost (Field 1); produce the five videos with the prompt as quoted (Field 2); post all of them organically and read the displayed results (Field 3); select only the best-performing for paid ads on the reader's ad platform and record the spend and the disclosure state (Field 4); then run the F4 self-check and record it with the build.
+Order of work: first run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`; fix the reference video, the character sheet, their rights and consent states, the tool, and the cost (Field 1); produce the five videos with the prompt as quoted (Field 2); post all of them organically and read the displayed results (Field 3); select only the best-performing for paid ads on the reader's ad platform and record the spend and the disclosure state (Field 4); then run the F4 self-check and record it with the build.
 
 ## Changelog
 
 v0.1.1 (2026-12-28): Vendor decoupling. Removed the named paid video model and its host, the named ad platform, the external funnel-building service, and the video transcription model name, and replaced each with capability-based, vendor-neutral wording (a video generator that accepts a reference video and a character sheet; the reader's own ad platform). Engine-specific adapter notes stay outside this skill. Replaced internal skill IDs with the skill slug and descriptive skill names. Method, prompt text, organic-before-paid order, consent and disclosure record unchanged.
+v0.1.2 (2026-12-29): Required a written brand sheet before generating reader-facing creative, and replaced organization-specific wording with generic wording.

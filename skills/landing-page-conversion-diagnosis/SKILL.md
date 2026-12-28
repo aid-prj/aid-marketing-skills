@@ -2,7 +2,7 @@
 name: landing-page-conversion-diagnosis
 legacy_id: SK-EX-LP-DIAGNOSIS
 description: "Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step competitor offer comparison table with form-friction and post-submit sales-handoff bottleneck checks."
-version: "1.0.2"
+version: "1.0.3"
 ---
 
 # Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix
@@ -11,7 +11,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 ## F1 Header block
 
-- FW ID: SK-EX-LP-DIAGNOSIS
+- FW ID: this skill
 - Framework name: "Traffic Is Up, LP Is Read, Still Not Selling" Diagnosis & 3-Step Competitor Comparison Table Fix. Japanese working name: アクセスはあるのに売れないLP診断と比較表の直し方.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
@@ -46,6 +46,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried beyond what the caution already states.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix** (`landing-page-conversion-diagnosis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step...):
+
+1. **Verified funnel and page-level analytics baseline**: Traffic source breakdown, bounce/scroll depth, form-start to form-submit rate, and lead-to-close rate (last 30 to 90 days).
+2. **Qualitative visitor-friction evidence**: Session recordings, heatmaps, chat/inquiry transcripts, or user-testing observations showing where visitors hesitate or drop off (dated within 90 days).
+3. **Traffic-message match audit**: Actual upstream ad copy, search queries, or referral posts paired side-by-side with the live landing page (checked within 30 days).
+4. **Technical and follow-up speed baseline**: Verified mobile page-load speed, form error logs, and actual inquiry response-time SLA from CRM (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (funnel/form analytics export, visitor-friction or inquiry-log review, upstream message-match check, and mobile/SLA audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -66,7 +78,7 @@ Field 6. The fix and re-check record. The elements added or clarified on the rea
 Field 7. Hold and open line. Every step not performed, every count not yet in, and the run's state.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-LP-DIAGNOSIS アクセスはあるのに売れないLP診断」v0.1、2026-12-21。土台はXの実務投稿1件（大澤 @osawa_FlyEdge、2024-06-25、保存145件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill アクセスはあるのに売れないLP診断」v0.1、2026-12-21。土台はXの実務投稿1件（大澤 @osawa_FlyEdge、2024-06-25、保存145件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -146,7 +158,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `SK-EX-LP-DIAGNOSIS`. Settling source: SK-EX-LP-DIAGNOSIS Master v1.0. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `this skill`. Settling source: this skill Master v1.0. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## Version note (2026-12-28)
 - v0.1.1 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).

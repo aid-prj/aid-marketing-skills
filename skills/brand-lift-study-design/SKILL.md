@@ -2,7 +2,7 @@
 name: brand-lift-study-design
 legacy_id: brand-lift-study-design
 description: "Plan and interpret a vendor-neutral Brand Lift survey/experiment study across any media mix (TV, retail, digital video, display, search) to measure incremental awareness, consideration, and brand preference."
-version: "0.1.8"
+version: "0.1.9"
 ---
 
 # Brand Lift Study Design (Vendor-Neutral Multi-Channel Methodology)
@@ -13,6 +13,18 @@ Scope statement: this skill produces only the six-field vendor-neutral Brand Lif
 
 ## F2 Source pin
 Pin: Standard exposed-vs-eligible-baseline perception lift survey methodology (randomized holdout or matched-market survey design covering multi-channel awareness, recall, consideration, favorability, and purchase intent), generalized from published ad-platform lift documentation read 2026-12-20 to remain strictly vendor-neutral. Labels: [A] primary methodology reference, [S] secondary cross-check, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Brand Lift Study Design (Vendor-Neutral Multi-Channel Methodology)** (`brand-lift-study-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan and interpret a vendor-neutral Brand Lift survey/experiment study across any media mix (TV, retail, digital video, display, search) to measure incremental awareness,...):
+
+1. **Verified creative brief, target audience, and single business objective**: Approved communication objective, target buyer definition, and planned media placement/format (current campaign).
+2. **Historical creative or brand-lift benchmark data**: Category or account norm scores, past test-to-market validity records, and baseline brand/conversion metrics (dated within 12 months).
+3. **Test stimuli and sample-size feasibility**: Finished or rough test assets, realistic respondent recruitment pool, and budget/timeline for fielding (current cycle).
+4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

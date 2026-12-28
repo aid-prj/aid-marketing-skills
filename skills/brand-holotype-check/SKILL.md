@@ -1,7 +1,7 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.6"
+version: "0.1.7"
 description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype-check."
 ---
 
@@ -134,9 +134,17 @@ Every change is a new version saved as a new file and a new Doc beside the old. 
 - パーソナリティ: derived from Target Consumer plus Benefit plus the relationship needed for trust. Free-standing attractive adjectives are flagged.
 - アイコン: continuity assets. Test question: if this changed greatly, would customers still experience the same brand. New proposals are candidates (仮), not settled Icons.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`brand-holotype-lock.md`):** Upon a passing check, confirm and save `brand-holotype-lock.md` as the canonical Markdown twin beside the rendered Brand Holotype Model PNG in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `brand-holotype-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `brand-holotype-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the user the existing dependent canonical outputs (`pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream brand-holotype-lock.md changed YYYY-MM-DD)`.
+
 ## Changelog
 
 
+- v0.1.7 (2026-12-29): Added Canonical Living-Doc Exit Save (`brand-holotype-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: first build from MT-012 Master v1.0, under the prevention pack (F rules, section F plain-layer rules, section G shape gate, F4 amendment).
 

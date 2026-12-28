@@ -1,18 +1,29 @@
 ---
 name: balanced-scorecard
-legacy_id: FW-MEA-015
-version: "0.1.4"
+version: "0.1.5"
 description: "Set measures for a strategy from four views: financial, customer, internal processes, learning and growth, after Kaplan and Norton. Use when a business is run on sales figures alone."
 ---
 
 # Balanced Scorecard
 
 ## F1 Header block
-FW ID: FW-MEA-015 | Framework: Balanced Scorecard | Author credit: Robert S. Kaplan and David P. Norton, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-MEA-015 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: balanced-scorecard | Framework: Balanced Scorecard | Author credit: Robert S. Kaplan and David P. Norton, in the exact credit line at F3 | Skill version: v0.1.3 | Master: balanced-scorecard Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Balanced Scorecard at F3. The plain block at F8 is a chartered explanatory layer: separate container after the full framework output, stated on its face as explanatory and not the Master's content, nothing in it presented as the Master's, no distortion, and its next steps are observations and checks inside the Master's scope.
 
 ## F2 Source pin
 Pin: Kaplan and Norton, "The Balanced Scorecard: Measures That Drive Performance", Harvard Business Review, January-February 1992, pages 71 to 79 (primary: definition p. 71, four perspective questions p. 72, customer categories pp. 73 to 74, internal rule p. 74, innovation measures pp. 75 to 76, ECI exhibit p. 76, linkage warning pp. 77 to 78, strategy at the center p. 79), held as read in full and located in source-gate-v2.md. Labels: [A] Kaplan and Norton primary, [C] authors' cases, [I] inference, [P] practitioner, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Balanced Scorecard** (`balanced-scorecard`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Set measures for a strategy from four views: financial, customer, internal processes, learning and growth, after Kaplan and Norton. Use when a business is run on sales figures...):
+
+1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
+2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
+3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
+4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -69,7 +80,7 @@ Master section 7 order: state strategy or hold, financial goals, customer goals 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MEA-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `balanced-scorecard` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Balanced scorecard / バランスト・スコアカード

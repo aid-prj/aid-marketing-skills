@@ -1,20 +1,32 @@
 ---
 name: meadows-leverage-points
 legacy_id: SK-RP-003
-version: "1.0.0"
+version: "1.0.1"
 description: "Choose where to intervene in a system with Donella Meadows' Leverage Points, ranked from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information flows) to strongest (rules of the system, goals, paradigms). Use after a root cause is found, to check that the planned fix is not a weak parameter tweak when a rule, goal, or paradigm shift is needed. Third step of Stage 0 of the Root-Problem Strategy Skill Group, after current-reality-tree and double-loop-learning, and strictly before ficc-strategy-quadrant."
 ---
 
 # Meadows' Leverage Points (Places to Intervene in a System)
 
 ## F1 Header block
-Skill ID: SK-RP-003 | Skill: Leverage Points, Places to Intervene in a System (Donella Meadows) | Author credit: Donella Meadows, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable intervention-level check for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Leverage Points, Places to Intervene in a System (Donella Meadows) | Author credit: Donella Meadows, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable intervention-level check for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the leverage-point assessment specified at F3. It is the third step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999), and Donella Meadows, Thinking in Systems: A Primer (Chelsea Green, 2008), chapter on leverage points. [AID] the grouping into weakest, mid-level, and strongest bands and the Stage 0 routing are AID design choices for readability, labelled as such; the twelve points and their order are Meadows'.
 - Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Meadows' Leverage Points (Places to Intervene in a System)** (`meadows-leverage-points`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose where to intervene in a system with Donella Meadows' Leverage Points, ranked from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->

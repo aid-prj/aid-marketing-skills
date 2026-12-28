@@ -1,18 +1,29 @@
 ---
 name: uplift-modeling
-legacy_id: FW-EXP-016
-version: "0.1.4"
+version: "0.1.5"
 description: "Find who buys because of a contact and who would buy anyway, with uplift models. Use when choosing whom to send coupons or calls, if data from a randomised campaign exist."
 ---
 
 # Uplift Modeling
 
 ## F1 Header block
-FW ID: FW-EXP-016 | Framework: Uplift Modeling | Author credit: Radcliffe; Kane, Lo and Zheng; Künzel, Sekhon, Bickel and Yu, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-EXP-016 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: uplift-modeling | Framework: Uplift Modeling | Author credit: Radcliffe; Kane, Lo and Zheng; Künzel, Sekhon, Bickel and Yu, in the exact credit line at F3 | Skill version: v0.1.3 | Master: uplift-modeling Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Uplift Modeling design, evaluation, and targeting decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design, evaluation, and checking steps.
 
 ## F2 Source pin
 Pin: Radcliffe (2007) and Radcliffe and Surry (2011), held PDFs; Künzel et al. (2019), authors' arXiv version of the PNAS paper, held; Kane et al. authors' presentation (2011), held. [SECONDARY] four segment names and Kane, Lo and Zheng (2014) journal record, cross-checked, never quoted. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Uplift Modeling** (`uplift-modeling`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find who buys because of a contact and who would buy anyway, with uplift models. Use when choosing whom to send coupons or calls, if data from a randomised campaign exist):
+
+1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
+2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
+3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
+4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -35,7 +46,7 @@ Credit line, written exactly as the last line of every output: 出典：Radcliff
 - UP7. Are predicted negative uplift groups excluded, the treat share set at or before the Qini peak, and a randomized holdout retained?
 
 ## F5 Exclusions
-Response or propensity models as uplift; campaign-level lift, ITT, or ATT as a targeting score (FW-EXP-007); targeting on churn risk alone; accuracy or treated gains as evaluation; post-treatment variables as inputs; individual segment membership claims; vendor tools and platform surfaces; invented Qini values, segment shares, or effect sizes.
+Response or propensity models as uplift; campaign-level lift, ITT, or ATT as a targeting score (uplift-modeling); targeting on churn risk alone; accuracy or treated gains as evaluation; post-treatment variables as inputs; individual segment membership claims; vendor tools and platform surfaces; invented Qini values, segment shares, or effect sizes.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -71,7 +82,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-EXP-016` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `uplift-modeling` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Uplift modeling / アップリフトモデリング

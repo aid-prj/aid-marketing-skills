@@ -1,14 +1,14 @@
 ---
 name: discovery-synthesis-and-validation
 legacy_id: SK-LN-001
-version: "1.0.1"
+version: "1.0.2"
 description: "Synthesize the-mom-test and discovery-interview transcripts plus willingness-to-pay evidence into a demand verdict with explicit evidence thresholds and pre-registered go/no-go validation gates before building."
 ---
 
 # Discovery Synthesis and Validation Threshold Gate
 
 ## F1 Header block
-Skill ID: SK-LN-001 | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
+Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
 Scope statement: this skill takes raw discovery records from `the-mom-test`, `discovery-interview`, sales call logs, and `monetizing-innovation` willingness-to-pay conversations, filters out compliments and hypothetical future promises, quantifies recurring past-behaviour pain and commercial commitment signals against explicit minimum evidence thresholds, and pre-registers numeric PASS and KILL thresholds for the next validation experiment (`validate-before-building` or `pretotyping`). It does NOT conduct interviews, write product specifications, or execute launch campaigns. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -19,6 +19,18 @@ Scope statement: this skill takes raw discovery records from `the-mom-test`, `di
   3. `working-backwards` (Colin Bryar and Bill Carr): customer-problem clarity from the PR/FAQ anchors what discovery must prove or disconfirm.
 - Evidence labels: [SUPPLIED] verbatim interview transcripts, call recordings/notes, CRM opportunity notes, LOIs, pilot contracts, or pricing-talk records with participant role and date; [PUBLIC] verified market-spend or incumbent-pricing benchmarks checked with date; [AID] synthesis thresholds and gate structure.
 - Evidence discipline: every recurring pattern must carry an exact count (`k / N` distinct qualified accounts or buyers) and at least one verbatim behavioural anchor. Zero uncounted generalizations ("many customers said...").
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Discovery Synthesis and Validation Threshold Gate** (`discovery-synthesis-and-validation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Synthesize the-mom-test and discovery-interview transcripts plus willingness-to-pay evidence into a demand verdict with explicit evidence thresholds and pre-registered go/no-go...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -104,7 +116,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to 
 - Test 3 (Strong demand): 14 qualified B2B mid-market accounts, 10/14 with acute recurring pain and costly manual workaround, 7/14 willingness-to-pay talks completed, 3 Level 2/3 pilot commitments. Verify Field 6 returns `VALIDATED DEMAND - PROCEED TO VALIDATION TEST` with locked Field 5 numeric PASS/KILL thresholds.
 
 ## F11 No leakage
-Never expose `SK-LN-001`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
+Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -126,7 +138,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Pre-registered numeric PASS and KILL validation gate specification.
 
 ## Changelog
-- v1.0.0 (2026-12-28): Initial canonical release (`SK-LN-001`), built to close the Chain C4 discovery-synthesis and validation-threshold gap identified in the 2026-12-28 C2 to C6 meta-audit.
+- v1.0.0 (2026-12-28): Initial canonical release (`this skill`), built to close the Chain C4 discovery-synthesis and validation-threshold gap identified in the 2026-12-28 C2 to C6 meta-audit.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 

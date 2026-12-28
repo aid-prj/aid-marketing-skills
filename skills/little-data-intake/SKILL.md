@@ -1,20 +1,31 @@
 ---
 name: little-data-intake
-legacy_id: FW-DIA-024
-version: "0.1.4"
+version: "0.1.5"
 description: "Collect a minimum fact sheet for a small business from free sources: its own pages, visible competitors and search demand, with guesses and gaps marked. Use at the start, when the owner has almost no data."
 ---
 
 # Little-Data Intake
 
 ## F1 Header block
-FW ID: FW-DIA-024 | Framework: Little-Data Intake | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-DIA-024 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
-Scope statement, on the skill's face: this skill produces only the Master's own output, a minimum fact sheet for one business, gathered from free sources, specified at F3. The Master limits the procedure to intake: it feeds a run and does not close one, and it is not a measurement skill (measurement is FW-MEA-023, kept out by name at F5). The plain explanation block inside F3 is a chartered explanatory layer: it sits in a separate bounded container after Field 8, it is not the Master's procedure content, nothing in it is presented as the Master's content, it does not distort the fields, and its next steps stay inside the Master's scope as observations and gathering steps only. There is no other addition layer in this skill. The whole procedure is AID original; nothing in this skill presents any part of it as an external author's work.
+Canonical slug: little-data-intake | Framework: Little-Data Intake | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: little-data-intake Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Scope statement, on the skill's face: this skill produces only the Master's own output, a minimum fact sheet for one business, gathered from free sources, specified at F3. The Master limits the procedure to intake: it feeds a run and does not close one, and it is not a measurement skill (measurement is little-data-intake, kept out by name at F5). The plain explanation block inside F3 is a chartered explanatory layer: it sits in a separate bounded container after Field 8, it is not the Master's procedure content, nothing in it is presented as the Master's content, it does not distort the fields, and its next steps stay inside the Master's scope as observations and gathering steps only. There is no other addition layer in this skill. The whole procedure is AID original; nothing in this skill presents any part of it as an external author's work.
 
 ## F2 Source pin and evidence discipline
 Pin [AID]: AID original procedure, "Little-Data Intake", designed for this project and recorded in the audit reconciliation of 2026-12-20 (proposal P4, finding S13). No external author, book, article, or framework is a source for this skill, and none is claimed.
 Keyword records: the project's own Rakko keyword sets (main collection 2026-12-19, 7,108 keywords, held in the project's keyword sheet). Field 4 uses those records by method only: read the trade and area words and the counts the record gives.
 Evidence labels: [A] author statement in a pinned source, [C] source case, [I] interpretation, [P] named secondary material, [AID] local design choice. Every rule in this skill is [AID]. Absent evidence is written "not supplied", never filled in. In judging cases, the case sheet's simulated source material is the only source material; no real business's data is fetched.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Little-Data Intake** (`little-data-intake`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Collect a minimum fact sheet for a small business from free sources: its own pages, visible competitors and search demand, with guesses and gaps marked. Use at the start, when...):
+
+1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
+2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
+3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
+4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -25,7 +36,7 @@ Field 4 Search demand: the search words for this trade and area that the supplie
 Field 5 Guesses and gaps: every fact a downstream run would need that Fields 2 to 4 do not establish, listed one per line. Each line is marked GUESS where a working guess is offered, with the guess and the thin basis it rests on stated, or GAP where no honest guess can be offered. Each line also states what would confirm it. A guess is never written in Fields 2 to 4, and a guess is never restated as a fact anywhere in the sheet.
 Field 6 Contradictions: every place where two sources, or a source and the reader's own description, say different things about the same point. Both sides are stated, each with its source. The contradiction is reported, never resolved by picking a side, and the point it touches is also listed in Field 5 as unconfirmed.
 Field 7 Readiness: one of exactly three verdicts, with the reason in at most three lines. ENOUGH TO RUN: name, location, and trade are given, Field 2 carries sourced facts, and at least two of Fields 2, 3, and 4 carry sourced facts. ENOUGH TO RUN WITH GUESSES MARKED: name, location, and trade are given, but Field 2 carries no sourced fact, or only one of Fields 2, 3, and 4 carries sourced facts, or a contradiction in Field 6 touches the problem the reader named. TOO THIN TO RUN: name, location, or trade is missing, or none of Fields 2, 3, and 4 carries any sourced fact; the sheet is still delivered, and this field names the single smallest gathering step that would lift it.
-Field 8 Handoff: which fields the front door (FW-JO-027) and any framework skill may consume directly as facts (Fields 2 to 4 only), which lines they must treat as unconfirmed (Fields 5 and 6), and the readiness verdict repeated exactly as in Field 7. No new fact, guess, or verdict is introduced here.
+Field 8 Handoff: which fields the front door (little-data-intake) and any framework skill may consume directly as facts (Fields 2 to 4 only), which lines they must treat as unconfirmed (Fields 5 and 6), and the readiness verdict repeated exactly as in Field 7. No new fact, guess, or verdict is introduced here.
 Plain explanation block: after Field 8, a separate bounded block in exactly this order: 結論, なぜ, 次にやること (up to 3, this week, each an observation or a gathering step only), スタッフへの伝え方. The block is explanatory and is not the procedure's own content; it adds no fact, number, cause, or promised outcome the fields do not state.
 Credit line: the last element of every output is the exact credit line below.
 出典：AID「Little-Data Intake（少ない情報からの入口調査）」AID 内製手順（2026年）。本スキルは AID の内製手順であり、外部の著者の理論ではない。
@@ -43,7 +54,7 @@ LD7 Is the credit line exact and last, and do the reader layers claim no more th
 Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
 
 ## F5 Exclusions (named, from the Master section 13.3)
-Any measurement of results, before and after test, or decision rule about a change (FW-MEA-023's work, a separate skill); any strategy, positioning, plan, or execution choice; any diagnosis of the cause of the reader's problem; any fact without a stated source in Fields 2 to 4; any invented search word or search count; any competitor claim beyond what is visibly shown; any contradiction resolved by picking a side; any external author's framework, method, or wording presented as this procedure's basis; any real business's data fetched for a judging case output.
+Any measurement of results, before and after test, or decision rule about a change (little-data-intake's work, a separate skill); any strategy, positioning, plan, or execution choice; any diagnosis of the cause of the reader's problem; any fact without a stated source in Fields 2 to 4; any invented search word or search count; any competitor claim beyond what is visibly shown; any contradiction resolved by picking a side; any external author's framework, method, or wording presented as this procedure's basis; any real business's data fetched for a judging case output.
 
 ## F6 No additions rule
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs beyond Field 8 itself, no tactic or execution brief in front of or instead of the fact sheet.
@@ -81,7 +92,7 @@ Fix the input (name, location, trade, the problem in the reader's own words). Op
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-024` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `little-data-intake` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Little-data intake / 少ない情報からの入口調査

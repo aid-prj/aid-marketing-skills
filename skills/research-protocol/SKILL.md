@@ -10,13 +10,25 @@ description: "Decide what to research for one marketing decision, find the evide
 - FW ID: MT-002
 - Framework name: Research protocol (K02)
 - Author credit, exact form: Method: Research protocol (K02), from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-02.
-- Skill version: v0.1.2
+- Skill version: v0.1.3
 - Master: MT-002 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
 - Source pin: references/originals/kikaku/02_Research_Protocol.md in the installed Marketer, read in full, plus Methods Index row TT-02 and its extraction.
 - Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. No research is claimed where tools or sources were unavailable. The companion text 08_Marketing_Foundation.md is not held and is never quoted or paraphrased as content.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Research protocol (K02)** (`research-protocol`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -118,5 +130,11 @@ Placement; external first; kill permission; chain and weak links; foundation bef
 - MT-001 (TT-01) carries the four classes as a standalone method with its own ledger and status output. This skill uses the same classes inside its evidence field only, per exclusion 1. No conflict is open.
 - 08_Marketing_Foundation.md is not held. The foundation step rests on the protocol's own paragraph only.
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`evidence-and-customer-bank.md`):** Append verified research findings, customer quotes, and source dates to `evidence-and-customer-bank.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `evidence-and-customer-bank.md` when present. When new relevant input arrives, detect the delta against the loaded `evidence-and-customer-bank.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
 ## Changelog
+- v0.1.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`evidence-and-customer-bank.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1.0, 2026-12-20: built from Master v1.0.

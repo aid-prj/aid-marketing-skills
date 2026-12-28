@@ -1,7 +1,6 @@
 ---
 name: rossiter-percy-grid
-legacy_id: FW-CB-002
-version: "0.1.5"
+version: "0.1.6"
 description: "Place one purchase on the Rossiter-Percy grid (awareness objective, involvement, positive or negative motive) and get the tactics that fit that quadrant. Use when choosing ad tactics by why people buy. It is the grid only, not the authors' full planning model."
 ---
 
@@ -9,7 +8,7 @@ description: "Place one purchase on the Rossiter-Percy grid (awareness objective
 
 ## F1 Header block
 
-FW ID: FW-CB-002 | Framework: Rossiter-Percy Grid | Author credit: Rossiter, Percy and Donovan (1991), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-002 Master v1.1 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: rossiter-percy-grid | Framework: Rossiter-Percy Grid | Author credit: Rossiter, Percy and Donovan (1991), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: rossiter-percy-grid Master v1.1 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the quadrant placement specified at F3 with its findings, quadrant strategy, audience type, ruled out line and hold line. The Master limits the framework to the grid only, not the authors' full five-step advertising planning model. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the placement rests on. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - The 1991 paper itself is not held. No rule in this skill is presented as the authors' verbatim words, and no page locator is claimed beyond the p.16 definitions carried through S1, marked as carried through a secondary source.
 - Evidence labels: [P] secondary material, [I] interpretation, [AID] local design. Absent evidence is written "not supplied", never filled in.
 - The FCB Grid, the 1997 textbook version and the Rossiter-Percy-Bellman 2005 revision are not sources for this skill (Master section 13.3).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Rossiter-Percy Grid** (`rossiter-percy-grid`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Place one purchase on the Rossiter-Percy grid (awareness objective, involvement, positive or negative motive) and get the tactics that fit that quadrant. Use when choosing ad...):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -145,9 +156,9 @@ Working rules that bind every run:
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CB-002, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+- v0.1.0 (2026-12-20): first compiled skill for rossiter-percy-grid, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
-Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CB-002 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+Fix note, 2026-12-21 (governing reader order pass): this version follows rossiter-percy-grid Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
 ---
 
 ## Version note (2026-12-27)
@@ -156,7 +167,7 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CB-0
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `rossiter-percy-grid` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Rossiter-Percy grid / ロシター・パーシー・グリッド

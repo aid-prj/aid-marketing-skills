@@ -1,7 +1,6 @@
 ---
 name: playing-to-win
-legacy_id: FW-SC-002
-version: "0.5.1"
+version: "0.5.3"
 description: "Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a business must choose a market and a way to win in it."
 ---
 
@@ -9,11 +8,11 @@ description: "Make one strategy choice through five linked questions, after A. G
 
 ## F1 Header block
 
-- FW ID: FW-SC-002
+- Canonical slug: playing-to-win
 - Framework name: Playing to Win (the Strategy Choice Cascade)
 - Author credit: A. G. Lafley and Roger L. Martin, Playing to Win: How Strategy Really Works (Harvard Business Review Press, 2013)
 - Skill version: 0.5.1 (2026-12-26, working draft. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
-- Master: FW-SC-002 Master v1.1 (settled 2026-12-20)
+- Master: playing-to-win Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one scoped competitive decision and produce one strategy choice record: five integrated choices (Winning Aspiration, Where to Play, How to Win, Must-Have Capabilities, Enabling Management Systems) with their evidence trail, fact sheet and decision status, in the output specification of F3, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
@@ -23,10 +22,22 @@ description: "Make one strategy choice through five linked questions, after A. G
 - Every sourced rule carries its locator (Master section). Evidence absent from the Master is written "not supplied", never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Edition discipline: the 2025 expanded edition is excluded from the pin; Martin 2026 material is lineage [P], never backdated to 2013; secondary material is never presented as the authors' verbatim words and never carries a page cite; published Japanese equivalents of the choice names are unverified, so outputs use the English element names and plain-language Japanese explanations. v0.5.0 changes this for the reader-facing record: the five choices are headed by plain Japanese everyday labels, with the English name in brackets, because the English abbreviations were unexplained jargon for a solo owner. These labels are AID's everyday wording, not claimed as published Japanese translations.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Playing to Win (戦略の5つの選択)** (`playing-to-win`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 === OUTPUT SPECIFICATION BEGINS ===
-## Output specification (FW-SC-002 Playing to Win)
+## Output specification (playing-to-win Playing to Win)
 
 A finished output is one strategy choice record for one named scope. It contains the fields below, in this order. A provisional record may contain unknowns, visibly marked; a decision-ready record may not hide a decisive unknown. All contract and scoring fields are AID design [AID]; the five choice fields are the framework's own, in the Master's order (EL1 to EL5).
 
@@ -43,7 +54,7 @@ A finished output is one strategy choice record for one named scope. It contains
 11. Fact sheet (claim gate): a table of Claim ID | Supporting source or case evidence | Locator | Date/scope | Last checked. "Not verified" is used when verification did not occur. Facts and proposed choices remain separate. Unsupported ideas go under "What would have to be true", naming the observable evidence required and the affected decision; this is not a disguised factual assertion. Dependent commitments are withheld when decisive evidence is missing; supported unaffected fields are retained.
 12. Decision trail (kept with the record, in separate notes): alternative configurations considered, dated observations, why evidence was accepted, confidence, dissent, edge checks E1-E8, and the reversal observation. A missing source is never replaced by eloquent reasoning.
 13. Credit line: the last line of the output is exactly this line:
-Framework: Playing to Win, A. G. Lafley and Roger L. Martin (2013). Source status: the 2013 book text is not held; this output rests on FW-SC-002 Master v1.0 and its marked [secondary] and [P] layers.
+Framework: Playing to Win, A. G. Lafley and Roger L. Martin (2013). Source status: the 2013 book text is not held; this output rests on playing-to-win Master v1.0 and its marked [secondary] and [P] layers.
 
 Additions of v0.5.0 (AID design, not part of the Master text; they add content inside the fields above and never remove or reorder a field):
 
@@ -156,9 +167,17 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 EL1 Winning Aspiration: the scoped result that counts as winning, as one testable statement plus a metric hypothesis. EL2 Where to Play: the included and excluded markets, customers, offering, channels and activity boundary. EL3 How to Win: the conditional proposition for why the specified buyers would choose this configuration over the relevant alternatives. EL4 Must-Have Capabilities: what the organization must be able to do repeatedly, with current state, gaps, owner and lead time. EL5 Enabling Management Systems: the mechanisms, owners, cadence and observations that sustain and test the capabilities. The five are one configuration: changing any field reopens the fit of the others (Master section 6, edges E1-E8).
 
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`strategy-and-target-lock.md`):** Save the locked Playing to Win choice cascade (winning aspiration, where to play, how to win, capabilities, and management systems) to `strategy-and-target-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `strategy-and-target-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `strategy-and-target-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.
+
 ## Changelog
 
-- v0.4.0 (2026-12-20): first skill built against a Master of record (FW-SC-002 Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [AID] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.5.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`strategy-and-target-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
+- v0.4.0 (2026-12-20): first skill built against a Master of record (playing-to-win Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [AID] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
 ## Amendment 2026-12-26 (v0.5.0 working draft: plain labels, partner economics, showpiece product)
@@ -170,7 +189,7 @@ Gaps fixed:
 2. The skill never asked what a shop, venue or other partner earns. The deciding fact in the sparkling drink test, the restaurant's profit per table, only appeared because the tester supplied it. Addition P makes that check mandatory when selling through intermediaries.
 3. The skill had no way to treat a prestige showpiece product. Addition S separates the showpiece's job (credibility) from the workhorse product that brings volume.
 
-The credit line still names FW-SC-002 Master v1.0, as the Master prescribes; it was left character exact.
+The credit line still names playing-to-win Master v1.0, as the Master prescribes; it was left character exact.
 
 Status: self-run simulated smoke test only. Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.
 ---
@@ -181,7 +200,7 @@ Status: self-run simulated smoke test only. Not judged for fidelity, not run col
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `playing-to-win` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Playing to Win / Playing to Win（戦略の5つの選択）

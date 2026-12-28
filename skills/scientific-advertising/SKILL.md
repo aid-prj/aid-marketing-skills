@@ -1,24 +1,35 @@
 ---
 name: scientific-advertising
-legacy_id: FW-CB-017
-version: "0.1.4"
-description: "Write or check one sales message by Claude C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct response ads, mail and sales pages."
+version: "0.1.5"
+description: "Write or check one sales message by writing AI assistant C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct response ads, mail and sales pages."
 ---
 
 # Scientific Advertising
 
 ## F1 Header block
 
-FW ID: FW-CB-017 | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: Claude C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-017 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: scientific-advertising | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: writing AI assistant C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: scientific-advertising Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Scientific Advertising output specified at F3 with its reader and sale task, reason-why claim set, headline audit, full story check, service and offer, specificity audit, test plan and hold line. The Master limits the framework to one message for one reader and its keyed test. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-- Pin: Claude C. Hopkins, Scientific Advertising (1923, Lord & Thomas), held primary retrieved by the title-plus-pdf route and verified genuine (title page, copyright line 1923 Lord & Thomas, readable text layer, 21 chapters in the original order, reprint pagination p.5 to p.77). Rules are pinned by chapter: ch.1 (laws from traced tests), ch.2 (salesmanship in print), ch.3 (offer service), ch.4 (mail order measurement), ch.5 (headlines), ch.6 (psychology, supporting), ch.7 (being specific), ch.8 (tell your full story), ch.11 (information), ch.12 (strategy, supporting), ch.13 (samples), ch.15 (test campaigns).
+- Pin: writing AI assistant C. Hopkins, Scientific Advertising (1923, Lord & Thomas), held primary retrieved by the title-plus-pdf route and verified genuine (title page, copyright line 1923 Lord & Thomas, readable text layer, 21 chapters in the original order, reprint pagination p.5 to p.77). Rules are pinned by chapter: ch.1 (laws from traced tests), ch.2 (salesmanship in print), ch.3 (offer service), ch.4 (mail order measurement), ch.5 (headlines), ch.6 (psychology, supporting), ch.7 (being specific), ch.8 (tell your full story), ch.11 (information), ch.12 (strategy, supporting), ch.13 (samples), ch.15 (test campaigns).
 - The retrieved copy is a modern reprint (RWP Group imprint). Its imprint matter is not Hopkins and is never used. No introduction or commentary by a later editor is present in the copy, and none is used. No other Hopkins work is a source for this skill.
 - Evidence labels: [A] held primary, [I] interpretation, [AID] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied", never filled in.
 - Paraphrase rule: this skill paraphrases Hopkins. Short chapter anchored phrases may be used to name a rule; no passage is presented as a long verbatim quotation.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Scientific Advertising** (`scientific-advertising`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write or check one sales message by writing AI assistant C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct...):
+
+1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
+2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
+3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
+4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -32,7 +43,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 7. Test plan: before any large spend, the small test that will be run first, stating (a) the keying, the coupon, code, or other mark that traces each reply or sale back to this exact message; (b) the one thing being tested, with everything else held the same; (c) the measure, cost per reply and cost per sale where the case supplies prices, otherwise the reply and sale counts to be recorded; (d) the decision rule, what result would make the message the one to scale, change, or drop, and when the result will be read. A plan that changes two or more things at once, or that cannot trace its replies, is marked as failing this item.
 8. Hold and unresolved line: every item whose evidence is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An output with no specific fact under its main claim, or with no traceable test plan, is a hold for scaling, even where the message itself may be drafted.
 出典行：最後に次の1行をそのまま書く。
-出典：『Scientific Advertising』（Claude C. Hopkins、1923年、Lord & Thomas刊）。原典に基づく。
+出典：『Scientific Advertising』（writing AI assistant C. Hopkins、1923年、Lord & Thomas刊）。原典に基づく。
 <!-- END OUTPUT SPEC -->
 
 The items are produced in the block's order: the reader and sale task; the reason-why claim set; the headline audit; the full story check; the service and offer; the specificity audit; the test plan; the hold and unresolved line; and the credit line as the output's last element, character exact.
@@ -141,7 +152,7 @@ Missing or conflicting input produces a not supplied mark and a provisional outp
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CB-017, from Master v1.0 under the prevention pack including section F plain-layer rules, section G shape gate and the F4 amendment (self-check run and recorded with the build, never shown in an output).
+- v0.1.0 (2026-12-20): first compiled skill for scientific-advertising, from Master v1.0 under the prevention pack including section F plain-layer rules, section G shape gate and the F4 amendment (self-check run and recorded with the build, never shown in an output).
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -152,7 +163,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-017` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `scientific-advertising` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Scientific Advertising / 科学的広告法

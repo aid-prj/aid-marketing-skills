@@ -1,19 +1,30 @@
 ---
 name: empathy-map
-legacy_id: FW-TI-020
-version: "0.1.5"
+version: "0.1.6"
 description: "Put what one person says, does, thinks and feels in one situation on a page, after Dave Gray, with facts apart from guesses. Use to share an understanding of a customer quickly."
 ---
 
 # Empathy Map
 
 ## F1 Header block
-FW ID: FW-TI-020 | Framework: Empathy Map, created by Dave Gray (XPLANE) | Author credit: Dave Gray, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-TI-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 form, following the built sibling template of the same TI family
+Canonical slug: empathy-map | Framework: Empathy Map, created by Dave Gray (XPLANE) | Author credit: Dave Gray, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: empathy-map Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 form, following the built sibling template of the same TI family
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Dave Gray is held in this line. The basis is the Nielsen Norman Group method article (Gibbons, 2018) and reports of Gray's 2017 Empathy Map Canvas that agree on the core, read on 2026-12-20 and recorded in source-gate.md. Every framework element in this skill is SECONDARY, no element is presented as Gray's verbatim words, and no run contains a quotation attributed to Gray.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shared knowledge picture for one person or one narrow segment in one situation: verbatim Says, observed Does, Thinks and Feels marked as inference with their basis, pains and gains drawn from those entries, the contradictions and blanks, and the next research. It does not fill quadrants from impressions, does not mix segments, does not import pains or gains from an offer, and does not decide an offer, price, message, or campaign, or predict the person's behavior; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the material gathering and entry checking the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc was a blank template and its Sources subfolder was empty). Dave Gray's Gamestorming (2010) and the Empathy Map Canvas (2017) are cited as lineage only; neither was read first hand in this line and no page in either is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. No numeric rule for the method is supplied by the basis, and no run states one; counts in a run are counts of the case material itself and nothing else.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Empathy Map** (`empathy-map`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Put what one person says, does, thinks and feels in one situation on a page, after Dave Gray, with facts apart from guesses. Use to share an understanding of a customer quickly):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -97,7 +108,7 @@ Bumped from v0.1.2 to v0.1.3. Removed the reference to a sibling skill ID that i
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-020` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `empathy-map` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Empathy map / 共感マップ

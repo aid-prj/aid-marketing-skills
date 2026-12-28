@@ -1,7 +1,6 @@
 ---
 name: webb-young-idea-technique
-legacy_id: FW-BI-001
-version: "0.1.4"
+version: "0.1.5"
 description: "Produce one idea for one stated problem with James Webb Young's five steps in order: gather, digest, let it rest, the idea arrives, shape it for use. Use when someone is stuck for an advertising or business idea and wants a step-by-step way to get one."
 ---
 
@@ -9,7 +8,7 @@ description: "Produce one idea for one stated problem with James Webb Young's fi
 
 ## F1 Header block
 
-FW ID: FW-BI-001 | Framework: A Technique for Producing Ideas | Author credit: James Webb Young, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-BI-001 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: webb-young-idea-technique | Framework: A Technique for Producing Ideas | Author credit: James Webb Young, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: webb-young-idea-technique Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the idea-producing run record specified at F3. The Master limits the framework to producing one idea for one stated problem by the five steps in definite order. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as the next step of the process itself. There is no other addition layer in this skill.
 
@@ -19,6 +18,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Locators are chapter and section names only. Printed page numbers are not present in the held PDF's text layer and are never claimed.
 - Evidence labels: [A] the held book, [C] an author case inside the book, [I] interpretation, [P] named practitioner material, [AID] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - The skill never writes an idea into a step 4 record that the case does not supply. A candidate combination from step 2 stays in step 2 as a partial idea.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Webb Young, A Technique for Producing Ideas** (`webb-young-idea-technique`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Produce one idea for one stated problem with James Webb Young's five steps in order: gather, digest, let it rest, the idea arrives, shape it for use. Use when someone is stuck...):
+
+1. **Verified unmet customer job or friction evidence**: Primary customer interviews, observational notes, support logs, or workarounds proving the problem is real and recurring (dated within 6 months).
+2. **Current solution landscape and patent/market white-space scan**: Dated audit of existing market solutions, substitutes, and why current options fall short (dated within 90 days).
+3. **Technical, operational, and commercial feasibility boundaries**: Confirmed build/delivery capabilities, regulatory limits, and target unit-economics range (dated within 90 days).
+4. **Concept selection and validation criteria**: Pre-agreed evaluation criteria and downstream test method (such as pretotype or concept test) before committing build budget (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -137,7 +148,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-BI-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `webb-young-idea-technique` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** A Technique for Producing Ideas / アイデアのつくり方

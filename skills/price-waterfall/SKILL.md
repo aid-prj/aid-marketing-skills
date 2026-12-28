@@ -1,7 +1,7 @@
 ---
 name: price-waterfall
 legacy_id: price-waterfall
-version: "0.1.6"
+version: "0.1.7"
 description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
 ---
 
@@ -16,6 +16,18 @@ description: "Trace what is really left of the list price after discounts, rebat
 ## What this skill does
 
 Given one product and a stated period of its transactions, it builds the price waterfall from the transaction records: list price, invoice price, and pocket price, with every on-invoice and off-invoice element named and traced; it reads the pocket price band across transactions; where product costs or the cost to serve vary by account, it continues to the pocket margin; and it produces the fix order for the leak elements, ending with the prescribed credit line. Where an off-invoice record is missing, the output states the pocket price as not yet computable, names the missing elements, and designs the record keeping fix instead of estimating. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (pulling the records, checking an element against its rule, recomputing the waterfall next period).
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Price Waterfall** (`price-waterfall`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin):
+
+1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
+2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
+3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
+4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
 

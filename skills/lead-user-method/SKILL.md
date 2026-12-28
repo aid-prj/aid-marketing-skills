@@ -1,19 +1,30 @@
 ---
 name: lead-user-method
-legacy_id: FW-TI-022
-version: "0.1.4"
+version: "0.1.5"
 description: "Find people who are ahead of a trend and already solve the problem for themselves, after Eric von Hippel, and develop ideas with them. Use when looking for new product ideas outside the company."
 ---
 
 # Lead-user research / Lead User Method
 
 ## F1 Header block
-FW ID: FW-TI-022 | Framework: Lead User Method, developed by Eric von Hippel | Author credit: Eric von Hippel, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-022 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: lead-user-method | Framework: Lead User Method, developed by Eric von Hippel | Author credit: Eric von Hippel, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: lead-user-method Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: PRIMARY method paper held and read [A]: Herstatt and von Hippel (1992), "Developing New Product Concepts Via the Lead User Method: A Case Study in a 'Low Tech' Field", Journal of Product Innovation Management 1992;9: 213-221, read first hand in full on 2026-12-20 and recorded in source-gate.md. Cross-checks: Wikipedia "Lead user" and a 2022 systematic review, both read 2026-12-20. Elements resting only on the secondary records (the handbook phase names, pyramiding as a named search technique, analogue markets) are marked [secondary] in the Master and are never presented as the [A] paper's words. Von Hippel (1986) and (1988) are lineage only: neither was read first hand, and no run quotes them or claims a page in them.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a lead user study record for one named field and named trend: the trend with its basis, the two lead user characteristics made judgeable, the screening record with per-person evidence, the need and solution data, the concepts developed jointly, and the typical-user test result or its honest 未実施 mark. It does not certify users on enthusiasm or expertise, does not forecast sales, does not set prices, and does not decide a launch; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the trend naming, screening, data collection, and typical-user testing the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: [A] basis as recorded in source-gate.md (Herstatt and von Hippel 1992 read in full; the custody research Doc for this line was a blank template with no study done, and supplied no framework content). Evidence labels: [A] a pinned primary source, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary material is marked [secondary] wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No expected rate for lead users, no success rate, and no sales figure for the method is supplied by the held basis, and no run states one; counts in a run are counts of the case material itself (candidates, certified lead users, test respondents) and nothing else.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Lead-user research / Lead User Method** (`lead-user-method`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find people who are ahead of a trend and already solve the problem for themselves, after Eric von Hippel, and develop ideas with them. Use when looking for new product ideas...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ Name the search field and the goal with the decider, and form the project team f
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-022` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `lead-user-method` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Lead user method / リードユーザー法

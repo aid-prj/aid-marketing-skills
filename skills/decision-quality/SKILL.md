@@ -1,24 +1,35 @@
 ---
 name: decision-quality
-legacy_id: FW-DM-021
-version: "0.1.4"
-description: "Build a good decision through the six links of decision quality: frame, options, information, values, reasoning and commitment. Use while making an important choice. To check a decision that is about to be signed, use FW-SC-020."
+version: "0.1.5"
+description: "Build a good decision through the six links of decision quality: frame, options, information, values, reasoning and commitment. Use while making an important choice. To check a decision that is about to be signed, use decision-quality."
 ---
 
 # Decision Quality
 
 ## F1. Header block
 
-- FW ID: FW-DM-021
+- Canonical slug: decision-quality
 - Framework: Decision Quality, Carl Spetzler, Hannah Winter, and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions (Wiley, 2016); developed in practice by Strategic Decisions Group.
 - Skill version: v0.1.4 (2026-12-20)
-- Master: FW-DM-021 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
+- Master: decision-quality Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
 - Exact source: Decision Quality (Wiley, 2016), verified through the publisher companion PDF pages listed in Master section Source gate record, plus the authors' ChangeThis summary (2016). Evidence labels: [A] the pinned book pages; [A2] the authors' summary; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
 - Locators: printed book pages from the companion PDF. Coverage HOLD for unretrieved passages: Master section 13.2.
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Decision Quality** (`decision-quality`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build a good decision through the six links of decision quality: frame, options, information, values, reasoning and commitment. Use while making an important choice. To check a...):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
@@ -45,8 +56,8 @@ The Master's runtime self-check list (Master section 13.1, 10 items) is run at t
 
 ## F5. Exclusions (named, from Master section 13.3)
 
-- PrOACT (FW-DM-017): not imported; no consequences table, no even swaps as output items.
-- Value-Focused Thinking (FW-DM-016): not imported; values are one link of six, never the driver structure of the whole output.
+- PrOACT (decision-quality): not imported; no consequences table, no even swaps as output items.
+- Value-Focused Thinking (decision-quality): not imported; values are one link of six, never the driver structure of the whole output.
 - Weighted scoring, averaged percentages, and ranking formulas: never used to pass a decision.
 - Decision trees and expected value as required techniques: never required, and no probability is invented to feed one.
 - Outcome-based judging: a later result never changes a link rating.
@@ -90,7 +101,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-021` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `decision-quality` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Decision Quality (six links) / 意思決定の質（6つの輪）

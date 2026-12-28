@@ -2,7 +2,7 @@
 name: validate-before-building
 legacy_id: SK-EX-VALIDATE-FIRST
 description: "Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and discovery-synthesis-and-validation pre-registered PASS/KILL commitment thresholds."
-version: "1.0.1"
+version: "1.0.2"
 ---
 
 # Validate Before Building (Sell via PDF, Test via Landing Page)
@@ -11,14 +11,14 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 ## F1 Header block
 
-- FW ID: SK-EX-VALIDATE-FIRST
+- FW ID: this skill
 - Framework name: Validate Before Building (Sell via PDF, Test via Landing Page). Japanese working name: 作る前に売って確かめる（PDFで売り、LPで測る）.
 - Author credit: AID only, in the exact credit line at F3.
 - Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer a reader is about to build a product, service system, or shop setup around, run the source's two validation moves in the source's order (sell the offer as a simple PDF proposal to real prospects; put up a simple landing page and measure genuine inquiry and sign-up demand), and produce the run record of F3, so the build decision rests on measured willingness to buy.
-- Scope statement: the pre-build validation only. Not the build itself, not the first-customer acquisition after a validated launch (the row's founder-led first customers line, SK-EX-FIRST-CUSTOMERS), and not a full launch plan (the row's launch prompt line, SK-EX-LAUNCH-PROMPT).
+- Scope statement: the pre-build validation only. Not the build itself, not the first-customer acquisition after a validated launch (the row's founder-led first customers line, this skill), and not a full launch plan (the row's launch prompt line, this skill).
 - Disposition of the other Row 13 entries: the build queue names no survivor or fold ruling inside Row 13 (its sections 2C and 2D name no Row 13 cluster or silo pair); the three entries are distinct sub-jobs and each converts separately. Q13-02 (founder-led first customers) and Q13-03 (the 10-part launch prompt) each build as their own line in this folder, and neither is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -45,6 +45,18 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 Drops, with reasons: none. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried beyond what the caution already states.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Validate Before Building (Sell via PDF, Test via Landing Page)** (`validate-before-building`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and discovery-synthesis-and-validation...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -61,7 +73,7 @@ Field 4. The validation reading. What the two moves together show about willingn
 Field 5. Hold and open line. Every move not performed, every count not yet in, and the run's state. No sales result, inquiry volume, or success is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-VALIDATE-FIRST 作る前に売って確かめる」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2025-04-24、保存161件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「this skill 作る前に売って確かめる」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2025-04-24、保存161件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

@@ -3,7 +3,7 @@ name: ficc-strategy-quadrant
 legacy_id: ficc-strategy-quadrant
 description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
 metadata:
-  version: "1.3.10"
+  version: "1.3.12"
 ---
 
 # FICC Strategy Quadrant (戦略クアドラント)
@@ -11,6 +11,7 @@ metadata:
 ## Changelog
 
 
+- v1.3.12 (2026-12-29): Added Canonical Living-Doc Exit Save (`strategy-and-target-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v1.3.10 (2026-12-28): Applied Chain C1 V4 Round 3 final polish (`UX-C1-RV-005`, `R3-D5-001`, `R2-M-003`): folded in the Stage 0 routing from v1.3.8 on the root-problem strategy branch (Neighbour routing pre-entry note, Neighbour routing upstream wording, Inputs rule against inventing a provisional diagnosis to bypass Pre-Stage 0, Stage 0, or the Stage 0-to-1 Market Reality Bridge, and Step 0 upstream wording) while keeping the v1.3.9 plain-Japanese audit tables, verdict block, Dual-Layer Display Rule, and optional metadata footer, so the two divergent lines merge without losing either side; added a tagged provisional slide skeleton option (`【仮スライド骨子・要裏付け】`) in the Hand-off Contract, emitted beside the provisional text preview for same-day slide requests, with formal slide production still gated and the validated handoff to `corporate-slide-deck-architecture-and-design`; kept `legacy_id` as the canonical slug `ficc-strategy-quadrant`, because the legacy framework ID is an internal framework ID that the document check rejects inside skill files, and that ID stays mapped only in LEGACY_ID_MAP.csv, which is unchanged. Version set to 1.3.10 so it stays above both v1.3.8 and v1.3.9. All 13 mandatory sections, audit content, and verdict meanings unchanged.
 - v1.3.9 (2026-12-28): Applied Chain C1 V4 Round 2 polish (`R2-M-003`, `UX-C1-RV-003` residual): restored the `legacy_id` frontmatter field as the canonical slug `ficc-strategy-quadrant` (the legacy framework ID stays mapped only in LEGACY_ID_MAP.csv, which is unchanged); added the Dual-Layer Display Rule; rendered the column headers, row labels, invariant questions, and section 8 verdict block of the three mandatory audit tables in plain Japanese in user-facing output, with the internal codes and English labels kept only in the optional metadata footer. Version set to 1.3.9 so this polish stays above the divergent v1.3.8 on the root-problem strategy branch at merge. All 13 mandatory sections, audit content, and verdict meanings unchanged.
 - v1.3.7 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-003`): replaced the coded mandatory audit headings of sections 5, 6, and 7 with plain-Japanese user-facing headings (つながりの点検, 全体の前提の点検, 項目ごとの出典と主張の点検) and moved the internal audit codes to an optional metadata footer; removed the internal framework ID from frontmatter and the terminal gate.
@@ -20,6 +21,18 @@ metadata:
 - v1.3.0 (2026-12-20): Rebuilt from the canonical base (v1.2.0 text) with the Gate 1 fixes applied: the Mandatory Output Format restored to the base's 13 sections in the base's exact order, with the Required Verdict Block back at section 8; the verdict labels carried word for word ("PROVISIONALLY COHERENT：COMMIT WITH CONDITIONS / COHERENT：READY TO EXECUTE / HOLD：DECISIVE GAP OR OWNER CONFLICT"); the Scope/Horizon row restored in the Per-Field Source-and-Claims Audit (section 7), so the audit covers Scope, P, C, R, B, T; the verdict block's strongest-link element restored per SC-4 (verdict, strongest link, weakest link, confidence, reopening trigger); the ヨルノマメ worked example restored in full, including Error 1, Error 2, and the corrected loop. Version bumped from 1.2.0. Nothing from the base dropped or condensed.
 
 From a brand's diagnosis, build its marketing strategy as one connected set of choices (where its sales growth will come from, what lets the brand deliver better than those alternatives and cannot be copied by them, what the brand offers customers, and which customers to win, defined by the 欲求 (desire) that offer stimulates), with each choice following from the last and the whole checked for gaps: a strategy-building job (decision), not a diagnosis.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **FICC Strategy Quadrant (戦略クアドラント)** (`ficc-strategy-quadrant`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth,...):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## Job
 
@@ -434,3 +447,10 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Canonical Living-Doc Exit Save and Delta-Update Contract
+
+- **Exit save (`strategy-and-target-lock.md`):** Save the locked Strategy Quadrant (purpose, growth source, unique function/resource, benefit, and target desire) to `strategy-and-target-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
+- **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `strategy-and-target-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `strategy-and-target-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+
+Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.

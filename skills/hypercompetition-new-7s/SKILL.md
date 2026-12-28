@@ -1,19 +1,30 @@
 ---
 name: hypercompetition-new-7s
-legacy_id: FW-SC-031
-version: "0.1.5"
+version: "0.1.6"
 description: "Plan a series of short-lived advantages in a fast-moving market, after Richard A. D'Aveni's new 7S. Use when rivals copy everything within months."
 ---
 
 # Hypercompetition (new 7S)
 
 ## F1 Header block
-FW ID: FW-SC-031 | Framework: Hypercompetition (new 7S), Richard A. D'Aveni | Author credit: Richard A. D'Aveni, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-SC-031 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: hypercompetition-new-7s | Framework: Hypercompetition (new 7S), Richard A. D'Aveni | Author credit: Richard A. D'Aveni, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: hypercompetition-new-7s Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary is held. The basis is the publisher record of Richard A. D'Aveni, Hypercompetition: Managing the Dynamics of Strategic Maneuvering (Free Press, 1994; ISBN 9780029069387), cross-checked against independent secondary sources (the Encyclopedia of Abstractions entry on D'Aveni's New 7S Framework; Think Insights, Sridharan 2017; Zufan and Chladkova, MPRA Paper No. 33653, 2011), all read 2026-12-20 and recorded in source-gate-v2.md. Every framework element in this skill is secondary in basis; nothing is presented as the author's verbatim words, no quotation is used, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a hypercompetition diagnosis and disruption sequence design for one firm in one named market, specified at F3. It diagnoses the four arenas on evidence, designs moves using the New 7S elements on capabilities the firm actually holds, and chains each advantage to its next seed. It does not produce a defence plan for the current advantage as the strategy, does not diagnose the firm's internal organisation, does not execute alliances, acquisitions, or product launches, and never designs an unlawful or deceptive move. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the diagnosis checks, observations, and sequence steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: SECONDARY basis as stated at F1; the book itself is not held and its text is a HOLD (Master section 13.2). Evidence labels: [A] a held primary (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [S] secondary source material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, advantage duration, or effect size is supplied by the basis, and no run states one; counts in a run come only from the case facts. Direct quotes: none are used in this skill or its outputs.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Hypercompetition (new 7S)** (`hypercompetition-new-7s`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan a series of short-lived advantages in a fast-moving market, after Richard A. D'Aveni's new 7S. Use when rivals copy everything within months):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the Slow-market mode (Master v1.1 amendment, an AID extension [AID], 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-031` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `hypercompetition-new-7s` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Hypercompetition (the new 7S) / ハイパーコンペティション（新しい7S）

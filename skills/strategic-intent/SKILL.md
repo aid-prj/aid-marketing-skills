@@ -1,19 +1,30 @@
 ---
 name: strategic-intent
-legacy_id: FW-SC-029
-version: "0.1.5"
+version: "0.1.6"
 description: "Write a long-term ambition that stretches the organisation and the steps toward it, after Gary Hamel and C. K. Prahalad. Use when goals only follow last year's results."
 ---
 
 # Strategic Intent
 
 ## F1 Header block
-FW ID: FW-SC-029 | Framework: Strategic Intent | Author credit: Gary Hamel and C. K. Prahalad, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-SC-029 Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategic-intent | Framework: Strategic Intent | Author credit: Gary Hamel and C. K. Prahalad, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: strategic-intent Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Gary Hamel and C. K. Prahalad, "Strategic Intent", Harvard Business Review, May-June 1989, Reprint 89308, read first hand in full on 2026-12-20; the publisher's 2005 reissue page used only as a labelled identity cross-check [P]. No element of this skill rests on the authors' later works, which are not held and are excluded by name at F5.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an intent specification for one named organisation, specified at F3. It states the desired leadership position and its criterion, the stretch, the fixed core and the free means, the corporate challenge sequence, the competitive innovation approaches, the allocation rule, the reciprocal commitments, and the review rule. It does not trim an ambition to current resources, does not write a multi-year plan or budget, does not set portfolio decisions, and promises no outcome or date. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the naming, challenge definition, allocation, and review steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: Gary Hamel and C. K. Prahalad, "Strategic Intent", Harvard Business Review, May-June 1989, Reprint 89308; text layer of the reprint read in full 2026-12-20 (heading, authors and affiliations, journal, issue date, reprint number, and 1989 copyright line verified). Cross-check [P]: Harvard Business Review reissue page for the article (hbr.org, 2005), read 2026-12-20, identity and four techniques list only. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only number the framework itself supplies is the 10- to 20-year horizon; every other number in a run comes only from the case facts. The authors' case numbers (Komatsu's size, Canon's copier target) never transfer into a run.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Strategic Intent** (`strategic-intent`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a long-term ambition that stretches the organisation and the steps toward it, after Gary Hamel and C. K. Prahalad. Use when goals only follow last year's results):
+
+1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
+2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
+3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
+4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -86,7 +97,7 @@ v1.1 mode, the Local-field intent mode (Master v1.1 amendment, an AID extension 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-SC-029` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `strategic-intent` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Strategic intent / ストラテジック・インテント
