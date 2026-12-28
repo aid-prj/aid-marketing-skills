@@ -1,14 +1,14 @@
 ---
 name: slide-visual-qa-loop-ja
-version: "1.0.2"
+version: "1.0.3"
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Slide Visual QA Loop and Japanese Page Rhythm
 
 ## F1 Header block
-Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
-Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears AID's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`, and is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
+Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
+Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears AID's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID Japanese executive slide craft standard (2026-12-28), paired with `readable-slide-design-check` (`skills/readable-slide-design-check/SKILL.md`) and `one-page-memo` Text-First Slide Gate (`skills/one-page-memo/SKILL.md`).
@@ -109,7 +109,7 @@ Check F3, F4, F5, F6, F8, and the D sweep before handoff; record with build; a f
 No internal queue IDs, gate chatter, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Current version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
+New version beside old, never shorter. Current version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
 
 ## Procedure
 1. Lock deck scope, brand/palette, one-sentence promise, governing contrast, and image render status (Field 1).
