@@ -355,3 +355,6 @@ WF-05,workflow-media,Workflow: Media,skills/WF-05/SKILL.md,skills/workflow-media
 WF-06,workflow-launch,Workflow: Launch,skills/WF-06/SKILL.md,skills/workflow-launch/SKILL.md,workflow
 WF-07,workflow-reporting,Workflow: Reporting,skills/WF-07/SKILL.md,skills/workflow-reporting/SKILL.md,workflow
 WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workflow-iteration/SKILL.md,workflow
+SK-AI-001,marketing-ai-adoption-readiness,Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping),skills/SK-AI-001/SKILL.md,skills/marketing-ai-adoption-readiness/SKILL.md,execution skill
+SK-AI-002,corporate-ai-marketing-guidelines,Corporate AI Marketing Guidelines (Governance and Usage Rules),skills/SK-AI-002/SKILL.md,skills/corporate-ai-marketing-guidelines/SKILL.md,execution skill
+SK-AI-003,ai-output-quality-and-voice-control,AI Output Quality and Voice Control (Corporate Brand-Voice System),skills/SK-AI-003/SKILL.md,skills/ai-output-quality-and-voice-control/SKILL.md,execution skill
