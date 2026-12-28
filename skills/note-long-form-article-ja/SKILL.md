@@ -73,7 +73,7 @@ New version beside old, never shorter. Master Index not edited.
 Lock Field 1 with the `editorial-narrative-arc-ja` v1.0.0 story mode (Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative) and `japanese-note-channel` Mode 1 inputs, track-appropriate evidence grounding (completed framework run or verified corporate owned-media source facts), active brand voice contract, and two-tier Japanese title check (28 to 32 full-width SEO front-load and <=45 Note display headline); build sections in the governing order; write the full body complying strictly with the brand voice contract on bold, register, punctuation, and CTA; write the contract-compliant ending inside the body; run the rhythm and `stop-ai-slop-jp` cluster work; record lanes and comparison records; run the Field 6 value-test gate; record the Field 7 handoff to `japanese-note-channel` Mode 2 and the locked C6 editorial chain (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`).
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, skills library: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
+- Internal lifecycle and wiring check v1.0.0, skills library: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required Evidence Inputs
