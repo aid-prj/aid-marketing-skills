@@ -1,7 +1,7 @@
 ---
 name: points-of-parity-and-difference
 legacy_id: FW-POS-002
-version: "1.4.6"
+version: "1.4.7"
 description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
 ---
 
@@ -501,7 +501,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#F5F5F5` (light container fill), `#E0E0E0` (structural border/divider), `#555555` (secondary label), `#777777` (muted credit/caption)
+  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
 - **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
@@ -511,3 +511,4 @@ This self-contained design specification governs every visual deliverable (frame
 
 ## Version note (2026-12-28)
 - v1.4.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
+- v1.4.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
