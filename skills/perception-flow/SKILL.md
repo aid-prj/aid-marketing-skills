@@ -2,17 +2,17 @@
 name: perception-flow
 legacy_id: FW-JO-001
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.11"
+version: "0.2.12"
 ---
 
-# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.11
+# SKILL: FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル) v0.2.12
 
 ## F1 Header block
 
 - FW ID: FW-JO-001
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Previous: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: FW-JO-001 Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
@@ -24,6 +24,8 @@ This skill exists to produce one thing: the filled Perception Flow sheet, as an 
 The delivered sheet is a finished sheet (v0.2.7, Section T9): it states finished values and carries no 実際／設計／未確認 mark, no legend of those marks, and no 未確認, （案）, （仮説） or 未判定.
 
 The text records of F3 are the working record. They are written first and kept. They are never the deliverable, and no run ends on them. If the sheet cannot be drawn, the run reports `BLOCKED/INCOMPLETE`, names what stopped it, and claims nothing more.
+
+Downstream release (v0.2.12): the sheet delivery above is unchanged, and after it the named Step 9 reality check runs. No downstream step consumes the flow until the reality check record exists.
 
 ## F2 Source pin and evidence discipline
 
@@ -305,6 +307,7 @@ Rule 5 record, lines that conflict with this section and are left as written, sc
 6. Check the plan against invariants INV1-INV7 (Master section 6): any no or unknown is repaired or held, with the reversing observation named.
 7. Assemble the output in the F3 order, then the reader layers of F8, then run the F4 self-check in full and the F9 gate. Record the gate result with the build.
 8. Fill the locked sheet from the finished records, draw it, open the image and check it (Section T). The run is complete here and not before.
+9. Reality check (named step, v0.2.12): after the flow is drafted and its sheet is drawn, and before any downstream step consumes the flow, run the reality check of the section "Step 9. Reality check" and keep its record with the working record. The sheet delivery of step 8 is unchanged; downstream use waits for this step.
 
 ## Runtime record patterns (enforcement templates)
 
@@ -318,8 +321,78 @@ These three patterns bind the prose records the Procedure produces. They state, 
 
 EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 perception/recognition （認識／パーセプション）; EL4 perceptual stimulus （知覚刺激）; EL5 media/carrier （メディア／媒体）; EL6 KPI/checks (KPI). The book's standard-form display （図表2-6): the 枠外 frame (brand, campaign, strategy; purpose, area, target population, learning purpose) over eight states, 1 現状， 2 認知， 3 興味， 4 購入， 5 試用， 6 満足， 7 再購入， 8 発信 (terminal advocacy), with stimuli ① to ⑦ between adjacent states only.
 
+## Step 9. Reality check (named step, added in v0.2.12, 2026-12-28)
+
+**Where it sits.** After the flow is drafted and its locked sheet is drawn (Procedure steps 1 to 8), and before any downstream step consumes the flow. Downstream steps include Stage 3 of the Brand-to-Copy Chain (`tagline`, SK-TAGLINE), which reads stimulus ① and the benefit proposal, and any plan, content or copy step that takes the state or stimulus records. No downstream step consumes a Perception Flow whose reality check record is missing.
+
+**Why it is here.** Owner's standing conditional, 2026-12-28: "if it works and we get a better result, put it into the skill and chain." The first run (AID Perception Flow reality check, 2026-12-28) worked: 17 claims were extracted verbatim from AID's own Perception Flow run, and the check independently reproduced the flow's own weakest seam. Observed behaviour covered the front end (State 1 friction, State 3 doubts) and stopped at the flow's middle (the three-way comparison, the dry run, judging output against the deliverable it replaces), which stayed assumption throughout. The non-maker check of that run counted 2 claims fully confirmed, 4 partly confirmed, 11 with no signal found and 0 contradicted, and recommended folding the check in with the six changes below. Changes 1 to 3 are conditions: without them the check does not enter the skill, because a gate whose counts flatter is worse than no gate.
+
+**What the step produces.** A reality check record, kept with the run's working record. It is never the deliverable, it never changes the locked sheet, and none of its verdicts or marks appears on the delivered sheet (Section T9).
+
+### 9.1 Inputs
+
+1. The run record: the F3 working records (eight state records, seven stimulus records, the terminal State 8 contract, the reader layers ① and ③).
+2. The aligned sheet: the run's filled sheet image. When it is held, it is included among the checked artifacts, and any cell whose wording differs from the run record is checked in the sheet's wording. When it is not held, the record states that gap on its face ("aligned sheet NOT HELD; checked from the run record only") instead of silently working from the run record.
+3. The Rakko keyword ledger of record. Search figures are reused from the ledger, never re-measured. The record names the ledger it used, with its title, ID and date. If no ledger of record is held, the record says so and gives no search figure.
+4. Live public surfaces where first-person behaviour would leave a trace (for example X, note, Q&A sites, Threads), searched in the language of the target.
+
+### 9.2 Extract the claims
+
+List every distinct behavioral statement in the flow, quoted verbatim, with its flow step (state, stimulus, or reader layer). One row per distinct statement; where a later stimulus repeats the same behaviour as a state record, list the repetition inside the same row. Mark each claim as an actual-state claim or a design-target claim, as the run record marks it. A design-target claim is checked for whether the behaviour it assumes is observed anywhere, not for whether the target has been reached.
+
+### 9.3 Split claims into parts
+
+Before searching, split each claim into its parts wherever the claim joins separable behaviours or perceptions (for example a surrounding-work part and a contract-renewal part). Each part gets its own verdict. A claim with a confirmed part and an unconfirmed part is recorded as two verdicts, never flattened into one EXISTS.
+
+### 9.4 Search and record
+
+For each part, record where the signal would live, what was found with URLs and dates, and the verdict. Vendor and promotional posts are not evidence of customer behaviour; practitioner posts that sell their own builds are proxies at most and are labelled as proxies.
+
+### 9.5 Verdicts
+
+Each part gets exactly one verdict:
+
+| Verdict | When it applies |
+| --- | --- |
+| `EXISTS` | First-person or otherwise direct signals show the behaviour or perception. If the verdict rests on one source, mark it `single-source` in the table and count it as single-source in the summary. |
+| `WEAKENED BY SECONDARY EVIDENCE` | First-person signals support the part, but secondary evidence (surveys, reports, aggregate figures) weakens it. It sits between `EXISTS` and `NO SIGNAL FOUND` and is counted separately. It is not `CONTRADICTED`. |
+| `NO SIGNAL FOUND` | No trace was found on the named surfaces. This means no trace was found, not that the behaviour does not happen. |
+| `CONTRADICTED` | Found evidence points the other way on the part itself. |
+| `UNTESTABLE AT THIS STAGE` | The behaviour cannot exist yet, for example pre-launch product behaviour such as recommending a product that has not launched. Record the reason. It is marked, not hunted, and excluded from the `NO SIGNAL FOUND` count. |
+
+### 9.6 Stimulus ① copy check against the ledger's short forms
+
+Crafted situation phrases measure near zero in the ledger (in the ledger of record, 2 of 505 crafted need phrases returned any volume). As part of this step, the wording of stimulus ① and of any copy read off it is checked against the ledger's short forms: look up the short keyword forms of the situation stimulus ① names, record their volumes from the ledger, and record whether the stimulus ① wording matches a short form that carries volume or a crafted phrase that measures near zero. The finding is written in the reality check record for the downstream copy step. It does not rewrite the sheet.
+
+### 9.7 Summary, counted in parts
+
+The summary counts parts, not claims. It states:
+
+- parts checked;
+- `EXISTS`, with the number of those marked `single-source` stated beside it;
+- `WEAKENED BY SECONDARY EVIDENCE`;
+- `NO SIGNAL FOUND`, not counting untestable parts;
+- `CONTRADICTED`;
+- `UNTESTABLE AT THIS STAGE`, with reasons;
+- the aligned sheet status (held and checked, or NOT HELD with the gap stated);
+- the ledger named;
+- the stimulus ① short-form finding;
+- the weakest seam: the stretch of the flow that stands on assumption.
+
+### 9.8 Record pattern
+
+| # | Claim (quoted from the flow) | Part | Flow step | Where the signal would live | What was found, with URLs | Verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+
+One row per part. The verdict cell carries `single-source` where it applies, and the reason where the verdict is `UNTESTABLE AT THIS STAGE`.
+
+### 9.9 Gate
+
+The step is complete when the reality check record exists, every part has one verdict, the summary counts parts, and the input status (aligned sheet, ledger) is stated. The check does not block the sheet delivery, and it does not by itself change the flow. It does block downstream use: a downstream step that finds no reality check record for the flow it is about to consume stops and sends the flow back to this step. Where the record shows a weakest seam, the downstream step reads it before using the flow.
+
 ## Changelog
 
+- v0.2.12 (2026-12-28): named Step 9, Reality check, added on the owner's standing conditional of 2026-12-28 and the non-maker check of the first reality check run. Placed after the flow is drafted and its locked sheet is drawn (Procedure step 8) and before any downstream step consumes the flow; Procedure step 9 and a downstream release line under the completion condition point to it. The step carries the six required changes: part-level verdicts with the summary counting parts; single-source marking of any EXISTS verdict resting on one source; the fourth outcome WEAKENED BY SECONDARY EVIDENCE, counted separately; the aligned sheet as an input, with the gap stated on the record's face when it is not held; the Rakko ledger of record reused and named, never re-measured; and UNTESTABLE AT THIS STAGE for behaviour that cannot exist yet, excluded from the NO SIGNAL FOUND count. It also carries the first run's copy finding: stimulus ① copy is checked against the ledger's short forms. The check record is a working record and puts nothing on the delivered sheet. Locked template v1.4, its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, template-spec.md, the renderer and the renders are unchanged.
 - v0.2.11 (2026-12-28): heading of `template-spec.md` corrected from v1.3 to v1.4 (owner nit, 2026-12-28 04:43 JST). No other change; template v1.4 and its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3` unchanged.
 - v0.2.10 (2026-12-27 20:23 JST): owner correction on top-right 枠外 box (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`). Reduced 枠外 field value font size from 9.0 pt to 8.5 pt (exact AQ8d A4 legibility floor, line leading 9.2 pt) and set 枠外 sub-labels to 7.0 pt (exact AQ8d A4 sub-label floor, up from 6.8 pt), shrinking the 枠外 box from 524 x 103 pt (2183 x 429 px) to 468 x 90.5 pt (1950 x 377 px; 21.5% smaller area) while keeping all 8 枠外 fields and content intact. Adjusted grid top from y 138 to y 128 and state row height from 50.0 pt to 51.25 pt.
 
