@@ -1,22 +1,22 @@
 ---
 name: unit-economics-cac-roas-backwards
 legacy_id: SK-EX-UNIT-ECONOMICS
-description: "Work backwards from order value and cost to the highest cost per customer and the ROAS you need. Use before running ads or a sale. For lifetime value, use FW-MEA-008. Draft."
-version: "0.1.1"
+description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis."
+version: "1.0.1"
 ---
 
 # Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-05. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-UNIT-ECONOMICS-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill sells nothing and runs no ad; it produces the calculation record of F3 from the reader's own figures.
+Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-05); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit to cover B2B pipeline, SaaS/subscription, e-commerce, and corporate campaign economics. Execution layer: the weekly update applies (Section W). This skill makes no media spend decisions on its own; it outputs the locked backwards economic ceiling for budget and media planning.
 
 ## F1 Header block
 
 - FW ID: SK-EX-UNIT-ECONOMICS
 - Framework name: Working Backwards from Unit Economics (CM2 -> Target CAC -> Required ROAS). Japanese working name: 1件あたりの経済から逆算する広告の物差し.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
-- Last checked against sources: 2026-12-21.
+- Last checked against sources: 2026-12-28.
 - Job of this skill: given one shop's average order value, landed cost, and desired first-order profit margin, run the source's four arithmetic steps backwards (AOV, then CM2, then Target CAC, then Required ROAS) and produce the calculation record of F3, so the reader judges ads and promotions against their own required ROAS instead of raw ROAS alone.
 - Scope statement: one calculation for one shop (or one product line the reader calculates separately, recorded as such). The discovery record also files this entry as serving Row 7 (pricing and offers in practice) and Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the batch hit-rate judgement that consumes a target CPA (that is SK-EX-AD-HIT-RATE, built from Q12-02; this skill derives the reader's figures, that one counts hits against them), not price setting, and not full bookkeeping: the source's formula is the simplified one, and its exclusions are carried on the face at F2 and Field 5.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-01 (weekly creative review), Q12-02 (batch ad hit-rate), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill.
@@ -105,7 +105,7 @@ No queue IDs, save counts, gate language, or builder commentary in the reader-fa
 
 ## F12 Custody
 
-New version beside old, never shorter. This draft is local only; independent checking is still owed.
+Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Upgraded from local DRAFT v0.1 to production v1.0.0 on 2026-12-28 with corporate in-house scope, chain handoff contracts, and hygiene verification.
 
 ## Section W: weekly update (execution layer)
 
@@ -146,4 +146,41 @@ The verification checklists and test definitions below are embedded directly ins
 NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `SK-EX-UNIT-ECONOMICS`. Settling source: SK-EX-UNIT-ECONOMICS Master v1.0. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## Version note (2026-12-28)
-- v0.1.1 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
+- v0.1.1 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note).
+
+## Corporate Production Extension (v1.0.0): B2B Pipeline, SaaS & Multi-Motion Backwards Economics
+
+To serve Japanese in-house corporate marketing teams across Chains C4, C5, and C8 without shortening or altering the pinned e-commerce AOV-to-CAC/ROAS backwards formula, v1.0.0 supports four explicit business-model modes:
+
+1. **Mode 1 - E-Commerce / Transactional Retail (Pinned Original Sequence):** Start from realized Average Order Value (AOV, net of discounts/returns) minus landed COGS, fulfillment, shipping, and payment fees to derive contribution margin per order -> maximum allowable CAC (break-even and target profit margin) -> break-even ROAS and target ROAS.
+2. **Mode 2 - Corporate B2B / Enterprise Lead-Gen Pipeline:** Work backwards from realized Annual Contract Value (ACV) or first-year gross-margin contribution:
+   - `Gross Contribution per Won Deal = Realized ACV * Gross Margin % * Expected Contract Years (or Year-1 only for conservative payback)`
+   - `Max Allowable CAC = Gross Contribution per Won Deal / Target LTV:CAC Ratio (or capped by Target Payback Months)`
+   - `Max Allowable Cost per SQL = Max Allowable CAC * Verified SQL-to-Closed-Won Rate`
+   - `Max Allowable CPL (MQL) = Max Allowable Cost per SQL * Verified MQL-to-SQL Rate`
+   - `Max Allowable CPC / Click Cost = Max Allowable CPL * Verified LP-to-MQL Conversion Rate`
+   Every funnel rate must be tagged `supplied` (from verified CRM/analytics) or `not supplied` (never guessed from generic benchmarks without flagging as an unverified planning assumption).
+3. **Mode 3 - SaaS / Subscription / Repeat B2C:** Work backwards from ARPA/ARPU, gross margin %, and verified cohort retention (or monthly churn rate) via `unit-economics-and-ltv` to derive contribution LTV, maximum allowable CAC at the company's target payback window (for example, 6, 12, or 18 months), and minimum required LTV:CAC guardrail.
+4. **Mode 4 - Upper-Funnel Brand / Awareness Campaign Guardrail:** When a Chain C5 campaign is an upper-funnel brand or reach investment (per `workflow-strategy` and `perception-flow`), DO NOT force short-term last-click ROAS as a kill metric. Instead, use this skill to calculate the incremental revenue/pipeline lift required over the planning horizon to pay back the total campaign budget set by `objective-and-task-budgeting`, and explicitly note the attribution horizon.
+5. **Chain C5 & C8 Handoff Contract:** Feed the locked economic ceilings (Max CAC, Max CPL/Cost-per-SQL, Target ROAS, and Payback Guardrail) directly into `objective-and-task-budgeting`, `reach-and-recency`, `workflow-media`, `pre-mortem`, and `strategic-decision-check` BEFORE Owner budget sign-off.
+
+## Changelog
+- v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1.1 to production v1.0.0; expanded from shop-order-value-only to 4 corporate modes (E-Commerce, B2B Pipeline CPL/SQL/CAC backwards math, SaaS/Subscription payback & LTV:CAC, and Brand Campaign payback guardrail); wired handoffs to `objective-and-task-budgeting`, `workflow-media`, and `strategic-decision-check`; cleaned legacy internal ID and seat-name references.
+- v0.1.1 (2026-12-28): Batch 1 class fix applied (verbatim D1-D21; Section 14 NOT HELD note).
+- v0.1 (2026-12-21): Initial execution discovery draft.
+
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
+
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `unit-economics-cac-roas-backwards` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
+
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
+3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
+4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

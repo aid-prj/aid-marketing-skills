@@ -1,14 +1,14 @@
 ---
 name: objective-and-task-budgeting
-legacy_id: FW-MED-005
-version: "0.1.4"
+legacy_id: objective-and-task-budgeting
+version: "0.1.5"
 description: "Set a promotion budget from a measurable goal, the tasks it needs and their cost, and name the gap if it is not affordable. Use when asking how much to spend on marketing."
 ---
 
 # Objective-and-Task Budgeting
 
 ## F1 Header block
-FW ID: FW-MED-005 | Framework: Objective-and-Task Budgeting | Author credit: no single author; a standard textbook budgeting method, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: FW-MED-005 Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+FW ID: objective-and-task-budgeting | Framework: Objective-and-Task Budgeting | Author credit: no single author; a standard textbook budgeting method, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: objective-and-task-budgeting Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the objective and task budget specified at F3. The Master limits the framework to deciding a promotion budget for a stated period from a measurable objective, the tasks that objective requires, and the costed sum of those tasks, with the affordability gap named where one exists. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: SECONDARY. No primary is held; nothing in this skill is any author's verbatim text, and no page, edition, or originator is claimed.
 
@@ -30,7 +30,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [AID] Example=Blank template | Objective=supply | Tasks=supply | Costs=supply | Total=supply | Reconciliation=supply | Exclusions=supply | Ledger=supply | ReviewTrigger=supply
 [AID] Item=Decision trail | Value=Keep the budget total first in substance: objective, then tasks, then costs, then the sum. Every provisional point stays marked provisional in every layer. A gap is named, never absorbed silently.
 出典行：最後に次の1行をそのまま書く。
-出典：FW-MED-005 Objective-and-Task Budgeting（目標と課題による予算編成）。本スキルは二次資料に基づく（SECONDARY）。原典の逐語引用ではない。
+出典：objective-and-task-budgeting Objective-and-Task Budgeting（目標と課題による予算編成）。本スキルは二次資料に基づく（SECONDARY）。原典の逐語引用ではない。
 <!-- END OUTPUT SPEC -->
 The eight fields are produced in the block's order: Objective statement; Task list; Cost table; Budget total; Affordability reconciliation; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element, character exact.
 
@@ -89,7 +89,7 @@ Order: 1 the 3 line box first; 2 the full framework output, unchanged in substan
 
 ## F9 Internal self-check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, F8 and the deviation sweep F7, plus the shape gate S1 to S5. The result is recorded with the build, never printed inside an output. A failed or unrun gate never reaches a judge.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 The Master's section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -112,29 +112,18 @@ Every change is a new version saved as a new file beside the old; a new version 
 Communications objective: the specific measurable result the communication is to achieve (SECONDARY). Task: a specific activity determined as needed to achieve the objective, traced to it (SECONDARY). Task cost estimate: the researched cost of one task, quantity times unit cost where bought in units, production and measurement included, no double counting, basis named (SECONDARY). Budget total: the accumulation of the task costs, a cost estimate for the proposed approach, not proof of achievement (SECONDARY). Affordability reconciliation: the comparison of the total with available funds, with the gap and its three options named, never a silent trim (SECONDARY). Monitor and reevaluate: performance checked against the objective, and the objective and tasks reevaluated, at the review point (SECONDARY).
 
 ## Changelog
-- v0.1.0 (2026-12-20): first compiled skill for FW-MED-005, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
+- v0.1.0 (2026-12-20): first compiled skill for objective-and-task-budgeting, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MED-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Objective-and-task budgeting / 目標から決める予算（目標・課題法）
-- **Subject:** Media and budget
-- **Core question:** How much should we spend on advertising?
-- **Template slide count:** 3
-- **Visual layout and drawing structure:** one goal splits into tasks, each with a cost, summed and held against the money there is
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `objective-and-task-budgeting` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

@@ -1,14 +1,14 @@
 ---
 name: google-abcd
-legacy_id: FW-PR-011
-version: "0.1.4"
+legacy_id: google-abcd
+version: "0.1.5"
 description: "Audit one YouTube ad on Google's ABCD: attract, brand, connect, direct. Use for a finished or drafted video ad with one goal."
 ---
 
 # Google ABCD
 
 ## F1 Header block
-FW ID: FW-PR-011 | Framework: Google ABCD (Attract, Brand, Connect, Direct in the playbook verb forms; Attention, Branding, Connection, Direction in the current Help noun forms) | Author credit: Google, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: google-abcd | Framework: Google ABCD (Attract, Brand, Connect, Direct in the playbook verb forms; Attention, Branding, Connection, Direction in the current Help noun forms) | Author credit: Google, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: google-abcd Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Google's own publications read first hand on 2026-12-20: the Think with Google ABCD playbook (11 pages), the Google Ads Help core ABCDs page, and the YouTube for Business May 2023 ABCDs guide. No element of this skill rests on the underlying research datasets, which are not held.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an ABCD audit and fix list for one named YouTube video ad against one named objective, specified at F3. It judges the creative itself, rule by rule. It does not set budgets, targeting, or placement; it does not promise any performance result; it does not audit non video formats. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the re-edit, re-shoot, and material checking steps the audit itself calls for. There is no other addition layer in this skill.
 
@@ -63,7 +63,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -79,25 +79,14 @@ Fix the target line: the ad, its length, its one objective, the decider, and the
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-PR-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Google ABCD / Google ABCD
-- **Subject:** Making it
-- **Core question:** Does our video ad land in the first few seconds?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** The ad as a time line in seconds. One row for each of the 14 rules, a bar where a scene meets it, a dashed line where none does, the repair beside it.
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `google-abcd` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), Slack/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
