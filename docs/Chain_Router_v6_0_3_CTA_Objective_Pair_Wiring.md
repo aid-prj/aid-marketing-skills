@@ -15,7 +15,7 @@ Router v6 routes an incoming marketing problem to one pre-built chain across C1 
 
 Before Router v6.0.3, those skills appeared only in Chain 6 Note stages and as optional Chain 19 Stage 5A. Section 2.7 listed twelve other Layer 0 skills and did not list this pair. The standing quality bar is that every reader-facing deliverable meant to make the reader do something defines its objective and Target CTA up front, and then passes the 10-reader CTA test before the final publishing or approval gate.
 
-This addendum wires the pair as cross-chain gates `L0-G9` and `L0-G10`. Gate IDs `L0-G1` to `L0-G8` are already used by earlier Layer 0 wiring addenda.
+This addendum wires the pair as cross-chain gates `L0-G9` and `L0-G10`. Gate IDs `L0-G1` to `L0-G8` are already used by earlier Layer 0 wiring addenda. `L0-G11` is assigned to `visual-copy-conciseness` by docs/Chain_Router_v6_1_L0_Visual_Copy_Conciseness_Gate_Wiring.md.
 
 ### 0.1 Sources Inspected (on `main`)
 
@@ -24,6 +24,7 @@ This addendum wires the pair as cross-chain gates `L0-G9` and `L0-G10`. Gate IDs
 | Router v6 | `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` | v6.0.3 (Section 2.7, Chain 6 stages 5 and 8, Chain 19 Stage 5A) |
 | Layer 0 Feedback, Plain-Language and Objective-First Wiring (house pattern) | `docs/Chain_Router_v6_1_Layer0_Feedback_PlainLanguage_ObjectiveFirst_Wiring.md` | merged in PR #72 |
 | Content Entry Pair Wiring | `docs/Chain_Router_Content_Entry_Pair_Wiring.md` | merged in PR #62 |
+| L0 Visual Copy Conciseness Gate Wiring | `docs/Chain_Router_v6_1_L0_Visual_Copy_Conciseness_Gate_Wiring.md` | gate `L0-G11` (PR #78) |
 | Deliverable Objective and CTA Definition | `skills/deliverable-objective-and-cta-definition/SKILL.md` | v1.0.0 (2026-12-29) |
 | CTA Achievement Reader Test | `skills/cta-achievement-reader-test/SKILL.md` | v1.0.0 (2026-12-29) |
 | Root Cause Before Action | `skills/root-cause-before-action/SKILL.md` | v1.0.0 |
