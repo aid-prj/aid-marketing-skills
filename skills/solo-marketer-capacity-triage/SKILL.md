@@ -1,13 +1,13 @@
 ---
 name: solo-marketer-capacity-triage
-version: "1.0.3"
+version: "1.0.4"
 description: "Run Solo-Marketer Mode (conditional Stage 0S in Chain C1, with a narrow entry check from Chain C9) to triage workload for solo, dual-role (兼務), or 1-2 person Japanese corporate marketing teams. Produces a ten-field SoloMarketerCapacityRecord covering full Capacity Inventory and single binding bottleneck, explicit Stop-Doing / Defer List with pull-based new-request rule, Core-in-house vs. Context split with Chain C9 handoff packet, one-page Minimum-Viable Reporting Cadence, and structured Solo Decision Sanity-Check (assumption check plus pre-mortem). Strictly model-agnostic and tool-agnostic."
 ---
 
 # Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ)
 
 ## F1 Header block
-Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Chain C1 V4 Round 2 polish on v1.0.2) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
+Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28, Chain C1 V4 Round 3 final polish on v1.0.3) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
 
 Placement:
 - Primary home: Chain C1, as conditional Stage 0S placed after Stage 0 root-problem diagnosis and before the Market Reality Bridge. Runs only when (1) the requester is a solo marketer, a dual-role (兼務) marketer, or a 1-2 person marketing team as stated in the RouteRecord or `corporate-marketing-intake` fact sheet, AND (2) Stage 0 finds that the binding constraint is operating capacity, request intake, internal reporting load, or the absence of a reviewer for the marketer's own decisions (or the requester asks what to stop, how to cope alone, or whether to outsource without naming an external vendor proposal).
@@ -132,7 +132,7 @@ Field 10. Chain C1 / Chain C9 Handoff Contract and Verdict (チェーン連携�
   - Post-decision review of kept initiatives at the agreed review date: Chain C11.
 - Emit exactly ONE verdict from this five-value set:
   - `TRIAGED`: Stop list, Core/Context split, reporting cadence, and solo checks are written and agreed by the decider -> proceed to `decision-journal-and-kill-criteria` and Chain C11 at review date.
-  - `DECIDER CONFIRMATION NEEDED`: Stop, defer, cadence, dual-role, or outsourcing choices require decider sign-off -> route to `corporate-managing-up-and-alignment` Field 4 (and `one-page-memo` if a formal decision paper is required).
+  - `DECIDER CONFIRMATION NEEDED`: Stop, defer, cadence, dual-role, or outsourcing choices require decider sign-off -> route to the executive artifact chosen by the Executive Artifact Picker below, which takes precedence over any fixed route: an informal consultation (口頭相談), single-owner decision, or rapid meeting sheet goes to `boss-agreement-kit`; a formal ringi (稟議), budget approval, strategy lock, multi-department sign-off, or other 1-page decision memo goes to `one-page-memo` (draft first); pre-meeting nemawashi (根回し), ongoing executive reporting, or a priority/tradeoff script goes to `corporate-managing-up-and-alignment`.
   - `CAPACITY STILL OVER`: Sorting and stopping alone do not close the capacity gap across several weeks -> present decider choice: reset confirmation flow, outsource Context (then Chain C9), or add capacity.
   - `RETURN TO STAGE 0`: Overload is a symptom of an unclear strategy or disputed business goal -> return to Chain C1 Stage 0 before writing a stop list on an unverified goal.
   - `HANDOFF C9`: Outsourcing is chosen, its budget is approved or not required, a Context slice is defined in Field 6, and a vendor quote, proposal, or RFP response has been received (quote/RFP handoff ready) -> enter Chain C9 Stage 1 (`quote-and-proposal-audit`) with the Field 6 Handoff Packet. A quote that is only requested but not received does not fire `HANDOFF C9`.
