@@ -741,6 +741,16 @@ When the user provides new relevant input (audience nuance, Perception Flow Mode
 
 Cascade behavior: detect the delta, show the exact list of existing dependent canonical outputs from the dependency graph above, and ask which ones to cascade-update now. Apply dated versioned updates to approved docs. Mark each deferred dependent doc `STALE (upstream <doc> changed YYYY-MM-DD)` so no downstream skill silently mixes an updated target with a stale Brand Holotype Model, Perception Flow Model, or Voice Card.
 
+Tier extension through Tier 3. The dependency graph above continues past the Tier 2 producers into the Tier 2 channel, calendar, and architecture docs and the Tier 3 deliverable chains and their deliverable sets:
+
+| Tier | Scope | Items |
+|---|---|---|
+| Tier 1 | Canonical living docs and their direct strategy outputs | `strategy-and-target-lock.md`, story base lock, canonical quadrant lock (`ficc-strategy-quadrant`), `positioning-statement`, `cep-map-lock.md`, `brand-holotype-lock.md` (Brand Holotype Model), `pfm-lock.md` (Perception Flow Model), `brand-voice-lock.md` (Voice Card), `evidence-and-customer-bank.md`, `pricing-and-economics-lock.md`, `kpi-and-decision-journal.md` |
+| Tier 2 | Channel, calendar, and architecture docs | content architecture, pillars, and editorial calendar (`monthly-marketing-calendar`, `content-type-optimizer`); channel specs, bios, bridges, and messaging packs (`social-execution-packet-spec`); offer and marketplace portfolio (`marketplace-offer-portfolio-and-pricing-ja`) |
+| Tier 3 | Deliverable chains and deliverable sets | Note article chain (`note-long-form-article-ja`) and its publish-ready articles and header visuals (`headers-thumbnails-social-cards`); X post bank chain (`japanese-x-channel`) and its scheduled post-bank drafts; slide deck chain (`corporate-slide-deck-architecture-and-design`); owned hub page chain (`owned-hub-architecture-and-ja-localization`) and its owned hub pack; marketplace offer chain (`marketplace-offer-portfolio-and-pricing-ja`) |
+
+Mandatory ordered impact listing and top-down confirmation: on any upstream Strategy, Brand, or other canonical living-doc change, and before any deliverable rerun, list every impacted item in strict order, Tier 1 first, then Tier 2, then Tier 3, including the changed item and every existing transitive dependent. Update and re-confirm in strict top-down order: confirm every impacted Tier 1 item before updating Tier 2, and confirm every impacted Tier 2 item before rerunning any Tier 3 deliverable. Track each item by its content hash or version together with the upstream hashes or versions it was last confirmed against; an item whose recorded upstream hash or version no longer matches the current upstream item is `STALE`. Every deferred item stays `STALE (upstream <doc> changed YYYY-MM-DD)` and blocks every dependent deliverable and any downstream execution that reads it until it is updated and re-confirmed against the current upstream tier. A Tier 3 chain recorded as current does not make its deliverable sets current while those sets remain `STALE`. This rule is tool-agnostic and names no specific software.
+
 ## 5. Coverage check
 
 | In-house corporate marketer problem | Route |
