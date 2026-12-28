@@ -1,13 +1,13 @@
 ---
 name: japanese-note-channel
-version: "0.3.1"
+version: "0.3.2"
 description: "Specify and package a Japanese article for note in two non-circular modes: Mode 1 (Pre-Draft Channel Spec: form/reader, two-tier title lock, counted 120-char opening, headings outline before note-long-form-article-ja drafts the body) and Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record after drafting). For writing the full text, use note-long-form-article-ja."
 ---
 
 # Japanese Note Channel Skill
 
 ## F1 Header block
-Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (AID) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.3.1 (2026-12-29; replaced the fixed launch set of the eyecatch plus a set number of core figures with the required 1280 by 670 eyecatch plus in-body media decided by the Objective-Driven Visual Decision Plan in `note-long-form-article-ja`, with no fixed in-body figure count) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
+Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (AID) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.3.2 (2026-12-29; added Note editor constraints for cover image spacing and caption fields, Mode 2 packaging checks for the 7-Point Asset Check, and packaging of the Optional Book Recommendation Card Module; 2026-12-29;2026-12-29; replaced the fixed launch set of the eyecatch plus a set number of core figures with the required 1280 by 670 eyecatch plus in-body media decided by the Objective-Driven Visual Decision Plan in `note-long-form-article-ja`, with no fixed in-body figure count) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
 Scope statement: this skill produces only the Master's seven-field note draft specification at F3, for a Japanese note article in Japanese, executed in two explicit non-circular modes: Mode 1 (Pre-Draft Channel Spec: Fields 1 to 4 run after `article-outline-ja` and before `note-long-form-article-ja` to lock article form, evidence grounding, final title, 120-char opening, and headings outline) and Mode 2 (Post-Draft Packaging & Publish Checklist: Fields 5 to 7 run after `note-long-form-article-ja` drafts the body to lock eyecatch/figures, magazine/hashtag plan under publication hold, and the verification record). The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as checks on the draft (title, opening, headings, eyecatch, table carrying) and never as publication acts.
 
 ## F2 Source pin
@@ -120,7 +120,8 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
    - **Structured Workplace Question Note Companion (Kind 12):** Secondary Note format for focused corporate-marketer workplace questions; activate only after the core 4-flagship/week cadence stabilizes.
    - **Opportunistic Official Note Themes (`公式お題`):** Participate only when an official Note theme genuinely fits corporate marketing craft; never force off-topic participation or disrupt launch slates.
 
-## Changelog (v0.3.1)
+## Changelog (v0.3.2)
+- v0.3.2 (2026-12-29): Added Note editor constraints (blank line under the cover image, no body text in caption fields, no Markdown tables in the editor), Mode 2 packaging of the Rich-Media 7-Point Asset Check record and the phone-width and PC preview read, and Mode 2 packaging and post-save verification of the Optional Book Recommendation Card Module. The 1280 by 670 header requirement is unchanged.
 - v0.3.1 (2026-12-29): Replaced the fixed launch set (the eyecatch plus a set number of core figures) in Field 5 and NT5 with the required 1280 by 670 eyecatch plus in-body media decided by the Objective-Driven Visual Decision Plan in `note-long-form-article-ja`; zero fixed in-body figure count, and a justified zero-media plan passes. The 1280 by 670 header requirement is unchanged.
 - v0.2.1 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded GOOGLE SEARCH vs NOTE SUGGESTIONS declaration, 1,800 to 3,200 char depth floor for NOTE SUGGESTIONS cases/experiments, Keyword Page 1-per-creator tag spread, max 2 definition-explainers/week cap, zero off-platform funnel gates, 1 to 2 internal Note cross-links, branded 1280x670 header lock, calm 2-line X footer, and Days 31 to 90 deferred hooks (Kind 12 and 公式お題).
 - v0.3.0 (2026-12-29): Wired the generic Brand Voice & House Style specification as a mandatory upstream Tone & Manner input in Required Evidence Inputs and in the Mode 1 and Mode 2 checks; aligned eyecatch, caption, and alt-text placement with the universal Note editorial standards (captions and alt text only in Note's own fields, never in the body); removed the example-label allowance for untraced figure numbers.
@@ -141,3 +142,16 @@ The **Brand Voice & House Style** specification is a generic, brand-supplied inp
 - Figure placement is a layout instruction kept outside the publish copy. The body never carries lines such as a figure marker, a caption label, an alt-text label, a file name, or an image path.
 - Mode 2 checks the drafted body for any inline caption, alt text, or figure-placement marker; any hit is removed from the body and moved to the matching Note field or the layout record before the packaging checklist passes.
 - An invented example number is not rescued by a label: if a figure number does not trace to the completed run or the verified primary sources, it is removed from the figure, its caption, and its alt text rather than marked as an example. This overrides the earlier Field 5 and NT5 wording that allowed an example label on a figure.
+
+### Note editor constraints and media packaging (v0.3.2, 2026-12-29)
+- The Note editor has no table block, and pasted Markdown tables do not convert. Tables go in as figures or plain text lines, never raw pipe rows.
+- Leave a blank line under the cover image (eyecatch). Without it, Note absorbs the following text into the image caption.
+- Never put body text in caption fields. Body text inside a caption field renders centred and underlined. The caption field holds only the caption or attribution line.
+- Mode 2 packages each in-body asset with its Rich-Media 7-Point Asset Check record from {B}note-long-form-article-ja{B}: why needed, primary source, video timestamp (or "not video"), rights and attribution, placement, 390px readability, and PC readability. The final draft is checked through its image and video placement, on the real image, at phone width and on PC.
+- Mode 2 reads the preview at phone width and on PC from top to bottom: no unnecessary manual line breaks, no empty paragraph blocks, no sentence-by-sentence splits, and no instruction marks in 【 】 left in the article.
+
+### Optional Book Recommendation Card packaging (v0.3.2, 2026-12-29)
+- Zero quota: package a card only when {B}note-long-form-article-ja{B} included one because a relevant book genuinely extends the article.
+- Mode 2 places the module after the body, exercises, and sources, never in the opening or mid-flow, in this order: one H2, the 2-line plain-text disclosure before the card (wording from the Brand Voice & House Style specification or the brand overlay), custom article-specific copy, title and author, the native retailer card (full URL on a standalone line, then Enter), and the explicit {B}Amazonで『書名』を見る{B} text link with the identical URL.
+- Full URL only: {B}https://www.amazon.co.jp/dp/<ASIN>?tag=[AFFILIATE_TAG]{B}. No short links. {B}[AFFILIATE_TAG]{B} and {B}[BRAND_DISPLAY_NAME]{B} are generic brand-supplied slots; never invent a tag.
+- After saving, reload the draft and confirm each card and text-link {B}href{B} still contains {B}<ASIN>{B} and {B}tag=[AFFILIATE_TAG]{B}, then check the render at 375px mobile width and on desktop, confirming the body text, images, and links are unchanged.
