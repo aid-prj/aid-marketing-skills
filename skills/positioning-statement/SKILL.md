@@ -3,7 +3,7 @@ name: positioning-statement
 legacy_id: positioning-statement
 description: "Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, \"what are we, in one sentence\", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged)."
 metadata:
-  version: "1.5.8"
+  version: "1.5.9"
 version: "1.5.4"
 ---
 
@@ -270,6 +270,18 @@ Changelog - fw-pos-003-positioning-statement
 
 ## Version note (2026-12-27)
 - v1.5.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Positioning Statement (Calder 2010)** (`positioning-statement`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three...):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 

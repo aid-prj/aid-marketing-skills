@@ -1,19 +1,30 @@
 ---
 name: nine-segments-and-n1-analysis
-legacy_id: FW-TI-011
-version: "0.1.6"
+version: "0.1.7"
 description: "Split the market into nine groups by awareness, use and preference, then study single real customers, after 西口一希. Use to find which group to move and an idea that could move it."
 ---
 
 # M-Force 9 Segments and N1 Analysis
 
 ## F1 Header block
-FW ID: FW-TI-011 | Framework: 9segs (9 segment map) and N1 analysis, the customer-origin methods of M-Force株式会社, devised by 西口一希 | Author credit: 西口一希, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: nine-segments-and-n1-analysis | Framework: 9segs (9 segment map) and N1 analysis, the customer-origin methods of M-Force株式会社, devised by 西口一希 | Author credit: 西口一希, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: nine-segments-and-n1-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text of the author's books is held. The framework owner M-Force's own published 9segs page and the publisher's published descriptions of the N1 book were read first hand, cross-checked against Nikkei XTrend reporting and two published summaries of the 2019 book (full record in source-gate-v2.md). Every rule in this skill is a cross-checked secondary summary; nothing is presented as the author's verbatim words, and no quotation from either book is used. Printed page numbers are a HOLD and none is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a customer strategy for one brand: an honestly built 9 segment distribution, a focus segment and movement goal read from it, a segment level WHO, N1 records of real named individuals, a WHAT stated as benefit and uniqueness with product and communication idea hypotheses traced to those records, a quantitative check, and a movement measure. It does not design media, copy, price, or product specifications; it never concludes anything about a whole market from one person; it never fills a segment or a person in by imagination. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the measurements, interviews, and checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 Pin: secondary basis as recorded in source-gate-v2.md: [P] M-Force株式会社 official 9segs feature page (mforce.jp/feature/), read in full 2026-12-20; [P] publisher descriptions of 『ビジネスの結果が変わるN1分析』 (日本経済新聞出版) including its definition and point list; [Secondary] 日経クロストレンド 2021-06-08 on 9segs and the 9 segment construction; [Secondary] published summaries of 『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』 (翔泳社, 2019, ISBN 9784798160078) including its table of contents; [Secondary] 日経クロストレンド special lecture report on N1 analysis. Evidence labels: [A] a pinned primary (none is held in this line, and the label is never used for framework content), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No split threshold, share target, or effect size is supplied by the sources, and no run states one; figures in a run come only from the case facts.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **M-Force 9 Segments and N1 Analysis** (`nine-segments-and-n1-analysis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Split the market into nine groups by awareness, use and preference, then study single real customers, after 西口一希. Use to find which group to move and an idea that could move it):
+
+1. **Behavioral or transaction-level customer data**: Verified CRM, purchase-history, RFM, or usage logs covering actual customer cohorts (last 4 quarters).
+2. **Primary buyer-need and job-to-be-done research**: Dated customer interviews, surveys, or support/sales transcripts distinguishing why different buyer groups purchase (dated within 6 months).
+3. **Segment size, accessibility, and profitability estimates**: Verified market-sizing sources, reachable audience counts, and segment-level margin or LTV data (dated within 12 months).
+4. **Current team reach and service-delivery limits**: Confirmed sales, marketing, and fulfillment capacity to serve each candidate segment without degrading delivery (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -85,7 +96,7 @@ Fix the brand, category, market scope, data period, and competitor. Build the 5 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-TI-011` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `nine-segments-and-n1-analysis` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Nine segments and N1 analysis / 9セグマップとN1分析
@@ -144,7 +155,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-TI-011 Master v1.0.docx (Drive ID `1cU6f2BsF35P5Gi3yXs9ZY_WtYv3RBJFi`), reproduced verbatim in original wording and order:
+Source: nine-segments-and-n1-analysis Master v1.0.docx (Drive ID `1cU6f2BsF35P5Gi3yXs9ZY_WtYv3RBJFi`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -169,7 +180,7 @@ P4. One interviewee's favourite feature is launched to the whole segment with no
 P5. The second measurement uses a different intention question, and the difference is reported as movement. (Breaks F-h.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -179,8 +190,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -188,5 +199,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

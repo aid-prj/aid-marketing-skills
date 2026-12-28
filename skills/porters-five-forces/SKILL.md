@@ -1,14 +1,13 @@
 ---
 name: porters-five-forces
-legacy_id: FW-DIA-001
-version: "0.4.3"
-description: Diagnose how the structure of a defined industry distributes bargaining leverage and pressures industry returns, and hand off a descriptive, conditional positioning contrast, using Porter's Five Forces as specified in Master Working v0.8 (1979 article and 2008 restatement held distinct). Use when the question is why profit does or does not stay in an industry like the user's, who captures the value, and which customer group, channel, stage or offering is more or less exposed. Route away from investment, entry/exit, business-option and implementation choices, from campaign or tactic planning, and from structural-move appraisal (FW-SC-006).
+version: "0.4.4"
+description: Diagnose how the structure of a defined industry distributes bargaining leverage and pressures industry returns, and hand off a descriptive, conditional positioning contrast, using Porter's Five Forces as specified in Master Working v0.8 (1979 article and 2008 restatement held distinct). Use when the question is why profit does or does not stay in an industry like the user's, who captures the value, and which customer group, channel, stage or offering is more or less exposed. Route away from investment, entry/exit, business-option and implementation choices, from campaign or tactic planning, and from structural-move appraisal (porters-five-forces).
 ---
 
 # Porter's Five Forces
 
 ## Header Block (F1)
-- **FW ID**: FW-DIA-001
+- **FW ID**: porters-five-forces
 - **Framework Name**: Five Forces (industry structure diagnosis)
 - **Author Credit (exact prescribed form)**: Michael E. Porter, How Competitive Forces Shape Strategy, Harvard Business Review, March–April 1979, digital reprint 79208. Restatement carried distinctly, per Master Working v0.8: Michael E. Porter, The Five Competitive Forces That Shape Strategy, Harvard Business Review, January 2008, reprint R0801E. Book source: Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors, Free Press, 1980; the held copy is the 1998 Free Press reprint of the 1980 text and is cited as the reprint wherever it is used.
 - **Skill Version**: package 0.4.2 (built 2026-12-20; internal takeover build by AID under an AID decision of 2026-12-20 that AID does all secondary model tasks internally; full sweep across F1–F12 and D1–D21 against the Master of record; supersedes package 0.3.0; never shorter than 0.3.0: the whole 0.3.0 package is reproduced in full inside this package - see Custody).
@@ -42,7 +41,7 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 11. Thi
 - **Reader layers completed (D5 guard).** The 0.3.0 output rule carried only the closing plain-explanation block. The 0.4.0 output rule carries the full Master template §16 shape: ① まず3行 box first, ② the full framework output, ③ the plain-explanation block closing the output, under the §16 limits.
 - **Output structure locked to F3 (D11 guard).** The runtime's output assembly follows the Master's OUTPUT specification word for word (scoped diagnosis and confidence first; controlling mechanism and strongest contrary evidence; other material forces without forced equal coverage; quantities and the qualified historical-return check; decisive unknowns; conditional descriptive positioning handoff last).
 - **Self-check provenance made explicit (D16 guard).** Master Working v0.8 carries no separate runtime self-check list of its own. Rather than inventing one and attributing it to the Master, F4 below carries, in full and unchanged, the five binary checks and the plain-explanation check from package 0.3.0, labelled with their true provenance (the base skill, not the Master), and the F9 gate is stated as an [AID] build gate. Nothing was added to the carried lists and nothing was dropped from them.
-- **Line boundary hardened (D18 guard).** This skill diagnoses industry structure. Structural-move appraisal is FW-SC-006 (line 12) and is named in F5 as excluded; the conditional handoff describes exposure only and never appraises a move.
+- **Line boundary hardened (D18 guard).** This skill diagnoses industry structure. Structural-move appraisal is porters-five-forces (line 12) and is named in F5 as excluded; the conditional handoff describes exposure only and never appraises a move.
 
 **Cold check of every remaining class against the 0.4.0 text:**
 - D1: the framework job sentence in F1 is one clean sentence. Not found.
@@ -65,10 +64,22 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 11. Thi
 2. Self-check count: Master Working v0.8 carries no self-check list of its own (recorded, not repaired by invention). The carried list was compared against package 0.3.0's SKILL.md (method: programmatic extraction of both blocks, exact string comparison): the five binary checks are verbatim identical, 5 items counted, and the plain-explanation check is verbatim identical. PASS - nothing added, nothing dropped.
 3. Section comparison: the runtime's steps were compared against the Master's prescribed sections (method: name scan of the built skill): SCOPE AND EVIDENCE, CAUSAL SPINE, ENTRY, SUPPLIERS, BUYERS, SUBSTITUTES, RIVALRY, FACTORS AND INTERACTIONS, NUMBERS AND RETURN CONSISTENCY, SYNTHESIS AND STRONGEST CHALLENGE, CONDITIONAL POSITIONING HANDOFF, OUTPUT - all present, in the Master's order; no section beyond the Master's specification and the template's fixed parts (F1–F12) exists. PASS.
 4. Custody: package 0.4.0 totals 164,847 bytes across 22 files against the 0.3.0 floor of 115,359 bytes (method: byte count of every package file; manifest.json records each file's SHA-256). The references layer is byte-identical to 0.3.0, 17 of 17 files (method: cmp, file by file). The 0.3.0 SKILL.md is preserved verbatim at history/SKILL-0.3.0.md (method: cmp). PASS.
-5. Exclusions scan: every exclusion named in the Master's PURPOSE and section text (decisions and plans, score arithmetic, extra forces, category-name scoping, size-based inference, double counting, return-measure substitution) appears in F5, plus the brief's line boundary (FW-SC-006 appraisal) named separately (method: name scan of the built skill against the Master's exclusion points). PASS.
+5. Exclusions scan: every exclusion named in the Master's PURPOSE and section text (decisions and plans, score arithmetic, extra forces, category-name scoping, size-based inference, double counting, return-measure substitution) appears in F5, plus the brief's line boundary (porters-five-forces appraisal) named separately (method: name scan of the built skill against the Master's exclusion points). PASS.
 Gate 1 result: PASS on all five items, recorded 2026-12-20. The build proceeds to the case outputs and the F9 gate.
 
 ---
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Porter's Five Forces** (`porters-five-forces`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose how the structure of a defined industry distributes bargaining leverage and pressures industry returns, and hand off a descriptive, conditional positioning contrast,...):
+
+1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
+2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
+3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
+4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES, verbatim (F3)
 *Copied word for word from the Master of record (Working v0.8), its OUTPUT section. Do not paraphrase, summarize, or reorder.*
@@ -92,7 +103,7 @@ The following are excluded by the Master and prohibited in any output of this sk
 1. **Decisions and plans**: choosing an investment, an entry or exit, a business option, or an implementation plan; predicting a future profit number. (Master, PURPOSE.) The handoff is a statement of structural fit, not a recommendation to select the position.
 2. **Scores and ratings arithmetic**: adding qualitative force ratings into an overall score; giving the five forces equal weight by default; asking the user to assign a force rating. (Master, CAUSAL SPINE; SCOPE AND EVIDENCE.)
 3. **Extra forces**: government, technology, growth, macro conditions and complements treated as additional forces. They are influences on the five mechanisms, with the affected force, actor, alternative and economic channel specified. (Master, FACTORS AND INTERACTIONS.) Factor-list frameworks (for example PESTEL) are not imported as a substitute structure.
-4. **Structural-move appraisal (FW-SC-006)**: appraising whether a structural move is worth making belongs to line 12's skill. This skill diagnoses and hands off exposure contrasts only; it never appraises a move. (Brief for this line; D18.)
+4. **Structural-move appraisal (porters-five-forces)**: appraising whether a structural move is worth making belongs to line 12's skill. This skill diagnoses and hands off exposure contrasts only; it never appraises a move. (Brief for this line; D18.)
 5. **Category-name scoping**: defining the industry by a familiar category name instead of transactions and feasible alternatives; silently combining segments whose competitive conditions differ; mixing local rivalry, global supplier facts and a different business's returns. (Master, SCOPE AND EVIDENCE.)
 6. **Size-based inference**: inferring extraction or power from actor size, reputation, concentration, growth or profitability alone. (Master, CAUSAL SPINE.)
 7. **Double counting**: counting buyer backward integration both as a substitute and as buyer leverage without explaining the overlap; assigning one shared driver's effect to several forces without re-establishing each link; counting one observed concession across several claims. (Master, SUBSTITUTES; FACTORS AND INTERACTIONS.)
@@ -109,7 +120,7 @@ This skill produces only the output specified in F3, presented in the F8 reader 
 *The operative procedure below implements Master Working v0.8 section by section. It supersedes the 0.3.0 runtime, which is preserved verbatim at `history/SKILL-0.3.0.md`. Where a rule rests on one pinned source, the source is named; the Master's text governs in any conflict.*
 
 ### Activation and routing
-Use when the question is how an industry's structure distributes leverage and pressures returns for a business like the user's. Diagnose the industry; keep the industry's conditions distinct from the individual company's position and capability. Route away: investment, entry/exit, option and implementation decisions (downstream evaluation); structural-move appraisal (FW-SC-006); campaign, promotion and tactic questions (they do not change who holds power over price and terms). If the supplied material cannot support even a provisional diagnosis, say so, name the decisive missing observation, and stop there.
+Use when the question is how an industry's structure distributes leverage and pressures returns for a business like the user's. Diagnose the industry; keep the industry's conditions distinct from the individual company's position and capability. Route away: investment, entry/exit, option and implementation decisions (downstream evaluation); structural-move appraisal (porters-five-forces); campaign, promotion and tactic questions (they do not change who holds power over price and terms). If the supplied material cannot support even a provisional diagnosis, say so, name the decisive missing observation, and stop there.
 
 ### Step 1 - Scope and evidence (Master: SCOPE AND EVIDENCE)
 Establish the offering, production/service stage, customer and channel groups, geography and historical observation period. Identify what is outside the industry. Work from transactions and feasible alternatives, not a familiar category name. Product and geography are separate scope questions. A legal market definition can inform the boundary without automatically determining the strategic one. Check whether apparently similar segments share the same competitive conditions; where buyer alternatives, delivery economics, regulation, technology or competitive overlap differ materially, run separate branches. Do not ask the user to assign a force rating. Separate dated observations, attributed participant claims, estimates, supported calculations and inference. A plan is not a financed route; no recent entry is not evidence of an insurmountable barrier. Missing evidence remains unknown: use the available facts for a provisional diagnosis and name the exact missing observation that would change it.
@@ -266,7 +277,7 @@ g. How to explain the result to staff or a boss (sayable as is)
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DIA-001` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `porters-five-forces` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Five Forces / ファイブフォース

@@ -1,7 +1,6 @@
 ---
 name: points-of-parity-and-difference
-legacy_id: FW-POS-002
-version: "1.4.7"
+version: "1.4.8"
 description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
 ---
 
@@ -9,13 +8,13 @@ description: "Set what a brand must match and where it must differ from its riva
 
 ## F1 Header block
 
-- FW ID: FW-POS-002
+- Canonical slug: points-of-parity-and-difference
 - Framework name: Points of Parity and Difference (Positioning)
 - Author credit, in the exact form the Master prescribes: Kevin Lane Keller, Brian Sternthal and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002, reprint R0209F. The prescribed credit line for outputs is section F3, item 10, character-exact.
 - Skill version: CJ-1.4.4, 2026-12-20, AID rebuild (internal takeover) under and its addendum.
-- Master: FW-POS-002 Master v1.1 (settled 2026-12-20), Doc ID recorded in the build record (state.md, "Internal takeover builds 2026-12-20"); Master template of record v1.4 (the Framework Study Master template).
+- Master: points-of-parity-and-difference Master v1.1 (settled 2026-12-20), Doc ID recorded in the build record (state.md, "Internal takeover builds 2026-12-20"); Master template of record v1.4 (the Framework Study Master template).
 - Base: skill CJ-1.3 (25,405 bytes by Drive export), carried in full below between the CJ-1.3 BASE markers, with [CJ-1.4] lines added in place (the CJ-1.2 method: every base line kept word for word; where a [CJ-1.4] line differs, the [CJ-1.4] line governs). Custody: this file is never shorter than the base.
-- Status: AID / Working. Untested. Not published, not installed.
+- Status: working folder. Untested. Not published, not installed.
 
 ## CJ-1.4 changelog (what changed, and why)
 
@@ -32,11 +31,23 @@ description: "Set what a brand must match and where it must differ from its riva
 - Separate sources, never merged: Keller's Strategic Brand Management textbook (no edition selected; body NOT retrieved; only [secondary]-marked structure and definitions per the Master's coverage list may be used, and the textbook deliverability triad is in discrepancy and never presented as verified text); Tybout and Sternthal, "Brand Positioning", Kellogg on Branding (Wiley, 2005), a separate chapter; Kotler and Keller's Marketing Management restatement, [secondary] only.
 - HOLD, never used as source evidence: the "Master v1.3" full text; all 2020 textbook body content beyond contents level.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **| Points of Parity and Difference (POP/POD) | Skill CJ-1.4.3** (`points-of-parity-and-difference`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry):
+
+1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
+2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
+3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
+4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 
 
 === OUTPUT SPECIFICATION BEGINS ===
-## 出力仕様（FW-POS-002 ポジショニング：同等点と差別化点）
+## 出力仕様（points-of-parity-and-difference ポジショニング：同等点と差別化点）
 
 出力は3つの層で構成する。① まず3行（結論を1文、今週やることを1つ、今日決めることを1つ）を最初に置く。② 枠組みの本体出力を次に置く。③ 平易な説明ブロック（結論／なぜ／次にやること／スタッフへの伝え方）を最後に置く。①と③は②以上のことを言わない。本体出力（②）は次の項目をこの順でそろえる。書かれていない事実は作らず、証拠のない項目は「証拠なし（not supplied）」と書く。関門（フィルター）ごとに状態を分け、失敗した関門を平均や合計で消さない。
 
@@ -74,7 +85,7 @@ Any NO requires repair or an explicit unresolved hold. These self-checks do not 
 - The HOLD "Master v1.3" text, as source evidence or as a rule source for this framework.
 - The Wiley 2005 chapter's additions (explicit target/reason-to-believe formulation, its goal/abstraction/extension exposition) presented as 2002 article elements.
 - Kotler and Keller's Marketing Management restatement merged into Keller 2002 (its desirable/deliverable/differentiating wording and its correlational POP class are not this line's criteria).
-- A positioning statement, tagline, strategy selection, market selection or success prediction: this skill prepares the evidence-bounded configuration and the hand-off line; FW-POS-003 writes the statement (Master Part A, Parts 0-1; base step 7).
+- A positioning statement, tagline, strategy selection, market selection or success prediction: this skill prepares the evidence-bounded configuration and the hand-off line; points-of-parity-and-difference writes the statement (Master Part A, Parts 0-1; base step 7).
 - Market sizing, causal advertising-effect estimates, factual product certification and segment selection (Master Part A, Part 1).
 - Compensatory scoring: any aggregate score or total that lets a failed or unknown decisive filter disappear (Master Part A, Part 3 gate ledger; section 14, PE5).
 - Source cases and constructed illustrations (Subway, FedEx, Envoy/Palm, the bookkeeping outputs PP-V1/V2, the worked pairs) used as test inputs or as evidence about a real business.
@@ -99,7 +110,7 @@ Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, 
 
 ## F10 Test hooks
 
-The Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill. The cold cases for this line are C13, C12, C14 only. Any sealed FW-POS-002 test-case and answer-key Docs are never opened, attached, or used, in any form.
+The Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill. The cold cases for this line are C13, C12, C14 only. Any sealed points-of-parity-and-difference test-case and answer-key Docs are never opened, attached, or used, in any form.
 
 ## F11 No leakage
 
@@ -115,7 +126,7 @@ Precedence: sections F1-F12 above and the [CJ-1.4] lines govern where they diffe
 
 === CJ-1.3 BASE BEGINS ===
 
-FW-POS-002 | Rank 14 | Points of Parity and Difference (POP/POD) | CJ-1.2
+points-of-parity-and-difference | Rank 14 | Points of Parity and Difference (POP/POD) | CJ-1.2
 
 
 
@@ -128,7 +139,7 @@ Job (rule 27 / Master rule 13): For a brand in a chosen frame of reference, set 
 
 
 Version: CJ-1.2, internal rebuild, 2026-12-17, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54).
-Status: AID / Working. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by AID).
+Status: working folder. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by AID).
 Version: CJ-1.3, 2026-12-19 - added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
 
 
@@ -170,12 +181,12 @@ Runtime length note: the CJ-1.1 execution was about 1,380 words. CJ-1.2 adds abo
 
 
 
-FW-POS-002 | Rank 14 | POP/POD | CJ-1.1 static candidate
+points-of-parity-and-difference | Rank 14 | POP/POD | CJ-1.1 static candidate
 
 
 
 
-AID / Working; article-only execution draft. No source-scope admission, test, install or release. Separate immutable file; CJ-1.0 and all prior sources remain unchanged.
+working folder; article-only execution draft. No source-scope admission, test, install or release. Separate immutable file; CJ-1.0 and all prior sources remain unchanged.
 
 
 
@@ -202,12 +213,12 @@ EXECUTION START
 
 
 
-[AID] Use this procedure to prepare evidence-bounded inputs for FW-POS-003. Do not choose or recommend a positioning strategy, write its statement or tagline, select a market, or predict commercial success. “Ownable” means a supported relative association within the recorded scope, not legal exclusivity. This is a managerial heuristic; report uncertainty.
+[AID] Use this procedure to prepare evidence-bounded inputs for points-of-parity-and-difference. Do not choose or recommend a positioning strategy, write its statement or tagline, select a market, or predict commercial success. “Ownable” means a supported relative association within the recorded scope, not legal exclusivity. This is a managerial heuristic; report uncertainty.
 
 
 
 
-[CJ-1.2] Default answer. Unless the request asks for the full register or the full FW-POS-003 hand-off, the answer is the POP/POD set, in this order: (a) the frame of reference and why it fits; (b) category points of parity; (c) competitive points of parity; (d) points of difference, split into conditional PODs usable now and ownable PODs; (e) tensions between the points and how to handle each; (f) a short hand-off line for the positioning statement: target, frame, parity to keep, differences usable now, open gaps. Cite the case evidence on each row. Give each row one status in plain words (see the Plain words line). The checks and the fact sheet are internal working and are not printed unless asked. Write as long as the case needs; there is no fixed length.
+[CJ-1.2] Default answer. Unless the request asks for the full register or the full points-of-parity-and-difference hand-off, the answer is the POP/POD set, in this order: (a) the frame of reference and why it fits; (b) category points of parity; (c) competitive points of parity; (d) points of difference, split into conditional PODs usable now and ownable PODs; (e) tensions between the points and how to handle each; (f) a short hand-off line for the positioning statement: target, frame, parity to keep, differences usable now, open gaps. Cite the case evidence on each row. Give each row one status in plain words (see the Plain words line). The checks and the fact sheet are internal working and are not printed unless asked. Write as long as the case needs; there is no fixed length.
 
 
 
@@ -304,17 +315,17 @@ EXECUTION START
 
 
 
-[AID] Add a fact sheet for every material output claim: claim ID, exact supplied evidence/locator, date/scope, units/denominator where relevant, interpretation/uncertainty, last checked and reopening trigger. The FW-POS-003 handoff carries target, frame, accepted parity, supported differences/reasons to believe, conditions, exclusions and unresolved gaps. Mark partial/HOLD if essential membership or difference screens remain open. A downstream writer may compress wording but cannot upgrade status, broaden scope or drop qualifications; such changes reopen the affected checks. Maintenance handoffs additionally record retained/changed benefit, attributes and context. Do not write or transmit the positioning statement.
+[AID] Add a fact sheet for every material output claim: claim ID, exact supplied evidence/locator, date/scope, units/denominator where relevant, interpretation/uncertainty, last checked and reopening trigger. The points-of-parity-and-difference handoff carries target, frame, accepted parity, supported differences/reasons to believe, conditions, exclusions and unresolved gaps. Mark partial/HOLD if essential membership or difference screens remain open. A downstream writer may compress wording but cannot upgrade status, broaden scope or drop qualifications; such changes reopen the affected checks. Maintenance handoffs additionally record retained/changed benefit, attributes and context. Do not write or transmit the positioning statement.
 
 
 
 
-[CJ-1.2] Produce the fact sheet and the full FW-POS-003 hand-off only when the request asks for the hand-off or the full register, and then place them in an appendix after the answer. The default answer still ends with the short hand-off line (item f), and evidence is still cited on each row.
+[CJ-1.2] Produce the fact sheet and the full points-of-parity-and-difference hand-off only when the request asks for the hand-off or the full register, and then place them in an appendix after the answer. The default answer still ends with the short hand-off line (item f), and evidence is still cited on each row.
 
 
 
 
-[AID] Before output, answer five checks. Q1: Are frame and rationale defensible, and is the result limited to the job? If no/unknown, branch, HOLD or route away. Q2: Are category and competitive parity separately evidenced, with gaps and coverage limits? Repair missing roles; withhold unsupported membership/neutralization. Q3: Does every claimed difference meet relevance/salience, credibility, sustainable delivery and comparative screens? Keep failures/unknowns outside the unqualified set. Q4: Are factual claims traceable and all relevant supplied numbers used correctly? Correct or withhold unsupported wording; never fill a gap with a score. Q5: Are tensions resolved by evidence or explicitly held, and do scope, uncertainty and permitted wording survive the FW-POS-003 handoff? Repair or withhold the affected combination. Stop when these safeguards are satisfied for supported claims and every remaining gap is explicit; this does not prove source completeness, acceptance or performance.
+[AID] Before output, answer five checks. Q1: Are frame and rationale defensible, and is the result limited to the job? If no/unknown, branch, HOLD or route away. Q2: Are category and competitive parity separately evidenced, with gaps and coverage limits? Repair missing roles; withhold unsupported membership/neutralization. Q3: Does every claimed difference meet relevance/salience, credibility, sustainable delivery and comparative screens? Keep failures/unknowns outside the unqualified set. Q4: Are factual claims traceable and all relevant supplied numbers used correctly? Correct or withhold unsupported wording; never fill a gap with a score. Q5: Are tensions resolved by evidence or explicitly held, and do scope, uncertainty and permitted wording survive the points-of-parity-and-difference handoff? Repair or withhold the affected combination. Stop when these safeguards are satisfied for supported claims and every remaining gap is explicit; this does not prove source completeness, acceptance or performance.
 
 
 
@@ -348,7 +359,7 @@ Version linkage: CJ-1.0 execution t.0[1541,11105), prior verified SHA-256 81af85
 
 Master v1.3 Part 13.1: [internal link] . CJ-1.0 independent exact-version receipt: [internal link] . It does not transfer as approval of CJ-1.1. Require independent exact revised execution validation and comparison lock.
 
-[CJ-1.4] HOLD note (governs every reference to "Master v1.3" in the carried text, including the Part 13 / Part 13.1 pointers and the runtime-length note): the "Master v1.3" full text stays HOLD. It is an AID governing document, not this framework's source, and it supplies no rule to this skill. The governing Master is FW-POS-002 Master v1.0 (settled 2026-12-20), whose output specification and self-check list are this skill's F3 and F4. The carried references stand as historical lineage only.
+[CJ-1.4] HOLD note (governs every reference to "Master v1.3" in the carried text, including the Part 13 / Part 13.1 pointers and the runtime-length note): the "Master v1.3" full text stays HOLD. It is an AID governing document, not this framework's source, and it supplies no rule to this skill. The governing Master is points-of-parity-and-difference Master v1.0 (settled 2026-12-20), whose output specification and self-check list are this skill's F3 and F4. The carried references stand as historical lineage only.
 
 
 
@@ -404,7 +415,7 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `points-of-parity-and-difference` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Points of parity and difference / 同等点と差別化点
@@ -433,7 +444,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `FW-POS-002`. Settling source: FW-POS-002 Master v1.0 (settled 2026-12-20). Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
+NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessible Drive/repo sources for `points-of-parity-and-difference`. Settling source: points-of-parity-and-difference Master v1.0 (settled 2026-12-20). Never reconstruct missing items; hold Section 13.1 certification open until the settling source is supplied.
 
 ### Deviation Classes D1 to D21 (Verbatim from Prevention Pack)
 - D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
@@ -459,7 +470,7 @@ NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessi
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-POS-002 Master v1.0 (settled 2026-12-20) (Drive ID `1QatxYpFHNCe5mi3ZfkYPYSrKmH0a2mGSlxkNKnekowg`), reproduced verbatim in original wording and order:
+Source: points-of-parity-and-difference Master v1.0 (settled 2026-12-20) (Drive ID `1QatxYpFHNCe5mi3ZfkYPYSrKmH0a2mGSlxkNKnekowg`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written from the held article and the reviews; stays in the Master; never copied into the runtime SKILL.md)
 
@@ -501,8 +512,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -510,5 +521,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v1.4.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v1.4.7 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v1.4.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
+- v1.4.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
