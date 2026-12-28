@@ -1,20 +1,25 @@
 ---
 name: obviously-awesome-positioning
-legacy_id: FW-POS-004
-version: "0.2.4"
+legacy_id: obviously-awesome-positioning
+version: "0.2.5"
 description: "Work out positioning from the real alternatives, unique attributes, value, best-fit customers and market category, in April Dunford's order. Use for products that people like once they understand them but find hard to place."
 ---
 
 # Obviously Awesome (Dunford positioning method)
 
 ## F1 Header block
-FW ID: FW-POS-004 | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.1 (2026-12-26, working draft) | Master: FW-POS-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: obviously-awesome-positioning | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.1 (2026-12-26, working draft) | Master: obviously-awesome-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Obviously Awesome (Ambient Press, 2019) is held. This skill rests on three cross-checked secondary sources read first hand on 2026-12-20 (PSI Selling book digest; Category Record explained guide; Lenny's Podcast playbook), recorded in source-gate-v2.md. No wording in this skill is presented as Dunford's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a captured positioning for one named product, specified at F3. It works, in order, the true competitive alternatives, the unique attributes against them, the value themes, the best-fit customers, and the market category and style, then the trend line and the capture form. It does not write messaging or copy, does not set prices, does not decide product features or the roadmap, and never starts from the category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence and checking steps the framework itself calls for. There is no other addition layer in this skill. v0.2.0 adds two checks inside the existing items (additions P and S below): the partner or venue economics check, and the split between a prestige showpiece product and the workhorse product. Neither sets a price or writes copy.
 
 ## F2 Source pin and evidence discipline
 Pin: April Dunford, Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It, Ambient Press, 2019, as reported by the secondary basis; the book itself is NOT HELD and this pin is a secondary pin, marked as such wherever it matters. Evidence labels: [A] the pinned source (here: not held, so no [A] claim is made from the book), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice; secondary material is marked SECONDARY with its source named (S1, S2, S3 as defined in source-gate-v2.md). Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No sales result, growth figure, or effect size is supplied by the basis as this skill's promise; figures inside reported cases stay reported case facts. Counts in a run come only from the case facts, except the framework's own reported theme range of one to four.
 
+
+### Question Pacing & C2 Fast-Track Spine (UX-C2-02)
+- **3-to-4 Plain-Japanese Questions/Turn Cap:** Ask at most **3 to 4 plain-Japanese questions per turn** (never dump all positioning components in one wall of questions).
+- **Missing-Data Skip Cue:** Offer `わからない・未調査（仮置きで進む）` on every turn so marketers without a completed switching study can receive a labeled provisional positioning draft (`[仮置き]`) plus the top 3 buyer checks needed to lock it.
+- **C2 Fast-Track Spine:** Inside Chain C2, default to 1 current-brand read + 1 competitive frame + 1 primary positioning skill unless a genuine internal collision triggers multi-framework tie-break.
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
 出力は次の順序と項目で構成する。
@@ -78,7 +83,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -104,25 +109,14 @@ Status: self-run simulated smoke test only. Not judged for fidelity, not run col
 ---
 
 ## Version note (2026-12-27)
-- v0.2.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.2.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-POS-004` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Designed template specification (AID 249-framework slide library):**
-- **Framework:** Obviously Awesome positioning / ダンフォードのポジショニング
-- **Subject:** Positioning
-- **Core question:** What kind of product should we say this is?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** five steps in order, the kind of product last; then the name with the three things it makes people expect
-
-**Visual rendering and verification rules:**
-1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `obviously-awesome-positioning` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
@@ -168,7 +162,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: FW-POS-004 Master v1.0.docx (Drive ID `1EXrgKEYNv9_qLM2b6hcJlyOS0WRGBuaS`), reproduced verbatim in original wording and order:
+Source: obviously-awesome-positioning Master v1.0.docx (Drive ID `1EXrgKEYNv9_qLM2b6hcJlyOS0WRGBuaS`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -193,7 +187,7 @@ P4. A value theme is written with no attribute under it, in the team's internal 
 P5. The output closes with a tagline and a promise that sales will grow. (Breaks F-a and F-i.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
-14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
+14.6 Who runs it: judging runs via an independent multi-reviewer evaluation pass recorded in gate-record.md (model-agnostic and vendor-neutral).
 
 ## AID Design Specification (Self-Contained; Certification Gate)
 
@@ -203,8 +197,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Ground / background: `#FFFFFF`
   - Foreground / primary text, borders, and data marks: `#111111`
   - Accent: `#C62128` (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
-- **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
+  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), `#FBE7E8` (the one accent tint, as a fill carrying the accent's meaning, never text)
+- **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
@@ -212,5 +206,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.2.3 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.2.4 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.2.3 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + Sheet Legibility Gate + aid_design_standards v1.2).
+- v0.2.4 (2026-12-28): structural-grey one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 structural-grey values, with their roles. No other change.

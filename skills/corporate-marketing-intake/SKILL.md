@@ -8,7 +8,7 @@ description: "Build a verified minimum corporate fact sheet for Japanese in-hous
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
 ## F1 Header block
-Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28, Chain C1 V4 Round 2 polish on v1.0.3) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
+Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Chain C1 V4 UX polish on v1.0.2) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
 Scope statement: this skill produces only the six-field corporate intake fact sheet specified at F3 (request and organizational context, verified commercial baseline, customer and channel evidence, stakeholder and governance constraints, open unknowns and evidence-gap register, intake readiness verdict and re-entry handoff). It is invoked by `front-door-triage` at R3 whenever a corporate marketing case fails the thin-facts gate. It does not diagnose constraints, run root-cause trees, choose a marketing strategy, or recommend tactics. For local small businesses (single shops, clinics, local trades), route to `little-data-intake` instead. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -72,7 +72,7 @@ Credit line, written exactly as the last line of the framework output:
 - CI4. Does Field 5 list every blocking unknown concretely with its likely internal holder and retrieval effort?
 - CI5. Is Field 6 exactly one of `READY FOR ROUTING`, `READY WITH PROVISIONAL GAPS`, or `TOO THIN TO ROUTE - RETURN LIST ISSUED`, with an explicit re-entry handoff to `front-door-triage` R3/R4?
 - CI6. Did the output stay strictly inside intake without diagnosing constraints, naming a root cause, or recommending any channel, campaign, or tactic?
-- CI7. Terminal PNG gate: has the 1-page visual summary card been rendered as a PNG, verified to exist, and visually inspected for zero clipping, zero overlap, white ground `#FFFFFF`, `#111111` text, and single `#C62128` accent?
+- CI7. Dual-mode terminal output gate: copy-pasteable Japanese Markdown summary delivered by default; optional 1-page PNG visual summary card rendered and visually verified (zero clipping, zero overlap, white ground `#FFFFFF`, `#111111` text, single `#C62128` accent) when requested or at final chain exit in a rendering-capable runtime.
 
 ## F5 Exclusions
 Diagnosing the binding constraint (that belongs to `constraint-closest-to-sales` at R4); assigning a Cynefin domain (that belongs to `cynefin-problem-routing` at R2); choosing a chain or recommending any channel, campaign, creative, price change, or budget allocation; using small-business map/review listing fields from `little-data-intake` for a corporate team; promoting verbal wishes or executive assumptions into verified facts; inventing baseline numbers or filling gaps from memory or generic benchmarks; drafting marketing content, articles, or posts.
@@ -96,7 +96,7 @@ Deliver only the six F3 fields in the F8 reader layers. Do not perform root-caus
 
 ## F9 Internal self-check gate
 Before releasing any output, verify F3, F4 (CI1 to CI7), F5, F6, F8, and D1 to D6. Record the gate result in the working record; never show internal gate checks in reader-facing output.
-- Terminal PNG image gate: the filled visual summary card must be rendered as a PNG, exist on disk, and pass visual inspection before marking the run complete.
+- Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 
 ## F10 Test hooks
 - T1 (Corporate SaaS renewal drop with thin facts): requester says "enterprise renewals dropped this quarter, should we run a webinar?" without cohort renewal data or cancellation reasons -> Field 1 quotes request, Field 2/3 mark cohort renewal and cancellation logs "not supplied", Field 5 names RevOps/CS pulls, Field 6 issues `TOO THIN TO ROUTE - RETURN LIST ISSUED` with exact `intake_return_facts`, zero tactic advice.
@@ -126,23 +126,17 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Strict separation from `little-data-intake` (local small business) and from R4 diagnosis (`constraint-closest-to-sales`).
 
 ## Changelog
-- v1.0.4 (2026-12-28): Applied Chain C1 V4 Round 2 polish (`R2-M-001`): added a compact 1-line plain-Japanese entry step roadmap for directors at the first intake turn (3問の確認、戦略の整理、1枚メモの仮ドラフト). No intake field, readiness verdict, or gate changed.
 - v1.0.3 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-002`, `UX-C1-RV-006`): aligned CI2 with Provisional Estimate Mode so requester-supplied rough figures explicitly tagged `【仮値・本人感覚】` are permitted while untagged estimates, invented figures, and industry-average figures stay prohibited; renumbered the duplicate Procedure step 4 and shifted later steps.
 - v1.0.2 (2026-12-28): Applied Chain C1 V4 UX pilot patches (`UX-C1-01`, `UX-C1-02`, `UX-C1-05`): added Provisional Estimate Mode (`【仮値・本人感覚】`) enabling `READY WITH PROVISIONAL GAPS` on same-day deadlines, enforced 3 to 4 plain-Japanese questions per turn starting with the 3-question Fast-Track Core, added Dual-Layer Display Rule for plain-Japanese labels, and removed legacy skill ID references from body.
 - v1.0.1 (2026-12-28): Patched V3 verification findings (`RTR-V3-004`..`006`): replaced legacy skill ID in F3 credit line with `corporate-marketing-intake`; standardized router re-entry target at R3 across Field 6, T2, and Procedure; aligned PNG summary card wording with Delivered-Sheet Gate Condition 4.
 - v1.0.0 (2026-12-28): Initial canonical release, built to close the Front-Door Router corporate thin-facts gate gap identified in the 2026-12-28 router meta-audit.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `corporate-marketing-intake` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `corporate-marketing-intake` (in-house corporate pre-routing intake fact sheet). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and concrete next-pull action items (resolved facts and explicit next-pull actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `corporate-marketing-intake` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

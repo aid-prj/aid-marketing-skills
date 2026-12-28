@@ -2,7 +2,7 @@
 name: validate-before-building
 legacy_id: SK-EX-VALIDATE-FIRST
 description: "Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and discovery-synthesis-and-validation pre-registered PASS/KILL commitment thresholds."
-version: "1.0.0"
+version: "1.0.1"
 ---
 
 # Validate Before Building (Sell via PDF, Test via Landing Page)
@@ -118,7 +118,7 @@ To serve Japanese in-house corporate product, new-business, B2B/SaaS, and B2C la
 
 1. **Mandatory Upstream Anchors (No Ungated Experiments):**
    - **Offer Anchor (`working-backwards`):** The validation artifact (PDF proposal, executive brief, or landing page) must match the customer problem, benefit, and pricing promise locked in the `working-backwards` PR/FAQ.
-   - **Pre-Registered Thresholds (`discovery-synthesis-and-validation`):** Before any validation move starts, import Field 5 from `discovery-synthesis-and-validation`: the falsifiable hypothesis, target cohort, primary commitment metric (Level 2 or Level 3 commitment preferred; vanity clicks alone are forbidden), numeric **PASS threshold**, numeric **KILL / PIVOT threshold**, timebox, and maximum budget cap. If no thresholds were pre-registered, STOP and run `discovery-synthesis-and-validation` first.
+   - **Pre-Registered Thresholds (`discovery-synthesis-and-validation`):** Before any validation move starts, import Field 5 from `discovery-synthesis-and-validation`: the falsifiable hypothesis, target cohort, primary commitment metric (Level 2 or Level 3 commitment preferred; vanity clicks alone are forbidden), numeric **PASS threshold**, numeric **KILL / PIVOT threshold**, timebox, and maximum budget cap. If formal discovery sample thresholds have not yet been met (UX-C4-01), keep full-build sign-off gated, **but do not dead-end the user**: draft a **Provisional PASS/KILL Threshold Table** tagged `[PROVISIONAL - NEEDS N MORE INTERVIEWS]` and a **1-Page Japanese Discovery Sprint Request (`追加検証2週間・予算申請メモ`)** so the team can secure committee approval for the missing interviews while locking the validation contract.
 2. **Corporate Validation Modes (extending the original 2 moves to enterprise/corporate realities):**
    - **Move 1 Corporate Equivalent (Direct Commercial Offer Test):** For B2B/enterprise, send a 1-to-3-page PDF proposal or executive solution brief with real scope, delivery timeline, and price to qualified target accounts (`monetizing-innovation` price band included) and record concrete commitments (paid pilot, signed LOI, formal procurement review, or explicit rejection reason).
    - **Move 2 Corporate Equivalent (Controlled Market-Pull Test):** Run a focused landing page, waitlist-with-qualification, pre-order/deposit page, or concierge booking flow under corporate legal, brand, and disclosure approval (`platform-disclosure-rules`, `publishing-qa`). Never publish deceptive fake-door claims that damage corporate brand trust; state clearly when an offer is a limited pilot, pre-order, or early-access cohort.
@@ -133,17 +133,12 @@ To serve Japanese in-house corporate product, new-business, B2B/SaaS, and B2C la
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; aligned with `working-backwards` PR/FAQ and `discovery-synthesis-and-validation` pre-registered numeric PASS/KILL thresholds; expanded solo-founder PDF/LP moves to corporate B2B/SaaS/B2C pilot, LOI, pre-order, and brand-safe validation modes; added explicit Go/Pivot/Kill Owner gate and `strategic-decision-check` / `decision-journal-and-kill-criteria` handoff.
 - v0.1 (2026-12-21): Initial execution discovery draft.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `validate-before-building` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `validate-before-building`. Render a structured 1-page visual-summary card (`PNG`) containing the headline validation verdict (PASS, INCONCLUSIVE, or KILL/PIVOT), the pre-registered PASS/KILL thresholds vs. observed commitment counts across Move 1 and Move 2, and the Owner Go/No-Go handoff.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `validate-before-building` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

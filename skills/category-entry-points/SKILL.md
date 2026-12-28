@@ -1,14 +1,14 @@
 ---
 name: category-entry-points
-legacy_id: FW-TI-004
-version: "0.1.4"
+legacy_id: category-entry-points
+version: "0.1.5"
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
 
 # Category Entry Points
 
 ## F1 Header block
-FW ID: FW-TI-004 | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-TI-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: category-entry-points | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: category-entry-points Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Jenni Romaniuk, Category Entry Points in a B2B World (The B2B Institute at LinkedIn, 2022), full report read first hand; foundation paper Romaniuk and Sharp (2004) on brand salience held locally and read first hand. Better Brand Health (2023) and Building Distinctive Brand Assets (2018) are not held and no element of this skill rests on them.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a CEP portfolio for one named category and brand, specified at F3. It decides which buying situations the brand prioritises building memory links to, which it drops and why, through which touchpoints each priority situation is shown together with the brand, and how the links are measured. It does not design the product, the price, or distribution; it does not design the colours, shapes, or sounds that identify the brand; it does not write benefit claims as entry points. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the elicitation, record, sequencing, and survey steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -62,7 +62,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: カテゴリー・エントリー・ポイント is お客さんが買うことを思い出す場面やきっかけ at first use, then used consistently; 落とす判断の3つの観点 are named in plain words where the block needs them. Where the framework output leaves a CEP 未確認 or links 未測定, the plain layer carries the same openness in plain words.
 
 ## F9 Internal self check gate
-Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report BLOCKED/INCOMPLETE.
+Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output. Terminal image gate: confirm that the filled slide has been rendered to an actual image file (PNG) matching the completed fields and verified to exist; a run without the verified rendered slide image file fails this gate and must report dual-mode Markdown fallback (UX-LIB-01).
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -99,9 +99,9 @@ Name the category, the brand, and the decider, and fix the buyer population (cat
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
 - 文の中に、/、=、#、%、*、空白、半角の ( ) を入れない。「24/7」は「一日中」のように書きかえる。数字は半角。
-- 【表・テキスト代替の禁止】スライドの画像ファイル（PNG）を作成・確認できない場合は、表やテキストだけで完了とせず、必ず「BLOCKED/INCOMPLETE」と報告して止める（何が画像を阻んだかと、完了に必要な条件を明記する）。リンクのテキスト出力だけで完了としてはならない。
+- 【デュアルモード出力（UX-LIB-01）】複数段チェーン内やテキスト専用環境では、稟議・資料にそのまま貼れる日本語Markdownメモ／表を標準出力として完了してよい。画像生成が可能な環境で明示リクエストまたはチェーン最終出口の場合は、任意のPNG要約カードを出力・目視確認する。
 
-何も書いていないスライド（PowerPoint）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/category-entry-points_ja.pptx
+何も書いていないスライド雛形（.pptx）は、読む人がほしいと言った時だけわたす：https://github.com/aid-prj/aid-marketing-skills/raw/main/slides/category-entry-points_ja.pptx
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

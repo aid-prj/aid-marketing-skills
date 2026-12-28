@@ -2,22 +2,27 @@
 name: workflow-launch
 legacy_id: WF-06
 description: "Step 6 of the AID campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
+version: "0.2.3"
 ---
 
 # Workflow: Launch
 
 ## F1 Header block
 
-FW ID: WF-06 | Framework: 06 Launch (AID workflow, execution step) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.2 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
+FW ID: WF-06 | Framework: 06 Launch (AID workflow, execution step) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.3 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one launch pack specified at F3. The Master limits this step to preparing, checking, putting live or stopping, and recording a launch. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the approved row: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill. Nothing in this skill publishes anything in its own case runs: the cases are fictional preparation and recording exercises.
 
 ## F2 Source pin and evidence discipline
 
-Pin: the approved WF-06 row (workflow map rows file, WF-06 section), approved with amendments by Claude on 2026-12-20 (approval reply 2026-12-20 11:05). The row states the receives, the observables stop, the who does what requirement, video as the main execution format, the launch record hand, the human approval point, and time and cost per job with no saving claimed. No book, no external author, and no published launch framework is a source.
+Pin: the approved WF-06 row (workflow map rows file, WF-06 section), approved with amendments under the approved workflow specification on 2026-12-20 (approval reply 2026-12-20 11:05). The row states the receives, the observables stop, the who does what requirement, video as the main execution format, the launch record hand, the human approval point, and time and cost per job with no saving claimed. No book, no external author, and no published launch framework is a source.
 Evidence labels: [A] the pinned row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (approved WF-06 row; approval amendments).
 Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. Absent observables are never written as not supplied and then passed over: they stop the launch, per F3.
 
+
+### Plain-Japanese Corporate Lead & Collapsible Audit Footer (UX-C5-03)
+- Open every Japanese corporate output with a concise plain-Japanese executive lead (`ローンチ確認と公開前チェックの要点`) before structured hand fields.
+- Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->

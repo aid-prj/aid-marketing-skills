@@ -2,7 +2,7 @@
 name: weekly-creative-review-loop
 legacy_id: SK-EX-CREATIVE-REVIEW
 description: "Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract evidence-backed why, brief next week's iterations, and enforce Owner approval and Decision Journal handoff."
-version: "1.0.0"
+version: "1.0.1"
 ---
 
 # Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop
@@ -33,9 +33,9 @@ The source's technique, in the source's own order (this is the whole of what thi
 - Score each piece across 8 concrete dimensions: (1) Angle, (2) Hook (what stopped the scroll?), (3) Promise, (4) Avatar (who it spoke to), (5) Awareness level, (6) Pacing (how fast/slow info was revealed), (7) Desire, and (8) Format (VSL, UGC, static, etc.).
 - Use the extracted "why" to brief next week's iterations rather than testing randomly.
 
-Tools the source names: Meta Ads (works equally for organic SNS posts in a simple spreadsheet).
+Tools the source names: paid social and multi-channel ad platforms (works equally for organic SNS posts in a simple spreadsheet).
 
-Tool dependency judgment (the wide-acceptance rule): Meta Ads is a widely used advertising platform and is named as the review's home ground, not as a requirement; the source itself states the same review works for organic SNS posts in a simple spreadsheet, and any spreadsheet the reader already uses runs this skill completely. No obscure or vendor-locked tool appears in the source's steps.
+Tool dependency judgment (the wide-acceptance rule): paid social and multi-channel ad platforms are standard advertising channels, not a vendor-locked requirement; the source itself states the same review works for organic SNS posts in a simple spreadsheet, and any spreadsheet the reader already uses runs this skill completely. No obscure or vendor-locked tool appears in the source's steps.
 
 Recorded caution from the discovery record: none seen for this entry. No caution is carried, and none is invented in its place.
 
@@ -105,8 +105,12 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 
 ## Section W: weekly update (execution layer)
 
-This skill sits on the Meta Ads platform and on the formats social platforms carry, which change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the source post itself, for edits or a fuller text; the format names the platforms currently use for the pieces a shop runs (the source's examples are VSL, UGC, and static), against the platforms' current help; and whether the review's home ground (Meta Ads reporting, or a spreadsheet for organic posts) still presents the week's pieces in one place. Moved ground means a new version of this skill and a fresh fidelity check; a format or report a platform has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
+This skill sits on paid social and multi-channel ad platforms and on the formats those platforms carry, which change without notice. Its last-checked date is in F1. A weekly refresh re-checks: the source post itself, for edits or a fuller text; the format names the platforms currently use for the pieces a shop runs (the source's examples are VSL, UGC, and static), against the platforms' current help; and whether the review's home ground (ad-platform reporting across paid social/multi-channel campaigns, or a spreadsheet for organic posts) still presents the week's pieces in one place. Moved ground means a new version of this skill and a fresh fidelity check; a format or report a platform has removed is marked dated, and runs stop relying on it until the skill is rebuilt. Framework skills carry no such cadence; this one does.
 
+
+### Plain-Japanese Corporate Lead & Collapsible Audit Footer (UX-C5-03)
+- Open every Japanese weekly review with a plain-Japanese 3-line executive summary (`今週の勝ちパターン・停止判断・来週の制作指示`) before the 8-dimension scoring table.
+- Place internal English scoring codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## Procedure
 
 Order of work: list the week's pieces and mark winners and losers (Field 1); review the winners first, then the losers, scoring each on the eight dimensions (Field 2); extract the "why" from winners and losers (Field 3); write next week's brief from the extracted "why" (Field 4); close with the hold and open line (Field 5); then run the F4 self-check and record it with the build.
@@ -115,7 +119,7 @@ Order of work: list the week's pieces and mark winners and losers (Field 1); rev
 
 To operate as the production in-run optimization loop for Chain C5 (and feed Chain C11) while preserving the pinned 8-dimension winner/loser teardown method intact:
 
-1. **Multi-Channel Corporate Scope:** Applies not only to Meta Ads (VSL, UGC, static) but also to Google/YouTube, X, LinkedIn, TikTok, display, and owned organic social/content tests. Record the exact platform, placement, and campaign objective for every piece in Field 1.
+1. **Multi-Channel Corporate Scope:** Applies across all paid social and multi-channel ad platforms (video/VSL, UGC, static, display, search/social, and owned organic social/content tests). Record the exact platform, placement, and campaign objective for every piece in Field 1.
 2. **Evidence-Based Kill / Hold / Iterate / Scale Decision Rules (preventing noise kills and vanity-click winners):**
    - **Minimum Data Threshold Before Killing:** Never kill a creative piece on a handful of impressions or one noisy day. Require the pre-set minimum spend or impression floor (for example, >= 1.5x to 2.0x target CPA/CPL spend, or the campaign's pre-registered minimum sample from `decision-journal-and-kill-criteria`) unless a hard compliance, brand-safety, or broken-link defect occurs.
    - **Downstream Commercial Quality Check (Critical for B2B & Brand):** A piece with high CTR or low CPL that produces zero qualified SQLs, high refund/churn, or off-target leads is classified as a **FALSE WINNER (KILL/FIX)**, never scaled. Anchor winner/loser status to the economic ceiling from `unit-economics-cac-roas-backwards` (Max CAC / Max Cost-per-SQL / Target ROAS) and brand guardrails.
@@ -131,17 +135,12 @@ To operate as the production in-run optimization loop for Chain C5 (and feed Cha
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; expanded beyond Meta-only shop ads to multi-channel corporate B2B/B2C campaigns; added minimum-data kill floor, downstream SQL/commercial quality check (catching false winners), 4-state Kill/Hold/Iterate/Scale rules, Owner approval gate, `decision-journal-and-kill-criteria` handoff, and 3-week systemic escalation rule back to Chain C1.
 - v0.1 (2026-12-21): Initial execution discovery draft.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `weekly-creative-review-loop` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `weekly-creative-review-loop`. Render a structured 1-page visual-summary card (`PNG`) containing the week's winner/loser ranking with 4-state Kill/Hold/Iterate/Scale dispositions, the 8-dimension pattern summary, the top extracted 'why' findings, and next week's Owner-approval brief and Decision Journal log.
-
-**Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+**DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
+A run of `weekly-creative-review-loop` operates in **Dual-Mode Output**:
+1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
