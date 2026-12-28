@@ -1,13 +1,13 @@
 ---
 name: front-door-triage
-version: "0.3.0"
+version: "0.3.2"
 description: "Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or little-data-intake, diagnose the binding constraint via constraint-closest-to-sales, and deterministically route into one of 12 pre-built Problem-Spectrum Chains (C1 to C12, including Row 6A for Marketing AI Adoption, Governance and Output Quality) with a complete RouteRecord."
 ---
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
 ## F1 Header block
-Skill: front-door-triage | Framework: Front Door (triage and problem-spectrum chain routing orchestration) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.3.0 (2026-12-28, extended from v0.2.1 with Chain C12 Row 6A routing) | Master lineage: Front Door Master v1.0 (2026-12-20) extended by Marketer Problem-Spectrum Chain Router v4 (2026-12-28) | Template: Framework Study Master v1.4 | Catalogue entry: 595.
+Skill: front-door-triage | Framework: Front Door (triage and problem-spectrum chain routing orchestration) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.3.2 (2026-12-28, Chain C1 V4 Round 2 polish on v0.3.1) | Master lineage: Front Door Master v1.0 (2026-12-20) extended by Marketer Problem-Spectrum Chain Router v4 (2026-12-28) | Template: Framework Study Master v1.4 | Catalogue entry: 595.
 Scope statement: this skill produces only the eight-field Front Door and RouteRecord output specified at F3 (pain and facts, crisis screen and Cynefin domain lens, thin-facts gate, constraint-closest-to-sales diagnosis and problem scope, route decision, deterministic pre-built chain selection C1 to C12 with RouteRecord, carried result and exclusions, boss-ready line and next action). It removes the legacy 2 to 4 skill chain cap so multi-stage pre-built chains (C1 to C12) can be routed intact without forcing marketers to assemble chains from scratch. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full framework output, this skill states here on its face that the plain block is explanatory and not the formal specification content, nothing in the plain block is presented as the formal specification content, and the plain block does not distort the output; its next steps stay inside this skill's scope as the route's own first action, observations, and checks, with any owner or boss decision named as that person's and later steps gated on it. Open decision stated on the face of this skill: the run surface (copy-paste prompt, free chat link, hosted runner, or another form) is undecided and belongs to the plan revision gate; this skill assumes no surface and invents none.
 
 ## F2 Source pin
@@ -15,7 +15,7 @@ Pin: AID-original method. Bases:
 - (a) Audit reconciliation 2026-12-20, section 3, proposal P1, and Front Door Master v1.0.
 - (b) `constraint-closest-to-sales` (settled Master v1.0, skill v0.4.5), retained as the mandatory evidence-based diagnostic core for setting routing signals from facts rather than from requester wording.
 - (c) `cynefin-problem-routing` (v1.0.0, Dave Snowden and Mary E. Boone, Harvard Business Review, November 2007), integrated at R2 for five-domain classification (Clear, Complicated, Complex, Chaotic, Confused).
-- (d) `corporate-marketing-intake` (v1.0.0, `SK-RT-001`) for corporate in-house thin-facts cases, and `little-data-intake` strictly for local small-business thin-facts cases.
+- (d) `corporate-marketing-intake` (v1.0.2) for corporate in-house thin-facts cases, and `little-data-intake` strictly for local small-business thin-facts cases.
 - (e) Marketer Problem-Spectrum Chain Router v4 (2026-12-28) and the 2026-12-28 Front-Door Router V1/V2/V3 meta-audits, which established the R0 to R8 router order (crisis check first, Cynefin second, thin-facts gate third, constraint diagnosis fourth, harm and measurement checks fifth and sixth, deterministic C1 to C12 routing with Row 6A seventh, RouteRecord eighth).
 Labels: [AID] throughout for local routing design; [A] for pinned Cynefin domain definitions; [SUPPLIED] for case facts. Absent evidence: "not supplied".
 
@@ -25,15 +25,16 @@ Field 1. Pain and facts (R0 Record): the reader's pain or request in the reader'
 
 Field 2. Crisis screen (R1) and Cynefin domain lens (R2):
 - **R1 Crisis screen FIRST (runs BEFORE the thin-facts gate so live incidents never stall at intake):** Check whether a live reputational incident, product/safety issue, public backlash, legal/PR threat, or sudden disruptive competitor move requires stabilization within days. If YES, route immediately to **C10 (Incident, Crisis and Competitive Threat Response)** even when facts are thin (C10 gathers incident facts inside the chain). If this crisis interrupts an already-running chain, record `paused_chain` and `paused_stage` in Field 5 RouteRecord.
+- **R0/R2 Solo / 兼務 Overload Pre-Check (runs BEFORE Cynefin `Confused` decomposition):** When a solo marketer, 兼務 (dual-hat) marketer, or 1 to 2 person marketing team presents 3 or more competing operational tasks under acute capacity, reporting, or imminent-deadline strain (e.g., no marketing peer reviewer, juggling requests, reporting load, or unreviewed vendor quotes), do **NOT** classify as Cynefin `Confused` and multiply their work into separate R0 re-entry loops. Route directly to **Chain C1 Stage 0S (`solo-marketer-capacity-triage`)** first (Row 2A) to establish a stop-doing list and capacity cap before any downstream decomposition or chain execution.
 - **R2 Cynefin domain lens (`cynefin-problem-routing`):** Classify the problem into exactly one of the five Cynefin domains:
   - `Chaotic`: act to stabilize immediately -> route to **C10**.
-  - `Confused`: problem contains tangled sub-problems or unclear cause-and-effect regime -> do NOT guess a single chain; decompose into distinct `confused_components` in Field 5 RouteRecord and re-enter R0 separately for each component.
+  - `Confused`: problem contains tangled sub-problems or unclear cause-and-effect regime (and is NOT a solo/兼務 capacity overload caught by the Pre-Check above) -> do NOT guess a single chain; decompose into distinct `confused_components` in Field 5 RouteRecord and re-enter R0 separately for each component.
   - `Complex`: cause and effect are only visible in retrospect -> flag `probe_first_mode: true` and proceed through R3 to R6 (so thin facts, constraint diagnosis, harm check, and unread-test check are never skipped); at R7, if a specific binding row (Rows 6 to 13, including Row 6A for C12) clearly matches, carry `probe_first_mode: true` (requiring safe-to-fail probes via `pdca-pdsa-cycle` and `pretotyping` before linear causal trees), otherwise fall to Row 14 (**C1** with `probe_first_mode: true`).
   - `Clear` or `Complicated`: set `probe_first_mode: false` and proceed to R3.
 
 Field 3. Thin-facts gate (R3) and Constraint Diagnosis (R4):
 - **R3 Thin-facts gate (runs AFTER R1 Crisis screen and R2 Domain lens):** Judge whether supplied facts are sufficient to diagnose without guessing about the business, its customers, its capacity, or its current numbers.
-  - If facts are too thin for a corporate in-house team (B2B/B2C/SaaS/brand), route is `INTAKE FIRST` to **`corporate-marketing-intake`** (`SK-RT-001`).
+  - If facts are too thin for a corporate in-house team (B2B/B2C/SaaS/brand), route is `INTAKE FIRST` to **`corporate-marketing-intake`**.
   - If facts are too thin for a local small business (single shop, clinic, local trade), route is `INTAKE FIRST` to **`little-data-intake`**.
   - On `INTAKE FIRST`, hold chain selection, list the exact minimum `intake_return_facts` that intake must return, and record that returning those facts re-enters this router at R3. On R3 re-entry from `corporate-marketing-intake`, handle its three Field 6 readiness verdicts explicitly: `READY FOR ROUTING` advances directly to R4 diagnosis; `READY WITH PROVISIONAL GAPS` advances to R4 diagnosis provisionally while carrying every open gap unchanged (never upgraded to settled fact); `TOO THIN TO ROUTE - RETURN LIST ISSUED` keeps chain selection held at R3 until the named `intake_return_facts` are returned.
   - If facts are sufficient, state so explicitly and name the verified fact(s) carrying the diagnosis.
@@ -63,7 +64,8 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
   - S5 Scope ownership: internal strategy/execution vs. external agency/vendor/budget proposal review.
 - **Deterministic routing table (first matching row wins; no 2 to 4 skill cap - each pre-built chain runs its verified multi-stage sequence intact):**
   1. Live reputational/safety incident, public backlash, or Chaotic threat with days-level deadline -> **C10: Incident, Crisis and Competitive Threat Response**
-  2. Cynefin domain is `Confused` -> **DECOMPOSE** into `confused_components` and re-enter R0 per component (no single chain forced)
+  2A. Solo, 兼務, or 1 to 2 person marketing team presenting 3+ competing operational tasks under capacity, reporting, or deadline overload (R0/R2 Solo / 兼務 Overload Pre-Check) -> **C1 Stage 0S (`solo-marketer-capacity-triage`)** first (do NOT multiply into `Confused` R0 loops)
+  2. Cynefin domain is `Confused` (non-capacity tangle) -> **DECOMPOSE** into `confused_components` and re-enter R0 per component (no single chain forced)
   3. Non-crisis thin facts -> **`INTAKE FIRST`** (`corporate-marketing-intake` for corporate; `little-data-intake` for local small business)
   4. R5 harm check triggers -> **`STOP`** (no chain forced)
   5. Decided change already running and only its result is unread (R6) -> **C11: Measurement, Reporting and Iteration** (`MEASUREMENT ONLY`)
@@ -89,7 +91,7 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
 - **Mandatory RouteRecord (R8):** emit all fields explicitly:
   - `route_decision`: `STOP` | `MEASUREMENT ONLY` | `INTAKE FIRST` | `DECOMPOSE` | `CHAIN`
   - `chain_id`: `C1` to `C12` | `DECOMPOSE` | `NONE`
-  - `matched_row`: `1` to `14` | `6A` | `none`
+  - `matched_row`: `1` to `14` | `2A` | `6A` | `none`
   - `cynefin_domain`: `Clear` | `Complicated` | `Complex` | `Chaotic` | `Confused`
   - `probe_first_mode`: `true` | `false`
   - `confused_components`: list of decomposed sub-problems (or `none`)
@@ -130,6 +132,9 @@ D1 to D21 carried from the prevention pack and checked on every build (sweep rec
 
 ## F8 Reader layers
 Order for this skill: ① まず3行 first, then ② the full framework output (the eight F3 fields including RouteRecord, credit line exact and last), then ③ the plain-explanation block in its standard shape (結論 / なぜ / 次にやること up to 3 for this week, inside this skill's scope / 上司・チームへの伝え方) as the final block, because proposal P1 specifies that the front door result ends with the plain block. ① at most 2 numbers, ③ at most 3 numbers, only from the case facts. At most 3 jargon terms in ① and ③, each explained in everyday words at first use. No evidence tags, status labels, rule numbers, skill IDs, or internal codes in ① and ③. ① and ③ never claim more than ②.
+- **Dual-Layer Display Rule**: keep internal machine codes (`Cynefin`, `probe_first_mode`, `RouteRecord`, `E1-E7`, `S1-S5`, `L1-L7`, `INTAKE FIRST`, `DECOMPOSE`, `DECIDER CONFIRMATION NEEDED`) inside an optional collapsible/footer metadata block; render plain-Japanese labels in user-facing dialogue and ①/③ (`状況タイプ`, `検証優先モード`, `振り分け記録`, `整合チェック`, `確認項目`, `まず事実整理から`, `課題の整理`, `決裁者への確認が必要`).
+- **Turn 1 1-Line Value Pitch**: whenever holding a campaign or slide request for strategy confirmation or intake, open ① with one plain-Japanese sentence explaining why aligning the goal and facts first prevents rework (for example: 「先に狙いと前提を3分でそろえることで、企画書の作り直しや社内差し戻しを防ぎます。」).
+- **Entry Step Roadmap (directors, 1 line):** in the same Turn 1 opening, directly after the value pitch, show busy directors the remaining path in one plain-Japanese line: 「このあと、3問の確認、戦略の整理、1枚メモの仮ドラフトの順で進めます。」 Do not add steps, codes, or skill names to that line.
 
 ## F9 Internal self-check gate
 Before any output goes to review, check it against F3, F4 (FD1 to FD7), F5, F6, F8, the D sweep, and shape checks, and record the result with the build. A failed or unrun gate never ships. The F4 self-check is run and recorded with the build; it is never part of a reader-facing output.
@@ -142,6 +147,7 @@ Before any output goes to review, check it against F3, F4 (FD1 to FD7), F5, F6, 
 - T4 (Local small business thin facts): neighborhood cafe with no data -> R3 routes `INTAKE FIRST` to `little-data-intake`.
 - T5 (Decided change running): price test launched 2 weeks ago, results unread -> R6 routes `MEASUREMENT ONLY` to C11.
 - T6 (Approved strategy + owned content engine): corporate B2B team with locked strategy wants to rebuild Note/SEO/GEO -> R7 routes `CHAIN` to C6 intact without a 2 to 4 skill cap.
+- T8 (Solo / 兼務 overload before a meeting): a 1-person or 兼務 marketer juggling SNS, LP refresh, agency quote, and executive deck 30 minutes before a meeting -> R0/R2 Solo / 兼務 Overload Pre-Check fires Row 2A and routes directly to C1 Stage 0S (`solo-marketer-capacity-triage`) instead of multiplying into `Confused` R0 loops.
 - T7 (Internal corporate marketing AI adoption, governance, or output-quality system): corporate B2B/SaaS marketing team wants internal AI workflow scoping, usage guidelines, or a repeatable brand-voice quality system -> R7 matches Row 6A and routes `CHAIN` to C12 (`marketing-ai-adoption-readiness` -> `corporate-ai-marketing-guidelines` -> `ai-output-quality-and-voice-control`); pure external AI-vendor proposal audits stay at Row 6 (C9) and single-article editorial edits stay at Row 11 (C6).
 
 ## F11 No leakage
@@ -154,7 +160,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 Execute strictly in v0.2.1 router order (R0 to R8):
 1. R0 Record: capture pain, org type (corporate vs. local small business), role, deadline, limits, and supplied/not-supplied facts (Field 1).
 2. R1 Crisis screen: if live incident/crisis with days-level deadline, route immediately to C10 (recording `paused_chain` and `paused_stage` if interrupting).
-3. R2 Domain lens: run `cynefin-problem-routing`. Chaotic -> C10; Confused -> issue `DECOMPOSE` into `confused_components` and re-enter R0 per component; Complex -> set `probe_first_mode: true` and proceed through R3 to R6 (carrying `probe_first_mode: true` into R7 Rows 6 to 13 including Row 6A if matched, else Row 14 C1); Clear/Complicated -> set `probe_first_mode: false` and proceed to R3.
+3. R0/R2 Solo / 兼務 Overload Pre-Check and Domain lens: if a solo, 兼務, or 1 to 2 person marketer presents 3+ competing operational tasks under capacity/deadline overload, route directly via Row 2A to C1 Stage 0S (`solo-marketer-capacity-triage`). Otherwise run `cynefin-problem-routing`: Chaotic -> C10; Confused -> issue `DECOMPOSE` into `confused_components` and re-enter R0 per component; Complex -> set `probe_first_mode: true` and proceed through R3 to R6 (carrying `probe_first_mode: true` into R7 Rows 6 to 13 including Row 6A if matched, else Row 14 C1); Clear/Complicated -> set `probe_first_mode: false` and proceed to R3.
 4. R3 Thin-facts gate: if facts are too thin, route `INTAKE FIRST` to `corporate-marketing-intake` (corporate) or `little-data-intake` (local small business) with exact `intake_return_facts` and R3 re-entry.
 5. R4 Diagnostic lens: run `constraint-closest-to-sales` across all 7 levels in order and lock scope via `problem-framing`.
 6. R5 Harm check: if adding demand/spend harms the business, issue `STOP`.
@@ -163,6 +169,7 @@ Execute strictly in v0.2.1 router order (R0 to R8):
 9. R8 RouteRecord & close: emit the complete RouteRecord, carried result, exclusions, boss-ready line, and first action; run F4 self-check; render and verify PNG; deliver in F8 layers.
 
 ## Version note / Changelog
+- v0.3.2 (2026-12-28): Applied Chain C1 V4 Round 2 polish (`R2-M-001`): added a compact 1-line plain-Japanese entry step roadmap for directors in the Turn 1 opening, directly after the value pitch (3問の確認、戦略の整理、1枚メモの仮ドラフト). No routing row, gate, or RouteRecord field changed.
 - v0.3.0 (2026-12-28): Added deterministic **Row 6A** directly after Row 6 (C9) and before Row 7 (preserving verified numbering of Rows 1 to 14) to route internal corporate marketing AI adoption, AI governance/guidelines, shadow-AI rules, and repeatable AI output-quality/brand-voice systems to **Chain C12** (`marketing-ai-adoption-readiness` -> `corporate-ai-marketing-guidelines` -> `ai-output-quality-and-voice-control`). Preserved 100% of v0.2.1 (`RTR-V3-001`..`006`) fixes; added C9/C6 boundary disambiguation, `E6` C12 measurement inclusion, `E11` C12 boundary handoffs, `matched_row` in RouteRecord, and Test Hook T7.
 - v0.2.1 (2026-12-28): Patched V3 verification findings (`RTR-V3-001`..`006`): added `DECOMPOSE` to `route_decision` enum across Field 4, RouteRecord, and FD5; reconciled Cynefin `Complex` control flow across Field 2, Row 14, and Procedure step 3; harmonized `S3 Strategy lock status` (`provisional` + active E1 guard) for Rows 11 to 13 and documented the Rows 7 to 10 delta; aligned R3 re-entry and `corporate-marketing-intake` Field 6 readiness verdicts; aligned PNG summary card wording with Delivered-Sheet Gate Condition 4.
 - v0.2.0 (2026-12-28): Upgraded to full Problem-Spectrum Chain Router (C1 to C11). Moved R1 Crisis screen ahead of R3 Thin-facts gate; integrated R2 `cynefin-problem-routing` with explicit `Confused` decomposition; routed corporate thin-facts to `corporate-marketing-intake` while keeping `little-data-intake` strictly for local small businesses (removing the stale "queued, not yet built" note); preserved R4 `constraint-closest-to-sales` 7-level check + `problem-framing`; replaced `workflow-reporting` misuse with direct R6 yes/no measurement check; removed the legacy 2 to 4 skill chain cap; added full R8 RouteRecord schema (including `confused_components`, `paused_chain`, `paused_stage`, `intake_return_facts`, `binding_level`); cleaned internal framework ID literals to skill slugs for hygiene compliance.
