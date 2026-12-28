@@ -2,14 +2,14 @@
 name: workflow-creative
 legacy_id: WF-03
 description: "Step 3 of the campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed."
-version: "0.4.7"
+version: "0.4.8"
 ---
 
 # Workflow: Creative
 
 ## F1 Header block
 
-FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: workflow-creative only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.7 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: workflow-creative only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.8 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one creative hand specified at F3. The Master limits this step to turning the approved strategy hand into a creative product in draft form and handing it to the production step; it re-decides no strategy and produces nothing itself. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 
@@ -54,7 +54,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 [W] Table=Output specification | Field=Observable carried forward | Type=the observable measurement will check, restated from the strategy step unchanged, with its unit, its comparison point, and its measurement window; plus any element of the expression that would change what will be counted, named, or none | Allowed unknowns=parts may read not supplied exactly as they arrived; no part is completed by invention here | Dependencies=the strategy hand | Next decision=measurement later reports against this observable and no other; an element named here is removed before production
 [W] Table=Output specification | Field=Rejected directions | Type=the creative directions considered for this hand and not used, named one by one with the reason in one line, or none | Allowed unknowns=none where directions were considered | Dependencies=creative idea | Next decision=production and later steps do not revive a rejected direction without returning to this step
 [W] Table=Output specification | Field=Human approval point | Type=the owner approves the creative product in this draft form before production starts; no approval means no production | Allowed unknowns=none allowed to pass silently: if no approver is named in the hand, the creative hand is marked HOLD and returned to the strategy step | Dependencies=whole hand | Next decision=production starts only after this approval
-[W] Table=Output specification | Field=Time and cost (agency vs own route) | Type=deadline, and the time and money for each route as stated in the strategy hand or the brief; the corresponding Time and cost field received from the strategy step is read as this field whatever parenthetical label it carries | Allowed unknowns=not supplied, route by route | Dependencies=the hand's stated limits | Next decision=a route is chosen on stated facts, never on an invented saving
+[W] Table=Output specification | Field=Time and cost (agency vs own route) | Type=deadline, and the time and money for each route as stated in the strategy hand or the brief; temporary input alias for this version only: accept the previous parenthetical label, namely the earlier Time and cost label that compared an agency with the originating organization, and read that field as Time and cost (agency vs own route); always write Time and cost (agency vs own route) in output, matching the strategy, creative, and production steps; this alias will be removed in the next minor version, v0.5.0 | Allowed unknowns=not supplied, route by route | Dependencies=the hand's stated limits | Next decision=a route is chosen on stated facts, never on an invented saving
 [W] Item=Decision trail | Value=Every fact in the hand traces to the strategy hand or is marked not supplied or provisional. A change to the decision, the target perception, or the observable reopens the strategy step, not this step; a change to the expression reopens this step and its approval.
 Credit: workflow-creative.
 <!-- END OUTPUT SPEC -->
@@ -200,3 +200,4 @@ v0.4.0 (2026-12-21): reissued against Master v1.3 under the value fix (governed 
 v0.4.4 (2026-12-28): Batch A Round 2 BA-R2-002. Procedure Step 1, the Working rules HOLD rule (Master edge C-E1), and EL1 now carry the explicit exception for the Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01): creative drafting proceeds under PROVISIONAL STRATEGY LOCK, and final launch stays gated on Owner sign-off. The HOLD stop otherwise stands.
 v0.4.5 (2026-12-28): Batch A Round 3 BA-R3-001. The F3 Received strategy check and Exclusions surfaced fields, the F4 ST1 failure behavior, and Solo mode step 1 now carry the same explicit exception for the Lightweight Campaign Entry Bridge (4-Item Mini Strategy Lock / UX-C5-01): creative drafting proceeds under PROVISIONAL STRATEGY LOCK, and final launch stays gated on Owner sign-off. The HOLD stop otherwise stands.
 v0.4.7 (2026-12-29): Required a written brand sheet before any draft generation, added an anonymized worked example, and replaced organization-specific wording with generic wording.
+v0.4.8 (2026-12-29): Aligned the Time and cost field label across strategy, creative, and production, added a temporary input alias, and replaced any remaining organization-specific wording with generic wording.
