@@ -208,7 +208,7 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - **Path**: `skills/slide-quality-review-simulator-ja/SKILL.md`
 
 ## Changelog
-- v1.0.3 (2026-12-29): Wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step before slide rendering, checked when reviewing pre-render outlines. Noted that real finished presentation slide outputs stay 16:9 landscape under the Aspect Ratio Follows Objective principle of `visual-copy-conciseness` v1.0.1. Also removed internal boundary references (internal template QA slug and internal lifecycle record) so the file passes the public boundary check.
+- v1.0.3 (2026-12-29): Wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step before slide rendering, checked when reviewing pre-render outlines. Noted that real finished presentation slide outputs stay 16:9 landscape under the Aspect Ratio Follows Objective principle of `visual-copy-conciseness` v1.0.2. Also removed internal boundary references (internal template QA slug and internal lifecycle record) so the file passes the public boundary check.
 - v1.0.1 (2026-12-28): Raised `合格` / `論理合格・描画後確認待ち` bar from `>= 28/35` (floor 3/5) to `>= 32/35` (91%, floor `>= 4/5`, `>= 4` dimensions at `5/5`, zero Fatal/Major Red Flags) across anchors, verdict table, self-checks, and test hooks (`C16-V2-002`).
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator with 3-second executive scan protocol, 7-dimension 35-point rubric, 8 instant red-flag triggers, surgical Before -> After tear-down with `守る箇所` protection, and mandatory pre-delivery wiring across all slide-producing skills, `front-door-triage`, and Chain Router v5.
 
