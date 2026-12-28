@@ -1,14 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-version: "0.1.9"
+version: "0.1.11"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.9 (2026-12-29; wired the recommended pre-draft objective and CTA definition gate and the CTA Achievement Gate of at least 9 of 10 ACHIEVED for conversion-oriented deliverables; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.11 (2026-12-29; added Note prompt-article pre-publish checks for verbatim cold-run proof, starter integrity, single preview, starter-linked closing CTA, Japanese punctuation spacing, and the CTA-achievement reader test record; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
@@ -95,6 +95,7 @@ Before issuing a `READY` or `STOP` decision, verify the following pre-publish re
 1. **Final candidate text and platform slot record:** exact release-candidate copy, title, tags, and target platform (X, Note, or owned hub).
 2. **Passed upstream verification records:** `fact-checking-ja` (source/rights and numbers/comparisons), `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`), and for X/Threads `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`) + `x-hook-and-post-scorer-ja`.
 3. **Finished image and disclosure records:** owner-approved finished PNG assets (locked palette `#FFFFFF` / `#111111` / `#C62128`) plus `platform-disclosure-rules` / `honesty-and-ai-disclosure` sign-off where applicable.
+4. **For a Note article that teaches a prompt, starter, or workflow:** the starter cold-run record with its verbatim output, the starter integrity and preview counts, and the `cta-achievement-reader-test` record for this exact release candidate (see Note Prompt-Article Pre-Publish Checks).
 
 If any required upstream verification record is missing or stale relative to the latest draft edit, issue **`HOLD: Research Required`** (mapped to `STOP` in Field 7) and name the missing gate.
 
@@ -105,6 +106,17 @@ For every conversion-oriented or action-oriented deliverable (a piece whose purp
 
 When the deliverable is conversion-oriented and the CTA Achievement record is missing, stale relative to the latest draft edit, or FAIL, `publishing-qa` should issue `STOP` and route the draft back to `cta-achievement-reader-test` (or to `deliverable-objective-and-cta-definition` when the Target CTA was never locked). These gates complement, and do not replace, the mandatory reader simulation and social feed gates above. Deliverables with no intended reader action record this gate as not applicable with its reason.
 
+## Note Prompt-Article Pre-Publish Checks (v0.1.10, 2026-12-29)
+For every Japanese Note article that teaches a prompt, starter, or workflow, `publishing-qa` may NOT issue `READY` until all of the following pass. Any failure issues `STOP` and names the failed check:
+1. **Verbatim cold-run proof:** at least one verbatim excerpt of the article's own starter cold-run output is present as a blockquote and collated against the cold-run record. Narrated, hypothetical, or internal QA-record descriptions do not count. A missing cold-run record is `STOP` (upstream hold: `HOLD: Cold Run Required`).
+2. **Starter integrity:** if the starter block declares a number of outputs or steps, the listed items equal that number; every procedure, step list, or framework invoked inside the block is defined inside the block; every reader-filled placeholder carries a missing-data fallback hint (未確認可, 不明) or the block states one fallback rule covering all placeholders; the shown starter matches the cold-run starter, or differences are listed in the quality record.
+3. **Single preview:** the 3-line starter preview (what to paste, what comes back first, final output) appears exactly once in the article. More than 1, or 0, is `STOP`.
+4. **Starter-linked closing CTA:** the closing section's one first action is copying and running the starter block, named by its position. A closing whose first action is writing by hand, reflecting, or a general principle, without pointing to the starter, is `STOP`.
+5. **Japanese punctuation spacing:** zero ASCII spaces or full-width spaces directly after 。 、 ！ ？ and closing brackets (） 」 』 】 and similar), including leftover spaces after stripped citation tokens. Record the grep count; any count above 0 is `STOP`.
+6. **CTA-achievement reader test record:** the `cta-achievement-reader-test` record for this exact release candidate is present, current, and meets its declared bar (at least 9 of 10 simulated target readers `ACHIEVED`, 90 percent or more, unless the locked objective declares a stricter bar). A missing, stale, or failed record is `STOP`.
+
+The `output-quality-reader-simulator-ja` record required by the Mandatory Reader Simulation Pre-Publish Gate stays mandatory. The two records are separate: the reader simulation record does not satisfy the CTA-achievement reader test record, and the CTA-achievement reader test record does not satisfy the reader simulation record.
+
 ## Must-Follow Pre-Publish Hygiene and Epistemic Gate (v0.1.7, 2026-12-28)
 Every candidate piece MUST pass all five deterministic checks below before `READY` may be issued; any failure triggers an immediate `STOP`:
 1. **9-13 Zero Bare Note Link Gate (X):** Confirm ZERO bare Note URLs appear in the main X post OR in the first self-reply.
@@ -113,6 +125,8 @@ Every candidate piece MUST pass all five deterministic checks below before `READ
 4. **Fact vs. Reconstruction Disclosure and Epistemic Tagging:** Confirm every case study or research piece explicitly separates primary facts from framework reconstruction, carries dated primary-source citations, and strictly separates `確認済み` (verified), `仮説` (hypothesis), and `未確認` (unverified, never printed as settled fact); zero unverified duration or lift claims.
 5. **Corporate-Marketer Audience and AID Hygiene Lock:** Confirm examples target Japanese corporate marketers exclusively (zero cake, bakery, local-shop, or SMB drift), `Brand Holotype Model` is written in full, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
 
-## Changelog (v0.1.7)
+## Changelog (v0.1.11)
+- v0.1.11 (2026-12-29): Merged current main; kept both the recommended CTA objective and achievement gates (v0.1.9) and the Note Prompt-Article Pre-Publish Checks (v0.1.10).
+- v0.1.10 (2026-12-29): Added Note Prompt-Article Pre-Publish Checks: verbatim starter cold-run proof, starter integrity, single 3-line preview, starter-linked closing CTA, Japanese punctuation spacing, and the `cta-achievement-reader-test` record, kept separate from the mandatory `output-quality-reader-simulator-ja` record; removed the internal lifecycle slug and internal repository name from the Skills Executed record for the public repository boundary.
 - v0.1.9 (2026-12-29): Wired the paired `deliverable-objective-and-cta-definition` pre-draft gate and `cta-achievement-reader-test` post-draft CTA Achievement Gate (at least 9 of 10 `ACHIEVED`, 90% or more) as recommended gates for conversion-oriented deliverables; carried the public boundary cleanup of the Skills Executed record.
 - v0.1.7 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Must-Follow 100 five-point pre-publish STOP gate (9-13 zero bare Note link in main X post or first self-reply, zero Markdown pipe tables in Note, zero off-platform funnel gates in Note, Fact vs. Reconstruction disclosure and 確認済み/仮説/未確認 epistemic discipline, and corporate-marketer-only + AID hygiene lock).
