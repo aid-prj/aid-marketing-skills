@@ -38,6 +38,7 @@ Field 1. Incident header and classification:
 - Incident ID / working title, report timestamp (JST), response deadline (JST), and next scheduled fact-refresh time (JST).
 - Cynefin domain confirmation (`cynefin-problem-routing`): **Chaotic** (active harm/outage/safety/breach) vs. **Complicated/Complex** (contained dispute or allegation) vs. **Non-Crisis Redirect** (e.g. rival price cut -> redirect to Chain 8/Chain 1).
 - Severity tier: **Tier 1 (Safety / Legal / Regulatory / Material Data or Outage)**, **Tier 2 (Major Customer or Partner Disruption)**, **Tier 3 (Localised Complaint or Comment Escalation -> hand off to `moderation-and-crisis` or `complaint-handling`)**.
+- Rule E2 pause record (optional; recorded whenever the incident interrupted a live chain): `paused_chain` (the chain that was running when the incident interrupted it, for example `C5`) and `paused_stage` (the stage inside that chain, for example `media_plan`). Record both values exactly as they stood at interruption, and carry them unchanged through Field 7 to `corporate-crisis-communication` Field 7 for the return handoff. When the incident did not interrupt a chain, record `paused_chain: none` and `paused_stage: none`. Never guess a paused chain or stage that was not recorded.
 
 Field 2. Confirmed Facts Ledger (Operational Truth Only):
 Numbered table with columns: `Fact ID | Confirmed Statement (plain, non-speculative) | Source System / Operational Owner | Verified At (JST) | Safe to State Publicly? (Yes / Hold for Legal)`.
@@ -65,6 +66,7 @@ Field 7. Handoff gate verdict and Fact Owner sign-off:
   - **FULL STATEMENT AUTHORISED** (core facts confirmed and Legal/PR holds cleared).
   - **REDIRECT TO NON-CRISIS CHAIN** (e.g. competitive threat -> C8/C1; single comment -> `moderation-and-crisis`).
 - Named Fact Owner role and Legal/Executive Approver role (`rapid-daci-decision-roles`).
+- Rule E2 pause record carried forward: `paused_chain` and `paused_stage` from Field 1, unchanged, for the `corporate-crisis-communication` Field 7 return handoff.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 
@@ -133,6 +135,7 @@ Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-
 ## Changelog
 
 - v1.0.0 (2026-12-28): Initial production release (`SK-CR-002`), establishing operational incident verification strictly before public crisis statements in Chain 10.
+- v1.0.0 patch (2026-12-28, C10-V3-002): added the optional Rule E2 `paused_chain` / `paused_stage` record to Field 1, carried forward unchanged in Field 7.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 

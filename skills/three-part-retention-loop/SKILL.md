@@ -58,7 +58,7 @@ Field 3. Mystery gift record (source step 3). The gift as included in orders (id
 Field 4. Hold and open line. Every step not set, every element not performed, and the run's furthest completed step (for example: run stands at step 1, education flow set, survey not yet run). Churn and retention figures appear only as the reader's real numbers or as not supplied; no reduction in churn is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-RETENTION-LOOP 解約を減らす3つの仕掛け」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-07-13、保存217件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：AID「SK-EX-RETENTION-LOOP 解約を減らす3つの仕掛け」v1.0.0、2026-12-28。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-07-13、保存217件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（出典の3手順への追加はない。企業の運用では、v1.0.0の企業内マーケター向け本番レイヤー（Corporate In-House Marketer Production Layer）をF6の定めに従って併せて使う）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -75,7 +75,7 @@ Inventing a churn rate, a survey result, a pause count, or a gift cost the reade
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and repeat B2C runs inside Chain 7. That layer adds no step to the source's three steps and no [AID] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the corporate B2B / SaaS / B2C mapping of the 3 retention steps, and the Chain 7 governance and commitment handoff. Outside that layer, no addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 
@@ -136,6 +136,7 @@ This production upgrade extends `three-part-retention-loop` from single-shop sub
 
 - v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q11-02 discovery pin.
 - v1.0.0 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired strictly after `churn-cause-diagnosis`, enforced renewal/referral separation, added corporate compliance checks, and wired `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria`.
+- v1.0.0 patch (2026-12-28, C7-V3-001): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer for corporate runs.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 

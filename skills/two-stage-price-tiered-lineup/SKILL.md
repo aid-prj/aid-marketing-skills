@@ -50,14 +50,22 @@ The output is one lineup record with the following fields in this order, followe
 
 Field 1. Mapping record. The source's six steps with their items and yen bands, stated as the Design Festa case's; beside each step, the reader's own item mapped onto the same two-stage logic (entry, mid-tier, or anchor role named), with the reader's own price as the reader sets it, or the step recorded as unmapped with the reason. A reader whose goods do not divide into entry, mid-tier, and anchor is recorded as such, and the run stops at this field rather than forcing the mapping.
 
+Corporate-run mapping (v1.0.0 Corporate In-House Marketer Production Layer, corporate B2B, SaaS, and distributor runs only): the reader's own item mapped at this field may be a corporate tier, plan, or distributor assortment, with its role named (entry / core commercial tier, mid-tier, or high-ticket anchor / flagship / enterprise tier) and its contract or list price as the reader sets it. The Design Festa items and yen bands stay stated as the source case's.
+
 Field 2. Ladder record. The lineup as stocked, step by step in the source's order: for each step, the item stocked, its price, and its quantity class (heavier stock, standard, or small quantity), each as stocked or recorded as not stocked. Steps the reader does not stock are shown as not stocked, never silently dropped, so the ladder's gaps are visible.
+
+Corporate-run mapping (corporate runs only): for each step, record the corporate tier, SaaS plan, or distributor assortment offered, its contract or list price, and its sales emphasis (actively sold entry tier, standard, or limited flagship offer), each as offered or recorded as not offered, so tier gaps stay visible.
 
 Field 3. Stocking record. The source's stocking rule as carried out: heavier stock in the low-price entry items and a small number of high-price items, until bestsellers are known, recorded as carried out or as differed from, with what differed. Step 5's own watch (tote bags and cloth goods: inventory weight) is recorded where the reader stocks that step: the quantity held and the weight or bulk problem, if any, as the reader reports it.
 
+Corporate-run mapping (corporate runs only): record the stocking rule as the distributor or channel allocation rule carried out (broader allocation to the low-price entry tier and a limited allocation to the high-ticket anchor tier until bestselling tiers are known), as carried out or as differed from, with what differed. Inventory weight is recorded only where the corporate run holds physical stock.
+
 Field 4. Bestseller record. What has become known: per step, the items that sold, as counted from the reader's own sales over a named period, or recorded as not yet known. When bestsellers are known, the record states the restocking change the reader made (heavier stock moved toward the known sellers), as made or as not made. No sales figure is stated that the reader did not count.
 
+Corporate-run mapping (corporate runs only): record, per tier, the contracts, subscriptions, or distributor orders that closed, as counted from the reader's own records over a named period, or as not yet known, and any contract, rebate, or allocation change the reader made toward the known sellers, as made or as not made.
+
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-PRICE-LADDER 2段階価格帯ラインナップ」v0.1、2026-12-21。土台はXの実務投稿1件（イラストレーター生存戦略の粕田 @ksd_illust、2026-12-20、保存320件）であり、外部の著者の理論ではない。6段の階段と金額帯はデザインフェスタの出店事例のものとして記し、読み手の商品は読み手自身の対応付けとして分けて記した。
+出典：AID「SK-EX-PRICE-LADDER 2段階価格帯ラインナップ」v1.0.0、2026-12-28。土台はXの実務投稿1件（イラストレーター生存戦略の粕田 @ksd_illust、2026-12-20、保存320件）であり、外部の著者の理論ではない。6段の階段と金額帯はデザインフェスタの出店事例のものとして記し、読み手の商品は読み手自身の対応付けとして分けて記した。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -74,7 +82,7 @@ Presenting the Design Festa items or yen bands as the prices any other shop shou
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No [AID] addition is admitted in this skill. Field 1's mapping record operationalizes the queue's caution; it adds no step and no band.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and B2C tiered pricing runs inside Chain 8, together with the corporate-run mapping lines inside F3 Fields 1 to 4. Those lines map B2B contract and distributor equivalents onto the existing F3 fields for corporate runs; they add no step, no band, and no figure, and they do not change the retail record. Field 1's mapping record operationalizes the queue's caution; it adds no step and no band. Outside the chartered layer and its F3 mapping lines, no [AID] addition is admitted in this skill.
 
 ## F7 Deviation classes
 
@@ -117,21 +125,23 @@ This production upgrade expands `two-stage-price-tiered-lineup` from market stal
 - **High-Ticket Anchor / Flagship / Enterprise Tier:** High-margin enterprise suite, full-service retainer, or premium flagship line whose genuine delivered scope (SLA, integrations, dedicated support, exclusivity) legitimately anchors perceived value.
 - **Mandatory Companion Checks:** Pair with `good-better-best-tiering` (when a 3-tier corporate ladder is required), `decoy-effect` (strictly as an honesty and fairness check - never fabricate fake tiers), `bowmans-strategy-clock` (competitive position check), and `unit-economics-and-ltv` (gross margin and churn impact check).
 
-### Chain 8 Risk, Approval, Rollback, and Commitment Sequence (Exact Order)
-To eliminate the ordering defects flagged in the Chain 8 meta-audit, every corporate pricing tier change MUST execute in this exact order:
-1. `price-waterfall` + `value-based-pricing-evc` (confirm leakage and economic value first).
-2. `two-stage-price-tiered-lineup` + `good-better-best-tiering` + `decoy-effect` honesty check + `unit-economics-and-ltv`.
-3. **Risk Gate:** `pre-mortem` + `scenario-planning` (model customer pushback, distributor margin reaction, and competitor counter-moves).
-4. **Decision Quality Gate:** `strategic-decision-check` (weakest-element verdict; hold if Information or Values & Trade-Offs are insufficient).
-5. **Undo Plan BEFORE Commitment:** `rollback` (define exact reversion trigger, contract-grandfathering rule, and channel price-list rollback procedure).
-6. **Owner Approval** (explicit named executive sign-off via `rapid-daci-decision-roles`).
-7. **Commitment Record:** `decision-journal-and-kill-criteria` (written immediately AFTER Owner approval, linking directly to the `rollback` plan and setting the Chain 11 review date).
-8. **Customer & Channel Communication:** `difficult-conversations` when announcing a price or tier restructuring.
+### Chain 8 Risk, Approval, Rollback, and Commitment Sequence (Exact Order, Router v2 C8 Steps 5 to 12)
+For corporate pricing tier changes, the Chain 8 handoff after this skill follows Router v2 Chain 8 Steps 5 to 12 in this exact order:
+1. **Step 5, Position check:** `bowmans-strategy-clock`.
+2. **Step 6, Economics check:** `unit-economics-and-ltv` (margin and churn effect).
+3. **Step 7, Decision build:** `proact-decision-making` -> `rapid-daci-decision-roles`.
+4. **Step 8, Risk gate:** `pre-mortem`, plus `scenario-planning` when rival response is uncertain (model customer pushback, distributor margin reaction, and competitor counter-moves).
+5. **Step 9, Decision quality:** `strategic-decision-check` (weakest-element verdict; hold if Information or Values & Trade-Offs are insufficient).
+6. **Step 10, Undo plan:** `rollback` (define exact reversion trigger, contract-grandfathering rule, and channel price-list rollback procedure BEFORE commitment).
+7. **Step 11, Owner approval, then commitment record:** **Owner Approval** (explicit named executive sign-off) -> `decision-journal-and-kill-criteria` (Commitment Record written immediately AFTER Owner approval, linking directly to the `rollback` plan and setting the Chain 11 review date).
+8. **Step 12, Customer communication:** `difficult-conversations` when a price or tier restructuring is announced.
+9. **Step 13, Handoff:** C5 or C6 to communicate, then Chain 11 (`corporate-small-n-measurement` or `workflow-reporting`) at the review date.
 
 ## Changelog
 
 - v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q07-02 discovery pin.
 - v1.0.0 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C tiered pricing; wired companion Chain 8 checks and enforced exact Risk Gate -> `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria` sequence.
+- v1.0.0 patch (2026-12-28, C8-V3-001, C8-V3-003): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer and B2B contract/distributor mapping lines added to F3 Fields 1 to 4; Chain 8 handoff sequence aligned with Router v2 C8 Steps 5 to 12, adding `bowmans-strategy-clock` (Step 5) and `proact-decision-making` -> `rapid-daci-decision-roles` (Step 7) before the Risk Gate.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 

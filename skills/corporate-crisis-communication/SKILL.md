@@ -71,6 +71,7 @@ Field 6. Pre-release approval and disclosure checklist:
 
 Field 7. Post-closure learning handoff:
 - Trigger condition for closing the incident and handing off to `after-action-review` -> `double-loop-learning` (and `poka-yoke` only if a physical/process mistake-proofing device is needed) plus `decision-journal-and-kill-criteria` if any standing policy or SLA commitment changed.
+- Rule E2 return handoff: carry `paused_chain` and `paused_stage` unchanged from `incident-fact-base` Field 1 (via its Field 7). On incident closure, after the post-mortem handoff, resume the recorded `paused_chain` at the recorded `paused_stage`. If the post-mortem finds a structural weakness, route to C1 Stage 0 (`double-loop-learning`) instead. If `paused_chain` is `none`, record "No paused chain to resume". Never invent a paused chain or stage that `incident-fact-base` did not record.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 
@@ -140,6 +141,7 @@ Canonical AID standalone skill `SK-CR-001` (`corporate-crisis-communication`), c
 ## Changelog
 
 - v1.0.0 (2026-12-28): Initial production release (`SK-CR-001`), providing company-wide corporate crisis communication governance in Chain 10.
+- v1.0.0 patch (2026-12-28, C10-V3-002): added the explicit Rule E2 `paused_chain` / `paused_stage` return handoff to Field 7.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 

@@ -64,7 +64,7 @@ Field 5. Directional evidence grade and uncertainty range:
 
 Field 6. Pre-iteration handoff to `decision-journal-and-kill-criteria`:
 - Explicit mapping of Field 2–5 results against each pre-committed prediction, assumption, and kill criterion in the originating Commitment Record (strictly BEFORE `workflow-iteration` runs).
-- Recommended decision option for Owner review (via `presenting-results`): **Scale with Guardrails**, **Extend Pilot (fixed deadline & N)**, **Pivot / Adjust One Variable**, **Kill & Rollback (`rollback`)**, or **Return to Stage 0 (`double-loop-learning`, E5 assumption broken)**.
+- Recommended decision option for Owner review (via `presenting-results`): **Scale with Guardrails**, **Extend Pilot (fixed deadline & N)**, **Pivot / Adjust One Variable**, **Kill & Rollback (`rollback`)**, or **Return to Stage 0 (`double-loop-learning`, E7 assumption broken)**.
 
 Field 7. Pre-launch design debt log (for next cycle):
 - Record any measurement defect discovered (missing baseline, missing control group, unlogged observables) so the next originating chain fixes it before launch.
@@ -131,11 +131,12 @@ Canonical AID standalone skill `SK-MS-001` (`corporate-small-n-measurement`), cr
 - Inputs: `workflow-reporting` output, raw test/baseline counts, leading behavioural metrics, sales/CS field notes, originating `decision-journal-and-kill-criteria` Commitment Record.
 - Outputs: 7-field Corporate Small-N Measurement Record + pre-iteration journal handoff + PNG summary card.
 - Upstream skills: `workflow-reporting`, `ad-lift-precision-gate`, `kpi-tree`, `behaviour-first-kpi-rules`.
-- Downstream skills: `decision-journal-and-kill-criteria` (Review Record), `presenting-results`, `writing-with-numbers`, `workflow-iteration`, `double-loop-learning` (E5).
+- Downstream skills: `decision-journal-and-kill-criteria` (Review Record), `presenting-results`, `writing-with-numbers`, `workflow-iteration`, `double-loop-learning` (E7).
 
 ## Changelog
 
 - v1.0.0 (2026-12-28): Initial production release (`SK-MS-001`), establishing corporate low-sample measurement and directional decision rules for Chain 11.
+- v1.0.0 patch (2026-12-28, C11-V3-001): corrected the broken-assumption escalation code from E5 to E7 (Router v2 Rule E7: C11 -> C1 Stage 0) in Field 6 and Elements.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 

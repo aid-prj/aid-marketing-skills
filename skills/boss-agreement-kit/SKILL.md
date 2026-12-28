@@ -23,7 +23,7 @@ One completed framework result or front door result (its conclusion, facts and n
 
 ## MANDATORY OUTPUT RULES
 
-The output specification below is the Master's, character for character. Produce only this output. No extra sections, no hand-offs, no tactic or execution brief in front of the framework output.
+The output specification below is the Master's, character for character. Produce only this output. No extra sections, no hand-offs, no tactic or execution brief in front of the framework output. The v1.0.0 Corporate Executive Alignment & Decision-Mandate Layer adds no extra section: for corporate Chain 9 runs, its three Owner Mandate fields are carried inside existing 出力仕様 items 1, 5, and 6, as addition C below states.
 
 === OUTPUT SPECIFICATION BEGINS ===
 ## 出力仕様（boss-agreement-kit 上司の合意キット）
@@ -80,6 +80,12 @@ B. 上限つきの小さな試し（Bounded Small-Trial with Stop Rule）：も�
    - 決める人への一言：この試しをするか、しないか、先に確かめるだけにするかは、決める人が選ぶ。
    【ここまで小さな試し】
    試しの案を出すのは、決める人の気がかり（A）が「効果が分からないまま使うこと」や「損の大きさ」にあるとき、または持ち主が試しを望んだとき。もとの結論が「やる」のときは、試しの案は出さない。
+
+C. オーナー委任事項（Owner Mandate slots, v1.0.0 Corporate Executive Alignment & Decision-Mandate Layer; corporate Chain 9 runs with an agency, vendor, or partner only; AID design, not part of the Master v1.1 text; adds content inside existing items and never adds, removes, or reorders an item）：
+   - 項目1（件名と読み手と決めてほしいこと）：交渉を任される実行責任者（Driver, D）と、最終承認者（Approver, A）の役職を、`rapid-daci-decision-roles` で決めたとおりに書く。決まっていなければ「要確認」と書く。
+   - 項目5（予算）：承認された予算の上限と、支払い・業務範囲の越えてはならない線（red lines）を書く。持ち主が金額を入れていないときは「要確認（持ち主が入れる）」と書き、金額を作らない。
+   - 項目6（期待する結果）：契約に求める、最低限の効果測定・成果物の証明を書く。もとの実行に測り方がなければ「要確認」と書く。
+   この3つは、項目の中に書く。新しい項目や別の節は作らない。個人事業の実行では、この3つは書かない。
 === OUTPUT SPECIFICATION ENDS ===
 
 ## Procedure
@@ -219,6 +225,7 @@ This self-contained design specification governs every visual deliverable (frame
 - v0.3.2 (2026-12-28): Applied standing AID design tokens, full-scale sheet legibility gate, and aid_design_standards v1.2.
 - v0.3.3 (2026-12-28): Corrected structural grey tokens in the AID Design Specification block to aid_design_standards v1.2 values with explicit roles.
 - v1.0.0 (2026-12-28): Promoted from working draft to production corporate executive alignment and decision-mandate kit; cleaned internal-ID/hygiene tokens, wired mandatory pairing with `rapid-daci-decision-roles` BEFORE `negotiation` or vendor signing in Chain 9, and wired `strategic-decision-check` -> Owner approval -> `decision-journal-and-kill-criteria`.
+- v1.0.0 patch (2026-12-28, C9-V3-003): added Owner Mandate slots as addition C inside the 出力仕様, mapping the named Approver (A) and Driver (D) into item 1, the approved budget ceiling and payment/scope red lines into item 5, and the minimum acceptable measurement/deliverable proof into item 6; clarified the mandatory output rule so the corporate mandate adds no extra section.
 
 ## Corporate Executive Alignment & Decision-Mandate Layer (v1.0.0, 2026-12-28)
 

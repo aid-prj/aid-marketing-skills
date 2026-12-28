@@ -48,14 +48,22 @@ The output is one pricing change record with the following fields in this order,
 
 Field 1. Scope and fit record. The products in scope, recorded as consumable, as multi-buy, or as neither, in the reader's own description; the current state before any change: the single-item price, each bundle's contents and price, and the current shipping terms (blanket free shipping, charged shipping, or an existing threshold, with its amount). Each item as supplied or recorded as not supplied. A scope recorded as neither consumable nor multi-buy is recorded as outside the caution's fit, and the run stops at this field.
 
+Corporate-run mapping (v1.0.0 Corporate In-House Marketer Production Layer, corporate B2B, SaaS, and distributor runs only): record the corporate offers in scope (single SKU or single module, multi-unit pack, annual bundle, or multi-module SaaS suite), the current contract or list price of each, and the current order, freight, or concession terms (unpriced small-lot shipping, ad-hoc service concessions, minimum-order-value, or annual volume rebate tier), each as supplied or recorded as not supplied.
+
 Field 2. Lever 1 record: the free-shipping threshold. The threshold as set (amount and date), replacing blanket free shipping where that was the prior state; shipping charged below the threshold, as set; and each gradual raise of the threshold tested afterward, with its date. Where volume has grown, the source's closing note is recorded here: competing quotes from multiple 3PLs obtained, as obtained or as not yet obtained. A lever the reader did not apply is recorded as not applied, with the reason.
+
+Corporate-run mapping (corporate runs only): Lever 1 is recorded as the minimum-order-value (MOV) or freight-prepaid threshold, or the annual volume rebate tier, that replaces unpriced small-lot shipping or ad-hoc service concessions, with its amount or rebate rate and date as the reader set them, and the `price-waterfall` pocket-margin check recorded as done or not done.
 
 Field 3. Lever 2 record: the single-item raise with bundles held. The single-item price before and after, with the date of the change; each bundle's price recorded as unchanged, verified against Field 1's pre-change state; and the bundle's visible percentage discount against the single price, as it stood before and as it stands after, computed from the reader's own prices and labelled as computed. No bundle price may move inside this skill; a bundle change is recorded as outside this skill.
 
+Corporate-run mapping (corporate runs only): Lever 2 is recorded as the single-offer or single-module contract price before and after, with every multi-unit pack, annual bundle, or suite price verified unchanged, and the visible contract-price advantage of the bundle labelled as computed from the reader's own prices.
+
 Field 4. Monitoring record. Per lever change: the conversion rate (or the closest count the reader's store gives, named as what it is) over a named period after the change, as counted from the reader's own record, or recorded as not countable. A change recorded as not countable is also recorded as unmonitored, and the record states that no further raise of that lever is made on unmonitored ground. Average order value and repeat purchase observations, if the reader counts them, are recorded here the same way, as counted or as not counted; the source's stated mechanism is never written in their place.
 
+Corporate-run mapping (corporate runs only): monitor each lever change by order conversion, average contract value (ACV), distributor reorder rate, or rebate-tier uptake, as counted from the reader's own records over a named period, or as not countable, with the same unmonitored rule.
+
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-SINGLE-AND-BUNDLE 単品値上げ・セット据え置きと送料無料ライン」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-07、保存228件）であり、外部の著者の理論ではない。2つの手段は投稿の順序のままに記し、金額は読み手自身の設定として分けて記した。転換率の確認は本スキルの必須記録である。
+出典：AID「SK-EX-SINGLE-AND-BUNDLE 単品値上げ・セット据え置きと送料無料ライン」v1.0.0、2026-12-28。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-07、保存228件）であり、外部の著者の理論ではない。2つの手段は投稿の順序のままに記し、金額は読み手自身の設定として分けて記した。転換率の確認は本スキルの必須記録である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -72,7 +80,7 @@ Discounting, coupons, or sale pricing inside this skill (the levers work by rais
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No [AID] addition is admitted in this skill. Field 4's monitoring record operationalizes the queue's caution; it adds no lever. The computed discount percentages at Field 3 are arithmetic on the reader's own prices, labelled as computed; they add no figure.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and B2C offer-packaging runs inside Chain 8, together with the corporate-run mapping lines inside F3 Fields 1 to 4. Those lines map B2B contract, minimum-order, and rebate equivalents onto the existing F3 fields for corporate runs; they add no lever and no figure, and they do not change the retail record. Field 4's monitoring record operationalizes the queue's caution; it adds no lever. The computed discount percentages at Field 3 are arithmetic on the reader's own prices, labelled as computed; they add no figure. Outside the chartered layer and its F3 mapping lines, no [AID] addition is admitted in this skill.
 
 ## F7 Deviation classes
 
@@ -125,13 +133,14 @@ When a corporate team lacks BOTH survey willingness-to-pay data (`van-westendorp
 3. Issue a named **Bounded Evidence Request**: 5 to 10 past-behaviour commercial interviews (`the-mom-test`) with existing buyers/distributors plus a bounded pilot (e.g. new-account cohort or single region) with pre-set `rollback` criteria.
 4. Log the thin-data status explicitly in `strategic-decision-check` (Information element) so the Owner chooses knowingly between a bounded pilot or delaying until data is gathered.
 
-### Chain 8 Commitment & Rollback Handoff
-Feed verified single-vs-bundle economics strictly through: `unit-economics-and-ltv` -> `pre-mortem` / `scenario-planning` -> `strategic-decision-check` -> `rollback` (reversion plan ready BEFORE commitment) -> **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record + review date) -> `difficult-conversations` (for existing-customer/distributor notice) -> Chain 11 (`corporate-small-n-measurement` or `workflow-reporting`).
+### Chain 8 Commitment & Rollback Handoff (Router v2 C8 Steps 5 to 12)
+Feed verified single-vs-bundle economics strictly through Router v2 Chain 8 Steps 5 to 12, in this exact order: Step 5 `bowmans-strategy-clock` (position check) -> Step 6 `unit-economics-and-ltv` (economics check) -> Step 7 `proact-decision-making` -> `rapid-daci-decision-roles` (decision build) -> Step 8 `pre-mortem`, plus `scenario-planning` when rival response is uncertain (risk gate) -> Step 9 `strategic-decision-check` (decision quality) -> Step 10 `rollback` (reversion plan ready BEFORE commitment) -> Step 11 **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record + review date) -> Step 12 `difficult-conversations` (for existing-customer/distributor notice) -> Step 13 C5 or C6 to communicate, then Chain 11 (`corporate-small-n-measurement` or `workflow-reporting`) at the review date.
 
 ## Changelog
 
 - v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q07-03 discovery pin.
 - v1.0.0 (2026-12-28): Promoted to production for corporate B2B/SaaS/distributor/B2C packaging economics; added Thin-Data Pricing Fallback Protocol and wired exact Chain 8 risk, rollback, Owner approval, and Decision Journal sequence.
+- v1.0.0 patch (2026-12-28, C8-V3-001, C8-V3-003): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer and B2B contract/rebate mapping lines added to F3 Fields 1 to 4; Chain 8 handoff sequence aligned with Router v2 C8 Steps 5 to 12, adding `bowmans-strategy-clock`, `proact-decision-making`, and `rapid-daci-decision-roles`.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 
