@@ -1,13 +1,13 @@
 ---
 name: one-page-memo
-version: "1.0.2"
+version: "1.0.3"
 description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval, Chain C9 agency/budget ringi gates, the Chain C11 budget defense gate, C1 Stage 0S solo-marketer capacity triage, and sales-marketing alignment sign-off. Strictly model-agnostic and tool-agnostic."
 ---
 
 # One-Page Memo (FICC Persuasion Architecture)
 
 ## F1 Header block
-Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28, inbound sweep on v1.0.1) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, V4 UX pilot polish on v1.0.2) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the ten-field One-Page Memo Record specified at F3 (recipient understanding profile, curiosity-calibrated title, proposal purpose distinct from downstream campaign goals, three-beat problem framing, action-before-result one-phrase solution, concern neutralization inside the tolerable range, making refusal irrational, concrete on-the-spot agreement mechanism, standalone one-page text memo with the Text-First Slide Gate, and Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It replaces generic five-section memo templates with the 2016 FICC persuasion sequence. It does not perform upstream root-problem diagnosis (Chain C1), audit external vendor claims or quotes (Chain C9 `quote-and-proposal-audit`), replace the named decider, or generate slide decks before the one-page text memo is locked. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -70,6 +70,7 @@ Field 8. Securing concrete agreement on the spot (同意の獲得):
 Field 9. Standalone one-page text memo and Text-First Slide Gate (テキスト先行の1ページメモ):
 - Produce the complete, standalone, copy-ready one-page text memo assembling Fields 2 through 8 in exact persuasion order (Japanese target range: approximately 800 to 1,200 characters, strictly fitting one page; zero internal IDs, zero evidence tags, zero builder notes). The character count is a target range, not a cap. If Fields 2 to 8 cannot fit within the target (for example, a full C9 budget ringi that must carry the ROI simulation, the cost, schedule, and trade-off counterweights, and the prior statements, precedent, and economic math), keep every gated beat and shorten wording; exceeding 1,200 characters is allowed only while the memo still fits one page. Never drop a gated beat to meet the character target.
 - **Text-First Slide Gate (mandatory rule)**: lock this one-page text persuasion flow BEFORE opening any slide software. Only after the text flow is approved may slide production begin, by defining for each slide (a) the exact information to convey and (b) the intended impression.
+- **Provisional 1-Page Preview on HOLD (same-day / pre-meeting usability rule)**: when Field 10 issues `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` strictly because WOW Fact, Cost of Inaction, or verified economic figures are not yet supplied (not because the strategy is contradictory), keep the hard `HOLD` on formal ringi sign-off and slide production, AND emit a clearly bannered **`【仮ドラフト・要裏付け】Provisional 1-Page Preview`** in plain Japanese below the HOLD notice. Assemble all supplied beats in exact FICC order and mark every missing evidence or economic slot explicitly as `[要確認: <missing item>]` (for example, `[要確認: 放置した場合の損失試算]`, `[要確認: 投資対効果の根拠数値]`). Label this preview strictly for internal discussion and pre-alignment, never for formal ringi approval, and never place a provisional preview on a formal Delivered PNG Sheet (preserving F9 Delivered-Sheet Gate Condition 4).
 
 Field 10. Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract and readiness verdict:
 - **Chain C1 (Strategy Approval Gate)**:
@@ -97,17 +98,23 @@ Field 10. Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment
   - Guard exemption: the bundle is an operating-agreement approval, not a strategy approval, so the unverified-strategy HOLD does not fire solely because the case did not come from Chain C1. If the bundle itself assumes a contradictory strategy, return it to Chain C1.
   - Outbound: the locked memo, optionally with a `boss-agreement-kit` A4 paper attached alongside, goes to the owner approval decision; only after recorded owner approval, pass to `decision-journal-and-kill-criteria`.
 - **boss-agreement-kit boundary**: `boss-agreement-kit` may attach its A4 paper or implementation appendix alongside the locked Field 9 memo; it never replaces, reorders, or shortens the FICC sequence, and its decision line stays a yes/no approval ask, never a preference choice between options.
+- **Executive Artifact Picker (deterministic 3-row selection rule):**
+  | Decision / Communication Context | Primary Artifact | Supporting Skill (only when needed) |
+  | :--- | :--- | :--- |
+  | (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
+  | (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock; `rapid-daci-decision-roles` upstream if authority is disputed |
+  | (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
 - **Readiness verdict** (select exactly one):
   - `READY FOR DECISION MEETING`: all eight FICC beats are grounded in verified [SUPPLIED] facts and the one-page text memo is locked.
   - `READY FOR BOSS-AGREEMENT-KIT ATTACHMENT`: persuasion flow is locked and a `boss-agreement-kit` A4 paper or implementation appendix may be attached alongside the locked Field 9 memo.
   - `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`: list exact missing facts to return to `corporate-marketing-intake` or upstream Chain C1 / Chain C9 stage. A HOLD for missing facts returns the missing-fact list to `corporate-marketing-intake`; the memo resumes when intake Field 6 is READY FOR ROUTING or READY WITH PROVISIONAL GAPS with no memo-blocking gap. Field 1 recipient draws on intake Field 4 named decision owners and approvers; Fields 4, 6, and 7 draw on intake Field 2 baseline figures.
 
-Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; AID Corporate Production Layer v1.0.2 (2026-12-28).
+Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; AID Corporate Production Layer v1.0.3 (2026-12-28).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Stop-and-ask and escalation gates
 - Missing recipient profile (no named decider role or criteria): stop and request the decider's role, logical criteria, and key concerns via `corporate-marketing-intake` before finalizing Field 1.
-- Missing WOW Fact, Cost of Inaction, or verified economic numbers: mark as "not supplied" (材料なし in the working record) and issue `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`; never invent statistics, precedents, or quotes.
+- Missing WOW Fact, Cost of Inaction, or verified economic numbers: mark as "not supplied" (材料なし in the working record) and issue `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` for formal ringi sign-off; never invent statistics, precedents, or quotes. To avoid leaving a time-constrained marketer empty-handed before a meeting, also emit the bannered `【仮ドラフト・要裏付け】Provisional 1-Page Preview` defined in Field 9 with explicit `[要確認: ...]` slots for internal discussion only.
 - Result-Before-Action violation in Field 5: rewrite immediately into strict Action-Before-Result ("Do X to achieve Y" / 「◯◯を行い、◯◯を達成する」) before release.
 - Subjective A-vs-B preference question in Field 8: reject and replace with objective branching criteria tied to the missing information needed for the goal.
 - Slide-first request ("skip the memo and make the slide deck"): enforce the Text-First Slide Gate; lock the one-page text memo first.
@@ -140,6 +147,7 @@ Why this order works for busy corporate marketers:
 - **「提案の目的」は「施策の目標」と別物**: 「売上を伸ばす」ではなく「予算を承認してもらう」など、今この場で相手にしてほしい行動を定義すると、載せるべき数字と省くべき資料が自然に決まります。
 - **解決策は必ず「行動 -> 結果」の順**: 結果を先に言うと相手が別の手段を思い浮かべて違和感が生まれます。「◯◯を行い、◯◯を達成する」の順で言い切ります。
 - **スライドを作る前に1ページのテキストで流れを固定する**: テキストで説得の順序が通ってから、各スライドで伝える情報と印象を定義して資料化に進みます。
+- **Dual-Layer Display Rule (plain-Japanese user dialogue vs. optional custody footer)**: keep internal English and framework tokens (`WOW Fact`, `Cost of Inaction`, `Action-Before-Result`, `Text-First Slide Gate`, `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`, `RouteRecord`, `E1-E7`) inside an optional collapsible/footer metadata block rather than exposing them untranslated in user-facing Japanese dialogue or ①/③. Render plain-Japanese labels in user-facing text: `驚きの根拠事実` (WOW Fact), `放置した場合の損失` (Cost of Inaction), `外部の好機` (External Opportunity Window), `行動から先に言い切る一文` (Action-Before-Result), `スライド前のテキスト確認` (Text-First Slide Gate), and `根拠確認後に本決裁` (HOLD).
 
 ## F9 Quality gates and Delivered-Sheet Gate
 Before releasing any output, verify every gate:
