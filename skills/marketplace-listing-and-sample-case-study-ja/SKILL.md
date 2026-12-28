@@ -1,6 +1,6 @@
 ---
 name: marketplace-listing-and-sample-case-study-ja
-version: "1.0.1"
+version: "1.1.0"
 description: "Write Japanese fixed-package service listings for both Coconala and CrowdWorks fixed packages, with upfront AI-involvement disclosure and a mandatory real sample case study built from a verified chain output (problem-to-framework or before-and-after transformation, anonymized or clearly fictionalized, never a blank template alone). Outputs a complete marketplace listing pack, a paired sample case study card, and a statutory and trust checklist. Drafts only; nothing is published without owner approval. Strictly model-agnostic and tool-agnostic."
 ---
 
