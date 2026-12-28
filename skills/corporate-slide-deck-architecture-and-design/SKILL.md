@@ -1,14 +1,14 @@
 ---
 name: corporate-slide-deck-architecture-and-design
-legacy_id: corporate-slide-deck-architecture-and-design
-version: "1.0.0"
+legacy_id: SK-SD-001
+version: "1.0.1"
 description: "Universal, strictly model-agnostic and tool-agnostic corporate marketing slide deck architecture and design skill. Enforces Logical Structure First, Visuals Second across all 8 logical architecture principles (3 pre-design decisions, 5 locked premises, text skeleton first, horizontal storyline test, reader-subject action titles, standalone conclusion lines on data pages, executive summary and map first, 10-point storyline-first review), vertical proof per slide, logic-driven layout selection, and mode-matched Japanese corporate density. Outputs a copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet by default."
 ---
 
 # Corporate Slide Deck Architecture and Design (Universal Corporate Deck System)
 
 ## F1 Header block
-Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
+Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
 Scope statement: this skill designs the complete logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing slide deck. It is strictly model-agnostic and tool-agnostic: the resulting Japanese Markdown Execution Packet works identically in any presentation editor, slide suite, or AI deck workflow with zero vendor or model lock-in. It enforces Logical Structure First, Visuals Second as a hard gate: no slide layout or visual specification is finalized until the plain-text storyline passes the horizontal and vertical proof tests. It never fabricates missing numbers (provisional values are explicitly tagged and tracked in an Assumption Ledger) and hands off finished slides to `readable-slide-design-check` for the final `PASS` / `FIX` / `HOLD` acceptance gate. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -25,6 +25,7 @@ Credit line (required once in every delivery): `Credit: AID`
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
 - **3 to 4 questions per turn cap**: never overwhelm a user with a long multi-field questionnaire. Ask at most 3 to 4 plain-Japanese questions per turn, prioritizing the final approver, the single decision ask, and the reading mode.
 - **Plain Japanese in user dialogue**: keep internal codes, framework IDs, and English metadata tokens out of user-facing conversation (place optional metadata only in a clearly separated footer if requested).
+- **Dual-Layer Display Rule (plain-Japanese packet labels)**: every label in the delivered packet (Deck Brief Header, Text Skeleton, 10-Point Review Log, Slide-by-Slide Execution Packet, Assumption Ledger, handoff note) is written in plain Japanese so a Japanese approver can forward it as-is. Use `デッキ概要`, `最終決裁者`, `単体で通じるべきページ`, `事実ベースの一言勝負メッセージ`, `前提5項目`, `閲覧モード`, `テキスト骨子`, `横の論理テスト（だから / なぜなら）`, `10点レビュー記録`, `スライド番号`, `全体地図上の位置`, `論理関係`, `レイアウト型`, `アクションタイトル`, `縦の根拠`, `表示・密度メモ`, `話し手・配布メモ`, `判定`, `残す点`, `直す点`, `修正区分`, `前提・仮値台帳`, and `次の確認`. English keys (`Deck Brief Header`, `Action Title`, `Vertical Proof Body`, `Verdict`, `Keep`, `Remove / Change`, `Fix Classification`) appear only inside an optional collapsible English metadata footer placed after the Japanese packet, and only when requested or during team handoff.
 - **Provisional Estimate Mode (`【仮値・本人感覚】`) + Assumption Ledger (`前提・仮値台帳`)**: if exact figures, baselines, or stakeholder constraints are unavailable, do NOT block or refuse to draft. Proceed with clearly tagged provisional markers (`【仮値・本人感覚】` or `【要確認】`) and append an Assumption Ledger listing each assumption, impact if wrong, owner, and verification timing.
 
 ### 2. Hard Gate: Logical Structure First, Visuals Second (All 8 Logic Principles)
@@ -50,6 +51,7 @@ Before designing any slide, write a plain-text skeleton containing three parts:
 - **(a) Reader and decision ask**: 2 concise sentences stating who reads the deck and what they must decide.
 - **(b) Page-by-page assertive sentences**: exactly 1 complete assertive sentence (fact + judgment) per planned slide. Never write topic labels (bad: `市場環境について`, `売上推移`; good: `導入済み40社のうち定着したのは12社にとどまり、初回設定の離脱が最大要因である`).
 - **(c) One focused feedback question**: 1 concrete question asking the stakeholder to validate the storyline before visual production begins.
+- **One-shot rule (same-response full packet)**: when the user asks for an immediate deck draft, or gives no instruction to stop at the skeleton, emit the skeleton together with its feedback question and continue in the same response to the full Slide-by-Slide Execution Packet. Mark every layout in that packet `骨子確認前の仮配置`. If the stakeholder's feedback changes the skeleton, revise from the skeleton and re-issue the affected slides. Never end the turn with only the skeleton unless the user explicitly asked for the skeleton alone.
 
 #### 2.4 Horizontal Storyline Test (Logic Principle 4: 横の論理テスト「だから / なぜなら検定」)
 Read ONLY the slide action titles from Slide 1 to the final slide (SCQA / Pyramid Principle):
@@ -136,17 +138,17 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
    - `Visual & Density Notes` (4-color emphasis target, whitespace/wrap guardrails)
    - `Speaker / Read-Ahead Note` (concise context for live talk or standalone reading)
 5. **Assumption Ledger (`前提・仮値台帳`)**: every `【仮値・本人感覚】` / `【要確認】` item, impact, owner, and confirmation deadline.
-6. **Next-Step Handoff**: explicit instruction to run `readable-slide-design-check` once slides are rendered into the user's chosen presentation tool.
+6. **Next-Step Handoff**: explicit instruction to run `readable-slide-design-check` on the Markdown Execution Packet now, and again on the rendered slides before distribution. A Markdown-only packet can receive `論理合格・描画後確認待ち` (English key `LOGIC PASS - VISUAL CHECK PENDING`, optional footer only) when Gate A and every observable Gate B principle pass; rendered-only checks (colors, density and font size, wrapping and overflow) stay marked `描画後確認` until the rendered slides are checked.
 
 ### 7. Inbound and Outbound Handoff Contracts
 - **Direct inbound contracts**:
-  - From `one-page-memo`: import the 1-page conclusion, evidence pillars, and decision ask directly into the 5 Premises and Text Skeleton.
+  - From `one-page-memo`: import the 1-page conclusion, evidence pillars, and decision ask directly into the 5 Premises and Text Skeleton. First read the inbound memo's Field 10 readiness verdict. Accept only a locked Field 9 memo whose Field 10 verdict is `READY FOR DECISION MEETING` or `READY FOR BOSS-AGREEMENT-KIT ATTACHMENT`. If the inbound memo is a `【仮ドラフト・要裏付け】` preview or Field 10 is `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`, emit only a bannered provisional deck skeleton (`【仮ドラフト・要裏付け】`), carry every `[要確認: ...]` slot into the Assumption Ledger as `【要確認】`, and state that formal ringi use waits for memo lock.
   - From `boss-agreement-kit`: import the boss's approval criteria, risk mitigations, and champion line into the 3 Pre-Design Decisions.
   - From `corporate-managing-up-and-alignment`: import stakeholder map and objection list into the Final Approver criteria and Storyline Review check #5.
   - From `sales-marketing-handoff-alignment`: import shared funnel definitions, lead criteria, and SLA gaps into B2B/B2C sales briefing slides.
   - From `presenting-results`: import verified KPI variance, attribution notes, and next-period actions into monthly KPI review or executive readout slides.
 - **Mandatory outbound contract**:
-  - Hand off the finished slides (along with this Execution Packet) to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate before external or executive distribution.
+  - Hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Are all 3 Pre-Design Decisions (final approver, standalone pages, 1 factual champion line) and all 5 Premises explicitly locked?
@@ -195,7 +197,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 ## Procedure
 1. **Intake (max 3-4 plain-Japanese questions/turn)**: capture deck type, final approver, single decision ask, reading mode, and available evidence (or enter Provisional Estimate Mode).
 2. **Lock 3 Pre-Design Decisions & 5 Premises**: define approver criteria, standalone pages, 1 factual champion line, scope, and "will not do" list.
-3. **Draft Plain-Text Skeleton**: write 2-sentence reader/decision brief, 1 assertive sentence per slide, and 1 feedback question.
+3. **Draft Plain-Text Skeleton**: write 2-sentence reader/decision brief, 1 assertive sentence per slide, and 1 feedback question. **One-shot rule**: emit the skeleton with its feedback question and continue in the same response to the full Execution Packet, marking layouts `骨子確認前の仮配置`; revise from the skeleton if feedback changes it.
 4. **Run Horizontal Storyline Test**: verify Slide 1..Sn titles connect with `だから` / `なぜなら`, place executive summary + overall map first, and apply executive contrast/causality.
 5. **Run 10-Point Storyline-First Review**: classify every defect into `表現修正`, `論拠・要素不足`, or `構成やり直し` and resolve structural issues first.
 6. **Build Vertical Proof & Logic-Driven Layouts**: verify MECE proof per slide, assign Section 4 layouts, enforce standalone conclusion lines on price/comparison/schedule pages, and apply Section 3 mode-matched density + Section 5 visual guardrails.
@@ -212,6 +214,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - Assumption Ledger (`前提・仮値台帳`) & Handoff Contracts
 
 ## Changelog
+- v1.0.1 (2026-12-28): Polish pass. Restored legacy_id SK-SD-001; added Dual-Layer Display Rule with plain-Japanese packet labels and optional English metadata footer; added one-shot rule for same-response full packet with `骨子確認前の仮配置` layout tags; added Field 10 readiness check on `one-page-memo` inbound handoff with provisional skeleton and `【要確認】` carry-over; aligned handoff to run `readable-slide-design-check` on the Markdown packet now and again on rendered slides, with `論理合格・描画後確認待ち` and `描画後確認` states.
 - v1.0.0 (2026-12-28): Initial release of universal, model-agnostic, tool-agnostic corporate slide deck architecture and design skill incorporating all 8 logical architecture principles, mode-matched Japanese corporate density rules, logic-driven layout selection, dual-mode Markdown-first output, and inbound/outbound handoff contracts.
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Card)

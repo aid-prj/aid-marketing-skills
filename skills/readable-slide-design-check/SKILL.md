@@ -1,14 +1,14 @@
 ---
 name: readable-slide-design-check
-legacy_id: readable-slide-design-check
-version: "1.0.0"
+legacy_id: SK-EX-READABLE-SLIDES
+version: "1.0.1"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for finished corporate marketing slides. Enforces Logical Structure First (horizontal storyline test, vertical proof test, standalone page test) before auditing all 6 visual craft principles (logic-matched layouts with so-what callouts, 1 message + evidence on same page, fair charts and number honesty, max 4 colors + single-hue hierarchy, mode-matched density, visible grouping and Japanese typography/overflow check) plus anti-slop layout inspection."
 ---
 
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)
 
 ## F1 Header block
-Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
+Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
 Scope statement: this skill inspects finished slides (rendered pages, exported images/PDFs, or structured slide copy/layout drafts) and issues one deterministic verdict: `PASS`, `FIX`, or `HOLD`, accompanied by a Slide-by-Slide Defect Log. It is strictly model-agnostic and tool-agnostic: it evaluates finished slide logic and visual craft regardless of which presentation editor or AI workflow produced them. It enforces Logical Structure First, Visuals Second as a hard gate: visual craft checks never rubber-stamp a deck whose storyline has logical leaps, topic-only titles, or misleading charts. It does not rebuild the entire deck from scratch (structural rebuilds route back to `corporate-slide-deck-architecture-and-design`) and does not replace legal/compliance review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -23,9 +23,10 @@ Scope statement: this skill inspects finished slides (rendered pages, exported i
 Credit line (required once in every delivery): `Credit: AID`
 
 ### 1. Intake Pacing and Provisional Audit Mode (UX Guardrails)
-- **3 to 4 questions per turn cap**: if the deck's Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive) or target approver is unspecified, ask at most 3 plain-Japanese questions or proceed immediately in Provisional Audit Mode.
+- **3 to 4 questions per turn cap**: if the deck's Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive) or target approver is unspecified, ask at most 3 to 4 plain-Japanese questions or proceed immediately in Provisional Audit Mode.
 - **Provisional Audit Mode**: when context is missing, do NOT block. State the inferred mode explicitly (defaulting to `【仮定モード：配布・稟議資料として判定】` for text-rich decks or `【仮定モード：投影・口頭説明用として判定】` for sparse decks), log it in the Assumption Ledger, and run the complete audit.
 - **Plain Japanese in user dialogue**: avoid internal codes or unexplained English jargon in user-facing verdicts and defect descriptions.
+- **Dual-Layer Display Rule (plain-Japanese audit labels)**: every label in the delivered audit is written in plain Japanese. Use `判定` (`合格` / `修正` / `保留` / `論理合格・描画後確認待ち`), `閲覧モード`, `論理ゲート（論理構造優先）`, `横の論理テスト`, `縦の証明テスト`, `単体ページ自立テスト`, `視認ゲート（6つの視覚原則）`, `描画後確認`, `スライド別指摘一覧`, `スライド番号`, `ゲート`, `修正区分`, `確認できた不備`, `残す点`, `直す点`, `仕上げ確認`, and `前提・仮値台帳`. English keys (`Verdict Banner`, `PASS`, `FIX`, `HOLD`, `LOGIC PASS - VISUAL CHECK PENDING`, `Fix Classification`, `Observable Defect`, `Keep`, `Remove / Change`) appear only inside an optional collapsible English metadata footer placed after the Japanese audit, and only when requested or during team handoff.
 
 ### 2. Hard Gate A: Logical Structure First (Run BEFORE Visual Craft)
 Evaluate these three logic gates before scoring visual craft. A severe failure here forces `HOLD` (or `FIX` if isolated to 1-2 slides) regardless of visual polish.
@@ -93,16 +94,19 @@ Issue exactly ONE top-level verdict:
 |---|---|---|
 | **`PASS`** | Gate A (Horizontal + Vertical + Standalone) passes completely; all 6 Visual Principles pass with zero high-severity defects; zero chart dishonesty; all provisional figures tagged; Japanese wrapping and overflow clean. | Ready for executive/client delivery and final file export check (font embedding, link/pagination check). |
 | **`FIX`** | Core horizontal storyline and decision ask hold, but localized defects exist (1-2 weak headlines, missing "so what" column/callout, isolated bullet wall, >4 colors, minor density mismatch, Japanese wrap/overflow, or missing source note on non-critical slide). | Apply concrete Keep / Remove fixes from the Slide-by-Slide Defect Log and re-verify fixed pages. |
+| **`論理合格・描画後確認待ち`** (`LOGIC PASS - VISUAL CHECK PENDING`, English key in optional footer only) | Markdown-only packet audit: Gate A passes completely, every Gate B principle observable in Markdown passes, and no `FIX` or `HOLD` trigger is present, but one or more rendered-only checks cannot be observed. | Deliver the Markdown packet with the pending visual checks listed, then re-run this gate on the rendered slides before distribution. Never report `PASS` while any rendered-only check is still `描画後確認`. |
 | **`HOLD`** | Horizontal storyline fails (logical leaps, missing decision ask, widespread topic-only titles), severe vertical proof breakdown, misleading/truncated chart axes, callout contradicts data, or unverified/fabricated numbers presented as confirmed facts. | Stop visual polish immediately. Route structural defects back to `corporate-slide-deck-architecture-and-design` or verify data before re-submitting. |
+
+**Markdown packet audit (`描画後確認` status)**: when the audited input is a Markdown Execution Packet or structured slide copy/layout draft rather than rendered slides, Gate B principles that need rendering (Principle 4 colors, Principle 5 density/font size, Principle 6 wrapping/overflow) are marked `描画後確認` wherever they cannot be observed. Checks that are observable in the Markdown specification (for example a stated color count above 4, or a stated font size below the Reading Mode floor) are still judged normally. If Gate A passes, every observable Gate B principle passes, and no `FIX` or `HOLD` trigger exists, the top-level verdict is `論理合格・描画後確認待ち` (`LOGIC PASS - VISUAL CHECK PENDING`) instead of `PASS`. If an observable defect triggers `FIX` or `HOLD`, that verdict takes precedence and the unobservable checks are still listed as `描画後確認`.
 
 ### 5. Required Output Schema (Slide-by-Slide Defect Log)
 Every audit output MUST contain:
-1. **Verdict Banner**: `PASS` / `FIX` / `HOLD`, Audited Reading Mode (or Provisional Mode note), and 2-3 sentence executive summary of why.
+1. **Verdict Banner**: `PASS` / `FIX` / `HOLD` / `LOGIC PASS - VISUAL CHECK PENDING` (displayed in plain Japanese as `合格` / `修正` / `保留` / `論理合格・描画後確認待ち`), Audited Reading Mode (or Provisional Mode note), and 2-3 sentence executive summary of why.
 2. **Gate A Summary (Logical Structure First)**:
    - Horizontal Storyline Test (`だから` / `なぜなら` chain status + exact break points if any)
    - Vertical Proof Test status
    - Standalone Page Test status (price / comparison / schedule pages)
-3. **Gate B Summary (6 Visual Principles + Anti-Slop)**: Pass / Fix / Hold status per principle.
+3. **Gate B Summary (6 Visual Principles + Anti-Slop)**: Pass / Fix / Hold status per principle, or `描画後確認` for a rendered-only principle that cannot be observed on a Markdown packet.
 4. **Slide-by-Slide Defect Log** (ordered by severity: `構成やり直し` -> `論拠・要素不足` -> `表現修正` -> `視認性・レイアウト修正`):
    - `Slide #`
    - `Gate` (Logic / Visual)
@@ -158,10 +162,10 @@ Every audit output MUST contain:
 - Owned and maintained by AID under the corporate marketing execution skill suite. Serves as the mandatory acceptance gate paired with `corporate-slide-deck-architecture-and-design`.
 
 ## Procedure
-1. **Confirm Reading Mode (or set Provisional Mode)**: identify Projected/Live, Read-Ahead/Approval, or Executive mode (max 3 plain-Japanese questions if unclear, otherwise state Provisional Mode).
+1. **Confirm Reading Mode (or set Provisional Mode)**: identify Projected/Live, Read-Ahead/Approval, or Executive mode (max 3 to 4 plain-Japanese questions if unclear, otherwise state Provisional Mode).
 2. **Run Gate A (Logical Structure First)**: perform Horizontal Storyline Test (titles only, `だから` / `なぜなら`), Vertical Proof Test (MECE proof per slide), and Standalone Page Test (price/comparison/schedule).
 3. **Run Gate B (6 Visual Principles + Anti-Slop)**: audit logic-matched layouts + "so what" callouts, 1 message + evidence on same page, fair charts & number honesty, max 4 colors + single-hue hierarchy, mode-matched density, visible grouping + Japanese wrapping/overflow, and anti-slop discipline.
-4. **Determine Verdict**: apply the deterministic `PASS` / `FIX` / `HOLD` rubric.
+4. **Determine Verdict**: apply the deterministic `PASS` / `FIX` / `HOLD` rubric; for a Markdown-only packet, mark unobservable rendered-only checks `描画後確認` and use `論理合格・描画後確認待ち` instead of `PASS` when no `FIX` or `HOLD` trigger exists.
 5. **Emit Defect Log & Finishing Check**: output the ordered Japanese Markdown Verdict Banner, Gate summaries, Slide-by-Slide Defect Log (4-bucket classification with Keep and Remove/Change), and finishing export check.
 
 ## Elements
@@ -173,6 +177,7 @@ Every audit output MUST contain:
 - Pre-Distribution Finishing Checklist
 
 ## Changelog
+- v1.0.1 (2026-12-28): Polish pass. Restored legacy_id SK-EX-READABLE-SLIDES; aligned the question cap to 3 to 4 questions per turn; added Dual-Layer Display Rule with plain-Japanese audit labels and optional English metadata footer; added `描画後確認` status for rendered-only Gate B checks and the `論理合格・描画後確認待ち` verdict for Markdown-only packet audits.
 - v1.0.0 (2026-12-28): Upgraded from v0.2.1 Draft to v1.0.0 production acceptance gate. Removed all personal names, creator handles, and tool/vendor lock-in; added hard Logical Structure First gating (horizontal storyline, vertical proof, standalone page test); baked in all 6 visual craft principles, anti-slop layout inspection, deterministic `PASS` / `FIX` / `HOLD` rubric, 4-bucket Slide-by-Slide Defect Log, and dual-mode Markdown-first output.
 - v0.2.1 (2026-12-21): Draft preparation, typography/layout rules, and finishing checks.
 
