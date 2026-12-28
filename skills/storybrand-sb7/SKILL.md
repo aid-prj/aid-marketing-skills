@@ -1,7 +1,7 @@
 ---
 name: storybrand-sb7
-legacy_id: FW-CB-008
-version: "0.1.4"
+legacy_id: storybrand-sb7
+version: "0.1.5"
 description: "Structure a message as a story where the customer is the hero, with Donald Miller's StoryBrand: character, problem, guide, plan, call to action, failure, success. Use for a website, talk or leaflet whose message is muddled."
 ---
 
@@ -9,7 +9,7 @@ description: "Structure a message as a story where the customer is the hero, wit
 
 ## F1 Header block
 
-FW ID: FW-CB-008 | Framework: StoryBrand (SB7) | Author credit: Donald Miller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CB-008 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Skill slug: storybrand-sb7 | Framework: StoryBrand (SB7) | Author credit: Donald Miller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: storybrand-sb7 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the BrandScript specified at F3 with its fields, coherence audit and hold line. The Master limits the framework to structuring one message for one customer and one offer. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container in the reader order fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the script rests on. There is no other addition layer in this skill.
 
@@ -23,11 +23,13 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 <!-- BEGIN OUTPUT SPEC -->
 1. The one sentence story line, in this order and no other: A CHARACTER [one customer who wants one thing] HAS A PROBLEM [the problem below] AND MEETS A GUIDE [the brand] WHO GIVES THEM A PLAN [the plan below] AND CALLS THEM TO ACTION [the direct call below] THAT HELPS THEM AVOID FAILURE [the failure below] AND ENDS IN SUCCESS [the success below]. One story, one customer, one want.
+   Japanese template, used when the output is written in Japanese, in the same seven part order and no other: ［一人の顧客が望む一つのこと］を望む［一人の顧客］は、［下の問題］という問題を抱えているが、［ブランド］という案内役に出会い、［下の計画］を受け取り、［下の直接の呼びかけ］に応えることで、［下の失敗］を避け、［下の成功］にたどり着く。
+   The story line is written in one language only, either the English template or the Japanese template, never a hybrid of the two (D1). The bracketed slots are filled with the content of the fields below; the slot brackets themselves are template notation and do not appear in the finished story line.
 2. CHARACTER field: one specific customer (not a market, not everyone) and the one thing they want, stated as they would state it, with a note whether the want connects to surviving and thriving in the broad sense the sources use (safety, time, money, health, status, connection, meaning) or is marked not supplied. Plus its evidence state: case fact, provisional reading, or not supplied.
 3. PROBLEM field, four parts in order: (a) the villain, one only, a root cause the customer can recognise and feel is real; (b) the external problem, the tangible obstacle; (c) the internal problem, how the obstacle makes the customer feel, which is the level customers buy a solution to; (d) the philosophical problem, why it is wrong that the customer has to put up with this. Plus the evidence state of each part.
 4. GUIDE field: the brand named as guide, never as hero, with two parts only: (a) an empathy statement showing the brand understands the customer's problem and feeling; (b) authority, proof from case facts only (testimonials, results, years, credentials the case supplies). No invented proof. Plus the evidence state of each part.
 5. PLAN field: the plan type stated (process plan, agreement plan, or both), the plan given a short name, and for a process plan three simple steps to buy or to start (four at most), or for an agreement plan the promises that answer the customer's fears. Plus its evidence state.
-6. CALL TO ACTION field: (a) one direct call, an explicit act that leads to buying or booking; (b) one transitional call, a lower risk step for a customer not ready to buy, or marked not supplied. Implied or vague calls fail. Plus the evidence state of each.
+6. CALL TO ACTION field: (a) one direct call, an explicit act that leads to the next committed step with the offer: buying or booking for a commercial offer, or, for a free, open, corporate or internal offer, starting to use it, adopting it, registering, requesting access, or applying it inside the organisation; (b) one transitional call, a lower risk step for a customer not ready to buy, or marked not supplied. Implied or vague calls fail. Plus the evidence state of each.
 7. FAILURE field: the concrete cost of not acting, stated plainly and moderately, tied to the problem in field 3. No invented loss figures. Plus its evidence state.
 8. SUCCESS field: a concrete picture of life after the problem is solved (what the customer has, feels, and how an average day looks), and the identity transformation, who the character becomes. Plus its evidence state.
 9. Coherence audit, five checks stated as pass or hold with a one line reason each: (a) the customer is the hero and the brand appears only as guide; (b) the problem is stated at all three levels with one villain; (c) the guide shows both empathy and authority; (d) the plan answers the fear or confusion the problem creates and the call to action is explicit; (e) failure and success are the two sides of the same want in field 2.
@@ -70,9 +72,9 @@ The skill produces only the output specified at F3, in the reader layers of F8. 
 ## F7 Deviation classes (carried verbatim; checked on every build and every output)
 
 - D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
-- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
-- D3. Positioning category too generic to function as a frame of reference.
-- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
+- D2. Character not identifiable as one specific customer with one want, or the brand placed in the hero role instead of the guide role (this class checks the SB7 character and guide roles only; positioning statements are excluded by F5 and are never produced or judged here).
+- D3. Problem stated too generically for the customer to recognise it, or missing one of the three problem levels, so the story has no recognisable obstacle (this class checks the SB7 problem field only, not a positioning category).
+- D4. Success or failure framed as a temporary convenience (capacity, season, schedule) instead of the two sides of the customer's one personally meaningful want (this class checks the SB7 failure and success fields only, not a positioning point of difference).
 - D5. Plain block / 3-line summary not placed first; technical body leads.
 - D6. Unexplained jargon left in the output.
 - D7. Credit line wording/format deviates from the prescribed exact credit line.
@@ -135,6 +137,7 @@ Working rules that bind every run:
 - The brand is the guide in every slot. Hero language about the brand anywhere in the script fails the run.
 - Authority is case facts only. Invented proof is the framework's named failure, not a pass.
 - Unknowns stay marked. Fabricated completeness is prohibited.
+- The direct call fits the offer. For a paid offer it is buy, book, request a quote or an equivalent purchase step. For a free, open, corporate or internal offer it is the explicit first step of adoption, such as start using, open the library, register, request access, or try it on one task this week. A direct call is never weakened into an implied or vague invitation, and a purchase step is never invented for an offer that has none.
 - No positioning, brand, pricing, product or channel conclusion is drawn, in any layer.
 
 ## Elements (labels and definitions carried from the Master, section 3)
@@ -149,7 +152,7 @@ Working rules that bind every run:
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for FW-CB-008, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
+- v0.1.0 (2026-12-20): first compiled skill for storybrand-sb7, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2 block and verified by extraction comparison in the Gate 1 record; F4 is the Master's section 13.1 list, item for item, in order.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -160,7 +163,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CB-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `storybrand-sb7` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** StoryBrand (SB7) / ストーリーブランド（SB7）
@@ -183,3 +186,15 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Evidence-state boundary (v0.1.5)
+
+This section fixes which rule wins when the evidence-state requirements above meet the Delivered-Sheet Gate.
+
+1. Internal working record: every evidence state required by F2, F3 (case fact, provisional reading, or not supplied, for each field and part), F4 and the hold and unresolved line is recorded in full in the internal working record and the build record, together with the F4 self-check answers and the F9 gate result.
+2. Delivered sheet: the delivered BrandScript, the 3 line box, the plain explanation block and the rendered slide image carry no evidence-state labels, bracketed knowledge-state marks, confidence badges or caveat footnotes. A part whose evidence is not supplied is not filled with invented content and is not stamped with a mark; it is either left to the content the case does supply, written as the plain question the owner or the named customer can answer in ordinary prose, or omitted from the delivered sheet when the framework allows the slot to be absent (for example a transitional call that the case does not supply).
+3. Hold decisions: when the character want or the internal problem is invented, or another F4 invariant fails, the run is held. The hold and its reason are stated in the internal working record and in the reply to the requester, never as a mark on the delivered sheet.
+4. Precedence: for any delivered sheet, the Delivered-Sheet Gate and this boundary govern the visible text; the evidence-state rules above govern the internal working record. Neither rule is deleted, and the two never apply to the same surface.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): synced the F1 header version with the frontmatter; added the Japanese one-sentence story line template beside the English template; broadened the direct call to action beyond buying or booking to cover free, open, corporate and internal adoption; rewrote deviation classes D2 to D4 so they check the SB7 character, problem, failure and success fields and no longer describe positioning statements, which F5 excludes; added the evidence-state boundary that keeps evidence-state labels in the internal working record and delivered sheets free of knowledge-state marks; replaced the legacy framework ID on the skill's face with the canonical slug storybrand-sb7.

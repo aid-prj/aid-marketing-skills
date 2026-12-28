@@ -1,14 +1,14 @@
 ---
 name: story-spine
-legacy_id: FW-PR-014
-version: "0.1.4"
+legacy_id: story-spine
+version: "0.1.5"
 description: "Build a short story from true facts in Kenn Adams's eight lines, each caused by the one before. Use for founder stories, customer stories and short videos."
 ---
 
 # Story Spine
 
 ## F1 Header block
-FW ID: FW-PR-014 | Framework: Story Spine, the eight-sentence story exercise invented by Kenn Adams | Author credit: Kenn Adams, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-014 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Skill slug: story-spine | Framework: Story Spine, the eight-sentence story exercise invented by Kenn Adams | Author credit: Kenn Adams, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: story-spine Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The basis is four published sources read first hand on 2026-12-20: the Houghton Mifflin Harcourt lesson "Create a Story Spine"; a WCMU Public Media interview in which Kenn Adams himself states the eight starters and the exercise's purpose; The Improv Archive's Story Spine record; and Improwiki's Story Spine record. Adams' book, How to Improvise a Full-Length Play: The Art of Spontaneous Theater (Allworth Press), is held only for its Preface and Introduction; its Story Spine chapter is a HOLD and no element of this skill rests on it. No element is presented as Adams' verbatim book words. Variant starters in circulation (Until one day for line 3, And ever since that day for line 8, and a Pixar course moral line) are recorded in the Master and are not substituted for Adams' own form.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a checked eight-line spine for one named story, specified at F3. It sorts the supplied facts, writes the eight lines, checks each middle line for causation, checks the resolution against the disruption and the closing state against the opening routine, and checks every line against the supplied facts. It does not write the finished article, post, or page built from the spine; it does not promise the story any effect; it never uses a customer's story without the agreement recorded in the case facts; it never imports another narrative framework. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as fact recording, owner choices named as the owner's, and re-checks of the lines. There is no other addition layer in this skill.
 
@@ -19,13 +19,13 @@ Pin: SECONDARY basis as stated at F1, sources S1 to S4 as pinned in the Master s
 <!-- BEGIN OUTPUT SPEC -->
 出力は次の順序と項目で構成する。
 
-1. 対象行：物語の名前、誰の物語か（店自身か、お客さんか）、使う場所、決める人の名前、適用を始める日。
+1. 対象行：物語の名前、誰の物語か（自社・ブランドか、顧客・担当者か）、使う場所、決める人の名前、適用を始める日。
 2. 決めること：この物語で伝える変化を一文で書く。やらないことも同じ行に書く。
-3. 素材の確認：材料として渡された事実を、主人公と舞台、毎日の状態、変化のきっかけ、起きたことの順、終わり方、今の状態に分けて書く。材料にないものはと書き、作らない。
+3. 素材の確認：材料として渡された事実を、主人公と舞台、毎日の状態、変化のきっかけ、起きたことの順、終わり方、今の状態に分けて書く。材料にないものは、材料にないと書き、作らない。
 4. 背骨の8行：次の決まった書き出しで、1行につき1文で書く。1行目「あるところに」、2行目「毎日」、3行目「ところが、ある日」、4行目から6行目「そのため」、7行目「ついに」、8行目「それ以来」。書き出しの英語原形は、Kenn Adamsの型のとおり Once upon a time / Every day / But one day / Because of that（3回）/ Until finally / And ever since then とし、日本語の書き出しはその訳として使う。3つの「そのため」は、それぞれ直前の行の結果として起きたことだけを書く。
 5. 因果のつながりの確認：4行目から6行目のそれぞれについて、直前の行が原因になっているかを「つながっている」か「つながっていない」で書き、つながっていない行は、材料の範囲で直すか、直せない理由を書く。偶然に起きた出来事を「そのため」の行に置かない。
 6. 始まりと終わりの対応：3行目のきっかけが7行目で解けているか、8行目の今の状態が2行目の毎日の状態とどう違うかを書く。違いが書けない場合は、その旨を書き、物語として未完成とする。
-7. 事実の確認：8行のそれぞれが、材料の事実に基づくかを確認し、材料にない内容が混じった行があれば、その行と内容を挙げる。材料にない内容は、として分けて書く場合だけ認める。
+7. 事実の確認：8行のそれぞれが、材料の事実に基づくかを確認し、材料にない内容が混じった行があれば、その行と内容を挙げる。材料にない内容は、背骨の8行とは分けて内部の作業記録に残す場合だけ認める。
 8. やらないこと：この型で扱わないものを名前で挙げる（例：長い文章や投稿そのものの執筆、物語の効果の約束、許可のないお客さんの物語の使用、別の物語の型の持ち込み）。
 9. 出典行：最後に次の行をそのまま置く。
 出典：Kenn Adams「Story Spine（ストーリー・スパイン）」（『How to Improvise a Full-Length Play: The Art of Spontaneous Theater』Allworth Press 所収）。8文の型はKenn Adamsが作ったものである。
@@ -34,7 +34,7 @@ The nine items are produced in that order inside the framework output, and the c
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
 1. 書き出しが決まった8つの順序どおりで、1行につき1文になっているか。
-2. 1行目に主人公と舞台が、2行目に毎日の状態が、材料の事実から書けているか。材料にないものはになっているか。
+2. 1行目に主人公と舞台が、2行目に毎日の状態が、材料の事実から書けているか。材料にないものは、材料にないと書けているか。
 3. 3行目のきっかけが、1つだけの具体的な出来事になっているか。2つの出来事を混ぜていないか。
 4. 4行目から6行目のそれぞれが、直前の行の結果として起きたことになっているか。偶然や、ただ次に起きたことを「そのため」の行に置いていないか。
 5. 7行目が、3行目のきっかけで起きた問題を解いているか。別の問題の解決でごまかしていないか。
@@ -82,7 +82,7 @@ Sort the supplied facts into the six slots (character and setting; ordinary stat
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-PR-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `story-spine` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Story Spine / ストーリー・スパイン
@@ -105,3 +105,25 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Intended or in-progress arcs and paired spines (v0.1.5)
+
+These rules extend the procedure for arcs that are not yet completed past events, and for one brand that needs two spines. They add no new output item to F3 and never relax the rule that no fact is invented.
+
+1. Intended or in-progress transformation arc: when the story describes a change that is planned, under way, or hoped for (a customer's future transformation, a build-in-public journey still in progress, a launch not yet finished), the run first separates the supplied material into two kinds: verified past results (events and states that the case facts record as having happened) and intended outcomes (changes the plan, the owner, or the brief says should happen). Lines 1 to 3 and every Because line may use verified past results. A line that rests on an intended outcome is written in the language of intention or plan (for example 「〜を目指す」「〜する計画である」), never as a completed result, and the fact check (F3 item 7) states for that line that it is the intended change, not a recorded result. Line 8 of an in-progress arc states the present state as it is recorded now, and names the intended future state separately as intended. An intended outcome is never upgraded into a verified result, and a verified result is never downgraded into a mere intention.
+2. Where the facts hold no disruption yet because the change has not happened, the run does not force a past-tense story. It writes the spine from the recorded starting state and the planned steps, marks the arc as intended or in progress in the internal working record, and returns the slot list of what would have to happen for the arc to become a recorded story.
+3. Paired spines: when one brand needs both a customer arc (the customer's change) and a brand or movement arc (the brand's or project's own change), the run builds two separate eight-line spines, each with its own subject line, its own causal check, its own opening and closing correspondence, and its own fact check. The two spines are never merged into one set of eight lines, and a line from one spine never serves as the cause of a line in the other.
+4. Joining paired spines: after both spines pass their own checks, the run may add one short joining note that states where the two arcs meet (for example the brand's disruption that makes the customer's change possible), using only content already present in the two spines. The joining note is placed after both spines and before the credit line, and it adds no new fact.
+5. Subject wording: the subject of each spine is named in corporate and brand terms, as 自社・ブランド or 顧客・担当者, or by the specific organisation, brand, project, movement, customer, or person the case facts name.
+
+## Evidence-state boundary (v0.1.5)
+
+This section fixes which rule wins when the evidence-state and marker requirements above meet the Delivered-Sheet Gate.
+
+1. Internal working record: every evidence label from F2, every empty slot, every unsupported line, every preferred but unsupported ending, every unfinished-spine judgement, and every intended-versus-verified distinction is recorded in full in the internal working record and the build record, together with the F4 self-check answers and the F9 gate result. Markers such as 【要確認】 belong only to this internal record.
+2. Delivered sheet: the delivered spine, the 3-line box, the plain-explanation block and the rendered slide image carry no evidence labels, bracketed markers, 【要確認】, 「材料なし」, knowledge-state labels, confidence badges or caveat footnotes. Where the material does not supply a slot, the delivered sheet does not invent content and does not stamp a mark; it states in ordinary prose what the story still needs, or, when the material has no disruption, says in plain words that the material is not yet a story and shows the slot list.
+3. Plain layer: where F8 says the plain layer carries the same openness as a marked slot, the plain layer does so in plain words that describe what is still missing, without copying any marker onto the delivered sheet.
+4. Precedence: for any delivered sheet, the Delivered-Sheet Gate and this boundary govern the visible text; the evidence-state and marker rules above govern the internal working record. Neither rule is deleted, and the two never apply to the same surface.
+
+## Version note (2026-12-28)
+- v0.1.5 (2026-12-28): synced the F1 header version with the frontmatter; repaired the broken Japanese sentences in F3 item 3, F3 item 7 and F4 item 2 where the missing-material marker had been lost; replaced the shop wording in F3 item 1 with 自社・ブランドか、顧客・担当者か; added handling for intended or in-progress transformation arcs that separates verified past results from intended outcomes; added rules for paired spines (customer arc and brand or movement arc) and their joining note; added the evidence-state boundary that keeps evidence labels and markers in the internal working record and delivered sheets free of knowledge-state marks; replaced the legacy framework ID on the skill's face with the canonical slug story-spine.
