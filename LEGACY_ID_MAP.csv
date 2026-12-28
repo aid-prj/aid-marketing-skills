@@ -391,3 +391,23 @@ SK-SE-003,social-image-and-carousel-packet,Social Image and Carousel Packet (Ban
 SK-SE-004,short-form-vertical-video-packet,Short-Form Vertical Video Packet (6-30s 9:16 Hook; Story Arc; Beats & Continuity),skills/SK-SE-004/SKILL.md,skills/short-form-vertical-video-packet/SKILL.md,execution skill
 SK-SE-005,generated-asset-acceptance-check,Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate),skills/SK-SE-005/SKILL.md,skills/generated-asset-acceptance-check/SKILL.md,execution skill
 SK-SD-001,corporate-slide-deck-architecture-and-design,Corporate Slide Deck Architecture and Design (Universal Corporate Deck System),skills/SK-SD-001/SKILL.md,skills/corporate-slide-deck-architecture-and-design/SKILL.md,execution skill
+SK-IB-001,internal-brand-alignment-diagnosis,Internal Brand Alignment Diagnosis,skills/SK-IB-001/SKILL.md,skills/internal-brand-alignment-diagnosis/SKILL.md,internal_brand_c13
+SK-IB-002,brand-purpose-and-vision-design,Brand Purpose and Vision Design,skills/SK-IB-002/SKILL.md,skills/brand-purpose-and-vision-design/SKILL.md,internal_brand_c13
+SK-IB-003,purpose-statement-validity-check,Purpose Statement Validity Check,skills/SK-IB-003/SKILL.md,skills/purpose-statement-validity-check/SKILL.md,internal_brand_c13
+SK-IB-004,stakeholder-workshop-design-kit,Stakeholder Workshop Design Kit,skills/SK-IB-004/SKILL.md,skills/stakeholder-workshop-design-kit/SKILL.md,internal_brand_c13
+SK-IB-005,employee-narrative-interview-and-credo,Employee Narrative Interview and Credo,skills/SK-IB-005/SKILL.md,skills/employee-narrative-interview-and-credo/SKILL.md,internal_brand_c13
+SK-IB-006,purpose-penetration-program-design,Purpose Penetration Program Design,skills/SK-IB-006/SKILL.md,skills/purpose-penetration-program-design/SKILL.md,internal_brand_c13
+SK-IB-007,internal-brand-penetration-measurement,Internal Brand Penetration Measurement,skills/SK-IB-007/SKILL.md,skills/internal-brand-penetration-measurement/SKILL.md,internal_brand_c13
+SK-MO-001,marketing-capability-maturity-assessment,Marketing Capability Maturity Assessment,skills/SK-MO-001/SKILL.md,skills/marketing-capability-maturity-assessment/SKILL.md,marketing_org_c14
+SK-MO-002,marketing-organization-operating-model-design,Marketing Organization Operating Model Design,skills/SK-MO-002/SKILL.md,skills/marketing-organization-operating-model-design/SKILL.md,marketing_org_c14
+SK-MO-003,brand-management-role-and-process-design,Brand Management Role and Process Design,skills/SK-MO-003/SKILL.md,skills/brand-management-role-and-process-design/SKILL.md,marketing_org_c14
+SK-MO-004,marketing-leader-advisory-brief,Marketing Leader Advisory Brief,skills/SK-MO-004/SKILL.md,skills/marketing-leader-advisory-brief/SKILL.md,marketing_org_c14
+SK-MO-005,marketer-development-plan,Marketer Development Plan,skills/SK-MO-005/SKILL.md,skills/marketer-development-plan/SKILL.md,marketing_org_c14
+SK-MO-006,brand-management-skill-transfer-plan,Brand Management Skill Transfer Plan,skills/SK-MO-006/SKILL.md,skills/brand-management-skill-transfer-plan/SKILL.md,marketing_org_c14
+SK-MC-001,capability-curriculum-design,Capability Curriculum Design,skills/SK-MC-001/SKILL.md,skills/capability-curriculum-design/SKILL.md,marketing_capability_c15
+SK-MC-002,practice-exercise-and-feedback-kit,Practice Exercise and Feedback Kit,skills/SK-MC-002/SKILL.md,skills/practice-exercise-and-feedback-kit/SKILL.md,marketing_capability_c15
+SK-MC-003,employer-brand-and-recruiting-story,Employer Brand and Recruiting Story,skills/SK-MC-003/SKILL.md,skills/employer-brand-and-recruiting-story/SKILL.md,marketing_capability_c15
+SK-MC-004,sns-pr-program-design,SNS and PR Program Design,skills/SK-MC-004/SKILL.md,skills/sns-pr-program-design/SKILL.md,marketing_capability_c15
+SK-MC-005,agency-upstream-capability-curriculum,Agency Upstream Capability Curriculum,skills/SK-MC-005/SKILL.md,skills/agency-upstream-capability-curriculum/SKILL.md,marketing_capability_c15
+SK-MC-006,brief-response-proposal-practice,Brief Response and Proposal Practice,skills/SK-MC-006/SKILL.md,skills/brief-response-proposal-practice/SKILL.md,marketing_capability_c15
+SK-MC-007,training-subsidy-document-checklist,Training Subsidy Document Checklist,skills/SK-MC-007/SKILL.md,skills/training-subsidy-document-checklist/SKILL.md,marketing_capability_c15
