@@ -1,14 +1,14 @@
 ---
 name: seo-writing-ja
 legacy_id: SK-W12-JA
-version: "1.0.0"
+version: "1.0.1"
 description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
 ---
 
 # SEO Writing, Search Intent and On-Page (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W12-JA | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: SK-W12-JA | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `seo-writing-je` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -36,7 +36,7 @@ Field 3. Door Routing and Native Japanese Query/Heading Architecture:
   - `framework behind pain door (痛み入口の奥に配置)`: framework name volume is zero/near-zero; assign the verified pain query to the title and H2s, and do not force the framework name as a search device.
   - `GAP`: no verified capability or matching framework supports the query; record the gap and do not shape an article.
 - **Japanese Title & First-Screen SEO Spec (handed to `article-outline-ja` and `japanese-note-channel`):**
-  - Primary query placement naturally near the front of the Japanese title (within the first 28 to 32 full-width characters so mobile SERP truncation preserves both query and reader benefit).
+  - Two-tier Japanese title-length gate (both tiers carried explicitly into `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`): (a) SEO search title tier: front-load the primary query and reader benefit within the first 28 to 32 full-width characters so mobile SERP truncation preserves both; (b) Note display headline tier: cap total title length at <=45 Japanese characters for Note and desktop cards.
   - First-screen intent payoff rule: the opening 120 characters must answer or directly address the searcher's query without slow narrative warm-up.
 - **H2/H3 Search-Intent Coverage & E-E-A-T Primary-Evidence Slots:** map each required searcher sub-question to a concrete Japanese H2/H3 slot and assign the primary E-E-A-T evidence that proves it (first-hand operating data, real workflow output, primary source citation, or named limitation - never generic rewrites of top-10 SERP summaries).
 
@@ -56,7 +56,7 @@ Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
   5. **`publishing-qa`** (release decision)
 
 Credit line, written exactly as the last line of the framework output:
-出典：SK-W12-JA「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はAIDの独自メソッドです。
+出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はAIDの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -115,6 +115,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - Native Japanese title truncation (28 to 32 full-width chars), E-E-A-T primary-evidence slots, internal linking, GEO bridge, and locked `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` handoff.
 
 ## Changelog
+- v1.0.1 (2026-12-28): Patched V3 verification findings (`C6-V3-004`, `C6-V3-006`): harmonized the two-tier Japanese title-length gate (SEO 28 to 32 full-width chars front-load + Note display headline <=45 chars); replaced internal `SK-W12-JA` in F3 credit line with `seo-writing-ja`.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-W12-JA`), built to provide native Japanese SEO body planning and shaping in Chain 6 and lock the verified `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` editing order.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

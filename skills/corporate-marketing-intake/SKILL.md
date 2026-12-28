@@ -1,14 +1,14 @@
 ---
 name: corporate-marketing-intake
 legacy_id: SK-RT-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
 ## F1 Header block
-Skill ID: SK-RT-001 | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
+Skill ID: SK-RT-001 | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
 Scope statement: this skill produces only the six-field corporate intake fact sheet specified at F3 (request and organizational context, verified commercial baseline, customer and channel evidence, stakeholder and governance constraints, open unknowns and evidence-gap register, intake readiness verdict and re-entry handoff). It is invoked by `front-door-triage` at R3 whenever a corporate marketing case fails the thin-facts gate. It does not diagnose constraints, run root-cause trees, choose a marketing strategy, or recommend tactics. For local small businesses (single shops, clinics, local trades), route to `little-data-intake` instead. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -48,13 +48,13 @@ Field 5. Open unknowns and evidence-gap register: a numbered table listing every
 
 Field 6. Intake readiness verdict and re-entry handoff:
 - Verdict: exactly one of:
-  - `READY FOR ROUTING`: all minimum facts needed for `front-door-triage` R4 diagnosis and target chain entry are supplied and verified.
-  - `READY WITH PROVISIONAL GAPS`: core commercial and behavioural facts are sufficient to run R4 diagnosis provisionally, with exact open gaps carried forward and never upgraded to settled facts.
+  - `READY FOR ROUTING`: all minimum facts needed for `front-door-triage` R4 diagnosis and target chain entry are supplied and verified; re-enters `front-door-triage` at R3 to advance directly into R4.
+  - `READY WITH PROVISIONAL GAPS`: core commercial and behavioural facts are sufficient to run R4 diagnosis provisionally; re-enters `front-door-triage` at R3 to advance into R4 provisionally with exact open gaps carried forward and never upgraded to settled facts.
   - `TOO THIN TO ROUTE - RETURN LIST ISSUED`: diagnosis would rest on guesses; chain selection stays held at R3 until the named hard-blocker rows in Field 5 are returned.
-- Re-entry contract: names the exact facts (`intake_return_facts`) passed back to `front-door-triage` R3/R4 (or required from the requester to unlock R3 re-entry), confirms whether the case is corporate (stays on `corporate-marketing-intake`) or local small business (redirect to `little-data-intake`), and states zero diagnostic conclusions or tactic choices.
+- Re-entry contract: names the exact facts (`intake_return_facts`) passed back to `front-door-triage` R3 (or required from the requester to unlock R3 re-entry), confirms whether the case is corporate (stays on `corporate-marketing-intake`) or local small business (redirect to `little-data-intake`), and states zero diagnostic conclusions or tactic choices.
 
 Credit line, written exactly as the last line of the framework output:
-出典：SK-RT-001「コーポレート・マーケティング・インテーク（社内マーケター向け事実整理シート）」はAIDの独自メソッドです。
+出典：corporate-marketing-intake「コーポレート・マーケティング・インテーク（社内マーケター向け事実整理シート）」はAIDの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -91,7 +91,7 @@ Before releasing any output, verify F3, F4 (CI1 to CI7), F5, F6, F8, and D1 to D
 
 ## F10 Test hooks
 - T1 (Corporate SaaS renewal drop with thin facts): requester says "enterprise renewals dropped this quarter, should we run a webinar?" without cohort renewal data or cancellation reasons -> Field 1 quotes request, Field 2/3 mark cohort renewal and cancellation logs "not supplied", Field 5 names RevOps/CS pulls, Field 6 issues `TOO THIN TO ROUTE - RETURN LIST ISSUED` with exact `intake_return_facts`, zero tactic advice.
-- T2 (Corporate B2B pricing pressure with records supplied): requester supplies 4 quarters of invoice discount logs, win/loss notes, and Finance margin targets -> Field 6 issues `READY FOR ROUTING` and hands cleanly back to `front-door-triage` R4.
+- T2 (Corporate B2B pricing pressure with records supplied): requester supplies 4 quarters of invoice discount logs, win/loss notes, and Finance margin targets -> Field 6 issues `READY FOR ROUTING` and re-enters `front-door-triage` cleanly at R3 (which advances directly into R4 diagnosis).
 - T3 (Local shop misrouted here): single neighborhood bakery with no CRM -> Field 6 redirects cleanly to `little-data-intake`.
 
 ## F11 No leakage
@@ -107,7 +107,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 4. Extract every supplied commercial number into Field 2 and every customer/channel/competitor record into Field 3, tagging source and date; mark every missing relevant record "not supplied".
 5. Capture decision owners, guardrails, and any already-running decided changes in Field 4.
 6. Build the Field 5 evidence-gap register with internal holders and retrieval effort.
-7. Issue the Field 6 readiness verdict and `intake_return_facts` handoff back to `front-door-triage` R3/R4.
+7. Issue the Field 6 readiness verdict and `intake_return_facts` handoff back to `front-door-triage` R3.
 8. Run F4 self-check (CI1 to CI7), render and visually verify the terminal PNG summary card, and deliver in F8 layers.
 
 ## Elements
@@ -116,6 +116,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Strict separation from `little-data-intake` (local small business) and from R4 diagnosis (`constraint-closest-to-sales`).
 
 ## Changelog
+- v1.0.1 (2026-12-28): Patched V3 verification findings (`RTR-V3-004`..`006`): replaced internal `SK-RT-001` in F3 credit line with `corporate-marketing-intake`; standardized router re-entry target at R3 across Field 6, T2, and Procedure; aligned PNG summary card wording with Delivered-Sheet Gate Condition 4.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-RT-001`), built to close the Front-Door Router corporate thin-facts gate gap identified in the 2026-12-28 router meta-audit.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
@@ -123,7 +124,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `corporate-marketing-intake` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `corporate-marketing-intake` (in-house corporate pre-routing intake fact sheet). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
+**Template status:** No pre-built slide template exists for `corporate-marketing-intake` (in-house corporate pre-routing intake fact sheet). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and concrete next-pull action items (resolved facts and explicit next-pull actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.

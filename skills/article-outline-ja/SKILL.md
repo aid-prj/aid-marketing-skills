@@ -1,14 +1,14 @@
 ---
 name: article-outline-ja
 legacy_id: SK-W11-JA
-version: "1.0.0"
+version: "1.0.1"
 description: "Build a native Japanese article outline with Japanese reader claim-order, H2/H3 structure, evidence slots, a locked running example, and a clean title-first handoff into japanese-note-channel before note-long-form-article-ja drafts the body."
 ---
 
 # Article Structure and Outlining (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `japanese-note-channel`, and outline readiness verdict). It replaces the wrong-language `article-outline-je` (which orders claims for English readers and drafts through `english-from-japanese-thinking`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `japanese-note-channel` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -51,9 +51,9 @@ Field 3. Native Japanese H2/H3 Section Outline:
 Field 4. Title-First Handoff Contract for `japanese-note-channel`:
 Because `note-long-form-article-ja` Field 1 holds unless a final title and article form are supplied by `japanese-note-channel`, this field explicitly packages the exact handoff to `japanese-note-channel` BEFORE body drafting:
 - Article form (`pain-door` or `framework hub`) and target reader situation.
-- Connecting Japanese term / search query from `seo-writing-ja` that must survive in the shortest visible title cut-down.
+- Connecting Japanese term / search query from `seo-writing-ja` with the two-tier Japanese title-length gate carried explicitly: SEO search title tier (primary query front-loaded inside 28 to 32 full-width characters for mobile SERP) and Note display headline tier (total title <=45 Japanese characters).
 - Hard claim ceiling (every qualifier, scope limit, or uncertainty that the title must NOT widen or overstate).
-- Explicit sequence lock: `article-outline-ja` -> `japanese-note-channel` (locks final title + opening 120 chars) -> `note-long-form-article-ja` (drafts full Japanese body using the locked final title unchanged).
+- Explicit sequence lock: `article-outline-ja` -> `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec: locks final title + opening 120 chars) -> `note-long-form-article-ja` (drafts full Japanese body using the locked final title unchanged) -> `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist).
 
 Field 5. Outline Readiness Verdict:
 - Verdict: `READY FOR TITLE LOCK (japanese-note-channel)` or `HOLD (missing intake or ungrounded claims)`.
@@ -61,7 +61,7 @@ Field 5. Outline Readiness Verdict:
 - Confirm zero body prose was prematurely drafted here and zero ungrounded claims remain in `keep`.
 
 Credit line, written exactly as the last line of the framework output:
-出典：SK-W11-JA「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はAIDの独自メソッドです。
+出典：article-outline-ja「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はAIDの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -119,6 +119,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - H2/H3 mobile-scannable Japanese outline + single running example + title-first handoff to `japanese-note-channel`.
 
 ## Changelog
+- v1.0.1 (2026-12-28): Patched V3 verification findings (`C6-V3-004`, `C6-V3-006`): added explicit two-tier Japanese title-length gate (SEO 28 to 32 full-width chars / Note display <=45 chars) and Mode 1/Mode 2 handoff clarity in Field 4; replaced internal `SK-W11-JA` in F3 credit line with `article-outline-ja`.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-W11-JA`), built to replace wrong-language `article-outline-je` in Chain 6 and enforce the title-first handoff into `japanese-note-channel` before `note-long-form-article-ja`.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

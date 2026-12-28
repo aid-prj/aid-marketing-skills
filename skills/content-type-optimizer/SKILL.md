@@ -1,14 +1,14 @@
 ---
 name: content-type-optimizer
 legacy_id: SK-W20-JA
-version: "1.0.0"
+version: "1.0.1"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring."
 ---
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
 ## F1 Header block
-Skill ID: SK-W20-JA | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
+Skill ID: SK-W20-JA | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
 Scope statement: this skill produces only the seven-field content-type architecture specified at F3 (expanded strategic anchor, verified platform mechanics, format-level survival verdict table, multi-platform conversion bridge and weekly portfolio mix, 100-point topic prioritization rubric, asset assembly and synchronized release protocol, closed-loop feedback and kill criteria). Its core operating law is strict separation: never mix format/type survival (Field 3) with individual topic/piece scoring (Field 5). It hands surviving content types and the conversion bridge downstream into `hero-hub-help`, `see-think-do-care`, `voice-system-builder`, `monthly-marketing-calendar`, and `decision-journal-and-kill-criteria`. It does not draft articles or social posts. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -58,7 +58,7 @@ Tier bands: **>=80** Immediate Sprint (Layer 1), **60 to 79** Active Backlog (La
 
 Field 6. Asset Assembly, Independent Verification & Synchronized Release Protocol (Steps 4 to 6):
 - **Step 4 Assembly:** bind Capability + Source + Hybrid Distribution assets into the assigned Step 2 format (handing off to `hero-hub-help`, `see-think-do-care`, `monthly-marketing-calendar`, `seo-writing-ja`, `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`).
-- **Step 5 Independent QC:** non-maker verification covering factual accuracy (`fact-checking-ja`), brand/voice guardrails (`line-editing-ja`, `stop-ai-slop-jp`), AI-answer readiness (`geo-writing-for-ai-answers`), disclosure checks (`platform-disclosure-rules`, `honesty-and-ai-disclosure`), and release QA (`publishing-qa`).
+- **Step 5 Independent QC:** non-maker verification in strict locked sequence (preventing line-edit undo): AI-answer readiness (`geo-writing-for-ai-answers`) -> AI-tell removal (`stop-ai-slop-jp`, MUST run BEFORE line editing) -> native Japanese prose polish (`line-editing-ja`) -> factual and regulatory verification (`fact-checking-ja`) -> disclosure checks (`platform-disclosure-rules`, `honesty-and-ai-disclosure`) -> release QA (`publishing-qa`).
 - **Step 6 Synchronized Release:** publish the long-form stock anchor first, then release native short-form hooks and log release metadata.
 
 Field 7. Closed-Loop Feedback Cycle & Kill Criteria (Step 7): fixed 2-to-4-week review rhythm wired into `decision-journal-and-kill-criteria` and Chain 11 (`workflow-reporting`, `workflow-iteration`):
@@ -67,7 +67,7 @@ Field 7. Closed-Loop Feedback Cycle & Kill Criteria (Step 7): fixed 2-to-4-week 
 3. **Backlog & CEP Refresh:** feed top-converting CEP clusters into the 10-point Step 7 rubric bonus, and harvest recurring audience objections from replies to refresh Field 1 CEPs.
 
 Credit line, written exactly as the last line of the framework output:
-出典：SK-W20-JA「コンテンツタイプ・オプティマイザー（7ステップ Mission-to-Asset 設計）」はAIDの独自メソッドです。
+出典：content-type-optimizer「コンテンツタイプ・オプティマイザー（7ステップ Mission-to-Asset 設計）」はAIDの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -127,6 +127,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - 4-stage Conversion Bridge + 100-point Topic Prioritization Rubric + 2-to-4-week Closed-Loop Feedback Cycle.
 
 ## Changelog
+- v1.0.1 (2026-12-28): Patched V3 verification findings (`C6-V3-005`, `C6-V3-006`): locked Field 6 Step 5 QC order to `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`; replaced internal `SK-W20-JA` in F3 credit line with `content-type-optimizer`.
 - v1.0.0 (2026-12-28): Initial canonical repository release (`SK-W20-JA`), ported into full AID F1 to F12 format to close the Chain 6 Stage 1 missing-skill gap.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
