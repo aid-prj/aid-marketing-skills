@@ -1,17 +1,28 @@
 ---
 name: pretotyping
-legacy_id: FW-OP-005
-version: "0.1.4"
+version: "0.1.5"
 description: "Test whether people want something with the cheapest possible imitation of it, after Alberto Savoia. Use before building, to get real behaviour rather than opinions."
 ---
 
 # Pretotyping (Savoia)
 
 ## F1 Header block
-FW ID: FW-OP-005. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.3. Master: FW-OP-005 Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
+Canonical slug: pretotyping. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.3. Master: pretotyping Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
 
 ## F2 Source pin and evidence discipline
 Pinned source: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011, published by the author at pretotyping.org, held and read in full in the lane (see source-gate-v2.md). Evidence labels: [A] author statements in the pinned book, [C] author cases, [I] interpretation, [P] practitioner or secondary material, [AID] local design choices. Absent evidence is written "not supplied", never filled in. The 2019 book "The Right It" is SECONDARY in this lane: its elements (XYZ hypothesis, hypozooming, YODA, TRI Meter, skin in the game caliper, Law of Market Failure) are marked SECONDARY wherever used and are never quoted. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container after the full framework output, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Pretotyping (Savoia)** (`pretotyping`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test whether people want something with the cheapest possible imitation of it, after Alberto Savoia. Use before building, to get real behaviour rather than opinions):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->

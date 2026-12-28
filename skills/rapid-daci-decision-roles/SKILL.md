@@ -1,7 +1,7 @@
 ---
 name: rapid-daci-decision-roles
 legacy_id: rapid-daci-decision-roles
-version: "0.1.5"
+version: "0.1.6"
 description: "Assign who recommends, agrees, gives input, decides and carries out one decision, with RAPID (Rogers and Blenko) or DACI. Use when a decision is stuck or nobody knows who decides."
 ---
 
@@ -14,6 +14,18 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 ## F2 Source pin and evidence discipline
 Pins: (1) Paul Rogers and Marcia Blenko, "Who Has the D? How Clear Decision Roles Enhance Organizational Performance", Harvard Business Review, January 2006, Reprint R0601D, full text verified held 2026-12-20. (2) Bain & Company, "RAPID Decision Making", bain.com, 2023-10-13. (3) Atlassian Team Playbook, "DACI: A Decision-Making Framework", atlassian.com, read 2026-12-20.
 Evidence labels: [A] author statement in the pinned HBR article, [C] author's documented case, [I] interpretation, [P] named publisher material (Bain, Atlassian), [AID] local completion. Every sourced rule carries its locator. Absent evidence is written "not supplied", never filled in. DACI's origin is not supplied: attribute its invention to no one. Secondary paraphrase is never quoted as an author's words. The untraced survey success figure on the Atlassian page is excluded and never used.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **RAPID / DACI decision roles** (`rapid-daci-decision-roles`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Assign who recommends, agrees, gives input, decides and carries out one decision, with RAPID (Rogers and Blenko) or DACI. Use when a decision is stuck or nobody knows who decides):
+
+1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
+2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
+3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
+4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->

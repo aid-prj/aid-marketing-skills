@@ -1,7 +1,7 @@
 ---
 name: purpose-statement-validity-check
 legacy_id: purpose-statement-validity-check
-version: "1.0.1"
+version: "1.0.2"
 description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee translatability, observable stakeholder value, and plain language. Outputs actionable rewrites in Japanese Markdown."
 ---
 
@@ -20,6 +20,18 @@ description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stre
 - Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
 - Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
 - Human-led boundary: This skill diagnoses statement quality and drafts concrete revisions, but final endorsement of the company's purpose belongs to executive leadership and internal stakeholders.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)** (`purpose-statement-validity-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: 6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee...):
+
+1. **Verified organizational history and lived proof points**: Internal leadership/employee interviews, operational records, and customer outcomes showing what the organization demonstrably delivers (dated within 6 months).
+2. **Customer and stakeholder perception gap evidence**: External customer feedback, media/review sentiment, or employee survey data showing how the brand is actually perceived versus intended (dated within 12 months).
+3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
+4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 

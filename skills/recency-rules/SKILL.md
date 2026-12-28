@@ -18,6 +18,18 @@ description: "Check whether the material behind a decision is too old (18 and 36
 - Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. Precision is never fabricated. An item with no date supplied is judged undated, never assumed fresh.
 
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Recency rules (18/36 months, ±20% sensitivity)** (`recency-rules`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check whether the material behind a decision is too old (18 and 36 months) and whether the recommendation holds when estimates move by 20 percent. Use when a plan rests on old...):
+
+1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
+2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
+3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
+4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 <!-- BEGIN OUTPUT SPEC -->
 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
