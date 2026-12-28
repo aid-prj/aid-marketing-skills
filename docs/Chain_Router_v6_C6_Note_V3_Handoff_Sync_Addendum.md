@@ -4,7 +4,7 @@
 **Date:** 2026-12-29 (JST)
 **Applies to:** `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`, Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine), Stages 3, 5, 6, and 8, and the C6 chain-level contract in Section 7.2
 **Type:** Additive addendum. Router v6 is not edited by this document. No `SKILL.md` file is edited. No chain is added or renumbered. Routing Row 11 stays C6.
-**Build commit:** `main` at `af87ef42d55e1a8a0b7367b8c5694c73952d6aed` (merge of PR #77, 2026-12-29). Router v6 on that commit is version 6.0.2.
+**Build commit:** `main` at `a0f122a8158aeca2b19a0d11a4d1f5cb0778b2cd` (merge of PR #78, 2026-12-29). Router v6 on that commit is version 6.0.2.
 **Scope:** 100% brand-agnostic, model-agnostic, and tool-agnostic. Brand-specific tone, pronoun, audience, banned words, and any closing line enter only through the generic **Brand Voice & House Style** input slot.
 
 This addendum does not add a new chain and does not change routing rows. It records the stage-to-stage handoffs that Chain 6 must now run so a Note article can pass the writing and QA skills currently on `main`. It does not edit the v6 router file.
@@ -31,13 +31,14 @@ Later merges on `main` kept those rules and raised the versions further (PR #46 
 
 A C6 run that follows Router v6 as written can reach Stage 6 without the Brand Voice & House Style specification. `japanese-note-channel` Mode 1 and `note-long-form-article-ja` then return `HOLD: Research Required`. A prompt-teaching article can reach Stage 6 without a cold-run record and then returns `HOLD: Cold Run Required`. Stage 8 can reach `publishing-qa` without the Note prompt-article records that v0.1.13 requires, and `publishing-qa` then issues `STOP`. The version label is stale, and the handoff itself is incomplete.
 
-### 0.1 Sources inspected on `main` at `af87ef42d55e1a8a0b7367b8c5694c73952d6aed`
+### 0.1 Sources inspected on `main` at `a0f122a8158aeca2b19a0d11a4d1f5cb0778b2cd`
 
 | Source | Path | Version read |
 |---|---|---|
 | Router v6 | `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` | Version 6.0.2; C6 Stages 1 to 10; Section 4B; Section 7.2 C6 row; Section 9 C6 row; Section 10 skill status |
 | C13 to C15 handoff sync | `docs/Router_v6_C13_C15_v1_1_0_Handoff_Sync_Addendum.md` | Additive contract format |
 | L0 reuse freshness gate | `docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md` | Additive addendum format; C6 reuse points |
+| L0 visual copy conciseness gate | `docs/Chain_Router_v6_1_L0_Visual_Copy_Conciseness_Gate_Wiring.md` | `L0-G11` on `main`; C6 Stage 6 diagrams |
 | Brand sheet entry gate | `docs/Chain_Router_v6_1_Brand_Sheet_Entry_Gate_Wiring.md` | C6 writing stages are not wired there. Router v6.0.2 Section 4B gates only C6 Stage 9 Track B visual packets |
 | `japanese-note-channel` | `skills/japanese-note-channel/SKILL.md` | v0.3.2 |
 | `note-long-form-article-ja` | `skills/note-long-form-article-ja/SKILL.md` | v0.7.0 |
@@ -66,6 +67,7 @@ Every slug named in this addendum exists as a folder under `skills/` on `main` a
 | Open PR #75, CTA objective pair wiring | Open. Branch `cursor/cta-objective-pair-wiring-7deb` | Cross-chain Layer 0 wiring of `deliverable-objective-and-cta-definition` and `cta-achievement-reader-test` | Does not rewrite that pair. On `main`, C6 Stage 5 already runs the pre-draft CTA lock and Stage 8 already runs the post-draft CTA test. This addendum only requires that the CTA-achievement record stay a separate artifact from the reader-simulation record, and that `publishing-qa` receive both |
 | `docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md` | On `main` | `L0-G5` reuse check before a past voice system, calendar, outline, or approved packet is applied | A reused Brand Voice & House Style specification or a reused cold-run record still runs `L0-G5` at the point of reuse. This addendum does not restate `L0-G5` |
 | `docs/Chain_Router_v6_1_Brand_Sheet_Entry_Gate_Wiring.md` | On `main` | Brand sheet before C5 creative drafts | C6 Stage 9 Track B already has a brand-sheet HOLD on Router v6.0.2. This addendum does not restate that visual-packet gate |
+| `docs/Chain_Router_v6_1_L0_Visual_Copy_Conciseness_Gate_Wiring.md` | On `main` (PR #78) | `L0-G11` pre-render check on copy inside a visual, including diagrams inside C6 Stage 6 articles | This addendum does not restate `L0-G11`. A Stage 6 article that includes a planned visual still runs that gate before render |
 
 Open PR #50 is a skill change, not a router change. If it later merges, the writing-skill pin in this addendum should be refreshed. The handoff contracts below do not depend on v0.7.1.
 
