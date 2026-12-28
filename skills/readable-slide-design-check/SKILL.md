@@ -1,7 +1,7 @@
 ---
 name: readable-slide-design-check
 legacy_id: SK-EX-READABLE-SLIDES
-version: "1.0.2"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for finished corporate marketing slides. Enforces Logical Structure First (horizontal storyline test, vertical proof test, standalone page test) before auditing all 6 visual craft principles (logic-matched layouts with so-what callouts, 1 message + evidence on same page, fair charts and number honesty, max 4 colors + single-hue hierarchy, mode-matched density, visible grouping and Japanese typography/overflow check) plus anti-slop layout inspection."
 ---
 
@@ -187,5 +187,4 @@ Every audit output MUST contain:
 - **Optional visual summary card**: only when an image-rendering runtime is explicitly available and requested, optionally render a compact verdict summary card alongside the Markdown report.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

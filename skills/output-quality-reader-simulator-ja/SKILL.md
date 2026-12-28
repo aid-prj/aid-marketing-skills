@@ -1,20 +1,18 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.1"
+version: "1.0.2"
 description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
-
-「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
 Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
 Scope statement: this skill simulates four realistic Japanese in-house corporate marketer personas reading a drafted piece on their phone during a commute or between meetings, and tests the primary AID reader bar: whether real corporate marketers would actually try the framework or skill ("試す" / "Yes, I would try this"), not merely whether the prose reads cleanly. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates Japanese drafts written in any editor or workflow. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point Reader Scorecard, an explicit 4-persona Trial-Intent Matrix (`試す (Yes)` / `保留 (Maybe)` / `試さない (No)` + 0 to 5 score + exact friction blocker + exact rewrite to flip `保留`/`試さない` to `試す`), a protected keep-list (`守る箇所`), and a Top-3 surgical Before -> After fix list. It does not replace human fact verification, legal/disclosure review, or owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] Output Quality Reader Simulation Standard (2026-12-28), synthesizing `meta-process-rebuild` v1.1.0, `chain-ux-marketer-simulation` v1.0.0, `skill-lifecycle-and-wiring` v1.0.0, `output-template-design-qa` v1.0.0, `slide-quality-review-simulator-ja` v1.0.0, `aid-voice-system` v1.0.0, `aid-how-aid-talks` v0.4.0, `stop-ai-slop-jp`, `japanese-note-channel` v0.2.0, `editorial-narrative-arc-ja` v1.0.0, and `publishing-qa`.
+- Basis: Output Quality Reader Simulation Standard (2026-12-28), synthesizing `slide-quality-review-simulator-ja`, `voice-system-builder` (Brand Voice & House Style contract), `stop-ai-slop-jp`, `japanese-note-channel`, `editorial-narrative-arc-ja`, and `publishing-qa`.
 - Evidence discipline:
   1. **Trial intent beats smooth prose ("試す" is the bar)**: a grammatically clean article that feels abstract, unprovable, or intimidating to try on Monday morning fails the gate even when it sounds polished.
   2. **Verbatim grounding over vague impressions**: never output generic praise or soft filler ("もう少し具体例を", "少し硬い"). Every persona critique must cite the exact heading, paragraph, or post number, quote the friction line verbatim, name the exact blocker, protect what already works (`守る箇所`), and supply a paste-ready Before -> After rewrite.
@@ -176,7 +174,7 @@ Credit: AID
 
 ## F5 Exclusions
 - Does not rewrite the entire article from scratch (route structural rebuilds back to `editorial-narrative-arc-ja`, `note-long-form-article-ja`, or `framework-explainer-ja`).
-- Does not perform primary factual verification (use `fact-checking-ja`), visual layout/design QA (use `output-template-design-qa`), or final link/SEO/scheduling checks (use `publishing-qa`).
+- Does not perform primary factual verification (use `fact-checking-ja`), visual layout/design QA (use `readable-slide-design-check` or the brand's visual template QA gate), or final link/SEO/scheduling checks (use `publishing-qa`).
 - Does not publish, schedule, or post anything.
 - Does not recommend or couple to any specific AI model or vendor tool.
 
@@ -214,5 +212,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate with 4 corporate marketer personas (P1 to P4), 6-dimension 30-point Reader Rubric (R1 to R6), hard passing bar (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す (Yes)`, `0 試さない (No)`), surgical Before -> After rewrite discipline with `守る箇所` protection, and mandatory pre-publish wiring across `note-long-form-article-ja`, `framework-explainer-ja`, `publishing-qa`, and Chain Router v5.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

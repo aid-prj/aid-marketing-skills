@@ -1,6 +1,6 @@
 ---
 name: social-weekly-scorecard-and-resequencing-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Run the deterministic Saturday Japanese X and Note performance scorecard and next-week calendar re-sequencing decision: computes X BM/L (>=1.0x provisional magnet threshold), profile-click-to-follow conversion, Note completion proxy split by GOOGLE SEARCH vs NOTE SUGGESTIONS, evaluates 6 Saturday re-sequencing triggers, maintains the cognitive-mechanics-only Live Outlier Swipe File, and gates Day 30+ monthly visibility checks, pinned-post swaps, and 3-run bottom-quartile kill/rework rules. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -8,7 +8,7 @@ description: "Run the deterministic Saturday Japanese X and Note performance sco
 
 ## F1 Header block
 Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
-Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to `aid-strategy-calendar-orchestration` under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to the brand's editorial calendar orchestration workflow under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `japanese-x-channel`, and `japanese-note-channel`.
@@ -44,7 +44,7 @@ Field 3. Note Completion Proxy Scorecard (Split by Discovery Surface):
 - Flag any `NOTE SUGGESTIONS` case/experiment piece below the 1,800-character depth floor or showing high views with near-zero likes/Magazine follows as a completion-friction candidate for review.
 
 Field 4. Six Deterministic Saturday Re-Sequencing Triggers:
-Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient Runs`) and state the exact next-week calendar adjustment for `aid-strategy-calendar-orchestration`:
+Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient Runs`) and state the exact next-week calendar adjustment for the brand's editorial calendar orchestration workflow:
 1. **Trigger 1 (High-Save Magnet Repeat):** An X format or topic hits `BM/L >= 1.0x` with strong saves -> schedule a follow-on `RETURN` angle or companion worksheet in the next open slot (respecting `>= 7d` / `>= 21d` spacing).
 2. **Trigger 2 (Profile Conversion Leak):** Profile clicks rise week-over-week while net follows stall -> prioritize bio, banner, and pinned-post clarity audit before expanding reach volume.
 3. **Trigger 3 (Reply-to-Note Demand Signal):** A corporate-marketer X post generates substantive practitioner replies asking the same operational question -> promote that question into a scheduled Note flagship brief.
@@ -64,7 +64,7 @@ Evaluate each gate; return `HOLD: Pre-Day-30` or `HOLD: Insufficient Runs` whene
 3. **3-Run Bottom-Quartile Kill or Rework Rule:** Only after a format has **3 clean measured runs** in the bottom quartile on both `BM/L` and completion/reply quality, issue `KILL` or `REWORK` with the specific structural variable to change.
 
 Field 7. Next-Week Calendar Handoff and Owner Approval Note:
-- Summarize the top 1 to 3 concrete re-sequencing actions for `aid-strategy-calendar-orchestration` for next week (Monday to Sunday).
+- Summarize the top 1 to 3 concrete re-sequencing actions for the brand's editorial calendar orchestration workflow for next week (Monday to Sunday).
 - Confirm all recommendations are draft operational adjustments pending Owner approval; nothing is auto-scheduled or auto-published.
 
 Credit: AID
@@ -117,7 +117,7 @@ Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model
 4. Evaluate all 6 Saturday re-sequencing triggers in Field 4.
 5. Update the cognitive-mechanics-only Live Outlier Swipe File in Field 5.
 6. Evaluate or hold Day 30+ governance gates in Field 6.
-7. Package the next-week handoff to `aid-strategy-calendar-orchestration` in Field 7 and run the F4 self-check.
+7. Package the next-week handoff to the brand's editorial calendar orchestration workflow in Field 7 and run the F4 self-check.
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS

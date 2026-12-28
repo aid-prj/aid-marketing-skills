@@ -1,6 +1,6 @@
 ---
 name: editorial-narrative-arc-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and Monday-morning practice steps. Strictly model-agnostic and tool-agnostic."
 ---
 
@@ -17,7 +17,7 @@ Scope statement: this skill produces only the seven-field Japanese editorial nar
   3. `strategy-as-a-story` v0.1.6 (Ken Kusunoki): irreversible causal sequence (order cannot be swapped without breaking meaning), critical core (turning a framework into a repeatable skill is the non-obvious consistency core), and explicit refusals.
   4. `strategic-narrative-and-pr-story` v1.0.1: World Shift (Old Game of ad-hoc manual fixes vs. New Game of framework-backed reusable skills) and Structural Enemy (broken workflow premise, never a personal attack).
   5. `case-study-writing` v0.1.3: single-case evidence discipline (illustrates a mechanism, never proves a general causal law; list claims left out; zero invented results, quotes, or numbers).
-  6. `article-outline-ja` v1.0.1, `japanese-note-channel` v0.2.0, `aid-voice-system` v1.0.0, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
+  6. `article-outline-ja` v1.0.1, `japanese-note-channel` v0.2.0, `voice-system-builder`, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
 - Evidence labels: `[SUPPLIED]` verified case facts, completed framework runs, primary sources with dates, and active brand voice contract; `[AID]` Japanese editorial narrative-arc rules in this skill.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Every created illustrative scene must be labeled `架空の例` at the exact place it appears.
 
@@ -29,7 +29,7 @@ Field 1. Narrative intake and upstream locks:
 - **Article track and reader lock:** declare the track (`framework article`, `case study`, or `non-narrative corporate owned-media`), the target reader (default: an in-house corporate marketer managing external partners, briefs, reports, or budgets), their exact weekday work trigger (CEP), and explicit exclusions when supplied.
 - **Core takeaway (結論1文) and claim ceiling:** one plain Japanese sentence stating the judgment or practical move the reader gains, capped strictly at what the supplied facts or completed framework run establish.
 - **Upstream evidence lock:** (a) for a framework article, carry the completed framework run (full framework name such as Brand Holotype Model, source and version read, pass status, conclusion, certainty label, and open limits); (b) for a case study, carry the verified source facts, dated numbers, permitted names, and scope limits. Missing required grounding holds the output here and no arc is drafted.
-- **Active voice contract reference:** carry the surface register from `aid-voice-system` or `voice-system-builder` (for Note story surfaces: `わたし` or implied peer narrator, never `私たちは`; plain spoken `だ` register; zero bold text when banned; zero em dashes U+2014 and zero horizontal bars U+2015; locked tagline `「作業をAIに、時間を戦略に。」` only where a closing line needs the brand line; retired closing lines never used), or mark "not supplied".
+- **Active voice contract reference:** carry the surface register from `voice-system-builder` (Brand Voice & House Style slot) (for Note story surfaces: `わたし` or implied peer narrator, never `私たちは`; plain spoken `だ` register; zero bold text when banned; zero em dashes U+2014 and zero horizontal bars U+2015; the brand's approved tagline from the Brand Voice & House Style slot only where a closing line needs the brand line; retired closing lines never used), or mark "not supplied".
 
 Field 2. Arc selection gate (hard gate before beat mapping):
 Choose exactly one editorial arc from the article track. Do not mix arcs, do not add extra beats, and do not force a narrative arc onto a piece whose job requires a plain reference structure.
