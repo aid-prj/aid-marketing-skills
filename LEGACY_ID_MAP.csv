@@ -372,3 +372,7 @@ SK-RP-005,decision-journal-and-kill-criteria,Decision Journal and Kill Criteria 
 SK-BR-001,positioning-conflict-resolution,Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol),skills/SK-BR-001/SKILL.md,skills/positioning-conflict-resolution/SKILL.md,execution skill
 SK-FN-001,funnel-measurement-trust-check,"Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)",skills/SK-FN-001/SKILL.md,skills/funnel-measurement-trust-check/SKILL.md,execution skill
 SK-LN-001,discovery-synthesis-and-validation,Discovery Synthesis and Validation Threshold Gate,skills/SK-LN-001/SKILL.md,skills/discovery-synthesis-and-validation/SKILL.md,execution skill
+SK-RT-002,churn-cause-diagnosis,Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation),skills/churn-cause-diagnosis/SKILL.md,skills/churn-cause-diagnosis/SKILL.md,standalone skill
+SK-CR-001,corporate-crisis-communication,Corporate Crisis Communication (Executive PR Legal and Multi-Stakeholder Statement Governance),skills/corporate-crisis-communication/SKILL.md,skills/corporate-crisis-communication/SKILL.md,standalone skill
+SK-CR-002,incident-fact-base,Incident Fact Base (Live Operational Verification Sheet),skills/incident-fact-base/SKILL.md,skills/incident-fact-base/SKILL.md,standalone skill
+SK-MS-001,corporate-small-n-measurement,Corporate Small-N Measurement and Directional Decision Rules,skills/corporate-small-n-measurement/SKILL.md,skills/corporate-small-n-measurement/SKILL.md,standalone skill

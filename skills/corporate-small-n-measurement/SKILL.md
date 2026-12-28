@@ -1,0 +1,149 @@
+---
+name: corporate-small-n-measurement
+legacy_id: SK-MS-001
+description: "Measure and make disciplined directional decisions on low-sample corporate B2B, enterprise, ABM, distributor, or pilot initiatives where randomised holdouts or geo-experiments lack statistical power, feeding cleanly into decision-journal-and-kill-criteria before workflow-iteration."
+---
+
+# Corporate Small-N Measurement & Directional Decision Rules
+
+## F1 Header block
+
+- Skill ID: SK-MS-001
+- Skill name: Corporate Small-N Measurement & Directional Decision Rules. Japanese working name: 法人向け小標本計測・方向性判断ルール.
+- Author credit: AID only, in the exact credit line at F3.
+- Skill version: v1.0.0 (2026-12-28).
+- Master equivalent: AID original corporate measurement standard adapting small-sample Bayesian/directional decision discipline, pre-post matched-cohort controls, and leading-indicator triangulation for B2B/enterprise marketing (replacing shop-only `small-n-measurement` for corporate teams in Chain 11).
+- Last checked against sources: 2026-12-28.
+- Job of this skill: given a corporate marketing, pricing, retention, or ABM initiative with too few accounts, deals, regions, or events for a powered randomised experiment (for example 5 to 80 enterprise accounts, 10 to 40 distributors, or a 6-week pilot), produce an honest, non-overclaimed directional reading with explicit uncertainty bounds, confounder audit, and a structured recommendation that feeds into `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration`.
+- Scope statement: sits in Chain 11 (Measurement, Reporting, and Iteration) as the corporate small-sample branch of Stage 2 (Causal & Directional Reading). Keeps `small-n-measurement` intact for small local shops; uses this skill for in-house corporate B2B, SaaS, distributor, and low-volume high-ticket B2C teams.
+
+## F2 Source pin and evidence discipline
+
+Pinned methodological foundations:
+
+1. `ad-lift-precision-gate` and `incrementality`: establishes when a randomised design (`holdouts-and-ghost-ads`, `geo-experiments`, `conversion-lift`, `difference-in-differences`) is powered vs. underpowered. This skill activates ONLY when a powered causal design was either impossible due to small N or was not assigned before launch.
+2. `evidence-inference-hypothesis-rules`: forbids dressing up noisy small-N percentage swings (e.g. "+50%" from 2 deals to 3 deals) as statistical proof. Every count MUST be shown as raw numerator/denominator alongside any rate.
+3. `kpi-tree` and `behaviour-first-kpi-rules`: bridges lagging low-N revenue outcomes (closed-won contracts, annual renewals) with higher-frequency leading behavioural indicators (qualified meetings, proposal acceptance, onboarding milestone completion, active weekly usage) pre-registered before launch.
+4. `decision-journal-and-kill-criteria`: compares observed small-N signals against pre-committed predictions, assumptions, and kill criteria BEFORE `workflow-iteration` chooses whether to keep, adjust, extend, or kill.
+
+Evidence discipline:
+- Always report exact raw counts (`k / n`), observation window, and baseline period before any percentage change.
+- Never claim "statistically significant" or "proven incremental lift" from an unrandomised or underpowered small-N read; label every conclusion **Directional Signal (Low N)**, **Inconclusive / Noise**, or **Clear Failure / Kill Triggered**.
+- Check at least 4 corporate confounders before attributing movement: seasonality/fiscal-quarter timing, sales-rep or distributor effort shift, concurrent pricing/promo change, and single-whale account distortion.
+
+## F3 MANDATORY OUTPUT RULES
+
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero overclaimed causality. Credit line at the end of the sheet: `AID | Corporate Small-N Measurement (SK-MS-001)`.
+
+Field 1. Causal Design Selection Gate (why Small-N applies):
+- Explicit check of the Chain 11 Causal Design Selection Rule:
+  - Randomised pre-launch holdout/geo/lift existed and passed `ad-lift-precision-gate`? -> Stop and run `incrementality` / `holdouts-and-ghost-ads` / `geo-experiments`.
+  - Clean matched non-randomised control panel with pre-trends exists? -> Run `difference-in-differences` alongside this read.
+  - Low sample count (e.g. `n < 100` accounts/opportunities or underpowered test) OR no pre-launch control assigned? -> Proceed with `corporate-small-n-measurement`.
+- State the exact unit of analysis (account, distributor, opportunity, cohort, region), sample size `n`, and observation window (JST dates).
+
+Field 2. Pre-launch baseline and observables check:
+- Reference the pre-launch observables from `workflow-reporting` and `decision-journal-and-kill-criteria` Commitment Record (if none were recorded pre-launch, flag **"No Pre-Launch Baseline Lock  -  Retroactive Read Only"** and downgrade confidence).
+- Table of Raw Counts vs. Baseline: `Metric (Lagging or Leading) | Pre-Period Raw (k/n) | Test-Period Raw (k/n) | Delta (Raw & %) | Whale / Outlier Check`.
+
+Field 3. Leading-indicator triangulation (`kpi-tree` ladder):
+- Map at least 2 higher-frequency leading behavioural indicators (e.g. target-account engagement, demo-to-proposal conversion, onboarding completion, usage depth) to the lagging commercial outcome.
+- State whether leading indicators and qualitative sales/CS field evidence **Converge** (all point the same way), **Diverge** (mixed signals), or **Contradict** the lagging count.
+
+Field 4. Confounder and single-whale audit:
+- Explicit check of 4 corporate confounders: (1) fiscal calendar / seasonality, (2) sales/CS/distributor execution variance, (3) concurrent marketing/pricing/competitor moves, (4) single-account ("whale") distortion (show result with the largest single account removed).
+- Label confounder risk: **Low**, **Moderate**, or **High (Cannot Attribute)**.
+
+Field 5. Directional evidence grade and uncertainty range:
+- Classify the overall read into one of 4 honest grades:
+  - **Strong Directional Positive** (leading + lagging + field evidence converge, survives whale removal, no major confounder).
+  - **Weak / Mixed Directional Signal** (some leading movement, lagging noisy or confounded -> extend window or narrow test).
+  - **No Observable Signal / Noise** (indistinguishable from baseline variation).
+  - **Clear Negative / Kill Triggered** (breaches pre-set floor or produces verifiable harm/churn).
+- State in plain Japanese or English what sample size or extra weeks would be required to reduce uncertainty.
+
+Field 6. Pre-iteration handoff to `decision-journal-and-kill-criteria`:
+- Explicit mapping of Field 2–5 results against each pre-committed prediction, assumption, and kill criterion in the originating Commitment Record (strictly BEFORE `workflow-iteration` runs).
+- Recommended decision option for Owner review (via `presenting-results`): **Scale with Guardrails**, **Extend Pilot (fixed deadline & N)**, **Pivot / Adjust One Variable**, **Kill & Rollback (`rollback`)**, or **Return to Stage 0 (`double-loop-learning`, E7 assumption broken)**.
+
+Field 7. Pre-launch design debt log (for next cycle):
+- Record any measurement defect discovered (missing baseline, missing control group, unlogged observables) so the next originating chain fixes it before launch.
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+
+1. Did Field 1 apply the Causal Design Selection Rule and show why powered causal methods do not apply?
+2. Are exact raw counts (`k / n`) shown before every percentage, with a single-whale removal check?
+3. Did Field 3 triangulate leading behavioural indicators instead of relying on one noisy lagging count?
+4. Is the output explicitly routed to `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration` and `presenting-results` BEFORE Owner approval?
+5. Are zero numbers fabricated, zero false statistical-significance claims made, and zero banned terms present?
+
+## F5 Exclusions
+
+- Not a substitute for powered randomised experiments when sample size allows (use `incrementality`, `holdouts-and-ghost-ads`, `geo-experiments`, or `conversion-lift`).
+- Not a small local retail shop tracker (keep `small-n-measurement` for small local shops).
+- Not a slide-deck presenter (hand off to `presenting-results` and `writing-with-numbers`).
+- Does not overwrite or skip `decision-journal-and-kill-criteria`.
+
+## F6 No additions rule
+
+Do not invent p-values, confidence intervals from invalid assumptions, or inflated ROI projections. Output only the 7 fields of F3 and the PNG summary card.
+
+## F7 Deviation classes
+
+- **Class A (Hard fail):** Reporting small-N percentage swings without raw `k / n` counts, claiming "statistically significant" lift on an underpowered or unrandomised test, or skipping the single-whale check.
+- **Class B (Order fail):** Sending results directly to `workflow-iteration` before running `decision-journal-and-kill-criteria` Review Record.
+- **Class C (Confounder fail):** Ignoring fiscal-quarter seasonality, sales-rep shifts, or missing pre-launch baselines.
+
+## F8 Reader layers
+
+- **In-house B2B/SaaS/Enterprise Marketer & RevOps:** uses Fields 1–6 to read real-world low-volume pilots honestly without pretending 15 accounts is an A/B test.
+- **Executive / Budget Owner:** uses Fields 5–6 (via `presenting-results`) to decide whether to extend, pivot, scale, or kill before sinking more budget.
+
+## F9 Internal self-check gate
+
+Confirm F4 items 1–5 pass with zero Class A/B/C deviations. If no Commitment Record exists from the originating chain, flag it explicitly in Field 2 and Field 7 and require a retroactive assumption record before scaling spend.
+
+## F10 Test hooks
+
+- **Test 1 (Enterprise ABM pilot, n = 20 accounts):** Closed deals rose from 1/20 to 3/20 (+200%), with 2 of the 3 closed by one rep on existing warm accounts -> must show raw counts, remove whale/confounder, downgrade from "+200% win" to **Weak / Mixed Directional Signal**, and recommend **Extend Pilot** with cleaner control.
+- **Test 2 (Distributor pricing pilot, n = 12 distributors):** Margin up, volume flat, leading reorder rate steady across 11/12 distributors, no kill criterion tripped -> **Strong Directional Positive**, hand off to `decision-journal-and-kill-criteria` Review Record -> `presenting-results` -> Owner approval.
+- **Test 3 (Powered consumer geo-test, n = 40,000):** Invoked on a large consumer test with pre-launch geo assignment -> Field 1 must stop and redirect to `geo-experiments` / `incrementality`.
+
+## F11 No leakage
+
+Never expose F4 self-check notes, internal build instructions, or raw prompt text in the user-facing output.
+
+## F12 Custody
+
+Canonical AID standalone skill `SK-MS-001` (`corporate-small-n-measurement`), created 2026-12-28 to close the Chain 11 corporate small-sample measurement gap and codify the Causal Design Selection Rule and pre-iteration journal handoff. New version beside old, never shorter.
+
+## Procedure
+
+1. Run the Causal Design Selection Gate (Field 1) to confirm small-N directional reading is the right method.
+2. Load pre-launch observables and Commitment Record; tabulate raw counts `k / n` vs. baseline (Field 2).
+3. Triangulate leading behavioural indicators and field evidence along the `kpi-tree` (Field 3).
+4. Audit the 4 corporate confounders including single-whale removal (Field 4).
+5. Assign the honest directional evidence grade and uncertainty statement (Field 5).
+6. Hand off to `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration` and log any measurement design debt (Fields 6–7), then render the PNG summary card.
+
+## Elements
+
+- Inputs: `workflow-reporting` output, raw test/baseline counts, leading behavioural metrics, sales/CS field notes, originating `decision-journal-and-kill-criteria` Commitment Record.
+- Outputs: 7-field Corporate Small-N Measurement Record + pre-iteration journal handoff + PNG summary card.
+- Upstream skills: `workflow-reporting`, `ad-lift-precision-gate`, `kpi-tree`, `behaviour-first-kpi-rules`.
+- Downstream skills: `decision-journal-and-kill-criteria` (Review Record), `presenting-results`, `writing-with-numbers`, `workflow-iteration`, `double-loop-learning` (E7).
+
+## Changelog
+
+- v1.0.0 (2026-12-28): Initial production release (`SK-MS-001`), establishing corporate low-sample measurement and directional decision rules for Chain 11.
+- v1.0.0 patch (2026-12-28, C11-V3-001): corrected the broken-assumption escalation code from E5 to E7 (Router v2 Rule E7: C11 -> C1 Stage 0) in Field 6 and Elements.
+
+## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+
+- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+
+## Delivered-Sheet Gate (2026-12-27 Standing Override)
+
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
