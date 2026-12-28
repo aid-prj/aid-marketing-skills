@@ -1,14 +1,14 @@
 ---
 name: marketing-ai-adoption-readiness
 legacy_id: SK-AI-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Corporate marketing AI adoption diagnostic and workflow scoping for Japanese in-house teams. Starts from corporate-marketing-intake and Stage 0 root problem, audits marketing workflows to separate high-leverage AI tasks from high-risk or low-fit tasks, sets human-in-the-loop checkpoints, and blocks AI-for-AI's-sake rollouts. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping)
 
 ## F1 Header block
-Skill ID: SK-AI-001 | Skill: Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Stage 1 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill ID: SK-AI-001 | Skill: Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Stage 1 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the seven-field AI Adoption Readiness Record specified at F3 (Stage 0 root-problem and organizational context verification, marketing workflow inventory and AI-fit matrix, human-in-the-loop checkpoints and accountability map, adoption blockers and anti-AI-for-AI's-sake gate verdict, scope boundaries and exclusions, Stage 1 to Stage 2 handoff contract to `corporate-ai-marketing-guidelines`, and boss-ready line with immediate next action). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It does not draft internal governance rules (Stage 2 `corporate-ai-marketing-guidelines`), lock executive sign-off (Stage 3 `rapid-daci-decision-roles` and `boss-agreement-kit`), set text quality standards (Stage 4 `ai-output-quality-and-voice-control`), or audit external vendor contracts (Chain C9). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -50,7 +50,8 @@ Field 4. Adoption blockers, risk register, and anti-"AI for AI's sake" gate verd
 - Issue exactly one readiness gate verdict:
   - `GO TO GUIDELINES`: at least one verified workflow bottleneck exists, `AI-CANDIDATE (HITL)` tasks have named reviewers, and no fatal unmitigated blocker prevents moving to Stage 2 governance design.
   - `PILOT ONLY (PROBE FIRST)`: required whenever `probe_first_mode: true` (Cynefin `Complex`) or when team readiness is mixed; restricts Stage 2 and Stage 4 to a bounded safe-to-fail pilot on 1 to 2 low-risk workflows before any team-wide rollout.
-  - `HOLD / NO-GO`: mandatory hard-block against "AI for AI's sake" rollouts. Fires whenever (a) no verified workflow bottleneck exists, (b) no accountable human reviewer is named, (c) Red-tier data exposure is unmitigated, or (d) facts are too thin to classify workflows safely (return to `corporate-marketing-intake` with exact missing facts). State what must NOT start plainly as the answer itself.
+  - `PROVISIONAL SKELETON (DO NOT ROLL OUT - PENDING REVIEWER APPOINTMENT)`: **Provisional Executive Draft Mode (UX-C12-01)**. Fires when a solo/兼務 corporate marketer has a concrete operational task friction to propose at an upcoming executive meeting, lacks formal time logs, and appointing the accountable human reviewer is the exact decision sought at that meeting (and no unmitigated Red-tier data leak is occurring). Allows Stage 2 (`corporate-ai-marketing-guidelines`) to draft a clearly bannered decision-ready guideline skeleton carrying an explicit Assumption Ledger and `[REVIEWER PLACEHOLDER - TO BE APPOINTED AT EXECUTIVE MEETING]`, while keeping live rollout strictly blocked until the reviewer is formally appointed.
+  - `HOLD / NO-GO`: mandatory hard-block against "AI for AI's sake" rollouts. Fires whenever (a) zero concrete workflow friction exists even as a provisional hypothesis, (b) Red-tier data exposure is unmitigated, or (c) live rollout is requested without any accountable human reviewer. State what must NOT start plainly as the answer itself.
 
 Field 5. Scope boundaries and exclusions:
 - State explicitly what is excluded from this readiness record:
@@ -61,14 +62,14 @@ Field 5. Scope boundaries and exclusions:
 
 Field 6. Stage 1 to Stage 2 handoff contract (AI Adoption Readiness Record):
 - Emit the exact handoff package passed to `corporate-ai-marketing-guidelines` (Stage 2):
-  - `readiness_verdict`: `GO TO GUIDELINES` | `PILOT ONLY (PROBE FIRST)` | `HOLD / NO-GO`
+  - `readiness_verdict`: `GO TO GUIDELINES` | `PILOT ONLY (PROBE FIRST)` | `PROVISIONAL SKELETON (DO NOT ROLL OUT - PENDING REVIEWER APPOINTMENT)` | `HOLD / NO-GO`
   - `verified_bottlenecks`: list of evidence-backed workflow bottlenecks
   - `ai_candidate_workflows`: approved candidate tasks with HITL checkpoints and reviewer roles
   - `human_only_workflows`: tasks explicitly kept human-only
   - `blocked_workflows`: tasks held and exact unblock conditions
   - `data_sensitivity_summary`: Green / Amber / Red data classes present in scoped workflows
   - `open_blockers_for_guidelines`: specific risks Stage 2 guidelines and Stage 3 mandate lock must resolve before rollout.
-- If `readiness_verdict` is `HOLD / NO-GO`, state clearly that Stage 2 does not start until the named unblock conditions are met.
+- If `readiness_verdict` is `PROVISIONAL SKELETON (DO NOT ROLL OUT - PENDING REVIEWER APPOINTMENT)`, hand off to Stage 2 strictly to build the bannered executive proposal skeleton with `[REVIEWER PLACEHOLDER]` and an Assumption Ledger (live rollout remains strictly blocked until the reviewer is appointed). If `readiness_verdict` is `HOLD / NO-GO`, state clearly that Stage 2 does not start until the named unblock conditions are met.
 
 Field 7. Boss-ready line and immediate next action:
 - One concise sentence the marketing lead can take to an executive sponsor stating which workflows are candidates for governed AI use, which stay human-only, and what gate controls rollout.
@@ -107,7 +108,7 @@ Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), �
 
 ## F9 Internal self-check gate
 Before delivery, verify against F3, F4 (AR1 to AR7), F5, F6, F8, D-sweep, and Delivered-Sheet Gate. Record the check in the working record (never in reader output).
-- Terminal PNG image gate: the filled visual summary card has been rendered as a PNG file, exists on disk, and passed visual inspection (readable Japanese text, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, single `#C62128` accent, resolved facts and next actions only). If PNG rendering fails, stop and report `BLOCKED/INCOMPLETE`.
+- Terminal output check (Dual-Mode): the verified 7-field AI Adoption Readiness Record is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual summary card is also requested and rendering is available, verify readability, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
 
 ## F10 Test hooks
 - T1 (AI for AI's sake): Executive asks team to "use AI everywhere" with zero bottleneck data and no reviewer capacity -> Field 4 issues `HOLD / NO-GO` and blocks rollout until a verified bottleneck and named reviewers exist.
@@ -141,18 +142,20 @@ Every change is a new version saved beside the old, never shorter than the versi
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 1 (`SK-AI-001`). Built strictly model-agnostic and tool-agnostic with Stage 0 bottleneck verification, five-dimension workflow matrix, HITL accountability map, hard anti-"AI for AI's sake" gate, and clean handoff to `corporate-ai-marketing-guidelines`.
+- v1.0.1 (2026-12-28, UX-C12-01, UX-C12-02): Added Provisional Executive Draft Mode (`PROVISIONAL SKELETON (DO NOT ROLL OUT - PENDING REVIEWER APPOINTMENT)`) with Assumption Ledger and reviewer placeholder for executive-meeting prep; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; added 3-4 plain-Japanese questions/turn pacing cap.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `marketing-ai-adoption-readiness` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
+- **Default (Text-First Corporate Mode):** A run of `marketing-ai-adoption-readiness` is **complete** once the verified 7-field readiness record and workflow table are delivered in copy-pasteable Japanese Markdown ready for ringi/executive document paste. Cap interactive intake at 3-4 plain-Japanese questions per turn.
+- **Optional PNG Export:** Render the 1-page visual-summary card (`PNG`) only when requested for slides and image rendering is available in the runtime. Never block ringi or guideline drafting on PNG generation.
 
 **Template status:** Render a structured 1-page visual-summary card (`PNG`) showing the readiness verdict, workflow disposition counts (`AI-CANDIDATE`, `HUMAN-ONLY`, `BLOCKED`), key HITL checkpoints, and concrete next actions (resolved facts and explicit next actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or readiness verdict.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
