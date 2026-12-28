@@ -1,13 +1,13 @@
 ---
 name: jp-owned-media-design-system
-version: "1.0.0"
+version: "1.0.1"
 description: "In-house Japanese web typography and owned-media design-system specification for B2B corporate publications and skill hubs. Locks CJK reading ergonomics (36 to 42 full-width characters per line, 1.75 to 1.9 line-height, Noto Sans JP / Hiragino / Yu Gothic font stack, heading palt discipline), #111111 ink hierarchy, whitespace rhythm, mobile-first corporate ergonomics, semantic HTML for dual-audience readability (humans and AI search), and WCAG AA contrast. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Japanese Owned-Media Design System (Typography and Editorial Ergonomics)
 
 ## F1 Header block
-Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
+Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
 Scope statement: this skill produces only the seven-field Japanese Owned-Media Design System Specification at F3 (publication intake and platform-agnostic token contract, Japanese web typography and measure rules, ink/color hierarchy and contrast lock, vertical rhythm and whitespace architecture, mobile-first corporate reading ergonomics, copy-paste starter and receipt-card component patterns, and semantic HTML plus WCAG AA verification checklist). It is strictly model-agnostic and tool-agnostic: every token and CSS rule works on any owned-media CMS, static site generator, or custom HTML/CSS stack without requiring any specific platform vendor, theme marketplace, or AI tool. It does not write site copy (handled by landing-page and editorial skills) and does not replace live user-trust simulation (handled by `web-page-ux-and-trust-simulator-ja`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -77,7 +77,10 @@ Specify clean, reusable CSS/HTML patterns for the two highest-trust B2B marketin
 Field 7. Semantic HTML, dual-audience readability, and release checklist:
 - **Semantic HTML5 structure:** single `<h1>` per page, strict heading order (`h1 -> h2 -> h3`, never skipping levels for styling), `<main>`, `<article>`, `<nav aria-label="...">`, `<time datetime="...">`, and clean `<table>` markup for structured comparisons so both human assistive tech and AI answer engines parse every fact accurately.
 - **Print and reader-mode resilience:** core content remains 100% intact with CSS animations disabled (`prefers-reduced-motion: reduce`) and in browser Reader View.
-- **Final 10-point design-system gate:** pass/fail checklist covering measure (36 to 42 chars), line-height (1.75 to 1.9), font stack, `#111111` ink, WCAG AA contrast, zero leftover English UI chrome, mobile 375px zero-overflow, copy-paste block ergonomics, semantic HTML, and Core Web Vitals readiness.
+- **Final 10-point design-system gate and 30-point rubric (`C17-05` contract):**
+  - Pass/fail 10-point checklist covering measure (36 to 42 chars), line-height (1.75 to 1.9), font stack, `#111111` ink, WCAG AA contrast, zero leftover English UI chrome, mobile 375px zero-overflow, copy-paste block ergonomics, semantic HTML, and Core Web Vitals readiness.
+  - Score 6 dimensions (`1 to 5` each, total out of `30`): (1) Japanese Typography & Measure Discipline, (2) `#111111` Ink & WCAG AA Contrast Lock, (3) Editorial Spacing & Rhythm Restraint, (4) Mobile 375px & Desktop 1366px Ergonomics, (5) 100% Japanese UI Chrome & Core Component Usability, (6) Semantic HTML5 & Platform-Agnostic Cleanliness.
+  - **Passing bar & exact disposition token:** emit **`PASS`** only when total `>= 27/30`, zero dimension `< 4/5`, at least three dimensions at `5/5`, and all 10 checklist items pass; otherwise emit **`HOLD`** with ordered fixes before handing off to downstream CRO/design QA.
 
 Credit: AID
 <!-- END OUTPUT SPEC -->
@@ -89,6 +92,7 @@ Credit: AID
 - Primary ink locked to `#111111` with WCAG AA contrast ratios verified.
 - 100% Japanese UI chrome localization rule included (zero untranslated foreign template strings).
 - Strictly platform-agnostic and tool-agnostic (works on any CMS, static site, or HTML stack; zero AI model/vendor/seat names, zero personal names, zero em dashes U+2014 or horizontal bars U+2015, zero internal IDs).
+- Field 7 includes the 6-dimension 30-point rubric (`>= 27/30`, floor `>= 4/5`, `>= 3` dims at `5/5`) and emits an explicit `PASS` or `HOLD` disposition token.
 - Credit line `Credit: AID` appears once at the end of Field 7.
 
 ## F5 Exclusions
@@ -121,6 +125,10 @@ No internal tags, internal IDs, gate language, or builder commentary in reader o
 ## F12 Custody
 New version beside old, never shorter. Strictly model-agnostic and tool-agnostic.
 
+## Changelog
+- v1.0.1 (2026-12-28): Added explicit 30-point gate (`>= 27/30`) and deterministic `PASS` / `HOLD` disposition token in Field 7 (`C17-V2-002`); aligned Skills Executed slug to canonical `seo-writing-ja` (`C17-V1-001`).
+- v1.0.0 (2026-12-28): Initial release.
+
 ## Procedure
 1. Lock Field 1 publication role, referral paths, page templates, and CSS custom-property token contract.
 2. Specify Field 2 Japanese typography (Noto Sans JP / Hiragino / Yu Gothic stack, `36 to 42` chars/line desktop, `1.75 to 1.9` line-height, heading-only `palt`, `line-break: strict`).
@@ -128,11 +136,11 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 4. Define Field 4 8px spacing scale, paragraph/heading rhythm, and editorial restraint rules.
 5. Verify Field 5 mobile 375px + corporate 1366x768 ergonomics, 100% Japanese UI chrome, and tap-target/speed floors.
 6. Specify Field 6 Copy-Paste Starter Block (with NDA note) and Side-by-Side Receipt Card components.
-7. Complete Field 7 semantic HTML5 and 10-point release checklist, then run the F4 self-check.
+7. Complete Field 7 semantic HTML5, 10-point release checklist, 30-point rubric (`>= 27/30`), and explicit `PASS` / `HOLD` disposition token, then run the F4 self-check.
 
 ## Skills Executed
 - `grid-systems` v1.0.0: PASS
 - `landing-page-section-blueprint` v1.0.0: PASS
-- `seo-writing-je` v1.0.0: PASS
+- `seo-writing-ja` v1.0.0: PASS
 - `geo-writing-for-ai-answers` v1.0.0: PASS
 - `publishing-qa` v1.0.0: PASS

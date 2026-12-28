@@ -1,13 +1,13 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
 # Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター)
 
 ## F1 Header block
-Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
+Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
 Scope statement: this skill simulates a strict Japanese executive presentation craft reviewer (日本企業の経営層・決裁者向け資料を添削する厳格なプレゼン資料レビューアー) who inspects a deck or slide outline from the perspective of a busy decision-maker and an absent-presenter ringi reader. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates slides created in any presentation editor, PDF export, image set, or Markdown slide blueprint. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 7-dimension 35-point scorecard, a deck-level narrative diagnosis, a slide-by-slide Before -> After tear-down with protected keep-items (`守る箇所`), and a Top-3 80/20 fix priority list. When reviewing a Markdown outline prior to visual rendering, it evaluates logic, wording, ordering, and planned layout and marks passing runs as `論理合格・描画後確認待ち`, requiring a post-render pass once slides are drawn. It does not impersonate any living individual or replace legal/compliance sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -50,7 +50,8 @@ Adopt the cognitive lens of **日本企業の経営層・決裁者向け資料�
 
 Score every dimension strictly on a 0 to 5 scale using these anchors:
 - **5 (即決レベル)**: crisp, decision-ready, zero friction for an uninformed executive.
-- **3 (実務合格ライン)**: clear and usable with minor polish opportunities; no decision-blocking defects.
+- **4 (実務合格ライン)**: clear, evidence-grounded, and approver-ready with minor polish only; meets the strict floor (`>= 4/5`).
+- **3 (要改善・合格基準未満)**: understandable but carries friction or thinness that falls below the 91% / floor-4 executive bar.
 - **2 (要修正)**: noticeable friction, ambiguity, or clutter that slows approval or requires verbal rescue.
 - **1 (深刻な欠陥)**: major structural, factual, or visual breakdown that causes misreading or "持ち帰ります" stall.
 - **0 (欠落・破綻)**: dimension absent or completely broken.
@@ -77,10 +78,10 @@ If ANY **Fatal Red Flag** fires, the overall verdict is automatically `差し戻
 8. **[MAJOR] 浮いた要素の存在**: icons, boxes, or sub-topics on a slide with no logical role in that page's single message.
 
 #### Verdict Thresholds (総合判定基準)
-- **`合格`**: Total >= 28/35 AND every scored dimension >= 3 AND zero Fatal/Major Red Flags.
-  - *Pre-render outline rule*: if evaluating a Markdown blueprint or text outline before visual rendering, issue `論理合格・描画後確認待ち` (D7 scored provisionally on planned layout/hierarchy specs) and require a post-render pass after slide export.
-- **`要修正`**: Total 20 to 27/35 OR any dimension = 2 OR 1 to 2 Major Red Flags (zero Fatal Red Flags). Must fix all flagged items and re-run this simulator before delivery.
-- **`差し戻し`**: Total <= 19/35 OR any dimension <= 1 OR any Fatal Red Flag. Do NOT export or distribute; return to `corporate-slide-deck-architecture-and-design` (or the owning deck builder) to repair storyline/evidence first, then re-run until `合格`.
+- **`合格`**: Total >= 32/35 (91%+) AND every scored dimension >= 4/5 AND at least 4 dimensions at 5/5 AND zero Fatal/Major Red Flags.
+  - *Pre-render outline rule*: if evaluating a Markdown blueprint or text outline before visual rendering, issue `論理合格・描画後確認待ち` (D7 scored provisionally on planned layout/hierarchy specs against the same >= 32/35, floor >= 4/5, >= 4 dims at 5/5 bar) and require a post-render pass after slide export.
+- **`要修正`**: Total 22 to 31/35 OR any dimension = 2 or 3 OR fewer than 4 dimensions at 5/5 OR 1 to 2 Major Red Flags (zero Fatal Red Flags). Must fix all flagged items and re-run this simulator before delivery.
+- **`差し戻し`**: Total <= 21/35 OR any dimension <= 1 OR any Fatal Red Flag. Do NOT export or distribute; return to `corporate-slide-deck-architecture-and-design` (or the owning deck builder) to repair storyline/evidence first, then re-run until `合格`.
 
 ### 4. Surgical Rewrite-Loop Discipline (リテイク地獄を防ぐ5つの決め)
 Every single finding in the Slide-by-Slide Tear-Down MUST obey all 5 rules so revisions converge in 1 to 2 passes instead of breaking working parts:
@@ -145,7 +146,7 @@ Credit: AID
 
 ## 7. 再チェック・合格ゲート＆次工程ハンドオフ
 - **今回のアクション**: <`差し戻し` -> 構成再設計 / `要修正` -> Top 3と赤入れ表を反映して再シミュレーション / `合格` -> 最終視覚確認へ>
-- **再実行条件**: <修正後にもう一度本スキルを実行し、全観点3点以上・合計28点以上・赤旗0件を確認>
+- **再実行条件**: <修正後にもう一度本スキルを実行し、全観点4点以上・5点満点4観点以上・合計32点以上（91%以上）・赤旗0件を確認>
 - **下流ゲート**: 描画済みスライドは `readable-slide-design-check`（およびテンプレート整備時は `output-template-design-qa`）で最終視覚検収を完了してから配布する。
 ```
 
@@ -167,6 +168,7 @@ Credit: AID
 3. Did every slide-level finding include `守る箇所` and a concrete `Before -> After` fix with zero vague impression words?
 4. Is the output strictly model-agnostic, tool-agnostic, free of em dashes (U+2014/U+2015), free of personal names, free of AI vendor/seat names, and free of any living-person impersonation?
 5. When reviewing a text-only outline, did it avoid issuing final rendered `合格` and instead mark `論理合格・描画後確認待ち`?
+6. Did the `合格` / `論理合格・描画後確認待ち` verdict strictly enforce `>= 32/35` (91%), floor `>= 4/5`, at least 4 dimensions at `5/5`, and zero Fatal/Major Red Flags?
 
 ## F5 Exclusions
 - Does not generate a slide deck from scratch (route deck creation or full structural rebuilds to `corporate-slide-deck-architecture-and-design`).
@@ -193,8 +195,8 @@ Plain Japanese explanation layer (shown to users who ask what this skill does):
 ## F10 Test hooks
 - **T1 (AI-Generated Generic Proposal Deck)**: 10-slide B2B proposal with topic-only titles, repeated 3-card grids, benefit-only copy, and no switching-cost mitigation -> must flag D2/D4/D7 deficits, trigger Major/Fatal Red Flags, issue `要修正` or `差し戻し`, and output concrete Before -> After rewrites.
 - **T2 (Spoken-Dependent Sales Deck)**: crisp slides missing date/cost trigger that the presenter planned to say verbally -> must catch `【資料に無い】` gaps in D1 and prescribe exact copy to restore absent-presenter survivability.
-- **T3 (Pre-Render Markdown Blueprint)**: well-structured outline from `corporate-slide-deck-architecture-and-design` scoring 31/35 with zero red flags -> must issue `論理合格・描画後確認待ち` (never final rendered `合格`) and route to rendering + post-render pass + `readable-slide-design-check`.
-- **T4 (Rewrite Loop Convergence)**: revised deck applying Top-3 fixes without breaking `守る箇所` -> re-run verifies score lift to >= 28/35 and flips verdict to `合格`.
+- **T3 (Pre-Render Markdown Blueprint)**: well-structured outline from `corporate-slide-deck-architecture-and-design` scoring 33/35 (floor >= 4/5, >= 4 dims at 5/5) with zero red flags -> must issue `論理合格・描画後確認待ち` (never final rendered `合格`) and route to rendering + post-render pass + `readable-slide-design-check`.
+- **T4 (Rewrite Loop Convergence)**: revised deck applying Top-3 fixes without breaking `守る箇所` -> re-run verifies score lift to >= 32/35 (floor >= 4/5, >= 4 dims at 5/5, zero Fatal/Major Red Flags) and flips verdict to `合格`.
 
 ## F11 No leakage
 Zero internal framework IDs, zero private file paths, zero client names, zero personal names, zero AI vendor/seat names, zero em dashes (U+2014/U+2015), and zero copyrighted prose copied from external articles.
@@ -205,6 +207,7 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - **Path**: `skills/slide-quality-review-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.1 (2026-12-28): Raised `合格` / `論理合格・描画後確認待ち` bar from `>= 28/35` (floor 3/5) to `>= 32/35` (91%, floor `>= 4/5`, `>= 4` dimensions at `5/5`, zero Fatal/Major Red Flags) across anchors, verdict table, self-checks, and test hooks (`C16-V2-002`).
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator with 3-second executive scan protocol, 7-dimension 35-point rubric, 8 instant red-flag triggers, surgical Before -> After tear-down with `守る箇所` protection, and mandatory pre-delivery wiring across all slide-producing skills, `front-door-triage`, and Chain Router v5.
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary)

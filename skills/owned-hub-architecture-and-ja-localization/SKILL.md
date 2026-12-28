@@ -1,13 +1,13 @@
 ---
 name: owned-hub-architecture-and-ja-localization
-version: "1.0.0"
+version: "1.0.1"
 description: "Design information architecture, Japanese UI localization, and canonical SEO rules for a Japanese B2B owned hub. Structures Start Here front doors, proof libraries, and problem-spectrum archive taxonomies, eliminates unlocalized foreign UI strings, and prevents search cannibalization with discovery platforms. Includes a >= 27/30 architecture and localization gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # Owned-Hub Information Architecture and Japanese Localization (B2B)
 
 ## F1 Header block
-Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
+Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
 Scope statement: this skill produces only the seven-field Owned-Hub Architecture and Localization Specification defined at F3. It governs page hierarchy, navigation, archive taxonomy, Japanese UI copy localization, and canonical/indexing rules so an owned hub feels like a credible native Japanese B2B publication and never cannibalizes discovery-platform search equity. It is strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS vendors, or proprietary plugins, and works on any owned-media stack. It never fabricates traffic numbers, search volumes, or live analytics.
 
 ## F2 Source pin and evidence discipline
@@ -129,6 +129,10 @@ Output is valid only when Field 6 records a transparent 6-dimension score and ex
 ## F11 No leakage
 Never print internal build notes, prompt scaffolding, vendor/model names, or unverified claims inside the final specification.
 
+## Changelog
+- v1.0.1 (2026-12-28): aligned Skills Executed slug to canonical native Japanese `seo-writing-ja` (`C18-V1-001`).
+- v1.0.0 (2026-12-28): Initial release.
+
 ## F12 Custody
 Owned by AID in `aid-prj/aid-marketing-skills/skills/owned-hub-architecture-and-ja-localization/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
@@ -142,7 +146,7 @@ Owned by AID in `aid-prj/aid-marketing-skills/skills/owned-hub-architecture-and-
 7. Output Field 7 handoff and run F4 self-check before finalizing.
 
 ## Skills Executed
-- `seo-writing-je` v1.0.0: PASS
+- `seo-writing-ja` v1.0.0: PASS
 - `geo-writing-for-ai-answers` v1.0.0: PASS
 - `platform-disclosure-rules` v1.0.0: PASS
 - `publishing-qa` v1.0.0: PASS

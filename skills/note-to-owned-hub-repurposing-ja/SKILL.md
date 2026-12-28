@@ -1,13 +1,13 @@
 ---
 name: note-to-owned-hub-repurposing-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Repurpose each flagship Japanese discovery article (such as a Note long-form piece) into three synchronized owned-hub assets without duplicating writing effort: an owned-hub canonical or differentiated mirror edition, a standalone scannable proof receipt card, and a 3-minute work-inbox newsletter digest. Enforces strict canonical anti-cannibalization rules and a <= 45-minute repurposing time ceiling. Includes a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)
 
 ## F1 Header block
-Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
+Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
 Scope statement: this skill produces only the seven-field Single-Source Repurposing Pack defined at F3. It eliminates redundant rewriting while preventing search cannibalization between discovery platforms and the owned hub, preserving factual fidelity (zero new unverified claims added during repurposing), and keeping total repurposing effort within a `<= 45`-minute operational ceiling per flagship piece. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates new proof, quotes, or metrics when adapting an article.
 
 ## F2 Source pin and evidence discipline
@@ -115,6 +115,10 @@ Output is valid only when Field 6 records a 6-dimension score and explicit PASS/
 ## F11 No leakage
 Never print internal build notes, personal names, vendor/model names, or unverified metrics.
 
+## Changelog
+- v1.0.1 (2026-12-28): aligned Skills Executed slug to canonical native Japanese `seo-writing-ja` (`C19-V1-001`).
+- v1.0.0 (2026-12-28): Initial release.
+
 ## F12 Custody
 Owned by AID in `aid-prj/aid-marketing-skills/skills/note-to-owned-hub-repurposing-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
@@ -127,6 +131,6 @@ Owned by AID in `aid-prj/aid-marketing-skills/skills/note-to-owned-hub-repurposi
 6. Lock Field 5 release sequence (`<= 45 min`), score Field 6 (>= 27/30 gate), output Field 7, and run F4 self-check.
 
 ## Skills Executed
-- `seo-writing-je` v1.0.0: PASS
+- `seo-writing-ja` v1.0.0: PASS
 - `geo-writing-for-ai-answers` v1.0.0: PASS
 - `publishing-qa` v1.0.0: PASS

@@ -1,13 +1,13 @@
 ---
 name: b2b-newsletter-sequence-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Design and audit Japanese B2B corporate marketer newsletters and welcome/nurture email sequences. Adapts lifecycle sequence craft (one email, one job; value before ask; clear subject lines) into Japanese corporate-inbox reality: spam-filter safety, plain-text and HTML desk readability, consent and opt-out hygiene under Japan's Specified Electronic Mail Act, and a pre-send quality gate. Strictly model-agnostic and tool-agnostic."
 ---
 
 # B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox)
 
 ## F1 Header block
-Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
+Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese B2B Newsletter and Sequence Blueprint at F3 (sequence intake and job-per-email map, welcome/nurture cadence and trigger logic, subject-line and preview-text specification, individual email body and plain-text/HTML readability structure, Japanese corporate spam-filter and deliverability hygiene audit, consent and opt-out compliance check, and pre-send quality score and disposition). It is strictly model-agnostic and tool-agnostic: it works with any email service provider, CRM, or owned-media newsletter platform without naming or locking into any vendor tool or AI model. It does not configure DNS records automatically and does not constitute legal advice. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -71,8 +71,8 @@ Field 7. Pre-send quality score and disposition:
   4. Plain-Text / HTML Desk Readability (Images-Off Resilient)
   5. Corporate Spam-Filter and Link Hygiene
   6. Consent, Sender Transparency, and Opt-Out Hygiene
-- **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, and zero `BLOCK` items in Fields 5 and 6.
-- Output exact disposition: `PASS (ready for 3-inbox test send)` or `FIX REQUIRED` with ordered edits.
+- **Passing bar (strict `>= 27/30` gate):** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, and zero `BLOCK` items in Fields 5 and 6.
+- Output exact deterministic disposition token (`C18-07` contract): `PASS (ready for 3-inbox test send)` (advancing directly to live DNS/compliance and 3-inbox placement verification in `b2b-newsletter-deliverability-and-compliance-ja`) or `FIX REQUIRED` with ordered edits.
 
 Credit: AID
 <!-- END OUTPUT SPEC -->
@@ -115,6 +115,10 @@ No internal tags, internal IDs, gate language, or builder commentary in reader o
 
 ## F12 Custody
 New version beside old, never shorter. Strictly model-agnostic and tool-agnostic.
+
+## Changelog
+- v1.0.1 (2026-12-28): Aligned exact `PASS (ready for 3-inbox test send)` disposition token and `>= 27/30` sequence design gate with C18 Stage 4 -> Stage 5 handoff (`C18-V2-001`, `C18-V2-002`).
+- v1.0.0 (2026-12-28): Initial release.
 
 ## Procedure
 1. Lock Field 1 sequence type, reader profile, and one-email-one-job table (enforcing value before ask).

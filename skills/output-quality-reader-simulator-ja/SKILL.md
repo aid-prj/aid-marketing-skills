@@ -1,8 +1,8 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.0"
-description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, and X posts/threads. Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
+version: "1.0.1"
+description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
@@ -10,7 +10,7 @@ description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer
 「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
-Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, or owned-media piece before final packaging, approval, or publication.
+Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
 Scope statement: this skill simulates four realistic Japanese in-house corporate marketer personas reading a drafted piece on their phone during a commute or between meetings, and tests the primary AID reader bar: whether real corporate marketers would actually try the framework or skill ("試す" / "Yes, I would try this"), not merely whether the prose reads cleanly. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates Japanese drafts written in any editor or workflow. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point Reader Scorecard, an explicit 4-persona Trial-Intent Matrix (`試す (Yes)` / `保留 (Maybe)` / `試さない (No)` + 0 to 5 score + exact friction blocker + exact rewrite to flip `保留`/`試さない` to `試す`), a protected keep-list (`守る箇所`), and a Top-3 surgical Before -> After fix list. It does not replace human fact verification, legal/disclosure review, or owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -25,9 +25,10 @@ Scope statement: this skill simulates four realistic Japanese in-house corporate
 ## F3 MANDATORY OUTPUT RULES
 Credit line (required once in every delivery): `Credit: AID`
 
-### 1. Intake Pacing and Provisional Simulation Mode
-- Accept any complete Japanese draft (Note article, framework explainer, X post, or X thread) plus optional target channel and CTA context.
-- If channel context or intended reader action is omitted, proceed immediately in **Provisional Simulation Mode**, state the assumed channel and intended trial action in Section 6 (`仮置き前提台帳`), and flag unverified assumptions with `【要確認】`. Never stall on intake questions when a full draft is supplied.
+### 1. Intake Pacing, Provisional Simulation Mode, and Visual / Manga Explainer Intake Mode
+- **Standard Text Mode:** Accept any complete Japanese draft (Note article, framework explainer, X post, or X thread) plus optional target channel and CTA context.
+- **Visual / Manga Explainer Intake Mode (for C21 Stage 3 and combined visual+text pieces):** Accept rendered diagram image(s) and/or rendered business manga page(s) paired with the accompanying caption, headline, or article text, format in scope (`diagram`, `manga`, or `both`), and upstream visual gate records (`diagram-clarity-and-taste-gate-ja` and/or `manga-page-inspection-ja`). Evaluate how each of the 4 personas reads the combined visual + text artifact on a 390px smartphone screen: verify (a) visual-to-text alignment (does the diagram/manga clarify the takeaway in 3 seconds or contradict the prose?), (b) mobile label and speech-bubble legibility without pinch-zooming, and (c) explicit defect ownership routing on `要修正` or `差し戻し` (tagging every finding as `text-source` rewrite, `diagram-track` return to `diagram-clarity-and-taste-gate-ja`, or `manga-track` return to `manga-page-inspection-ja`). If rendered visuals are missing when Visual/Manga Explainer Mode is requested, issue `差し戻し` / hold until rendered images are supplied.
+- **Provisional Simulation Mode:** If channel context or intended reader action is omitted, proceed immediately in Provisional Simulation Mode, state the assumed channel and intended trial action in Section 6 (`仮置き前提台帳`), and flag unverified assumptions with `【要確認】`. Never stall on intake questions when a full draft (or complete rendered visual + text bundle) is supplied.
 
 ### 2. The 4 Mandatory Simulated Corporate Marketer Personas (Mobile Commute / Between-Meetings Lens)
 Simulate ALL FOUR personas independently on every run. Every persona reads on a smartphone screen (390px viewport) during a morning commute or a 5-minute gap between meetings:
@@ -209,6 +210,7 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - **Path**: `skills/output-quality-reader-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.1 (2026-12-28): Added Visual / Manga Explainer Intake Mode (rendered diagram/manga + caption/text intake, 390px visual-to-text comprehension checks, and explicit `text-source` vs. `diagram-track` vs. `manga-track` defect routing for C21 Stage 3, `C21-V2-002`).
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate with 4 corporate marketer personas (P1 to P4), 6-dimension 30-point Reader Rubric (R1 to R6), hard passing bar (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す (Yes)`, `0 試さない (No)`), surgical Before -> After rewrite discipline with `守る箇所` protection, and mandatory pre-publish wiring across `note-long-form-article-ja`, `framework-explainer-ja`, `publishing-qa`, and Chain Router v5.
 
 ## Skills Executed
