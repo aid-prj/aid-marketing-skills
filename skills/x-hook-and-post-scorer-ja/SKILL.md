@@ -1,22 +1,22 @@
 ---
 name: x-hook-and-post-scorer-ja
-version: "1.0.2"
+version: "1.0.3"
 description: "Generate non-clickbait Japanese B2B X hooks and score X posts or threads for Japanese corporate marketers before publishing. Adapts hook-variation and post-scoring discipline into native Japanese B2B craft: zero clickbait, zero bare links in the main post or first self-reply, plain-voice discipline, and a 30-point rubric (>= 27/30 passing bar). Strictly model-agnostic and tool-agnostic."
 ---
 
 # X Hook Generator and Post Scorer (Japanese B2B)
 
 ## F1 Header block
-Skill slug: x-hook-and-post-scorer-ja | Skill: X Hook Generator and Post Scorer (Japanese B2B) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: pre-publish hook ideation, structural diagnosis, and 30-point publish-readiness scoring for Japanese corporate B2B X single posts and self-reply threads.
+Skill slug: x-hook-and-post-scorer-ja | Skill: X Hook Generator and Post Scorer (Japanese B2B) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: pre-publish hook ideation, structural diagnosis, and 30-point publish-readiness scoring for Japanese corporate B2B X single posts and self-reply threads.
 Scope statement: this skill produces only the seven-field Japanese B2B X Hook and Post Scoring sheet at F3 (post intake and voice/channel lock, 6 non-clickbait Japanese hook variations, link-placement and platform-hygiene gate, 6-dimension 30-point score breakdown, anti-slop and jargon audit, concrete rewrite diff for any dimension below 5, and publish disposition). It is strictly model-agnostic and tool-agnostic: it requires no social scraping tool, no analytics API, and no specific AI vendor; optional historical top-post examples supplied by the user are separated clearly from editorial-only scoring. It does not publish posts automatically and does not replace legal or disclosure review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. `charlie947/social-media-skills` (`hook-generator` and `post-scorer`, MIT License): 6 distinct hook variations per topic, structured multi-dimension post scoring, and explicit separation of historical performance data vs. editorial-only fallback.
-  2. `japanese-x-channel` (live AID skill): Japanese B2B X format rules, self-reply structure, and no-bare-link placement discipline.
-  3. `social-hook-test` and `social-native-post-and-caption-writing` (live AID skills): first-line stop-scroll clarity and native feed rhythm.
-  4. `line-editing-ja` and `publishing-qa` (live AID skills): Japanese sentence tightening and pre-publish gate.
-- Evidence labels: `[SUPPLIED]` the draft post/thread, topic facts, verified numbers, and any user-provided past top posts; `[AID]` Japanese B2B X hook and scoring rules in this skill.
+  2. `japanese-x-channel` (shared skill library): Japanese B2B X format rules, self-reply structure, and no-bare-link placement discipline.
+  3. `social-hook-test` and `social-native-post-and-caption-writing` (shared skill library): first-line stop-scroll clarity and native feed rhythm.
+  4. `line-editing-ja` and `publishing-qa` (shared skill library): Japanese sentence tightening and pre-publish gate.
+- Evidence labels: `[SUPPLIED]` the draft post/thread, topic facts, verified numbers, and any user-provided past top posts; `[ORIGINAL]` Japanese B2B X hook and scoring rules in this skill.
 - When no historical post data is supplied, label the evaluation explicitly as `Editorial-only fallback (過去データなし)` and never invent engagement numbers or fake past winners.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -43,7 +43,7 @@ Generate exactly 6 opening-line candidates (first 1 to 2 lines, `<= 60` full-wid
 
 Field 3. Link-placement and X platform-hygiene gate:
 Check every item (`PASS` / `BLOCK`):
-1. **Zero bare links in main post AND first self-reply:** main post and self-reply #1 must deliver standalone value with zero raw URLs (place any reference URL only in a later reply or bio pointer per channel policy).
+1. **Zero bare links in main post AND first self-reply:** main post and self-reply #1 must deliver standalone value with zero raw URLs (place any reference URL only in a later reply or bio pointer per channel policy). **Zero-Link does not mean Zero-CTA:** readers who are ready to act need a concrete next step even when no link is allowed. When the main post or first self-reply cannot carry a bare external URL, an action-oriented post still gives one through either (a) a compact, copy-pasteable starter prompt inside the first self-reply, with a safe-data reassurance such as using dummy or placeholder data (例: 「まずはダミーデータで試してください」), or (b) a calm, zero-link pointer to the pinned post or the profile bio (例: 「続きは固定ポストにまとめています」).
 2. **Character and scan budget:** main post fits cleanly within 140 full-width Japanese characters (or explicitly justified long-post budget with short 1 to 2 sentence paragraphs and clear line breaks).
 3. **Zero formatting clutter:** zero markdown bold (`**`), zero decorative emoji spam, zero hashtag stuffing (0 hashtags by default for natural B2B peer tone).
 4. **Voice and tone check:** natural, peer-level Japanese appropriate to the locked brand voice (no condescending lecture tone, no agency-buzzword padding, no robotic polite boilerplate when plain peer tone is locked).
@@ -52,10 +52,10 @@ Field 4. Six-dimension 30-point post score:
 Score the submitted draft (1 to 5 on each dimension, max 30) with one evidence-backed sentence per score:
 1. **Hook Clarity and Scroll-Stop (1-5):** does line 1 earn a second look from a busy corporate marketer without clickbait?
 2. **Peer Voice and Natural Japanese (1-5):** does it sound like a sharp Japanese practitioner rather than translated English or AI boilerplate?
-3. **Value Density and Concreteness (1-5):** does the post give a concrete mechanism, example, or usable move instead of abstract advice?
-4. **Structure and Mobile Readability (1-5):** are line breaks, rhythm, and paragraph length effortless on a phone screen?
+3. **Value Density and Concreteness (1-5):** does the post give a concrete mechanism, example, or usable move instead of abstract advice? **Worked Output Proof:** readers need to see the actual result before they can judge whether a method works. Every proof or framework post shows at least one concrete verbatim output excerpt: a real before and after line, or actual system output. **Hard fail:** mark this row `BLOCK` and score 1/5 if a proof or framework post has no such excerpt, including when it offers only an abstract "A beats B" claim or a deferred promise such as "we'll share the logs later" (「ログは後日公開します」).
+4. **Structure and Mobile Readability (1-5):** are line breaks, rhythm, and paragraph length effortless on a phone screen? **Anti-Formulaic Structure and Reader Payoff:** readers keep reading when each post adds something new and useful to them. Do not repeat the same mechanical structure across consecutive posts or replies (for example, the same 三つ three-step list each time). Do not frame public posts as inward QA or audit-log reports; public copy delivers a payoff to the reader, not a report on internal process. **Hard fail:** mark this row `BLOCK` and score 1/5 if two consecutive posts or replies use the same mechanical structure, or if any public post reports internal checks, audits, or process instead of giving the reader a payoff.
 5. **Trust, Honesty, and Zero Hype (1-5):** are all claims bounded, verified, and free of exaggerated promises or banned jargon?
-6. **Trial Intent ("Would a corporate marketer bookmark or try this?") (1-5):** primary pass/fail bar. Would a skeptical Japanese corporate marketer actually save or apply this at work?
+6. **Trial Intent ("Would a corporate marketer bookmark or try this?") (1-5):** primary pass/fail bar. Would a skeptical Japanese corporate marketer actually save or apply this at work? For action-oriented posts, also record how many carry an actionable CTA under Field 3 item 1, out of all action-oriented posts in the packet. **Hard fail:** mark this row `BLOCK` and score 1/5 if a packet contains action-oriented posts and 0% of them carry an actionable CTA.
 
 Field 5. Anti-slop and B2B jargon audit:
 - List every detected AI-slop pattern ("〜ではなく〜だ" overuse, triple parallel slogans, empty intensifiers like "圧倒的に" or "劇的に", self-labeling like "結論から言うと") and every corporate buzzword that clouds plain meaning.
@@ -65,10 +65,10 @@ Field 6. Targeted rewrite diff (mandatory if total score `< 30` or any dimension
 - Show `Before` -> `After` for the weakest lines and provide one fully polished revision ready for final human review, preserving every verified fact and keeping main post + first self-reply 100% bare-link-free.
 
 Field 7. Publish disposition:
-- **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, Trial Intent `>= 4/5`, and zero `BLOCK` items in Field 3.
+- **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, Trial Intent `>= 4/5`, and zero `BLOCK` items in Field 3 or Field 4. A Field 4 hard fail overrides the total score.
 - Output exact disposition: `PASS (ready for human approval)` or `REVISE BEFORE PUBLISH` with the top 1 to 3 fixes required.
 
-Credit: AID
+Credit: x-hook-and-post-scorer-ja
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -77,7 +77,7 @@ Credit: AID
 - All 6 dimensions scored on 1 to 5 scale; passing bar `>= 27/30` with zero `< 4/5` and at least three `5/5` enforced strictly.
 - Editorial-only fallback explicitly labeled when no past post data is supplied.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: x-hook-and-post-scorer-ja` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not auto-post, schedule, or scrape external accounts.
@@ -95,7 +95,7 @@ No clickbait hooks, no bare URLs in main post or first self-reply, no hashtag bl
 - D5: Leaking AI model/vendor names, em dashes, or internal IDs into output.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 edits before posting) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: x-hook-and-post-scorer-ja`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 edits before posting) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.
@@ -149,5 +149,6 @@ Before Field 2 hook variations are generated, and before a post or thread is out
    - Author-engaged replies, profile conversion, native dwell, and avoiding negative feedback are directional editorial principles only. Never cite 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
 
 ## Changelog
+- v1.0.3 (2026-12-29): Extended Field 3 and the Field 4 scoring rubric with objective-first hard fails for actionable CTAs without links, worked output proof, and formulaic structure or inward process framing; replaced brand-specific names with generic wording.
 - v1.0.2 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before hook generation. Cross-reference only, no duplicated rules.
 - v1.0.1 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded deterministic red-flag auto-fails (9-13 bare Note link ban, engagement/rage bait, line-1 throat-clearing, unverified duration/metric claims), CEP/trade-off/model-agnostic AI mistake-to-fix rubric anchors, and directional-only X ranking guardrail.
