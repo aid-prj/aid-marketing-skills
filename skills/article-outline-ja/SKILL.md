@@ -1,14 +1,14 @@
 ---
 name: article-outline-ja
 legacy_id: SK-W11-JA
-version: "1.0.2"
+version: "1.0.3"
 description: "Build a native Japanese article outline with Japanese reader claim-order, H2/H3 structure, evidence slots, a locked running example, and a clean title-first handoff into japanese-note-channel before note-long-form-article-ja drafts the body."
 ---
 
 # Article Structure and Outlining (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28, Output Quality UX conciseness patch on v1.0.1) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `japanese-note-channel`, and outline readiness verdict). It replaces the wrong-language `article-outline-je` (which orders claims for English readers and drafts through `english-from-japanese-thinking`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `japanese-note-channel` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -88,11 +88,20 @@ Deliver only the five F3 fields in the F8 reader layers. Do not draft the full J
 - D6 (Leakage): leaking internal tags, IDs, or check codes into reader layers ① or ③ or onto the delivered PNG.
 
 ## F8 Reader layers
-Default writer-facing output comes first and delivers only four items, in this order: the title, the opening, the headings, and the brief for the writer. Keep internal outline labels, structural tags (for example the governing-order label and claim status labels), the intake lock, the claim status table, the downstream check order, and other metadata out of this writer-facing view.
-Separate working section (below the writer-facing output, under a plain separator heading such as 「作業用の記録（編集・確認用）」):
-1. ① まず3行 (first): plain Japanese summary of the core takeaway, governing order, and total H2 sections ready for title lock (at most 2 numbers; zero internal IDs or tags).
-2. ② Full structured output: Fields 1 to 5 in order, ending with the exact credit line.
-3. ③ やさしいまとめ (final bounded explanatory block): 結論 / なぜこの構成順にしたか / 次にやること（タイトル確定と本文執筆の順） / 執筆者・編集者への共有メモ (at most 3 numbers; zero internal IDs or tags; never claims more than ②).
+**1-Turn Direct Outline Mode (Round 2 UX 90%-bar rule)**: when the initial prompt already supplies the core insight, target reader, and channel (such as Note), deliver the complete writer-facing outline and brief directly on Turn 1 without forcing a blocking intake turn. Mark any missing evidence or brand guardrails cleanly with `[要確認: ...]`, and place at most 2 optional tuning questions at the very bottom only if needed.
+**Default writer-facing output (target 500 to 620 non-space Japanese characters)** comes first and delivers only five concise items, in this order:
+1. **タイトル案** (respecting the two-tier title gate: SEO <= 32 full-width chars / Note display <= 45 chars).
+2. **書き出し案** (within 120 Japanese characters, hook-first).
+3. **見出し構成** (paired cleanly with `editorial-narrative-arc-ja` Arc A or Arc B beats when narrative mode applies, zero internal arc labels exposed).
+4. **執筆メモ** (voice, target length, single locked running example, usable evidence boundary).
+5. **確認ポイント（言わないこと・OK境界）**: a compact 2-line editorial/manager sign-off check listing what the article explicitly will NOT claim and the non-sales boundary so an editor or boss can approve in 10 seconds.
+Keep internal outline labels, structural tags (for example the governing-order label and claim status labels), the intake lock, the claim status table, the downstream check order, and other metadata out of this writer-facing view.
+**On-Demand Working Section (do NOT auto-dump below the writer-facing view in standard turns; emit only when the user asks 「詳細記録を表示」 or when an automated audit requires full ② custody):**
+- Append a single compact 1-line footer: 「※根拠台帳・構成設計ログ（編集・確認用）が必要な場合は『詳細記録を表示』とお伝えください。」
+- When expanded on demand (or in audit mode), render under 「作業用の記録（編集・確認用）」:
+  1. ① まず3行 (first): plain Japanese summary of the core takeaway, governing order, and total H2 sections ready for title lock (at most 2 numbers; zero internal IDs or tags).
+  2. ② Full structured output: Fields 1 to 5 in order, ending with the exact credit line.
+  3. ③ やさしいまとめ (final bounded explanatory block): 結論 / なぜこの構成順にしたか / 次にやること（タイトル確定と本文執筆の順） / 執筆者・編集者への共有メモ (at most 3 numbers; zero internal IDs or tags; never claims more than ②).
 The writer-facing view is a packaging of the five F3 fields, not an added field.
 
 ## F9 Internal self-check gate
@@ -122,6 +131,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - H2/H3 mobile-scannable Japanese outline + single running example + title-first handoff to `japanese-note-channel`.
 
 ## Changelog
+- v1.0.3 (2026-12-28): Round 2 UX 90%-bar patch: added 1-Turn Direct Outline Mode (zero blocking intake turn when insight, reader, and channel are already in the prompt), added compact 2-line editorial/boss sign-off boundary (`確認ポイント`) in the writer-facing view, and moved the full 3-layer working section to on-demand expansion (`詳細記録を表示`) so default delivered output stays within 500 to 620 non-space Japanese characters.
 - v1.0.2 (2026-12-28): Output Quality UX conciseness patch (benchmark fix F6): default writer-facing output delivers only the title, opening, headings, and brief; internal outline labels, structural tags, the intake lock, the claim status table, and metadata move to a separate working section below.
 - v1.0.1 (2026-12-28): Patched V3 verification findings (`C6-V3-004`, `C6-V3-006`): added explicit two-tier Japanese title-length gate (SEO 28 to 32 full-width chars / Note display <=45 chars) and Mode 1/Mode 2 handoff clarity in Field 4; replaced internal `SK-W11-JA` in F3 credit line with `article-outline-ja`.
 - v1.0.0 (2026-12-28): Initial canonical release (`SK-W11-JA`), built to replace wrong-language `article-outline-je` in Chain 6 and enforce the title-first handoff into `japanese-note-channel` before `note-long-form-article-ja`.

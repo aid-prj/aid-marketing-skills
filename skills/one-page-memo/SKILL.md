@@ -1,13 +1,13 @@
 ---
 name: one-page-memo
-version: "1.0.6"
+version: "1.0.7"
 description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval, Chain C9 agency/budget ringi gates, the Chain C11 budget defense gate, C1 Stage 0S solo-marketer capacity triage, and sales-marketing alignment sign-off. Strictly model-agnostic and tool-agnostic."
 ---
 
 # One-Page Memo (FICC Persuasion Architecture)
 
 ## F1 Header block
-Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-28, Output Quality UX conciseness patch on v1.0.5) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-memo | Author credit: FICC (2016), in the exact credit line at F3 | Skill version: v1.0.7 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.6: single copy-ready 1-screen memo with Option A/B trade-off and on-demand 10-field working record) | Scope: Corporate decision-maker persuasion and internal approval memo (ringi, budget approval, strategy lock, pilot go-ahead, and agency/vendor proposal alignment) for Japanese in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the ten-field One-Page Memo Record specified at F3 (recipient understanding profile, curiosity-calibrated title, proposal purpose distinct from downstream campaign goals, three-beat problem framing, action-before-result one-phrase solution, concern neutralization inside the tolerable range, making refusal irrational, concrete on-the-spot agreement mechanism, standalone one-page text memo with the Text-First Slide Gate, and Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It replaces generic five-section memo templates with the 2016 FICC persuasion sequence. It does not perform upstream root-problem diagnosis (Chain C1), audit external vendor claims or quotes (Chain C9 `quote-and-proposal-audit`), replace the named decider, or generate slide decks before the one-page text memo is locked. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -138,11 +138,20 @@ Credit: FICC (2016), "説得する力 : ワンページメモライティング"
   4. Four-condition Delivered-Sheet Gate at F9 for optional visual summary cards.
 
 ## F7 Output packaging
-Deliver the response with the plain executive summary first as the default delivered view, then a clearly separated working section below:
-- ① **Plain executive summary (Japanese), default delivered view**: placed at the very top, about 600 Japanese characters, written so a busy manager can copy and paste it immediately. It states the conclusion, the exact decision requested, up to 3 reasons, the next actions, and the stop list, in plain Japanese, and closes with the readiness verdict in plain-Japanese wording. When Field 3 carries the 1-line reframe callout, that line comes first. When Field 9 emits the Provisional 1-Page Preview, the summary opens with the same plain sentence: 「社内で検討するための案です。[要確認]の箇所を埋めると、正式な申請に使えます。」 Do not head the delivered summary with an internal status banner. When ① and the Field 9 memo or provisional preview carry the same points, keep each shared point once in the Field 9 memo or preview inside the working section, and keep ① within about 600 characters without restating those points a second time in full.
-- **Working section (below ①, under a plain separator heading such as 「作業用の記録（必要なときだけご確認ください）」, opened only when needed):**
-  - ② **One-Page Memo Record**: all ten fields from F3 in exact order, including the standalone copy-ready one-page text memo in Field 9 (or the Provisional 1-Page Preview with its `[要確認: ...]` slots) and the exact F3 credit line at the end.
-  - ③ **Immediate next action**: one concrete step (for example: review and lock the one-page text memo before slide mapping, attach a `boss-agreement-kit` A4 paper alongside the locked memo for the ringi, or collect the listed missing facts).
+Deliver the response as a single copy-ready 1-screen executive memo by default, keeping the full 10-field audit record on-demand so busy marketers never face duplicated memos or wall-of-text scroll load:
+- ① **Copy-Ready 1-Screen Executive Memo (Japanese), default delivered view**: placed at the very top, targeting 550 to 650 non-space Japanese characters, written so a busy manager can copy and paste it directly into chat, email, or a ringi cover with zero editing. It MUST include, in plain Japanese:
+  1. When Field 3 carries the 1-line reframe callout, place that single line first.
+  2. When Field 9 emits the Provisional 1-Page Preview, open with the plain sentence: 「社内で検討するための案です。[要確認]の箇所を埋めると、正式な申請に使えます。」 Never use internal status banners.
+  3. **結論とお願い（Yes/Noで答えられる決裁依頼）**: one clear conclusion and the exact decision asked.
+  4. **選択肢とトレードオフ（2案比較）**: concise 2-line comparison of `案A（推奨）` vs. `案B（別案／先送り・即時実行時のリスク）` so the executive can weigh the trade-off immediately.
+  5. **理由（最大3点）**: grounded strictly in supplied facts or explicitly labelled hypotheses, with `[要確認: 保有部署]` for missing numbers.
+  6. **次の動きとやらないこと**: dated next actions with owners, explicit capacity trade-off (what pauses to make room), and the stop-doing list.
+  7. **決裁者向けの締めの確認文**: one natural Japanese closing question for sign-off (never expose internal readiness verdict tokens in ①).
+- **On-Demand Working Section (do NOT auto-dump below ① in standard chat turns; emit only when the user requests 「詳細記録を表示」 or when an automated chain audit requires full ② custody):**
+  - Append a single compact 1-line footer under ①: 「※10項目の詳細記録（裏付け台帳・検証ログ）が必要な場合は『詳細記録を表示』とお伝えください。」
+  - When expanded on demand (or in audit mode), render under 「作業用の記録（必要なときだけご確認ください）」:
+    - ② **One-Page Memo Record**: all ten fields from F3 in exact order, referencing ① as the locked Field 9 copy-ready memo (never duplicating the memo prose a second time) and ending with the exact F3 credit line.
+    - ③ **Immediate next action**: one concrete step (for example: lock the memo before slide mapping, attach a `boss-agreement-kit` A4 paper alongside for ringi, or collect the listed missing facts).
 
 ## F8 Plain explanation layer (chartered)
 Why this order works for busy corporate marketers:
@@ -193,3 +202,8 @@ Every change is saved as a new version beside the old, never shorter than the ve
 8. Select the concrete on-the-spot agreement mechanism in Field 8 (timed small task, all-yes option set, objective branching criteria, or conditional small-scale pilot).
 9. Assemble the standalone one-page text memo in Field 9 and enforce the Text-First Slide Gate before any slide work.
 10. Complete Field 10 (Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract and readiness verdict, with `rapid-daci-decision-roles` as upstream input and any `boss-agreement-kit` paper attached alongside), run every F9 quality gate, and package the output per F7.
+
+
+## Changelog
+- v1.0.7 (2026-12-28): Round 2 UX 90%-bar patch: upgraded ① into the single copy-ready 1-screen executive memo (550 to 650 non-space chars) with mandatory 2-option trade-off comparison (`案A` vs. `案B`), capacity trade-off, and clean boss sign-off close; moved the 10-field working record (②/③) to on-demand expansion (`詳細記録を表示`) to eliminate Field 9 duplication and cut default scroll length by half.
+- v1.0.6 (2026-12-28): Output Quality UX conciseness patch (benchmark fixes F2, F3, F4, F5).
