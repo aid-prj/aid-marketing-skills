@@ -1,7 +1,7 @@
 ---
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
-version: "1.0.2"
+version: "1.0.4"
 description: "Universal, strictly model-agnostic and tool-agnostic corporate marketing slide deck architecture and design skill. Enforces Logical Structure First, Visuals Second across all 8 logical architecture principles (3 pre-design decisions, 5 locked premises, text skeleton first, horizontal storyline test, reader-subject action titles, standalone conclusion lines on data pages, executive summary and map first, 10-point storyline-first review), vertical proof per slide, logic-driven layout selection, and mode-matched Japanese corporate density. Outputs a copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet by default."
 ---
 
@@ -30,6 +30,8 @@ Credit line (required once in every delivery): `Credit: AID`
 
 ### 2. Hard Gate: Logical Structure First, Visuals Second (All 8 Logic Principles)
 Complete Steps 2.1 through 2.8 in order before specifying slide layouts or visual styling.
+
+**Mandatory content entry pair before Step 2.1 (v1.0.4):** before Step 2.1 (Three Pre-Design Decisions) and before any outline or layout, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Step 2.1 starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
 
 #### 2.1 Three Pre-Design Decisions (Logic Principle 1: 着手前の3決定)
 Lock these three decisions before outlining any slide:
@@ -215,6 +217,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - Assumption Ledger (`前提・仮値台帳`) & Handoff Contracts
 
 ## Changelog
+- v1.0.4 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before Step 2.1 (Three Pre-Design Decisions); removed a pre-existing internal wiring line so the file passes the public boundary check. Cross-reference only, no duplicated rules.
 - v1.0.2 (2026-12-28): Wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery simulated executive review gate before final deck export/handoff (loop until `合格` / `論理合格・描画後確認待ち`, then complete rendered visual check via `readable-slide-design-check`).
 - v1.0.1 (2026-12-28): Polish pass. Restored legacy_id SK-SD-001; added Dual-Layer Display Rule with plain-Japanese packet labels and optional English metadata footer; added one-shot rule for same-response full packet with `骨子確認前の仮配置` layout tags; added Field 10 readiness check on `one-page-memo` inbound handoff with provisional skeleton and `【要確認】` carry-over; aligned handoff to run `readable-slide-design-check` on the Markdown packet now and again on rendered slides, with `論理合格・描画後確認待ち` and `描画後確認` states.
 - v1.0.0 (2026-12-28): Initial release of universal, model-agnostic, tool-agnostic corporate slide deck architecture and design skill incorporating all 8 logical architecture principles, mode-matched Japanese corporate density rules, logic-driven layout selection, dual-mode Markdown-first output, and inbound/outbound handoff contracts.
@@ -224,5 +227,4 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - **Optional visual summary card**: only when an image-rendering runtime is explicitly available and requested, optionally render a single compact storyline-map preview card alongside the Markdown packet.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
