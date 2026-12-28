@@ -1,7 +1,7 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.6"
+version: "1.0.7"
 description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
@@ -170,6 +170,14 @@ Credit: output-quality-reader-simulator-ja
   - Only pieces that achieve `合格` (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す`, `0 試さない`) advance to `publishing-qa` (which verifies the passed reader-simulation record before issuing `READY`) and Owner final approval.
 - **Dedicated CTA Conversion Gate (paired skills, v1.0.3):** this skill scores reader quality and trial intent on a 30-point rubric where `保留 (Maybe)` is a middle verdict. For conversion-oriented or action-oriented deliverables, the dedicated binary CTA conversion gate is `cta-achievement-reader-test` (v1.0.0): 10 distinct skeptical variations of the Brand Holotype Model Target Reader read the finished draft cold, each returns `ACHIEVED` or `NOT_ACHIEVED` against the single locked Target CTA ("maybe later" always counts as `NOT_ACHIEVED`), and PASS requires at least 9 of 10 `ACHIEVED` (90% or more). Its locked Target CTA, Deliverable Objective, Value Exchange, and success criterion come from the upstream pre-draft gate `deliverable-objective-and-cta-definition` (v1.0.0). A `合格` here does not replace a PASS there, and a PASS there does not replace a `合格` here. On FAIL, `cta-achievement-reader-test` returns a Root-Cause Friction Map traced to the upstream process or skill gap.
 
+### Objective anchor, score ledger, and research refresh (v1.0.7)
+- **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
+- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
+- **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
+- **Judge against the anchor:** score R1 to R6 by how well each moves the reader toward the intended perception change and the Target CTA. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
+- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record R1 to R6 and the total out of 30.
+- **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did the output include `Credit: output-quality-reader-simulator-ja` once?
 2. Did all 4 corporate marketer personas (P1 to P4) issue an explicit `試す` / `保留` / `試さない` verdict and 0 to 5 trial-intent score with verbatim quoted friction points?
@@ -213,6 +221,7 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - **Path**: `skills/output-quality-reader-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.7 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
 - v1.0.6 (2026-12-29): Cross-referenced the paired `deliverable-objective-and-cta-definition` pre-draft gate and `cta-achievement-reader-test` dedicated 10-persona binary CTA conversion gate (at least 9 of 10 `ACHIEVED`, 90% or more).
 - v1.0.5 (2026-12-29): Merged current main and replaced remaining brand-specific credits and wording with generic wording; synced the F1 header version.
 - v1.0.4 (2026-12-29): Added the Insight Depth Cap: a safe truism or a failed So What caps the total at `26/30` or lower and blocks `合格`, routing the piece back to the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0; removed pre-existing internal references and the internal tagline so the file passes the public boundary check.

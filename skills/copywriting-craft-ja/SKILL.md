@@ -1,6 +1,6 @@
 ---
 name: copywriting-craft-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 1 brand-agnostic Japanese-first copy craft for short lines a reader meets in a glance: taglines, slogans, headlines, profile bios, post hooks, and section headings. Finds the reader insight or discovery first, writes many lines across distinct angles without judging, then selects with a cold reader test (10 simulated target readers: got it, drawn, one idea, misread check) and a sound and rhythm check, and pairs the chosen line with a sub-line. Every brand, audience, voice, and platform specific enters through generic input slots. Returns HOLD: Research Required when required inputs are missing. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
 ---
 
@@ -164,6 +164,14 @@ Owner decision: pending
 ```
 <!-- END OUTPUT SPEC -->
 
+### Objective anchor, score ledger, and research refresh (v1.0.1)
+- **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
+- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
+- **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
+- **Judge against the anchor:** judge got it, drawn, one idea, and misreads by whether the line moves a cold reader toward the intended perception change and the Target CTA. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
+- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record got it, drawn, one idea, and misread counts as the reader-test result; if no 30-point score exists for the line, leave the dimension columns blank rather than inventing scores.
+- **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Evidence gate ran, and every required input has a source and date.
 2. One core promise was fixed before writing, and supporting ideas were moved to the sub-line.
@@ -238,6 +246,7 @@ Every change is a new version. Record the version and date in the changelog.
 - Reader language sources: replies and comments on posts, article comments, survey answers, and feedback forms.
 
 ## Changelog
+- v1.0.1 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
 - v1.0.0 (2026-12-29): Initial release. Evidence gate with HOLD: Research Required, one promise and job, reader insight or discovery stage, wide generation across distinct angles, first cut, cold reader test with 10 simulated target readers (got it, drawn, one idea, misread check), sound and rhythm check, and shortlist with paired sub-lines.
 
 ## Skills Executed
