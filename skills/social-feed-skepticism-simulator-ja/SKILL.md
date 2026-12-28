@@ -1,7 +1,7 @@
 ---
 name: social-feed-skepticism-simulator-ja
 legacy_id: SK-SS-001
-version: "1.0.0"
+version: "1.0.1"
 description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator. Stress-tests any Japanese X post, X thread, or Threads post through 4 realistic corporate marketer social-feed personas (cynical X quote-tweeter, morning-commute thumb-scroller, senior brand/strategy skeptic, and Threads-native conversational peer) using a 6-dimension 30-point rubric and a mandatory 'Would I Actually Try It?' trial-intent gate before publishing."
 ---
 
@@ -66,7 +66,7 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
   3. Zero unresolved Fatal Dunk Vectors
   4. At least `3 / 4` personas verdict `試す (Yes)` AND `0 / 4` personas verdict `試さない (No)`
 - **REVISE (`要修正`):** Total score `21 - 26 / 30`, OR any single dimension at `3 / 5`, OR `2 / 4` `試す` with zero `試さない`, OR 1 resolvable Fatal Dunk Vector. Must apply Top 3 fixes and re-run simulator until `合格`.
-- **REJECT / REBUILD (`差し戻し`):** Total score `<= 20 / 30`, OR any dimension `<= 2 / 5`, OR any persona verdicts `試さない (No)`, OR 2+ Fatal Dunk Vectors. Must step back to the angle/framing layer (`meta-process-rebuild` / `social-hook-test`) and rebuild before re-testing.
+- **REJECT / REBUILD (`差し戻し`):** Total score `<= 20 / 30`, OR any dimension `<= 2 / 5`, OR any persona verdicts `試さない (No)`, OR 2+ Fatal Dunk Vectors. Must step back to the angle/framing layer (process-first angle rebuild / `social-hook-test`) and rebuild before re-testing.
 
 ## F4 Mandatory self-check list
 Run internally at the end of every simulation, never printed as raw debug noise in reader output:
@@ -76,7 +76,7 @@ Run internally at the end of every simulation, never printed as raw debug noise 
 4. S1 produces a realistic, razor-sharp Japanese marketing X quote-post whenever any weakness exists.
 5. S4 evaluates Threads conversational tone explicitly (even on X drafts, noting what must change if adapted to Threads).
 6. Zero model names, vendor tool names, internal IDs, or banned punctuation leak into suggested rewrites.
-7. Every suggested rewrite complies with `aid-how-aid-talks` v0.4.1, `aid-voice-system` v1.0.0, and `stop-ai-slop-jp`.
+7. Every suggested rewrite complies with the active Brand Voice & House Style contract (`voice-system-builder`) and `stop-ai-slop-jp`.
 
 ## F5 Exclusions
 - Does not impersonate real named X/Threads accounts or living individuals.
@@ -116,7 +116,7 @@ Zero internal framework codes, zero private file paths, zero client names, zero 
 - **Target Repo:** `aid-prj/aid-marketing-skills`
 - **Path:** `skills/social-feed-skepticism-simulator-ja/SKILL.md`
 - **Legacy Map Registration:** registered in `LEGACY_ID_MAP.csv`
-- **Mandatory Pre-Publish Wiring:** Wired into `aid-how-aid-talks` v0.4.1 (`aid-prj/aid-skills`), `publishing-qa` v0.1.4 (`aid-prj/aid-marketing-skills`), and `docs/Marketer_Problem_Spectrum_Chain_Router_v5.md` (Section 4A Track A X/Threads QA pipeline).
+- **Mandatory Pre-Publish Wiring:** Wired into the active Brand Voice & House Style contract, `publishing-qa` (`aid-prj/aid-marketing-skills`), and `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` (X/Threads QA pipeline).
 
 ## Procedure (Execution Order)
 1. **Intake:** Confirm exact Japanese draft text, target platform mode (`X single`, `X thread`, or `Threads`), any attached image/ALT description, and source claims. Mark missing items `not supplied`.
@@ -134,5 +134,4 @@ Zero internal framework codes, zero private file paths, zero client names, zero 
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator with 4 corporate marketer personas (S1-S4), 6-dimension 30-point rubric, mandatory `試す / 保留 / 試さない` trial-intent gate (`>= 27/30`, zero dimensions `< 4/5`, zero fatal dunk vectors, `>= 3/4` `試す` with zero `試さない`), and mandatory pre-publish wiring.
 
 ## Skills Executed
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

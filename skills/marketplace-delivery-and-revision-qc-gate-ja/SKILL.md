@@ -1,12 +1,10 @@
 ---
 name: marketplace-delivery-and-revision-qc-gate-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Pre-delivery verification gate for any fixed-package marketplace deliverable before owner sign-off: verify that every backing skill was actually executed (Skills Executed), check the >= 27/30 quality and actionability bar with output-quality-reader-simulator-ja, confirm zero fabricated claims or statistics, confirm exact compliance with the buyer brief and scope boundaries, and handle revisions safely by separating in-scope from out-of-scope requests. Outputs a Ship / Revise / Hold QC scorecard and an owner approval packet. Never delivers externally without owner sign-off. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketplace Delivery and Revision QC Gate (JA) (マーケットプレイス納品・修正品質ゲート)
-
-「作業をAIに、時間を戦略に。」
 
 ## F1 Header block
 Skill: Marketplace Delivery and Revision QC Gate (JA) | Canonical slug: marketplace-delivery-and-revision-qc-gate-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: the last internal gate before a marketplace deliverable, or a revised deliverable, is presented to the owner for sign-off.
@@ -170,5 +168,4 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: new skill registered and wired downstream of intake and production.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
