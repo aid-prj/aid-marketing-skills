@@ -1,13 +1,13 @@
 ---
 name: slide-visual-qa-loop-ja
-version: "1.0.3"
+version: "1.0.4"
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Slide Visual QA Loop and Japanese Page Rhythm
 
 ## F1 Header block
-Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
+Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
 Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears AID's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
 
 ## F2 Source pin and evidence discipline
@@ -61,6 +61,7 @@ Inspect EVERY rendered slide image (`S01` through `S##`) and log every defect by
 
 Field 5. Fix -> Re-Render -> Re-Inspect Loop Log:
 Record each QA iteration (`Pass 1`, `Pass 2`, ...): defects found -> exact structural/layout/copy fix applied -> re-rendered slide images verified -> remaining critical defect count. A deck CANNOT advance while any Critical defect (Classes 1, 2, 3, 8, 12, 13) remains open.
+Hard rule: whenever this QA loop fails or a reviewer gives substantive feedback, apply the delete and rebuild rule (the delete-and-rebuild-rule skill) instead of patching the render, and log the regenerated slides and their provenance here.
 
 Field 6. AID 30-Point Slide Visual QA Rubric (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
 1. Promise, Contrast & Page-Strength Rhythm (1-5)
@@ -109,16 +110,19 @@ Check F3, F4, F5, F6, F8, and the D sweep before handoff; record with build; a f
 No internal queue IDs, gate chatter, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Current version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
+New version beside old, never shorter. Current version v1.0.4 (2026-12-29; routed QA failures to the delete and rebuild rule). Previous version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
 
 ## Procedure
 1. Lock deck scope, brand/palette, one-sentence promise, governing contrast, and image render status (Field 1).
 2. Run Layer 1 Content & Japanese Page-Strength Rhythm QA (`強 / 中 / 静`, one-hero, anti-small-gray-text, zero placeholders) (Field 2).
 3. Run Layer 2 File, Typography & Japanese Font-Substitution QA (font stack, ~10% slack, min sizes, weights, contrast) (Field 3).
 4. Render every slide to an image and run Layer 3 Fresh-Eyes Visual Defect Scan across all 14 defect classes (Field 4).
-5. Execute fix -> re-render -> re-inspect loop until 0 critical defects remain (Field 5).
+5. On any failure, follow the delete and rebuild rule named in Field 5, then re-render and re-inspect until 0 critical defects remain (Field 5).
 6. Score the 30-point Slide Visual QA Rubric (Field 6).
 7. Issue the release verdict and handoff (Field 7) and run the F4 self-check.
+
+## Changelog
+- v1.0.4 (2026-12-29): Added a hard rule routing QA failures to the delete and rebuild rule instead of patching the render.
 
 ## References and Adaptation Notes
 - Open-source `pptx` presentation QA reference (Apache-2.0): adapted the mandatory three-layer QA structure (Content QA, File/Schema QA, Rendered-Image Visual QA), the 14 user-visible defect checks (overflow first, margins/gaps, cross-slide consistency, number-unit splits), and the preview font-substitution warning into a tool-agnostic Japanese QA loop.
