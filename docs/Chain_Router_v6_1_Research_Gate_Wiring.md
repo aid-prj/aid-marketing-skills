@@ -5,11 +5,10 @@
 **Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace
 **Type:** Additive addendum. Router v6 is not edited by this document. A parallel change that patches C13 to C15 inside v6 can land without conflict, because every rule here is written as an insertion in front of a named v6 stage or router step.
 **Locked design rule (carried from v6):** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
-**Locked tagline:** 作業をAIに、時間を戦略に。
 
 ## 0. Purpose and standing rule
 
-Standing research-gate rule (2026-12-28): every decision-making AID skill (strategy, pricing, offer, channel, positioning, chain routing) must declare mandatory Required Evidence Inputs and pass decision-research-readiness-gate; if required evidence is missing or stale, the skill must halt with `HOLD: Research Required` instead of outputting a final recommendation.
+Standing research-gate rule (2026-12-28): every decision-making marketing skill (strategy, pricing, offer, channel, positioning, chain routing) must declare mandatory Required Evidence Inputs and pass decision-research-readiness-gate; if required evidence is missing or stale, the skill must halt with `HOLD: Research Required` instead of outputting a final recommendation.
 
 Router v6 routes a case to a chain and runs that chain stage by stage, but it contains no reference to decision-research-readiness-gate and no `HOLD: Research Required` stop. This addendum wires the gate into the router and into every chain C1 to C21 at stage level, so that a decision stage never produces a confident recommendation on missing or stale evidence. On thin evidence the chain stops, names the missing evidence, and routes to research.
 
@@ -21,8 +20,8 @@ Router v6 routes a case to a chain and runs that chain stage by stage, but it co
 | decision-research-readiness-gate v1.0.0 | aid-marketing-skills main (landed with PR #30) | Required Evidence Inputs of the gate, binary GO / HOLD rule, default recency rules, Evidence Brief parts (a) to (d), wiring contract |
 | Required Evidence Inputs of 306 marketing decision skills | aid-marketing-skills main after PR #31 merge (merge commit 165bc44, 2026-12-28) | The `## Required Evidence Inputs` section of every gated skill named in Sections 3 and 4 below, re-read from current main |
 | Required Evidence Inputs added on main with PR #32 | aid-marketing-skills main (landed with PR #32; still present after PR #31) | Sections of japanese-note-channel, japanese-x-channel, publishing-qa, x-hook-and-post-scorer-ja, and the social image packet skill |
-| aid-skills decision skills | aid-skills main (landed with aid-skills PR #6) | Required Evidence Inputs of aid-reply-and-warm-list-ops, aid-strategy-calendar-orchestration, meta-process-rebuild v1.1.0, skill-lifecycle-and-wiring v1.0.1, take-the-good-part; 15 other aid-skills are craft or QC skills with no gate |
-| Decision Skill Evidence Gate Audit (2026-12-28) | aid-marketing-skills main, docs/Decision_Skill_Evidence_Gate_Audit_2026-12-28.md (landed with PR #31) | Bucket A and Bucket C assignment per skill; counts 306 gated marketing skills and 5 gated aid-skills |
+| Internal decision skills | internal skill library | Five internal decision skills carry Required Evidence Inputs; 15 other internal skills are craft or QC skills with no gate |
+| Decision Skill Evidence Gate Audit (2026-12-28) | aid-marketing-skills main, docs/Decision_Skill_Evidence_Gate_Audit_2026-12-28.md (landed with PR #31) | Bucket A and Bucket C assignment per skill; counts 306 gated marketing skills and 5 gated internal skills |
 
 ### 0.2 Merge-order dependency
 
@@ -397,7 +396,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 - **G0 before Stage 1, adoption readiness (strategy):** marketing-ai-adoption-readiness v1.0.3. List O1.
 - **G0 before Stage 2, governance and guidelines (strategy):** corporate-ai-marketing-guidelines v1.0.4. List O1.
 - **G0 before Stage 3, governance mandate lock (commitment):** rapid-daci-decision-roles v0.1.6, boss-agreement-kit v1.0.3. List S2.
-- **Living-Chain Refresh Protocol, step 3 Trigger (skill lifecycle decision):** skill updates follow skill-lifecycle-and-wiring v1.0.1 (updated from v1.0.0 cited in v6) and meta-process-rebuild v1.1.0 Step 0. Both now carry Required Evidence Inputs. skill-lifecycle-and-wiring v1.0.1 requires: verified skill-overlap and uniqueness audit (checked today); real-job usage and execution-log evidence (last 30 days for retirement audits); verified workflow and chain wiring map (checked today); cold-test and quality-gate pass record (current version). meta-process-rebuild v1.1.0 requires: verified inventory of existing skills across both repositories (checked today); primary failure or thin-output evidence (dated within 30 days); confirmed mission, target audience, and deliverable contract (current cycle); downstream workflow and dependency impact check (checked today). A skill build, update, or retirement decision in the refresh returns `HOLD: Research Required` when any of these is missing or stale.
+- **Living-Chain Refresh Protocol, step 3 Trigger (skill lifecycle decision):** skill updates follow the standard skill lifecycle protocol (updated from the v1.0.0 lifecycle rules cited in v6) and the pre-execution skill gate (Step 0) of the process-first rebuild steps. Both now carry Required Evidence Inputs. The standard skill lifecycle protocol requires: verified skill-overlap and uniqueness audit (checked today); real-job usage and execution-log evidence (last 30 days for retirement audits); verified workflow and chain wiring map (checked today); cold-test and quality-gate pass record (current version). The process-first rebuild steps require: verified inventory of existing skills across both repositories (checked today); primary failure or thin-output evidence (dated within 30 days); confirmed mission, target audience, and deliverable contract (current cycle); downstream workflow and dependency impact check (checked today). A skill build, update, or retirement decision in the refresh returns `HOLD: Research Required` when any of these is missing or stale.
 
 ### Chain 13: Internal Brand, Purpose Alignment and Organizational Penetration
 - **G0 before Stage 1, alignment diagnosis (positioning, internal):** internal-brand-alignment-diagnosis v1.0.2. List B1. The internal purpose, department mission, and employee understanding facts named in the C13 entry are added to the inventory.
@@ -523,8 +522,8 @@ Versions below were re-read from the skill files on main after PR #31 merged. "G
 
 | Skill | Version cited in Router v6 | Current version on main | Gated version | Addendum reference |
 |---|---|---|---|---|
-| skill-lifecycle-and-wiring (aid-skills) | v1.0.0 (Sections 0V4.2 and C12) | v1.0.1 | v1.0.1 | skill-lifecycle-and-wiring v1.0.1 |
-| meta-process-rebuild (aid-skills) | v1.1.0 | v1.1.0 | v1.1.0 | unchanged |
+| Standard skill lifecycle protocol | v1.0.0 (Sections 0V4.2 and C12) | v1.0.1 | v1.0.1 | standard skill lifecycle protocol |
+| Process-first rebuild steps | v1.1.0 | v1.1.0 | v1.1.0 | unchanged |
 | decision-research-readiness-gate | Not cited | v1.0.0 | v1.0.0 | decision-research-readiness-gate v1.0.0 |
 | front-door-triage | v0.3.5 | v0.3.5 | v0.3.5 | v0.3.5; Required Evidence Inputs now on main |
 | cynefin-problem-routing | v1.0.0 | v1.0.3 | v1.0.3 | v1.0.3 |
