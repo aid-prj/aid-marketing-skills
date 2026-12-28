@@ -1,14 +1,14 @@
 ---
 name: corporate-marketing-intake
 legacy_id: SK-RT-001
-version: "1.0.4"
+version: "1.0.5"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
 ## F1 Header block
-Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Chain C1 V4 UX polish on v1.0.2) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
+Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28, Output Quality UX conciseness patch on v1.0.4) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
 Scope statement: this skill produces only the six-field corporate intake fact sheet specified at F3 (request and organizational context, verified commercial baseline, customer and channel evidence, stakeholder and governance constraints, open unknowns and evidence-gap register, intake readiness verdict and re-entry handoff). It is invoked by `front-door-triage` at R3 whenever a corporate marketing case fails the thin-facts gate. It does not diagnose constraints, run root-cause trees, choose a marketing strategy, or recommend tactics. For local small businesses (single shops, clinics, local trades), route to `little-data-intake` instead. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -18,7 +18,8 @@ Scope statement: this skill produces only the six-field corporate intake fact sh
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
-- **Entry Step Roadmap (directors, 1 line):** at the first intake turn, right after the opening, show busy directors the remaining path in one plain-Japanese line: 「このあと、3問の確認、戦略の整理、1枚メモの仮ドラフトの順で進めます。」 Do not add steps, codes, or skill names to that line.
+- **Entry Step Roadmap (directors, 1 line):** at the first intake turn, right after the opening and the Turn 1 provisional draft below, show busy directors the remaining path in one plain-Japanese line: 「上に、いまのご依頼だけで作った仮の下書きを置きました。このあと、下の3問の確認と戦略の整理を経て、1枚メモに仕上げます。」 Do not add steps, codes, or skill names to that line.
+- **Turn 1 provisional draft (first-turn value):** on Turn 1, when the requester asks for a deliverable, return a short provisional draft first, built only from the facts in the prompt, and mark every missing item `[要確認: <missing item>]`. Place the 3-question Fast-Track Core under that draft, so the marketer gets immediate draft value on the very first turn instead of questions alone. Keep the 3-question limit. The provisional draft restates the requested deliverable from prompt facts only: it does not diagnose a root cause, name a constraint, choose a tactic, or invent figures, and it never presents itself as a finished or approved deliverable. On later turns, update the same draft with the answers received and replace filled `[要確認: ...]` slots with supplied facts.
 
 **Interactive Pacing Rule (mandatory for live turns):** Never dump all sub-items of Fields 1 to 4 in one turn. Ask at most **3 to 4 plain-Japanese questions per turn**, starting with the **3-question Fast-Track Core**:
 1. 今回決めたいことと期限（いつまでに、誰の判断が必要か）
@@ -112,7 +113,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 ## Procedure
 1. Read the raw request and any attached internal documents or notes from `front-door-triage` R0.
 2. Confirm corporate scope (B2B, B2C, SaaS, brand, or multi-unit company). If local small business, redirect to `little-data-intake`.
-3. Apply the Interactive Pacing Rule: ask at most 3 to 4 plain-Japanese questions per turn, starting with the 3-question Fast-Track Core (今回決めたいことと期限 / 決める人と気がかり / 今わかる範囲の数字・感覚). Allow skipping unavailable items directly to Field 5.
+3. On Turn 1, when the requester asks for a deliverable, return the short provisional draft with `[要確認: ...]` gaps first. Then apply the Interactive Pacing Rule: place at most 3 to 4 plain-Japanese questions per turn under the draft, starting with the 3-question Fast-Track Core (今回決めたいことと期限 / 決める人と気がかり / 今わかる範囲の数字・感覚). Allow skipping unavailable items directly to Field 5.
 4. Populate Field 1 verbatim/faithfully in the requester's words, separating executive wishes from facts, and record rough verbal figures tagged `【仮値・本人感覚】` under Provisional Estimate Mode when same-day deadlines apply.
 5. Extract every supplied commercial number into Field 2 and every customer/channel/competitor record into Field 3, tagging source and date; mark every missing relevant record "not supplied".
 6. Capture decision owners, guardrails, and any already-running decided changes in Field 4.
@@ -126,6 +127,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Strict separation from `little-data-intake` (local small business) and from R4 diagnosis (`constraint-closest-to-sales`).
 
 ## Changelog
+- v1.0.5 (2026-12-28): Output Quality UX conciseness patch (benchmark fix F1): on Turn 1, return a short provisional draft built only from the prompt with `[要確認: ...]` gaps first, and place the 3-question Fast-Track Core under it; updated the Entry Step Roadmap line and Procedure step 3 to match; synced the F1 header version with frontmatter.
 - v1.0.3 (2026-12-28): Applied Chain C1 V4 UX polish (`UX-C1-RV-002`, `UX-C1-RV-006`): aligned CI2 with Provisional Estimate Mode so requester-supplied rough figures explicitly tagged `【仮値・本人感覚】` are permitted while untagged estimates, invented figures, and industry-average figures stay prohibited; renumbered the duplicate Procedure step 4 and shifted later steps.
 - v1.0.2 (2026-12-28): Applied Chain C1 V4 UX pilot patches (`UX-C1-01`, `UX-C1-02`, `UX-C1-05`): added Provisional Estimate Mode (`【仮値・本人感覚】`) enabling `READY WITH PROVISIONAL GAPS` on same-day deadlines, enforced 3 to 4 plain-Japanese questions per turn starting with the 3-question Fast-Track Core, added Dual-Layer Display Rule for plain-Japanese labels, and removed legacy skill ID references from body.
 - v1.0.1 (2026-12-28): Patched V3 verification findings (`RTR-V3-004`..`006`): replaced legacy skill ID in F3 credit line with `corporate-marketing-intake`; standardized router re-entry target at R3 across Field 6, T2, and Procedure; aligned PNG summary card wording with Delivered-Sheet Gate Condition 4.
