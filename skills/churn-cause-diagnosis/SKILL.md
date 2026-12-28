@@ -84,6 +84,7 @@ Field 7. Open unknowns and next-gate checklist:
 
 - Not a retention email copywriter (that is `three-part-retention-loop` or `four-email-win-back-sequence`).
 - Not a single-account live health monitor (that is `client-health-monitoring`).
+- Account health input: `client-health-monitoring` Mode 1 (single-account watch) or Mode 2 (Corporate Account Health Portfolio View) supplies the recorded account or portfolio standing; this skill diagnoses causes from it.
 - Not a predictive churn-scoring ML model; does not output individual account churn probabilities.
 - Not a category-level loyalty benchmark (that is `double-jeopardy`).
 
@@ -134,7 +135,7 @@ Canonical AID standalone skill `SK-RT-002` (`churn-cause-diagnosis`), created 20
 
 - Inputs: renewal/cohort records, CRM churn logs, usage logs, complaint/support tickets, switch interview transcripts (or thin-evidence notice).
 - Outputs: 7-field Churn-Cause Diagnosis Record + binding downstream route (C7 / C8 / C1 / Hold for Interviews) + PNG summary card.
-- Upstream skills: `constraint-closest-to-sales`, `corporate-marketing-intake`, `rfm-segmentation` (repeat-purchase cases only), `client-health-monitoring` (account-level).
+- Upstream skills: `constraint-closest-to-sales`, `corporate-marketing-intake`, `rfm-segmentation` (repeat-purchase cases only), `client-health-monitoring` (account-level). Upstream health input comes from `client-health-monitoring` Mode 1 (single-account) or Mode 2 (portfolio view).
 - Downstream skills: `three-part-retention-loop`, `four-email-win-back-sequence`, `renewals-and-expansion` (Route A); `price-waterfall`, `value-based-pricing-evc` (Route B); `double-loop-learning`, `current-reality-tree` (Route C).
 
 ## Changelog
