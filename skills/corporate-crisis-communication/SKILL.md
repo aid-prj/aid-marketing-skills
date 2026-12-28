@@ -1,6 +1,7 @@
 ---
 name: corporate-crisis-communication
 legacy_id: SK-CR-001
+version: "1.0.1"
 description: "Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive approval workflow, strictly grounded in incident-fact-base."
 ---
 
@@ -11,7 +12,7 @@ description: "Draft and govern company-wide corporate crisis communications: hol
 - Skill ID: SK-CR-001
 - Skill name: Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance). Japanese working name: 企業クライシス・コミュニケーション設計（声明・チャネル順序・承認統制）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28).
+- Skill version: v1.0.1 (2026-12-28).
 - Master equivalent: AID original corporate crisis-communication operating standard synthesising Situational Crisis Communication Theory (W. Timothy Coombs), Japanese corporate crisis PR sequencing (holding statement -> verified update -> closure), `rapid-daci-decision-roles`, and `difficult-conversations`.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a completed `incident-fact-base` (`SK-CR-002`), produce a governed company-wide crisis communication pack: the permitted statement tier (Holding Statement vs. Full Statement), stakeholder-ordered channel sequence, single-spokesperson lock, FAQ / red-line Q&A guardrails, and Legal/PR/Executive sign-off checklist.
@@ -38,7 +39,7 @@ Every run of this skill MUST output the following 7 numbered fields in order, wi
 Field 1. Governance lock and statement tier:
 - Reference to `incident-fact-base` ID and JST verification timestamp.
 - Authorised Statement Tier (must match `incident-fact-base` Field 7): **Holding Statement Only** OR **Full Verified Statement** (if `incident-fact-base` says Redirect, stop and exit to the named chain).
-- DACI Spokesperson & Approval Lock (`rapid-daci-decision-roles`): named role for Approver (Executive), Legal Sign-off, Single Spokesperson, Communications Driver, and CS/Sales Alignment Owner.
+- DACI Spokesperson & Approval Lock (`rapid-daci-decision-roles`, with plain-Japanese first-use executive glosses required in Japanese runs): named role for Approver / 最終承認者 (Executive), Legal Sign-off / 法務承認者, Single Spokesperson / 対外窓口一本化担当, Communications Driver / 広報実務推進担当, and CS/Sales Alignment Owner / 顧客対応・営業連携担当. Also gloss Operational Truth Only (確認済み事実のみ記載) and Legal Hold (法務確認待ちの非公開事項) on first use in Japanese reader text.
 - Next scheduled public update time (JST) and hard publication deadline (JST).
 
 Field 2. Stakeholder-ordered channel release sequence:
@@ -91,7 +92,7 @@ Field 7. Post-closure learning handoff:
 
 ## F6 No additions rule
 
-Do not add unrequested brand-rebuilding campaigns, promotional offers, or speculative root-cause narratives. Output only the 7 fields of F3 and the PNG summary card.
+Do not add unrequested brand-rebuilding campaigns, promotional offers, or speculative root-cause narratives. Output only the 7 fields of F3 in copy-pasteable Japanese Markdown (plus an optional PNG summary card only when requested).
 
 ## F7 Deviation classes
 
@@ -103,6 +104,7 @@ Do not add unrequested brand-rebuilding campaigns, promotional offers, or specul
 
 - **PR / Corporate Communications / Marketing Lead:** uses Fields 1–6 to run disciplined, legal-safe, multi-stakeholder crisis communications under time pressure.
 - **Executive Approver & Legal Counsel:** reviews Field 3, Field 5 red lines, and Field 6 checklist for rapid, auditable sign-off.
+- **Plain-Japanese Gloss & No-Code Rule (UX-C10-04):** On first use in Japanese executive output, pair English governance terms with plain Japanese (Approver = 最終承認者, Single Spokesperson = 対外窓口一本化担当, Legal Hold = 法務確認待ちの非公開事項, Operational Truth Only = 確認済み事実のみ記載). Never print internal severity codes (`Class A/B/C`) or internal skill IDs in reader-facing corporate copy.
 
 ## F9 Internal self-check gate
 
@@ -129,12 +131,12 @@ Canonical AID standalone skill `SK-CR-001` (`corporate-crisis-communication`), c
 3. Sequence stakeholders from regulators and internal staff to affected clients, corporate site, and social pointer (Field 2).
 4. Draft the primary statement strictly from `incident-fact-base` Field 2 (Field 3) and stakeholder adaptations (Field 4).
 5. Build the red-line Q&A table traced to Field 2 and Field 6 holds (Field 5).
-6. Attach the pre-release Legal/Ops/Executive approval checklist (Field 6) and post-closure `after-action-review` / `double-loop-learning` handoff (Field 7), then render the PNG summary card.
+6. Attach the pre-release Legal/Ops/Executive approval checklist (Field 6) and post-closure `after-action-review` / `double-loop-learning` handoff (Field 7), deliver the copy-pasteable Japanese Markdown pack immediately, and render an optional PNG summary card only if requested.
 
 ## Elements
 
 - Inputs: completed `incident-fact-base` (`SK-CR-002`), stakeholder list, corporate channel list, Legal/PR hold notes.
-- Outputs: 7-field Corporate Crisis Communication Pack (pending Owner & Legal approval) + PNG summary card.
+- Outputs: 7-field Corporate Crisis Communication Pack (pending Owner & Legal approval) + optional PNG summary card (Text-First Crisis Mode: copy-pasteable Japanese Markdown pack completes the run).
 - Upstream skills: `incident-fact-base`, `cynefin-problem-routing`, `rapid-daci-decision-roles`.
 - Downstream skills: `error-recovery-and-apology` (when Own Error confirmed), `moderation-and-crisis` / `complaint-handling` (under Field 5 guardrails), `after-action-review`, `double-loop-learning`.
 
@@ -142,13 +144,15 @@ Canonical AID standalone skill `SK-CR-001` (`corporate-crisis-communication`), c
 
 - v1.0.0 (2026-12-28): Initial production release (`SK-CR-001`), providing company-wide corporate crisis communication governance in Chain 10.
 - v1.0.0 patch (2026-12-28, C10-V3-002): added the explicit Rule E2 `paused_chain` / `paused_stage` return handoff to Field 7.
+- v1.0.1 (2026-12-28, UX-C10-02, UX-C10-04): Converted terminal PNG hard gate to dual-mode Text-First Crisis Mode (copy-pasteable Japanese Markdown default + optional post-approval PNG); added plain-Japanese first-use executive glosses and hid internal severity codes from reader-facing output.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Text-First Crisis Output + Optional Visual Summary Card (PNG) / 最終出力：テキスト優先出力＋任意ビジュアル要約カード（PNG）
 
-- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+- **Text-First Crisis Mode (Default Completion Gate):** A run of this skill is **complete** once the copy-pasteable Japanese holding/verified statement, stakeholder release table, and red-line Q&A are delivered in structured Markdown. Cap interactive intake at 3-4 plain-Japanese questions per turn.
+- **Optional Post-Approval PNG Summary Card:** Render a PNG visual summary card only when requested after executive/Legal review and image rendering is available in the runtime. Never block urgent crisis statements on PNG generation.
 - Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
 - Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
-- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and, when an optional PNG summary card is rendered, confirm it passes the legibility check above.

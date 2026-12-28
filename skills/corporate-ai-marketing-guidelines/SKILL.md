@@ -1,14 +1,14 @@
 ---
 name: corporate-ai-marketing-guidelines
 legacy_id: SK-AI-002
-version: "1.0.0"
+version: "1.0.3"
 description: "Corporate marketing AI governance and usage rules for Japanese in-house teams. Covers tool-agnostic data confidentiality tiers, copyright/IP guardrails, Japanese regulatory and platform disclosure rules (citing platform-disclosure-rules), enterprise privacy settings vs. public/consumer tiers, mandatory rapid-daci-decision-roles and boss-agreement-kit sign-off before rollout, and the standing weekly Living-Chain Refresh Protocol."
 ---
 
 # Corporate AI Marketing Guidelines (Governance and Usage Rules)
 
 ## F1 Header block
-Skill ID: SK-AI-002 | Skill: Corporate AI Marketing Guidelines (Governance and Usage Rules) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Stage 2 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: SK-AI-002 | Skill: Corporate AI Marketing Guidelines (Governance and Usage Rules) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 2 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field Draft AI Marketing Guideline and Governance Pack specified at F3 (scope and permitted/prohibited use tiers, data confidentiality and input classification, copyright/IP and commercial-use guardrails, Japanese regulatory and platform disclosure rules, tool-agnostic security vetting and incident handling, mandatory Stage 3 governance sign-off gate via `rapid-daci-decision-roles` and `boss-agreement-kit`, standing weekly Living-Chain Refresh Protocol, and Stage 2 to Stage 3/4 handoff contract with boss-ready line). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and governs privacy settings, contractual terms, and human review duties across whatever tool or model the organization uses. It does not replace legal counsel on binding contracts, does not audit external vendor quotes (Chain C9), and does not build text-drafting style standards (Stage 4 `ai-output-quality-and-voice-control`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -86,7 +86,7 @@ Credit line, written exactly as the last line of the framework output:
 - AG4. Is Field 5 strictly tool-agnostic and model-agnostic (zero specific AI model names, vendor names, or model comparisons), with a clear C10 incident escalation path?
 - AG5. Does Field 6 hard-gate rollout behind `rapid-daci-decision-roles`, `boss-agreement-kit` Owner Mandate lock, recorded Owner approval, and `decision-journal-and-kill-criteria`?
 - AG6. Does Field 7 include the full standing weekly Living-Chain Refresh Protocol (Monday 9:00 AM JST check, C12 Refresh Log verdicts, trigger thresholds, zero-winging rule, Owner Mandate notice) using canonical native Japanese slugs (`fact-checking-ja`, `line-editing-ja`)?
-- AG7. Are zero facts or legal clearances invented, missing company policies marked "not supplied" / 材料なし, and the terminal PNG visually verified?
+- AG7. Are zero facts or legal clearances invented, missing company policies marked "not supplied" / 材料なし, and the copy-pasteable Japanese Markdown record delivered (with the optional PNG summary card visually verified only when requested and rendered)?
 
 ## F5 Exclusions
 Naming, ranking, comparing, or recommending specific AI models or model vendors; permitting team-wide rollout before Stage 3 `rapid-daci-decision-roles` and `boss-agreement-kit` Owner Mandate lock; presenting this guideline as binding legal advice without Legal/Security review; allowing Red-tier PII or confidential data into public/consumer AI tiers; auditing external AI-vendor quotes or contracts (belongs to C9); writing text-style or editing rules inside Stage 2 (belongs to Stage 4 `ai-output-quality-and-voice-control`); inventing statutory citations or company policy approvals.
@@ -108,7 +108,7 @@ Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), �
 
 ## F9 Internal self-check gate
 Before delivery, verify against F3, F4 (AG1 to AG7), F5, F6, F8, D-sweep, and Delivered-Sheet Gate. Record the check in the working record (never in reader output).
-- Terminal PNG image gate: the filled visual summary card has been rendered as a PNG file, exists on disk, and passed visual inspection (readable Japanese text, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, single `#C62128` accent, resolved facts and next actions only). If PNG rendering fails, stop and report `BLOCKED/INCOMPLETE`.
+- Terminal output check (Dual-Mode): the verified corporate AI marketing guideline document is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual summary card is requested and rendering is available, verify readability, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
 
 ## F10 Test hooks
 - T1 (Missing Stage 1 clearance): Requester asks for guidelines after Stage 1 issued `HOLD / NO-GO` -> Field 1 halts and returns to `marketing-ai-adoption-readiness`.
@@ -130,7 +130,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 5. Write the tool-agnostic security vetting checklist and C10 incident escalation path (Field 5).
 6. Lock the mandatory Stage 3 sign-off gate (`rapid-daci-decision-roles` -> `boss-agreement-kit` -> Owner approval -> `decision-journal-and-kill-criteria`) (Field 6).
 7. Embed the standing weekly Living-Chain Refresh Protocol with explicit trigger thresholds and zero-winging rule (Field 7).
-8. Emit the Stage 2 handoff contract, boss-ready line, and next action (Field 8); run F4 self-check (AG1 to AG7), verify zero model/vendor names, render and visually verify the terminal PNG summary card, and deliver in F8 layers.
+8. Emit the Stage 2 handoff contract, boss-ready line, and next action (Field 8); run F4 self-check (AG1 to AG7), verify zero model/vendor names, deliver the copy-pasteable Japanese Markdown record (render and visually verify the optional PNG summary card only when requested), and deliver in F8 layers.
 
 ## Elements
 1. Scope and permitted vs. prohibited use tiers
@@ -143,19 +143,23 @@ Every change is a new version saved beside the old, never shorter than the versi
 8. Handoff contract, boss-ready line, and next action
 
 ## Changelog
+- v1.0.3 (2026-12-28, BC-R3-001): Switched the operational shared-check slugs in the weekly Living-Chain Refresh Protocol (L69, L88) from `fact-checking-je` / `line-editing-je` to the canonical native Japanese QA slugs `fact-checking-ja` / `line-editing-ja`. `-je` stays scoped to English written by Japanese writers. Merge dependency: `feat/ja-writing-and-voice-skills-20261228` (`cd522970`), which carries `line-editing-ja` / `fact-checking-ja` v1.0.1, merges into main first. Earlier changelog entries below are kept as history.
+- v1.0.1 (2026-12-28, UX-C12-02): Converted terminal PNG hard gate to dual-mode (copy-pasteable Japanese Markdown default + optional PNG); aligned canonical Stage 5 slugs (`line-editing-je`, `fact-checking-je`); added 3-4 plain-Japanese questions/turn cap and Stage 1 Provisional Skeleton passthrough.
+- v1.0.2 (2026-12-28, BC-R2-003): Marked the terminal PNG optional in AG7 and Procedure step 8 (copy-pasteable Japanese Markdown record is the default).
 - v1.0.0 (2026-12-28): Initial production release for Chain C12 Stage 2 (`SK-AI-002`). Built strictly model-agnostic and tool-agnostic with Green/Amber/Red data tiers, Japanese statutory/platform disclosure wiring, mandatory Stage 3 Owner Mandate lock, and standing weekly Living-Chain Refresh Protocol.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `corporate-ai-marketing-guidelines` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
+- **Default (Text-First Corporate Mode):** A run of `corporate-ai-marketing-guidelines` is **complete** once the structured Japanese guideline and governance tables (including any `PROVISIONAL SKELETON` banner and `[REVIEWER PLACEHOLDER]` carried from Stage 1) are delivered in copy-pasteable Japanese Markdown ready for ringi/document paste. Cap interactive intake at 3-4 plain-Japanese questions per turn.
+- **Optional PNG Export:** Render the 1-page visual-summary card (`PNG`) only when requested for slides and image rendering is available in the runtime. Never block guideline drafting on PNG generation.
 
 **Template status:** Render a structured 1-page visual-summary card (`PNG`) showing the Green/Amber/Red data tiers, top non-negotiable red lines, Stage 3 sign-off gate owners, and concrete next actions (resolved facts and explicit next actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core governance verdict or red-line boundary.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

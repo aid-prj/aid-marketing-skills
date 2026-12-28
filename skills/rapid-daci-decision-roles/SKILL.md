@@ -1,14 +1,14 @@
 ---
 name: rapid-daci-decision-roles
-legacy_id: FW-DM-014
-version: "0.1.4"
+legacy_id: rapid-daci-decision-roles
+version: "0.1.5"
 description: "Assign who recommends, agrees, gives input, decides and carries out one decision, with RAPID (Rogers and Blenko) or DACI. Use when a decision is stuck or nobody knows who decides."
 ---
 
 # RAPID / DACI decision roles
 
 ## F1 Header block
-FW ID: FW-DM-014 | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-DM-014 Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
+Skill slug: rapid-daci-decision-roles | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: rapid-daci-decision-roles Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a role assignment for one decision under one of the two frameworks, specified at F3. The Master limits the frameworks to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the role checks and role filling steps the frameworks themselves call for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
@@ -58,7 +58,7 @@ Exclusions are surfaced early: what the framework says not to do for this case a
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+- Terminal output check (Dual-Mode): the filled RAPID/DACI role assignment is delivered as copy-pasteable Japanese Markdown (default completion gate). When a PNG framework image is also requested and rendering is available, verify readability, zero clipping/overlap, white background `#FFFFFF`, `#111111` text, and single `#C62128` red accent.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.
@@ -76,12 +76,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides).
+- v0.1.5 (2026-12-28, UX-C10-04): Converted terminal PNG hard gate to dual-mode (copy-pasteable Japanese Markdown default + optional PNG); added plain-Japanese first-use executive role glosses in reader guidance; scrubbed legacy internal code.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-014` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+**DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
+- **Default (Text-First Corporate Mode):** A run of `rapid-daci-decision-roles` is **complete** once the filled RAPID or DACI role assignment table is delivered in copy-pasteable Japanese Markdown. In Japanese executive briefings (e.g., Chain 10 crisis governance), provide plain-Japanese first-use role glosses in the chartered plain block (Driver = 推進責任者, Approver = 最終承認者, Contributor = 情報・専門提供者, Informed = 結果共有先; Recommend = 提案者, Agree = 必須同意者, Perform = 実行者, Input = 意見提供者, Decide = 最終決定者) while keeping pure framework sheets faithful to published bare labels.
+- **Optional PNG Export:** Render the filled framework template below as a `PNG` image file only when requested for presentation slides and rendering is available in the runtime. Never block urgent decisions on PNG rendering.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** RAPID / DACI (decision roles) / RAPID／DACI（決める役割）
@@ -94,7 +96,7 @@ A run of `FW-DM-014` is **NOT complete** until the filled framework template bel
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
