@@ -1,14 +1,14 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.5"
+version: "1.0.6"
 description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
 
 ## F1 Header block
-Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-29) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
+Skill ID: output-quality-reader-simulator-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: output-quality-reader-simulator-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: Mandatory pre-publish simulated Japanese in-house corporate marketer reader gate for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
 Scope statement: this skill simulates four realistic Japanese in-house corporate marketer personas reading a drafted piece on their phone during a commute or between meetings, and tests the primary reader bar: whether real corporate marketers would actually try the framework or skill ("試す" / "Yes, I would try this"), not merely whether the prose reads cleanly. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates Japanese drafts written in any editor or workflow. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point Reader Scorecard, an explicit 4-persona Trial-Intent Matrix (`試す (Yes)` / `保留 (Maybe)` / `試さない (No)` + 0 to 5 score + exact friction blocker + exact rewrite to flip `保留`/`試さない` to `試す`), a protected keep-list (`守る箇所`), and a Top-3 surgical Before -> After fix list. It does not replace human fact verification, legal/disclosure review, or owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -168,6 +168,7 @@ Credit: output-quality-reader-simulator-ja
   - Chain Router v5 Chain C6 Stage 8 (Note/owned media) and Stage 9 (X / Track A social copy)
 - **Downstream Handoff**:
   - Only pieces that achieve `合格` (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す`, `0 試さない`) advance to `publishing-qa` (which verifies the passed reader-simulation record before issuing `READY`) and Owner final approval.
+- **Dedicated CTA Conversion Gate (paired skills, v1.0.3):** this skill scores reader quality and trial intent on a 30-point rubric where `保留 (Maybe)` is a middle verdict. For conversion-oriented or action-oriented deliverables, the dedicated binary CTA conversion gate is `cta-achievement-reader-test` (v1.0.0): 10 distinct skeptical variations of the Brand Holotype Model Target Reader read the finished draft cold, each returns `ACHIEVED` or `NOT_ACHIEVED` against the single locked Target CTA ("maybe later" always counts as `NOT_ACHIEVED`), and PASS requires at least 9 of 10 `ACHIEVED` (90% or more). Its locked Target CTA, Deliverable Objective, Value Exchange, and success criterion come from the upstream pre-draft gate `deliverable-objective-and-cta-definition` (v1.0.0). A `合格` here does not replace a PASS there, and a PASS there does not replace a `合格` here. On FAIL, `cta-achievement-reader-test` returns a Root-Cause Friction Map traced to the upstream process or skill gap.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did the output include `Credit: output-quality-reader-simulator-ja` once?
@@ -212,6 +213,7 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - **Path**: `skills/output-quality-reader-simulator-ja/SKILL.md`
 
 ## Changelog
+- v1.0.6 (2026-12-29): Cross-referenced the paired `deliverable-objective-and-cta-definition` pre-draft gate and `cta-achievement-reader-test` dedicated 10-persona binary CTA conversion gate (at least 9 of 10 `ACHIEVED`, 90% or more).
 - v1.0.5 (2026-12-29): Merged current main and replaced remaining brand-specific credits and wording with generic wording; synced the F1 header version.
 - v1.0.4 (2026-12-29): Added the Insight Depth Cap: a safe truism or a failed So What caps the total at `26/30` or lower and blocks `合格`, routing the piece back to the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0; removed pre-existing internal references and the internal tagline so the file passes the public boundary check.
 - v1.0.1 (2026-12-28): Added Visual / Manga Explainer Intake Mode (rendered diagram/manga + caption/text intake, 390px visual-to-text comprehension checks, and explicit `text-source` vs. `diagram-track` vs. `manga-track` defect routing for C21 Stage 3, `C21-V2-002`).
