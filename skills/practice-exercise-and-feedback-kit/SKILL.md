@@ -1,7 +1,7 @@
 ---
 name: practice-exercise-and-feedback-kit
 legacy_id: practice-exercise-and-feedback-kit
-version: "1.0.0"
+version: "1.0.1"
 description: "Creates hands-on marketing training exercises, worked model answers, 4-level scoring rubrics, and structured facilitator feedback templates anchored to real corporate brand scenarios in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Creates hands-on marketing training exercises, worked model answer
 ## F1 Header block
 - **Skill**: Practice Exercise and Feedback Kit (実務演習ワーク・模範解答・評価ルーブリック設計キット)
 - **Canonical slug**: `practice-exercise-and-feedback-kit`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 3)
 - **Target user**: Japanese in-house marketing managers, internal trainers, and L&D program designers.
 - **Core deliverable**: Ensure internal training sessions produce measurable skill gains through realistic exercises, clear grading criteria, and consistent human facilitator feedback.
@@ -48,7 +48,8 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `capability-curriculum-design`, `marketer-development-plan`
-- **Outbound to**: `marketer-development-plan`, `capability-curriculum-design`, `presenting-results`
+- **Outbound to**: `marketer-development-plan`, `capability-curriculum-design`, `presenting-results`, `training-subsidy-document-checklist`
+- **Revision loop stop rule**: Limit revision loops with `capability-curriculum-design` and `marketer-development-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -57,7 +58,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: practice-exercise-and-feedback-kit
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -118,6 +119,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

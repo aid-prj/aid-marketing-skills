@@ -1,7 +1,7 @@
 ---
 name: employee-narrative-interview-and-credo
 legacy_id: employee-narrative-interview-and-credo
-version: "1.0.0"
+version: "1.0.1"
 description: "Provides a structured employee narrative interview guide, synthesis framework, department-mission linkage table, and actionable credo draft (with concrete Do/Don't behaviors) so employees can express the brand in their own words."
 ---
 
@@ -10,7 +10,7 @@ description: "Provides a structured employee narrative interview guide, synthesi
 ## F1 Header block
 - **Skill**: Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)
 - **Canonical slug**: `employee-narrative-interview-and-credo`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 4)
 - **Target user**: Japanese in-house corporate marketers, internal branding leads, and HR/communications partners.
 - **Core deliverable**: Translate abstract brand purpose into authentic employee narratives, department-level missions, and observable daily behaviors (credo).
@@ -48,8 +48,9 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実インタビュー前の仮説項目を明示し、`purpose-penetration-program-design` および `brand-holotype`（アウター整合確認）への引き継ぎブロックを出力。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `stakeholder-workshop-design-kit`, `brand-purpose-and-vision-design`, `purpose-statement-validity-check`
-- **Outbound to**: `purpose-penetration-program-design`, `internal-brand-penetration-measurement`, `brand-holotype`, `corporate-managing-up-and-alignment`
+- **Inbound from**: `stakeholder-workshop-design-kit`, `brand-purpose-and-vision-design`, `purpose-statement-validity-check`, `employer-brand-and-recruiting-story`
+- **Outbound to**: `purpose-penetration-program-design`, `internal-brand-penetration-measurement`, `brand-holotype`, `corporate-managing-up-and-alignment`, `employer-brand-and-recruiting-story`
+- **Revision loop stop rule**: Limit revision loops with `employer-brand-and-recruiting-story` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -58,7 +59,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: employee-narrative-interview-and-credo
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -119,6 +120,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

@@ -1,7 +1,7 @@
 ---
 name: brief-response-proposal-practice
 legacy_id: brief-response-proposal-practice
-version: "1.0.0"
+version: "1.0.1"
 description: "Provides a hands-on practice kit for writing crystal-clear 1-page marketing briefs and rigorously evaluating/refining strategic proposal responses using a structured Brief Rubric, Proposal Critique Scorecard, and Red-Team Drills in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Provides a hands-on practice kit for writing crystal-clear 1-page 
 ## F1 Header block
 - **Skill**: Brief Response and Proposal Practice (マーケティング・ブリーフ作成＆提案評価実践ドリル)
 - **Canonical slug**: `brief-response-proposal-practice`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4d)
 - **Target user**: Japanese in-house marketers, brand managers, marketing team leads, and training cohorts practicing briefing and proposal review.
 - **Core deliverable**: Build repeatable muscle memory for writing unambiguous marketing briefs and giving sharp, constructive, logic-based feedback on proposals.
@@ -47,7 +47,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実務提案を経営合意資料へ仕上げる場合は `one-page-memo`・`corporate-slide-deck-architecture-and-design`・`readable-slide-design-check` へ渡す引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `agency-upstream-capability-curriculum`, `capability-curriculum-design`, `account-planning`
+- **Inbound from**: `agency-upstream-capability-curriculum`, `capability-curriculum-design`, `account-planning`, `brand-management-skill-transfer-plan`
 - **Outbound to**: `one-page-memo`, `corporate-slide-deck-architecture-and-design`, `readable-slide-design-check`, `boss-agreement-kit`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
@@ -57,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: brief-response-proposal-practice
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -118,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

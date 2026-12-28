@@ -1,7 +1,7 @@
 ---
 name: employer-brand-and-recruiting-story
 legacy_id: employer-brand-and-recruiting-story
-version: "1.0.0"
+version: "1.0.1"
 description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Equips corporate marketing and HR teams to build empathy-based rec
 ## F1 Header block
 - **Skill**: Employer Brand and Recruiting Story (共感採用ブランディング・採用ストーリー設計モジュール)
 - **Canonical slug**: `employer-brand-and-recruiting-story`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4a) / C13-HR Bridge
 - **Target user**: Japanese in-house corporate marketers, recruiting PR leads, HR/employer-branding teams, and internal training participants.
 - **Core deliverable**: Help companies attract candidates who genuinely resonate with their purpose and work reality rather than competing purely on generic job-board slogans.
@@ -48,6 +48,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `capability-curriculum-design`, `brand-purpose-and-vision-design`, `employee-narrative-interview-and-credo`
 - **Outbound to**: `corporate-slide-deck-architecture-and-design`, `sns-pr-program-design`, `employee-narrative-interview-and-credo`, `one-page-memo`
+- **Revision loop stop rule**: Limit revision loops with `employee-narrative-interview-and-credo` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -56,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: employer-brand-and-recruiting-story
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -117,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

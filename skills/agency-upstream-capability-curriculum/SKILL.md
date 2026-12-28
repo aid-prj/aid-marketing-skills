@@ -1,7 +1,7 @@
 ---
 name: agency-upstream-capability-curriculum
 legacy_id: agency-upstream-capability-curriculum
-version: "1.0.0"
+version: "1.0.1"
 description: "Trains in-house corporate marketers (and co-working partner teams) to move upstream from tactical order-taking to business-problem framing, Brand Holotype Model alignment, strategic proposal evaluation, and shared brand-equity stewardship in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Trains in-house corporate marketers (and co-working partner teams)
 ## F1 Header block
 - **Skill**: Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)
 - **Canonical slug**: `agency-upstream-capability-curriculum`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4c) / C9 Adjacent
 - **Target user**: Japanese in-house marketing managers, brand managers working with external agencies, and L&D owners building partner-management capability.
 - **Core deliverable**: Elevate how in-house marketing teams brief, challenge, and co-create with external agencies and production partners so partner spend produces strategic growth instead of fragmented tactics.
@@ -50,6 +50,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `capability-curriculum-design`, `brand-management-skill-transfer-plan`, `marketing-capability-maturity-assessment`
 - **Outbound to**: `brief-response-proposal-practice`, `brand-management-skill-transfer-plan`, `account-planning`, `boss-agreement-kit`
+- **Revision loop stop rule**: Limit revision loops with `brand-management-skill-transfer-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -58,7 +59,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: agency-upstream-capability-curriculum
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -119,6 +120,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

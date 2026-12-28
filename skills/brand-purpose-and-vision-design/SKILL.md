@@ -1,7 +1,7 @@
 ---
 name: brand-purpose-and-vision-design
 legacy_id: brand-purpose-and-vision-design
-version: "1.0.0"
+version: "1.0.1"
 description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft 3 differentiated Brand Purpose and Vision options in plain Japanese Markdown with Provisional Estimate Mode fallback."
 ---
 
@@ -10,7 +10,7 @@ description: "Reinterprets an organization's past heritage, present buried stren
 ## F1 Header block
 - **Skill**: Brand Purpose and Vision Design (ブランドパーパス・ビジョン設計)
 - **Canonical slug**: `brand-purpose-and-vision-design`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 2a) / C2 Corporate Branch
 - **Target user**: Japanese in-house corporate marketers, brand leads, corporate planning teams, and executive sponsors.
 - **Core deliverable**: Articulate a credible, distinctive, decision-ready Brand Purpose and Vision grounded in organizational heritage, real strengths, and stakeholder value.
@@ -46,8 +46,9 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `purpose-statement-validity-check`（妥当性検証ゲート）への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `internal-brand-alignment-diagnosis`, `corporate-marketing-intake`, `brand-holotype`, `brand-ideals`
-- **Outbound to**: `purpose-statement-validity-check`, `stakeholder-workshop-design-kit`, `employee-narrative-interview-and-credo`, `boss-agreement-kit`, `brand-holotype`
+- **Inbound from**: `internal-brand-alignment-diagnosis`, `corporate-marketing-intake`, `brand-holotype`, `brand-ideals`, `purpose-statement-validity-check`
+- **Outbound to**: `purpose-statement-validity-check`, `stakeholder-workshop-design-kit`, `employee-narrative-interview-and-credo`, `boss-agreement-kit`, `brand-holotype`, `employer-brand-and-recruiting-story`
+- **Revision loop stop rule**: Limit revision loops with `purpose-statement-validity-check` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -56,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: brand-purpose-and-vision-design
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -119,6 +120,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

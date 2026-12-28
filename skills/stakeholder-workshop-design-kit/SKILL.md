@@ -1,7 +1,7 @@
 ---
 name: stakeholder-workshop-design-kit
 legacy_id: stakeholder-workshop-design-kit
-version: "1.0.0"
+version: "1.0.1"
 description: "Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts, and post-session synthesis templates) in copy-pasteable Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Builds a complete human-facilitated internal brand/purpose worksho
 ## F1 Header block
 - **Skill**: Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)
 - **Canonical slug**: `stakeholder-workshop-design-kit`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 3)
 - **Target user**: Japanese in-house corporate marketers, brand project leads, and internal workshop facilitators.
 - **Core deliverable**: Equip corporate marketers to run high-trust, decision-producing cross-departmental brand alignment workshops while keeping live facilitation human-led.
@@ -57,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: stakeholder-workshop-design-kit
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -93,7 +93,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## F10 Test hooks
 1. Human-boundary check: Must explicitly state live facilitation stays human-led.
-2. Tool-neutral check: Zero named whiteboard/video tools (no Miro, Zoom, Teams, FigJam lock-in).
+2. Tool-neutral check: Zero named whiteboard/video tools (no named whiteboard or video-conferencing SaaS lock-in).
 3. Time-math check: Minute-by-minute agenda durations must sum accurately to the requested session length.
 
 ## F11 No leakage
@@ -121,6 +121,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: replaced the F10 tool-neutral parenthetical with generic category text (W6-V1-001).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

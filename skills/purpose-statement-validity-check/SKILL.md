@@ -1,7 +1,7 @@
 ---
 name: purpose-statement-validity-check
 legacy_id: purpose-statement-validity-check
-version: "1.0.0"
+version: "1.0.1"
 description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee translatability, observable stakeholder value, and plain language. Outputs actionable rewrites in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stre
 ## F1 Header block
 - **Skill**: Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)
 - **Canonical slug**: `purpose-statement-validity-check`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 2b)
 - **Target user**: Japanese in-house corporate marketers, brand managers, corporate planning leads, and executives reviewing draft purpose statements.
 - **Core deliverable**: Prevent vague, interchangeable corporate slogans from advancing into workshops or company-wide rollouts by applying a rigorous 6-axis validity gate.
@@ -55,6 +55,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `brand-purpose-and-vision-design`, `brand-ideals`, `corporate-marketing-intake`
 - **Outbound to**: `stakeholder-workshop-design-kit`, `employee-narrative-interview-and-credo`, `brand-purpose-and-vision-design`, `boss-agreement-kit`, `corporate-slide-deck-architecture-and-design`
+- **Revision loop stop rule**: Limit revision loops with `brand-purpose-and-vision-design` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -63,7 +64,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: purpose-statement-validity-check
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -125,6 +126,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

@@ -1,7 +1,7 @@
 ---
 name: marketer-development-plan
 legacy_id: marketer-development-plan
-version: "1.0.0"
+version: "1.0.1"
 description: "Builds a practical role-based competency matrix, 90-day and 6-month OJT development milestones, and manager coaching cadence for Japanese corporate marketing teams, linking cleanly into C15 training curricula."
 ---
 
@@ -10,7 +10,7 @@ description: "Builds a practical role-based competency matrix, 90-day and 6-mont
 ## F1 Header block
 - **Skill**: Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)
 - **Canonical slug**: `marketer-development-plan`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 5)
 - **Target user**: Japanese in-house marketing managers, team leads, HR/L&D partners, and solo marketers planning their own upskilling.
 - **Core deliverable**: Grow in-house marketers systematically through real-work OJT and targeted skill milestones rather than ad-hoc seminar attendance.
@@ -46,8 +46,9 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 体系的な研修設計が必要な項目を `capability-curriculum-design`（C15）および `practice-exercise-and-feedback-kit` へ渡す引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `marketing-capability-maturity-assessment`, `brand-management-role-and-process-design`, `marketing-organization-operating-model-design`
-- **Outbound to**: `capability-curriculum-design`, `practice-exercise-and-feedback-kit`, `brand-management-skill-transfer-plan`, `boss-agreement-kit`
+- **Inbound from**: `marketing-capability-maturity-assessment`, `brand-management-role-and-process-design`, `marketing-organization-operating-model-design`, `practice-exercise-and-feedback-kit`
+- **Outbound to**: `capability-curriculum-design`, `practice-exercise-and-feedback-kit`, `brand-management-skill-transfer-plan`, `boss-agreement-kit`, `training-subsidy-document-checklist`
+- **Revision loop stop rule**: Limit revision loops with `practice-exercise-and-feedback-kit` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -56,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: marketer-development-plan
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -117,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆C15ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

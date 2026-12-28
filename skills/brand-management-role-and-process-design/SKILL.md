@@ -1,7 +1,7 @@
 ---
 name: brand-management-role-and-process-design
 legacy_id: brand-management-role-and-process-design
-version: "1.0.0"
+version: "1.0.1"
 description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Defines the in-house Brand Manager role charter, annual brand plan
 ## F1 Header block
 - **Skill**: Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)
 - **Canonical slug**: `brand-management-role-and-process-design`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 3)
 - **Target user**: Japanese in-house marketing heads, brand managers, and companies introducing formal brand management for the first time.
 - **Core deliverable**: Institutionalize repeatable brand management so brand strategy survives personnel rotations and moves from ad-hoc campaigns to disciplined annual cycles.
@@ -49,7 +49,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `marketing-organization-operating-model-design`, `marketing-capability-maturity-assessment`, `brand-holotype`
-- **Outbound to**: `brand-holotype`, `perception-flow`, `marketing-leader-advisory-brief`, `marketer-development-plan`, `decision-journal-and-kill-criteria`
+- **Outbound to**: `brand-holotype`, `perception-flow`, `marketing-leader-advisory-brief`, `marketer-development-plan`, `decision-journal-and-kill-criteria`, `brand-management-skill-transfer-plan`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -58,7 +58,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: brand-management-role-and-process-design
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -120,6 +120,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

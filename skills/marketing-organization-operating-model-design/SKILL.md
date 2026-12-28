@@ -1,7 +1,7 @@
 ---
 name: marketing-organization-operating-model-design
 legacy_id: marketing-organization-operating-model-design
-version: "1.0.0"
+version: "1.0.1"
 description: "Designs an in-house marketing operating model covering structure options, role boundaries, decision rights, cross-functional interfaces (sales, product, research, executives), and investment-based budget governance in copy-pasteable Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Designs an in-house marketing operating model covering structure o
 ## F1 Header block
 - **Skill**: Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)
 - **Canonical slug**: `marketing-organization-operating-model-design`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 2)
 - **Target user**: Japanese in-house marketing heads, division directors, corporate planning teams, and executives launching or restructuring a marketing department.
 - **Core deliverable**: Turn an ad-hoc or newly formed marketing team into a clear, decision-capable organization with explicit interfaces and investment discipline.
@@ -50,7 +50,7 @@ Produce the following 6 copy-pasteable Japanese Markdown sections:
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `marketing-capability-maturity-assessment`, `corporate-marketing-intake`, `solo-marketer-capacity-triage`, `mckinsey-7s`
-- **Outbound to**: `brand-management-role-and-process-design`, `sales-marketing-handoff-alignment`, `rapid-daci-decision-roles`, `boss-agreement-kit`, `corporate-slide-deck-architecture-and-design`
+- **Outbound to**: `brand-management-role-and-process-design`, `sales-marketing-handoff-alignment`, `rapid-daci-decision-roles`, `boss-agreement-kit`, `corporate-slide-deck-architecture-and-design`, `marketer-development-plan`, `marketing-leader-advisory-brief`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -59,7 +59,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: marketing-organization-operating-model-design
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -122,6 +122,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

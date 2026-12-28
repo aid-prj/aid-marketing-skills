@@ -1,7 +1,7 @@
 ---
 name: brand-management-skill-transfer-plan
 legacy_id: brand-management-skill-transfer-plan
-version: "1.0.0"
+version: "1.0.1"
 description: "Structures a phased capability-transfer plan so an in-house corporate team transitions from external-partner dependence to owning and operating brand definition (Brand Holotype Model) and activity blueprints autonomously in Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Structures a phased capability-transfer plan so an in-house corpor
 ## F1 Header block
 - **Skill**: Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)
 - **Canonical slug**: `brand-management-skill-transfer-plan`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 5b)
 - **Target user**: Japanese in-house marketing heads, brand managers, and teams moving from external consulting/agency reliance to self-sufficient brand operation.
 - **Core deliverable**: Prevent brand strategy from staying locked inside external partner slide decks by sequencing clear shadowing, co-piloting, and solo-ownership gates.
@@ -47,8 +47,9 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `capability-curriculum-design`・`agency-upstream-capability-curriculum`・`boss-agreement-kit` への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `brand-management-role-and-process-design`, `marketer-development-plan`, `brand-holotype`
+- **Inbound from**: `brand-management-role-and-process-design`, `marketer-development-plan`, `brand-holotype`, `agency-upstream-capability-curriculum`
 - **Outbound to**: `capability-curriculum-design`, `agency-upstream-capability-curriculum`, `brief-response-proposal-practice`, `boss-agreement-kit`
+- **Revision loop stop rule**: Limit revision loops with `agency-upstream-capability-curriculum` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -57,7 +58,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: brand-management-skill-transfer-plan
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -118,6 +119,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

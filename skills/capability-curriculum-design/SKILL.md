@@ -1,7 +1,7 @@
 ---
 name: capability-curriculum-design
 legacy_id: capability-curriculum-design
-version: "1.0.0"
+version: "1.0.1"
 description: "Architects a multi-phase corporate marketing and new-business capability training curriculum (learning outcomes, session syllabus, applied capstone on the company's own brand, and human-led delivery plan) in copy-pasteable Japanese Markdown."
 ---
 
@@ -10,8 +10,8 @@ description: "Architects a multi-phase corporate marketing and new-business capa
 ## F1 Header block
 - **Skill**: Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)
 - **Canonical slug**: `capability-curriculum-design`
-- **Version**: `1.0.0`
-- **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 2)
+- **Version**: `1.0.1`
+- **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 2; shares Stage 1 entry marketing-capability-maturity-assessment with C14)
 - **Target user**: Japanese in-house marketing leaders, HR/L&D program owners, and corporate transformation leads.
 - **Core deliverable**: Design practical, business-linked internal training programs where participants apply strategy frameworks directly to their own company's brand or new-business theme.
 - **Runtime posture**: Strictly model-agnostic and tool-agnostic. Copy-pasteable Japanese Markdown is the default output; optional visual/slide rendering is never a blocking gate.
@@ -45,8 +45,9 @@ Produce the following 6 copy-pasteable Japanese Markdown sections:
 6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `practice-exercise-and-feedback-kit`（演習・採点ルーブリック作成）および `training-subsidy-document-checklist`（助成金書類準備、必要時）への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `marketing-capability-maturity-assessment`, `marketer-development-plan`, `corporate-marketing-intake`
-- **Outbound to**: `practice-exercise-and-feedback-kit`, `employer-brand-and-recruiting-story`, `sns-pr-program-design`, `agency-upstream-capability-curriculum`, `training-subsidy-document-checklist`
+- **Inbound from**: `marketing-capability-maturity-assessment`, `marketer-development-plan`, `corporate-marketing-intake`, `brand-management-skill-transfer-plan`, `practice-exercise-and-feedback-kit`, `training-subsidy-document-checklist`
+- **Outbound to**: `practice-exercise-and-feedback-kit`, `employer-brand-and-recruiting-story`, `sns-pr-program-design`, `agency-upstream-capability-curriculum`, `training-subsidy-document-checklist`, `brief-response-proposal-practice`
+- **Revision loop stop rule**: Limit revision loops with `practice-exercise-and-feedback-kit` and `training-subsidy-document-checklist` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -55,7 +56,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: capability-curriculum-design
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -117,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: noted that C15 shares Stage 1 entry `marketing-capability-maturity-assessment` with C14 (W6-V2-001); synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

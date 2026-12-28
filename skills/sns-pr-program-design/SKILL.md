@@ -1,7 +1,7 @@
 ---
 name: sns-pr-program-design
 legacy_id: sns-pr-program-design
-version: "1.0.0"
+version: "1.0.1"
 description: "Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week test-marketing playbook in tool-agnostic Japanese Markdown."
 ---
 
@@ -10,7 +10,7 @@ description: "Guides corporate teams to design results-oriented SNS and PR progr
 ## F1 Header block
 - **Skill**: SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)
 - **Canonical slug**: `sns-pr-program-design`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4b) / C5-C6 Bridge
 - **Target user**: Japanese in-house corporate SNS/PR leads, brand marketers, and internal DX/marketing training cohorts.
 - **Core deliverable**: Transform aimless corporate social media posting into a disciplined, brand-aligned SNS PR program with testable hypotheses and measurable business links.
@@ -47,7 +47,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 具体的な投稿制作へ進む場合は `social-execution-packet-spec`・`social-native-post-and-caption-writing`・`social-image-and-carousel-packet`・`short-form-vertical-video-packet` へ接続する引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `capability-curriculum-design`, `brand-holotype`, `corporate-marketing-intake`
+- **Inbound from**: `capability-curriculum-design`, `brand-holotype`, `corporate-marketing-intake`, `employer-brand-and-recruiting-story`
 - **Outbound to**: `social-execution-packet-spec`, `social-native-post-and-caption-writing`, `social-image-and-carousel-packet`, `short-form-vertical-video-packet`, `presenting-results`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
@@ -57,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: sns-pr-program-design
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -118,6 +118,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆実行スキル群へのハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

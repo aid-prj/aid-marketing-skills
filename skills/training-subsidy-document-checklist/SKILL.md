@@ -1,7 +1,7 @@
 ---
 name: training-subsidy-document-checklist
 legacy_id: training-subsidy-document-checklist
-version: "1.0.0"
+version: "1.0.1"
 description: "Prepares an internal administrative document checklist and HR/finance handoff pack for corporate training and reskilling subsidy preparation (curriculum alignment evidence, attendance/outcome logs, schedule proofs), explicitly stating official eligibility verification and filing stay human."
 ---
 
@@ -10,7 +10,7 @@ description: "Prepares an internal administrative document checklist and HR/fina
 ## F1 Header block
 - **Skill**: Training Subsidy Document Checklist (社内研修・リスキリング助成金 準備書類チェックリスト)
 - **Canonical slug**: `training-subsidy-document-checklist`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 5)
 - **Target user**: Japanese in-house marketing program owners, HR/L&D administrators, and corporate planning staff coordinating training documentation.
 - **Core deliverable**: Prevent missed deadlines and incomplete internal records when corporate marketing/L&D teams prepare training programs that HR or labor specialists may submit for public training subsidies.
@@ -48,6 +48,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `capability-curriculum-design`, `practice-exercise-and-feedback-kit`, `marketer-development-plan`
 - **Outbound to**: `boss-agreement-kit`, `one-page-memo`, `capability-curriculum-design`
+- **Revision loop stop rule**: Limit revision loops with `capability-curriculum-design` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -56,7 +57,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: training-subsidy-document-checklist
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -118,6 +119,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

@@ -1,7 +1,7 @@
 ---
 name: marketing-capability-maturity-assessment
 legacy_id: marketing-capability-maturity-assessment
-version: "1.0.0"
+version: "1.0.1"
 description: "Assesses an in-house corporate marketing organization across 6 capability pillars on a 5-level maturity scale, surfacing the top 3 structural bottlenecks and a 90-day capability roadmap in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback."
 ---
 
@@ -10,7 +10,7 @@ description: "Assesses an in-house corporate marketing organization across 6 cap
 ## F1 Header block
 - **Skill**: Marketing Capability Maturity Assessment (マーケティング組織・ケイパビリティ成熟度診断)
 - **Canonical slug**: `marketing-capability-maturity-assessment`
-- **Version**: `1.0.0`
+- **Version**: `1.0.1`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 1) / C15 Entry
 - **Target user**: Japanese in-house marketing heads, newly appointed brand/marketing directors, corporate planning leads, and solo marketers scaling a team.
 - **Core deliverable**: Establish an objective baseline of organizational marketing maturity so leaders know what to fix first before hiring, reorganizing, or buying training.
@@ -52,7 +52,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `front-door-triage`, `corporate-marketing-intake`, `solo-marketer-capacity-triage`
-- **Outbound to**: `marketing-organization-operating-model-design`, `brand-management-role-and-process-design`, `marketer-development-plan`, `capability-curriculum-design`, `one-page-memo`
+- **Outbound to**: `marketing-organization-operating-model-design`, `brand-management-role-and-process-design`, `marketer-development-plan`, `capability-curriculum-design`, `one-page-memo`, `agency-upstream-capability-curriculum`, `marketing-leader-advisory-brief`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 ### 4. Optional Collapsible Metadata Footer
@@ -61,7 +61,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
 - skill: marketing-capability-maturity-assessment
-- version: 1.0.0
+- version: 1.0.1
 - mode: markdown_default
 - human_gate_required: true
 </details>
@@ -122,6 +122,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 仮置き前提台帳＆次工程ハンドオフ
 
 ## Changelog
+- **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）
