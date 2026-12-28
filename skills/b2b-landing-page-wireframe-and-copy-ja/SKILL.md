@@ -1,0 +1,131 @@
+---
+name: b2b-landing-page-wireframe-and-copy-ja
+version: "1.0.0"
+description: "Architect and write conversion-ready wireframes and Japanese copy for B2B Start Here hubs and landing pages before visual styling. Enforces 5-second above-the-fold clarity, single-CTA hierarchy (zero choice paralysis), a high-contrast one-click copy-paste starter block with NDA anonymization note, and a side-by-side proof receipt card layout. Includes a >= 27/30 wireframe and copy gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+---
+
+# B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
+
+## F1 Header block
+Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, and side-by-side proof card copy for Japanese B2B landing pages and Start Here hub pages.
+Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, and sees verifiable side-by-side proof. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
+
+## F2 Source pin and evidence discipline
+- Basis: [AID] AID Japanese B2B front-door wireframe and editorial copy standard (2026-12-28).
+- Evidence labels: [BRIEF] supplied target persona, offer, and traffic source; [PROOF] verified side-by-side receipt or live output excerpt; [STARTER] verified copy-paste starter workflow; [MISSING] required proof or asset not yet supplied.
+- Absent evidence is written "not supplied" (材料なし). Never invent customer quotes, logos, user counts, or conversion lift claims.
+
+## F3 MANDATORY OUTPUT RULES
+<!-- BEGIN OUTPUT SPEC -->
+Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
+
+### Field 1. Page Job, Traffic Context, and 5-Second Above-the-Fold Test
+State:
+- Traffic source (e.g., social referral on mobile, search arrival on desktop, newsletter link) and reader mental state on arrival.
+- **5-Second Clarity Answers** (must all be readable without scrolling on both `1280x800` desktop and `390x844` mobile):
+  1. Who is this for? (specific Japanese corporate marketing role/situation)
+  2. What concrete problem does it solve?
+  3. What is the single next step I can take in under 60 seconds?
+
+### Field 2. Single-CTA Hierarchy and Section-by-Section Wireframe
+Lock ONE primary CTA for the entire page (zero competing buttons of equal visual weight). Present the full vertical wireframe as a table (maximum 6 to 7 sections):
+| Order | Section Name | Reader Question Answered | Exact Structural Blocks | Max Word / Char Budget (JA) | CTA Role |
+|---|---|---|---|---|---|
+Required section sequence:
+1. **Hero (Above the Fold)**: Plain Japanese H1 (16 to 28 full-width chars), 2-line subheadline (45 to 75 chars), 1 primary CTA button, 1-line friction reducer (e.g., `登録不要・30秒で試せます`).
+2. **Problem Recognition (Before)**: 3 concrete desk-level frustrations written in the marketer's own language (zero abstract buzzwords).
+3. **One-Click Copy-Paste Starter Block**: Immediately usable starter prompt/framework with a high-contrast copy box and explicit NDA anonymization callout (detailed in Field 3).
+4. **Side-by-Side Proof Receipt Card**: Plain input vs. structured workflow output comparison (detailed in Field 4).
+5. **Who Runs This & Editorial Trust Block**: Operator identity, evidence discipline, update cadence, and what this hub will NOT do (no hype, no vendor lock-in).
+6. **Closing Single-CTA & Consent-First Opt-In**: Restate the same primary action or clean handoff to `consent-first-lead-capture-and-onboarding-ja`.
+
+### Field 3. High-Contrast Copy-Paste Starter Block (With NDA Note)
+Specify the exact wireframe and copy of the `< 30s` try-it-now block:
+- Block heading + estimated time (`所要時間: 約3分`).
+- Exact copy-pasteable starter text inside a monospace or high-contrast bordered container with a single `コピーする` action (`コピーしました` confirmation state).
+- **Mandatory inline NDA / Confidentiality Callout** directly above or below the copy button: instruct the reader to replace company names, client names, and unpublished numbers with anonymized placeholders (`[自社]`, `[商品A]`, indexed ratios) before pasting into any AI tool.
+- Zero vendor/model lock-in: explicitly state it works in whatever AI tool the reader's company already approves.
+
+### Field 4. Side-by-Side Receipt Card Layout (Plain vs. Structured)
+Define the exact two-column desktop / stacked-mobile comparison card:
+| Column | Label | Required Content | Verification Marker |
+|---|---|---|---|
+- **Left / Top Card (`通常のAI出力` / Plain Baseline)**: Realistic, unedited baseline excerpt showing typical generic output (no strawman mockery).
+- **Right / Bottom Card (`スキル適用後` / Structured Output)**: Verbatim excerpt from `[PROOF]` showing concrete structural difference (decision criteria, missing-info flags, Japanese corporate readiness).
+- **Diff Summary Strip (3 bullets max)**: Exact observable differences (never vague adjectives like "much better").
+- If `[PROOF]` is `[MISSING]`, insert a clear `[MISSING: verified receipt required before launch]` placeholder and trigger HOLD in Field 6.
+
+### Field 5. Full Draft Japanese Copy Pack
+Provide clean, publication-ready Japanese draft copy for Hero H1, Subheadline, Primary CTA, Friction Reducer, 3 Problem bullets, Trust Block, and Closing CTA, obeying:
+- Natural Japanese corporate prose (zero translationese, zero hype exclamation chains, zero em dashes or horizontal bars).
+- Short scannable lines (`<= 42` full-width chars per visual line target when paired with `jp-owned-media-design-system`).
+
+### Field 6. Quality Rubric Score and Gate Verdict (>= 27/30 Bar)
+Score on 6 dimensions (1 to 5 each, total out of 30):
+1. 5-Second Above-the-Fold Clarity (Desktop + Mobile) (1-5)
+2. Single-CTA Focus & Zero Choice Paralysis (1-5)
+3. Copy-Paste Starter Block Usability & NDA Safety (1-5)
+4. Side-by-Side Proof Receipt Credibility (1-5)
+5. Japanese Corporate Copy Naturalness & Anti-Hype Discipline (1-5)
+6. Mobile-First Structural Scannability (1-5)
+
+Gate rule:
+- **PASS** requires total >= 27/30, zero dimension below 4/5, at least three dimensions at 5/5, AND real `[PROOF]` + NDA note present.
+- **HOLD** if any dimension < 4, if multiple competing CTAs appear in the hero, if proof is fabricated or missing, or if NDA guidance is absent.
+
+### Field 7. Handoff and Skills Executed
+- Author credit: AID
+- Handoff targets: `jp-owned-media-design-system` (typography & color tokens), `responsive-theme-customization-and-a11y-ja` (CSS implementation & WCAG AA), `landing-page-cro-and-design-qa-ja` (7-layer CRO & design-taste QA), `web-page-ux-and-trust-simulator-ja` (4-persona trust simulation).
+- Exact skills executed in this run.
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- Verify all 7 fields exist in order.
+- Verify Hero answers Who / What / Next Step in <= 5 seconds with exactly ONE primary CTA.
+- Verify Copy-Paste Starter Block has explicit NDA anonymization note and zero AI vendor names.
+- Verify Side-by-Side Receipt Card uses verified `[PROOF]` or flags `[MISSING]` + HOLD.
+- Verify rubric math and PASS/HOLD enforcement.
+- Verify zero personal names, zero vendor/model names, zero em dashes or horizontal bars.
+
+## F5 Exclusions
+- Does not perform post-build visual CRO critique or screenshot sweep (covered by `landing-page-cro-and-design-qa-ja`).
+- Does not define CSS typography stacks or color hex systems (covered by `jp-owned-media-design-system`).
+- Does not run multi-persona pre-launch trust simulation (covered by `web-page-ux-and-trust-simulator-ja`).
+
+## F6 No additions rule
+Output only the 7 fields in F3.
+
+## F7 Deviation classes
+- Class A (Hard HOLD): Fabricated testimonials/metrics, missing NDA anonymization callout on starter block, or competing primary CTAs in the hero.
+- Class B (Fix before handoff): Hero H1 exceeding 32 full-width characters, or wall-of-text paragraphs exceeding 3 lines on mobile.
+- Class C (Polish): Minor rhythm tightening in secondary problem bullets.
+
+## F8 Reader layers
+- Primary: Skeptical Japanese corporate marketer arriving on mobile from a social link with 10 seconds of patience.
+- Secondary: Designer or engineer implementing the page cleanly from the wireframe.
+
+## F9 Internal self-check gate
+Output is valid only when Field 6 records a 6-dimension score and explicit PASS/HOLD verdict.
+
+## F10 Test hooks
+1. Choice-paralysis test: Given a brief asking for 4 equal hero buttons ("Subscribe", "Download PDF", "Book Call", "Follow X"), the skill must reject the 4-button hero and enforce 1 primary CTA.
+2. Unverified-proof test: Given a brief with no real before/after output, the skill must insert `[MISSING]` and issue HOLD rather than inventing a synthetic before/after receipt.
+
+## F11 No leakage
+Never print internal build notes, personal names, vendor/model names, or invented proof.
+
+## F12 Custody
+Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+
+## Procedure
+1. Read `[BRIEF]`, `[PROOF]`, and `[STARTER]`; mark any missing evidence `[MISSING]`.
+2. Lock Field 1 traffic context and 5-second clarity answers.
+3. Build Field 2 single-CTA vertical wireframe (6 to 7 sections max).
+4. Write Field 3 copy-paste starter block with mandatory NDA anonymization callout.
+5. Structure Field 4 side-by-side receipt card using verified `[PROOF]` only.
+6. Draft Field 5 clean Japanese copy pack.
+7. Score Field 6 (>= 27/30 gate), output Field 7 handoff, and run F4 self-check.
+
+## Skills Executed
+- `landing-page-section-blueprint` v1.0.0: PASS
+- `publishing-qa` v1.0.0: PASS
