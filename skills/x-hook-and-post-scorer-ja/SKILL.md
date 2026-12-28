@@ -26,7 +26,7 @@ Deliver the seven fields in exact order. Every hook and rewritten line must hono
 Field 1. Post intake and channel lock:
 - Record post type (single post, main + self-reply, or multi-post thread), target reader (Japanese in-house corporate marketer at a mid-to-large company), single takeaway, and evidence mode (`With supplied post history` or `Editorial-only fallback`).
 - Confirm every number, case detail, or quoted result in the draft is `[SUPPLIED]` and verified (or explicitly marked as a fictional example `架空の例`). Never invent first-person outcomes or engagement claims.
-- Record the publication week, the Cross-Week Receipt Ledger check for each AI-output receipt, the rendered PNG and text twin for each visual slot (or text-only), and the freshness result for each reused item, per the Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
+- Record the publication week, the Series Receipt Ledger check for every proof point, the rendered PNG and text twin for each visual slot (or text-only), and the freshness result for each reused item, per the Cross-Week Proof, Render, Reader Copy, and Reuse Gates. Also record the `self_reference_policy`, the automated verbatim check results, the comparison across all slots in the packet, and the verified long-form source of each cited receipt.
 
 Field 2. Six non-clickbait Japanese B2B hook variations:
 Generate exactly 6 opening-line candidates (first 1 to 2 lines, `<= 60` full-width characters total so the core tension lands above the mobile fold), one per angle:
@@ -50,32 +50,38 @@ Check every item (`PASS` / `BLOCK`):
 2. **Character and scan budget:** main post fits cleanly within 140 full-width Japanese characters (or explicitly justified long-post budget with short 1 to 2 sentence paragraphs and clear line breaks).
 3. **Zero formatting clutter:** zero markdown bold (`**`), zero decorative emoji spam, zero hashtag stuffing (0 hashtags by default for natural B2B peer tone).
 4. **Voice and tone check:** natural, peer-level Japanese appropriate to the locked brand voice (no condescending lecture tone, no agency-buzzword padding, no robotic polite boilerplate when plain peer tone is locked).
-5. **Cross-week receipt ledger:** every AI-output receipt was checked against the ledger before use and does not repeat verbatim from another week (gate 1 below).
+5. **Series receipt ledger:** the required Series Receipt Ledger was checked before using every proof point, and every use complies with gate 1 below.
 6. **Visual render gate:** every slot that points to a visual has a rendered PNG and its text twin; otherwise the slot is text-only (gate 2 below).
-7. **Reader copy claims and language:** zero unverifiable time claims and zero raw skill slugs in reader copy (gate 3 below).
+7. **Reader copy claims and language:** the pre-flight duration scan ran; zero unverifiable time claims, zero raw skill slugs, and zero internal chain or skill codes in cold reader copy (gate 3 below).
 8. **Reuse freshness:** every reused hook, receipt, template, or post passed the reuse freshness gate (gate 4 below).
+9. **Self-reference policy:** public copy follows the `self_reference_policy` in Brand Voice & House Style (gate 5 below).
+10. **Internal QA leakage:** no internal QA scores or audit numbers in public copy (gate 6 below).
+11. **Verbatim quote integrity:** every verbatim quote or real-output block passed the automated exact-substring check (gate 7 below).
+12. **Distinct slots:** no two slots in the packet duplicate each other in substance or structure (gate 8 below).
+13. **Verified long-form sources:** every receipt cited from a long-form piece comes from an existing verified piece; otherwise stop with `HOLD: Research Required` (gate 9 below).
+14. **Word and character counts:** every stated word or character count matches the actual count (gate 10 below).
 
 Field 4. Six-dimension 30-point post score:
 Score the submitted draft (1 to 5 on each dimension, max 30) with one evidence-backed sentence per score:
 1. **Hook Clarity and Scroll-Stop (1-5):** does line 1 earn a second look from a busy corporate marketer without clickbait?
-2. **Peer Voice and Natural Japanese (1-5):** does it sound like a sharp Japanese practitioner rather than translated English or AI boilerplate?
-3. **Value Density and Concreteness (1-5):** does the post give a concrete mechanism, example, or usable move instead of abstract advice? **Worked Output Proof:** readers need to see the actual result before they can judge whether a method works. Every proof or framework post shows at least one concrete verbatim output excerpt: a real before and after line, or actual system output. **Hard fail:** mark this row `BLOCK` and score 1/5 if a proof or framework post has no such excerpt, including when it offers only an abstract "A beats B" claim or a deferred promise such as "we'll share the logs later" (「ログは後日公開します」). **Cross-Week Proof:** a proof excerpt must also be new to returning readers. **Hard fail:** mark this row `BLOCK` and score 1/5 if an AI-output receipt repeats verbatim from another week or was not checked against the Cross-Week Receipt Ledger (gate 1).
-4. **Structure and Mobile Readability (1-5):** are line breaks, rhythm, and paragraph length effortless on a phone screen? **Anti-Formulaic Structure and Reader Payoff:** readers keep reading when each post adds something new and useful to them. Do not repeat the same mechanical structure across consecutive posts or replies (for example, the same 三つ three-step list each time). Do not frame public posts as inward QA or audit-log reports; public copy delivers a payoff to the reader, not a report on internal process. **Hard fail:** mark this row `BLOCK` and score 1/5 if two consecutive posts or replies use the same mechanical structure, or if any public post reports internal checks, audits, or process instead of giving the reader a payoff.
-5. **Trust, Honesty, and Zero Hype (1-5):** are all claims bounded, verified, and free of exaggerated promises or banned jargon? **Hard fail:** mark this row `BLOCK` and score 1/5 if reader copy contains an unverifiable time claim (for example 「30秒で」) or a raw skill slug (gate 3), or if a reused hook, receipt, template, or post has not passed the reuse freshness check (gate 4).
+2. **Peer Voice and Natural Japanese (1-5):** does it sound like a sharp Japanese practitioner rather than translated English or AI boilerplate? **Hard fail:** mark this row `BLOCK` and score 1/5 if public copy violates the `self_reference_policy` in Brand Voice & House Style (gate 5).
+3. **Value Density and Concreteness (1-5):** does the post give a concrete mechanism, example, or usable move instead of abstract advice? **Worked Output Proof:** readers need to see the actual result before they can judge whether a method works. Every proof or framework post shows at least one concrete verbatim output excerpt: a real before and after line, or actual system output. **Hard fail:** mark this row `BLOCK` and score 1/5 if a proof or framework post has no such excerpt, including when it offers only an abstract "A beats B" claim or a deferred promise such as "we'll share the logs later" (「ログは後日公開します」). **Series Proof:** a proof point reaches the reader only once per series, subject to the exceptions in gate 1. **Hard fail:** mark this row `BLOCK` and score 1/5 if any proof point fails the Series Receipt Ledger check (gate 1), or if a verbatim quote or real-output block fails the automated exact-substring check (gate 7). If there are not enough fresh, verified receipts, or a cited long-form source is missing or unverified (gate 9), stop and return **`HOLD: Research Required`**.
+4. **Structure and Mobile Readability (1-5):** are line breaks, rhythm, and paragraph length effortless on a phone screen? **Anti-Formulaic Structure and Reader Payoff:** readers keep reading when each post adds something new and useful to them. Do not repeat the same mechanical structure across consecutive posts or replies (for example, the same 三つ three-step list each time). Do not frame public posts as inward QA or audit-log reports; public copy delivers a payoff to the reader, not a report on internal process. **Hard fail:** mark this row `BLOCK` and score 1/5 if two consecutive posts or replies use the same mechanical structure, or if any public post reports internal checks, audits, or process instead of giving the reader a payoff. **Packet-wide extension:** apply the same reader-payoff and variety requirements to every slot in the packet. **Hard fail:** mark this row `BLOCK` and score 1/5 if public copy contains internal QA scores or audit numbers (gate 6), or if any two slots in the packet, consecutive or not, duplicate each other in substance or structure (gate 8).
+5. **Trust, Honesty, and Zero Hype (1-5):** are all claims bounded, verified, and free of exaggerated promises or banned jargon? **Hard fail:** mark this row `BLOCK` and score 1/5 if reader copy contains an unverifiable time claim (for example 「30秒で」) or a raw skill slug (gate 3), or if a reused hook, receipt, template, or post has not passed the reuse freshness check (gate 4). **Hard fail:** mark this row `BLOCK` and score 1/5 if the pre-flight duration scan did not run, if cold reader copy contains an internal chain or skill code (gate 3), or if a stated word or character count differs from the actual count (gate 10).
 6. **Trial Intent ("Would a corporate marketer bookmark or try this?") (1-5):** primary pass/fail bar. Would a skeptical Japanese corporate marketer actually save or apply this at work? For action-oriented posts, also record how many carry an actionable CTA under Field 3 item 1, out of all action-oriented posts in the packet. **Hard fail:** mark this row `BLOCK` and score 1/5 if a packet contains action-oriented posts and 0% of them carry an actionable CTA. **Hard fail:** mark this row `BLOCK` and score 1/5 if any slot points to a visual without both a rendered PNG and its text twin (gate 2).
 
 Field 5. Anti-slop and B2B jargon audit:
 - List every detected AI-slop pattern ("〜ではなく〜だ" overuse, triple parallel slogans, empty intensifiers like "圧倒的に" or "劇的に", self-labeling like "結論から言うと") and every corporate buzzword that clouds plain meaning.
 - Provide an exact plain-Japanese replacement for each flagged phrase.
-- Include every raw skill slug found in reader copy and replace it with a plain Japanese description.
+- Include every raw skill slug and internal chain or skill code found in reader copy and replace it with a plain Japanese description. Include any internal QA score or audit number and any self-reference that violates the `self_reference_policy`.
 
 Field 6. Targeted rewrite diff (mandatory if total score `< 30` or any dimension `< 5`):
 - Show `Before` -> `After` for the weakest lines and provide one fully polished revision ready for final human review, preserving every verified fact and keeping main post + first self-reply 100% bare-link-free.
-- Recheck the revised candidate against all four Cross-Week Proof, Render, Reader Copy, and Reuse Gates before issuing Field 7.
+- Recheck the revised candidate against all ten Cross-Week Proof, Render, Reader Copy, and Reuse Gates before issuing Field 7.
 
 Field 7. Publish disposition:
 - **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, Trial Intent `>= 4/5`, and zero `BLOCK` items in Field 3 or Field 4. A Field 4 hard fail overrides the total score.
-- Output exact disposition: `PASS (ready for human approval)` or `REVISE BEFORE PUBLISH` with the top 1 to 3 fixes required.
+- Output exact disposition: `PASS (ready for human approval)` or `REVISE BEFORE PUBLISH` with the top 1 to 3 fixes required. If gate 1 or gate 9 requires it, return **`HOLD: Research Required`** instead.
 
 Credit: x-hook-and-post-scorer-ja
 <!-- END OUTPUT SPEC -->
@@ -84,6 +90,7 @@ Credit: x-hook-and-post-scorer-ja
 - Exactly 6 distinct non-clickbait hooks generated in Field 2, each `<= 60` full-width characters.
 - Bare-link ban verified on BOTH main post and first self-reply in Field 3.
 - Field 3 items 5 to 8 verified: receipt ledger checked and updated, every visual slot has a rendered PNG and text twin or is text-only, reader copy has no unverifiable time claim or raw skill slug, and every reused item passed the reuse freshness check.
+- Field 3 items 9 to 14 verified: self-reference policy, internal QA leakage, verbatim quote integrity, distinct slots, verified long-form sources, and word and character counts.
 - All 6 dimensions scored on 1 to 5 scale; passing bar `>= 27/30` with zero `< 4/5` and at least three `5/5` enforced strictly.
 - Editorial-only fallback explicitly labeled when no past post data is supplied.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
@@ -137,9 +144,11 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 ## Required Evidence Inputs
 Before scoring a Japanese B2B X draft or generating hook variations, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Submitted draft post or thread with source claim sheet:** exact Japanese draft text plus the verified source facts behind every number, duration, or comparison.
-2. **Active voice and channel contract:** locked Japanese corporate marketer audience (zero SMB/bakery/local-shop examples), plain peer register, and 9-13 link-placement rule.
-3. **Conditional proof and reuse records:** when the draft or a hook uses an AI-output receipt, supply the Cross-Week Receipt Ledger covering all earlier weeks. When a slot points to a visual, supply the rendered PNG and its text twin. When any past hook, receipt, template, or post is reused, supply its origin and the current upstream strategy.
-4. **Optional dated past-post history:** if historical comparison is requested, supplied metrics must be dated within 90 days; otherwise explicitly lock `Editorial-only fallback (過去データなし)`.
+2. **Active voice and channel contract:** locked Japanese corporate marketer audience (zero SMB/bakery/local-shop examples), plain peer register, and 9-13 link-placement rule. This contract is supplied through Brand Voice & House Style and includes its required `self_reference_policy` (gate 5).
+3. **Conditional proof and reuse records:** When a slot points to a visual, supply the rendered PNG and its text twin. When any past hook, receipt, template, or post is reused, supply its origin and the current upstream strategy.
+4. **Series Receipt Ledger (required):** the ledger for the whole series, covering every week and every proof point, with the fields in gate 1. If missing, return **`HOLD: Research Required`**.
+5. **Quote and long-form sources (required when cited):** the source files for every verbatim quote, the other slots in the same packet when the draft belongs to one, and the verified long-form piece for every receipt cited from one.
+6. **Optional dated past-post history:** if historical comparison is requested, supplied metrics must be dated within 90 days; otherwise explicitly lock `Editorial-only fallback (過去データなし)`.
 
 If the draft text or source grounding for factual/numeric claims is missing or stale, stop and return **`HOLD: Research Required`** listing the missing evidence checks before issuing a publish disposition.
 
@@ -151,11 +160,17 @@ Before Field 2 hook variations are generated, and before a post or thread is out
    - **(a) 9-13 Bare Note Link Violation:** Any bare Note URL in the main X post OR in the first self-reply triggers an immediate `BLOCK`.
    - **(b) Engagement Bait or Rage Bait:** Any giveaway/reply-gate prompt (`いいねで配布`, `リプで特典`, `RTで送付`) or manufactured outrage bait triggers an immediate `BLOCK`.
    - **(c) Throat-Clearing Preamble on Line 1:** Any greeting, self-intro, or empty throat-clearing opener on line 1 triggers an automatic rewrite requirement.
-   - **(d) Unverified Duration or Metric Claims:** Any unverified time-saving or lift claim lacking a dated primary source or verified measurement record triggers an immediate `BLOCK`. This includes any unverifiable duration or speed claim in reader copy, such as 「30秒で」.
-   - **(e) Cross-Week Receipt Reuse:** Any AI-output receipt reused verbatim from another week, or used without checking the Cross-Week Receipt Ledger, triggers an immediate `BLOCK`.
+   - **(d) Unverified Duration or Metric Claims:** Any unverified time-saving or lift claim lacking a dated primary source or verified measurement record triggers an immediate `BLOCK`. This includes any unverifiable duration or speed claim in reader copy, such as 「30秒で」. Run the pre-flight duration scan in gate 3 for `\d+分|\d+秒|数分`.
+   - **(e) Series Receipt Reuse:** Any proof point that repeats within the series outside the exceptions in gate 1, or is used without checking the Series Receipt Ledger, triggers an immediate `BLOCK`. A missing ledger or insufficient fresh, verified receipts returns **`HOLD: Research Required`**.
    - **(f) Missing Visual Render:** Any slot pointing to a visual without a rendered PNG and its text twin triggers an immediate `BLOCK`, unless the slot is rewritten as text-only.
-   - **(g) Raw Skill Slug:** Any raw skill slug in reader copy triggers an immediate `BLOCK`.
+   - **(g) Raw Skill Slug:** Any raw skill slug in reader copy triggers an immediate `BLOCK`. The same applies to internal chain or skill codes, such as C1 or C9, in cold reader copy.
    - **(h) Stale or Unchecked Reuse:** Any past hook, receipt, template, or post reused without a passing reuse freshness check triggers an immediate `BLOCK`.
+   - **(i) Self-Reference Policy:** Any violation of `self_reference_policy` triggers an immediate `BLOCK`.
+   - **(j) Internal QA Leakage:** Any internal QA score or audit number in public copy triggers an immediate `BLOCK`.
+   - **(k) Verbatim Mismatch:** Any verbatim quote or real-output block that fails the automated exact-substring check triggers an immediate `BLOCK`.
+   - **(l) Duplicate Slots:** Any two slots in one packet that duplicate each other in substance or structure trigger an immediate `BLOCK`.
+   - **(m) Missing or Unverified Long-Form Source:** Any receipt cited from a long-form piece that does not exist or is not verified stops the run with **`HOLD: Research Required`**.
+   - **(n) Incorrect Count:** Any stated word or character count that differs from the actual count triggers an immediate `BLOCK`.
 2. **Field 4 Bonus Rubric Anchors (5/5 Distinction Signals):**
    - **CEP Workplace Specificity:** Hook and body anchor in a real corporate Japanese marketer moment (budget review, LP conversion drop, positioning debate, Brand Holotype Model alignment).
    - **Trade-Off Framing Over Binary Dogma:** States explicit operating conditions and trade-offs rather than absolute slogans.
@@ -165,14 +180,31 @@ Before Field 2 hook variations are generated, and before a post or thread is out
    - Author-engaged replies, profile conversion, native dwell, and avoiding negative feedback are directional editorial principles only. Never cite 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
 
 ## Cross-Week Proof, Render, Reader Copy, and Reuse Gates
-Apply these four gates to every X slot, including main posts, replies, thread parts, attachments, and text inside visuals. Record each gate result per slot. A high score never overrides a hard fail.
+Apply these ten gates to every X slot, including main posts, replies, thread parts, attachments, and text inside visuals. Record each gate result per slot. A high score never overrides a hard fail.
 
-### 1. Cross-week verbatim receipt ledger
-- **Objective:** Returning readers see new proof each week.
-- **Why It Matters:** A genuine output quote can still lose its value when it appears again. In one weekly review, all quoted AI outputs were authentic and none repeated within that week, yet four of six had already appeared verbatim in earlier weeks. Readers who recognized them doubted the breadth of the proof and did not act.
-- **Guiding Principle:** An AI-output receipt (a quoted excerpt of generated output) is never reused verbatim across weeks. Check the Cross-Week Receipt Ledger before using any such receipt. Changing only whitespace, line breaks, quotation marks, character width, or punctuation, or shortening the excerpt with an ellipsis, still counts as the same receipt.
-- **Example Implementation:** Keep one ledger per account or project across all weeks, and share it across channels read by the same audience. Use these fields: `receipt_id` (unique identifier), `excerpt` (exact quoted text), `fingerprint` (hash of the normalized excerpt), `source_ref` (where the output came from), `source_date`, `channel`, `week_start` (first date of the publication week), `slot_id` (slot or post), `status` (draft, approved, published, or withdrawn), and `recorded_at`. Compare every candidate excerpt against all published, approved, and drafted entries from other weeks. After a receipt passes, add it to the ledger before handoff so the next week can see it. A first week may use a ledger that the requester confirms is empty.
-- **Hard fail:** The receipt matches an entry from another week, or the ledger is missing, incomplete, or was not checked. Replace the receipt with a new verified output or an unused verbatim section of a verified output, then check again.
+### 1. Series receipt ledger
+- **Objective:** Readers of a series receive new proof in each slot and each week.
+- **Why It Matters:** Genuine output quotes and research figures lose their value when readers see them again. In weekly reviews, receipts repeated between several pairs of weeks, including weeks after the first, and readers who recognized them doubted the breadth of the proof.
+- **Guiding Principle:** The Series Receipt Ledger is a required input for every packet. Check it before using any receipt or proof point. Each proof point reaches the reader only once per series. Compare every week against every other week in the series, earlier and later, including planned and drafted weeks, not only against the first week. A receipt is the underlying output passage, source figure, or observed fact, not just its wording. Changing whitespace, line breaks, quotation marks, character width, or punctuation, shortening the excerpt, splitting the same passage, or paraphrasing the same proof point still counts as the same proof point.
+- **Callback exception:** Apart from the primary-source statistic rule below, the only exception for a repeated proof point is one deliberate callback per week. The reader copy must explicitly frame it as a callback, for example 「先週紹介した例に戻ると」. A callback must also pass gate 4.
+- **Primary-source statistics:** A primary-source stat may be cited again only as support for a new point that the series has not made before. It must never be the week's headline, meaning the main theme of the week or the opening hook, title, or lead visual that presents that theme. Record the new point in the ledger.
+- **Example Implementation:** Keep one ledger per series, shared across channels read by the same audience. Keep one row per receipt and list every use within that row. Use these fields:
+  - `receipt_id`: unique identifier.
+  - `series_id`: the series covered by the ledger.
+  - `receipt_type`: AI-output excerpt, primary-source quote or stat, or other proof.
+  - `proof_point`: the claim the receipt proves.
+  - `excerpt`: exact quoted text or figure.
+  - `fingerprint`: hash of the normalized excerpt.
+  - `source_ref` and `source_date`: where the receipt came from and when.
+  - `verification_status` and `verification_ref`: whether the source is verified, and the record that confirms it.
+  - `first_use_week`: the first week the receipt was used or assigned; empty if unused.
+  - `uses`: list of every use, each with week, channel, slot or post identifier, the point supported in that use, and status (draft, approved, published, or withdrawn).
+  - `callback_flag`: yes or no for each use, with the callback wording shown to the reader.
+  - `headline_flag`: yes or no for each use, indicating whether the receipt is the week's headline.
+  - `recorded_at`: date the entry was last updated.
+  Keep unused verified receipts in the same ledger with no uses, separate from receipts that are not yet verified. Before adding a use, compare the candidate against all rows and all uses. After a use passes, record it before handoff. The first packet of a new series still supplies a ledger, which the requester may confirm contains no previous uses.
+- **Hard fail:** The ledger is missing or incomplete, a proof point was used without checking it, or a proof point repeats within the series outside the callback exception or the primary-source statistic rule. A second callback in the same week, a callback not framed as one, or a repeated primary-source stat used as the week's headline also fails. If the ledger is missing, return **`HOLD: Research Required`**.
+- **Insufficient receipts:** When there are not enough fresh, verified receipts for the planned slots, stop and return **`HOLD: Research Required`**, naming how many receipts are missing. The writer must not fall back to reusing old receipts.
 
 ### 2. Visual render gate
 - **Objective:** Readers receive every visual that a post or slot promises.
@@ -183,10 +215,11 @@ Apply these four gates to every X slot, including main posts, replies, thread pa
 
 ### 3. Verifiable time claims and plain reader language
 - **Objective:** Readers can trust what the post promises and understand it without knowing internal terminology.
-- **Why It Matters:** An unsupported speed promise such as 「30秒で」 makes skeptical readers doubt the whole post. A raw skill slug inside reader copy reads like an internal file name.
-- **Guiding Principle:** Reader copy contains no unverifiable time claims and no raw skill slugs. Every claim about duration, speed, or time saved needs a dated measurement or primary source that supports that exact claim under the stated conditions. Describe any process or resource in plain words the reader understands.
-- **Example Implementation:** Remove an unsupported 「30秒で」 or replace the phrase with wording that makes no time promise, such as 「その場で作る入力文」. Replace a hyphenated or underscored skill identifier with a plain Japanese description of what it does. Check the post, every reply and thread part, attachments, text inside images, and text twins. Internal working records may still name skills.
-- **Hard fail:** Reader copy contains any time claim without supporting evidence, or any raw skill slug. Labeling a time claim as a made example does not make it pass.
+- **Why It Matters:** An unsupported speed promise such as 「30秒で」 or 「10分で」 makes skeptical readers doubt the whole post. A raw skill slug or an internal chain code inside reader copy means nothing to a cold reader.
+- **Guiding Principle:** Reader copy contains no unverifiable time claims, no raw skill slugs, and no internal chain or skill codes. Every claim about duration, speed, or time saved needs a dated measurement or primary source that supports that exact claim under the stated conditions. Describe any process, category, or resource in plain words the reader understands.
+- **Pre-flight duration block:** Before drafting is finalized and before scoring or final QC, scan all reader copy for `\d+分|\d+秒|数分`, including full-width digits. Also check other duration, speed, and time-saving claims that this pattern does not catch. Every unverified match fails. Run the scan again on the final copy after any rewrite.
+- **Example Implementation:** Remove an unsupported 「30秒で」 or replace the phrase with wording that makes no time promise, such as 「その場で作る入力文」. Replace a hyphenated or underscored skill identifier, and any internal chain or skill code such as C1 or C9, with a plain Japanese description of what it does. Check the post, every reply and thread part, attachments, text inside images, and text twins. Internal working records may still name skills and codes.
+- **Hard fail:** Reader copy contains any time claim without supporting evidence, or the pre-flight duration scan was not run. Reader copy contains any raw skill slug, or cold reader copy contains any internal chain or skill code. Labeling a time claim as a made example does not make it pass.
 
 ### 4. Reuse freshness check
 - **Objective:** Anything carried over from the past still matches the current strategy.
@@ -195,8 +228,50 @@ Apply these four gates to every X slot, including main posts, replies, thread pa
 - **Example Implementation:** Record the freshness result for each reused item in the internal working record, including previously approved or locked items. If nothing is reused, record that no past material was reused.
 - **Hard fail:** A reused item has no freshness check, is possibly stale, or cannot be checked because the current upstream strategy is unavailable. Hold it until it is revalidated or replaced with new material.
 
+### 5. Self-reference policy
+- **Objective:** The speaker in public copy sounds the way the house style says the brand speaks.
+- **Why It Matters:** When a brand chooses an anonymous peer voice, naming itself in the third person makes the post sound like an organization talking about itself, and readers lose the sense of a peer sharing experience.
+- **Guiding Principle:** Brand Voice & House Style supplies a `self_reference_policy` field. The field states the mode (anonymous peer voice, first-person voice, or named voice), the allowed self-reference expressions, the names and aliases that identify the speaker, and any explicit exceptions. Check every piece of public copy against that field. In anonymous peer voice, public copy does not name the brand, its accounts, or its aliases, and uses only the allowed expressions.
+- **Example Implementation:** With an anonymous peer voice, write 「手元の公開前検証では」 instead of naming the brand followed by 「自身の公開前検証では」. Record the policy and the result in the internal working record.
+- **Hard fail:** Public copy violates the supplied `self_reference_policy`. If the policy is missing or unconfirmed, stop and return **`HOLD: Research Required`**.
+
+### 6. Internal QA scores and audit numbers
+- **Objective:** Public copy gives readers information they can understand and use.
+- **Why It Matters:** Internal review scores are opaque to cold readers and shift attention from the reader's problem to the producer's own checks.
+- **Guiding Principle:** Keep internal QA scores, review averages, audit counts, and audit identifiers in internal working records. If the underlying finding helps the reader, describe that finding in plain language without exposing the internal scoring.
+- **Example Implementation:** Replace an internal score such as 「CTA平均6.43/10」 or 「UX平均25.14/30」 with a plain, verified description of what readers experienced, or remove it. This extends the rule against inward process framing to every slot, reply, attachment, and visual.
+- **Hard fail:** Public copy contains any internal QA score or internal audit number.
+
+### 7. Verbatim quote integrity
+- **Objective:** Readers can trust that text presented as a quote or real output is exactly what the source says.
+- **Why It Matters:** A silent cut or rewrite inside quotation marks can change the meaning and removes conditions the source included.
+- **Guiding Principle:** Before any block is labeled verbatim or real output (for example 「実出力より」), and before any other verbatim quote is used, run an automated exact-substring check against the source file. Any available method may run the check. Normalize only whitespace in both texts, then require the quoted text to occur as one contiguous substring of the source. Do not change punctuation, characters, or words.
+- **Example Implementation:** If the quote is cut at the beginning, middle, or end, mark each cut with an ellipsis (「…」 or 「...」) or another clear truncation marker (「（中略）」). Split the quote at the markers and check that every remaining segment is an exact substring of the source, in the original order, and that each marker corresponds to omitted source text. If the source itself contains an ellipsis, a full exact match passes without splitting. A quote that only takes a complete sentence from a longer passage is still exact when that sentence is contiguous; if the quote stops before the source sentence ends, mark the cut. Record the source location and check result internally.
+- **Hard fail:** The check was not run, the source is unavailable, or the quote does not match and no truncation marker identifies the cut. A truncation marker never permits rewritten words, reordered segments, or removal of a condition that changes the meaning.
+
+### 8. Distinct slots within one packet
+- **Objective:** Every slot in a packet gives the reader something new.
+- **Why It Matters:** Readers who see the same point, proof, or pattern again within one week skip later posts.
+- **Guiding Principle:** Compare every slot in a packet with every other slot, whether or not they are consecutive. No two slots may duplicate each other in substance or in structure. Different formats do not make the same content distinct. This extends the anti-formulaic check from consecutive posts and replies to the whole packet; gate 1 covers proof across the series.
+- **Example Implementation:** Record for each slot its reader problem, main point, proof, and structural sequence. If two slots share the same point and proof, or follow the same sequence of opening, body, and closing moves, merge them or rebuild one around a distinct point and structure. Sharing a platform format alone is not duplication.
+- **Hard fail:** Two slots in one packet duplicate each other in substance or in structure.
+
+### 9. Verified long-form sources
+- **Objective:** Every receipt attributed to a long-form piece can be traced to that piece.
+- **Why It Matters:** A brief, a planned title, or a raw draft may never become the finished piece, and its contents may change before verification.
+- **Guiding Principle:** When a packet cites a receipt from a long-form piece, that piece must already exist and be verified, and the cited receipt must appear in the verified version. Check this before drafting and again before handoff.
+- **Example Implementation:** Record the long-form piece, its verified version, and the location of the receipt. A brief, outline, planned filename, placeholder, or unverified draft does not satisfy this gate. A made-example label does not replace a missing cited source.
+- **Hard fail:** The cited long-form piece does not exist or is not verified, or the receipt is absent from it. Stop immediately and return **`HOLD: Research Required`**, naming the missing or unverified piece.
+
+### 10. Accurate word and character counts
+- **Objective:** Readers can rely on any count the copy states.
+- **Why It Matters:** A stated count that differs from the actual text makes even small details look unchecked.
+- **Guiding Principle:** Any word or character count stated in copy must match the actual count of the text it describes.
+- **Example Implementation:** Count the final text after all edits, using the unit and counting convention the copy states, such as 「172文字」. If the convention for spaces or line breaks affects the result, make that convention clear. Update or remove the count if the text changes.
+- **Hard fail:** A stated word or character count differs from the actual count, or was not checked against the final text.
+
 ## Changelog
-- v1.0.4 (2026-12-29): Added objective-first hard fails to intake, hooks, Field 3, Field 4 scoring, and self-check for cross-week verbatim AI-output receipts, unrendered visuals, unverifiable time claims and raw skill slugs, and reuse without a freshness check.
+- v1.0.4 (2026-12-29): Added objective-first hard fails to intake, hooks, Field 3, Field 4 scoring, and self-check for cross-week verbatim AI-output receipts, unrendered visuals, unverifiable time claims and raw skill slugs, and reuse without a freshness check. Extended the ledger to a required series-wide receipt ledger, and added hard fails for self-reference policy, internal QA leakage, automated verbatim checks, duplicate slots, unverified long-form sources, internal codes, and incorrect counts.
 - v1.0.3 (2026-12-29): Extended Field 3 and the Field 4 scoring rubric with objective-first hard fails for actionable CTAs without links, worked output proof, and formulaic structure or inward process framing; replaced brand-specific names with generic wording.
 - v1.0.2 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before hook generation. Cross-reference only, no duplicated rules.
 - v1.0.1 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded deterministic red-flag auto-fails (9-13 bare Note link ban, engagement/rage bait, line-1 throat-clearing, unverified duration/metric claims), CEP/trade-off/model-agnostic AI mistake-to-fix rubric anchors, and directional-only X ranking guardrail.
