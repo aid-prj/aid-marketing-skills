@@ -11,7 +11,7 @@ description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade
 - Skill ID: churn-cause-diagnosis
 - Skill name: Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation). Japanese working name: 解約・離脱原因の特定診断.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.1 (2026-12-28).
+- Skill version: v1.0.2 (2026-12-28).
 - Master equivalent: AID original corporate synthesis combining Bob Moesta and Chris Spiek's Switch Interview Four Forces (`switch-interview-four-forces`), Rob Fitzpatrick's Mom Test evidence discipline (`the-mom-test`), operational complaint records (`complaint-handling`), and CRM/renewal cohort evidence (`evidence-inference-hypothesis-rules`).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a corporate business (B2B annual contract, SaaS subscription, distributor account base, or repeat B2C service) experiencing elevated churn, non-renewal, or contraction, isolate the verified primary and secondary causes of departure before any retention loop, win-back sequence, or pricing change is designed.
@@ -134,12 +134,12 @@ Canonical AID standalone skill `churn-cause-diagnosis` (`churn-cause-diagnosis`)
 4. Reconstruct the Four Forces of switching out for each major losing segment (Field 3).
 5. Map evidence to the 6 corporate churn cause classes, tagging Confirmed vs. Hypothesis (Field 4).
 6. State the primary addressable cause and falsification condition (Field 5).
-7. Emit the binding downstream route (Route A/B/C/D) and open-unknowns register (Fields 6–7), then render the PNG summary card.
+7. Emit the binding downstream route (Route A/B/C/D) and open-unknowns register (Fields 6–7), then deliver the Markdown summary card (plus an optional PNG summary card when image rendering is available).
 
 ## Elements
 
 - Inputs: renewal/cohort records, CRM churn logs, usage logs, complaint/support tickets, switch interview transcripts (or thin-evidence notice).
-- Outputs: 7-field Churn-Cause Diagnosis Record + binding downstream route (C7 / C8 / C1 / Hold for Interviews) + PNG summary card.
+- Outputs: 7-field Churn-Cause Diagnosis Record + binding downstream route (C7 / C8 / C1 / Hold for Interviews) + Markdown summary card (optional PNG summary card when image rendering is available).
 - Upstream skills: `constraint-closest-to-sales`, `corporate-marketing-intake`, `rfm-segmentation` (repeat-purchase cases only), `client-health-monitoring` (account-level). Upstream health input comes from `client-health-monitoring` Mode 1 (single-account) or Mode 2 (portfolio view).
 - Downstream skills: `three-part-retention-loop`, `four-email-win-back-sequence`, `renewals-and-expansion` (Route A); `price-waterfall`, `value-based-pricing-evc` (Route B); `double-loop-learning`, `current-reality-tree` (Route C).
 
@@ -147,12 +147,12 @@ Canonical AID standalone skill `churn-cause-diagnosis` (`churn-cause-diagnosis`)
 
 - v1.0.1 (2026-12-28): Initial production release (`churn-cause-diagnosis`), closing the Chain 7 causal-diagnosis gap between cohort identification and retention design.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-- Every user-facing run of this skill MUST terminate with a rendered visual summary card (PNG) generated from the completed F3 fields, alongside the structured text record.
+**Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary card generated from the completed F3 fields as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual summary card (PNG) matching the Markdown output.
 - Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
-- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+- Legibility check (applies only when an optional PNG is rendered): inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
-- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and confirm the rendered PNG passes the legibility check above.
+- Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and, when an optional PNG is rendered, confirm that it passes the legibility check above.

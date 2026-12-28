@@ -1,7 +1,7 @@
 ---
 name: constraint-closest-to-sales
 legacy_id: constraint-closest-to-sales
-version: "0.4.6"
+version: "0.4.7"
 description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
 ---
 
@@ -12,7 +12,7 @@ description: "Find the one thing that holds sales back, looking first at what li
 - FW ID: constraint-closest-to-sales (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
 - Author credit, in the exact form the Master prescribes: AID (the owner), AID's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
-- Skill version: v0.4.6 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
+- Skill version: v0.4.7 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
 - Master: constraint-closest-to-sales Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
 - Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 
@@ -24,6 +24,16 @@ description: "Find the one thing that holds sales back, looking first at what li
 - Evidence discipline: absent evidence is written "not supplied", never filled in. A low metric is not automatically a supported constraint. Zero recorded failures without reliable observation is not evidence of absence. Stated preference is not completed purchase; reach, clicks, and likes are not sales. A transaction record can establish behavior while its causal explanation remains an inference; evidence type and causal confidence are recorded separately. No numerical confidence scale, cutoff, or threshold is invented anywhere in this skill.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+
+### L5 Entry Check (継続・再購入の入口確認カード / 最初の1ターンで3問まで)
+
+Before the seven-level inspection below, and before any English evidence-status label, ask these 3 plain-Japanese questions in the first turn (at most 3 to 4 questions per turn). Accept short answers; write anything not supplied as 「未提供」 and continue.
+
+1. 売上や継続について、いま一番困っているのはどこですか？（新規の獲得、初回利用、継続・再購入、利用の拡大など）
+2. その判断に使える記録は、いま手元に何がありますか？（契約・更新の記録、利用状況、解約理由、問い合わせ履歴など）
+3. 既存のお客様の状態を一覧で確認したいですか？ その場合は、次に `client-health-monitoring` の一覧バッチ入力（Mode 2）へ進みます。
+
+After these answers, map the case onto the seven levels below. Internal evidence-status labels (for example SUPPORTED CANDIDATE) and internal rule codes stay out of the first-turn questions and appear only in an optional footer when needed.
 
 ## Output specification (constraint-closest-to-sales: Diagnose from the constraint closest to sales, 7 levels)
 
@@ -247,9 +257,9 @@ Bumped from v0.4.2 to v0.4.3. Aligned the title version (it read v0.4.1) with th
 ## Version note (2026-12-27)
 - v0.4.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
-## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
+## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Designed template specification (AID 249-framework slide library):**
@@ -263,7 +273,7 @@ Bumped from v0.4.2 to v0.4.3. Aligned the title version (it read v0.4.1) with th
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
 2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
-4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+4. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

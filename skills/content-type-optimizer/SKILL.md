@@ -1,14 +1,14 @@
 ---
 name: content-type-optimizer
 legacy_id: content-type-optimizer
-version: "1.0.2"
+version: "1.0.3"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring."
 ---
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
 ## F1 Header block
-Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
+Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
 Scope statement: this skill produces only the seven-field content-type architecture specified at F3 (expanded strategic anchor, verified platform mechanics, format-level survival verdict table, multi-platform conversion bridge and weekly portfolio mix, 100-point topic prioritization rubric, asset assembly and synchronized release protocol, closed-loop feedback and kill criteria). Its core operating law is strict separation: never mix format/type survival (Field 3) with individual topic/piece scoring (Field 5). It hands surviving content types and the conversion bridge downstream into `hero-hub-help`, `see-think-do-care`, `voice-system-builder`, `monthly-marketing-calendar`, and `decision-journal-and-kill-criteria`. It does not draft articles or social posts. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -61,7 +61,7 @@ Field 5. Topic/Piece-Level Prioritization Rubric (Step 3 - 100-Point Rubric ONLY
 Tier bands: **>=80** Immediate Sprint (Layer 1), **60 to 79** Active Backlog (Layer 2), **<60** Consolidate or Hold.
 
 Field 6. Asset Assembly, Independent Verification & Synchronized Release Protocol (Steps 4 to 6):
-- **Step 4 Assembly:** bind Capability + Source + Hybrid Distribution assets into the assigned Step 2 format (handing off to `hero-hub-help`, `see-think-do-care`, `monthly-marketing-calendar`, `seo-writing-ja`, `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`).
+- **Step 4 Assembly:** bind Capability + Source + Hybrid Distribution assets into the assigned Step 2 format (handing off to `hero-hub-help`, `see-think-do-care`, `monthly-marketing-calendar`, `seo-writing-ja`, `article-outline-je`, `japanese-note-channel`, and `note-long-form-article-ja`).
 - **Step 5 Independent QC:** non-maker verification in strict locked sequence (preventing line-edit undo): AI-answer readiness (`geo-writing-for-ai-answers`) -> AI-tell removal (`stop-ai-slop-jp`, MUST run BEFORE line editing) -> native Japanese prose polish (`line-editing-ja`) -> factual and regulatory verification (`fact-checking-ja`) -> disclosure checks (`platform-disclosure-rules`, `honesty-and-ai-disclosure`) -> release QA (`publishing-qa`).
 - **Step 6 Synchronized Release:** publish the long-form stock anchor first, then release native short-form hooks and log release metadata.
 
@@ -81,7 +81,7 @@ Credit line, written exactly as the last line of the framework output:
 - CT4. Does Field 4 specify a concrete 4-stage Conversion Bridge respecting platform link-friction rules plus an O1 to O4 weekly portfolio mix?
 - CT5. Does Field 5 restrict 100-point topic scoring strictly to surviving Step 2 formats, scoring unready asset dependencies at `0`?
 - CT6. Does Field 7 define a 2-to-4-week closed-loop cycle with 3 signal layers, rebalancing triggers, and explicit format kill criteria handing cleanly to `decision-journal-and-kill-criteria` and Chain 11?
-- CT7. Terminal PNG gate: has the 1-page visual summary card been rendered as a PNG, verified to exist, and visually inspected?
+- CT7. Dual-mode output (Markdown default + optional PNG): has the complete, copy-pasteable Japanese Markdown summary card been delivered, and, when an optional PNG is rendered, has it been visually inspected?
 
 ## F5 Exclusions
 Mixing format survival (Step 2) with topic/keyword prioritization (Step 3); optimizing for vanity impressions or raw follower counts; inventing platform algorithm rules without current-year verification; scoring topics with unready assets as ready; drafting actual Note articles or X posts inside this skill; skipping the Conversion Bridge or closed-loop kill criteria.
@@ -104,7 +104,7 @@ Deliver only the seven F3 fields in the F8 reader layers. Do not draft articles,
 
 ## F9 Internal self-check gate
 Verify F3, F4 (CT1 to CT7), F5, F6, F8, and D1 to D6 before release. Record gate results in the working record; never expose internal gate checks in reader-facing output.
-- Terminal PNG image gate: deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
+- Dual-mode output (Markdown default + optional PNG): deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
 
 ## F10 Test hooks
 - T1 (B2B SaaS owned media audit): 6 existing formats including thin news roundups and unverified listicles -> Step 2 issues `CUT` on thin roundups, `RESHAPE` on generic explainers into proof-backed walkthroughs, `KEEP` on benchmark teardowns, and defines the X -> Note -> demo Conversion Bridge.
@@ -134,9 +134,9 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - v1.0.2 (2026-12-28): Patched V3 verification findings (`C6-V3-005`, `C6-V3-006`): locked Field 6 Step 5 QC order to `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`; replaced internal `content-type-optimizer` in F3 credit line with `content-type-optimizer`.
 - v1.0.0 (2026-12-28): Initial canonical repository release (`content-type-optimizer`), ported into full AID F1 to F12 format to close the Chain 6 Stage 1 missing-skill gap.
 
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
+## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
+**DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
 **Template status:** No pre-built slide template exists for `content-type-optimizer` (7-Step Mission-to-Asset content architecture summary card). Optionally, when image rendering is available, render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
@@ -144,7 +144,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
+3. When an optional PNG is rendered, visually inspect it before finalizing.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

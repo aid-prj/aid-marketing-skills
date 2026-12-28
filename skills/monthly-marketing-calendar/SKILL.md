@@ -1,20 +1,20 @@
 ---
 name: monthly-marketing-calendar
 legacy_id: monthly-marketing-calendar
-version: "0.3.1"
+version: "0.3.2"
 description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses."
 ---
 
 # Plan a Month of Marketing
 
-Status: v0.3.1 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
+Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
 
 ## F1 Header block
 
 - Skill ID: monthly-marketing-calendar
 - Framework name: Strategy-First Monthly Marketing Calendar with an AI Assistant (One File per Decision, Separate Planner and Builder Sessions, 7 Steps from Strategy and Offer Lock to a Checked First Week). Japanese working name: AIアシスタントで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画と作成の分離、戦略起点の7ステップ）.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.3.1 (2026-12-28).
+- Skill version: v0.3.2 (2026-12-28).
 - Master equivalent: the held practitioner source pinned at F2, extended with [AID] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [AID]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer, product line, or brand initiative (for an in-house corporate marketing team managing external agencies and multi-channel calendars, or for a small business), plan a month of marketing using separate planner and builder AI sessions, one file per decision, strategy-first slotting, and the 7 steps from offer/strategy lock to a checked first week.
@@ -83,7 +83,7 @@ Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly ro
 - CL4. Does Field 4 record the 5 angles each tied to a quote, and the marketing lead's own pick in PICK.md in three lines?
 - CL5. Does Field 5 carry the active brand voice contract reference, "never use" list, dated belief, strategy-first multi-channel calendar with Monday hub asset, and contract-compliant ask cadence?
 - CL6. Does Field 6 name the search source used, the chosen query, its intent ground and page type, and the hub page built or not built?
-- CL7. Does Field 7 record the builder's three files, its citations, the fixes as a numbered list, and the before-and-after table applying only the list?
+- CL7. Does Field 7 record the Week 1 draft and numbered fixes on the default 1-Page Japanese Monthly Content Plan Table, with its citations, the fixes as a numbered list, and the before-and-after table applying only the list (checking the builder's three files only when the optional power-user multi-file appendix was chosen)?
 - CL8. Does Field 8 record the Monday routine, downstream editorial handoff, and every open item, with no outcome promise and the worked example named only as fictional?
 - CL9. Does the record contain zero invented prompt text, zero AI seat names, and zero em dashes (U+2014) or horizontal bars (U+2015)?
 - CL10. Is the credit line exact and last?
@@ -126,4 +126,4 @@ This skill relies on AI assistant session workflows and live search-data tools, 
 
 ## Procedure
 
-Set up the folder and nine files with separate planner and builder sessions (Field 1); lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect 3 to 5 verbatim buyer phrases with locators (Field 3); propose 5 quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.
+Start from the 1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表) as the default working record (Field 1), treating the nine-file split with separate planner and builder sessions as an optional power-user appendix only; lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect 3 to 5 verbatim buyer phrases with locators (Field 3); propose 5 quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.
