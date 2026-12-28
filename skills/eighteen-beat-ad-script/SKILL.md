@@ -6,14 +6,14 @@ description: "Write a video ad script or long sales post in eighteen ordered bea
 
 # 18-Beat Problem-to-Offer Ad Script
 
-Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-SCRIPT-18-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and films nothing; it produces one ad or sales-post script in the source's eighteen beats and its run record.
+Status: DRAFT v0.1.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-SCRIPT-18-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and films nothing; it produces one ad or sales-post script in the source's eighteen beats and its run record.
 
 ## F1 Header block
 
 - FW ID: SK-EX-AD-SCRIPT-18
 - Framework name: 18-Beat Problem-to-Offer Short-Form Ad Script. Japanese working name: 問題からオファーへの18ビート広告台本.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Author credit: eighteen-beat-ad-script only, in the exact credit line at F3.
+- Skill version: v0.1.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every beat below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one offer and the reader's real facts about it and its customers, write a conversion-focused video script or long sales post in the source's eighteen ordered beats, and produce the run record of F3.
@@ -36,6 +36,11 @@ The queue's Caution, carried as a governing adaptation rule of this skill (label
 
 Evidence discipline: the symptoms, failed alternatives, mechanisms, timeline, and proof are the reader's real ones, in the customers' real situation. Social proof that does not exist is recorded as not supplied and beat (14) is recorded as unfilled, never written. A fact the reader does not supply is recorded as not supplied and never filled.
 
+- **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+   - **Objective:** Every video ad script or long sales post a reader or viewer sees is recognizably on-brand from the first version.
+   - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
+   - **Guiding Principle:** Before writing any beat, in either the full-length form or the compressed local-shop form, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. The offer's stated audience does not replace the target in the written brand sheet.
+
 ## F3 MANDATORY OUTPUT RULES
 
 <!-- BEGIN OUTPUT SPEC -->
@@ -50,7 +55,7 @@ Field 3. Compression record. Where the caution's compression was applied: which 
 Field 4. Hold and open line. Every beat unfilled, every fact not supplied, and every caution-rule adaptation made, listed plainly.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-AD-SCRIPT-18 問題からオファーへの18ビート広告台本」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-09、保存629件）であり、外部の著者の理論ではない。18ビートの順序は投稿のままに記し、発見記録の注意（短縮と誇張表現の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
+出典：eighteen-beat-ad-script「SK-EX-AD-SCRIPT-18 問題からオファーへの18ビート広告台本」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-09、保存629件）であり、外部の著者の理論ではない。18ビートの順序は投稿のままに記し、発見記録の注意（短縮と誇張表現の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -101,4 +106,8 @@ This skill sits on advertising practice and claim rules that move. Its last-chec
 
 ## Procedure
 
-Order of work: record the offer and the target length (Field 1); write the eighteen beats in the source's order from the reader's real facts (Field 2), applying the F2 caution rule as each beat is reached; record every compression (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build.
+Order of work: first run the written brand sheet check in F2 and stop if it returns `HOLD: Research Required`; record the offer and the target length (Field 1); write the eighteen beats in the source's order from the reader's real facts (Field 2), applying the F2 caution rule as each beat is reached; record every compression (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build.
+
+## Changelog
+
+v0.1.1 (2026-12-29): Required a written brand sheet before generating reader-facing creative, and replaced organization-specific wording with generic wording.

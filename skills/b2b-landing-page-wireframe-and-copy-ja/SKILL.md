@@ -1,19 +1,32 @@
 ---
 name: b2b-landing-page-wireframe-and-copy-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Architect and write conversion-ready wireframes and Japanese copy for B2B Start Here hubs and landing pages before visual styling. Enforces 5-second above-the-fold clarity, single-CTA hierarchy (zero choice paralysis), a high-contrast one-click copy-paste starter block with NDA anonymization note, a side-by-side proof receipt card layout, and a mandatory reusable next-time template (「次回も使える仕事のひな型」) that a corporate marketer can bookmark and run on a different task the following week without revisiting the article. Enforces single-CTA discipline against competing CTAs. Includes a >= 27/30 wireframe and copy gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
 ## F1 Header block
-Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
+Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: AID | Skill version: v1.0.2 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
 Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
 
 ## F2 Source pin and evidence discipline
 - Basis: [AID] AID Japanese B2B front-door wireframe and editorial copy standard (2026-12-28).
 - Evidence labels: [BRIEF] supplied target persona, offer, and traffic source; [PROOF] verified side-by-side receipt or live output excerpt; [STARTER] verified copy-paste starter workflow; [MISSING] required proof or asset not yet supplied.
 - Absent evidence is written "not supplied" (材料なし). Never invent customer quotes, logos, user counts, or conversion lift claims.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)** (`b2b-landing-page-wireframe-and-copy-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: the offer, message, and section-order decision for a B2B Start Here hub or landing page wireframe and Japanese copy pack, C17 Stage 1 wireframe and copy redesign):
+
+1. **Current page and conversion job `[BRIEF]`**: the current page in desktop and mobile views, the traffic source, the target persona, the offer, and the single conversion job, from the C17 Stage 0 entry facts (current page state, captured for this case).
+2. **Upstream diagnosis and page baseline**: the `landing-page-cro-and-design-qa-ja` diagnosis or baseline record for this page, plus page-level analytics and inquiry or signup numbers (last 30 to 90 days).
+3. **Proof receipts for any claim on the page `[PROOF]`**: a verified side-by-side receipt or live output excerpt behind each proof claim, with its date (dated source; an undated receipt is treated as stale).
+4. **Buyer or visitor friction evidence**: inquiry transcripts, user-testing notes, or session observations showing where visitors hesitate or drop off (dated within 90 days).
+5. **Copy-paste starter workflow `[STARTER]`**: the verified starter workflow offered on the page, when the wireframe includes the starter block (current version for this case).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (current page capture in desktop and mobile views, upstream CRO diagnosis and analytics export, dated proof-receipt check, and visitor-friction or inquiry-log review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -134,7 +147,7 @@ Output is valid only when Field 6 records a 6-dimension score and explicit PASS/
 Never print internal build notes, personal names, vendor/model names, or invented proof.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.1 standard.
+Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
 
 ## Procedure
 1. Read `[BRIEF]`, `[PROOF]`, and `[STARTER]`; mark any missing evidence `[MISSING]`.
@@ -148,3 +161,6 @@ Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-
 ## Skills Executed
 - `landing-page-section-blueprint` v1.0.0: PASS
 - `publishing-qa` v1.0.0: PASS
+
+## Changelog
+- v1.0.2 (2026-12-29): Added `## Required Evidence Inputs` (current page and conversion job, upstream diagnosis and page baseline, dated proof receipts, visitor friction evidence, starter workflow) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X2 for the C17 Stage 1 wireframe and copy redesign.
