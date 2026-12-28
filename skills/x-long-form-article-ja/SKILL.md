@@ -1,0 +1,124 @@
+---
+name: x-long-form-article-ja
+version: "1.0.0"
+description: "Draft and package a native Japanese X long-form Article paired with a 5-Card visual summary hybrid for Japanese corporate marketers. Enforces composer-access verification (HOLD: Research Required if X Article composer access on the target account is unverified, with fallback to Note + X pair or 5-card carousel), strict 9-13 zero-bare-Note-link compliance in main X post and first self-reply, 100% manual X publishing, and model-agnostic / tool-agnostic craft."
+---
+
+# X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers)
+
+## F1 Header block
+Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
+Scope statement: this skill produces only the seven-field X Long-Form Article + 5-Card Hybrid Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or 5-card carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+
+## F2 Source pin and evidence discipline
+- Basis: [AID] AID Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M1, 2026-12-28), AID Must-Follow 100 Implementation Spec (2026-12-28), `japanese-x-channel`, `social-image-and-carousel-packet`, `x-hook-and-post-scorer-ja`, and `publishing-qa`.
+- Evidence labels (working record only): `[SUPPLIED]` dated X Article composer access confirmation on the target account, verified source claim sheet and primary citations, locked Brand Holotype Model and visual tokens, and active voice contract; `[AID]` X Article + 5-Card hybrid architecture, 9-13 link ban, and directional-only X ranking guardrails.
+- **Directional-Only Ranking Guardrail:** Native dwell, bookmarks, substantive author-engaged replies, and profile conversion are directional heuristics only. Never hard-code historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
+
+## Required Evidence Inputs
+Before drafting a native X long-form Article + 5-Card hybrid, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **Verified X Article composer access record for the target account (dated within 30 days):** explicit confirmation that the target X account has active native X Article composer access and knows current cover-image and formatting constraints. **If this input is missing, unverified, or stale, STOP immediately and return `HOLD: Research Required`** (and note the safe fallback: reshape into a Note + X pair or a standalone 5-card X carousel until composer access is verified).
+2. **Verified source claim sheet and primary citations:** every fact, figure, case detail, and scope limit dated and traceable to primary sources (zero unverified duration or lift claims; unverified figures labeled `未確認` and excluded from settled claims).
+3. **Locked Brand Holotype Model and palette specification:** `#FFFFFF` ground, `#111111` foreground, `#C62128` single accent, handle/series stamps, and corporate-marketer audience lock (zero bakery, local-shop, or SMB examples).
+4. **Active brand voice contract and 9-13 channel policy:** plain peer Japanese register, zero clickbait, 100% manual X publishing, and zero bare Note links in the main X post or first self-reply.
+
+## F3 MANDATORY OUTPUT RULES
+<!-- BEGIN OUTPUT SPEC -->
+Deliver all seven fields in exact order.
+
+Field 1. Composer-Access Gate and Topic Lock:
+- Record target account handle, dated X Article composer-access verification status (`VERIFIED` -> proceed; `MISSING` / `UNVERIFIED` / `STALE` -> stop with `HOLD: Research Required` and specify the fallback reshape path).
+- Lock target reader (Japanese in-house corporate marketer), single core thesis, CEP workplace moment, and evidence mode (`確認済み` primary facts vs. `仮説` working inferences).
+
+Field 2. Native X Article Structure and Full Japanese Body:
+- **Title:** concise, non-clickbait Japanese title pairing the corporate-marketer task tension with the concrete deliverable (zero throat-clearing, zero hype).
+- **Cover Visual Spec:** `16:9` locked-palette (`#FFFFFF` / `#111111` / `#C62128`) clean header brief adhering to Separate Picture from Text (real editable Japanese text layer, zero baked raster text).
+- **Opening (First 3 Lines):** concrete weekday corporate marketing tension, core judgment, and explicit reader fit; zero greetings or preambles.
+- **Structured Sections (3 to 5 H2/H3 blocks):** short phone-readable paragraphs (3 to 5 mobile lines max), explicit Fact vs. Reconstruction separation, trade-off framing over binary dogma, and full `Brand Holotype Model` naming where applicable.
+- **Plain-Text Copyable Takeaway Box:** one directly usable checklist or diagnostic structure at the end of the X Article (strictly model-agnostic and tool-agnostic).
+- **Primary-Source Citation Block:** dated primary citations with scope/sample limits intact.
+
+Field 3. Five-Card Visual Summary Packet (Paired Companion):
+Specify all 5 cards in `1536 x 2048` (3:4 portrait) or locked campaign aspect ratio following `social-image-and-carousel-packet` (dual-coded spatial layout, zero text walls, locked 3-color palette, handle top-left / series top-right / `1 / 5` to `5 / 5` bottom-right from Card 2 onward):
+- **Card 1:** 6-to-12 full-width char bold Japanese deliverable-promise headline + 1-line concrete asset subtitle.
+- **Card 2:** Core problem structure or diagnostic leak (spatial diagram + concise JA labels).
+- **Card 3:** Underlying mechanism or framework breakdown (e.g., filled `Brand Holotype Model` or decision matrix).
+- **Card 4:** Concrete corporate B2B/B2C contrast or AI mistake-to-fix structural example (strictly model-agnostic).
+- **Card 5:** 3-step Monday action checklist + calm attribution (zero bare external URL baked into the image).
+
+Field 4. Distribution Wrapper Post and 9-13 Link-Compliance Check:
+- Draft the native X wrapper post (or quoted-Article post carrying the 5-Card visual summary) that delivers complete standalone value inside the X feed.
+- **9-13 Hard Gate:** verify ZERO bare Note links in the main X post AND ZERO bare Note links in the first self-reply. Point readers to the native X Article or profile bio hub only; never drop a bare external Note URL in the main post or first self-reply.
+- Close with at most one narrow, role-grounded practitioner question (zero engagement bait or rage bait).
+
+Field 5. Claim Fidelity and Anti-Slop Audit:
+- Map every number, case detail, and causal verb in the X Article and 5-Card packet back to Field 1 verified primary sources.
+- Confirm zero unverified duration or lift claims, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and zero non-corporate (bakery/SMB/local-shop) examples.
+
+Field 6. Pre-Publish QA Chain Handoff:
+- Route the finished X Article + wrapper post + 5-Card packet through the locked C19/C21 verification chain:
+  1. `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja`
+  2. `x-hook-and-post-scorer-ja` (`>= 27/30`) + `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`)
+  3. `diagram-clarity-and-taste-gate-ja` + `generated-asset-acceptance-check` + `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`)
+  4. `publishing-qa` -> Owner manual approval (100% manual X publishing).
+
+Field 7. Disposition and Fallback Option:
+- Issue exact disposition: `READY FOR QA CHAIN` (only when composer access is verified and all fields pass) or `HOLD: Research Required` (when composer access or primary sources are unverified, explicitly naming the reshape path to a Note + X pair or 5-card carousel).
+
+Credit: AID
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+1. X Article composer access on target account verified within 30 days (else `HOLD: Research Required` issued with fallback reshape)?
+2. Native X Article body opens without throat-clearing, maintains phone-width readability, separates Fact vs. Reconstruction, and includes dated primary citations?
+3. 5-Card visual packet includes Card 1 6-to-12 char deliverable-promise title, dual-coded spatial layout, and uniform stamps from Card 2 onward?
+4. Distribution wrapper post strictly obeys 9-13 (ZERO bare Note link in main X post or first self-reply) and 100% manual X?
+5. Zero hard-coded 2023 X Heavy Ranker numeric weights, zero unverified duration/metric claims, full `Brand Holotype Model`, zero em dashes/horizontal bars, strictly model-agnostic and tool-agnostic?
+6. Credit line `Credit: AID` appears once at the end of Field 7?
+
+## F5 Exclusions
+- Does not auto-post or schedule on X.
+- Does not bypass composer-access verification.
+- Does not replace `japanese-x-channel` for standard single posts or short threads, or `note-long-form-article-ja` for Note articles.
+- Does not invent figures, quotes, or engagement outcomes.
+
+## F6 No additions rule
+Only the F3 seven-field output in F8 reader layers. No clickbait, no engagement bait, no bare Note URLs in main X post or first self-reply, and no vendor tool instructions.
+
+## F7 Deviation classes
+- D1: Drafting an X Article for release when account composer access is unverified instead of returning `HOLD: Research Required`.
+- D2: Placing a bare Note URL in the main X post or first self-reply (9-13 violation).
+- D3: Packing dense text walls onto the 5 summary cards instead of dual-coded spatial layouts.
+- D4: Citing unverified duration/percentage stats or 2023 X Heavy Ranker numeric weights as live guarantees.
+- D5: Leaking AI model/vendor names, em dashes, SMB/bakery drift, or internal IDs.
+
+## F8 Reader layers
+Order: (1) 3-line plain-Japanese summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: AID`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+
+## F9 Internal self-check gate
+Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
+
+## F10 Test hooks
+Verify (a) unverified X Article composer access returns `HOLD: Research Required` plus Note+X / 5-card fallback, (b) a verified account produces a complete X Article + 5-Card packet with zero bare Note links in main post or self-reply #1, (c) Card 1 enforces 6-to-12 char deliverable-promise title, and (d) `aid_doc_check.py --strict-palette` exits 0. Never copy test hooks into reader outputs.
+
+## F11 No leakage
+No internal tags, internal IDs, gate language, or builder commentary in reader output.
+
+## F12 Custody
+Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
+
+## Procedure
+1. Check Required Evidence Inputs; immediately return `HOLD: Research Required` with fallback reshape if X Article composer access or primary citations are missing/stale.
+2. Lock Field 1 thesis, CEP workplace moment, and evidence lane.
+3. Draft the native Japanese X Article body, plain-text takeaway box, and primary citation block in Field 2.
+4. Build the 5-Card visual summary packet specification in Field 3.
+5. Draft the 9-13-compliant distribution wrapper post in Field 4.
+6. Run the claim fidelity and anti-slop audit in Field 5 and attach the C19/C21 QA handoff in Field 6.
+7. Issue the Field 7 disposition and complete the F4 self-check.
+
+## Skills Executed
+- `decision-research-readiness-gate` v1.0.0: PASS
+- `japanese-x-channel` v0.1.6: PASS
+- `social-image-and-carousel-packet` v1.0.2: PASS
+- `x-hook-and-post-scorer-ja` v1.0.1: PASS
+- `publishing-qa` v0.1.7: PASS

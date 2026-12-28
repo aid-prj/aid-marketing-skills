@@ -1,14 +1,14 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.3.1"
+version: "0.3.2"
 description: "Write the full text of a long Japanese article for note (framework-backed or non-framework corporate owned-media), consuming editorial-narrative-arc-ja (selectable Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative governing order) and japanese-note-channel Mode 1 spec, verifying the two-tier title gate (28 to 32 full-width SEO front-load / <=45 Note display), and handing off to japanese-note-channel Mode 2 plus the locked C6 editorial chain (geo-writing-for-ai-answers -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja -> publishing-qa)."
 ---
 
 # note Long-Form Articles (JA)
 
 ## F1 Header block
-Skill ID: SK-W07 | Skill: note long-form articles, Japanese | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.3.1 (2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 selectable prose story modes Arc A 4-beat Framework and Arc B 5-beat Case Study while preserving Non-narrative governing order, supplied Mode 1 headings, single-case causal ceiling, and prose-first boundary with business-manga-explainer-ja) | Master: SK-W07 Master v1.0 (2026-12-20) + v0.2.0 voice-contract alignment (2026-12-28).
+Skill slug: note-long-form-article-ja | Skill: note long-form articles, Japanese | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.3.2 (2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 selectable prose story modes Arc A 4-beat Framework and Arc B 5-beat Case Study while preserving Non-narrative governing order, supplied Mode 1 headings, single-case causal ceiling, and prose-first boundary with business-manga-explainer-ja) | Master: note-long-form-article-ja Master v1.0 (2026-12-20) + v0.2.0 voice-contract alignment (2026-12-28).
 Scope statement: this skill produces only the seven-field long-form article craft output at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as writing and checking steps. Boundary: `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec) supplies the locked article form, evidence grounding, final title, opening 120-character lock, and headings outline BEFORE this skill drafts the body; this skill takes those Mode 1 inputs unchanged and never silently re-decides them, while verifying the reconciled two-tier Japanese title-length gate (SEO search title primary query front-loaded within 28 to 32 full-width characters; Note display headline <=45 Japanese characters). After drafting, this skill hands the finished body to `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record) and into the locked downstream C6 editorial sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `output-quality-reader-simulator-ja` -> `publishing-qa`. Voice and formatting guardrails (register, pronoun, bolding, list limits, punctuation, and CTA permission or ban) defer strictly to the active brand voice contract built with `voice-system-builder`. This skill owns the governing order, section building, phone-width rhythm and re-entry, one running example, evidence lanes inside the body, figure callouts and plain-line tables in the body, the contract-compliant written ending, and the explicit Field 6 value-test gate on every article.
 
 ## F2 Source pin
@@ -30,7 +30,7 @@ Field 6. Value-test gate, explicit for this article: what this written body give
 
 Field 7. Craft handoff: what is handed downstream and its state: (1) to `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist), the finished body in Field 2 ready for Fields 5 to 7 (eyecatch/figures, magazine and hashtag plan under publication hold, and value/verification record), with the Mode 1 specification inputs used unchanged listed (final title plus two-tier title check note: 28 to 32 full-width SEO front-load and <=45 Note display headline, article form, opening 120-character lock, headings outline) and any input that was not supplied named; (2) to downstream C6 Japanese editorial and QA skills in strict locked sequence matching `seo-writing-ja` Field 5: `geo-writing-for-ai-answers` (AI-answer citation readiness) -> `stop-ai-slop-jp` (AI-tell review, MUST run before line editing) -> `line-editing-ja` (native Japanese line edit against the active brand voice contract) -> `fact-checking-ja` (primary-source, numeric, quotation, and Japan regulatory check) -> `publishing-qa` (final release decision); (3) to the article production waterfall, the remaining gates this body is ready for, with no waterfall verdict claimed by this skill; every gap, unconfirmed source, and framework point left open, named with its owner and next check; and one sentence on what this run does not do (it does not silently rewrite a supplied Mode 1 title or specification field, does not run `geo-writing-for-ai-answers`, `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, or `publishing-qa` as separate passes, does not produce a figure, and does not publish, post, reserve, or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「note-long-form-article-ja note Long-Form Articles (JA)」v0.3.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「note-long-form-article-ja note Long-Form Articles (JA)」v0.3.2、2026-12-28。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -75,3 +75,28 @@ Lock Field 1 with the `editorial-narrative-arc-ja` v1.0.0 story mode (Arc A 4-be
 ## Skills Executed
 - `skill-lifecycle-and-wiring` v1.0.0, aid-skills: PASS: overnight branch reconciliation, conflict resolution, and wiring check of consuming workflows for this integration pull request.
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+
+## Required Evidence Inputs
+Before drafting the full Japanese Note article body, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **Completed `japanese-note-channel` Mode 1 specification:** locked article form, discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), two-tier verified final title, counted 120-char opening, and headings outline.
+2. **Primary-source evidence dossier:** completed framework run with certainty label OR verified primary-source citations with dates, sample/scope limits, and exact figures (any unverified figure marked `未確認` in the working record and excluded from settled claims).
+3. **Active brand voice contract and editorial arc selection:** locked register, bold/CTA rules, corporate Japanese marketer audience (zero bakery/local-shop/SMB drift), and `editorial-narrative-arc-ja` mode selection.
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing source or Mode 1 input before writing Field 2.
+
+## Must-Follow Task-First Structure, Verifiability, Zero-Pipe-Table, and Book Commentary Rules (v0.3.2, 2026-12-28)
+1. **Task-First Title and Opening Structure:**
+   - **Task-first title pairing:** Verify the Mode 1 title pairs a concrete corporate-marketer task keyword with a tangible deliverable asset (checklist, filled example, decision matrix, or worksheet) for search and reader-fit clarity.
+   - **First-3-lines conclusion above TOC:** Place the core takeaway and explicit reader fit in the first 3 lines directly above Note's native Table of Contents anchor so busy corporate marketers immediately confirm why to read on.
+2. **Verifiability, Copyable Appendix, and Zero-Pipe-Table Rule:**
+   - **Explicit Fact vs. Reconstruction disclosure:** Clearly separate public primary facts from AID framework reconstruction in every case study or teardown; never blur reconstructed analysis into reported company fact.
+   - **Primary-source citation box:** Attach a dated primary-source citation block on every case or research piece; tag any unverified figure `未確認` in the working record and never print unverified durations or percentages as fact.
+   - **Plain-text copyable appendix under every visual:** Directly beneath every visual diagram or sheet callout, include a clean plain-text copyable appendix block so readers can paste the structure directly into any AI tool or internal memo (strictly model-agnostic and tool-agnostic).
+   - **Zero Markdown pipe tables (Hard Ban):** Render all 3-to-4 option decision matrices and all filled framework reconstructions (including full `Brand Holotype Model` sheets) strictly as code-rendered PNG visual cards (locked `#FFFFFF` / `#111111` / `#C62128` palette) or structured H3 + bullet-list blocks. NEVER output Markdown pipe tables anywhere in a Note article.
+   - **Cross-surface companion worksheet handoff:** When paired with an X 1-screen diagram, Note carries the full copy-paste worksheet and primary bibliography (discovered via bio/hub/searchable title, honoring the 9-13 zero-bare-link rule on X).
+3. **Book Commentary Standard (Kind 8):**
+   - Plain chapter summaries are strictly banned.
+   - Every book commentary article MUST include: (a) full bibliographic citation (author, title, publisher, year), (b) an explicit selector viewpoint stating why this book matters now, and (c) concrete corporate Japanese marketing application with bounded scope.
+
+## Changelog (v0.3.2)
+- v0.3.2 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded task-first title pairing, first-3-lines conclusion above Note native TOC, explicit Fact vs. Reconstruction disclosure, dated primary-source citation box, plain-text copyable appendix under every visual, zero-pipe-table rule for decision matrices and filled Brand Holotype Model reconstructions, cross-surface companion worksheet handoff, and Kind 8 selector-viewpoint book commentary standard; normalized body skill IDs to canonical kebab-case slugs.

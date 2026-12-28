@@ -1,15 +1,14 @@
 ---
 name: japanese-x-channel
-legacy_id: FW-MED-021
-version: "0.1.5"
-description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use SK-W08-EN or SK-W08-JE."
+version: "0.1.6"
+description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use x-single-posts-en or x-single-posts-je."
 ---
 
 # Japanese X channel skill
 
 ## F1 Header block
-FW ID: FW-MED-021 | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-MED-021 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the AID voice. Where its rules restate the SK-W08-JE or SK-W09-JE discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.6 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the AID voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
 Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [AID] local design. Absent evidence: "not supplied".
@@ -35,7 +34,7 @@ Credit line, written exactly as the last line of every output: 出典：AID
 - SC7. Is the output free of English-channel material, article rewriting, and posting or scheduling, with exclusions surfaced, the handover note present, and the credit line exact and last?
 
 ## F5 Exclusions
-English posts and threads (SK-W08-JE, SK-W09-JE, and their EN variants); X Articles and Premium long posts; finishing, editing, or rewriting the note article; summarising the article instead of cutting it; growth, scheduling, posting, or publishing of any kind; any claim, number, cause, or example not in the article; splitting one idea across posts to escape the budget; padded posts for a case that fails the honesty tests.
+English posts and threads (x-single-posts-je, x-threads-je, and their EN variants); X Articles and Premium long posts; finishing, editing, or rewriting the note article; summarising the article instead of cutting it; growth, scheduling, posting, or publishing of any kind; any claim, number, cause, or example not in the article; splitting one idea across posts to escape the budget; padded posts for a case that fails the honesty tests.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A no-cut return, with its reason, is a complete output for that article.
@@ -69,9 +68,9 @@ Master section 7 order: build the claim sheet from the article, run the honesty 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-MED-021` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `japanese-x-channel` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `FW-MED-021` in the AID 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `japanese-x-channel` in the AID 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
@@ -86,3 +85,28 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Required Evidence Inputs
+Before cutting any Japanese X post or thread, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **Finished Japanese source article or verified claim sheet:** dated source draft containing every claim, figure, and stated scope limit (must be current to the release candidate; never cut from memory or an unverified summary).
+2. **Active brand voice and channel policy contract:** locked register, audience scope (Japanese corporate marketers at mid-to-large B2B/B2C firms; zero SMB/bakery/local-shop drift), and link-placement rule.
+3. **Verified figures and primary-source pointers:** every number or before/after measurement slated for a hook must carry a dated primary source or be omitted.
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input and verification check needed before drafting posts.
+
+## Must-Follow X Craft, Self-Contained Teaser, and Directional Ranking Rules (v0.1.6, 2026-12-28)
+1. **Hook and Tightness Craft Rules:**
+   - **Zero throat-clearing on line 1:** open directly with a concrete corporate marketing craft tension, diagnostic leak, or verified finding; ban greetings, preambles, and topic announcements.
+   - **Permitted high-signal hook frames:** (a) loss-framed diagnostic hooks showing where corporate B2B/B2C marketing value quietly leaks without fear-mongering, (b) measured-reality reveals using strictly verified numbers and bounded conditions (zero unverified duration or percentage claims), (c) strictly model-agnostic and tool-agnostic AI mistake-to-fix hooks showing a naive failure mode and its structural fix, and (d) Category Entry Point (CEP) workplace-moment hooks anchored in real corporate scenes (budget review, landing-page drop-off, positioning review, Brand Holotype Model alignment).
+   - **140-character core discipline:** keep core single Japanese X posts concise and mobile-scannable near 140 full-width characters where natural (hard ceiling remains 280 weighted characters).
+   - **Role-grounded teardown close:** close teardown posts with at most one narrow, answerable practitioner question tied to a specific corporate marketing role; ban vague engagement prompts.
+2. **Self-Contained Teaser and 9-13 Hard Link Ban:**
+   - Every Japanese X post and thread must deliver complete standalone value inside X.
+   - **Hard Ban (9-13 Rule):** ZERO bare Note links in the main X post AND ZERO bare Note links in the first self-reply. Never run a first-self-reply link-drop test. Point readers to the profile bio, pinned hub, or exact searchable Note title when deeper material exists.
+   - **100% Manual X and Audience Lock:** All posting remains manual and human-approved; all examples target Japanese corporate marketers only (zero local shops, bakeries, or SMB drift).
+3. **Directional-Only Ranking Heuristic Note:**
+   - Behavioral signals such as substantive author-engaged replies, profile conversion, native feed dwell, and avoiding negative feedback are treated strictly as **directional craft heuristics** only.
+   - Never hard-code historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
+
+## Changelog
+- v0.1.6 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Must-Follow 100 X hook/tightness craft rules, 9-13 zero bare Note link hard ban (main post and first self-reply), corporate-marketer audience lock, and directional-only X ranking heuristic guardrail; normalized legacy IDs to canonical kebab-case slugs.
