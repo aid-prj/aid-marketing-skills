@@ -1,0 +1,124 @@
+---
+name: output-score-ledger
+version: "1.0.0"
+description: "Layer 1 brand-agnostic living score ledger, one file per project, that records every scored creative or analytical output: date, output, chain, stage, skill versions, the objective anchor (Perception Flow Model stage, target perception change, Target CTA, declared or inferred), the score per dimension and total, the reader-test result, dimensions short of 5/5, release-floor result, and which research refresh, if any, was triggered. The release floor stays the minimum to ship; 30/30 is the target. Repeated shortfalls on the same dimension trigger research-skills-before-iterating-output for the skill behind them. A score whose objective anchor is genuinely ambiguous and cannot be reasonably inferred is marked invalid. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+---
+
+# Output Score Ledger
+
+## F1 Header block
+Skill slug: output-score-ledger | Skill: Output Score Ledger | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain skill | Scope: every output that receives a quality score or reader test, in any project.
+Core objective: make quality visible over time and turn every shortfall into a signal for improving the skill behind it. A score that is seen once and forgotten cannot show whether quality is compounding. A ledger that records the objective of each output, each dimension, and each shortfall shows which skill keeps falling short, and where.
+Scope statement: this skill defines the ledger file, its columns, the rules for writing a row after scoring, and the rules for reading the ledger to spot repeated shortfalls. It does not score outputs itself; the chain's QA and reader-test skills score, and this skill records. Every project specific enters only through generic input slots: Project Name, Ledger Path, Release Floor, Target Score, and Project Overlay Rules.
+
+## Required Evidence Inputs
+1. **Scored Output (required):** the output, its type, chain, and stage, and the versions of the skills that produced and scored it.
+2. **Objective Anchor (required):** the output's objective, the Perception Flow Model stage it serves, the target perception change, and the Target CTA, from the locked deliverable objective brief or the calling stage. See Step 1 for missing anchors.
+3. **Scores (required):** the score per dimension and the total, with the scale used by the scoring skill, and the scoring skill's name and version.
+4. **Reader-Test Result (required when a reader test ran):** for example the share of simulated readers who achieved the Target CTA, or the trial-intent verdicts.
+5. **Refresh Decision (optional):** the Refresh Decision Record from `research-skills-before-iterating-output`, if the check has run.
+
+If input 1 or 3 is missing, do not write a row; return `HOLD: Research Required`.
+
+## F2 Source pin and evidence discipline
+- Basis: the standing rule that every output is tracked in a running ledger, that the release floor stays the minimum to ship, and that 30/30 is the target, with every dimension judged against the output's objective in the Perception Flow Model.
+- Evidence discipline: record only scores that a scoring skill actually issued. Never fill a missing score by estimation. Mark simulated reader tests as simulated.
+
+## F3 MANDATORY OUTPUT RULES
+
+### Step 1: Anchor the score to the output's objective
+- Objective: a score means something only against what the output was meant to do. The same craft can be right for one Perception Flow Model stage and wrong for another.
+- Write down, before recording scores:
+  1. **Objective:** what this output is for, in one sentence.
+  2. **Perception Flow Model stage:** the stage the output serves, named as the project's Perception Flow names it. The book's standard form uses eight states: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信. A project that uses a variant form names its own stages.
+  3. **Target perception change:** what the reader should think or feel after the output, compared with before, in words the reader would use.
+  4. **Target CTA:** the one action the output should move the reader toward.
+- **Declared or inferred.** If the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, the scorer infers it, applies it, and marks it `inferred` with a one-line reason.
+- **Invalid.** Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name what is ambiguous, and send the output back to the stage that defines its objective. An invalid score does not count toward release and does not count as a shortfall.
+
+### Step 2: Judge each dimension against the anchor
+- Each dimension is scored by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
+- Record the scoring skill's own dimensions and scale. For 30-point rubrics, record all six dimensions out of 5 and the total out of 30. For rubrics on another scale, such as a 7-dimension 35-point slide review, record the native dimensions and total and the native scale; do not convert scales.
+
+### Step 3: Record shortfalls against the target
+- **Release floor:** the scoring skill's existing minimum to ship stays unchanged (for 30-point rubrics: at least 27/30 and no dimension below 4/5, plus any further conditions that skill sets).
+- **Target:** 30/30, meaning every dimension at 5/5.
+- Any output below the target lists each dimension below 5/5 in the `Dimensions short of 5/5` column, with a few words on why, tied to the anchor.
+- Record whether the output met the release floor, separately from the target.
+
+### Step 4: Write the row
+- One living file per project. Default path: `ledgers/output-score-ledger.md` in the project workspace, unless the project sets another path.
+- Append one dated row per scored output, and one new row per re-score after a rebuild, so rounds of the same output can be compared. Never overwrite or delete earlier rows.
+- After the post-QA refresh check, fill the `Refresh triggered` column.
+- **Weekly rotation queue.** When a skill has no research receipt or its receipt is stale, write `refresh queued: no/stale receipt (<skill slug>)` in that column. This applies whether the check found it before drafting or after scoring. If another refresh also ran for a different skill in the same row, record both, separated by a semicolon. A queued entry is not a score and does not count as a shortfall. The weekly rotation reads these entries and skips a skill once a newer research receipt exists beside it.
+
+### Ledger format
+```markdown
+# Output Score Ledger: <project name>
+Release floor: <from the scoring skills> | Target: 30/30 (every dimension 5/5)
+
+| Date (JST) | Output | Type | Chain | Stage | Producing skill versions | Scoring skill and version | Objective | Perception Flow Model stage | Target perception change | Target CTA | Anchor: declared / inferred (reason) | Dimension scores | Total / scale | Reader-test result | Dimensions short of 5/5 | Release floor met | Refresh triggered |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+```
+
+### Step 5: Read the ledger for repeated shortfalls
+- Objective: catch a skill that keeps losing points in the same place, even when its outputs still ship.
+- Group rows by producing skill and dimension. A repeated shortfall exists when the same dimension is below 5/5 on two or more scored outputs from the same skill since that skill's last research receipt, or on two rounds of the same output.
+- When a repeated shortfall exists, name the skill and dimension and hand them to `research-skills-before-iterating-output` as Trigger T3.
+- Report trends in plain language: which skills are moving toward 30/30, which dimensions keep falling short, and which refreshes were triggered.
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- Every row has an objective anchor marked declared or inferred, or is marked invalid with the ambiguity named.
+- Dimension scores add up to the recorded total.
+- Every total below the target lists its short dimensions.
+- Earlier rows were not changed.
+
+## F5 Exclusions
+- Does not score outputs or change any scoring skill's release floor.
+- Does not decide creative winners.
+
+## F6 No additions rule
+Do not add columns beyond those listed unless the project overlay supplies them as input.
+
+## F7 Deviation classes
+- Minor: column wording. Record it.
+- Major: scoring without an anchor when one could be declared or inferred, or editing earlier rows. Not allowed.
+
+## F8 Reader layers
+The ledger is a working record. Summaries for the owner are in plain language.
+
+## F9 Internal self-check gate
+Confirm the anchor, the arithmetic, and the shortfall list before appending the row.
+
+## F10 Test hooks
+- T-A: A post scores 28/30 with one dimension at 4. The row lists that dimension as short of 5/5 and records the release floor as met.
+- T-B: A slide review scores 33/35. The row records the native 35-point scale and lists dimensions below 5/5.
+- T-C: An article arrives with no declared objective, but it is clearly a first-touch explainer meant to make readers try a prompt. The anchor is inferred and marked `inferred` with a one-line reason.
+- T-D: An output could plausibly serve two different stages with different Target CTAs, and nothing upstream settles it. The score is marked invalid.
+
+## F11 No leakage
+No internal framework IDs, private file paths, client names, personal names, or brand taglines.
+
+## F12 Custody
+- Maintainer: the maintainer of the shared skill library
+- Target Repo: `aid-prj/aid-marketing-skills`
+
+## Procedure
+1. Collect the scored output, its anchor, and its scores.
+2. Anchor the score (Step 1) and judge dimensions against the anchor (Step 2).
+3. Record shortfalls (Step 3) and append the row (Step 4).
+4. Read the ledger for repeated shortfalls (Step 5) and hand any to `research-skills-before-iterating-output`.
+
+## Handoff Contract
+### Upstream Inputs
+- QA and reader-test skills: scores, verdicts, and the objective anchor.
+### Downstream Handoffs
+- `research-skills-before-iterating-output`: repeated shortfalls and ledger rows.
+- The project owner: plain-language trend summaries.
+
+## Changelog
+- v1.0.0 (2026-12-29): Initial release of the per-project output score ledger with objective anchoring to the Perception Flow Model, declared or inferred marking, the invalid rule for genuinely ambiguous anchors, shortfall tracking against the 30/30 target, and repeated-shortfall handoff to the research refresh.
+
+## Skills Executed
+- `objective-first-rule-refactoring`: PASS: each step states the objective it serves.
+- `publishing-qa`: PASS: hygiene and release gate check of this file before the integration pull request.
