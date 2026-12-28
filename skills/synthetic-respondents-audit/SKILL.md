@@ -1,14 +1,13 @@
 ---
 name: synthetic-respondents-audit
-legacy_id: FW-CPT-007
-version: "0.1.4"
+version: "0.1.5"
 description: "Audit a result or plan that uses AI-generated respondents in place of people, after Brand, Israeli and Ngwe. Use when someone shows survey answers made by AI and asks if they can be trusted. It does not create respondents."
 ---
 
 # Synthetic Respondents
 
 ## F1 Header block
-FW ID: FW-CPT-007 | Framework: Synthetic Respondents | Author credit: Brand, Israeli, Ngwe, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 | Master: FW-CPT-007 Master v1.0 (settled 2026-12-20)| Master template: Framework Study Master v1.4
+Canonical slug: synthetic-respondents-audit | Framework: Synthetic Respondents | Author credit: Brand, Israeli, Ngwe, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 | Master: synthetic-respondents-audit Master v1.0 (settled 2026-12-20)| Master template: Framework Study Master v1.4
 
 Scope statement: this skill produces only the Master's own output, a method and evidence audit of a synthetic respondent result or proposal. It does not generate respondents, query a model, collect human data, or replace a human study. The Master limits the framework to that audit. The plain layers are a chartered explanatory layer: they sit in their own containers in the reader order, the skill states here that they are explanatory and not the Master's framework content, nothing in them is presented as the Master's content, they do not distort the framework output, and their next steps stay inside the Master's scope as checks, with an owner's own open decision named only as the owner's.
 
@@ -16,6 +15,18 @@ Scope statement: this skill produces only the Master's own output, a method and 
 - Pin [A]: Brand, Israeli, Ngwe, Using LLMs for Market Research, HBS Working Paper 23-062, revised 30 April 2026, retrieved and verified in the Master settlement (title page, readable text layer, printed page numbers, 67 pages).
 - Holds: Table 3 disputed figure HOLD; transfers beyond the pinned paper HOLD; vendor products with unpublished workings HOLD and excluded.
 - Evidence labels [A], [C], [I], [P], [AID] as in the Master. Absent evidence is written not supplied, never filled in.
+
+## Required Evidence Inputs
+
+Before producing any final recommendation, diagnosis, or commitment with **Synthetic Respondents** (`synthetic-respondents-audit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit a result or plan that uses AI-generated respondents in place of people, after Brand, Israeli and Ngwe. Use when someone shows survey answers made by AI and asks if they...):
+
+1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
+2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
+3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
+4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
+
+- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -90,7 +101,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-CPT-007` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `synthetic-respondents-audit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 **Designed template specification (AID 249-framework slide library):**
 - **Framework:** Synthetic respondents check (answers made by AI) / 合成回答者の点検（AIが作った回答）
