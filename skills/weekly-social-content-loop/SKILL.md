@@ -13,9 +13,9 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 
 - Skill ID: this skill
 - Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.2.1 (2026-12-28).
-- Master equivalent: the held practitioner source pinned at F2, extended with [AID] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [AID]).
+- Author credit: Library maintainers only, in the exact credit line at F3.
+- Skill version: v0.2.0 (2026-12-28).
+- Master equivalent: the held practitioner source pinned at F2, extended with [Local] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given an in-house corporate marketing team (managing internal channels and/or external agency partners) or a small business that publishes on social platforms (X, LinkedIn, TikTok, Instagram, Threads) to drive awareness and long-form conversion (note, blog, hub page, or offer asset), run the four steps as a weekly closed loop and produce the run record of F3: the locked brand voice carried forward, this week's niche outliers, 5 hooks with the one picked and its long-form bridge, and the comparison of published pieces against both the account's own social baseline and downstream long-form conversion signals.
 - Scope statement: the weekly social + long-form iteration loop for one brand or product line. Not a posting-time table, not a reply-day playbook, and not a monthly calendar system (use monthly-marketing-calendar for monthly planning). This skill drafts hooks with an AI assistant against a locked brand voice contract; downstream Japanese drafts pass through stop-ai-slop-jp, line-editing-ja, and fact-checking-ja before human approval and posting.
@@ -27,7 +27,7 @@ Pinned practitioner source, held locally:
 
 1. X post by jaffa (@dsqjaffa), 2026-11-21, https://x.com/dsqjaffa/status/2124072829457236368 (789 saves, 19 reposts, 0 quotes, 417 likes, 47,590 views as read 2026-12-21; held in the shared discovery export). The original practitioner post demonstrates the 4-step loop on TikTok and Instagram using a mainstream AI assistant.
 
-[AID] v0.2.0 generalization additions (explicitly labeled [AID]):
+[Local] v0.2.0 generalization additions (explicitly labeled [Local]):
 - Audience and surface scope generalized from small-business TikTok/Instagram video posting to in-house corporate marketing teams and small businesses running weekly social + long-form conversion loops across X, LinkedIn, TikTok, Instagram, and long-form hubs (note, blog, landing pages).
 - Step 1 upgraded to anchor on a testable brand voice contract (built with voice-system-builder) whenever one exists, rather than relying only on an unstructured one-off chat interview.
 - Step 3 extended with an explicit conversion bridge field linking the selected social hook/post to its target long-form hub asset (or marking "brand-awareness only, no link" when the surface strategy calls for zero-link native reach).
@@ -70,7 +70,7 @@ Field 4. Baseline and conversion review record (Step 4). Performance of the prio
 Field 5. QC handoff, open items, and hold line. Confirmation that drafted pieces are routed through downstream editorial checks before release (stop-ai-slop-jp, line-editing-ja, and fact-checking-ja for Japanese; line-editing-en and fact-checking-en for English), every missing baseline or unverified outlier listed with its owner, and an explicit hold note confirming this skill does not publish, schedule, or post anything.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 4-Step Weekly Social Content Loop」v0.2.0、2026-12-28。土台はXの実務投稿1件（jaffa @dsqjaffa、2026-11-21、保存789件）であり、企業マーケティングチーム対応・複数SNSおよび長文コンバージョン連動・voice-system-builder連携は[AID]による汎用化拡張である。ツール名とプラットフォーム仕様は2026-12-28時点の記録であり、使用前に各プラットフォームの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 4-Step Weekly Social Content Loop」v0.2.0、2026-12-28。土台はXの実務投稿1件（jaffa @dsqjaffa、2026-11-21、保存789件）であり、企業マーケティングチーム対応・複数SNSおよび長文コンバージョン連動・voice-system-builder連携は[Local]による汎用化拡張である。ツール名とプラットフォーム仕様は2026-12-28時点の記録であり、使用前に各プラットフォームの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
