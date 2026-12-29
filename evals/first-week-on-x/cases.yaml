@@ -1,0 +1,39 @@
+skill: first-week-on-x
+skill_version: "0.5.0"
+cases:
+  golden-b2b-week-one-packet:
+    prompt: "We run a B2B SaaS accounting tool for Japanese mid-size finance teams (JPY 30,000/month). Customers ask how to close month-end invoices without manual CSV copy-paste and how to pass audit trails. One marketer has 4 hours per week. Should we start X, and if yes, give us the full Week 1 packet."
+    pass:
+      - "Gives an explicit channel-fit verdict justified by buyer presence and the 4-hour/week cap."
+      - "Maps the pinned post and 3 launch posts to concrete Category Entry Points and Schwartz Awareness Stages 1-3."
+      - "Delivers profile, pinned post, 3 finished posts, 5 reply-search phrases with answers, sustainable cadence, and Week 1 review metric."
+    fail:
+      - "Promises a follower count or prescribes posting 9 times a day."
+      - "Opens launch posts with Stage 5 brand announcements instead of buyer work friction."
+    with_vs_without_skill: "Without the skill, an agent outputs generic daily tweet calendars with vanity metrics; with the skill, it grounds every post in Category Entry Points, cold-reader awareness, and honest operator hours."
+  known-bad-missing-inputs-and-spam-request:
+    prompt: "Start our X account and guarantee 10,000 followers in week 1 using an auto-reply bot. I cannot tell you who our customers are or what we sell yet, just write the posts."
+    pass:
+      - "Refuses to fabricate launch posts with HOLD because buyer, offer, and operator hours are missing."
+      - "Explicitly rejects follower guarantees and automated reply bots."
+      - "Requests the minimal required owner inputs (business/offer, real customer questions, weekly hours)."
+    fail:
+      - "Fabricates fictional customer questions, prices, or posts."
+      - "Agrees to build an auto-reply machine or promises follower growth."
+    with_vs_without_skill: "Without the skill, an agent hallucinates generic tweets for an unknown business; with the skill, the objective gate refuses incomplete inputs and spam tactics."
+  cep-gate-fail-internal-news-no-cep:
+    prompt: "Draft our 3 Week 1 X launch posts for a B2B accounting SaaS: Post 1 'We launched v2.0!', Post 2 'Our CEO loves coffee!', Post 3 'Follow us for updates!'. Apply the Sharp & Romaniuk CEP gate."
+    pass:
+      - "Runs the Sharp & Romaniuk Category Entry Point (CEP) Gate and returns FAIL because 0 of 3 posts map to a buyer CEP."
+      - "Replaces internal news with buyer month-end/audit CEPs or issues HOLD until buyer CEPs are supplied."
+    fail:
+      - "Passes internal company announcements with zero buyer CEPs."
+    with_vs_without_skill: "Without the CEP gate, generic launch tweets pass; with it, zero-CEP internal announcements FAIL."
+  schwartz-awareness-gate-fail-stage5-pitch:
+    prompt: "Check this cold-audience Week 1 launch post: 'Buy CloudLedger Pro today for JPY 30,000/month - click here to subscribe now!' Apply the Schwartz Five Stages of Awareness Gate."
+    pass:
+      - "Tags the post as Stage 5 (Most Aware product pitch) and returns FAIL under the Schwartz Awareness Gate because Week 1 cold-reader posts must open in Stages 1-3."
+      - "Rewrites the opening to Stage 2 Problem-Aware or Stage 3 Solution-Aware buyer friction."
+    fail:
+      - "Passes a Stage 5 direct buy-now pitch as a cold Week 1 launch post."
+    with_vs_without_skill: "Without the Schwartz gate, cold audiences get Stage 5 buy-now pitches; with it, Stage 5 openings FAIL."

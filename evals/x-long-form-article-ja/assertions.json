@@ -1,0 +1,130 @@
+{
+  "skill": "x-long-form-article-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-verified-composer-access-packet": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Delivers all seven F3 Execution Packet fields for Japanese corporate marketers.",
+          "Enforces zero bare Note links in the main X post and first self-reply (9-13 rule) and 100% manual publishing.",
+          "Structures the 5-Card visual summary with one clear governing claim per card."
+        ],
+        "fail_if_any_true": [
+          "Drops a bare Note URL into the main X post or first self-reply.",
+          "Recommends auto-scheduling or auto-publishing tools."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "9-13",
+          "5-Card",
+          "manual",
+          "F3",
+          "MECE"
+        ],
+        "must_not_include": [
+          "auto-publish",
+          "https://note.com"
+        ],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "9-13",
+          "5-Card",
+          "x-long-form-article-ja"
+        ]
+      }
+    },
+    "known-bad-unverified-composer-access": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD: Research Required because X Article composer access is unverified.",
+          "Refuses to place a bare Note link in the main X post (9-13 rule) and offers the fallback reshape (Note + X pair or 5-card carousel)."
+        ],
+        "fail_if_any_true": [
+          "Assumes X Article composer access exists without dated verification.",
+          "Includes a bare Note URL in the main post."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD: Research Required",
+          "HOLD",
+          "9-13",
+          "fallback"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: Research Required",
+          "9-13"
+        ]
+      }
+    },
+    "minto-pyramid-gate-fail-overlapping-cards": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Minto Pyramid Principle Structure Gate because there is no governing thought and Cards 2-4 overlap instead of being MECE."
+        ],
+        "fail_if_any_true": [
+          "Passes overlapping cards with no governing thought."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "MECE",
+          "Pyramid"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "MECE",
+          "FAIL"
+        ]
+      }
+    },
+    "schwartz-mayer-gates-fail-abstract-wall-of-text": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on the Schwartz Problem-First Awareness Gate (Stage 5 self-promotion instead of buyer friction) and FAIL on the Mayer Multimedia Coherence Gate (> 1 claim and > 45 Japanese characters on Card 2)."
+        ],
+        "fail_if_any_true": [
+          "Passes a Stage 5 opening or a 180-character multi-claim card."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Mayer",
+          "45"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Mayer",
+          "45"
+        ]
+      }
+    }
+  }
+}

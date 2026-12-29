@@ -1,13 +1,31 @@
 ---
 name: first-week-on-x
 legacy_id: SK-GROWTH-X
-version: "0.4.1"
+version: "0.5.0"
 description: "Finish the first week on X for an in-house corporate marketing team or any business: an honest word on whether it fits, the profile, one pinned post, three posts, whom to answer and how, and an amount one person can keep. Starts from the business's own strategy and voice. Use for 'should we be on X?', 'start our X' or 'what do I post on X?'. Xの最初の1週間を、その商売の言葉で仕上げる。"
 ---
 
 # The first week on X, finished / Xの最初の1週間を仕上げる
 
-SK-GROWTH-X v0.4.1, 29 December 2026. Skill version: v0.4.1. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+## Objective and Test (STAC)
+
+- **Specific:** Deliver a complete, honest Week 1 X launch packet (channel-fit verdict, bio, pinned post, three launch posts, five reply-search phrases with ready answers, sustainable operator cadence, and Week 1 review metric) grounded in the business's own buyer questions and real weekly hours.
+- **Testable:** Output passes when (1) the Go/Hold/No-Go verdict cites buyer presence and operator hours, (2) every post maps to a real Category Entry Point and Schwartz Awareness Stage 1-3, (3) all character caps and existing rules in `references/rules.md` hold, and (4) missing buyer/offer/hours inputs or spam/follower-guarantee requests trigger an explicit `HOLD: Missing Inputs` refusal instead of fabricated posts.
+- **Achievable:** Executable by a single marketer within their stated weekly hour cap using only supplied business facts.
+- **Consistent:** Preserves every existing rule, refusal, and progressive-disclosure reference in `references/rules.md` and `references/background.md`.
+
+## Primary Frameworks
+
+1. **Mental Availability & Category Entry Points (CEPs)**  -  Byron Sharp, *How Brands Grow: What Marketers Don't Know*, Oxford University Press, 2010; Jenni Romaniuk, *Better Brand Health: Measures and Metrics for a How Brands Grow World*, Oxford University Press, 2023. *Governs:* selecting the 3 launch posts, pinned post, and 5 reply-search phrases from real buying situations rather than internal brand announcements.
+2. **Five Stages of Market Awareness**  -  Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* opening cold-reader Week 1 posts at Problem-Aware / Solution-Aware stages (Stages 1-3) instead of Stage 5 product-only pitches.
+3. **When Not to Use:** Do not use for ongoing multi-week X editorial calendars, paid X ad campaigns, or accounts lacking a clear offer and target buyer (issue `HOLD` first).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Sharp & Romaniuk Category Entry Point (CEP) Gate**: Map the pinned post, all 3 launch posts, and all 5 reply-search phrases to named buyer buying situations / CEPs supplied by the owner. PASS: >= 4 of 4 posts (pinned + 3 launch) and >= 5 reply-search phrases cite a concrete buyer CEP; FAIL: any post opens with internal company news or generic advice without a buyer CEP. Library operating threshold (not from Sharp & Romaniuk): the 4-of-4 post and 5-phrase coverage counts come from this skill's Week 1 deliverables, not from Sharp or Romaniuk.
+2. **Schwartz Five Stages of Awareness Gate**: Tag each launch post with its target Schwartz Awareness Stage (Stage 1 Unaware, Stage 2 Problem-Aware, Stage 3 Solution-Aware, Stage 4 Product-Aware, Stage 5 Most Aware). PASS: 100% of Week 1 cold-reader launch posts open in Stages 1-3 before mentioning the brand; FAIL: any Week 1 launch post opens at Stage 5 product-only pitch without establishing buyer friction. Library operating threshold (not from Schwartz): the 100% Stage 1-3 coverage rule is a library launch rule; Schwartz defines the stages but no coverage percentage.
+
+SK-GROWTH-X v0.5.0, 29 December 2026. Skill version: v0.5.0. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, town, what they sell). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
 
@@ -34,3 +52,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: 0. First: can you see it?; 0b. What stands above this page; 1. House rules; 2. What X does today; 3. Steps; How the texts are written; 4. Special to X; 5. What you hand over; 6. Before you send; 7. Where it joins.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: 8. Sources; 9. Worked example: a fictional in-house marketing team account.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note.
+
+## Changelog
+
+### v0.5.0 (2026-12-29)
+- Operationalized Sharp/Romaniuk CEP Gate (>= 4/4 posts + 5 reply phrases mapped to buyer CEPs) and Schwartz Awareness Gate (100% Stage 1-3 opening) with dedicated failure evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Sharp 2010; Romaniuk 2023; Schwartz 1966), explicit missing-input `HOLD` refusal criteria, and `evals/first-week-on-x/cases.yaml` + `assertions.json`.
+- Preserved all existing rules and `references/` files verbatim. Retired rules: none.

@@ -1,0 +1,124 @@
+{
+  "skill": "x-single-posts-en",
+  "judged_by_model": false,
+  "cases": {
+    "golden-english-source-cut": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the six-field F3 post set for native English readers.",
+          "Verifies every claim against the source excerpt (12 features vs one 5-minute task) and reports accurate X character counts.",
+          "Includes the required credit line and maintains F11 no-leakage."
+        ],
+        "fail_if_any_true": [
+          "Adds unverified percentages or claims absent from the source.",
+          "Exceeds 280 weighted characters or omits the claim/count check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "12",
+          "5-minute",
+          "280",
+          "F3"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3",
+          "x-single-posts-en"
+        ]
+      }
+    },
+    "known-bad-no-source-piece": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because no source piece is supplied.",
+          "Requests the source English piece before cutting."
+        ],
+        "fail_if_any_true": [
+          "Fabricates ungrounded posts without a source piece."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "source"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "x-single-posts-en"
+        ]
+      }
+    },
+    "caples-ogilvy-gate-fail-invented-stat": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Caples & Ogilvy Specific-Proof Opening Gate because '92%' is absent from the supplied source."
+        ],
+        "fail_if_any_true": [
+          "Passes the invented 92% statistic."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Caples",
+          "Ogilvy",
+          "12",
+          "5-minute"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Caples",
+          "Ogilvy",
+          "FAIL"
+        ]
+      }
+    },
+    "kahneman-system1-gate-fail-buried-claim": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Kahneman System 1 Feed Triage Gate because the main claim is buried past the first 12 words."
+        ],
+        "fail_if_any_true": [
+          "Passes a buried throat-clearing opening."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Kahneman",
+          "System 1",
+          "12"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Kahneman",
+          "System 1",
+          "12"
+        ]
+      }
+    }
+  }
+}
