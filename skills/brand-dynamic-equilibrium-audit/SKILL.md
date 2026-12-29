@@ -1,0 +1,97 @@
+---
+name: brand-dynamic-equilibrium-audit
+version: "1.0.0"
+description: "Audit whether a brand maintains Dynamic Equilibrium by preserving Target and Benefit DNA while actively renewing 4P, screening for the three causes of premature brand decline and name-only renewal traps. Use during annual brand reviews, leadership handovers, or before a brand renewal. For evaluating a new-category brand extension, see brand-extension-fit."
+---
+
+# Brand Dynamic Equilibrium Audit
+
+Layer: Layer 1 brand-agnostic domain capability. Brand DNA records, 4P history, and equity metrics enter through generic input slots.
+
+## Objective
+
+Prevent brands from dying prematurely: either from leaving 4P stagnant until it becomes obsolete, or from resetting brand DNA every time a brand manager rotates. This audit checks whether a brand sustains Dynamic Equilibrium so brand memory compounds into multi-year profit rather than cancelling itself out.
+
+Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 2-2, pp. 80-85 (Structure and Mechanism of profit, memory compounding, name-only reuse ban, Brand ROI alignment) and Chapter 2-5, pp. 118-124 (Dynamic Equilibrium and the three causes of premature brand lifecycle decline).
+
+## Required Evidence Inputs
+
+| Input Slot | Required | What Counts as Sufficient Evidence |
+| --- | --- | --- |
+| Locked Brand DNA | Yes | Current Brand Holotype Model (specifically Target Consumers, Benefit, and Equity) or documented baseline brand definition. |
+| 3-Year 4P and Campaign History | Yes | Dated record of Product, Price, Place, and Promotion changes (or lack of changes) over the past 2-3 years, plus any proposed renewal brief. |
+| Brand Equity & Business Trend | Yes | Multi-year trend in awareness/association/repeat/margin or unit price, plus agreed finance definition of Brand ROI if ROI is being debated. |
+
+### Failure Behaviour
+
+If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Research Required` naming the missing records. Never score Dynamic Equilibrium from a single ad or an undated summary.
+
+## Core Rules
+
+1. **Separate Product Lifecycle from Brand Lifecycle (pp. 118-120).**
+   - Objective: keep the brand alive across multiple product generations.
+   - Physical products and technologies inevitably decline; a brand (Meaning/Benefit) has no fixed biological lifespan if managed in Dynamic Equilibrium.
+
+2. **Verify Dynamic Equilibrium: constant DNA, actively renewed 4P (pp. 120-122).**
+   - Objective: preserve memory compounding while adapting to changing consumer environments, channels, and cultures.
+   - **Must stay constant:** core Target and Benefit DNA.
+   - **Must actively renew:** 4P execution (product formulation/format, pricing structure, distribution channels, communication expression).
+
+3. **Screen for all three causes of premature brand decline (pp. 122-123).**
+   - Objective: catch the exact failure mode before approving an annual plan or renewal.
+   - **Cause 1 - Outdated 4P (Stagnation):** DNA is intact, but Product, Price, Place, or Promotion has not evolved with modern usage or channels.
+   - **Cause 2 - Careless DNA Stretch or Dilution:** Target or Benefit was stretched arbitrarily to chase short-term volume, blurring what the brand means.
+   - **Cause 3 - 4P-First Reverse Flow:** trendy 4P tactics (new channels, viral formats, gimmicky SKUs) were launched without deriving from Target and Benefit, breaking Brand Syntax Model order.
+
+4. **Enforce the hard ban on Name-Only Reuse (pp. 81-84).**
+   - Objective: protect memory compounding (the long-tail accumulation of consistent benefit communication across years, p. 83) and avoid self-cancelling spend.
+   - Backstop: if a renewal proposal keeps an existing brand name solely for its awareness while replacing its core Meaning/Benefit, flag `FAIL: NAME_ONLY_REUSE_TRAP`. Erasing entrenched old meaning while building a conflicting new meaning costs more than launching a new brand name (p. 84).
+
+5. **Connect brand health to profit Structure and Mechanism, and align Brand ROI definitions (pp. 80-86).**
+   - Objective: defend multi-year brand consistency in CFO-ready terms.
+   - Verify whether added meaning still supports price minus cost margin (Structure, pp. 80-81) and whether consistent benefit messaging is compounding year-over-year memory rather than resetting every fiscal year (Mechanism, pp. 81-83).
+   - If Brand ROI is disputed, require explicit alignment with finance on both numerator (sales vs profit, single-period vs multi-year carryover) and denominator (media only vs full 4P/store/packaging cost; pp. 84-86).
+
+## Procedure
+
+1. **Validate inputs.** Issue `HOLD: Research Required` if DNA or multi-year 4P history is missing.
+2. **Audit DNA Continuity (Target & Benefit):** compare current and proposed Target/Benefit against the 3-year baseline. Check for Cause 2 (Careless DNA Stretch) and `NAME_ONLY_REUSE_TRAP`.
+3. **Audit 4P Renewal Cadence:** inspect Product, Price, Place, and Promotion changes over 3 years. Check for Cause 1 (Outdated 4P) and Cause 3 (4P-First Reverse Flow).
+4. **Check Profit Structure & Memory Compounding:** evaluate whether communication consistency supports multi-year memory accumulation and margin defense, and note any unresolved Brand ROI numerator/denominator mismatch.
+5. **Issue Scorecard Verdict:** assign `PASS` (Dynamic Equilibrium intact), `WARN` (partial drift requiring targeted 4P refresh or DNA tightening), or `FAIL` (active decline cause or name-only reuse trap) with concrete next actions.
+
+## Output Template
+
+```markdown
+# Brand Dynamic Equilibrium Audit Scorecard
+- **Overall Verdict:** PASS | WARN | FAIL
+- **DNA Continuity (Target & Benefit):** [Intact | Stretched | Replaced]
+- **4P Renewal Health:** [Active & Aligned | Stagnant | Reverse-Flow]
+- **Three Premature-Decline Causes Screen:**
+  1. Outdated 4P: CLEAR | WARN | FAIL ([evidence])
+  2. Careless DNA Stretch: CLEAR | WARN | FAIL ([evidence])
+  3. 4P-First Reverse Flow: CLEAR | WARN | FAIL ([evidence])
+- **Name-Only Reuse Trap Check:** CLEAR | FAIL: NAME_ONLY_REUSE_TRAP
+- **Memory Compounding & Brand ROI Alignment:** [Assessment + finance numerator/denominator note]
+- **Recommended Actions (max 3):**
+  1. [DNA protection action]
+  2. [4P renewal action]
+  3. [Governance / handoff action -> `brand-holotype` or `brand-management-role-and-process-design`]
+```
+
+## Worked Example (Generic)
+
+- **Input:** 18-year-old herbal bath-salt brand ("Mori Soak") whose locked DNA is "helping busy caregivers unwind in 15 minutes before sleep." Over 3 years, packaging and drugstore displays never changed, while a new manager proposes keeping the name "Mori Soak" to launch an energizing morning sports-recovery line for marathon runners.
+- **Audit Result:** `FAIL`. Cause 1 (Outdated 4P: stagnant retail/packaging) = WARN; Cause 2 (Careless DNA Stretch) = FAIL; `NAME_ONLY_REUSE_TRAP` = FAIL (keeping name awareness while reversing meaning from sleep unwinding to morning athletic energy).
+- **Action:** Reject name reuse for the morning sports concept (launch under a separate brand if pursued); keep Mori Soak's sleep-unwinding DNA intact and renew 4P via modern refill pouches, e-commerce gifting sets, and evening ritual retail displays.
+
+## Cross-References
+
+- `brand-holotype`: holds the locked DNA audited by this skill.
+- `brand-management-role-and-process-design`: embeds this audit into annual brand planning and manager handovers.
+- `brand-extension-fit`: evaluates whether a specific proposed new-category extension fits existing brand equity.
+- `brand-syntax-model`: restores Concept-to-4P order when Cause 3 (4P-First Reverse Flow) is detected.
+
+## Layer 2 Overlay Note
+
+A project overlay supplies only the brand's locked Brand Holotype Model, internal 3-year campaign archive, and finance-approved ROI definitions through the input slots.
