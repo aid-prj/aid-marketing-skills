@@ -5,6 +5,7 @@ This list covers the library as a whole. The newest version is at the top.
 ## Unreleased - 2026-12-29
 
 - Shortened the 42 descriptions that were over 500 characters, keeping what each skill does and when to use it.
+- [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.0.2 checks frozen work against its saved commit, warns about later file changes under the same skill version, and fails when a newer skill version exists.
 - Added tests for the two sheet render helpers (perception-flow and brand-holotype). They check missing arguments and that an existing picture is not overwritten.
 - Added a judging rubric and deterministic checks for all 34 eval cases. CI confirms each case has a rubric, an answer check, and a skill check. No model judged the cases.
 - Split the 20 largest oversized public skills with progressive disclosure. Each SKILL.md is now within the 20,000-byte budget, and the moved text stays in references/. Skills that are no longer over budget were removed from the size baseline.

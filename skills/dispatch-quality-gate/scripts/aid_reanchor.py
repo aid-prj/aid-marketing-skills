@@ -32,6 +32,7 @@ STANDING_RULES = [
     "6. Delete and rebuild from scratch on QA failure: fix the upstream skill first, never patch a failed output in place.",
     "7. Never ask the owner creative questions. Decide them with a target-reader test against locked STAC criteria and a non-maker check.",
     "8. Onboard every new output type with output-type-onboarding before its first piece ships.",
+    "9. For saved commits (frozen_main_sha), every skill hash must match that commit. A later file change with the same version is a warning; a newer skill version fails and requires a re-run. With no saved commit, compare directly with current main.",
 ]
 
 
@@ -100,6 +101,7 @@ def main(argv=None):
     ap.add_argument("--stage", choices=["dispatch", "show"], default="show")
     ap.add_argument("--root")
     ap.add_argument("--versions-file")
+    ap.add_argument("--frozen-versions-file", help="JSON records of skill versions and hashes at frozen commits")
     ap.add_argument("--public-clone")
     ap.add_argument("--private-clone")
     ap.add_argument("--public-repo", default="aid-marketing-skills")

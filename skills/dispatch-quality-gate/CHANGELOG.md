@@ -1,5 +1,8 @@
 # Changelog: dispatch-quality-gate
 
+## v2.0.2 (2026-12-29)
+- Check frozen builds against the saved commit named in `frozen_main_sha`. A different file with the same skill version on current main now gives a warning; a newer skill version still fails. Manifests without a saved commit keep the previous checks.
+
 ## v2.0.1 (2026-12-29)
 - Read foundation lock state only from each record's explicit Status field, failing closed when that field is missing, unrecognized, or conflicting.
 

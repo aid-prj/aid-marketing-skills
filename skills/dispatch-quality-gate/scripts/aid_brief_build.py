@@ -76,8 +76,26 @@ def build_brief(manifest_path, opts):
         if "/" in repo:
             repo = repo.split("/", 1)[1]
         ver = entry.get("version", "")
-        text, sha = fetch_skill_text(repo, name, opts)
         rec_sha = (entry.get("sha256") or "").strip().lower()
+        frozen = g.frozen_refs(m)
+        if repo in frozen:
+            fstate, info, _, raw = g.frozen_skill_info(repo, name, frozen[repo])
+            if fstate == "ok" and raw is not None:
+                text, sha = raw.decode("utf-8", errors="replace"), hashlib.sha256(raw).hexdigest()
+            else:
+                text, sha = fetch_skill_text(repo, name, opts)
+                if sha != rec_sha and repo == opts.public_repo and not opts.offline:
+                    from urllib.parse import quote
+                    commit = frozen[repo]
+                    if not isinstance(commit, str) or not gate_mod.re.fullmatch(r"[0-9a-fA-F]{7,40}", commit):
+                        return 1, "REFUSED: invalid frozen commit for skill '%s'." % name
+                    base = opts.public_raw.rstrip("/").rsplit("/", 1)[0]
+                    url = base + "/" + commit + "/skills/" + quote(name, safe="") + "/SKILL.md"
+                    with urllib.request.urlopen(url, timeout=20) as response:
+                        raw = response.read()
+                    text, sha = raw.decode("utf-8", errors="replace"), hashlib.sha256(raw).hexdigest()
+        else:
+            text, sha = fetch_skill_text(repo, name, opts)
         if rec_sha and rec_sha != sha:
             return 1, f"REFUSED: skill '{name}' sha256 in manifest ({rec_sha[:12]}...) does not match fetched SKILL.md ({sha[:12]}...)."
         skill_rows.append(f"| {BT}{name}{BT} | {BT}{repo}{BT} | v{ver} | {BT}{sha}{BT} |")
@@ -86,6 +104,8 @@ def build_brief(manifest_path, opts):
     show_cmd = f"python3 {SCRIPT_DIR / 'aid_dispatch_gate.py'} {os.path.abspath(manifest_path)} --stage show"
     if getattr(opts, "output_registry", None):
         show_cmd += f" --output-registry {os.path.abspath(opts.output_registry)}"
+    if getattr(opts, "frozen_versions_file", None):
+        show_cmd += f" --frozen-versions-file {opts.frozen_versions_file}"
     if opts.versions_file:
         show_cmd += f" --versions-file {opts.versions_file}"
     if opts.private_repo != "project-overlay-skills":
@@ -164,6 +184,7 @@ def main(argv=None):
     ap.add_argument("-o", "--out", help="Write the generated brief to this path (default: stdout)")
     ap.add_argument("--root")
     ap.add_argument("--versions-file")
+    ap.add_argument("--frozen-versions-file", help="JSON records of skill versions and hashes at frozen commits")
     ap.add_argument("--public-clone")
     ap.add_argument("--private-clone")
     ap.add_argument("--public-repo", default="aid-marketing-skills")

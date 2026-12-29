@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified dispatch quality gate (dispatch-quality-gate v2.0.1).
+"""Unified dispatch quality gate (dispatch-quality-gate v2.0.2).
 
 Checks one run manifest (aid-run-manifest.yaml) at two points:
   --stage dispatch   before a delegation brief is sent to a worker
@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.0.1"
+VERSION = "2.0.2"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -899,6 +899,201 @@ class Gate:
         except Exception as e:
             return ("skip", "could not reach %s (%s)" % (url, e.__class__.__name__), None)
 
+    def frozen_refs(self, m, rep=None):
+        """Return repository -> frozen commit. An absent field keeps live-only checks."""
+        errors = []
+        fields = [k for k in ("frozen_main_sha", "frozen_main_shas") if k in m]
+        if not fields:
+            return {}
+
+        def parse(value):
+            if isinstance(value, str):
+                return {self.o.public_repo: value}
+            if not isinstance(value, dict) or not value:
+                errors.append("frozen_main_sha must be a commit ID or a mapping from each repository to its commit ID.")
+                return {}
+            out = {}
+            for key, sha in value.items():
+                if key in ("locked_at", "frozen_at"):
+                    continue
+                repo = self._frozen_repo(key)
+                if repo is None:
+                    errors.append("frozen_main_sha names an unknown repository: %s." % key)
+                    continue
+                if repo in out and out[repo] != sha:
+                    errors.append("frozen_main_sha gives conflicting commits for %s." % repo)
+                out[repo] = sha
+            if not out and not errors:
+                errors.append("frozen_main_sha does not name a commit for any repository.")
+            return out
+
+        refs = parse(m[fields[0]])
+        if len(fields) > 1:
+            other = parse(m[fields[1]])
+            if refs != other:
+                errors.append("frozen_main_sha and frozen_main_shas name different commits. Keep one field.")
+        if rep is not None:
+            for e in errors:
+                rep.fail("skills_loaded", e)
+        return refs
+
+    def _frozen_repo(self, key):
+        k = str(key)
+        if "/" in k:
+            k = k.split("/", 1)[1]
+        k = k.replace("_", "-")
+        if k == self.o.public_repo.replace("_", "-"):
+            return self.o.public_repo
+        if k == self.o.private_repo.replace("_", "-"):
+            return self.o.private_repo
+        # The public manifests use a generic name for the private overlay repository.
+        aliases = {"project-overlay-skills", "aid-skills"}
+        if k in aliases and self.o.private_repo in aliases:
+            return self.o.private_repo
+        return None
+
+    def _frozen_clone(self, repo):
+        if repo == self.o.public_repo:
+            return getattr(self.o, "public_clone", None)
+        if repo == self.o.private_repo:
+            return self.o.private_clone
+        return None
+
+    def frozen_skill_info(self, repo, skill, sha):
+        """Read the skill at the frozen commit. Returns (state, version, sha256, raw bytes)."""
+        if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-fA-F]{7,40}", sha):
+            return ("error", "frozen_main_sha for %s is not a commit ID (%r). Use a quoted 7 to 40 character hexadecimal commit ID." % (repo, sha), None, None)
+        sha = sha.lower()
+        if not isinstance(skill, str) or not skill or skill in (".", "..") or "/" in skill or chr(92) in skill:
+            return ("error", "Invalid skill name for a frozen check: %r." % (skill,), None, None)
+        key = (repo, skill, sha)
+        if not hasattr(self, "frozen_cache"):
+            self.frozen_cache = {}
+        if key in self.frozen_cache:
+            return self.frozen_cache[key]
+        res = self._frozen_skill_info(repo, skill, sha)
+        self.frozen_cache[key] = res
+        return res
+
+    def _frozen_skill_info(self, repo, skill, sha):
+        path = "skills/%s/SKILL.md" % skill
+
+        def from_raw(raw):
+            return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw), raw)
+
+        clone = self._frozen_clone(repo)
+        if clone and os.path.exists(os.path.join(clone, ".git")):
+            try:
+                commit = subprocess.run(
+                    ["git", "-C", str(clone), "cat-file", "-e", sha + "^{commit}"],
+                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=20)
+                if commit.returncode == 0:
+                    shown = subprocess.run(
+                        ["git", "-C", str(clone), "show", sha + ":" + path],
+                        stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=20)
+                    if shown.returncode == 0:
+                        return from_raw(shown.stdout)
+                    return ("error", "Skill %s is not in %s at frozen commit %s." % (skill, repo, sha), None, None)
+            except (OSError, subprocess.SubprocessError):
+                pass
+
+        snapshot = getattr(self.o, "frozen_versions_file", None) or os.environ.get("DISPATCH_GATE_FROZEN_VERSIONS_FILE")
+        if snapshot:
+            try:
+                with open(snapshot, encoding="utf-8") as f:
+                    data = json.load(f)
+                matches = []
+                for commit_id, repos in data.items():
+                    cid = str(commit_id).lower()
+                    if re.fullmatch(r"[0-9a-f]{7,40}", cid) and (cid.startswith(sha) or sha.startswith(cid)):
+                        for r, table in repos.items():
+                            if self._frozen_repo(r) == repo:
+                                matches.append((cid, table))
+                if len(matches) > 1 and any(t != matches[0][1] for _, t in matches):
+                    return ("error", "The frozen versions file has conflicting records for %s at %s." % (repo, sha), None, None)
+                if matches:
+                    entry = matches[0][1].get(skill)
+                    if not isinstance(entry, dict) or not isinstance(entry.get("sha256"), str) or not HEX64_RE.match(entry["sha256"]):
+                        return ("error", "The frozen versions file has no valid hash for skill %s in %s at %s." % (skill, repo, sha), None, None)
+                    v = norm_version(entry.get("version")) or entry.get("version")
+                    return ("ok", v, entry["sha256"].lower(), None)
+            except (OSError, ValueError, AttributeError, TypeError) as e:
+                return ("error", "Cannot read the frozen versions file: %s." % e, None, None)
+
+        if repo == self.o.private_repo:
+            return ("error", "Cannot read private skill %s at frozen commit %s. Provide a private Git clone containing that commit or --frozen-versions-file." % (skill, sha), None, None)
+        if self.o.offline:
+            return ("error", "Cannot read skill %s at frozen commit %s while offline. Provide --public-clone with that commit or --frozen-versions-file." % (skill, sha), None, None)
+
+        from urllib.parse import quote
+        base = self.o.public_raw.rstrip("/").rsplit("/", 1)[0]
+        url = "%s/%s/skills/%s/SKILL.md" % (base, sha, quote(skill, safe=""))
+        try:
+            with urllib.request.urlopen(url, timeout=20) as r:
+                return from_raw(r.read())
+        except urllib.error.HTTPError as e:
+            return ("error", "Cannot read skill %s in %s at frozen commit %s (HTTP %s)." % (skill, repo, sha, e.code), None, None)
+        except Exception as e:
+            return ("error", "Cannot read skill %s in %s at frozen commit %s (%s)." % (skill, repo, sha, e.__class__.__name__), None, None)
+
+    def _check_frozen_skill(self, rep, repo, name, ver, s, sha, drift):
+        state, live_v, live_sha = self.main_skill_info(repo, name)
+        snapshot = getattr(self.o, "frozen_versions_file", None) or os.environ.get("DISPATCH_GATE_FROZEN_VERSIONS_FILE")
+        # Preserve the existing skip for a private repository when no private source was supplied.
+        if repo == self.o.private_repo and state == "skip" and not self.o.private_clone and not snapshot:
+            rep.warn("Skill %s (%s) not checked at frozen commit %s or against main: %s." % (name, repo, sha, live_v))
+            return
+
+        fstate, frozen_v, frozen_sha, _ = self.frozen_skill_info(repo, name, sha)
+        recorded = s.get("sha256")
+        verified = False
+        if fstate != "ok":
+            rep.fail("skills_loaded", str(frozen_v))
+        elif not isinstance(recorded, str) or not HEX64_RE.match(recorded):
+            rep.fail("skills_loaded", "Skill %s needs a full 64-character sha256 to check it against frozen commit %s." % (name, sha))
+        elif recorded.lower() != frozen_sha:
+            rep.fail("skills_loaded", "Skill %s sha256 (%s) does not match %s at frozen commit %s (%s). The recorded hash must match the frozen skill exactly." % (
+                name, recorded, repo, sha, frozen_sha))
+        else:
+            verified = True
+            fv = norm_version(frozen_v)
+            if ver and fv and ver != fv:
+                rep.fail("skills_loaded", "Skill %s is recorded as v%s, but %s at frozen commit %s has v%s." % (name, ver, repo, sha, fv))
+                verified = False
+
+        if state == "missing":
+            rep.fail("skills_loaded", "Skill %s is not on main of %s." % (name, repo))
+            return
+        if state == "skip":
+            rep.fail("skills_loaded", "Skill %s could not be compared with live main of %s: %s." % (name, repo, live_v))
+            return
+
+        lv = norm_version(live_v)
+        baseline = ver or norm_version(frozen_v if fstate == "ok" else None)
+        if lv is None:
+            if live_v is None:
+                rep.warn("Skill %s on main of %s states no version; cannot compare." % (name, repo))
+                if verified and live_sha != recorded.lower():
+                    rep.fail("skills_loaded", "Skill %s changed on main of %s, and main states no version to compare." % (name, repo))
+            else:
+                rep.fail("skills_loaded", "Skill %s on main of %s has an unreadable version (%s)." % (name, repo, live_v))
+            return
+        if not baseline:
+            return
+        if tuple(int(x) for x in lv.split(".")) > tuple(int(x) for x in baseline.split(".")):
+            rep.fail("skills_loaded", "Skill %s: skill upgraded since freeze, re-run under the new version (recorded v%s, main of %s has v%s)." % (
+                name, baseline, repo, lv))
+            return
+        if lv != baseline:
+            rep.fail("skills_loaded", "Skill %s is recorded as v%s, but main of %s has v%s. Load the latest version." % (name, baseline, repo, lv))
+            return
+        if verified:
+            if not live_sha:
+                rep.fail("skills_loaded", "Skill %s has no sha256 in the live version record for %s; cannot check for drift." % (name, repo))
+            elif live_sha != frozen_sha:
+                drift.append("%s (%s, v%s): frozen %s at %s, live main %s" % (
+                    name, repo, baseline, frozen_sha, sha, live_sha))
+
     def check_na(self, rep, field, value, manifest, dtype):
         if not is_na(value):
             return False
@@ -1182,6 +1377,8 @@ class Gate:
                             rep.fail("research", "The research date %s is after draft %s." % (rs.get("date"), dp))
 
         # skills loaded (versions + sha256 + required skills per deliverable type)
+        frozen = self.frozen_refs(m, rep)
+        drift = []
         sk = m.get("skills_loaded")
         if not sk:
             rep.fail("skills_loaded", "No loaded skills are listed.")
@@ -1209,6 +1406,9 @@ class Gate:
                 if repo not in (self.o.public_repo, self.o.private_repo):
                     rep.fail("skills_loaded", "Skill %s does not name its repository (%s or %s); its version cannot be checked against main." % (name, self.o.public_repo, self.o.private_repo))
                     continue
+                if repo in frozen:
+                    self._check_frozen_skill(rep, repo, name, ver, s, frozen[repo], drift)
+                    continue
                 state, mainv, main_sha = self.main_skill_info(repo, name)
                 if state == "missing":
                     rep.fail("skills_loaded", "Skill %s is not on main of %s." % (name, repo))
@@ -1225,6 +1425,9 @@ class Gate:
             for req in required_skills_for(dtype, m):
                 if req not in names:
                     rep.fail("skills_loaded", "The required skill '%s' for deliverable type '%s' is not in skills_loaded." % (req, dtype or "unknown"))
+
+        if drift:
+            rep.warn("WARNING: Skill files differ from the frozen commit, but their versions are unchanged: " + "; ".join(drift))
 
         # reuse freshness
         rf = m.get("reuse_freshness")
@@ -1372,6 +1575,7 @@ def main(argv=None):
     ap.add_argument("--skip-cascade", action="store_true")
     ap.add_argument("--root")
     ap.add_argument("--versions-file")
+    ap.add_argument("--frozen-versions-file", help="JSON records of skill versions and hashes at frozen commits")
     ap.add_argument("--public-clone")
     ap.add_argument("--private-clone")
     ap.add_argument("--public-repo", default="aid-marketing-skills")

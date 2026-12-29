@@ -89,3 +89,6 @@ output_type:
   registry: <path to project output-type registry JSON>
   template_id: <registered template id>
   # first_piece: true  # only to dispatch the first piece while onboarding a new type
+
+# Optional: record the main commit used for this work. Quote the commit ID.
+# frozen_main_sha: "<commit ID>"
