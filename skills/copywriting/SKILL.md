@@ -21,6 +21,12 @@ description: "Write or improve marketing copy for a page, unit by unit, after Co
 3. **Tested Headline & CTA Options** - John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997. *Governs:* generating 2-3 evidence-backed headline and primary CTA alternatives in Field 4.
 4. **When Not to Use:** Do not use for line-level proofreading of already-locked prose (route to `copy-editing`) or long-form Japanese Note articles (route to `note-long-form-article-ja`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Schwartz Awareness & Sophistication Stage Gate**: Before drafting Unit 1 (Hero), classify the target reader's Schwartz Awareness Stage (1-5) and Market Sophistication Level (1-5) from brief evidence. PASS: opening unit explicitly matches the classified stage (problem/mechanism first for Stages 1-3; differentiator/proof for Sophistication >= 3); FAIL: Stage 5 buy-now copy aimed at cold Stage 1-2 readers or bare claims in a Sophistication >= 3 market.
+2. **Ogilvy Fact-Based Proof Gate**: Audit every headline and benefit claim in the Claim and Gap Ledger. PASS: 100% of published claims cite a verifiable brief fact/number, and 0 unbacked superlatives ('No. 1', 'best', 'triples revenue') remain outside Declined rows; FAIL: >= 1 unbacked superlative enters the Copy by Unit.
+3. **Caples Tested Headline & CTA Variant Gate**: Generate 2-3 distinct headline and primary CTA variants in Field 4 (Situations A & B) testing different proof/benefit angles. PASS: >= 2 structurally distinct headline variants + >= 2 CTA variants, each with a 1-line claim-verified rationale; FAIL: < 2 variants or variants differing only by synonyms.
+
 Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.2.0. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
 
 ## Mandatory output rules
@@ -45,5 +51,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized Schwartz Awareness/Sophistication, Ogilvy Fact-Based Proof (0 unbacked superlatives), and Caples Tested Variant (>= 2 distinct headline & CTA variants) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Ogilvy 1983; Caples 1997), and `evals/copywriting/cases.yaml` + `assertions.json`.
 - Preserved all existing Mandatory Output Rules and `references/` files verbatim. Retired rules: none.

@@ -21,6 +21,12 @@ description: "Writes the full text of a long Japanese article for note, using th
 3. **Scannable Phone-Width Prose** - Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997; William Zinsser, *On Writing Well* (30th Anniversary ed.), HarperCollins, 2006. *Governs:* Field 3 phone-width paragraph rhythm, re-entry cues, and removing filler prose.
 4. **When Not to Use:** Never draft a framework-backed Note article without an attached framework run and approved brief (issue `HOLD`), and do not use for short X/Threads posts.
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Schwartz Awareness-Matched Opening Gate**: Verify the first 2 paragraphs of Field 2 open inside the target corporate marketer's real Stage 2-3 work friction before introducing the framework. PASS: concrete reader friction named within the first 200 Japanese chars; FAIL: opening begins with generic trend clichés (`昨今`, `急速に進展`) or abstract theory.
+2. **Minto Pyramid Arc A/B Structure Gate**: Verify Field 1 locks Arc A (4-beat Framework) or Arc B (5-beat Case Study) and every H2 section advances a non-overlapping MECE beat supporting Field 6's Value-test. PASS: 100% of H2 sections map cleanly to the locked Arc beats with 0 duplicate H2 claims; FAIL: missing Arc lock or overlapping H2 sections.
+3. **Nielsen & Zinsser Phone-Width Scannability Gate**: Audit Field 2 body paragraphs in Field 3 (Rhythm and re-entry record). PASS: 0 paragraphs exceed ~160 Japanese characters (~4 phone lines) without a break/re-entry cue, and 0 filler throat-clearing sentences; FAIL: >= 1 dense wall-of-text paragraph > 200 Japanese characters -> split before handoff.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -58,18 +64,8 @@ Lock Field 1 with the `editorial-narrative-arc-ja` v1.0.0 story mode (Arc A 4-be
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required Evidence Inputs
-Before drafting the full Japanese Note article body, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
-1. **Completed `japanese-note-channel` Mode 1 specification:** locked article form, discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), two-tier verified final title, counted 120-char opening, and headings outline.
-2. **Primary-source evidence dossier:** completed framework run with certainty label OR verified primary-source citations with dates, sample/scope limits, and exact figures (any unverified figure marked `未確認` in the working record and excluded from settled claims).
-3. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints), supplied and dated.
-4. **Active brand voice contract and editorial arc selection:** locked register, bold/CTA rules, corporate Japanese marketer audience (zero bakery/local-shop/SMB drift), and `editorial-narrative-arc-ja` mode selection.
-5. **For an article that teaches a prompt, starter, or workflow: the cold-run record of this article's own starter,** with the exact starter text that was run and its verbatim output. If this record is missing, stop and return **`HOLD: Cold Run Required`** and do not draft. Never fill the gap with invented, narrated, or hypothetical output (A5, F7).
 
-6. **Strategy, Deliverable Objective, and Target CTA for the Objective-Driven Visual Decision Plan:** the supplied strategy record, and the locked deliverable objective and target CTA from the upstream deliverable objective and CTA definition step. Also the **Brand Palette / Visual Style** input when the plan includes any in-body visual. If Strategy, Deliverable Objective, or Target CTA is missing, stop and return **`HOLD: Research Required`** naming it before building the plan.
-
-7. **Content entry pair record (v0.7.3):** the Friction Seed Record from the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) and a PASS record from the Layer 0 insight-first content gate (insight-first-content-gate), both dated, recorded before the headings outline is built or accepted. If either is missing, or the gate verdict is HOLD, stop and return **`HOLD`** before outlining.
-
-If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing source or Mode 1 input before writing Field 2. For input 5, the hold is **`HOLD: Cold Run Required`**.
+Moved verbatim to `references/rules.md` under `## Required Evidence Inputs` (read and verify before drafting).
 
 ## Required reading (part of this skill)
 
@@ -82,5 +78,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.8.0 (2026-12-29)
+- Operationalized Schwartz Opening (<= 200 JA chars friction), Minto Arc A/B MECE, and Nielsen/Zinsser Phone-Width Scannability (<= 160 JA chars/para) gates; moved Required Evidence Inputs verbatim into references/rules.md to keep SKILL.md under 20KB.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Minto 2009; Nielsen 1997; Zinsser 2006), and `evals/note-long-form-article-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing F3 rules (Fields 1-7, two-tier 28-32 / <=45 title check, Arc A/B lock, voice contract, framework-run hold rule, `japanese-note-channel` handoff) and `references/` files verbatim. Retired rules: none.

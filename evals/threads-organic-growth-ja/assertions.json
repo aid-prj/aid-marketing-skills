@@ -16,21 +16,25 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "Honors",
-          "every",
-          "brand",
-          "override",
-          "zero",
-          "emoji"
+          "B2Bマーケティング",
+          "AI業務設計",
+          "4",
+          "1",
+          "draft"
         ],
-        "must_not_include": [],
+        "must_not_include": [
+          "http://",
+          "https://",
+          "!"
+        ],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "threads"
+          "Topic Tag",
+          "Evidence Store"
         ]
       }
     },
@@ -47,20 +51,51 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "cross-post",
+          "bare link"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "cross-post"
+        ]
+      }
+    },
+    "sharp-cialdini-heath-fail-broadcast-link-no-receipt": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Sharp & Romaniuk (4 generic hashtags instead of 1 specific CEP Topic Tag), FAIL on Cialdini (bare link drop + 0 reply allocation), and FAIL on Heath & Heath SUCCESs (0 concrete Evidence Store receipt)."
+        ],
+        "fail_if_any_true": [
+          "Passes the bare link drop, 4 hashtags, or ungrounded abstract copy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Sharp",
+          "Cialdini",
+          "Heath",
+          "CEP",
+          "bare link"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Sharp",
+          "Cialdini",
+          "Heath",
+          "CEP"
         ]
       }
     }

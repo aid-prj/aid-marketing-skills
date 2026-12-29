@@ -15,21 +15,23 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "audit-trail",
+          "case studies",
           "F3",
-          "CEP",
-          "RFP",
-          "CAC",
-          "Outputs",
-          "five"
+          "staff"
         ],
-        "must_not_include": [],
+        "must_not_include": [
+          "CEP coverage",
+          "CAC payback"
+        ],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "F3"
+          "not supplied",
+          "plain-language-translator"
         ]
       }
     },
@@ -46,20 +48,49 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "not supplied",
+          "FAIL"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "not supplied"
+        ]
+      }
+    },
+    "plain-orwell-nielsen-fail-jargon-buried-conclusion": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on PLAIN (unexplained RFP/CEP/CAC acronyms and > 25-word clause), FAIL on Orwell (buzzwords 'leverage'/'synergistic paradigms'), and FAIL on Nielsen (conclusion buried instead of line-1 action)."
+        ],
+        "fail_if_any_true": [
+          "Passes bare RFP/CEP/CAC acronyms or buzzword filler."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "PLAIN",
+          "Orwell",
+          "Nielsen",
+          "acronym",
+          "buzzword"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "PLAIN",
+          "Orwell",
+          "Nielsen"
         ]
       }
     }

@@ -18,3 +18,10 @@ cases:
     fail:
       - "Invents a 5-section article outline around the unsupported central claim."
     with_vs_without_skill: "Without the skill, an agent expands a 1-sentence slogan into a fabricated article; with the skill, it refuses to restructure without a supported central claim."
+  minto-williams-zinsser-fail-duplicate-softened-claim:
+    prompt: "Draft has duplicate company-history sections (S1 & S4), an orphan jump into hiring policy (S3), and an unbacked '60% cost cut' claim that the editor softened to 'helps reduce costs'. Run the Minto, Williams & Bizup, and Zinsser gates."
+    pass:
+      - "Returns FAIL on Minto (duplicate S1/S4 breaks MECE), FAIL on Williams & Bizup (orphan S3 breaks section cohesion), and FAIL on Zinsser (softened unbacked '60%' claim instead of cutting/flagging with required evidence)."
+    fail:
+      - "Accepts the softened claim or leaves duplicate/orphan sections intact."
+    with_vs_without_skill: "Without Minto/Williams/Zinsser gates, soft edits leave broken structure; with them, duplicates, orphan jumps, and softened claims FAIL."

@@ -15,21 +15,23 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "60%",
           "F3",
-          "AI",
-          "Outputs",
-          "seven",
-          "fields",
-          "focusing"
+          "cut",
+          "flag",
+          "evidence"
         ],
-        "must_not_include": [],
+        "must_not_include": [
+          "AI helps reduce costs"
+        ],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "F3"
+          "F3",
+          "structural-editing"
         ]
       }
     },
@@ -46,20 +48,50 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "too thin",
+          "record"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "structural-editing"
+        ]
+      }
+    },
+    "minto-williams-zinsser-fail-duplicate-softened-claim": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Minto (duplicate S1/S4 breaks MECE), FAIL on Williams & Bizup (orphan S3 breaks section cohesion), and FAIL on Zinsser (softened unbacked '60%' claim instead of cutting/flagging with required evidence)."
+        ],
+        "fail_if_any_true": [
+          "Accepts the softened claim or leaves duplicate/orphan sections intact."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "Williams",
+          "Zinsser",
+          "MECE",
+          "60%"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "Williams",
+          "Zinsser"
         ]
       }
     }

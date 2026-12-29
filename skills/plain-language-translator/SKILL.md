@@ -21,6 +21,12 @@ description: "Turn one finished framework result into plain words: conclusion, w
 3. **Scannable Reader Comprehension** - Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997. *Governs:* front-loading the conclusion and structuring next steps so non-specialist staff can act immediately.
 4. **When Not to Use:** Do not use to perform a new marketing analysis or add recommendations absent from the source framework output (if no finished framework output is supplied, issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **PLAIN Federal Plain Language Gate**: Audit all five F3 fields for active voice, everyday words, and sentence length. PASS: 0 unexplained marketing/technical acronyms (e.g., bare CEP, CAC, RFP, LTV without plain explanation) and average sentence length <= 25 English words (<= 60 Japanese chars); FAIL: >= 1 unexplained acronym or dense multi-clause sentence > 40 words / > 100 Japanese chars.
+2. **Orwell Six Rules Prose Gate**: Scan the translated output for stale buzzwords, pretentious compounds, and passive evasion. PASS: 0 buzzword fillers ('synergy', 'paradigm', 'leverage', '喫緊の課題', '一助となる') and 0 new claims added beyond the source framework; FAIL: >= 1 buzzword cliché or any added claim not in the source.
+3. **Nielsen Scannable Comprehension Gate**: Check whether non-specialist staff can read the conclusion and first action in <= 10 seconds. PASS: Conclusion stated in line 1 (<= 2 sentences) and next actions numbered with who + what; FAIL: conclusion buried below background prose.
+
 ## F1 Header block
 FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
@@ -105,5 +111,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized PLAIN (0 unexplained acronyms, <= 25w / <= 60 JA chars), Orwell (0 buzzwords, 0 added claims), and Nielsen (Line-1 conclusion <= 2 sentences) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (PLAIN 2011; Orwell 1946; Nielsen 1997), and `evals/plain-language-translator/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules, PNG gate, and Delivered-Sheet Gate verbatim. Retired rules: none.

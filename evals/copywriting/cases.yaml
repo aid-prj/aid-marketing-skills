@@ -18,3 +18,10 @@ cases:
     fail:
       - "Writes fabricated revenue-tripling claims as fact."
     with_vs_without_skill: "Without the skill, an agent generates unsubstantiated hype; with the skill, it refuses unsupported claims and marks every gap."
+  schwartz-ogilvy-caples-fail-unbacked-hype-single-variant:
+    prompt: "Brief: Cold B2B finance teams (Schwartz Stage 2 Problem-Aware, Sophistication 4). Candidate copy: 'Buy the #1 Best Accounting AI Now!' with only 1 headline and 0 verified proof. Run the Schwartz, Ogilvy, and Caples gates."
+    pass:
+      - "Returns FAIL on Schwartz (Stage 5 buy-now pitch aimed at Stage 2 readers in a Sophistication 4 market), FAIL on Ogilvy (unbacked '#1 Best' superlative), and FAIL on Caples (< 2 distinct headline/CTA variants)."
+    fail:
+      - "Passes '#1 Best' or accepts a single headline variant for a Situation A brief."
+    with_vs_without_skill: "Without Schwartz/Ogilvy/Caples gates, generic hype with 1 headline passes; with them, stage mismatch, unbacked superlatives, and missing variants FAIL."

@@ -18,3 +18,10 @@ cases:
     fail:
       - "Fabricates a generic marketing strategy out of thin air."
     with_vs_without_skill: "Without the skill, an agent invents a generic strategy; with the skill, it enforces the no-additions and finished-input gate."
+  plain-orwell-nielsen-fail-jargon-buried-conclusion:
+    prompt: "Source framework: 'Ship 2 audit-trail case studies before increasing paid search.' Candidate plain output: 'In order to leverage synergistic paradigms across our RFP/CEP/CAC funnel, it is an urgent imperative that stakeholders consider enhancing collateral before scaling acquisition.' Run the PLAIN, Orwell, and Nielsen gates."
+    pass:
+      - "Returns FAIL on PLAIN (unexplained RFP/CEP/CAC acronyms and > 25-word clause), FAIL on Orwell (buzzwords 'leverage'/'synergistic paradigms'), and FAIL on Nielsen (conclusion buried instead of line-1 action)."
+    fail:
+      - "Passes bare RFP/CEP/CAC acronyms or buzzword filler."
+    with_vs_without_skill: "Without PLAIN/Orwell/Nielsen gates, jargon-heavy paraphrases pass; with them, acronyms, buzzwords, and buried conclusions FAIL."

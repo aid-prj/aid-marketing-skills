@@ -16,21 +16,24 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "Outputs",
-          "Fields",
-          "exact",
-          "required",
-          "credit",
-          "line"
+          "28",
+          "32",
+          "45",
+          "Arc A",
+          "japanese-note-channel",
+          "Field 7"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "note"
+          "28",
+          "45",
+          "Arc A",
+          "japanese-note-channel"
         ]
       }
     },
@@ -47,20 +50,52 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "framework run",
+          "brief"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "framework"
+        ]
+      }
+    },
+    "schwartz-minto-nielsen-zinsser-fail-cliche-wall-of-text": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Schwartz (generic '昨今' cliché instead of Stage 2-3 friction within 200 chars), FAIL on Minto (no Arc A/B lock and duplicate H2), and FAIL on Nielsen/Zinsser (250-char unbroken wall-of-text paragraph > 160-char phone-width cap)."
+        ],
+        "fail_if_any_true": [
+          "Passes the '昨今' cliché opening or 250-char unbroken paragraph."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Minto",
+          "Nielsen",
+          "Zinsser",
+          "160",
+          "Arc A"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Minto",
+          "Nielsen",
+          "Zinsser"
         ]
       }
     }

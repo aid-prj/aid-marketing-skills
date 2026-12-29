@@ -15,20 +15,20 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "12 hours",
+          "3 hours",
+          "declined",
+          "No. 1",
+          "Situation A"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
+          "Claim and gap ledger",
           "copywriting"
         ]
       }
@@ -45,22 +45,51 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "[NEED:",
+          "declined",
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "NEED",
+          "[NEED:",
           "HOLD"
+        ]
+      }
+    },
+    "schwartz-ogilvy-caples-fail-unbacked-hype-single-variant": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Schwartz (Stage 5 buy-now pitch aimed at Stage 2 readers in a Sophistication 4 market), FAIL on Ogilvy (unbacked '#1 Best' superlative), and FAIL on Caples (< 2 distinct headline/CTA variants)."
+        ],
+        "fail_if_any_true": [
+          "Passes '#1 Best' or accepts a single headline variant for a Situation A brief."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Ogilvy",
+          "Caples",
+          "Stage 2",
+          "#1"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Ogilvy",
+          "Caples"
         ]
       }
     }

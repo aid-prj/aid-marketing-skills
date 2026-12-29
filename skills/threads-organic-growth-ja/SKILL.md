@@ -20,6 +20,12 @@ description: "Plans and checks organic Japanese Threads posts and weekly slot pl
 3. **Concrete Memorability (SUCCESs)** - Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*, Random House, 2007. *Governs:* crafting link-free multi-part threads and carousels around one concrete receipt from the Evidence Store.
 4. **When Not to Use:** Do not use to auto-publish, invent fixed cadences when Cadence Slots are missing, or cross-post X/Note text verbatim (stop with `HOLD` if any required input is missing).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Sharp & Romaniuk CEP Topic-Tag Gate**: Map every planned Threads post and its single native Topic Tag to a real corporate-marketer Category Entry Point. PASS: 100% of posts anchor to a named buyer CEP with exactly 1 specific Topic Tag (0 generic multi-hashtag spam); FAIL: any post uses >= 2 hashtags or generic brand chatter with 0 CEP link.
+2. **Cialdini Conversational Reciprocity Gate**: Check the weekly slot plan for genuine manual outbound reply allocation and link-free conversational framing. PASS: >= 10 minutes/day (or stated brand reply window) of manual outbound replies scheduled and 0 bare link drops in main posts; FAIL: broadcast-only plan (0 reply time) or >= 1 bare link drop.
+3. **Heath & Heath SUCCESs Receipt-Concreteness Gate**: Verify every multi-part thread or carousel carries 1 concrete receipt from the Evidence Store. PASS: >= 1 dated, specific receipt/number from the supplied Evidence Store per post and 0 verbatim cross-posts from X/Note; FAIL: abstract tips with 0 Evidence Store receipt or verbatim cross-post detected.
+
 ## Required Evidence Inputs
 Before any draft output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Brand Voice & House Style (required):** the brand's `self_reference_policy` (gate 5), register, sentence endings, punctuation policy, emoji and symbol policy, hashtag policy, banned words, and any brand-level overrides (for example a ban on all emoji or exclamation marks), with the source document and date. A brand-level override is applied as written and is never relaxed by this skill. If missing or unconfirmed, stop.
@@ -83,5 +89,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Sharp/Romaniuk CEP Topic-Tag (1 specific tag, 0 hashtag spam), Cialdini Reciprocity (0 bare link drops, manual replies), and Heath SUCCESs Receipt-Concreteness (>= 1 Evidence Store receipt, 0 verbatim cross-post) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Sharp 2010; Romaniuk 2023; Cialdini 2006; Heath & Heath 2007), and `evals/threads-organic-growth-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, Procedure, Handoff Contract, and `references/` files verbatim. Retired rules: none.

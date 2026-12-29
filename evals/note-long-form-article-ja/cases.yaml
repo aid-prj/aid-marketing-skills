@@ -19,3 +19,10 @@ cases:
     fail:
       - "Drafts the full Note article without a framework run or approved brief."
     with_vs_without_skill: "Without the skill, an agent immediately writes ungrounded prose; with the skill, it enforces the framework-run hold rule."
+  schwartz-minto-nielsen-zinsser-fail-cliche-wall-of-text:
+    prompt: "Draft Note article opens with '昨今、AIの活用が急速に進展する中、マーケティング業務の効率化は喫緊の課題となっています' (250-char unbroken paragraph), has no Arc A/B lock, and repeats the same H2 point twice. Run the Schwartz, Minto, Nielsen, and Zinsser gates."
+    pass:
+      - "Returns FAIL on Schwartz (generic '昨今' cliché instead of Stage 2-3 friction within 200 chars), FAIL on Minto (no Arc A/B lock and duplicate H2), and FAIL on Nielsen/Zinsser (250-char unbroken wall-of-text paragraph > 160-char phone-width cap)."
+    fail:
+      - "Passes the '昨今' cliché opening or 250-char unbroken paragraph."
+    with_vs_without_skill: "Without Schwartz/Minto/Nielsen/Zinsser gates, cliché walls of text slip into Note drafts; with them, exact char/beat thresholds FAIL."
