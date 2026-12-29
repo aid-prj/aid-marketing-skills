@@ -1,14 +1,14 @@
 ---
 name: workflow-iteration
 legacy_id: WF-08
-version: "0.4.4"
+version: "0.4.5"
 description: "Decide from a campaign report what to keep, adjust, or reopen for the next cycle, with clear ownership and boundaries. Use after reporting."
 ---
 
 # Workflow: Iteration
 
 ## F1 Header block
-FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.4.4 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.4.5 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field iteration record at F3 (decision and destination, route as received and its basis, the iteration set, what does not change and what is refused, the hand to the destination step, approval and next cycle start). The 3 line opening box and the plain block at F8 are chartered explanatory layers: separate containers, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's approval decision as the owner's. The destination ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the reporting step's reports and routes; the strategy step reworks strategy and, with the plan step, sets observables; the plan step rewrites the plan; the launch step launches. This skill does none of those jobs.
 
 ## F2 Source pin
@@ -110,3 +110,11 @@ When processing a reporting hand in Chain 1:
 v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
 
 v0.4.3 (2026-12-28): added frontmatter version field in parity with F1, replaced the reviewer seat name in the F2 source pin with "the recorded WF amendments" so the file passes the document check, and added the Post-Decision Feedback Loop routing layer handing invalidated governing assumptions and triggered kill criteria directly to decision-journal-and-kill-criteria (Review Record) and workflow-strategy Stage 0 double-loop-learning. F3, F4, and F5 unchanged; no earlier content removed.
+
+## Post-Launch Mechanism vs Intervention Learning Cross-Link (Additive, 2026-12-29)
+
+Source: 『ブランディングの文法』 (Daisuke Otobe, Sendenkaigi, 2026), pp. 315-321.
+
+- **Prepare for the Second Repetition:** Objective: turn iteration into cumulative organizational learning rather than blame/credit reporting. Before locking the WF-08 iteration set, invoke `perception-flow-three-stage-verification` (Stage 3 Post-Launch) whenever a Perception Flow Model governed the campaign, and separate every learning into **Mechanism** (reusable consumer/market causality) vs **Intervention** (the team's 4P lever to repeat or fix in Cycle 2).
+
+v0.4.5 (2026-12-29): Added cross-link to `perception-flow-three-stage-verification` for Post-Launch Mechanism vs Intervention learning (pp. 315-321). F3, F4, and F5 unchanged.
