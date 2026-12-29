@@ -1,5 +1,6 @@
 ---
 name: renewals-and-expansion
+version: "0.1.0"
 legacy_id: SK-B30
 description: "Prepare a talk about renewing or extending a contract from the results against what was agreed, with an honest price. Use before a contract ends."
 ---
@@ -7,7 +8,7 @@ description: "Prepare a talk about renewing or extending a contract from the res
 # Renewals and Expansion
 
 ## F1 Header block
-FW ID: this skill | Framework: Renewals and expansion | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Renewals and expansion | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field renewal and expansion conversation record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as recording, checking, and record-gathering steps. The credit line is the last line of the whole output, after the plain block. Boundaries: this skill Client health monitoring (in build) monitors client health and hands concerns with their evidence, this skill receives the handoff and runs no health monitoring; WF-07 Reporting (passed) is the evidence base for delivered value, this skill reads its record and reports nothing itself; this skill Sales conversations and qualification (in build) owns the first sales conversation, this skill owns the continuing one; this skill Offboarding and project close (passed) owns the close when the answer is no, this skill hands a decline to this skill with the door state recorded and runs no close.
 
 ## F2 Source pin
