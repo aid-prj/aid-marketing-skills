@@ -7,11 +7,11 @@ description: "Check facts, names, numbers and quotations in English text written
 # Fact-Checking and Citations (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W14-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W14-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field checking output at F3 (draft and source record, claim trace, numbers and names check, quotation and citation check, flags cuts and marks, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and recording steps. JE variant only: the cross-language check points (the SK-W18 drift classes applied to numbers, names, and claims) live in this file; the EN variant is a separate line and file with none of that material. The drift classes are referenced from SK-W18, a passed line, and are not rebuilt here. Each checked framework keeps its own credit line, carried exactly as its Master prescribes.
 
 ## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Section 5.5, SK-W14 entry; SK-W19-JE lane files (passed); SK-W36 lane files (passed); SK-W18 master.md (passed); project copyright stance record (the owner, 2026-12-20); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+Pin: channel drafting plan 2026-12-20, Section 5.5, SK-W14 entry; SK-W19-JE lane files (passed); SK-W36 lane files (passed); SK-W18 master.md (passed); project copyright stance record (the owner, 2026-12-20); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +21,7 @@ Field 3. Numbers and names check: every number, date, name, and price in the dra
 Field 4. Quotation and citation check: every quotation compared word for word with the held primary it came from. A quotation whose primary is held is verified and its credit is checked as exact and complete (author, title, and page or locator). A quotation whose primary is not held is marked unverifiable in the checked text, never presented as verified. Under this project's copyright stance, quotations are used with credit under the quotation doctrine: this check verifies that the credit is present and exact, and it does not strip a quotation for caution. Citations are placed at the claim or quotation they support, so a reader can check each one from the text as published.
 Field 5. Flags, cuts, and marks: every claim recorded as untraced or changed in Field 2, and every quotation marked unverifiable in Field 4, is listed here. An untraced claim is cut from the checked text or marked in the checked text as unverified, and the writer chooses which; a cut is recorded here with the exact wording cut, and the checked text is never the original draft published around a cut claim. A changed claim is restored to its record wording. A number or name mismatch from Field 3 is restored to the record form.
 Field 6. Result and decision: one decision (release, release after the corrections recorded in Field 5 are made, or hold), the corrections and cuts stated in one line, the marks that remain in the checked text listed or stated as none, and one sentence on what this check did not verify.
-Credit line, written exactly as the last line of every output: 出典：AID
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

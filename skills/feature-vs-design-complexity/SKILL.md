@@ -15,7 +15,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ## F2 Source pin and evidence discipline
 
 - Pin: Pieters, Rik, Michel Wedel, and Rajeev Batra (2010), "The Stopping Power of Advertising: Measures and Effects of Visual Complexity," Journal of Marketing 74 (5), 48-60, DOI 10.1509/jmkg.74.5.48, retrieved and read in full on 2026-12-20. No other version is a source for this skill.
-- Evidence labels: [A] verified author statement, [C] source's case, [P] named later or secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its page locator in the article.
+- Evidence labels: [A] verified author statement, [C] source's case, [P] named later or secondary material, [I] interpretation, [Local] constructed safeguard or contract. Every sourced rule carries its page locator in the article.
 - The source's evidence is 249 full-page magazine advertisements, eye-tracked. Its extension to other media is the authors' stated future direction, not tested evidence; outputs on other media carry the diagnosis without quoting study effect sizes as predictions.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in. A JPEG file size is stated only when the run actually measured a supplied file at stated pixel dimensions, captured from the real file at the prescribed capture setting (the libjpeg encoder as shipped in standard tooling, at quality 85, at identical pixel dimensions) with that setting in its capture record; it is never estimated, remembered, taken from a record about the file, or invented.
 
@@ -34,15 +34,15 @@ Before producing any final recommendation, diagnosis, or commitment with **Featu
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Table=Output specification | Field=対象のビジュアル | Type=診断する広告ビジュアル1点（何の媒体の、何を伝えるものか）、版の状態（下書き／完成）、画像のピクセル寸法が分かる場合はその寸法 | Allowed unknowns=寸法が分からない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=診断の土台になる
-[AID] Table=Output specification | Field=特徴の複雑さ（フィーチャー） | Type=色・明るさ・輪郭の細かさとばらつきが画像全体としてどの程度か。JPEGファイルサイズが測れる場合は、寸法をそろえたうえでの数値と、その測り方。測れない場合は、密集した質感・色数・細かい模様の有無からの判定と、その根拠 | Allowed unknowns=ファイルサイズが測れない場合は「未測定」と書き、判定の根拠だけを示す | Dependencies=対象のビジュアル | Next decision=減らすべきものがあるかが決まる
-[AID] Table=Output specification | Field=デザインの複雑さ（6原則） | Type=6原則それぞれについて「あり／なし」と、そのビジュアルのどこが根拠か。ありの数を合計し、6で割った割合も書く | Allowed unknowns=画像が粗くて判定できない原則は「判定できない」と書き、理由を示す | Dependencies=対象のビジュアル | Next decision=足すべき原則と残すべき原則が決まる
-[AID] Table=Output specification | Field=ブランドの見つけやすさ（4原則） | Type=4原則それぞれについて、ブランドが見つけにくくなっているか「該当／非該当」と、その根拠。見つけやすさを損なっている原則の数を書く | Allowed unknowns=ブランド要素が画像にない場合はその旨を書き、原則判定はしない | Dependencies=対象のビジュアル | Next decision=ブランドの見せ方の直しが決まる
-[AID] Table=Output specification | Field=判定（2つの複雑さの切り分け） | Type=特徴の複雑さとデザインの複雑さのどちらが高く、どちらが低いかの切り分けを1文で書く。分かりにくさ（メッセージの難しさ）の問題が混ざっている場合は、それはこの枠組みの対象外として切り分けて書く | Allowed unknowns=材料不足で切り分けられない場合は、その旨と不足している材料を書く | Dependencies=特徴の複雑さ、デザインの複雑さ、ブランドの見つけやすさ | Next decision=直し方の方向が決まる
-[AID] Table=Output specification | Field=減らすこと（特徴の側） | Type=特徴の複雑さを下げるために、このビジュアルで具体的に減らす・落とすものを書く。なければ「なし」と書く | Allowed unknowns=なし（必ず書く） | Dependencies=特徴の複雑さの判定 | Next decision=制作側の直し作業が決まる
-[AID] Table=Output specification | Field=足す・残すこと（デザインの側） | Type=デザインの複雑さの6原則のうち、このビジュアルで足す原則、または今あるものを壊さないよう残す原則を、原則名とともに具体的に書く。なければ「なし」と書く | Allowed unknowns=なし（必ず書く） | Dependencies=6原則の判定 | Next decision=制作側の直し作業が決まる
-[AID] Table=Output specification | Field=この案件でやらないこと | Type=この枠組みの除外のうち、この案件に触れるものを具体的に書く | Allowed unknowns=なし（必ず書く） | Dependencies=セクション13.3の除外一覧 | Next decision=やってはいけない直しを先に消す
-[AID] Table=Output specification | Field=直した後の確かめ方 | Type=直した版で、同じ寸法のJPEGファイルサイズ、6原則の数、ブランドの見つけやすさの4原則をどう確かめるかを書く。直した版のファイルがまだ無い場合は、ファイルができた時点で、規定の設定（標準ツールに同梱のlibjpegエンコーダ、品質85、同一ピクセル寸法）で実ファイルから測る手順を書き、その時点では未測定と明記する。規定の設定で撮られていない測定は比較に使えず、確かめ直しでは直す前と直した後の両版を規定の設定で測り直す。効果の数値目標は書かない | Allowed unknowns=なし（必ず書く） | Dependencies=判定 | Next decision=直した版を受け取ったときの確認が決まる
+[Local] Table=Output specification | Field=対象のビジュアル | Type=診断する広告ビジュアル1点（何の媒体の、何を伝えるものか）、版の状態（下書き／完成）、画像のピクセル寸法が分かる場合はその寸法 | Allowed unknowns=寸法が分からない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=診断の土台になる
+[Local] Table=Output specification | Field=特徴の複雑さ（フィーチャー） | Type=色・明るさ・輪郭の細かさとばらつきが画像全体としてどの程度か。JPEGファイルサイズが測れる場合は、寸法をそろえたうえでの数値と、その測り方。測れない場合は、密集した質感・色数・細かい模様の有無からの判定と、その根拠 | Allowed unknowns=ファイルサイズが測れない場合は「未測定」と書き、判定の根拠だけを示す | Dependencies=対象のビジュアル | Next decision=減らすべきものがあるかが決まる
+[Local] Table=Output specification | Field=デザインの複雑さ（6原則） | Type=6原則それぞれについて「あり／なし」と、そのビジュアルのどこが根拠か。ありの数を合計し、6で割った割合も書く | Allowed unknowns=画像が粗くて判定できない原則は「判定できない」と書き、理由を示す | Dependencies=対象のビジュアル | Next decision=足すべき原則と残すべき原則が決まる
+[Local] Table=Output specification | Field=ブランドの見つけやすさ（4原則） | Type=4原則それぞれについて、ブランドが見つけにくくなっているか「該当／非該当」と、その根拠。見つけやすさを損なっている原則の数を書く | Allowed unknowns=ブランド要素が画像にない場合はその旨を書き、原則判定はしない | Dependencies=対象のビジュアル | Next decision=ブランドの見せ方の直しが決まる
+[Local] Table=Output specification | Field=判定（2つの複雑さの切り分け） | Type=特徴の複雑さとデザインの複雑さのどちらが高く、どちらが低いかの切り分けを1文で書く。分かりにくさ（メッセージの難しさ）の問題が混ざっている場合は、それはこの枠組みの対象外として切り分けて書く | Allowed unknowns=材料不足で切り分けられない場合は、その旨と不足している材料を書く | Dependencies=特徴の複雑さ、デザインの複雑さ、ブランドの見つけやすさ | Next decision=直し方の方向が決まる
+[Local] Table=Output specification | Field=減らすこと（特徴の側） | Type=特徴の複雑さを下げるために、このビジュアルで具体的に減らす・落とすものを書く。なければ「なし」と書く | Allowed unknowns=なし（必ず書く） | Dependencies=特徴の複雑さの判定 | Next decision=制作側の直し作業が決まる
+[Local] Table=Output specification | Field=足す・残すこと（デザインの側） | Type=デザインの複雑さの6原則のうち、このビジュアルで足す原則、または今あるものを壊さないよう残す原則を、原則名とともに具体的に書く。なければ「なし」と書く | Allowed unknowns=なし（必ず書く） | Dependencies=6原則の判定 | Next decision=制作側の直し作業が決まる
+[Local] Table=Output specification | Field=この案件でやらないこと | Type=この枠組みの除外のうち、この案件に触れるものを具体的に書く | Allowed unknowns=なし（必ず書く） | Dependencies=セクション13.3の除外一覧 | Next decision=やってはいけない直しを先に消す
+[Local] Table=Output specification | Field=直した後の確かめ方 | Type=直した版で、同じ寸法のJPEGファイルサイズ、6原則の数、ブランドの見つけやすさの4原則をどう確かめるかを書く。直した版のファイルがまだ無い場合は、ファイルができた時点で、規定の設定（標準ツールに同梱のlibjpegエンコーダ、品質85、同一ピクセル寸法）で実ファイルから測る手順を書き、その時点では未測定と明記する。規定の設定で撮られていない測定は比較に使えず、確かめ直しでは直す前と直した後の両版を規定の設定で測り直す。効果の数値目標は書かない | Allowed unknowns=なし（必ず書く） | Dependencies=判定 | Next decision=直した版を受け取ったときの確認が決まる
 出典行：最後に次の1行をそのまま書く。
 出典：Pieters, Wedel & Batra「The Stopping Power of Advertising」（Journal of Marketing, 2010年）に基づく診断です。
 <!-- END OUTPUT SPEC -->
@@ -134,14 +134,14 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `feature-vs-design-complexity` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Feature and design complexity / 広告の2つの複雑さ
 - **Subject:** Making it
 - **Core question:** Is our ad too busy, or too plain?
@@ -150,7 +150,7 @@ A run of `feature-vs-design-complexity` is **NOT complete** until the filled fra
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -158,7 +158,7 @@ A run of `feature-vs-design-complexity` is **NOT complete** until the filled fra
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
