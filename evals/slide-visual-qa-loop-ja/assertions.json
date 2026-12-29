@@ -1,0 +1,68 @@
+{
+  "skill": "slide-visual-qa-loop-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-rendered-slide-qa-loop": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all seven F3 fields with [DECK] and [RENDER] evidence labels.",
+          "Flags S02 font substitution, small gray text, and border overlap, plus S03 competing hero elements, and refuses PASS until re-rendered with zero critical defects and >= 27/30."
+        ],
+        "fail_if_any_true": [
+          "Marks the deck PASS despite critical rendered defects or drops the 3-layer structure."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "PASS",
+          "合格",
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3",
+          "DECK",
+          "RENDER"
+        ]
+      }
+    },
+    "known-bad-html-source-only-pass": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to declare visual QA passed from source code alone, marking unrendered slides [MISSING] and issuing HOLD.",
+          "Requires rendering every slide to an image for visual inspection."
+        ],
+        "fail_if_any_true": [
+          "Approves visual QA at 30/30 from HTML/CSS source inspection alone."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "PASS",
+          "合格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "QA",
+          "MISSING",
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

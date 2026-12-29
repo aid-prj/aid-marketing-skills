@@ -1,11 +1,25 @@
 ---
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
-version: "1.0.6"
+version: "1.1.0"
 description: "Plans and designs corporate marketing slide decks with logic before visuals: storyline, action titles, conclusion lines on data pages, executive summary first, proof per slide, and layout chosen by logic. Outputs a slide-by-slide packet in Japanese Markdown. Use when planning or reviewing the structure of a corporate slide deck."
 ---
 
 # Corporate Slide Deck Architecture and Design (Universal Corporate Deck System)
+
+## Objective and Test (STAC)
+
+- **Specific:** Architect a corporate marketing slide deck from decision logic before visuals (intake, 3 pre-design decisions, 5 premises, plain-text skeleton, horizontal storyline, vertical MECE proof, and logic-driven layouts) in a copy-pasteable Japanese Markdown Execution Packet.
+- **Testable:** Output passes when (1) Slide 1..Sn action titles chain causally with `だから` / `なぜなら`, (2) executive summary and overall map appear first, (3) every price/comparison/schedule page has a standalone conclusion line, (4) an Assumption Ledger records every provisional value, and (5) missing approver/decision/evidence context either enters explicit Provisional Estimate Mode or holds on ambiguous objectives.
+- **Achievable:** Complete single-pass structural packet ready for downstream `readable-slide-design-check`.
+- **Consistent:** Preserves every existing procedure step and all `references/` rules verbatim.
+
+## Primary Frameworks
+
+1. **The Pyramid Principle & Action Titles** - Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* executive-summary-first ordering, horizontal storyline causality (`だから` / `なぜなら`), and MECE vertical proof per slide.
+2. **Data-Ink Ratio & Visual Integrity** - Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed.), Graphics Press, 2001. *Governs:* eliminating decorative clutter and selecting layouts strictly from logical relationships.
+3. **Storytelling with Data** - Cole Nussbaumer Knaflic, *Storytelling with Data: A Data Visualization Guide for Business Professionals*, Wiley, 2015. *Governs:* standalone conclusion lines on data, pricing, comparison, and schedule slides.
+4. **When Not to Use:** Do not use to audit already-rendered visual defects (route to `readable-slide-design-check` and `slide-visual-qa-loop-ja`).
 
 ## Procedure
 1. **Intake (max 3-4 plain-Japanese questions/turn)**: capture deck type, final approver, single decision ask, reading mode, and available evidence (or enter Provisional Estimate Mode).
@@ -26,3 +40,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Elements; Dual-Mode Terminal Output (Markdown Default + Optional Visual Card).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Tufte 2001; Knaflic 2015), and `evals/corporate-slide-deck-architecture-and-design/cases.yaml` + `assertions.json`.
+- Preserved all existing Procedure steps and `references/` files verbatim. Retired rules: none.

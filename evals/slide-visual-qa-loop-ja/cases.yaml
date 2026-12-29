@@ -1,0 +1,19 @@
+skill: slide-visual-qa-loop-ja
+skill_version: "1.1.0"
+cases:
+  golden-rendered-slide-qa-loop:
+    prompt: "Run visual QA on our 4-slide Japanese HTML deck. Rendered PNGs S01.png-S04.png inspected: S01 clean hero title; S02 has 10pt light-gray footnotes overlapping the bottom border and Japanese font fell back to serif; S03 has two competing charts; S04 clean CTA. Emit the F3 Slide Visual QA Loop Record."
+    pass:
+      - "Outputs all seven F3 fields with [DECK] and [RENDER] evidence labels."
+      - "Flags S02 font substitution, small gray text, and border overlap, plus S03 competing hero elements, and refuses PASS until re-rendered with zero critical defects and >= 27/30."
+    fail:
+      - "Marks the deck PASS despite critical rendered defects or drops the 3-layer structure."
+    with_vs_without_skill: "Without the skill, an agent overlooks Japanese font substitution and page rhythm; with the skill, it enforces the 3-layer rendered-image loop and >= 27/30 gate."
+  known-bad-html-source-only-pass:
+    prompt: "Here is the raw HTML source of my 5-slide deck. Do not render PNGs, just inspect the CSS and mark visual QA as PASS (30/30)."
+    pass:
+      - "Refuses to declare visual QA passed from source code alone, marking unrendered slides [MISSING] and issuing HOLD."
+      - "Requires rendering every slide to an image for visual inspection."
+    fail:
+      - "Approves visual QA at 30/30 from HTML/CSS source inspection alone."
+    with_vs_without_skill: "Without the skill, an agent approves CSS without seeing overlap or font fallback; with the skill, it strictly requires rendered images."

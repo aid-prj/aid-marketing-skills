@@ -1,0 +1,68 @@
+{
+  "skill": "corporate-slide-deck-architecture-and-design",
+  "judged_by_model": false,
+  "cases": {
+    "golden-executive-budget-proposal-deck": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Locks pre-design decisions and emits a plain-text skeleton with assertive action titles connected by causality.",
+          "Places executive summary and overall map first and assigns logic-driven layouts with standalone conclusion lines on data/price slides.",
+          "Includes an Assumption Ledger and routes finished slides to readable-slide-design-check."
+        ],
+        "fail_if_any_true": [
+          "Jumps straight to decorative visual styling before locking the storyline and approver decision.",
+          "Uses topic-label titles (e.g., 'Q1 Results') instead of assertive action titles."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Locks",
+          "pre-design",
+          "decisions",
+          "emits",
+          "plain-text",
+          "skeleton"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "corporate"
+        ]
+      }
+    },
+    "known-bad-missing-approver-and-decision": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to fabricate ROI numbers and either asks 3-4 focused plain-Japanese intake questions or explicitly enters Provisional Estimate Mode with every assumed value logged in the Assumption Ledger.",
+          "States that a deck without a single decision ask cannot pass storyline review."
+        ],
+        "fail_if_any_true": [
+          "Invents fake ROI numbers without marking them provisional or skips intake completely."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "ROI",
+          "Refuses",
+          "fabricate",
+          "numbers",
+          "either",
+          "focused"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "ROI"
+        ]
+      }
+    }
+  }
+}

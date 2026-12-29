@@ -1,10 +1,24 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.6"
+version: "1.1.0"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
 # Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター)
+
+## Objective and Test (STAC)
+
+- **Specific:** Simulate a strict Japanese executive reviewer on any reviewable slide deck or outline using a 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, and Before-to-After surgical rewrite loop until PASS.
+- **Testable:** Output passes when (1) every score cites observable slide evidence from the supplied deck, (2) all instant red flags are checked, (3) every failing slide receives a concrete Before-to-After tear-down, and (4) an uninspectable or missing deck triggers an immediate refusal/HOLD with zero fabricated scores.
+- **Achievable:** Model-agnostic and tool-agnostic executive craft review grounded solely in inspectable slide artifacts.
+- **Consistent:** Preserves every existing Input/Output/Failure contract and `references/` rubric verbatim.
+
+## Primary Frameworks
+
+1. **The Pyramid Principle (Executive Scan & Top-Down Logic)** - Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* the 3-second executive scan and top-down claim-evidence clarity.
+2. **Verification Checklists & Red-Flag Discipline** - Atul Gawande, *The Checklist Manifesto: How to Get Things Right*, Metropolitan Books, 2009. *Governs:* instant red-flag triggers that catch fatal executive defects before delivery.
+3. **Storytelling with Data** - Cole Nussbaumer Knaflic, *Storytelling with Data: A Data Visualization Guide for Business Professionals*, Wiley, 2015. *Governs:* scoring data-slide focus, takeaway clarity, and Before-to-After tear-downs.
+4. **When Not to Use:** Do not score a deck that cannot be inspected (no file, outline, or rendered images); hold and request inspectable slides.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -27,3 +41,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Gawande 2009; Knaflic 2015), and `evals/slide-quality-review-simulator-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing contracts and `references/` files verbatim. Retired rules: none.

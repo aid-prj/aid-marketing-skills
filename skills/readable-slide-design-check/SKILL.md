@@ -1,11 +1,25 @@
 ---
 name: readable-slide-design-check
 legacy_id: SK-EX-READABLE-SLIDES
-version: "1.0.3"
+version: "1.1.0"
 description: "Checks finished corporate marketing slides and returns PASS, FIX, or HOLD. Use when reviewing a finished slide deck. Tests the storyline, the proof, and whether a page stands alone, then checks layout, charts, color, density, grouping, and Japanese text overflow."
 ---
 
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)
+
+## Objective and Test (STAC)
+
+- **Specific:** Audit finished corporate marketing slides logic-first (Hard Gate A: horizontal storyline, vertical proof, standalone page test) before visual craft (Hard Gate B: 6 visual principles) and return a deterministic plain-Japanese verdict (`合格` / `修正` / `保留` / `論理合格・描画後確認待ち`).
+- **Testable:** Output passes when (1) Hard Gate A runs before Hard Gate B, (2) every defect is logged with slide number, gate, fix classification, keep, and remove/change in plain Japanese, (3) missing reading-mode context uses explicit Provisional Audit Mode rather than silent guessing, and (4) unrendered text-only decks never receive full visual `合格` (must emit `論理合格・描画後確認待ち`).
+- **Achievable:** Deterministic slide-by-slide acceptance gate executable on outlines, files, or rendered slide images.
+- **Consistent:** Preserves every existing F3 rule, Dual-Layer Display Rule, Hard Gates A/B, and `references/` files verbatim.
+
+## Primary Frameworks
+
+1. **Data-Ink Ratio & Chartjunk Elimination** - Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed.), Graphics Press, 2001. *Governs:* Hard Gate B visual clarity, chart honesty, and removing non-data visual noise.
+2. **Cognitive Load Theory** - John Sweller, "Cognitive Load During Problem Solving: Effects on Learning", *Cognitive Science*, Vol. 12, No. 2, pp. 257-285, 1988. *Governs:* density caps, visual grouping, and preventing split-attention overload on corporate slides.
+3. **WCAG 2.1 Contrast & Legibility Standards** - W3C, *Web Content Accessibility Guidelines (WCAG) 2.1*, World Wide Web Consortium, 2018. *Governs:* readable text contrast and legibility checks across projected and read-ahead modes.
+4. **When Not to Use:** Do not use to author a deck from scratch (route to `corporate-slide-deck-architecture-and-design`).
 
 ## F3 MANDATORY OUTPUT RULES
 Credit line (required once in every delivery): `Credit: Library maintainers`
@@ -125,3 +139,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Elements; Dual-Mode Terminal Output (Markdown Default + Optional Visual Card).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Sweller 1988; W3C WCAG 2.1 2018), and `evals/readable-slide-design-check/cases.yaml` + `assertions.json`.
+- Preserved all existing F3 rules, Dual-Layer Display Rule, and `references/` files verbatim. Retired rules: none.

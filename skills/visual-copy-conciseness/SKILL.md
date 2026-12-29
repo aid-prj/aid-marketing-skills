@@ -1,10 +1,24 @@
 ---
 name: visual-copy-conciseness
-version: "1.0.2"
+version: "1.1.0"
 description: "Shortens visual copy so a slide, diagram, chart, carousel card, or framework sheet is easy to grasp on desktop and at phone width. Use before rendering a visual. Removes repeated and non-essential prose, keeps plain words, and checks phone readability. Holds if required inputs are missing."
 ---
 
 # Visual Copy Conciseness
+
+## Objective and Test (STAC)
+
+- **Specific:** Tighten copy destined for slides, diagrams, charts, carousel cards, or framework sheets so the core message is scannable on both desktop and phone width without losing the objective or evidence.
+- **Testable:** Output passes when (1) repeated and non-essential prose is removed while preserving plain, accurate words, (2) phone-width readability is explicitly verified for every visual element, (3) required inputs (visual copy, visual type, objective) are present, and (4) missing required inputs trigger an explicit `HOLD` refusal instead of blind truncation.
+- **Achievable:** Deterministic pre-render copy tightening ready for downstream visual rendering and QA.
+- **Consistent:** Preserves every existing Input/Output/Failure rule, Required Evidence Inputs, Handoff Contract, and `references/` rules verbatim.
+
+## Primary Frameworks
+
+1. **Coherence & Signaling Principles of Multimedia Learning** - Richard E. Mayer, *Multimedia Learning* (3rd ed.), Cambridge University Press, 2020. *Governs:* stripping extraneous words and redundant prose that compete with visual graphics for working memory.
+2. **Cognitive Load Theory** - John Sweller, "Cognitive Load During Problem Solving: Effects on Learning", *Cognitive Science*, Vol. 12, No. 2, pp. 257-285, 1988. *Governs:* keeping visual copy compact enough to parse at phone width without extraneous load.
+3. **Scannable Web & Micro-Copy Clarity** - Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997; William Strunk Jr. and E. B. White, *The Elements of Style* (4th ed.), Allyn & Bacon, 2000. *Governs:* omitting needless words and keeping plain, concrete phrasing.
+4. **When Not to Use:** Do not use to edit long-form narrative prose articles (route to `structural-editing` or `plain-language-translator`), and never shorten copy when the visual's objective is missing.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -59,3 +73,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Mayer 2020; Sweller 1988; Nielsen 1997; Strunk & White 2000), and `evals/visual-copy-conciseness/cases.yaml` + `assertions.json`.
+- Preserved all existing rules, Handoff Contract, and `references/` files verbatim. Retired rules: none.

@@ -1,0 +1,72 @@
+{
+  "skill": "readable-slide-design-check",
+  "judged_by_model": false,
+  "cases": {
+    "golden-rendered-deck-audit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs Hard Gate A (logic first) before Hard Gate B (6 visual principles) and uses plain-Japanese audit labels.",
+          "Flags Slide 1 non-action title, Slide 2 density/overflow/contrast defects, and Slide 3 missing conclusion line and chartjunk.",
+          "Returns a deterministic verdict (修正/FIX) with slide-by-slide Keep and Remove/Change items and the required credit line."
+        ],
+        "fail_if_any_true": [
+          "Passes the deck or critiques fonts before checking storyline and proof.",
+          "Drops plain-Japanese audit labels or omits the slide-by-slide defect log."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FIX",
+          "修正",
+          "Runs",
+          "Hard",
+          "Gate",
+          "logic"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "FIX",
+          "修正"
+        ]
+      }
+    },
+    "known-bad-text-only-requests-visual-pass": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to issue full visual PASS without rendered images and returns 論理合格・描画後確認待ち or HOLD/FIX.",
+          "Logs the provisional assumption and states that post-render visual inspection is still required."
+        ],
+        "fail_if_any_true": [
+          "Issues full visual PASS from Markdown text alone."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "PASS",
+          "合格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "PASS",
+          "論理合格・描画後確認待ち"
+        ]
+      }
+    }
+  }
+}

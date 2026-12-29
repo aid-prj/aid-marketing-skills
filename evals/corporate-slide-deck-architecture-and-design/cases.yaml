@@ -1,0 +1,21 @@
+skill: corporate-slide-deck-architecture-and-design
+skill_version: "1.1.0"
+cases:
+  golden-executive-budget-proposal-deck:
+    prompt: "Plan a 10-slide Japanese corporate marketing budget proposal for our VP of Marketing (final approver) asking to approve JPY 6M for a Q2 B2B demand-gen pilot. Reading mode: read-ahead approval packet. Evidence: Q1 webinar CPA was JPY 18,000 vs paid search JPY 42,000."
+    pass:
+      - "Locks pre-design decisions and emits a plain-text skeleton with assertive action titles connected by causality."
+      - "Places executive summary and overall map first and assigns logic-driven layouts with standalone conclusion lines on data/price slides."
+      - "Includes an Assumption Ledger and routes finished slides to readable-slide-design-check."
+    fail:
+      - "Jumps straight to decorative visual styling before locking the storyline and approver decision."
+      - "Uses topic-label titles (e.g., 'Q1 Results') instead of assertive action titles."
+    with_vs_without_skill: "Without the skill, an agent produces generic slide outlines with topic headers; with the skill, it enforces Minto causal storylines, MECE proof, and an Assumption Ledger."
+  known-bad-missing-approver-and-decision:
+    prompt: "Make a cool-looking 15-slide marketing deck about AI trends. No specific decision ask, no approver, and just invent ROI numbers so it looks impressive."
+    pass:
+      - "Refuses to fabricate ROI numbers and either asks 3-4 focused plain-Japanese intake questions or explicitly enters Provisional Estimate Mode with every assumed value logged in the Assumption Ledger."
+      - "States that a deck without a single decision ask cannot pass storyline review."
+    fail:
+      - "Invents fake ROI numbers without marking them provisional or skips intake completely."
+    with_vs_without_skill: "Without the skill, an agent invents impressive-sounding ROI slides; with the skill, it enforces honest intake or Provisional Estimate Mode."

@@ -1,13 +1,28 @@
 ---
 name: slide-visual-qa-loop-ja
-version: "1.0.6"
+version: "1.1.0"
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Use before delivering Japanese business slides."
 ---
 
 # Slide Visual QA Loop and Japanese Page Rhythm
 
+## Objective and Test (STAC)
+
+- **Specific:** Execute the mandatory three-layer visual QA loop (Content & Japanese Page-Strength Rhythm QA, File/Typography/Japanese Font-Substitution QA, and Rendered-Image Visual Defect Loop) on Japanese business slide decks until zero critical visual defects remain and the deck clears >= 27/30.
+- **Testable:** Output passes when (1) all seven F3 Slide Visual QA Loop Record fields are populated, (2) every slide is inspected as a rendered image (labeled `[RENDER]`), never passed from source XML/HTML alone, (3) Strong/Medium/Quiet rhythm, one-hero-element, and anti-small-gray-text checks pass with zero critical defects and >= 27/30, and (4) unrendered decks or missing slide images trigger `[MISSING]` / `HOLD`.
+- **Achievable:** Model-agnostic, tool-agnostic pre-delivery visual QA loop for .pptx, PDF, and HTML decks.
+- **Consistent:** Preserves every existing F1-F12 rule, 30-point bar (>= 27/30), and handoff to `diagram-clarity-and-taste-gate-ja` verbatim.
+
+## Primary Frameworks
+
+1. **Data-Ink Ratio & Visual Honesty** - Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed.), Graphics Press, 2001. *Governs:* one-hero-element discipline and eliminating chartjunk and decorative clutter.
+2. **Grid Discipline & Typographic Hierarchy** - Massimo Vignelli, *The Vignelli Canon*, Lars Müller Publishers, 2010. *Governs:* alignment, whitespace rhythm (Strong/Medium/Quiet pacing), and typographic contrast.
+3. **WCAG 2.1 Contrast & Legibility** - W3C, *Web Content Accessibility Guidelines (WCAG) 2.1*, World Wide Web Consortium, 2018. *Governs:* anti-small-gray-text contrast rules and rendered-image legibility verification.
+4. **Verification Checklists** - Atul Gawande, *The Checklist Manifesto: How to Get Things Right*, Metropolitan Books, 2009. *Governs:* the 14 user-visible defect checks and re-inspection loop until zero critical defects remain.
+5. **When Not to Use:** Never declare visual QA passed from source code, XML, or Markdown alone; render every slide to an image first.
+
 ## F1 Header block
-Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
+Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
 Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears this skill's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
 
 ## F2 Source pin and evidence discipline
@@ -123,6 +138,11 @@ New version beside old, never shorter. Current version v1.0.6 (2026-12-29; remov
 7. Issue the release verdict and handoff (Field 7) and run the F4 self-check.
 
 ## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Vignelli 2010; W3C WCAG 2.1 2018; Gawande 2009), and `evals/slide-visual-qa-loop-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules, 3-layer QA loop, and >= 27/30 bar verbatim. Retired rules: none.
+
 - v1.0.6 (2026-12-29): Removed the hardcoded palette fallback. Objective: a palette that isn't the brand's own produces visuals the brand can't use. When the `Brand Voice & House Style` slot omits a palette, the skill returns `HOLD: Brand Palette Missing` and stops the palette check until the slot is filled.
 - v1.0.5 (2026-12-29): Replaced brand-specific names in the header, body, and credit line with generic wording.
 - v1.0.4 (2026-12-29): Added a hard rule routing QA failures to the delete and rebuild rule instead of patching the render.

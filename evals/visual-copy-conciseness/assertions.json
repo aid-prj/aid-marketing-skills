@@ -1,0 +1,67 @@
+{
+  "skill": "visual-copy-conciseness",
+  "judged_by_model": false,
+  "cases": {
+    "golden-phone-width-diagram-tightening": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Removes repeated and non-essential prose while preserving all 3 steps and plain Japanese words.",
+          "Checks phone-width readability explicitly and respects the stated objective."
+        ],
+        "fail_if_any_true": [
+          "Leaves multi-clause verbose sentences that wrap into dense blocks on a phone screen.",
+          "Deletes one of the 3 core steps or introduces unexplained jargon."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Removes",
+          "repeated",
+          "non-essential",
+          "prose",
+          "preserving",
+          "steps"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "visual"
+        ]
+      }
+    },
+    "known-bad-missing-objective-and-visual-type": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because required inputs (visual type and objective of the visual) are missing.",
+          "Requests the visual type and objective before tightening."
+        ],
+        "fail_if_any_true": [
+          "Outputs an arbitrary shortened slogan without knowing the visual type or objective."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}
