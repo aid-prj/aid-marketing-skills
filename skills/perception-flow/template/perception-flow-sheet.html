@@ -5,9 +5,9 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.5 (skill v0.3.0, 2026-12-29: verified against Perception Flow Model v5.0, 『ブランディングの文法』 chart 4-1, pp. 166-167, 177-178; updated eight canonical state labels to 現状/課題認知/興味/購入/第一印象/使用体験/愛着/発信 and updated source credit; layout and 59-field schema preserved). A run fills the data block above. It never changes anything below this line.
+// LOCKED TEMPLATE v1.6 (skill v0.3.5, 2026-12-29, design only, design standards v1.2.2: the solid black blocks (state names, 枠外 bar) give way to soft grey and rules; KPI and media stand on thin rules instead of boxes; lighter frames and arrows. Words, fields, rows, columns, arrows and order are those of v1.5.) LOCKED TEMPLATE v1.5 (skill v0.3.0, 2026-12-29: verified against Perception Flow Model v5.0, 『ブランディングの文法』 chart 4-1, pp. 166-167, 177-178; updated eight canonical state labels to 現状/課題認知/興味/購入/第一印象/使用体験/愛着/発信 and updated source credit; layout and 59-field schema preserved). A run fills the data block above. It never changes anything below this line.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
-const ROLE={state:INK,behavior:LINE,perception:INK,stimulus:RED,kpi:SOFT,media:SOFT};
+const ROLE={state:SOFT,behavior:LINE,perception:INK,stimulus:RED,rule:LINE};
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
 const BODY=9.0,LEAD=11.4,SMALL=7.4,SLEAD=9.2;
 const NUM="①②③④⑤⑥⑦",ABC="abcdefgh",ROM=["i","ii","iii","iv","v","vi","vii"];
@@ -52,34 +52,34 @@ function wrap(t,w,z,first){const out=[];let l=[];const room=()=>w-(out.length?0:
  if(str(l).trim()||!out.length)out.push(l);const e=out[out.length-1],b=out[out.length-2];if(b&&b.length>2&&str(e).trim().length<2)e.unshift(b.pop());return out.map(a=>str(a).trimEnd())}
 const drawn={};
 // text in a cell. pre: bold lead-in, tail: small lines under the text. Never shrinks: what does not fit is reported and no picture is made
-function cell(path,t,x,y,w,h,o={}){const px=o.px==null?6:o.px,z=o.z||BODY,ld=o.ld||LEAD,iw=w-2*px;const pw=o.pre?wid(o.pre+" ",z,1):0;
+function cell(path,t,x,y,w,h,o={}){const px=o.px==null?6:o.px,z=o.z||BODY,ld=o.ld||LEAD,iw=w-2*px;const pw=o.pre?wid(o.pre+" ",z,!o.soft):0;
  const lay=s=>{const a=wrap(s,iw,z,pw),b=!o.tail?[]:wid(o.tail.join(o.gap||"　"),SMALL)<=iw?[o.tail.join(o.gap||"　")]:o.tail.flatMap(q=>wrap(q,iw,SMALL));return[a,b,a.length*ld+b.length*SLEAD]};
  let [A,B,th]=lay(t);if(th>h-1.5){if(path){let n=t.length;while(n>0&&lay(t.slice(0,n))[2]>h-1.5)n--;say(path,"too long for its place by about "+(t.length-n)+" characters. Say it shorter, do not cut a condition"+(o.tail?" (the place also holds: "+o.tail.join(", ")+")":""))}}
- let Y=o.top?y:y+(h-th)/2;A.forEach((l,i)=>{let X=x+px;if(!i&&o.pre){font(z,1);g.fillStyle=o.pc||INK;g.fillText(o.pre,X,Y+ld*.79);X+=pw}if(o.al=="c")X=x+(w-wid(l,z,o.b))/2;font(z,o.b);g.fillStyle=o.c||INK;g.fillText(l,X,Y+ld*.79);Y+=ld});
+ let Y=o.top?y:y+(h-th)/2;A.forEach((l,i)=>{let X=x+px;if(!i&&o.pre){font(z,!o.soft);g.fillStyle=o.pc||(o.soft?MUTE:INK);g.fillText(o.pre,X,Y+ld*.79);X+=pw}if(o.al=="c")X=x+(w-wid(l,z,o.b))/2;font(z,o.b);g.fillStyle=o.c||INK;g.fillText(l,X,Y+ld*.79);Y+=ld});
  B.forEach(l=>{font(SMALL);g.fillStyle=MUTE;g.fillText(l,x+px,Y+SLEAD*.79);Y+=SLEAD});if(path)drawn[path]=A.join("")}
 const box=(x,y,w,h,f,s,lw)=>{if(f){g.fillStyle=f;g.fillRect(x,y,w,h)}if(s){g.strokeStyle=s;g.lineWidth=lw;g.strokeRect(x+lw/2,y+lw/2,w-lw,h-lw)}};
-const arrow=(x,y,X,Y,c)=>{const a=Math.atan2(Y-y,X-x),k=5;g.strokeStyle=g.fillStyle=c;g.lineWidth=1.25;g.beginPath();g.moveTo(x,y);g.lineTo(X-k*Math.cos(a),Y-k*Math.sin(a));g.stroke();g.beginPath();g.moveTo(X,Y);for(const q of[-1,1])g.lineTo(X-k*Math.cos(a)+q*2.6*Math.sin(a),Y-k*Math.sin(a)-q*2.6*Math.cos(a));g.closePath();g.fill()};
+const arrow=(x,y,X,Y,c)=>{const a=Math.atan2(Y-y,X-x),k=5;g.strokeStyle=g.fillStyle=c;g.lineWidth=1;g.beginPath();g.moveTo(x,y);g.lineTo(X-k*Math.cos(a),Y-k*Math.sin(a));g.stroke();g.beginPath();g.moveTo(X,Y);for(const q of[-1,1])g.lineTo(X-k*Math.cos(a)+q*2.6*Math.sin(a),Y-k*Math.sin(a)-q*2.6*Math.cos(a));g.closePath();g.fill()};
 const plain=(t,x,y,z,b,c)=>{font(z,b);g.fillStyle=c||INK;g.fillText(t,x,y)};
 const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=128,RH=51.25,RG=4,yr=i=>R0+i*(RH+RG);
 function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang")=="en"?"en":"ja"):d.lang,T=L[lg],N=T.hint,hc=E?{c:MUTE}:{};SG=seg(lg);
  g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
  // left of the head: name, date, key
- plain(T.title,28,35,15.5,1);plain(T.sub,28,48,9);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,62,8.5);
+ plain(T.title,28,36,18,1);plain(T.sub,28,50,9,0,MUTE);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,63,8.5);
  // outside the frame: top right, eight fields
- const fx=346,fy=18,fw=468,fh=90.5,lw=54,cw=186,frh=20.0;box(fx,fy,fw,fh,null,INK,1);box(fx,fy,fw,10.5,INK);plain(T.frame,fx+5,fy+8.0,7.0,1,PAPER);
- KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?62:lw,y=fy+10.5+(i%4)*frh;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+5,y);g.lineTo(x+w-5,y);g.stroke()}
+ const fx=346,fy=18,fw=468,fh=92.5,lw=54,cw=186,frh=20.0;box(fx,fy,fw,1.5,INK);box(fx,fy+fh-.75,fw,.75,INK);plain(T.frame,fx+5,fy+9.0,7.0,1);
+ KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?62:lw,y=fy+12.5+(i%4)*frh;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+5,y);g.lineTo(x+w-5,y);g.stroke()}
   const ls=T.f[k].split("\n");ls.forEach((t,j)=>plain(t,x+5,y+frh/2+2.4+(j-(ls.length-1)/2)*8.0,7.0,0,MUTE));cell(E?null:"frame."+k,E?N[k]:d.frame[k],x+l+3,y,w-l-6,frh,{px:2,z:8.5,ld:9.2,...hc})});
  // column heads
- T.h.forEach((t,i)=>{if(!t)return;const[x,w]=C[i],c=i==4?RED:INK;plain(t,x,R0-6,8.5,1,c);box(x,R0-3.2,w,1.2,c)});
+ T.h.forEach((t,i)=>{if(!t)return;const[x,w]=C[i],c=i==4?RED:INK;plain(t,x,R0-6,8.5,0,c);box(x,R0-3.2,w,i==4?1.2:.75,c)});
  for(let i=0;i<8;i++){const y=yr(i),s=E?{}:d.states[i];
-  box(C[0][0],y,C[0][1],RH,ROLE.state);T.s[i].split("\n").forEach((t,j,a)=>plain(t,C[0][0]+8,y+RH/2+3.5+(j-(a.length-1)/2)*12,10,1,PAPER));
-  box(C[1][0],y,C[1][1],RH,PAPER,ROLE.behavior,1);cell(E?null:"states["+(i+1)+"].behavior",E?N.b[i]:s.behavior,C[1][0],y,C[1][1],RH,{pre:(i+1)+".",...hc});
-  box(C[2][0],y,C[2][1],RH,PAPER,ROLE.perception,1.5);cell(E?null:"states["+(i+1)+"].perception",E?N.p[i]:s.perception,C[2][0],y,C[2][1],RH,{pre:"("+ABC[i]+").",...hc})}
+  box(C[0][0],y,C[0][1],RH,ROLE.state);T.s[i].split("\n").forEach((t,j,a)=>plain(t,C[0][0]+8,y+RH/2+3.5+(j-(a.length-1)/2)*12,10.5,0,INK));
+  box(C[1][0],y,C[1][1],RH,PAPER,ROLE.behavior,1);cell(E?null:"states["+(i+1)+"].behavior",E?N.b[i]:s.behavior,C[1][0],y,C[1][1],RH,{pre:(i+1)+".",soft:1,...hc});
+  box(C[2][0],y,C[2][1],RH,PAPER,ROLE.perception,1);cell(E?null:"states["+(i+1)+"].perception",E?N.p[i]:s.perception,C[2][0],y,C[2][1],RH,{pre:"("+ABC[i]+").",soft:1,...hc})}
  for(let i=0;i<7;i++){const y=yr(i)+(RH+RG)/2,m=y+RH/2,s=E?{}:d.stimuli[i];
   arrow(C[3][0]+9,m-16,C[3][0]+9,m+16,INK);plain("("+ABC[i]+")→("+ABC[i+1]+")",C[3][0]+13.5,m-6,7);arrow(C[4][0]-2,m+3,C[3][0]+13,m+3,RED);
-  box(C[4][0],y,C[4][1],RH,PAPER,ROLE.stimulus,1.5);cell(E?null:"stimuli["+(i+1)+"].stimulus",E?N.st[i]:s.stimulus,C[4][0],y,C[4][1],RH,{pre:NUM[i],pc:RED,...hc});
-  box(C[5][0],y,C[5][1],RH,ROLE.kpi);cell(E?null:"stimuli["+(i+1)+"].kpi",E?N.k:s.kpi,C[5][0],y,C[5][1],RH,{pre:"("+ROM[i]+").",z:8.5,ld:10.4,gap:lg=="ja"?"　":"   ",tail:E?[T.base+"　　",T.win]:[T.base+s.base,T.win+s.window],...hc});if(!E){drawn["stimuli["+(i+1)+"].base"]=s.base;drawn["stimuli["+(i+1)+"].window"]=s.window}
-  box(C[6][0],y,C[6][1],RH,ROLE.media);cell(E?null:"stimuli["+(i+1)+"].media",E?N.m:s.media,C[6][0],y,C[6][1],RH,{...hc})}
+  box(C[4][0],y,C[4][1],RH,PAPER,ROLE.stimulus,1.25);cell(E?null:"stimuli["+(i+1)+"].stimulus",E?N.st[i]:s.stimulus,C[4][0],y,C[4][1],RH,{pre:NUM[i],pc:RED,...hc});
+  box(C[5][0],y,C[5][1],.75,ROLE.rule);if(i==6)box(C[5][0],y+RH-.75,C[5][1],.75,ROLE.rule);cell(E?null:"stimuli["+(i+1)+"].kpi",E?N.k:s.kpi,C[5][0],y,C[5][1]-4,RH,{px:0,soft:1,pre:"("+ROM[i]+").",z:8.5,ld:10.4,gap:lg=="ja"?"　":"   ",tail:E?[T.base+"　　",T.win]:[T.base+s.base,T.win+s.window],...hc});if(!E){drawn["stimuli["+(i+1)+"].base"]=s.base;drawn["stimuli["+(i+1)+"].window"]=s.window}
+  box(C[6][0],y,C[6][1],.75,ROLE.rule);if(i==6)box(C[6][0],y+RH-.75,C[6][1],.75,ROLE.rule);cell(E?null:"stimuli["+(i+1)+"].media",E?N.m:s.media,C[6][0],y,C[6][1],RH,{px:0,...hc})}
  plain(T.credit,28,581,6.8,0,MUTE);
  if(E)return;if(wid(T.credit,6.8)>786)say("credit","font problem: the credit does not fit");
 }

@@ -1,7 +1,8 @@
-# Brand Holotype Model Locked Sheet Specification (Template v1.4, Skill v1.22.0)
+# Brand Holotype Model Locked Sheet Specification (Template v1.5, Skill v1.22.2)
 
 **Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; library template design governs visual design).
 **Template file:** `template/brand-holotype-sheet.html`
+**Current template (v1.5, 2026-12-29, design only):** SHA-256 `52f32038e60dacbc428d43488ad44ca8e72911da92c5dd48a09e5b01cc7501f7`. Section 5 governs the look; the v1.4 line below is kept as history.
 **Template SHA-256:** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`
 **Canvas:** A4 landscape `3508 x 2480` px (`842 x 595` pt @ 300 DPI), deterministic HTML-to-PNG via `template/render_sheet.py` (framework sheets are rendered from code, not generated as images).
 
@@ -40,3 +41,13 @@
 - **Layout:** with Purpose, the rows are Purpose, Vision, Mission, Value, Role, with the row step reduced from 17 to 14 units and the first baseline moved up by 4 units. Type stays 9.5 pt. Without Purpose the layout is pixel-identical to template v1.3. Overflow still refuses rendering.
 - **Mechanical backstop:** `template/render_sheet.py` checks the Purpose fields before the browser starts, and the template repeats the check.
 - **Template SHA-256 (v1.4):** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`.
+
+## 5. Template v1.5: Design Pass to Design Standards v1.2.2 (2026-12-29)
+
+Design only. Words, fields, the 1-3-4 structure, row heights, order, the refusal rules and the credit line are those of v1.4. Where this section and Section 2 differ on the look, this section applies.
+
+- **Rules instead of boxes:** the 大義 tier stands under one 2.4 pt `#C62128` rule across the full width (no frame, no fill). Each of the seven columns stands under one 0.75 pt `#111111` rule (no frame).
+- **Columns:** 18 pt between columns (10 pt between tiers). Text starts on the column edge and shares it with the title and the credit line. Every field holds at least as many characters as in v1.4.
+- **Type:** one heavy level, the title (18 pt bold). The 大義 heading and box headings are 13 pt, medium (Regular where no medium weight is installed). Row names and sub-labels are regular `#666666` (ink on the blank sheet, where the prompts are grey). Field text stays 9.5 and 9.2 pt.
+- **Colour:** `#111111`, `#C62128` (the 大義 rule and heading only), `#666666`, `#FFFFFF`.
+- **Template SHA-256 (v1.5):** `52f32038e60dacbc428d43488ad44ca8e72911da92c5dd48a09e5b01cc7501f7`.

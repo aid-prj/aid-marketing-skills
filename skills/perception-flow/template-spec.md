@@ -1,4 +1,6 @@
-# Perception Flow sheet: locked template specification v1.5
+# Perception Flow sheet: locked template specification v1.6
+
+Template v1.6 (skill v0.3.5, 2026-12-29, design only): see Section 8. Current template file: `template/perception-flow-sheet.html`, SHA-256 `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c`. The v1.5 lines below are kept as history.
 
 For Perception Flow® Model （パーセプションフロー・モデル), skill v0.3.0. Date: 2026-12-29.
 Template v1.5 (skill v0.3.0, 2026-12-29): **verified against the official Perception Flow Model v5.0 template** in 『The Art of Branding : beyond Marketing ブランディングの文法』 (chart 4-1, book pp. 166-167, 177-178; see [references/sources.md](references/sources.md)). Closed the pending verification note. Confirmed: 8 states (`現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信`), 7 stimuli (`①` to `⑦`) plus the terminal advocacy feedback loop (`h -> ①-⑦へ`), the `paid` / `owned` / `earned` / `その他` media grid, and the frame fields (`ブランド名 (ID/ver.)`, `キャンペーン名 (期間)`, `戦略`, plus the top-right box `目的`, `エリア`, `ターゲット人口`, `ラーニング目的`). Updated the locked sheet's 8 state labels from the superseded 2021 names (`認知/試用/満足/再購入`) to v5.0 (`課題認知/第一印象/使用体験/愛着`) and updated the footer source credit while preserving the 59-field schema and A4 landscape layout.
@@ -86,3 +88,14 @@ The delivered sheet is a finished sheet. It states finished values and never the
 - Where a run does not know a value, the sheet is not stamped with that fact. The run establishes the value from the work itself, or the field carries the plan's actual working value (a period is a period, an owner is an owner), with no mark after it. If a value genuinely cannot be set, the template draws nothing, and the run stops and reports the gap in its working record. It does not ship a sheet marked 未確認.
 - The marks may live in the run's internal working record (the F3 records). They never reach the delivered sheet.
 - The template refuses a data file that carries any of these marks, or a `mark` field, and saves no picture while one stands.
+
+## 8. Template v1.6: design pass to design standards v1.2.2 (2026-12-29)
+
+Design only. Words, the 59 fields, rows, columns, arrows, order, refusal rules and the credit line are those of v1.5. Where this section differs from Sections 1 to 3 on the look, this section applies.
+
+- State names stand on a soft `#F2F2F2` fill in ink, replacing the solid black blocks.
+- The 枠外 block has a 1.5 pt ink rule on top and a 0.75 pt ink rule below, with no frame and no black bar. It is 92.5 pt high (was 90.5) and its rows start 2 pt lower.
+- KPI and media cells stand on 0.75 pt `#BDBDBD` rules instead of grey boxes. Their text starts on the column edge and every field holds at least as many characters as before.
+- Perception frames are 1 pt ink (was 1.5), stimulus frames 1.25 pt red (was 1.5), arrows 1 pt.
+- Bold: the title (18 pt), the 枠外 label and the red stimulus numerals. State names, column heads, (a) to (h), 1. to 8. and (i) to (vii) are regular.
+- Template SHA-256 (v1.6): `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c`.

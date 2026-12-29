@@ -265,6 +265,8 @@ The eight states, the seven stimuli between them, the frame-outside fields and t
 
 A run never changes it. A change is a new template version with a new skill version. Template v1.5 (skill v0.3.0, verified against Perception Flow Model v5.0, book pp. 166-167, 177-178) has the SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`. Template v1.4 (skill v0.2.10) had the SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`. Template v1.2 (skill v0.2.8) had the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e` and is kept unchanged in its own archive. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
 
+Current template (design only, 2026-12-29): v1.6 (skill v0.3.5), SHA-256 `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c`. It supersedes the v1.5 file as the locked sheet; words, fields and layout order are unchanged (`template-spec.md` Section 8).
+
 ### T9. The delivered sheet carries finished values only (added in v0.2.7, 27 December 2026)
 
 The owner's ruling of 27 December 2026: no disclaimers on the Perception Flow sheet. A delivered sheet states finished values, never the state of the maker's knowledge. This section governs the delivered sheet: the PNG drawn by the locked template, and every delivered copy of it. It is a marks fix at the template and output layer only. The locked layout, the colours, the credit lines and the framework content are unchanged.
@@ -412,6 +414,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 - **Terminal Image Gate:**
   - Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.5, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`).
+  - Current locked sheet: template v1.6, SHA-256 `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c` (design only; supersedes the v1.5 file named above).
 
 
 ## Perception Flow Model v5.0 Rules (v0.3.0; book pp. 166-298)
