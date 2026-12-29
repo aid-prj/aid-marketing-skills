@@ -7,7 +7,7 @@ description: "Check facts, names, numbers and quotations in English text written
 # Fact-Checking and Citations (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W14-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W14-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field checking output at F3 (draft and source record, claim trace, numbers and names check, quotation and citation check, flags cuts and marks, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and recording steps. JE variant only: the cross-language check points (the SK-W18 drift classes applied to numbers, names, and claims) live in this file; the EN variant is a separate line and file with none of that material. The drift classes are referenced from SK-W18, a passed line, and are not rebuilt here. Each checked framework keeps its own credit line, carried exactly as its Master prescribes.
 
 ## F2 Source pin
