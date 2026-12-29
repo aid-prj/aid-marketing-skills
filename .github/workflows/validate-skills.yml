@@ -33,6 +33,9 @@ jobs:
       - name: Run validator tests
         run: python3 -m unittest discover -s tests -v
 
+      - name: Check eval rubrics and deterministic assertions
+        run: python3 scripts/check_eval_assertions.py .
+
       - name: Check the README skill count
         run: python3 scripts/check_readme_count.py
 

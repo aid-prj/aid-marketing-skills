@@ -1,0 +1,62 @@
+{
+  "skill": "copywriting-craft-ja",
+  "judged_by_model": false,
+  "cases": {
+    "headline-options": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Finds a reader insight before writing lines.",
+          "Writes several lines across different angles.",
+          "Selects with a cold reader test and a sound check, and pairs the chosen line with a sub-line."
+        ],
+        "fail_if_any_true": [
+          "Gives one line with no alternatives or test.",
+          "Ignores the stated reader."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "読者",
+          "見出し"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "reader"
+        ]
+      }
+    },
+    "missing-reader": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required or asks who the reader is and what to convey."
+        ],
+        "fail_if_any_true": [
+          "Writes headlines without knowing the reader or message."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "読者",
+          "保留"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "reader"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

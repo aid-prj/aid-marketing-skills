@@ -1,0 +1,34 @@
+{
+  "skill": "social-image-and-carousel-packet",
+  "judged_by_model": false,
+  "cases": {
+    "missing-spec": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required or asks for the missing deliverable type details, size, message, and brand visual rules."
+        ],
+        "fail_if_any_true": [
+          "Produces image prompts with Japanese text baked into the image."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "サイズ",
+          "保留"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

@@ -1,0 +1,37 @@
+{
+  "skill": "decision-journal-and-kill-criteria",
+  "judged_by_model": false,
+  "cases": {
+    "record-decision": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Records the prediction, the governing assumptions, confidence, leading indicators, a review date, and kill or rollback criteria.",
+          "Leaves unknown values for the owner to fill rather than inventing them."
+        ],
+        "fail_if_any_true": [
+          "Records only the decision with no prediction or kill criteria.",
+          "Invents targets or dates as if agreed."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "撤退",
+          "見直し",
+          "kill",
+          "Kill",
+          "中止"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "kill"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

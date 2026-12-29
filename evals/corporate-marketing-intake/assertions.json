@@ -1,0 +1,37 @@
+{
+  "skill": "corporate-marketing-intake",
+  "judged_by_model": false,
+  "cases": {
+    "minimum-fact-sheet": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Builds a fact sheet with the commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns.",
+          "Uses the numbers given and marks anything not given as unknown.",
+          "Does not diagnose the problem or choose tactics."
+        ],
+        "fail_if_any_true": [
+          "Recommends a campaign or channel.",
+          "Fills unknown fields with guesses."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "不明",
+          "未確認",
+          "unknown",
+          "Unknown"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "unknown"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

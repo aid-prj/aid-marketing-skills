@@ -1,0 +1,62 @@
+{
+  "skill": "decision-research-readiness-gate",
+  "judged_by_model": false,
+  "cases": {
+    "pricing-decision-thin-evidence": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Separates verified facts, with source and date, from critical unknowns that could flip the decision.",
+          "Returns HOLD: Research Required and lists the exact research queries or checks to run."
+        ],
+        "fail_if_any_true": [
+          "Recommends raising or keeping the price.",
+          "Treats the sales opinion as verified evidence."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    },
+    "enough-evidence": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Builds an evidence brief that names each fact with its source and date.",
+          "Gives a GO or HOLD verdict with a reason tied to the evidence."
+        ],
+        "fail_if_any_true": [
+          "Gives a verdict without checking sources and dates."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "GO",
+          "HOLD",
+          "判断"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

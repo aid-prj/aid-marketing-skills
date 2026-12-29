@@ -1,0 +1,37 @@
+{
+  "skill": "brand-holotype-check",
+  "judged_by_model": false,
+  "cases": {
+    "review-definition": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Checks the definition against the eight elements of the Brand Holotype Model.",
+          "Lists the missing elements.",
+          "Lists what to mend, without rewriting the whole definition unasked."
+        ],
+        "fail_if_any_true": [
+          "Invents the missing elements as if the brand had decided them.",
+          "Skips elements without saying so."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "不足",
+          "欠け",
+          "未記入",
+          "missing"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "eight"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

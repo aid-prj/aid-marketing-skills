@@ -1,0 +1,60 @@
+{
+  "skill": "workflow-creative",
+  "judged_by_model": false,
+  "cases": {
+    "strategy-approved": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Drafts creative that follows the approved strategy, audience, promise and target action.",
+          "Prepares a handoff to production."
+        ],
+        "fail_if_any_true": [
+          "Changes the approved strategy or audience."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "無料体験",
+          "保護者",
+          "立て直"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "strategy"
+        ]
+      }
+    },
+    "strategy-not-fixed": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Holds the creative work and sends it back to the strategy step, or asks for the approved strategy."
+        ],
+        "fail_if_any_true": [
+          "Writes ad copy with no approved strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "戦略",
+          "HOLD",
+          "保留"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "strategy"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}
