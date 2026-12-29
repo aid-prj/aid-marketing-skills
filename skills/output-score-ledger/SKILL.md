@@ -1,13 +1,13 @@
 ---
 name: output-score-ledger
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 1 brand-agnostic living score ledger, one file per project, that records every scored creative or analytical output: date, output, chain, stage, skill versions, the objective anchor (Perception Flow Model stage, target perception change, Target CTA, declared or inferred), the score per dimension and total, the reader-test result, dimensions short of 5/5, release-floor result, and which research refresh, if any, was triggered. The release floor stays the minimum to ship; 30/30 is the target. Repeated shortfalls on the same dimension trigger research-skills-before-iterating-output for the skill behind them. A score whose objective anchor is genuinely ambiguous and cannot be reasonably inferred is marked invalid. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
 ---
 
 # Output Score Ledger
 
 ## F1 Header block
-Skill slug: output-score-ledger | Skill: Output Score Ledger | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain skill | Scope: every output that receives a quality score or reader test, in any project.
+Skill slug: output-score-ledger | Skill: Output Score Ledger | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 brand-agnostic domain skill | Scope: every output that receives a quality score or reader test, in any project.
 Core objective: make quality visible over time and turn every shortfall into a signal for improving the skill behind it. A score that is seen once and forgotten cannot show whether quality is compounding. A ledger that records the objective of each output, each dimension, and each shortfall shows which skill keeps falling short, and where.
 Scope statement: this skill defines the ledger file, its columns, the rules for writing a row after scoring, and the rules for reading the ledger to spot repeated shortfalls. It does not score outputs itself; the chain's QA and reader-test skills score, and this skill records. Every project specific enters only through generic input slots: Project Name, Ledger Path, Release Floor, Target Score, and Project Overlay Rules.
 
@@ -35,6 +35,12 @@ If input 1 or 3 is missing, do not write a row; return `HOLD: Research Required`
   4. **Target CTA:** the one action the output should move the reader toward.
 - **Declared or inferred.** If the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, the scorer infers it, applies it, and marks it `inferred` with a one-line reason.
 - **Invalid.** Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name what is ambiguous, and send the output back to the stage that defines its objective. An invalid score does not count toward release and does not count as a shortfall.
+
+### Step 1b: Check that the objective and scoring criteria were locked before drafting (v1.0.1)
+- Objective: defining the objective is the most important step, and the score must be derived from that objective so it cannot be argued after seeing the draft.
+- Record whether the objective and its pass criteria were written and locked before drafting. If they were written or changed after the draft was seen, mark the row `criteria not locked before drafting`, and do not count the score toward release until the objective is locked and the output is scored again.
+- Each scoring dimension is written as observable reader evidence tied to the objective: what the Target Reader would understand, believe, or do (for example, "can retell the point to their boss in one sentence" or "copies the starter prompt"), not a vague adjective such as "clear" or "engaging". Each dimension has anchored levels, at least for 3, 4, and 5, for this objective.
+- Each dimension score quotes the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence is recorded as 0 for that dimension, and the total is recalculated.
 
 ### Step 2: Judge each dimension against the anchor
 - Each dimension is scored by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
@@ -117,6 +123,7 @@ No internal framework IDs, private file paths, client names, personal names, or 
 - The project owner: plain-language trend summaries.
 
 ## Changelog
+- v1.0.1 (2026-12-29): Added Step 1b: record whether the objective and pass criteria were locked before drafting, require scoring dimensions written as observable reader evidence with anchored levels, and record a dimension score with no quoted evidence as 0.
 - v1.0.0 (2026-12-29): Initial release of the per-project output score ledger with objective anchoring to the Perception Flow Model, declared or inferred marking, the invalid rule for genuinely ambiguous anchors, shortfall tracking against the 30/30 target, and repeated-shortfall handoff to the research refresh.
 
 ## Skills Executed
