@@ -16,7 +16,7 @@ Scope statement: this skill produces only the seven-field Newsletter Issue and P
 - Absent evidence is written "not supplied" (材料なし). Never invent open-rate benchmarks, reader testimonials, or unverified claims.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Issue Brief and Single-Job Lock
@@ -75,7 +75,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (if new domain/template needs 3-inbox check), `owned-media-list-hygiene-and-kill-audit-ja` (post-send click-to-trial tracking).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **A-B T
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Decision question and hypothesis: the change, the unit, the outcome it is expected to move, and the expected direction. One change only.
 Field 2. Arms and the one change: control (A) is the current version, treatment (B) is the same version with the one change named in field 1, and everything else is held the same for both groups, including period, audience and price unless price is the one change.
 Field 3. Primary measure and guardrails: the one primary measure the decision rests on, with its numerator, denominator and measurement window, plus the guardrail measures that must not get worse. All fixed before the run starts.
@@ -42,7 +42,7 @@ Field 4. Design numbers fixed before the run: the split between groups, the smal
 Field 5. Validity checks: random assignment actually happened as designed (including the observed split against the designed split), exposures and outcomes were logged for both groups, no unit was exposed to both versions in a way that contaminates the comparison, and nothing else changed mid run that affects one group only.
 Field 6. Result and decision: the observed difference with its uncertainty, the guardrail results, and one decision, adopt, do not adopt, or hold and rerun, plus one sentence on what the result does not show.
 Credit line, written exactly as the last line of every output: 出典：A-B Testing and Randomized Controlled Trials (RCTs) は特定の著者の単独著作ではなく、ランダム割付による比較実験の標準手法として複数の二次資料に基づく（Master §0 参照）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The six fields are produced in the block's order, inside layer ②, and the credit line is the output's last element, character exact.
 

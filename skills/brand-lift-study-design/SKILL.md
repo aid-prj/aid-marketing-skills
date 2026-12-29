@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Brand
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Campaign, product or brand, and survey metrics: the campaigns grouped under one product or brand, up to three metrics chosen before launch from ad recall, awareness, association, consideration, favorability, purchase intent, and a custom metric, the survey question for each metric, the advertised brand entered as the preferred answer beside up to three competitor brands, and the positive response defined in advance for each metric.
 Field 2. Exposed and baseline groups and survey responses: the exposed group (people who have seen the ads) and the baseline group (people who were eligible to see the ads but did not see them because the ad was not shown), both shown the same survey, with exposed responses, baseline responses, and total responses reported per metric.
 Field 3. Lift figures, stated separately for each metric: baseline positive response rate, exposed positive response rate, absolute lift (exposed rate minus baseline rate), relative lift (absolute lift divided by the baseline rate), headroom lift (absolute lift divided by one minus the baseline rate), lifted users (the survey gap extended to the campaign reach; not necessarily unique users), and cost per lifted user (total campaign cost divided by lifted users), each with its confidence interval and certainty of lift where supplied.
@@ -35,7 +35,7 @@ Field 4. Response sufficiency and study status: total responses against the stud
 Field 5. Validity and contamination checks, before any decision: the baseline group could actually be built (no targeting of people who already viewed the ad, including video sequence audiences whose members already saw an earlier ad), no outside exposure to the same or similar creative that could contaminate the baseline group, competitor answers comparable to the advertised brand, the advertised brand entered as the preferred answer, the measured scope matching the creative (product creative measured at product level, not brand level), and targeting, geography, and survey language wide and matched enough to collect responses.
 Field 6. Result and decision: each metric's lift figures with uncertainty, one decision (continue, adjust creative or targeting and rerun, or hold for more responses), and one sentence on what the result does not show, including that Brand Lift measures perception survey answers, not clicks, purchases, or sales.
 Credit line, written exactly as the last line of every output: 出典：Brand Lift Study Design（露出群・非露出群の比較調査によるブランドリフト測定手法、媒体非依存設計）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - BL1. Are the groups exposed versus eligible baseline, both shown the same survey?

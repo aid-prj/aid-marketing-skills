@@ -63,7 +63,7 @@ Evidence discipline: a fact the reader does not supply (the list's segment and p
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The script itself sits inside Field 4 (or Field 7 where a template was used); the record is what is checked.
 
 Field 1. Before-writing record (the source's five questions). Each question answered from supplied facts, or recorded as not supplied: (1) the money, saving, time, or risk benefit, named in one line; (2) whether it has been done, and the proof, identified; (3) whether the list is known well enough to use its language, and how that shows; (4) whether the sender looks real if checked, and by what; (5) the value a reader gets even if they never buy. A question answered no, or not supplied, is recorded as such; the run does not proceed past a failed question silently, and Field 8 carries it.
@@ -86,7 +86,7 @@ Field 9. Hold and open line. Every question failed or not supplied (Field 1), ev
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-COLD-EMAIL コールドメール脚本の書き方」v0.2、2026-12-21。土台はXの実務記事・投稿2件（Will @bretonwill、2026-12-13、保存434件／Eric Nowoslawski @ENowoslawski、2026-11-25、保存272件）であり、外部の著者の理論ではない。手順は出典の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

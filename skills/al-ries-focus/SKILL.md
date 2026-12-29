@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Focus
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の会社またはブランドの名前、今扱っている商品・市場・客層の範囲、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Focus
 9. 長期の守りと見直し：短期では売上が落ちることがあること、それだけでは決定を覆さないことを書く。見直しを始める合図（分野が分かれる動き、次の世代の商品や技術の出現）を名前で挙げ、見直しの間隔は年単位ではなく十年単位を目安とすることを書く。焦点をまたぐ（古いものと新しいものの両方にまたがる）ことはしない、と明記する。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Al Ries『Focus: The Future of Your Company Depends on It』（HarperBusiness、1996年）。絞った範囲で一つの言葉を持ち続けることが、この本の中心である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

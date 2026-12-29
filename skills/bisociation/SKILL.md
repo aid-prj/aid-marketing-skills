@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Bisoc
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Problem, message and home matrix: the business, the product or service, the one message the piece must carry in plain words naming its audience, and the home matrix (the familiar frame the audience and the business already think inside, with its code stated in one sentence as the rules, habits and expectations that govern it), each from the case facts or written not supplied. No bisociation work begins before this field is written.
 Field 2 Distant matrix candidates: at least three candidate distant matrices, each named in one sentence with its code stated in one sentence, its source in the case facts or in a world the named audience can be expected to know from the case facts, and a one sentence reason it is genuinely independent of and habitually incompatible with the home matrix. A candidate that is only a variation inside the home matrix is marked association only and is not carried forward.
 Field 3 Bisociation trials: one entry for each candidate that passed Field 2, in the Field 2 order. Each entry states the link L (the one situation, object, word or event that belongs to both matrices at once) in one sentence, and the idea the collision produces in one sentence. A candidate with no statable link is marked non-fit with its reason and produces no idea.
@@ -37,7 +37,7 @@ Field 6 Refusals: every tempting move refused for this case, named with its reas
 Field 7 Retained alternative and next evidence: the strongest non selected trial, its M2 and L, and the one condition under which it would replace the selected bisociation; and what is unknown, what would change the selection, and the one check that resolves it. If no second trial exists, this field states that and why. No creativity, sales, response, or recall claim is made in any field.
 Credit line: last, exactly as follows.
 出典：Bisociation（bisociation）は Arthur Koestler『The Act of Creation』（1964）に基づきます。本スキルは二次資料で確認できる範囲で構築されており、著者の原文を直接所持して引用するものではありません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

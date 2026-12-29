@@ -11,7 +11,7 @@
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one listing package record, with the following fields in this order. Nothing is published, posted, sent, or scheduled by producing it.
 
 Field 1. Input record. The source skill's name and ID, its deliverable definition exactly as supplied (what is delivered, in what form and format), the price hypothesis exactly as supplied, and the turnaround exactly as supplied. Then the seller facts, each as supplied or recorded as not supplied: the NDA state (screen-confirmed concluded, or not confirmed); the checker description (who or what checks the deliverable before delivery, exactly as supplied; a human career or history is written only where the owner has supplied it as fact, and never invented, per the corpus's open owner item, CN-D1 §8); the invoice registration status; the simultaneous reception cap (the corpus's worked instance caps concurrent orders at 1 to 2 for quality at start; a different cap is recorded as supplied). Any point not supplied is recorded as not supplied, and no later field may use it as settled.
@@ -40,7 +40,7 @@ Field 12. Operations pack (sources 4 and 5). (a) The pre-material confirmation: 
 
 Field 13. Pre-publication check record and release state. The real-screen checks owed before any publication, from the corpus's open list (CN-D1 §8, source 2 §2-3): the category selection, the character counters, and the NDA badge display, checked by eye on the actual listing form; the AI data-use settings confirmation (the corpus's M1-LQ02 table) where AI handles buyer material; the seller profile and self-introduction, which are owner-confirmation items and are never fixed by this skill; and the fictional sample name's real-world collision check where a fictional sample is used (the corpus's instance found a real product line sharing its sample's name and carried the fictional disclaimer on every page; a rename is an owner decision). Every RE-VERIFY item used in the package is listed here with its as-of date (ledger P4, P11, P12 at minimum). The release state is stated plainly: this package is a draft; release requires independent QA by a non-author and then the owner's approval for first publication (the library QA Gate v1.0); the skill and its author judge no release. A component ledger in the corpus's form (CN-D1 §7) accompanies the package: every component, its version, its form, where it is held, and its state.
 Credit line, written exactly as the last line of every output: 出典：Coconala Listing Package v0.3, 2026-12-21. 土台は2026-12-04から2026-12-11に作成・照合されたココナラ出品資料一式（CN-D1出品パッケージ、ローンチ設計、共通テンプレ、初回受注フロー、運用テンプレ、公式ヘルプ照合）と、2026-12-09から2026-12-10の一次情報照合（出品ルールv14.0.4r1、手数料・AI条項v1.7、統合照合v1.7・v1.8）、および全編読了した2冊（水卜ヒロ『ココナラで相談サービスを成功させる出品ワークブック』、杉山浩之『ココナラ初心者や伸び悩んでる方へ』）であり、外部の著者の理論ではない。プラットフォームのルールは各項目に記した時点の記録であり、使用前に公式ページで再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

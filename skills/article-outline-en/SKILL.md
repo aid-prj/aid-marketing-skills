@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field outline and dra
 Pin: channel drafting plan Section 5.5 (SK-W05 entry) plus the library Article Production Waterfall skill. Labels: [A] held plan basis, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Claim order: every claim the piece will make, listed in the order the reader will meet it, each claim in one sentence, numbered, with the claim it depends on named if it depends on an earlier claim; no claim appears in the draft that is not on this list, and no claim is listed in an order the reader cannot follow.
 Field 2. Evidence placement: for each numbered claim, the evidence that supports it, named from the supplied material only, and the exact place in the outline where that evidence sits (section number and position inside the section); a claim whose evidence slot is empty is marked NO EVIDENCE at this field and is handled at Field 4 before any drafting.
 Field 3. Outline: the sections in final order, each with a heading that states what the section proves or shows, the claim numbers it carries, its evidence slot from Field 2, and its job in the piece (open, prove, qualify, answer an objection, close); the outline is complete before the draft starts, and the headings alone, read in order, state the piece's whole argument.
@@ -23,7 +23,7 @@ Field 4. Evidence gate: the decision for every NO EVIDENCE claim, recorded befor
 Field 5. Draft check: after drafting, a line by line comparison of the draft against Fields 1 to 4, recording for each section whether the draft matches the outline, and for every difference one of two recorded outcomes: the draft is brought back to the outline, or the outline is amended with the reason for the change written beside the amended item; a difference with neither outcome recorded is silent drift and fails the check.
 Field 6. Plain-layer close: after the draft check, a separate bounded plain block headed Conclusion, Why, Next steps, How to tell staff, stating the piece's own conclusion in plain words, up to three next steps for this week that stay inside outlining, evidence gathering, and checking, and no claim the outline and draft check do not support.
 Credit line, written exactly as the last line of every output: Credit: Library maintainers.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - AO1. Are the claims listed in reader order, numbered, with dependencies named?

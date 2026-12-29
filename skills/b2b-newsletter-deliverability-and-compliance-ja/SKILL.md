@@ -16,7 +16,7 @@ Scope statement: this skill produces only the seven-field Deliverability and Com
 - Absent evidence is written "not supplied" (材料なし). Never mark a DNS record or inbox test PASS on assumption.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Sending Domain and Identity Architecture
@@ -85,7 +85,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `consent-first-lead-capture-and-onboarding-ja` (opt-in form and welcome flow), `b2b-newsletter-writing-and-subject-line-ja` (issue copy), `owned-media-list-hygiene-and-kill-audit-ja` (ongoing list health).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

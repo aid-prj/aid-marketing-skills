@@ -24,7 +24,7 @@ Master version: v1.0.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順で出す。① まず3行、③ 平らな説明、② 詳しい点検結果。
 
 ① まず3行: 判定を一文で言い、今週直すことを一つ書き、今日決めることがあればそれを書く。
@@ -41,7 +41,7 @@ Master version: v1.0.
 
 最後に次の出典行をそのまま置く。
 出典：Brand Holotype Model（音部大輔）の8要素にもとづく点検。要素の定義は「Brand Holotype & Perception Flow Operating Framework」第1節による。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (verbatim from the Master, §13.1; run at the end of every output, recorded with the build, never shown in the output)
 

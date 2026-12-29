@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Amazo
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Mode and decision line: which form is used (PR-FAQ for a new product or initiative not yet built, or six-pager narrative memo for a proposal, plan, or review), the decision asked, the named decision maker, and the date of the review. One form is primary; the other is named only if it is also attached.
 Field 2 Press release (PR-FAQ mode; in memo mode write not applicable and give the reason): the launch press release, one page at most, containing in order: Heading, one sentence naming the product so the target customer understands it; Subheading, one sentence naming the customer and the benefit they gain; Summary paragraph, opening with city, media outlet, and the proposed launch date, which is a date the team expects actually to launch; Problem paragraph, written from the customer's point of view, naming the most important problem and a problem with a large market, stated as the number of customers with the problem multiplied by what each would pay to solve it, with the figures marked as case facts or not supplied; Solution paragraph or paragraphs, describing how the product simply and directly solves that problem, stating what customers use today, where those products or methods fall short, and how this product is meaningfully better, faster, or cheaper; Quotes and getting started, one quote from the company spokesperson and one from a hypothetical customer, the customer quote marked hypothetical, plus how a customer gets started. The press release is written in full sentences, in customer language, with no internal jargon.
 Field 3 External FAQ (PR-FAQ mode): answers, in customer language, to the questions press and customers would ask. It must answer the authors' standard external questions where the case allows: What is the price? How does it work? How do I get help or customer support? Where can I buy it? Any standard question the case cannot answer is listed with not supplied, never filled in.
@@ -43,7 +43,7 @@ Field 7 Decision: for a PR-FAQ, go, no-go, or revise and return. A no-go or revi
 Field 8 Unresolved and excluded: FAQ questions left unanswered, assumptions still untested, what this document does not decide, and any claim the evidence does not support.
 Credit line: the last element of every output is the exact credit line below.
 出典：Jeff Bezos, 2017 Letter to Shareholders (Amazon.com, Inc.); Colin Bryar and Bill Carr, Working Backwards (St. Martin's Press, 2021) and the authors' Working Backwards PR/FAQ process page; Amazon Web Services, Executive Insights, Product Management at Amazon.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

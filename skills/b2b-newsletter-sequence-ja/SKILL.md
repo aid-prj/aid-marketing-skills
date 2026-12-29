@@ -20,7 +20,7 @@ Scope statement: this skill produces only the seven-field Japanese B2B Newslette
 - Missing sender details, consent basis, or verified URLs are recorded as "not supplied" (in Japanese reader text: 材料なし) and block a send-ready verdict.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the seven fields in exact order. Every email in a sequence must carry exactly one job and deliver standalone practical value at the reader's weekday desk.
 
 Field 1. Sequence intake and one-email-one-job map:
@@ -75,7 +75,7 @@ Field 7. Pre-send quality score and disposition:
 - Output exact deterministic disposition token (`C18-07` contract): `PASS (ready for 3-inbox test send)` (advancing directly to live DNS/compliance and 3-inbox placement verification in `b2b-newsletter-deliverability-and-compliance-ja`) or `FIX REQUIRED` with ordered edits.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every email in Field 1 has exactly one job, one primary CTA, and a clear exit condition.

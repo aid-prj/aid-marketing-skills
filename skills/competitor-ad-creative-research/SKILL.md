@@ -55,7 +55,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Compe
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one research record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Research target record. The brand named in the prompt's slot, as the reader supplied it; the assistant used (writing AI assistant, general AI assistant, or Grok, as the reader has it); and the form of the run: connector form (Superscale connected) or fallback form (manual Ad Library selection), recorded in those words. No target, no run.
@@ -74,7 +74,7 @@ Field 7. Link review record (source step 3). Every source link in Fields 3 and 5
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 競合の勝ち広告とお客様の声 調べプロンプト」v0.1、2026-12-21。土台はXの実務投稿1件（Robin Delta @heyrobinai、2026-12-03、保存154件）であり、外部の著者の理論ではない。プロンプトは投稿の文のままに記した。このスキルは調査だけを行い、アカウントの変更も有料の収集もしない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

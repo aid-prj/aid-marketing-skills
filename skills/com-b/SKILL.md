@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **COM-B
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Target behaviour, specified: who does what, where and when, and how often if supplied, plus the competing behaviour if supplied. A behaviour stated only as an outcome (more sales, more members) is restated as the behaviour that produces it or held as not supplied.
 Field 2. COM-B diagnosis: all six components in order (physical capability, psychological capability, physical opportunity, social opportunity, reflective motivation, automatic motivation), each with its evidence state (deficit, sufficient, or not supplied) tied to a case fact, and the interaction note that the components influence each other and the behaviour. No component is skipped and none is scored numerically.
 Field 3. Intervention functions, selected only from the paper matrix: for each diagnosed deficit, the functions Table 2 of the paper links to that component, named from the nine (education, persuasion, incentivisation, coercion, training, restriction, environmental restructuring, modelling, enablement); each selected function names the deficit it addresses. A function with no link to a diagnosed deficit is not selected.
@@ -34,7 +34,7 @@ Field 4. Policy categories: for each selected function, the categories Table 3 o
 Field 5. What this diagnosis rules out: the functions and policies not selected and why, any single-cause claim in the brief that the diagnosis does not support, and any deficit resting on not supplied evidence, named as the first thing to check.
 Field 6. Decision and limits: one decision (proceed with the selected functions, hold and gather the named evidence, or restate the target behaviour first), the smallest first delivery step inside the selected functions, and one sentence on what the diagnosis does not show, including that a component with no variance in this group can still be a necessary condition.
 Credit line, written exactly as the last line of every output: 出典：Michie, van Stralen and West, "The behaviour change wheel: A new method for characterising and designing behaviour change interventions", Implementation Science 6:42 (2011).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CB1. Is the target a specified behaviour by a specified actor, not only an outcome?

@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Commu
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：進め方（広告かドキュメンタリーか）、対象の商品・ブランド・題材の名前、媒体と尺、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Commu
 9. コンセプト比較と承認の状態：原則として、同じブリーフに対して異なる見せ方のコンセプト3案を、実際のキー画像、同等の完成度、版の明記で比べる。見出し、声、根拠がコンセプトに不可欠なら、その文面や音声を試写に入れる。指示文や様式の差し替えはコンセプトではない。本人がコンセプトを選ぶ。選ばれたコンセプトだけについて、意味のある違いを持つ絵コンテ2案を、コマ、正確な言葉と音、時間、終わり方まで具体化する。最終の生成の前に、本人の選択と制作承認を得る。使用権、プライバシー、許可を両段階で保つ。誤った主張、でっち上げに見える根拠、承認済みの選択がない場合は、その段階で止めて直す。
 10. 出典行：最後に次の行をそのまま置く。
 出典：ライブラリ管理者『Communication Design for Video』（映像のコミュニケーションデザイン）。公開資料に基づく統合であり、特定の代理店の普遍的な手順ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

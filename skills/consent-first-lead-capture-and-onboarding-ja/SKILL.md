@@ -16,7 +16,7 @@ Scope statement: this skill produces only the seven-field Consent-First Lead Cap
 - Absent evidence is written "not supplied" (材料なし). Never invent subscriber counts, conversion rates, or fake social proof ("10,000 marketers subscribed").
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Value Exchange and Anti-Spam Pledge
@@ -78,7 +78,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (DNS & 3-inbox test before live signup), `b2b-newsletter-sequence-ja` (post-Day-7 nurture architecture), `b2b-newsletter-writing-and-subject-line-ja` (full issue copywriting).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

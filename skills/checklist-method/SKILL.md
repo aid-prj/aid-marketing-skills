@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Atul Gawande, The Checklist Manifesto: How to Get Things Right, Profile Books edition 2010 (first published in America 2009 by Metropolitan Books), ISBN 978 1 84668 313 8; full text layer read 2026-12-20, genuineness verified from the title page, copyright page, and contents with printed page numbers. Cross-check [P]: the WHO Surgical Safety Checklist as published (2009), three phases, nineteen items, read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. The only numbers a run may state as framework numbers are the book's own working numbers (five to nine items as a rule of thumb per pause point; sixty to ninety seconds as the working bound at a pause point; about sixty seconds as a trial timing target); every other number in a run comes from the case facts. No run promises an error rate, a harm reduction, or a time saving.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：チェックリストを作る作業の名前、場所、その作業をする人、決める人の名前、使い始める日。
@@ -30,7 +30,7 @@ Pin: Atul Gawande, The Checklist Manifesto: How to Get Things Right, Profile Boo
 9. 試しと直しと記録：実際に使って試す計画（誰が、いつ、何回または何日間）、1回にかかった時間を測ること、引っかかった箇所を直す担当と直した日、直した後にもう一度試すことを書く。試しが済むまでは「試し中」と書く。使うたびに記録する項目（日時、止まった時点で見つかった抜け、飛ばされた項目、かかった時間）と、項目の追加と削除は抜けの証拠に基づいて行うこと、見直す日を書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Atul Gawande『The Checklist Manifesto: How to Get Things Right』（Metropolitan Books、2009年。Profile Books英国版2010年で確認）。チェックリストは、抜けると危ないのに見落とされがちな手順だけを、止まって確かめる時点に置く道具である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

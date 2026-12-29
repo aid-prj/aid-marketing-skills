@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: the three secondary sources named at F1, as recorded with locators (URLs and read date 2026-12-20) in source-gate-v2.md. Evidence labels: [A] the pinned supplied document (not used in this line; no primary is held), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice; every substantive rule from the basis sources is labelled [SECONDARY] in the Master. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No threshold, benchmark, or standard rate is supplied by the basis as a standard, and no run states one; every number in a run comes from the case facts or the period's records.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の事業の名前、測る期間、決める人の名前、適用を始める日。
@@ -30,7 +30,7 @@ Pin: the three secondary sources named at F1, as recorded with locators (URLs an
 9. 次の一手：直す順番は件数ではなく訂正金額の大きい原因からとし、担当と期限を書く。目標の数値は、この仕組みからは出さない。事業主が自分で目標を決めた場合は、その旨を書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Billing（請求の正確さの測り方）は二次資料に基づく。Measure『Measure billing: the B2B SaaS finance leader's guide to KPIs, accuracy, and revenue health』（2026年）の5つの測る観点と、Revenue Best Practices『Invoice Accuracy: Measure Billing Error Rate by Cause』の原因別の測り方を照合し、Hyperbots『Billing Accuracy Rate』で計算式を確認した。[SECONDARY basis, see Master section 0.]
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

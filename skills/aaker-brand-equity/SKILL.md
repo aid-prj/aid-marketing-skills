@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Aaker
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Brand and scope: the brand name and symbol as customers meet them, the product category, and the customer group read, each from case facts only. Plus the evidence state of each: case fact, or not supplied.
 2. Brand loyalty: whether the case shows customers staying, returning, or resisting a switch, stated as asset, liability, or not supplied; the case evidence for it; and what would change the reading. Inertia or having no alternative is recorded as such, never as liking or commitment.
 3. Name awareness: whether the brand is recognised and recalled in its category, stated as asset, liability, or not supplied; the case evidence for it, separating recognition (knowing the name when seen) from recall (naming it without a prompt) where the facts allow; and what would change the reading.
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Aaker
 7. Interrelations, overall reading, and hold line: how the categories in this case affect each other, naming at least the effect of the other categories on loyalty where evidence allows; which categories are assets, which are liabilities, and which are not supplied, without totalling them into a score or a money value; every part whose evidence is not supplied or only provisional; and the checks the owner can run next to fill the named gaps, stated as checks, never as a spending, positioning, or extension decision.
 出典行：最後に次の1行をそのまま書く。
 出典：David A. Aaker『Managing Brand Equity』（1991年、Free Press）のブランド・エクイティの枠組みに基づく。第1章原典テキスト所持済み。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the brand and scope; brand loyalty; name awareness; perceived quality; brand associations in addition to perceived quality; other proprietary brand assets; and the interrelations, overall reading and hold line; and the credit line as the output's last element, character exact.
 

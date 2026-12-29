@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **5C An
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Scope: the business, offer, or market entry analysed; the strategy question this analysis feeds; the period. Anything not given is written as not supplied.
 Field 2 Customer: the needs the business seeks to satisfy, stated at a disaggregate level (segments, or the buying roles where the case supplies them: who initiates, who decides, who influences, who buys, who uses), and the decision process facts the case supplies (search, criteria, where they wish to buy, how the product is used). Each entry carries its evidence state: case fact, documented record, or not supplied. A need or behaviour with no evidence is not listed here; it goes to Field 7.
 Field 3 Company: the special competence the business possesses for meeting those needs, and the weaknesses that bear on it, from its finances, skills, production or delivery capability, and other assets as the case supplies them. Each entry carries its evidence state. A claimed competence with no evidence is not listed here; it goes to Field 7.
@@ -38,7 +38,7 @@ Field 7 Held and rejected entries: every entry that was offered or considered an
 Field 8 Synthesis and handoff: what the established entries across the five areas together show, in at most five lines, and which established entries change the downstream decision this analysis feeds, stated by name. Then what stays unresolved, what evidence would settle it, and what this analysis does not decide, including that target market selection, positioning, and the marketing mix are separate later steps, not done here.
 Credit line: the last element of every output is the exact credit line below.
 出典：5C分析（顧客・競合・自社・チャネル・環境）は Dolan「Note on Marketing Strategy」（Harvard Business School 9-598-061、1997年、2000年改訂）に基づく。第4のC「チャネル」は同ノートの Collaborators（流通の協力者と仕入れ先）を指す。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

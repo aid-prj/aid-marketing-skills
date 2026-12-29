@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Kelle
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Brand and positioning basis line: the brand as its people name it, the business category or categories the brand competes in, and the positioning basis the mantra must compress (the intended core associations and the point of difference), each copied from the case or marked not supplied. No positioning basis, no mantra: the output stops at a hold naming what is missing.
 2. Candidate mantra: one phrase of three to five words, stated once, with its word count. A phrase under three or over five words, or two rival phrases, is not a finished mantra and is recorded as a hold with the reason.
 3. Three-term breakdown: the mantra's three terms in the source's order, (a) emotional modifier, how the brand provides its benefits, the qualitative nature of what it does, (b) descriptive modifier, the word that circumscribes the brand function and clarifies its nature, (c) brand function, the nature of the product or service or the type of experiences or benefits the brand provides. Each term carries the word itself, two or three short phrases spelling out what the word means for this brand, and its evidence state (case fact or not supplied). A term with no meaning phrases is unfinished, because a single word can be read several ways.
@@ -44,7 +44,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Kelle
 8. Verdict and planning line: the mantra's standing (adopt as the internal screen, revise a named term and retest, or hold because a named input is not supplied); the single word or meaning that most needs settling, if any; and the planning implication stated only in this framework's own terms (what the mantra now lets a later plan use as its screen, and what must be reinforced outside the mantra). An output that adopts a mantra while any item 6 check is on hold, or that decides the positioning, a product, a price or a campaign, is a hold, not a finished output.
 出典行：最後に次の1行をそのまま書く。
 出典：Kevin Lane Keller『Brand Mantras: Rationale, Criteria and Examples』（Journal of Marketing Management、1999年）および『Brand Planning』（Shoulder of Giants、2009年）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: brand and positioning basis line; candidate mantra; three-term breakdown; is and is not line; difference capture check; criteria audit; collective meaning and screen test; verdict and planning line; and the credit line as the output's last element, character exact.
 

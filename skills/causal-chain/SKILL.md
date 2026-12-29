@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Causa
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：事業の名前、確かめる計画の名前、目指す事業成果、決める人の名前、実施する日。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Causa
 9. 記録の項目：計画と成果、10のつながりと材料の状態、途切れ、仮説・成立条件・必要データ、測定の置き方。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：MT-007「因果チェーン（Causal chain）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

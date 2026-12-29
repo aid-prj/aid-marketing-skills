@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Choic
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. The choice situation and the choosers' own goal: the situation, who chooses, the decision they face, what being better off means as judged by the choosers themselves, and the evidence for that goal or "not supplied". If the goal is not evidenced, the output holds here and no change is proposed.
 Field 2. Current architecture audit: what happens if the chooser does nothing (the default), the order and presentation of options, the effort and friction on each path including sludge (friction that blocks what the chooser intends), how each option is mapped to what the chooser will actually experience, what feedback the chooser gets and when, and where predictable error occurs. Each element is stated from the case facts or marked "not supplied".
 Field 3. The nudge test, applied to every proposed change before any principle work: the change forbids no option; it does not significantly change economic incentives; it is easy and cheap to avoid; and it can be stated openly to the choosers. A change failing any part is not a nudge: it is named what it is (a mandate, an incentive, or a restriction) and is refused or taken out of this output.
@@ -34,7 +34,7 @@ Field 4. The six principles, each applied or marked not applicable with the reas
 Field 5. Welfare and freedom check: for each surviving change, whose welfare it serves as judged by the choosers themselves, who could be made worse off, the exact route and cost of avoiding or leaving each change, sludge added or removed by the change, and the manipulation check (nothing hidden, nothing steering against the choosers' own goals; a change that works only while hidden fails).
 Field 6. Design decision and check: the changes adopted, the changes refused and why, what is explicitly not done, one decision (adopt, adopt with change, or hold), and how the result will be checked after the change (the feedback measure and window from the case, or "not supplied"), including one sentence on what this design does not settle.
 Credit line, written exactly as the last line of every output: 出典：Thaler and Sunstein, "Nudge: Improving Decisions About Health, Wealth, and Happiness", Yale University Press, 2008; "Nudge: The Final Edition", Penguin Books, 2021.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - NA1. Is the choosers' own goal evidenced in Field 1, or does the output hold there?

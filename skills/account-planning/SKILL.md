@@ -21,7 +21,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Accou
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Task statement: the real business problem behind the request, in one sentence, stated separately from the request as received, which is also recorded in one line. Plus the evidence state of the task statement: case fact, provisional reading, or not supplied.
 2. Planning cycle answers, all five, in this order, each with its evidence state (case fact, provisional reading, or not supplied): Q1 Where are we? The current position: what the named audience thinks, feels and does now in relation to the business or category, and the business's current situation where the case supplies it. Q2 Why are we there? The causes behind Q1, separated into causes the case facts support and causes that are only a reading. Q3 Where could we be? The one desired position: the single change in the audience this task exists to produce, stated as an observable response where it is a behaviour. Q4 How could we get there? The route in planning terms only: the audience focus, the insight it rests on, and the single proposition the work must land. No channel plan, no media choice, no finished wording. Q5 Are we getting there? The measure or observation, named from the case or marked not supplied, that will show movement from Q1 toward Q3, and when it will be looked at. The answer states that its result becomes the next round's Q1.
 3. Insight statement: one insight only, stated as a human truth about the named audience that explains the behaviour in Q1 and opens the route in Q4. It is not a fact restated and not a demographic label. Plus its evidence basis: which case facts support it, and its state, settled or provisional.
@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Accou
 8. Hold and unresolved line: every item whose evidence is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An output whose Q1 or insight rests on no case fact is a hold, not a brief.
 出典行：最後に次の1行をそのまま書く。
 出典：アカウント・プランニング（Stephen King、JWT／Stanley Pollitt、BMP、1968年、ロンドン発祥の広告プランニングの専門分野）とそのプランニング・サイクル。原典は未所持で、本スキルは二次資料に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order: the task statement; the five planning cycle answers Q1 to Q5; the insight statement; the audience and current response; the desired response; the brief core; the creative guidance and evaluation note; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

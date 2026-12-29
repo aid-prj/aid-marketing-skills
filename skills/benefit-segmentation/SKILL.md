@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Benef
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の商品分野（カテゴリ）の名前、調べた市場の範囲、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Benef
 9. 食い合いと競合の確認：自社の別の商品が同じセグメントを相手にしていないか、競合の新商品がどのセグメントの便益に合う形で出てきたかを書く。確かめていない場合は、その旨を書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Russell I. Haley「Benefit Segmentation: A Decision-Oriented Research Tool」（Journal of Marketing、第32巻、1968年7月、30～35ページ）。人が商品に求める便益こそが、市場のまとまりが存在する基本的な理由である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
