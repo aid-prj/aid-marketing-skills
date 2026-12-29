@@ -1,6 +1,6 @@
 ---
 name: feedback-to-system-loop
-version: "1.0.1"
+version: "1.0.2"
 description: "Turns feedback or an output flaw into a lasting system upgrade instead of a one-off patch. Use when a person reports a flaw or an output fails review. Traces the cause, rewrites the lesson around the objective, wires the fix into the chain through a pull request, rebuilds affected outputs, and closes only after independent verification."
 ---
 
@@ -38,8 +38,9 @@ BEGIN OUTPUT SPEC
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
-### Step 1: Capture the Signal
-- **Objective:** Every piece of feedback or output flaw is preserved as a durable, traceable record that the system can learn from.
+### Step 1: Name the Missed Objective and Stage, and Capture the Signal
+- **Objective:** Trace every piece of feedback or output flaw to the exact objective and stage it missed, and preserve it as a durable system record.
+- **First Question (Mandatory):** Start every loop by answering: **which objective was missed, at which stage?** Record the missed `objective_id` and stage per `dispatch-quality-gate` (`references/objective-cascade.md`) alongside the verbatim signal; check upstream freshness via `reuse-freshness-gate` and cascade upstream changes top-down.
 - **Why It Matters:** Feedback that lives only in a conversation or in the memory of one run disappears, and the same flaw returns without anyone noticing it is a repeat.
 - **Guiding Principle:** Treat every signal as evidence about the system, never as a one-off to be quietly fixed. Record it before changing anything.
 - **Example Implementation:** Add a ledger row with the verbatim signal, source, date, and affected output. Search the Feedback Ledger for earlier signals with the same flaw or cause, and link them as repeats. Repeats raise priority because they show the system still allows the flaw.
