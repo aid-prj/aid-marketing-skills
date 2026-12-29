@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Competitor Top-Ad and Customer-Quote Creative Research Prompt. Japanese working name: 競合の勝ち広告とお客様の声 調べプロンプト.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1.1 DRAFT (2026-12-28; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
 - Last checked against sources: 2026-12-21.

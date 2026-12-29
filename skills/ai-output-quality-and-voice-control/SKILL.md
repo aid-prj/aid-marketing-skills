@@ -8,7 +8,7 @@ description: "Strictly model-agnostic, tool-agnostic corporate AI output quality
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)
 
 ## F1 Header block
-Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field AI Output Quality Standard and Review Protocol specified at F3 (Voice Reference Pack, Pre-Draft Brief Template, paste-ready Drafting Instruction Block, Negative-Constraint List, Structural Skeleton and Surface Format Contract, separated Downstream Review Points and Pass Order, Acceptance Thresholds by Content Type, and Sample Set with Drift Logging and Boss-Ready Line). It is strictly model-agnostic and tool-agnostic: every upstream brief, voice anchor, and downstream check works by what the writer supplies, asks, and verifies inside whatever AI chat or editor the marketer already uses. It never names, ranks, compares, or recommends specific AI models or vendors, and never uses AI-detector tools as a quality gate. It keeps `stop-ai-slop-jp` (v0.1.8) fixed output contracts untouched, placing upstream prevention, fabricated-experience inventory, translationese checks, and measurable rhythm checks inside this skill while wiring canonical native Japanese downstream checks (`fact-checking-ja`, `stop-ai-slop-jp`, `line-editing-ja`, `publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -81,7 +81,7 @@ Field 8. Sample Set, Drift Logging, and Continuous Refresh Loop (`sample_set`, D
 - **Boss-ready line and next action**: one concise sentence for leadership stating how AI-assisted drafts are anchored to real company prose and verified before publication, plus one concrete action for this week naming who runs the first sample-set check.
 
 Credit line, written exactly as the last line of the framework output:
-出典：ai-output-quality-and-voice-control「AI出力品質・ブランドボイス統制システム（社内テキスト品質基準と推敲プロトコル）」はAIDの独自メソッドです。
+出典：ai-output-quality-and-voice-control「AI出力品質・ブランドボイス統制システム（社内テキスト品質基準と推敲プロトコル）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

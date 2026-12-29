@@ -62,7 +62,7 @@ Produce exactly one diagnosis per declared scope, in the fields below, in this o
 8. Validity conditions and falsifier: the conditions under which this diagnosis holds; one explicit disconfirming observation, with its matched scope and its implication (what would be downgraded or rejected if it were observed). "Monitor results" is not a falsifier. A null result under weak execution or incompatible periods is inconclusive, not a refutation.
 9. Next evidence request and reopening: the next material evidence request, smallest first; and the changes (fulfillment, offer or price, access, customer mix, alternatives, usage evidence, objective, or a failed predicted intermediate behavior) that would reopen this diagnosis.
 10. Credit line: end the framework output with this line, exactly:
-出典：constraint-closest-to-sales「売上にいちばん近い制約から診断する（7レベル）」はAIDの独自メソッドです。
+出典：constraint-closest-to-sales「売上にいちばん近い制約から診断する（7レベル）」はライブラリの独自メソッドです。
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
 
@@ -146,7 +146,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 # R1 · Establish scope and inputs
 [Local] Record the outcome/unit, product or service, customer/cohort, market/channel, horizon and proposed source of incremental sales. Separate acquisition from repeat/expansion; incompatible cohorts or periods cannot support a global diagnosis. Record marketing stage (Setting the Problem), actual analysis unit and decision output (constraint diagnosis plus objective) separately; a shared job label never proves handoff compatibility.
-[Local] Record available magnitude evidence and dated baseline separately from proposed targets. Unknown magnitude/deadline remains unresolved, not zero or proof of a constraint. Use supplied shared the library context only within its supported scope; it cannot fill missing observations.
+[Local] Record available magnitude evidence and dated baseline separately from proposed targets. Unknown magnitude/deadline remains unresolved, not zero or proof of a constraint. Use supplied shared library context only within its supported scope; it cannot fill missing observations.
 [Local] For each level retain observed behavior/operational fact, source and locator/date, eligible denominator/exposure, scope, hypothesized outcome mechanism, evidence state, conflicts, missing discriminator, falsifier and investigation owner if supplied; otherwise mark missing. Maintain a claim-to-evidence fact sheet, with last-checked date and recheck trigger for changeable facts. Unsupported ideas belong under “What would have to be true” with observable conditions. Unassessed elements receive no numerical score or ranking contribution.
 
 # R2 · Inspect all seven levels in source order
@@ -183,7 +183,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 [Local] Timestamp and preserve each diagnosis and its scope/evidence. Reopen when fulfillment, offer/price, access, customer mix, alternatives, usage evidence or objective changes, or predicted intermediate behavior fails. Monitoring conditions are not scheduled jobs.
 [Local] After verified repair, recheck the same scope and rescan in original order; retain dates and reason for revision. Do not assume the next numbered level binds or the former problem vanished permanently. Separate remaining subgroup restrictions. Metric movement need not reverse diagnosis: retain, narrow, reverse or suspend it as warranted, accounting for lags and concurrent changes before attribution.
 
-## Elements in detail (the developer candidate's operative contracts, carried in full; all [the library developer interpretation])
+## Elements in detail (the developer candidate's operative contracts, carried in full; all [Local: developer interpretation])
 
 ### Input and evidence contract (candidate section 2)
 
@@ -248,7 +248,7 @@ Full D1-D21 sweep run on this build, as the governing brief requires; classes fo
 
 ## Changelog
 
-- v0.4.0 (2026-12-20): first compiled skill against the settled Master v1.0, built in the settlement run. Carries the Master's output specification verbatim (F3), the Master's five runtime self-checks verbatim (F4), the base runtime v0.3.0-dev.3's operative sections R0 to R6 in full (Procedure), and the developer candidate's operative contracts in full (Elements in detail). The base runtime's build trace and review receipts are not carried (build history, preserved in the base file). The the library plain-explanation layer is carried through F8 and Master section 15, in the form the base runtime's v0.3.0-dev.3 addition introduced, extended by the template's よくある心配と答え element.
+- v0.4.0 (2026-12-20): first compiled skill against the settled Master v1.0, built in the settlement run. Carries the Master's output specification verbatim (F3), the Master's five runtime self-checks verbatim (F4), the base runtime v0.3.0-dev.3's operative sections R0 to R6 in full (Procedure), and the developer candidate's operative contracts in full (Elements in detail). The base runtime's build trace and review receipts are not carried (build history, preserved in the base file). The library plain-explanation layer is carried through F8 and Master section 15, in the form the base runtime's v0.3.0-dev.3 addition introduced, extended by the template's よくある心配と答え element.
 - v0.3.0-dev.3 (base, preserved unchanged): standalone case-free runtime; added the plain-explanation layer to v0.3.0-dev.2 (IR-01 applicability repair integrated at dev.2; F1/F2 operative repairs integrated at dev.1).
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
