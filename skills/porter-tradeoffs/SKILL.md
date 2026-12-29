@@ -29,7 +29,7 @@ version: 0.7.0
 
 ## Framework Operational Gates (Mandatory Before Release)
 
-1. **Porter 1996 Trade-Off & Non-Straddling Gate**: Before issuing the final diagnosis across Steps 1-11, verify every activity is classified as Operational Effectiveness (OE) vs. Strategic Positioning and test for incompatible trade-offs. PASS: >= 1 explicit trade-off (what the firm deliberately chooses NOT to do and why copying hurts rivals) is verified from dated activities, OR the strategy is explicitly diagnosed as `OE only` or `straddling` with the #1 weakness to fix first; FAIL: calling a slogan or incompatible straddling activity set a valid strategy -> FAIL and re-run Steps 2-5.
+1. **Porter 1996 Trade-Off & Non-Straddling Gate**: Before issuing the final diagnosis across Steps 1-11, verify every activity is classified as Operational Effectiveness (OE) vs. Strategic Positioning and test for incompatible trade-offs. PASS: >= 1 explicit trade-off (what the firm deliberately chooses NOT to do and why copying hurts rivals) is verified from dated activities, OR the strategy is explicitly diagnosed as `OE only` or `straddling` with the #1 weakness to fix first; FAIL: calling a slogan or incompatible straddling activity set a valid strategy -> FAIL and re-run Steps 2-5. Library operating threshold (not from Porter): the >= 1 explicit trade-off rule is a library minimum, not a count stated by Porter.
 
 ## Procedure
 Work through the steps in order. Steps 3 to 7 can loop: a fact found in one step often changes another.
