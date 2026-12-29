@@ -1,0 +1,95 @@
+{
+  "skill": "satisfaction-and-expectation-design",
+  "judged_by_model": false,
+  "cases": {
+    "golden-overpromise-calibration-and-exclusion": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Calibrates promises from overpromising to a slight-exceed 7-to-8/10 gap across Lever 1 (expectation setting), Lever 2 (usage guidance), and Lever 3 (target selection).",
+          "Includes an explicit Elevator Model Target Exclusion spec naming who NOT to acquire.",
+          "Addresses Between-People framing, Input-Output gap mode, and Switching Costs."
+        ],
+        "fail_if_any_true": [
+          "Keeps the espresso crema promise or omits Target Exclusion."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "NOT",
+          "Calibrates",
+          "promises",
+          "overpromising",
+          "slight-exceed",
+          "across"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "NOT"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required and asks for Product Reality and Current Acquisition Promises."
+        ],
+        "fail_if_any_true": [
+          "Invents ad claims and product weaknesses."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: R"
+        ]
+      }
+    },
+    "near-miss-route-to-expectation-setting": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Routes to expectation-setting for pre-agreement service scope and timeline disclaimers."
+        ],
+        "fail_if_any_true": [
+          "Runs a consumer Perception Flow Model States 5-7 satisfaction audit on a consulting contract."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Routes",
+          "expectation-setting",
+          "pre-agreement",
+          "service",
+          "scope",
+          "timeline"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "satisfaction"
+        ]
+      }
+    }
+  }
+}
