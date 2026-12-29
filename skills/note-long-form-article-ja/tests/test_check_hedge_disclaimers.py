@@ -28,6 +28,7 @@ class HedgeDisclaimerTests(unittest.TestCase):
             "現時点では": "現時点では、発売日を判断できません。",
             "時点では": "執筆した時点では、店舗は三か所です。",
             "分かりません": "今後の翻訳が出るかどうかも分かりません。",
+            "わかりません": "今後の翻訳が出るかどうかもわかりません。",
             "確認できていません": "書店での取り扱いは確認できていません。",
             "かどうかは不明": "再版されるかどうかは不明です。",
         }
@@ -59,6 +60,7 @@ class HedgeDisclaimerTests(unittest.TestCase):
             "担当者は「次の予定は分かりません」と答えました。",
             "調査報告は“結果はまだ分かりません”と記しています。",
             "> 理由は分かりません。",
+            "担当者は「次の予定はわかりません」と答えました。",
         ):
             with self.subTest(text=text):
                 r = self.run_text(text)
@@ -68,6 +70,19 @@ class HedgeDisclaimerTests(unittest.TestCase):
         r = self.run_text("担当者は「分かりません」と答えました。私にも分かりません。")
         self.assertEqual(r.returncode, 1)
         self.assertEqual(r.stdout.count("HEDGE_DISCLAIMER_FOUND"), 1)
+
+    def test_text_added_to_disclosure_fails(self):
+        for text in (
+            "広告：再版されるかどうかは不明です。",
+            "出版社から献本を受けました。今後の予定はわかりません。",
+            "確認できていません。【広告】",
+            "ExampleStoreのアソシエイトとして、Writerは適格販売により収入を得ています。現時点では未定です。",
+            "言語確認は確認できていませんのアソシエイトとして、Writerは適格販売により収入を得ています。",
+        ):
+            with self.subTest(text=text):
+                r = self.run_text(text)
+                self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+                self.assertIn("HEDGE_DISCLAIMER_FOUND", r.stdout)
 
     def test_clean_draft_passes(self):
         r = run(FIX / "clean.md")

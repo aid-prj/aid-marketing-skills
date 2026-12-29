@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.5.7"
+version: "2.5.8"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.5.7 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.5.8 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `visual-identity-option-generation`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
@@ -54,7 +54,7 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 
 13. **Perception Flow Model show packet (v2.4.0)**: objective: no Perception Flow Model lock reaches the owner without a recorded real-reader reaction read by a non-maker. At `--stage show`, a manifest with `perception_flow_packet` is checked by the perception-flow checker, imported directly. The gate refuses a missing or invalid real-reader read with `PF_MISSING_REAL_READER_READ`, a missing blind reaction pretest with `PF_MISSING_BLIND_PRETEST`, a failed one with `PF_FAILED_BLIND_PRETEST`, a selected or locked control item with `PF_CONTROL_SELECTED`, and any other checker failure with `PF_CHECK_FAILED`. See [references/manifest-format.md](references/manifest-format.md). Objective: the show gate applies the same proportionate reader checks as perception-flow. It accepts a recorded one-point panel override and a declared `ai_proxy_fresh_context` reader for internal work. A proxy on Tier A public work is refused with `AI_PROXY_TIER_A_REFUSED`; a refused override is reported as `PANEL_OVERRIDE_REFUSED`.
 
-14. **Skills used, SEO lock and title gate (v2.5.7)**: objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates. At both `--stage dispatch` and `--stage show`, an article, Note, slide, post, carousel or brief must carry `SKILLS_USED`, a non-empty list of `{slug, version, step}`, or the gate refuses `SKILLS_USED_MISSING`. A Japanese Note article (`deliverable.platform: note`, `deliverable.language: ja`, or the existing `live_surface` platform) needs `seo_lock`, or `"not supplied: <reason>"`, else `SEO_LOCK_MISSING`; and a passing `title_gate` for `japanese-note-channel` Field 2, else `TITLE_GATE_MISSING`. See [references/manifest-format.md](references/manifest-format.md).
+14. **Skills used, SEO lock and title gate (v2.5.8)**: objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates. At both `--stage dispatch` and `--stage show`, an article, Note, slide, post, carousel or brief must carry `SKILLS_USED`, a non-empty list of `{slug, version, step}`, or the gate refuses `SKILLS_USED_MISSING`. A Japanese Note article (`deliverable.platform: note`, `deliverable.language: ja`, or the existing `live_surface` platform) needs `seo_lock`, or `"not supplied: <reason>"`, else `SEO_LOCK_MISSING`; and a passing `title_gate` for `japanese-note-channel` Field 2, else `TITLE_GATE_MISSING`. Content is also recognized by Japanese output-type names. Content needs a declared platform (`CONTENT_PLATFORM_MISSING`); only a recognized non-Japanese language code skips the Japanese Note checks, and an unknown language is refused (`CONTENT_LANGUAGE_UNKNOWN`). See [references/manifest-format.md](references/manifest-format.md).
 
 ## Failure Handling
 

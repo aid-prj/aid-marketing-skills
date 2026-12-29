@@ -36,6 +36,7 @@ class ContentSkillsGateTests(unittest.TestCase):
         elif used:
             t += '\nSKILLS_USED:\n  - {slug: marketing-brief, version: "1.2.0", step: brief}\n'
         if note:
+            t = t.replace("  platform: website\n", "", 1)
             fields = "  platform: note\n"
             if language:
                 fields += "  language: %s\n" % language
@@ -146,6 +147,51 @@ class ContentSkillsGateTests(unittest.TestCase):
             self.assertIn(field, tpl)
             self.assertIn(field, doc)
 
+
+    def test_japanese_and_unknown_languages_keep_note_checks(self):
+        for language in ("ja", "ja-JP", "ja_JP", "jpn", "日本語", "JA_jp"):
+            with self.subTest(language=language):
+                code, out = self.run_gate(seo=None, title=None, language=language)
+                self.assertEqual(code, 1, out)
+                self.assertIn("SEO_LOCK_MISSING", out)
+                self.assertIn("TITLE_GATE_MISSING", out)
+                self.assertNotIn("CONTENT_LANGUAGE_UNKNOWN", out)
+        for language in ("jp", "unknown", "english"):
+            with self.subTest(language=language):
+                code, out = self.run_gate(seo=None, title=None, language=language)
+                self.assertEqual(code, 1, out)
+                self.assertIn("CONTENT_LANGUAGE_UNKNOWN", out)
+                self.assertIn("SEO_LOCK_MISSING", out)
+                self.assertIn("TITLE_GATE_MISSING", out)
+
+    def test_recognized_non_japanese_language_codes_opt_out(self):
+        for language in ("EN", "en-US", "zh-Hans"):
+            with self.subTest(language=language):
+                code, out = self.run_gate(seo=None, title=None, language=language)
+                self.assertEqual(code, 0, out)
+
+    def test_content_platform_is_required(self):
+        for stage in ("dispatch", "show"):
+            with self.subTest(stage=stage):
+                code, out = self.run_gate(stage=stage, note=False,
+                                          edit=lambda t: t.replace("  platform: website\n", "", 1))
+                self.assertEqual(code, 1, out)
+                self.assertIn("CONTENT_PLATFORM_MISSING", out)
+                code, out = self.run_gate(stage=stage, note=False)
+                self.assertEqual(code, 0, out)
+
+    def test_japanese_output_type_names_require_skills_used(self):
+        for name in ("スライド", "プレゼン資料", "資料", "記事", "note記事", "ノート記事", "SNS投稿", "カルーセル"):
+            with self.subTest(name=name):
+                def edit(t, name=name):
+                    return t.replace("  type: article\n", "  type: visual\n", 1).replace(
+                        "  name: article\n", "  name: %s\n" % name, 1)
+                code, out = self.run_gate(note=False, used=False, edit=edit)
+                self.assertEqual(code, 1, out)
+                self.assertIn("SKILLS_USED_MISSING", out)
+        code, out = self.run_gate(note=False, used=False, edit=lambda t: t.replace(
+            "  type: article\n", "  type: visual\n", 1).replace("  name: article\n", "  name: ロゴ\n", 1))
+        self.assertNotIn("SKILLS_USED_MISSING", out)
 
 if __name__ == "__main__":
     unittest.main()

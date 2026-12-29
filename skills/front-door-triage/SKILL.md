@@ -14,7 +14,7 @@ description: "Front-door router for marketing problems: screens live crises, cla
 **Outputs**
 - A route record: crisis screen, problem type, evidence check, binding constraint, and one chain from C1 to C21.
 
-When the routed work will produce a reader-facing piece, name the per-piece brief requirement in Field 8 as part of the next action: `marketing-brief` v1.2.0 writes the brief after the foundation is locked, and `dispatch-quality-gate` v2.5.7 passes it before drafting (Router v6 Section 7.12). Triage itself does not write the brief. Live crisis handling still comes first.
+When the routed work will produce a reader-facing piece, name the per-piece brief requirement in Field 8 as part of the next action: `marketing-brief` v1.2.0 writes the brief after the foundation is locked, and `dispatch-quality-gate` v2.5.8 passes it before drafting (Router v6 Section 7.12). Triage itself does not write the brief. Live crisis handling still comes first.
 
 **Failure behaviour**
 - A live crisis is screened before routing.

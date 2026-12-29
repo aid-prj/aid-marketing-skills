@@ -1,7 +1,7 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.8.2"
+version: "0.8.3"
 description: "Writes the full text of a long Japanese article for note, using the editorial story arc and the note channel specification, checking the title length, and handing off to the note editing and publishing checks. Use when writing a long Japanese article for note."
 ---
 
