@@ -14,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - FW ID: this skill
 - Framework name: Working Backwards from Unit Economics (CM2 -> Target CAC -> Required ROAS). Japanese working name: 1件あたりの経済から逆算する広告の物差し.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
+- Skill version: v1.0.3 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one shop's average order value, landed cost, and desired first-order profit margin, run the source's four arithmetic steps backwards (AOV, then CM2, then Target CAC, then Required ROAS) and produce the calculation record of F3, so the reader judges ads and promotions against their own required ROAS instead of raw ROAS alone.
