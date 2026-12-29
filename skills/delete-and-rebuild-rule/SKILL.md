@@ -6,21 +6,6 @@ description: "Layer 0 universal meta-process that governs what happens to any de
 
 # Delete and Rebuild Rule
 
-## F1 Header block
-Skill slug: delete-and-rebuild-rule | Skill: Delete and Rebuild Rule | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every deliverable in any domain, including articles, slides, visuals, posts, and carousels, from first generation through the release gate.
-Core objective: every failure improves the process that produced it, and every released deliverable comes from a sound process rather than from repairs to a flawed one.
-Trigger: whenever a deliverable fails a QA gate or receives feedback that asks for a change; whenever a pre-release copy-level correction is proposed; and at every release gate, to check provenance.
-Scope statement: this skill produces only the Delete and Rebuild Record at F3, including the provenance block and the release-gate check. It solves one problem: when an output fails, editing that output keeps its original structure and leaves the process that produced the flaw unchanged, so the next output fails the same way. In this skill, "delete" means remove the failed output from active use; the output itself is archived for traceability. Every project, brand, or domain specific enters only through explicit generic input slots: Failure Signal, Affected Output, Deliverable Objective / Target CTA, Target Reader, Verified Source Inputs, Producing Skill or Framework, Templates, Production Chain Map, Run Records, Archive Location, Owner for confirmation, Independent Verifier, and Project Overlay Rules.
-Authoring method: every principle below was written with the objective-first rule refactoring method, which states Objective, Why It Matters, Guiding Principle, and Example Implementation, and keeps mechanical wording only for true hard invariants, each labeled with why it is non-negotiable. Examples are illustrations, never quotas.
-Boundary with neighboring skills (point, do not restate):
-- The root cause before action skill diagnoses where a failure sits and names the matching remedy. This skill calls it at Step 1 and then governs what happens to the failed deliverable itself.
-- The feedback-to-system loop turns feedback into a lasting system upgrade across the production chain. This skill is the mandatory handling of one failed deliverable and its release provenance; systemic changes found here continue in that loop.
-- The first-glance taste and craft critique decides whether a rendered artifact meets the quality bar. This skill decides what to do after that or any other gate fails.
-- The regression guardrail mining skill turns archives of past defects into checks; archives kept by this skill can feed it. The skill prose ablation and determinism audit tests whether a skill document's own text is needed.
-- `double-loop-learning` diagnoses recurring problems in governing assumptions. This skill handles the deliverable after a single failed gate or piece of substantive feedback.
-- `copy-editing` corrects grammar and consistency in a finished text. This skill decides whether a proposed correction is narrow enough to make before release without a rebuild.
-- `publishing-qa` and `scheduled-queue-qa` are final checks before publishing. They receive this skill's provenance record and apply its release-gate check alongside their own.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Failure Signal (required):** the exact QA gate result or feedback, quoted verbatim where possible, with its source and date. For a proposed copy-level correction, the exact text and the verified source that shows the correct text.
@@ -38,16 +23,6 @@ Before any decision output, verify that all required inputs are supplied, specif
 13. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 Run `decision-research-readiness-gate` on these inputs. If a required input for the current stage is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. While on hold, the affected output does not advance to release and is not edited. A copy-level correction needs only inputs 1, 2, 3, 6, 9, 10, and 11. Never invent failures, causes, source facts, upstream fixes, or provenance.
-
-## F2 Source pin and evidence discipline
-- Basis: delete and rebuild standard (2026-12-29): when a deliverable fails QA or substantive feedback, the upstream skill or framework is fixed first, the failed output is archived, and a new deliverable is generated from scratch, with provenance recorded.
-- Evidence labels (working record only): `[SUPPLIED]` a dated document, record, or quoted feedback the requester provides; `[OWNER CONFIRMED]` a recorded decision by the Owner for confirmation; `[MEASURED]` a result from a recorded check or file inspection; `[PROVISIONAL]` a judgment not yet verified; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Judge by the cause, not by the size of the edit.** A one-word change can alter a claim, and a small visual flaw can show a broken template.
-  2. **Upstream first.** The new deliverable is generated only after the upstream fix is available to the new run.
-  3. **Original sources over old output.** Facts and requirements come from the original verified inputs.
-  4. **Traceable history.** Every failed output and every correction stays recoverable in the archive.
-  5. **Model-agnostic and tool-agnostic.** Any execution environment, file system, or review process the requester chooses may be used.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -169,64 +144,6 @@ Independent verification: <verifier, result, date>
 
 <!-- END OUTPUT SPEC -->
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-QC gate table:
-
-| # | Check | Type | Pass condition |
-|---|---|---|---|
-| 1 | Evidence gate | Deterministic | `decision-research-readiness-gate` run; required inputs for the stage supplied; otherwise `HOLD: Research Required` |
-| 2 | Classification | Judgment | Signal classified as failed output, copy-level correction, or no change needed, with the reason recorded |
-| 3 | Copy-level exception | Deterministic plus judgment | Every copy-level correction meets all five conditions and records before text, after text, verified source, reason, and archive location |
-| 4 | Upstream fix first | Deterministic | Diagnosis done with the root cause before action skill; upstream fix available before regeneration and recorded as `upstream_skill_fix_ref` |
-| 5 | Archive | Deterministic | Failed output fully archived, recoverable, and not passed to the new run |
-| 6 | Regeneration | Deterministic plus judgment | New deliverable generated from the fixed skill or framework, templates, and original verified inputs, into a new location |
-| 7 | Release provenance | Deterministic | Generation provenance release-gate check row passes; no `in_place_edit` or `in_place_patch` (HI1, HI2) |
-| 8 | Reverification | Deterministic | Every applicable QA gate rerun on the new deliverable, and independent verification recorded |
-| 9 | Boundary and hygiene | Deterministic | Zero brand or project names, zero vendor or model names, zero personal names, zero internal paths or internal IDs, zero em dashes (U+2014) or horizontal bars (U+2015) |
-
-## F5 Exclusions
-- Does not diagnose the failure itself; it calls the root cause before action skill.
-- Does not define the quality criteria of domain QA gates.
-- Does not permanently erase failed outputs.
-- Does not publish, withdraw a released deliverable, merge changes, or approve release; those decisions stay with the Owner for confirmation.
-- Does not govern normal drafting before a deliverable is first submitted to a QA gate or a reviewer, or the maintenance of skill documents themselves.
-- Does not choose or recommend AI models, vendors, or tools.
-
-## F6 No additions rule
-Only the Delete and Rebuild Record at F3, in its section order. No extra commentary sections and no tool recommendations.
-
-## F7 Deviation classes
-- D1: Acting while a required input is missing (must return `HOLD: Research Required`).
-- D2: Editing or patching a failed output in place (HI1).
-- D3: Regenerating before the upstream fix is available, or regenerating from the unchanged process.
-- D4: Passing the failed output, or part of it, to the new run as a base.
-- D5: Permanently erasing a failed output instead of archiving it.
-- D6: Treating substantive feedback or a repeated error as a copy-level correction, or making a copy-level correction without recording it.
-- D7: Releasing a deliverable with missing, false, or rejected provenance (HI2).
-- D8: Embedding a brand name, project name, personal name, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
-
-## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Delete and Rebuild Record with its sections and handoff block, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the Owner for confirmation. At most 3 specialist terms in (1) and (3), explained at first use.
-
-## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
-
-## F10 Test hooks
-- T1: Failure Signal missing: returns `HOLD: Research Required` and changes nothing.
-- T2: A carousel fails a QA gate because its panels do not lead to the call to action: the upstream skill is fixed, the carousel is archived, and a new carousel is generated from scratch.
-- T3: Before release, one verified typo in an otherwise passing article: copy-level correction allowed, with provenance and reason recorded.
-- T4: A reviewer says an article's argument does not support its conclusion: failed output, even if the reviewer suggests changing only one sentence.
-- T5: The same kind of spelling error appears across several deliverables from one skill: failed output, because the repetition shows a process bug.
-- T6: A provenance block records `in_place_patch`: the release gate rejects the deliverable.
-- T7: A regenerated deliverable records `prior_qa_failure` but no `upstream_skill_fix_ref`: the release gate rejects it.
-- T8: Public boundary and hygiene check on this file passes with zero boundary hits. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names and the `HOLD: Research Required` verdict. Keep the provenance block in the working record, not in the reader-facing deliverable.
-
-## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/delete-and-rebuild-rule/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
-
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required for the stage.
 2. Classify the signal. Apply a recorded copy-level correction only if every exception condition holds.
@@ -250,29 +167,14 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 - Release gate, such as `publishing-qa` or `scheduled-queue-qa`: receives the new deliverable and its provenance block, and applies the release-gate check row.
 - Regression guardrail mining skill: may read archived outputs to find repeated defects.
 
-## Anti-Patterns
-- **Cosmetic repair:** changing a few lines of a failed output so it passes the same check, while its structure and the process stay as they were.
-- **Hidden base:** archiving the failed output and then giving the new run a summary of it to follow.
-- **Rebuild without a fix:** running the same unchanged skill again and hoping for a better result.
-- **Exception creep:** splitting substantive feedback into several small corrections to avoid a rebuild.
-- **Relabeling:** recording a patched output as `from_scratch`.
-- **Erasing evidence:** permanently deleting the failed output so nobody can trace the failure.
-- **Over-rebuilding:** rebuilding a sound deliverable for one verified typo that meets every condition of the copy-level exception.
-
-## Worked Example (brand-agnostic)
-Illustrative example only. A community learning center prepares a comparison chart to help adults choose between three evening courses. Deliverable Objective: readers see which course fits their schedule and experience. Target CTA: readers register for one course.
-
-1. **Failure Signal.** The first-glance review fails the chart: every course is shown in an identical grid of features, and the reader cannot tell which course suits them.
-2. **Classification.** Failed output, because a QA gate failed and the flaw affects how the reader decides.
-3. **Step 1.** The root cause before action skill finds that the chart-building skill asks for a complete feature list but never asks which differences matter to the reader's decision. The maintainer updates that skill to a new version that starts from the reader's decision. The new version is recorded as `upstream_skill_fix_ref`.
-4. **Step 2.** The failed chart and its source file are moved to the archive and marked as superseded.
-5. **Step 3.** A new run receives the updated skill, the chart template, the brief, and the original course data. It builds a new chart organized around the reader's schedule and experience. The Independent Verifier confirms that a fresh reader can choose a course.
-6. **Copy-level correction.** Before release, the new chart shows one course name with a single misspelled letter. The approved course list gives the exact name. The previous version is archived, the spelling is corrected, and the correction is recorded with its reason. The chart is rendered and checked again.
-7. **Release.** The provenance block records `generation_mode: from_scratch`, the upstream fix reference, the archive location, and the copy-level correction. The release-gate check passes.
-
-## Changelog
-- v1.0.0 (2026-12-29): Initial release of the Layer 0 rule for failed outputs: fix upstream, archive, regenerate from scratch, and check provenance at release, with a narrow recorded exception for pre-release copy-level corrections.
-
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Anti-Patterns.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.

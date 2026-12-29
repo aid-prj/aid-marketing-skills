@@ -33,6 +33,9 @@ jobs:
       - name: Check the README skill count
         run: python3 scripts/check_readme_count.py
 
+      - name: Check the SKILL.md size budget
+        run: python3 scripts/check_skill_size.py .
+
       - name: Validate skills against the known-findings baseline
         run: python3 scripts/validate_skills.py . --legacy-ids --brand-boundary --evals --baseline scripts/validate_skills_baseline.json
 

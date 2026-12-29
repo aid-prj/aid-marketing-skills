@@ -6,12 +6,6 @@ description: "Layer 0 universal meta-process that turns every piece of human fee
 
 # Feedback-to-System Loop
 
-## F1 Header block
-Skill slug: feedback-to-system-loop | Skill: Feedback-to-System Loop | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: handling any piece of human feedback, review correction, or output flaw in any domain, team, or deliverable type.
-Trigger: whenever a person gives feedback, flags a quality flaw, corrects tone, structure, or visuals, or surfaces a reusable insight during a review or working session, and whenever an output flaw is found by a check. Apply this skill before closing the feedback as handled.
-Scope statement: this skill produces only the Feedback-to-System Loop Record at F3, including its feedback ledger entry. It solves one problem: a correction applied only to the one output in front of the agent fixes that output once, while the process that produced the flaw stays unchanged and repeats it. Routing each correction through the system that produced the output makes every correction benefit later work. This skill does not merge pull requests, publish, or approve adoption; those decisions stay with the Owner for confirmation and the owner's own release process. Every project, brand, or domain specific enters only through explicit generic input slots: Feedback Signal, Affected Output, Deliverable Objective / Target CTA, Production Chain Map, Skill Library Map, Feedback Ledger, Owner for confirmation, Independent Verifier, Change Control Rules, and Project Overlay Rules.
-Companion processes: the objective-first rule refactoring process rewrites a lesson so agents reason from its objective; the meta-layer skill abstraction process decides whether a lesson belongs in a universal, domain, or project layer; the upstream-change dependency cascade process maps and orders every downstream item affected by a change. This skill calls those three processes at Steps 3, 4, and 6 and records their results. Where a companion process is not yet available in the shared skill library, this skill applies the companion rules stated in the relevant step directly.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Feedback Signal (required):** the exact feedback or flaw, quoted verbatim where possible, with its source, date, and the context in which it was given. If missing, stop. Content-led and open-source products have far more free readers and users than paid clients, so most real-world friction evidence comes from people who do not pay. Treat feedback from free readers and open-source users as first-class primary evidence, on equal footing with paid client feedback. Examples are article comments, social replies and quote-posts, repository issues and discussions, and short feedback forms. Give special weight to cases where free users got stuck while running a starter prompt or a skill, because those points stop users at the start. A free-user signal meets the same source-quality bar as any other source: record its locator and date, and verify it through a pattern across several independent users or by reproducing the stuck point. A single anonymous comment that is not yet verified stays `[PROVISIONAL]` in the Feedback Ledger until it is corroborated; it is never excluded just because the person did not pay.
@@ -26,18 +20,6 @@ Before any decision output, verify that all required inputs are supplied, specif
 10. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 4 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 5 or 6 is missing, return `HOLD: Research Required` for Steps 2, 4, 5, and 6; the signal may still be captured in the ledger. If input 8 is missing, return `HOLD: Research Required` for verification and closure. Never invent feedback, root causes, objectives, owner decisions, pull request links, or verification results.
-
-## F2 Source pin and evidence discipline
-- Basis: feedback-to-system loop standard (2026-12-29): every piece of human feedback or output flaw is treated as a signal about the system that produced the output, and is closed only when the system has been upgraded, affected outputs have been rebuilt from the upgrade, and an independent verifier has confirmed the result.
-- Evidence labels (working record only): `[SUPPLIED]` a dated document, record, or quoted feedback the requester provides; `[OWNER CONFIRMED]` a recorded decision by the Owner for confirmation; `[MEASURED]` a result from a recorded check or run; `[PROVISIONAL]` a candidate not yet verified; `[UNKNOWN]` a root cause or objective that cannot be reconstructed from evidence; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Signals are evidence, not noise.** Record every signal, including small ones and ones that look like one-off edge cases. A signal dismissed as one-off is lost as evidence of a system gap.
-  2. **Fix the cause, not only the symptom.** A corrected output is a by-product of the loop, never its completion.
-  3. **Objectives are outcomes.** An objective names a change for a user, reader, or system. Restating the requested edit is not an objective.
-  4. **No invented causes.** If the root cause or objective cannot be reconstructed from evidence, record it as unknown and ask the Owner for confirmation.
-  5. **Layer by distribution.** Classify a lesson by who can reuse it, not by where the feedback happened.
-  6. **Separation of duties.** The author of a change does not verify it.
-  7. **Model-agnostic and tool-agnostic.** Any execution environment, repository host, or review process the requester chooses may be used.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -145,64 +127,6 @@ Verifier: <role> | Checks run: <list> | Result: PASS / FAIL / HOLD: Research Req
 
 <!-- END OUTPUT SPEC -->
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-QC gate table:
-
-| # | Check | Pass condition |
-|---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Feedback Signal, Affected Output, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
-| 2 | Signal captured | Ledger entry exists with verbatim signal, source, date, and affected output; ledger searched for repeats |
-| 3 | Root cause and objective | Root cause names its location in the production chain; underlying objective names an outcome, not the requested edit; unknowns are marked and sent to the owner |
-| 4 | Objective-first lesson | Lesson written as Objective, Why It Matters, Guiding Principle, and Example Implementation; no feedback pasted as a mechanical checklist item; hard invariants limited to legal/compliance, platform, or safety/security and labeled with their reason |
-| 5 | Layer classification | Layer chosen at the level of distribution; zero project-specific values in Layer 0 or Layer 1 |
-| 6 | Pave and wire | Change on a feature branch proposed by pull request; nothing pushed to the default branch; lesson wired as a pre-step or check in the production chain |
-| 7 | Cascade and rebuild | Affected items listed Tier 1, then Tier 2, then Tier 3 with impact marks; tiers locked top-down; affected outputs rebuilt through the upgraded skill, not hand-patched |
-| 8 | Independent verification | Verifier is not the author; result recorded with evidence; ledger status updated; closure accepted by the Owner for confirmation |
-| 9 | Boundary and hygiene | Zero brand or project names, zero vendor or model names, zero personal names, zero internal paths or internal IDs, zero em dashes (U+2014) or horizontal bars (U+2015) |
-
-## F5 Exclusions
-- Does not merge pull requests, publish, or approve adoption or closure.
-- Does not collect feedback from channels or operate notification systems; it starts once a signal is in hand.
-- Does not replace the companion processes it calls; it records their results.
-- Does not invent feedback, root causes, objectives, owner decisions, pull request links, or verification results.
-- Does not choose or recommend AI models, vendors, or tools.
-
-## F6 No additions rule
-Only the Feedback-to-System Loop Record at F3, in its section order, including the feedback ledger entry. No merged change presented as final, no tool recommendations, and no extra commentary sections.
-
-## F7 Deviation classes
-- D1: Producing a loop record while the Feedback Signal, Affected Output, Deliverable Objective / Target CTA, or Owner for confirmation is missing (must return `HOLD: Research Required`).
-- D2: Dismissing a signal as a one-off, or fixing only the affected output and closing the feedback.
-- D3: Recording a root cause that names the symptom, or an objective that restates the requested edit.
-- D4: Pasting feedback verbatim as a mechanical checklist item, or adding a numeric quota in place of a principle.
-- D5: Placing a universal or domain lesson only in a project overlay, or writing a project-specific value into Layer 0 or Layer 1.
-- D6: Pushing a change directly to the default branch, or saving a lesson without wiring it into the production chain.
-- D7: Rebuilding Tier 3 outputs before Tier 1 and Tier 2 are locked, or hand-patching affected outputs instead of rerunning them through the upgraded skill.
-- D8: The author verifying their own change, closing an entry without a recorded verification result, or claiming a pull request or verification that does not exist.
-- D9: Embedding a brand name, project name, personal name, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
-
-## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Feedback-to-System Loop Record with its eight sections and handoff block, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the Owner for confirmation. At most 3 specialist terms in (1) and (3), explained at first use.
-
-## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. A partial record may be delivered with its hold and current ledger status clearly stated.
-
-## F10 Test hooks
-- T1: Feedback Signal missing: returns `HOLD: Research Required` and produces no loop record.
-- T2: A reviewer says "this section is confusing": the signal is logged, not fixed silently, and the loop continues to root cause.
-- T3: Feedback asks for "3 examples in every guide": the lesson becomes an objective-derived principle about comprehension, not a quota.
-- T4: Feedback corrects one brand's locked wording: the value stays in Layer 2, and any reusable mechanism is extracted upward.
-- T5: A lesson is saved to a skill but no pre-step or check uses it: Step 5 fails.
-- T6: The author reports verification of their own change: Step 7 fails.
-- T7: No Independent Verifier is named: Step 7 returns `HOLD: Research Required`.
-- T8: Public boundary and hygiene check on this file passes with zero boundary hits. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the layer names, the ledger status tokens, and the `HOLD: Research Required` verdict.
-
-## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/feedback-to-system-loop/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
-
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
 2. Step 1: capture the signal in the Feedback Ledger and search for repeats.
@@ -229,34 +153,14 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 - Maintainer: receives the ledger entry and changed skills.
 - `publishing-qa`: may confirm that a released skill version carries its ledger entry.
 
-## Anti-Patterns
-- **Hand-patching the output.** Editing only the deliverable that drew the feedback, then closing it. The output looks right once, and the next output repeats the flaw. Correct the output if needed, but continue the loop until the system is upgraded and verified.
-- **Mechanical checklist pasting.** Copying the feedback wording into a skill as a new rule, quota, or fixed placement. The agent learns one case and cannot judge similar ones. Refactor the lesson objective-first instead.
-- **Overlay leakage into Layer 1.** Writing one project's name, voice, palette, tagline, or locked values into a shared domain or universal skill while paving a lesson. Keep project values in Layer 2 and pass them through generic input slots.
-- **Dismissing repeats.** Treating a recurring signal as a new one-off each time. Link repeats in the ledger; recurrence shows the system still allows the flaw.
-- **Self-verification.** The author confirming their own change. Use an Independent Verifier.
-- **Direct writes to the default branch.** Bypassing review. Use a feature branch and a pull request.
-
-## Worked Example (brand-agnostic)
-Illustrative example only. Feedback Signal: a reviewer writes "The guide explains the setup steps, but I could not tell which step depends on which, so I gave up halfway." Source: review notes, dated. Affected Output: a setup guide, version 3. Deliverable Objective: readers complete the setup themselves. Target CTA: readers finish setup and start using the product. Owner for confirmation: the documentation owner. Independent Verifier: a reviewer who did not write the guide or the skill change.
-
-1. **Capture the Signal.** A ledger entry records the verbatim comment. The ledger shows one earlier entry where readers said a multi-step guide was hard to follow. The new entry is linked as a repeat.
-2. **Root Cause and Underlying Objective.** The Production Chain Map shows the guide-writing skill asks for numbered steps but never asks the writer to show dependencies between steps, and the review check looks only at completeness. Root cause: the producing skill and its review check do not address step dependencies. Underlying objective: readers understand how the steps relate well enough to finish setup.
-3. **Objective-First Lesson.**
-   - **Objective:** Readers can see which steps depend on earlier steps and follow the sequence without guessing.
-   - **Why It Matters:** When dependencies are hidden, readers stall or make errors partway through and abandon the setup before the Target CTA.
-   - **Guiding Principle:** Where the order or dependency between steps affects whether readers can proceed, make that relationship visible in the form that shows it most clearly.
-   - **Example Implementation:** A short dependency diagram, or step labels that name the earlier step each one requires. These are examples, not quotas.
-   No hard invariant applies.
-4. **Meta Layer.** The lesson applies to any organization writing procedural guides in this domain, and project specifics can enter through generic slots. Layer 1, brand-agnostic domain capability.
-5. **Pave and Wire.** The principle is added to the guide-writing skill as a new version, and a dependency check is added to the review skill. Both changes go on a feature branch and are proposed in one pull request. Nothing is pushed to the default branch.
-6. **Cascade and Rebuild.** Tier 1: no foundational document changes. Tier 2: the guide template is marked targeted align to add a place for dependencies. Tier 3: the setup guide and two other procedural guides are marked high impact and rebuilt by rerunning them through the upgraded skill.
-7. **Independent Verification and Knowledge Capture.** The Independent Verifier reads the rebuilt guides against the objective, confirms that dependencies are visible, and asks one fresh reader to follow the setup guide. The result is recorded as PASS, the ledger entry is marked VERIFIED, and the documentation owner accepts closure.
-
-## Changelog
-- v1.0.1 (2026-12-29): Recognized feedback from free readers and open-source users as first-class primary evidence in Required Evidence Inputs, with the same verification bar as other sources.
-- v1.0.0 (2026-12-29): Initial release of the Layer 0 seven-step loop for turning feedback and output flaws into verified, compounding system upgrades.
-
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Anti-Patterns.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
