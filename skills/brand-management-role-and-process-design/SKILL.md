@@ -1,7 +1,7 @@
 ---
 name: brand-management-role-and-process-design
 legacy_id: brand-management-role-and-process-design
-version: "1.1.0"
+version: "1.2.0"
 description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown. Use when defining the brand manager role or its yearly planning cycle."
 ---
 
@@ -140,7 +140,14 @@ Place internal status tags only inside an optional collapsed block at the end of
 - 異動・引き継ぎ継続ルール（意思決定履歴ログ付き）
 - 仮置き前提台帳＆次工程ハンドオフ
 
+## Brand extension and memory compounding (v1.2.0)
+Before an extension decision, read [references/extension-memory-compounding.md](references/extension-memory-compounding.md).
+
+## Annual dynamic equilibrium review (v1.2.0)
+The annual review checklist is in [references/annual-dynamic-equilibrium-review.md](references/annual-dynamic-equilibrium-review.md). Read it before the annual brand review.
+
 ## Changelog
+- **1.2.0 (2026-12-29)**: Objective: keep target and benefit stable while 4P is renewed. Added the annual dynamic equilibrium review with the three causes of early decline and the name-only renewal screen. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 118-124, 195, 230-234. Added the profit structure and memory compounding of brand extensions; continuity is checked through brand-holotype T5.4. Source: same book, pp. 80-85.
 - **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
 - **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.

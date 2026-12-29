@@ -160,3 +160,10 @@ This self-contained design specification governs every visual deliverable (frame
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+
+## Value-label language before handoff (added 2026-12-29)
+
+- **Objective:** the consumer must be able to perceive the benefit. A phrase of the form "<modifier>価値" (for example a functional, emotional, social, experiential or offered value label) names what the seller thinks matters, and it often hides what the buyer gets.
+- **Rule:** this skill stays in use for its own framework. Before any phrase from this skill's output enters the Brand Holotype Model or the Perception Flow Model, every "<modifier>価値" phrase is rewritten as a benefit stated from the consumer's point of view: what good thing happens to the consumer. The working record keeps the original phrase, the rewrite, and the consumer evidence for the rewrite. A phrase that cannot be rewritten from the evidence is held, not passed on. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 115-116.
+- **Scope:** the rule applies to the handoff into the Brand Holotype Model or the Perception Flow Model. It does not rename this framework or its published labels.
+- **Mechanical backstop:** run `python3 skills/value-proposition-canvas/scripts/check_value_language.py <text export>` on the phrases headed for the Brand Holotype Model or the Perception Flow Model. Exit 1 lists each flagged phrase (`VALUE_LANGUAGE_LABEL`). The lint finds the label form only; whether the rewrite is a real consumer-side benefit is judged by this skill's benefit rules. A line that quotes a label only to discuss it may carry the token `value-language-lint: quoted-example`.

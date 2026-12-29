@@ -1,7 +1,7 @@
 ---
 name: positioning-conflict-resolution
 legacy_id: SK-BR-001
-version: "1.1.0"
+version: "1.2.0"
 description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---
 
@@ -86,6 +86,9 @@ END OUTPUT SPEC
 6. Map Field 4 into the `brand-holotype` (Brand Holotype Model) input contract in Field 5.
 7. Issue the Field 6 verdict, run F4 self-check (CI1 to CI7), and deliver the dual-mode terminal output (copy-pasteable Japanese Markdown summary by default; optional visually verified PNG card when requested in a rendering-capable runtime).
 
+## Dynamic positioning tie-breaker (v1.2.0)
+When a genuine collision is between moving the brand toward a mature category leader and moving the evaluation axes, apply the dynamic positioning protocol in [references/dynamic-positioning.md](references/dynamic-positioning.md) as the tie-breaker before Tier 4 escalation: place the brands first, discover the axes, and prefer moving the axes unless the case is an existential turnaround. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162. All other collisions keep the four-tier tie-break unchanged.
+
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
@@ -95,6 +98,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
 
 ## Changelog
+
+### v1.2.0 (2026-12-29)
+- Objective: against a mature category leader, settle a move-the-brand versus move-the-axes collision without giving up the brand DNA and loyal users. Added the dynamic positioning protocol as the tie-breaker, with a record check. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162.
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Dunford Competitive-Alternative Elimination, Porter Anti-Straddling Sacrifice (>= 1 dropped claim), and Ries & Trout Single-Category Slot (+ UX-C2-03) gates with dedicated evals.

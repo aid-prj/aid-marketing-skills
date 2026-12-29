@@ -1,3 +1,6 @@
+# Version note (2026-12-29)
+- v0.1.8 (2026-12-29): Objective: the consumer must be able to perceive the benefit. Added the rule that any "<modifier>価値" phrase is rewritten as a consumer-viewpoint benefit before it enters the Brand Holotype Model or the Perception Flow Model, with the lint `check_value_language.py` as a mechanical backstop. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 115-116. The framework itself is unchanged.
+
 ## Version note (2026-12-27)
 - v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
