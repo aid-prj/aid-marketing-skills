@@ -1,7 +1,7 @@
 ---
 name: frontier-idea-understanding-gap-bridge
 version: "1.0.0"
-description: "Layer 1 brand-agnostic content research skill that decides whether a frontier idea from outside a target market is worth bringing to that market's readers because they lack the applied understanding, not just the translation. Gathers the idea from source posts with exact URLs, runs an evidence-based zeitgeist check in the target language and rates it GAP, PARTIAL, or SATURATED, diagnoses what local readers miss beyond the translation, hands the diagnosed gap to frontier-idea-localization-craft for the bridge into local everyday language, and checks that a cold local reader can explain the idea back and try it. Returns HOLD: Research Required when the zeitgeist evidence is missing or stale. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Decides whether a frontier idea from outside a market is worth bringing to that market because readers lack the applied understanding, not just a translation. Use when considering an outside idea for local readers. Gathers sources, rates the local gap, and hands the diagnosis to frontier-idea-localization-craft. Holds if the evidence is missing or stale."
 ---
 
 # Frontier Idea Understanding Gap Bridge

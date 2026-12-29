@@ -1,7 +1,7 @@
 ---
 name: marketplace-offer-portfolio-and-pricing-ja
 version: "1.0.1"
-description: "Decide which verified the library chains and skills become fixed service packages on Japanese skill marketplaces (Coconala, CrowdWorks fixed packages, and similar), enforce a no-bidding / fixed-package-only policy when configured, score each candidate into a safety tier (end-to-end safe, needs human review, hold), and set explicitly low, AI-transparent prices that clear platform fee floors and category minimums with a stated rationale. Outputs an offer portfolio table with safety tier, fee-floor math, price band, backing skill chain, and a Hold/Launch gate. Strictly model-agnostic and tool-agnostic."
+description: "Decides which verified chains become fixed service packages on Japanese skill marketplaces, scores each candidate into a safety tier, and sets low, AI-transparent prices that clear fee floors. Use when choosing marketplace offers and prices. Outputs a portfolio table and a Hold or Launch gate."
 ---
 
 # Marketplace Offer Portfolio and Pricing (JA) (マーケットプレイス出品ポートフォリオと価格設計)

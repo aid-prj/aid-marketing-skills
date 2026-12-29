@@ -1,7 +1,7 @@
 ---
 name: one-page-memo
 version: "1.0.9"
-description: "Build a one-page persuasion memo around the 2016 FICC eight-part persuasion architecture (recipient understanding, curiosity-calibrated title, proposal purpose, three-beat problem framing, action-before-result one-phrase solution, neutralizing concerns into the tolerable range, making refusal irrational, and securing concrete agreement on the spot) before any slide work. Wired into Chain C1 strategy approval, Chain C9 agency/budget ringi gates, the Chain C11 budget defense gate, C1 Stage 0S solo-marketer capacity triage, and sales-marketing alignment sign-off. Strictly model-agnostic and tool-agnostic."
+description: "Builds a one-page persuasion memo with the FICC eight-part structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
 ---
 
 # One-Page Memo (FICC Persuasion Architecture)

@@ -2,7 +2,7 @@
 name: readable-slide-design-check
 legacy_id: SK-EX-READABLE-SLIDES
 version: "1.0.3"
-description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for finished corporate marketing slides. Enforces Logical Structure First (horizontal storyline test, vertical proof test, standalone page test) before auditing all 6 visual craft principles (logic-matched layouts with so-what callouts, 1 message + evidence on same page, fair charts and number honesty, max 4 colors + single-hue hierarchy, mode-matched density, visible grouping and Japanese typography/overflow check) plus anti-slop layout inspection."
+description: "Checks finished corporate marketing slides and returns PASS, FIX, or HOLD. Use when reviewing a finished slide deck. Tests the storyline, the proof, and whether a page stands alone, then checks layout, charts, color, density, grouping, and Japanese text overflow."
 ---
 
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)

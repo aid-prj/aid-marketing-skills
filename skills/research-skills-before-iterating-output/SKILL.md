@@ -1,7 +1,7 @@
 ---
 name: research-skills-before-iterating-output
 version: "1.2.0"
-description: "Layer 0 universal meta-process, run as a periodic step in every creative output chain (articles, slides, social posts, copy, taglines, visuals, offers). Before a creative stage drafts, and again after its QA and reader tests, it checks whether the skills behind the output need a craft research refresh, using objective triggers: a result below its release bar, repeated rework of the same output, repeated shortfalls on the same score dimension in the output score ledger, or new reader or user feedback. A missing research record holds the output (HOLD: Research Required) before showing it; a stale existing receipt may be queued for the weekly rotation. When an inline refresh is due, it stops rewording the output, inventories the skills behind it, researches best practice from three source families, rebuilds the skill brand-agnostically, regenerates the output from scratch, and writes a dated research receipt next to the skill. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Checks whether the skills behind a creative output need a research refresh before drafting, and again after QA and reader tests. Use in creative chains for articles, slides, posts, copy, taglines, visuals, and offers. Triggers include a result below the release bar, repeated rework, repeated score shortfalls, or new reader feedback. A missing research record holds the output."
 ---
 
 # Research Skills Before Iterating Output (Craft Research Refresh)

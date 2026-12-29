@@ -1,7 +1,7 @@
 ---
 name: friction-seed-stage-zero
 version: "1.0.1"
-description: "Layer 0 universal meta-process and Stage 0 of the two-step content entry pair. Runs before any outline, structure, or draft of a long-form article, slide deck, short social post or thread, or carousel. Bans content born from a bare topic or framework name, requires a real-world Friction Seed mined from outside reality with its source recorded, writes and bans the Consensus Take as the thesis, and red-teams the emerging thesis against the strongest senior-practitioner counter-argument in the Claim Crucible. Outputs the Friction Seed Record (friction_source, banned_consensus_take, crucible_attack_and_defense, surviving_thesis), which is passed straight into the insight-first content gate. Halts with HOLD: Research Required when the friction source is missing or invented. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Starts content from a real-world friction, not from a bare topic. Use before outlining an article, slide deck, social post, thread, or carousel. Records the source, bans the consensus take, and tests the thesis against a strong counter-argument. Passes the record to insight-first-content-gate. Holds if the friction source is missing or invented."
 ---
 
 # Friction Seed Stage Zero

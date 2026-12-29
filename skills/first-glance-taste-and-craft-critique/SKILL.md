@@ -1,7 +1,7 @@
 ---
 name: first-glance-taste-and-craft-critique
 version: "1.0.0"
-description: "Layer 0 universal meta-process gate that runs before any rendered visual, slide, diagram, chart, or long-form deliverable is presented. Inspects the actual rendered artifact cold, as a demanding target reader or senior creative director, and answers three questions: does it look publication-grade rather than like a prototype, is every word earning its pixels, and would a senior practitioner be proud to share it. Any answer other than a clear yes fails the gate and sends the artifact back to be rebuilt and inspected again. Eliminates checklist-passing mediocrity. Points to domain taste and design gates for detailed criteria instead of restating them. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Inspects a rendered visual, slide, diagram, chart, or long-form deliverable before it is shown. Use before presenting finished work. Asks whether it looks publication-grade, whether every word earns its place, and whether a senior practitioner would share it. Anything short of a clear yes sends it back to be rebuilt."
 ---
 
 # First-Glance Taste and Craft Critique

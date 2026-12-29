@@ -1,7 +1,7 @@
 ---
 name: strategic-narrative-and-pr-story
 version: "1.0.2"
-description: "Build a master strategic narrative and PR story architecture sitting above individual campaigns, decks, press releases, and social posts so a Japanese corporate brand or movement tells one coherent overarching story across PR, executive communications, sales, and content. Grounded in World Shift (Old Game vs. New Game), Structural Enemy, verifiable Promised Land, anti-hype Proof Points, and a four-channel translation matrix wired after Chain C2 Stage 5 Brand Holotype Model (optionally after Chain C1 for an executive or movement narrative) and handed to C5 and C6 content and PR execution and Japanese writing/QA skills. Strictly model-agnostic and tool-agnostic."
+description: "Builds one master strategic narrative and PR story above individual campaigns, decks, press releases, and posts. Use when a brand needs one coherent story across PR, executive communications, sales, and content. Covers the world shift, the structural enemy, the promised land, proof points, and how each channel tells the story."
 ---
 
 # Strategic Narrative and PR Story Architecture

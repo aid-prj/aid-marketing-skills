@@ -1,7 +1,7 @@
 ---
 name: pre-flight-skill-discovery
 version: "1.0.0"
-description: "Layer 0 universal meta-process that runs before building, revising, or delegating any non-trivial deliverable and before proposing any new skill or rule. Scans every available skill and template library literally, matches candidates to the deliverable objective, locks an explicit execution manifest of skills_to_execute, templates_to_use, and qa_gates_required, records a reason for every matching skill that is excluded, and checks for duplicates before any new skill is proposed. Prevents both skipping existing skills and creating duplicate skills. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Scans existing skills and templates before building, revising, or delegating a deliverable, and before proposing a new skill. Use before starting non-trivial work. Locks which skills, templates, and gates will be used, and records why a matching skill was excluded. Holds if required inputs are missing."
 ---
 
 # Pre-Flight Skill Discovery

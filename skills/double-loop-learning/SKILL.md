@@ -2,7 +2,7 @@
 name: double-loop-learning
 legacy_id: SK-RP-002
 version: "1.0.2"
-description: "Diagnose a recurring problem one layer up with Chris Argyris and Donald Schön's single-loop and double-loop learning: name the mismatch, surface the governing variables (policies, metrics, assumptions, incentives), test each assumption with primary evidence through evidence-verified Five Whys, and rewrite the rule or process that produced the error instead of patching the symptom. Use before strategy work when the same problem keeps returning after fixes, or when a governing assumption has not been verified. Stage 0 of the Root-Problem Strategy Skill Group, after current-reality-tree and before meadows-leverage-points."
+description: "Diagnoses a recurring problem one layer up with single-loop and double-loop learning: name the mismatch, surface the governing policies, metrics, assumptions, and incentives, test them with evidence, and rewrite the rule that produced the error. Use before strategy work when the same problem keeps returning after fixes."
 ---
 
 # Double-Loop Learning (Single-Loop vs. Double-Loop Learning)

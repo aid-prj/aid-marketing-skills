@@ -1,7 +1,7 @@
 ---
 name: stac-objective-setting
 version: "1.0.0"
-description: "Write and lock a creative output's objective in STAC form (Specific, Testable, Achievable, Consistent), the AI-era restatement of SMAC, and derive and lock its scoring rubric before drafting. Use before outlining or drafting any article, post, slide deck, carousel, landing page, email, or short line, and when a scoring or reader-test skill needs the objective and rubric it must judge against. Returns a locked STAC objective record with the target reader, Perception Flow Model stage, perception change, Target CTA, test method, anchored 1 to 5 rubric with evidence rules, and consistency trace, or a HOLD when the objective is genuinely ambiguous."
+description: "Writes and locks a creative output's objective in STAC form (Specific, Testable, Achievable, Consistent), and locks its scoring rubric before drafting. Use before outlining or drafting an article, post, slide deck, carousel, landing page, email, or short line. Returns a locked record, or a HOLD when the objective is genuinely ambiguous."
 ---
 
 # STAC Objective Setting

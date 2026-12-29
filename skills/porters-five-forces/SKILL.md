@@ -1,7 +1,7 @@
 ---
 name: porters-five-forces
 version: "0.4.4"
-description: Diagnose how the structure of a defined industry distributes bargaining leverage and pressures industry returns, and hand off a descriptive, conditional positioning contrast, using Porter's Five Forces as specified in Master Working v0.8 (1979 article and 2008 restatement held distinct). Use when the question is why profit does or does not stay in an industry like the user's, who captures the value, and which customer group, channel, stage or offering is more or less exposed. Route away from investment, entry/exit, business-option and implementation choices, from campaign or tactic planning, and from structural-move appraisal (porters-five-forces).
+description: "Diagnoses how an industry's structure spreads bargaining power and pressure on returns, using Porter's Five Forces. Use when the question is why profit stays in an industry, who captures the value, or which customer group or channel is more exposed. Not for investment, entry, or campaign choices."
 ---
 
 # Porter's Five Forces

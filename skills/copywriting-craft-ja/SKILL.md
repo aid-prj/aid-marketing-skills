@@ -1,7 +1,7 @@
 ---
 name: copywriting-craft-ja
 version: "1.0.2"
-description: "Layer 1 brand-agnostic Japanese-first copy craft for short lines a reader meets in a glance: taglines, slogans, headlines, profile bios, post hooks, and section headings. Finds the reader insight or discovery first, writes many lines across distinct angles without judging, then selects with a cold reader test (10 simulated target readers: got it, drawn, one idea, misread check) and a sound and rhythm check, and pairs the chosen line with a sub-line. Every brand, audience, voice, and platform specific enters through generic input slots. Returns HOLD: Research Required when required inputs are missing. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Writes short Japanese lines a reader meets at a glance: taglines, slogans, headlines, profile bios, post hooks, and section headings. Use when choosing one short line. Finds the reader insight first, writes several angles, then selects with a cold reader test and a sound check, and pairs the line with a sub-line. Holds if required inputs are missing."
 ---
 
 # Copywriting Craft (Japanese-first short lines)

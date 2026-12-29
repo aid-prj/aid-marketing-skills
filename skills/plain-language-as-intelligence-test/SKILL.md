@@ -1,7 +1,7 @@
 ---
 name: plain-language-as-intelligence-test
 version: "1.0.0"
-description: "Layer 0 universal meta-process that tests whether a claim, strategy, plan, or explanation can be said in plain everyday words to a smart outsider, and rewrites dense jargon and compressed compounds into plain language without losing the insight, the stakes, or the causal logic. Treats wording the author cannot say plainly as a signal that the thinking is unfinished, and sends it back upstream. Guards against both jargon fog and oversimplification. Applies to any domain and any language through a Language Pack slot. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic."
+description: "Tests whether a claim, strategy, plan, or explanation can be said in plain words to a smart outsider, and rewrites jargon without losing the insight. Use before QA on an article, slide, diagram, offer, or skill. If the author cannot say it plainly, the thinking goes back upstream. Holds if required inputs are missing."
 ---
 
 # Plain Language as Intelligence Test

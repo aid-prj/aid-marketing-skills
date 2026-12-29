@@ -1,7 +1,7 @@
 ---
 name: skill-prose-ablation-and-determinism-audit
 version: "1.0.0"
-description: "Layer 0 universal meta-process that audits any skill document for prose bloat and unenforced rules. Inventories every rule and tags it checkable, judgment, or human-gate; proposes the earliest deterministic check for each unguarded checkable rule and removes prose that only restates an existing check; then runs a blinded ablation protocol (Full vs Domain-Only vs Minimal) on 1 to 2 real briefs with a pre-registered keep rule, 3 isolated runs per variant, and blind grading, keeping a prose section only if it lifts the rubric. Halts with HOLD: Research Required when real briefs or a scoring rubric are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Audits a skill document for prose bloat and rules that are not enforced. Use when a skill is long or its rules are only prose. Tags each rule as checkable, judgment, or human gate, proposes checks, and keeps a prose section only if a blinded comparison shows it improves the result. Holds if real briefs or a rubric are missing."
 ---
 
 # Skill Prose Ablation and Determinism Audit

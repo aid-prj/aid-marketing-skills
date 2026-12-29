@@ -1,7 +1,7 @@
 ---
 name: delete-and-rebuild-rule
 version: "1.0.0"
-description: "Layer 0 universal meta-process that governs what happens to any deliverable that fails a quality gate or receives substantive feedback. Fixes the upstream skill or framework first, archives the failed output, and regenerates the deliverable from scratch, with provenance recorded and checked at the release gate. Separates true failures from narrow pre-release copy-level corrections. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Decides what happens when a deliverable fails a quality gate or gets substantive feedback. Use when an output fails review. Fixes the upstream skill or framework first, archives the failed output, and regenerates it from scratch, with provenance checked at the release gate. Separates true failures from narrow copy corrections."
 ---
 
 # Delete and Rebuild Rule

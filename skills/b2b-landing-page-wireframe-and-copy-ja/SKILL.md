@@ -1,7 +1,7 @@
 ---
 name: b2b-landing-page-wireframe-and-copy-ja
 version: "1.0.2"
-description: "Architect and write conversion-ready wireframes and Japanese copy for B2B Start Here hubs and landing pages before visual styling. Enforces 5-second above-the-fold clarity, single-CTA hierarchy (zero choice paralysis), a high-contrast one-click copy-paste starter block with NDA anonymization note, a side-by-side proof receipt card layout, and a mandatory reusable next-time template (「次回も使える仕事のひな型」) that a corporate marketer can bookmark and run on a different task the following week without revisiting the article. Enforces single-CTA discipline against competing CTAs. Includes a >= 27/30 wireframe and copy gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+description: "Plans and writes wireframes and Japanese copy for B2B start-here hubs and landing pages before visual styling. Use when a B2B landing page needs a clear first screen, one call to action, a copy-paste starter block, proof cards, and a reusable next-time template. Includes a 27/30 wireframe and copy gate."
 ---
 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)

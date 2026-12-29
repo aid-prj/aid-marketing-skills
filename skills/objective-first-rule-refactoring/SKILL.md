@@ -1,7 +1,7 @@
 ---
 name: objective-first-rule-refactoring
 version: "1.0.0"
-description: "Layer 0 universal meta-process for refactoring rules, checklist items, quotas, and constraints that state what to do without stating why. Flags objective-less rules, traces each rule to an evidence-backed user or system outcome, rewrites objective-derived rules as principles, preserves true hard invariants with their reasons, and retires obsolete rules with owner confirmation. Verifies the result with a pre-registered, isolated, blind-graded comparison of fresh agents on edge cases. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Rewrites rules and checklist items that say what to do without saying why. Use when a rule, quota, or constraint has no stated objective. Traces each rule to a user or system outcome, keeps true hard limits with their reasons, and retires obsolete rules only with owner confirmation. Holds if required inputs are missing."
 ---
 
 # Objective-First Rule Refactoring
