@@ -1,5 +1,6 @@
 ---
 name: client-memory-hygiene
+version: "0.1.0"
 legacy_id: SK-B36
 description: "Check what is remembered about a client for source, age, contradictions and sensitive details before using it again. Use when returning to a client after a while or passing notes on."
 ---
@@ -7,7 +8,7 @@ description: "Check what is remembered about a client for source, age, contradic
 # Memory and Context Hygiene (Remembering the Client)
 
 ## F1 Header block
-FW ID: SK-B36 | Framework: Memory and context hygiene (remembering the client) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-B36 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B36 | Framework: Memory and context hygiene (remembering the client) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B36 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field memory record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: SK-B04 Discovery interviews (passed) produces intake records and this skill governs their keeping and reuse over time; SK-B35 Self-checking (passed) checks an output before it goes out and this skill checks a remembered fact before it is relied on again.
 
 ## F2 Source pin
