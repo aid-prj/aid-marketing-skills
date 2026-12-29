@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Added tests for the two sheet render helpers (perception-flow and brand-holotype). They check missing arguments and that an existing picture is not overwritten.
 - Added a judging rubric and deterministic checks for all 34 eval cases. CI confirms each case has a rubric, an answer check, and a skill check. No model judged the cases.
 - Split the 20 largest oversized public skills with progressive disclosure. Each SKILL.md is now within the 20,000-byte budget, and the moved text stays in references/. Skills that are no longer over budget were removed from the size baseline.
 - Added an Inputs / Outputs / Failure behaviour section to the 20 public chain skills named most often by the chain router. Three of those skills were split with progressive disclosure so they stay within the size budget, and headers-thumbnails-social-cards was removed from the size baseline.
