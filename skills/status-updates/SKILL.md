@@ -1,5 +1,6 @@
 ---
 name: status-updates
+version: "0.1.0"
 legacy_id: SK-B12
 description: "Write a project update in which every item rests on evidence, with what is late or blocked said plainly. Use during a job. For passing work on to someone else, use SK-B25."
 ---
@@ -7,7 +8,7 @@ description: "Write a project update in which every item rests on evidence, with
 # Status Updates and Pushing Projects Forward
 
 ## F1 Header block
-FW ID: SK-B12 | Framework: Status updates and pushing projects forward | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B12 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B12 | Framework: Status updates and pushing projects forward | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B12 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field status check at F3 (status intake, evidence basis per item, verdict per item, the status update, truth check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: SK-B25 Handoffs (passed) owns the transfer moment and named SK-B12 as the owner of status updates during work; this skill owns the update while the same hands still hold the work and hands nothing over. SK-B10 Prioritising its own work queue (passed) orders the work queue and escalates items with no movement; this skill reports item states and names the smallest unblocking step, and does not reorder the queue. SK-B28 Follow-up and nudging without nagging (passed) writes the one follow-up on an open item; this skill writes no follow-up chase. SK-B05 Respecting people's time (passed) owns the time contract; this skill works inside it and sets no contract term. This skill never reports a state the record does not support, never pushes by pressure, and does not publish or send anything.
 
 ## F2 Source pin

@@ -1,5 +1,6 @@
 ---
 name: reviews-and-ratings
+version: "0.1.0"
 legacy_id: SK-B50
 description: "Handle one review: reply, ask for one fairly, or hold or refuse. Use for good and bad reviews on maps, shops and skill sites."
 ---
@@ -7,7 +8,7 @@ description: "Handle one review: reply, ask for one fairly, or hold or refuse. U
 # Reviews and Ratings
 
 ## F1 Header block
-FW ID: this skill | Framework: Reviews and ratings | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Reviews and ratings | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field review handling check at F3 (matter intake, record inventory, verdict per item and matter verdict, the artefact or hold or refusal record, fidelity check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: this skill Social listening (passed) owns observation of public posts; reviews-and-ratings Search-Need Mapping (passed) confirmed the MEO and review-asking need as a catalogue gap cluster, and this skill owns the library's own review handling, not a client's local SEO; this skill Moderation (passed) owns hostile material records, and a threatening review routes there; this skill Community replies (passed) owns replies on the library's own posts, and a review answer is a different surface with its own record. This skill never steers an ask, never states a platform rule from itself, gives working rules and not legal advice, and does not publish anything.
 
 ## F2 Source pin
