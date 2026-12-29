@@ -172,7 +172,8 @@ class BriefCheckerTests(unittest.TestCase):
         self.assertEqual(code, 0, out)
 
     def test_cascade_required_only_when_asked(self):
-        code, out = run(GOOD, extra=["--require-cascade"])
+        no_cascade = GOOD[:GOOD.index("\n## Objective cascade")] + "\n"
+        code, out = run(no_cascade, extra=["--require-cascade"])
         self.assertEqual(code, 1)
         self.assertIn("CASCADE_MISSING", out)
         text = GOOD + "\n## Objective cascade\nStrategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output\n"

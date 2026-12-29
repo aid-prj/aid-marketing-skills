@@ -33,6 +33,8 @@ class MarketingBriefGateTests(unittest.TestCase):
 
     def add_brief(self, dst, mp, brief_name, extra_lines="", include_cascade=True):
         btxt = (BRIEFS / brief_name).read_text(encoding="utf-8")
+        if not include_cascade and "\n## Objective cascade" in btxt:
+            btxt = btxt[:btxt.index("\n## Objective cascade")] + "\n"
         if include_cascade and brief_name == "good_brief.md" and "## Objective cascade" not in btxt:
             btxt = btxt.rstrip() + "\n\n## Objective cascade\nStrategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output\n"
         (dst / "marketing_brief.md").write_text(btxt, encoding="utf-8")

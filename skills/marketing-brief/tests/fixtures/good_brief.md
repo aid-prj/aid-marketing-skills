@@ -11,7 +11,7 @@ Many readers who manage marketing inside a company ask an AI tool for a plan bef
 ## 2. Upstream strategy this brief serves
 Objective of this section: the brief inherits direction instead of inventing it.
 Strategy record: Strategy v3, locked 2026-12-28.
-Perception Flow Model lock: Perception Flow Model v1.10, locked 2026-12-29.
+Perception Flow Model lock: Perception Flow Model v1, locked 2026-12-28.
 Serves: help in-house marketers design how they use AI, instead of collecting tips.
 
 ## 3. Objectives, linked
@@ -66,3 +66,7 @@ Accepted at: 2026-12-29 09:30 JST
 
 ## Change log
 No changes after acceptance.
+
+## Objective cascade
+Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output
+Parent objective ref: Perception Flow Model v1 objective, locked 2026-12-28

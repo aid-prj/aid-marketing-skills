@@ -42,7 +42,10 @@ class LockStatusRegressionTests(unittest.TestCase):
             base = fixtures / "pass_show_article"
             for c in CASES:
                 with self.subTest(case=c["name"]):
-                    (base / "locks" / "strategy-lock.md").write_text(c["text"], encoding="utf-8")
+                    # The strategy lock header carries its version, so the brief lock comparison can run;
+                    # the case text under test (its status lines) is unchanged.
+                    head, _, rest = c["text"].partition("\n")
+                    (base / "locks" / "strategy-lock.md").write_text(head + "\nVersion: v3\n" + rest, encoding="utf-8")
                     r = subprocess.run([sys.executable, str(TESTS.parent / "scripts" / "aid_dispatch_gate.py"),
                                         str(base / "aid-run-manifest.yaml"), "--stage", "show",
                                         "--versions-file", str(fixtures / "versions.json"), "--json"],

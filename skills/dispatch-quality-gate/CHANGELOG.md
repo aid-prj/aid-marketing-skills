@@ -1,5 +1,12 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.1 (2026-12-29)
+- Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
+- Synced the bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.1.1: the strategy lock is compared only with the brief's strategy record line, and a cited lock header with no comparable version or date fails `UPSTREAM_LOCK_UNVERSIONED`.
+- `require_cascade: false` (boolean or the string `"false"`) now passes `--cascade-waiver` to the checker, from `marketing_brief.cascade_waiver`. Without a dated, documented overlay waiver that cites its objective, the gate refuses `MARKETING_BRIEF_INCOMPLETE` with `CASCADE_WAIVER_UNDOCUMENTED`.
+- Documented `marketing_brief.cascade_waiver` in `references/manifest-format.md` and the manifest template; set the `manifest-format.md` title to v2.5.1.
+- Note: briefs written under marketing-brief 1.0.0 will HOLD until reissued, as expected.
+
 ## v2.5.0 (2026-12-29)
 - Objective: every reader-facing brief starts from current upstream foundation locks, real dated audience evidence, and an explicit objective cascade before drafting begins.
 - Fix record (missed objective and stage): at the dispatch stage, `check_marketing_brief()` left `--require-cascade` opt-in, did not compare the brief's section 2 against the manifest's locked strategy and Perception Flow Model files, did not distinguish `HOLD: Research Required` (exit 3) from generic brief failure, and `assets/aid-run-manifest.template.yaml` omitted the `marketing_brief:` block.

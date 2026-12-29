@@ -1,6 +1,6 @@
 ---
 name: marketing-brief
-version: "1.1.0"
+version: "1.1.1"
 description: "Write and check a single-minded, objective-first marketing brief for one reader-facing piece before drafting. Links business, behaviour, and communication objectives to locked upstream strategy and Perception Flow Model records, requires dated audience evidence (HOLD: Research Required if missing), locks success criteria before drafting, and requires receiver acceptance."
 ---
 
@@ -66,7 +66,9 @@ Put extra background in an appendix, so the brief itself stays short.
 7. Issue the brief. The receiver reads it, asks until it is clear, and accepts it. Record section 11.
 8. Run the checker:
 
-       python3 skills/marketing-brief/scripts/check_marketing_brief.py <brief.md> --first-draft-at "<YYYY-MM-DD HH:MM>"
+       python3 skills/marketing-brief/scripts/check_marketing_brief.py <brief.md> --first-draft-at "<YYYY-MM-DD HH:MM>" --require-cascade --strategy-lock <strategy-lock> --pfm-lock <pfm-lock>
+
+   This is the MB-02 command (Router v6 Section 7.12). Exit 0 is required before the brief goes to dispatch.
 
 9. If the brief changes after acceptance, add a change log entry, re-lock the criteria if the objective changed, and rebuild any draft made on the old brief.
 
@@ -76,7 +78,7 @@ When the work comes back, judge it against section 3 (did it serve the objective
 
 ## Checks and tests
 
-- Structural check: \`scripts/check_marketing_brief.py\`. Exit 0 PASS, exit 1 FAIL with each problem named, exit 2 unreadable file. It checks that each decision is recorded; judgement of content stays with the reviewer.
+- Structural check: \`scripts/check_marketing_brief.py\`. Exit 0 PASS, exit 1 FAIL with each problem named (including `UPSTREAM_LOCK_MISMATCH`, `UPSTREAM_LOCK_UNVERSIONED`, `CASCADE_MISSING` and `CASCADE_WAIVER_UNDOCUMENTED`), exit 2 unreadable file, exit 3 `HOLD: Research Required` (`HOLD_RESEARCH_REQUIRED`) when audience evidence with source and date is missing. It checks that each decision is recorded; judgement of content stays with the reviewer.
 - Tests: \`python3 -m unittest discover -s skills/marketing-brief/tests -v\`. Fixtures include a good brief that passes and a known-bad brief that must fail.
 - Behaviour evals: [evals/evals.md](evals/evals.md).
 - The dispatch gate (\`dispatch-quality-gate\`) runs this checker when a run manifest names \`marketing_brief.path\`.

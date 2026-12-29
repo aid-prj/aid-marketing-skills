@@ -1,4 +1,4 @@
-# Marketing brief template (marketing-brief v1.1.0)
+# Marketing brief template (marketing-brief v1.1.1)
 
 Copy this file for each brief. Replace every prompt in angle brackets with a decision. Keep each section's objective line, so every section says why it is there.
 

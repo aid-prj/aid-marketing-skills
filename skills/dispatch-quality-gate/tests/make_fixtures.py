@@ -40,11 +40,11 @@ def w(base, rel, text):
 
 
 def locks(base, pfm_locked=True):
-    w(base, "locks/strategy-lock.md", "# Strategy Lock\n\n- Status: LOCKED\n")
+    w(base, "locks/strategy-lock.md", "# Strategy Lock\nVersion: v3\nLocked: 2026-12-28\n\n- Status: LOCKED\n")
     w(base, "locks/canonical-quadrant-lock.md", "# Canonical Quadrant Lock\n\n- Status: LOCKED as a consolidation\n")
     w(base, "locks/brand-holotype-lock.md", "# Brand Holotype Model Lock\n\n- Status: LOCKED\n")
     if pfm_locked:
-        w(base, "locks/perception-flow-lock.md", "# Perception Flow Model Lock\n\n- Status: LOCKED\n")
+        w(base, "locks/perception-flow-lock.md", "# Perception Flow Model Lock\nVersion: v1\nLocked: 2026-12-28\n\n- Status: LOCKED\n")
     else:
         w(base, "locks/perception-flow-lock.md",
           "# Perception Flow Model Lock\n\n- Status: PARTIAL LOCK. The sheet is NOT filled. Fields stay unconfirmed.\n")

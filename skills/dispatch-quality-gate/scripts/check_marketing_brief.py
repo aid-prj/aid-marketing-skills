@@ -10,7 +10,8 @@ before drafting, boundaries, brand and previous learning, and sign-off.
 
 Usage:
   python3 check_marketing_brief.py BRIEF.md [--first-draft-at "YYYY-MM-DD HH:MM"]
-                                  [--require-cascade] [--json]
+                                  [--require-cascade] [--strategy-lock LOCK] [--pfm-lock LOCK]
+                                  [--cascade-waiver OVERLAY_WAIVER] [--json]
 
 Exit codes: 0 PASS, 1 FAIL (each problem named), 2 the file could not be read, 3 HOLD: Research Required (missing or undated audience evidence).
 
@@ -28,7 +29,7 @@ import re
 from pathlib import Path
 import sys
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 # key, English heading, accepted heading patterns, objective the section serves
 SECTIONS = [
@@ -223,7 +224,57 @@ def parse_ts(s):
         return None
 
 
-def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, pfm_lock=None):
+STRATEGY_LINE_LABELS = [r"strategy record", r"strategy lock", r"upstream strategy", r"strategy", r"戦略レコード", r"戦略"]
+
+
+def strategy_line(body):
+    """Return only the brief's own strategy record line(s) from section 2.
+
+    Other lines in section 2 (the Perception Flow Model lock line, the objective line,
+    the Serves line) never stand in for the strategy record. When no labelled strategy
+    line exists, fall back to lines that name the strategy and are not Perception Flow
+    Model lines.
+    """
+    picked = []
+    for label, value in fields(body):
+        if any(re.fullmatch(p, label) for p in STRATEGY_LINE_LABELS):
+            picked.append(value)
+    if picked:
+        return "\n".join(picked)
+    loose = []
+    for ln in body.splitlines():
+        low = ln.lower()
+        if "perception flow" not in low and "パーセプション" not in ln and re.search(r"strategy|戦略", low):
+            loose.append(ln)
+    return "\n".join(loose)
+
+
+def waiver_problem(waiver_text):
+    """A cascade opt-out is valid only with a dated overlay waiver that cites its objective."""
+    if waiver_text is None:
+        return ("CASCADE_WAIVER_UNDOCUMENTED: require_cascade is false, but no overlay cascade waiver was given. "
+                "The opt-out is valid only when an overlay carries a dated, documented waiver that cites its objective.")
+    missing = []
+    if not re.search(r"overlay|オーバーレイ", waiver_text, re.I):
+        missing.append("the overlay that carries it")
+    if not re.search(r"\d{4}-\d{2}-\d{2}", waiver_text):
+        missing.append("a date (YYYY-MM-DD)")
+    obj = None
+    for label, value in fields(waiver_text):
+        if re.fullmatch(r"(?:waiver )?objective|目的", label):
+            obj = value
+            break
+    if not filled(obj):
+        missing.append("the objective it cites ('Objective: ...')")
+    if not re.search(r"waive|waiver|免除", waiver_text, re.I):
+        missing.append("the waiver statement")
+    if missing:
+        return "CASCADE_WAIVER_UNDOCUMENTED: the cascade waiver is not a documented overlay waiver; missing %s." % ", ".join(missing)
+    return None
+
+
+def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, pfm_lock=None,
+          cascade_waiver=None, cascade_waiver_given=False):
     problems, warnings = [], []
     preamble, secs = split_sections(text)
     found = {}
@@ -258,8 +309,13 @@ def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, 
             if not lock_text:
                 continue
             lock_vers, lock_dates = extract_lock_refs(lock_text)
-            target = get_field(body, field_key) if field_key == "pfm_lock" else body
-            target = target or body
+            if field_key == "pfm_lock":
+                target = get_field(body, "pfm_lock") or ""
+            else:
+                target = strategy_line(body)
+            if not lock_vers and not lock_dates:
+                problems.append("UPSTREAM_LOCK_UNVERSIONED: the current %s lock header has no comparable version or date, so nobody can tell whether the brief is current against it." % label)
+                continue
             if lock_vers:
                 cited_vers = [v.lower() for v in VER_RE.findall(target)]
                 if not any(v in cited_vers for v in lock_vers):
@@ -376,6 +432,12 @@ def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, 
     elif status not in ("accepted", "合意済み", "受領済み"):
         problems.append("NOT_ACCEPTED: the brief status is '%s'. Work starts only after the receiver accepts the brief." % status)
 
+    # cascade opt-out: valid only with a dated, documented overlay waiver that cites its objective
+    if cascade_waiver_given:
+        wp = waiver_problem(cascade_waiver)
+        if wp:
+            problems.append(wp)
+
     # cascade (project overlays set --require-cascade)
     if require_cascade:
         casc = None
@@ -422,6 +484,7 @@ def main(argv=None):
     ap.add_argument("--require-cascade", action="store_true", help="Require the objective cascade section and Perception Flow Model lock")
     ap.add_argument("--strategy-lock", help="Path to current strategy lock file to verify version/date match")
     ap.add_argument("--pfm-lock", help="Path to current Perception Flow Model lock file to verify version/date match")
+    ap.add_argument("--cascade-waiver", help="Overlay waiver file that documents a cascade opt-out (dated, names the overlay, cites its objective); without a valid waiver the check fails CASCADE_WAIVER_UNDOCUMENTED")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)
@@ -431,7 +494,7 @@ def main(argv=None):
     except OSError as e:
         print("ERROR: cannot read %s: %s" % (a.brief, e), file=sys.stderr)
         return 2
-    strat_text, pfm_text = None, None
+    strat_text, pfm_text, waiver_text = None, None, None
     try:
         if a.strategy_lock:
             strat_text = Path(a.strategy_lock).read_text(encoding="utf-8")
@@ -440,7 +503,13 @@ def main(argv=None):
     except OSError as e:
         print("ERROR: cannot read lock file: %s" % e, file=sys.stderr)
         return 2
-    problems, warnings = check(text, a.first_draft_at, a.require_cascade, strategy_lock=strat_text, pfm_lock=pfm_text)
+    if a.cascade_waiver:
+        try:
+            waiver_text = Path(a.cascade_waiver).read_text(encoding="utf-8")
+        except OSError:
+            waiver_text = None  # an unreadable waiver is an undocumented waiver
+    problems, warnings = check(text, a.first_draft_at, a.require_cascade, strategy_lock=strat_text, pfm_lock=pfm_text,
+                             cascade_waiver=waiver_text, cascade_waiver_given=bool(a.cascade_waiver))
     ok = not problems
     is_hold = any(pr.startswith("HOLD_RESEARCH_REQUIRED:") for pr in problems)
     result = "PASS" if ok else ("HOLD: Research Required" if is_hold else "FAIL")
