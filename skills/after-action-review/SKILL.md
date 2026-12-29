@@ -7,7 +7,7 @@ description: "Review one finished event with the US Army's after-action review: 
 # After-Action Review (AAR)
 
 ## F1 Header block
-Canonical slug: after-action-review | Framework: After-Action Review (AAR) | Author credit: United States Army, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: after-action-review Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: after-action-review | Framework: After-Action Review (AAR) | Author credit: United States Army, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: after-action-review Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 Scope statement, on the skill's face: this skill produces only the Master's own output, an after-action review record for one finished event, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks and carried items the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
