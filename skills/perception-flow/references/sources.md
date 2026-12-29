@@ -17,8 +17,8 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 - Spontaneous perception change and three reasons the model works: book pp. 178-180, 182-187 (chart 4-6).
 - Perception Flow Model versus Customer Journey Map: book pp. 187-194.
 - Two blueprints of brand management (Brand Holotype Model and Perception Flow Model): book p. 195.
-- Competitive wargaming workshop: book pp. 223-229 (chart 5-1; see `competitive-pfm-wargame` (planned)).
-- Three mechanisms of emotional satisfaction: book pp. 235-241 (chart 6-1; see `satisfaction-and-expectation-design` (planned)).
+- Competitive wargaming workshop: book pp. 223-229 (chart 5-1; see `competitive-perception-flow-wargame`).
+- Three mechanisms of emotional satisfaction: book pp. 235-241 (chart 6-1; see `satisfaction-and-expectation-design`).
 - Five-step build procedure, including Step 2 anchor states first and Step 3 logical bridge states second: book pp. 246-269.
 - Switching costs at Transition 6 (Usage experience to Attachment): book p. 278.
 - Four advocacy ("gossip") criteria at Transition 7 (Attachment to Advocacy): book p. 279.
@@ -26,7 +26,7 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 - Read-aloud flow verification order (`a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8`), three KPI types, and objective roll-up: book pp. 284-285.
 - Stage KPI examples and "do not build a plane that does not fly" diagnostic check: book pp. 285-289.
 - Fifty-touchpoint media catalog (including AI advice) and "symphony, not unison" principle: book p. 298 (chart 6-3).
-- Three-stage verification loop (pre-launch, in-flight, post-launch): book pp. 307-321 (see `pfm-three-stage-verification` (planned)).
+- Three-stage verification loop (pre-launch, in-flight, post-launch): book pp. 307-321 (see `perception-flow-three-stage-verification`).
 
 ## Superseded prior edition (historical traceability only)
 
