@@ -20,6 +20,11 @@ description: "Work out cost per new customer, churn and lifetime value and read 
 2. **Customer Lifetime Value & Customer Equity** - Sunil Gupta and Donald R. Lehmann, *Managing Customers as Investments: The Strategic Value of Customers in the Long Run*, Wharton School Publishing, 2005; Peter S. Fader, *Customer Centricity: Focus on the Right Customers for Strategic Advantage* (2nd ed.), Wharton Digital Press, 2012. *Governs:* computing LTV strictly on contribution margin and accounting for retention decay rather than naive revenue multiples.
 3. **When Not to Use:** For cohort-by-cohort payback matrices route to `customer-equity-cohort-payback`; for backwards CAC/ROAS ceilings from CM2 route to `unit-economics-cac-roas-backwards`; never compute LTV without verified gross margin and churn (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Skok SaaS Metrics 2.0 Viability Gate**: Compute gross-margin LTV (`ARPA * Gross_Margin_pct / Monthly_Churn_pct`), LTV:CAC ratio, and CAC Payback months (`CAC / (ARPA * Gross_Margin_pct)`). PASS: LTV:CAC >= 3.0x AND CAC Payback <= 12 months (or explicit `DO NOT SCALE YET` warning naming the exact shortfall); FAIL: computing LTV on top-line revenue (ignoring gross margin) or approving paid scale when LTV:CAC < 3.0x or payback > 12 months.
+2. **Gupta & Lehmann / Fader Retention-Sensitivity & Heterogeneity Gate**: Stress-test LTV at +1pp monthly churn (retention sensitivity) and verify segment scope. PASS: shows retention-sensitivity LTV impact AND flags any blended cohort where segment ARPA/churn differs by >= 2x; FAIL: single-point naive LTV without margin/churn sensitivity or unflagged multi-segment blending.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Unit Economics and LTV** (`unit-economics-and-ltv`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work out cost per new customer, churn and lifetime value and read them against David Skok's guidelines. Use for subscriptions and repeat businesses asking whether growth pays....):
@@ -58,5 +63,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized Skok Viability Gate (LTV:CAC >= 3.0x, payback <= 12m, gross-margin LTV) and Gupta/Lehmann & Fader Retention-Sensitivity (+1pp churn) / Heterogeneity (>= 2x segment) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Skok 2013; Gupta & Lehmann 2005; Fader 2012), and `evals/unit-economics-and-ltv/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

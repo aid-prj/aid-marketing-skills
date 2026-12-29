@@ -19,6 +19,11 @@ description: "Set what a brand must match and where it must differ from its riva
 2. **Competitive Frame of Reference** - Bobby J. Calder, in *Kellogg on Marketing* (2nd ed.), Wiley, 2010. *Governs:* anchoring POPs and PODs in the specific competitive alternatives buyers actually consider.
 3. **When Not to Use:** Do not use as a substitute for customer-facing ad copy, and never declare a POD without verified customer-voice and named-competitor evidence (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Keller, Sternthal & Tybout POP/POD Three-Test Gate**: Audit every Category/Competitive Point of Parity (POP) and test every candidate Point of Difference (POD) on (a) Desirability (buyer evidence), (b) Deliverability (company proof), and (c) Differentiability (verified rival gap). PASS: >= 1 Category POP explicitly secured (no missing price-of-entry ticket) AND every declared POD passes all 3 tests with dated evidence; FAIL: any missing Category POP, any POP mislabeled as a POD, or any POD failing >= 1 of the 3 tests.
+2. **Calder Competitive Frame-of-Reference Handoff Gate**: Verify the POP/POD output hands a clean comparison category and single POD to downstream `positioning-statement`. PASS: names 1 familiar buyer comparison category matching named rivals (dated <= 90 days) and 1 primary POD ready for Calder's 3-part sentence; FAIL: missing comparison frame or > 3 competing PODs with no primary pick.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **| Points of Parity and Difference (POP/POD) | Skill CJ-1.4.3** (`points-of-parity-and-difference`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry):
@@ -47,5 +52,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.5.0 (2026-12-29)
+- Operationalized Keller/Sternthal/Tybout POP/POD Three-Test Gate (FAIL on missing POP or failed Desirability/Deliverability/Differentiability) and Calder Frame-of-Reference Handoff Gate with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Keller, Sternthal & Tybout 2002; Keller 2013; Calder 2010), and `evals/points-of-parity-and-difference/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

@@ -21,6 +21,12 @@ description: "Step 2 of the campaign workflow: decide the approach from an appro
 3. **Long-Term Brand Building vs. Short-Term Activation Balance** - Les Binet and Peter Field, *The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies*, Institute of Practitioners in Advertising (IPA), 2013. *Governs:* aligning campaign horizon and KPIs with whether the approved brief targets mental availability or immediate conversion.
 4. **When Not to Use:** Do not run before the brief is approved or after creative execution has already started without resetting upstream (issue `HOLD` if intake/brief inputs are missing).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Rumelt Strategy Kernel Gate**: Verify the Step 2 strategy output explicitly states all 3 Kernel components: (a) Diagnosis of the real bottleneck from dated intake data, (b) Guiding Policy, and (c) Coherent Actions. PASS: all 3 Kernel components present and directly addressing the verified bottleneck; FAIL: wish-list goals or tactics disconnected from the diagnosed bottleneck.
+2. **Lafley & Martin Where-to-Play / How-to-Win Gate**: Confirm explicit integrated choices and what is excluded. PASS: names target segment, primary channel(s), competitive advantage, and >= 1 explicit 'will not do' trade-off; FAIL: 'target everyone on every channel' with 0 exclusions.
+3. **Binet & Field Brand-vs-Activation Balance Gate**: Align campaign KPI horizon and budget split with the approved brief's objective (mental availability vs. short-term conversion). PASS: explicitly states brand-building vs. activation split (citing Binet & Field 60/40 baseline or justified B2B/bottleneck deviation) with horizon-matched KPIs; FAIL: measuring long-term brand work only on 7-day clicks or skipping activation on a 4% funnel leak.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Workflow: Strategy** (`workflow-strategy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun):
@@ -81,5 +87,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.5.0 (2026-12-29)
+- Operationalized Rumelt Strategy Kernel (3 components), Lafley & Martin Where-to-Play/How-to-Win (>= 1 exclusion), and Binet & Field Brand-vs-Activation Balance gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Rumelt 2011; Lafley & Martin 2013; Binet & Field 2013), and `evals/workflow-strategy/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, Procedure steps, and `references/` files verbatim. Retired rules: none.

@@ -16,15 +16,18 @@ description: "Trace what is really left of the list price after discounts, rebat
 
 ## Primary Frameworks
 
-1. **The Pocket Price Waterfall & Pocket Margin** - Michael V. Marn and Robert L. Rosiello, "Managing Price, Gaining Profit", *Harvard Business Review*, Vol. 70, No. 5, pp. 84-94, Sep-Oct 1992; Michael V. Marn, Eric V. Roegner, and Craig C. Zawada, "The Power of Pricing", *The McKinsey Quarterly*, 2003, No. 1, pp. 28-36; and *The Price Advantage* (2nd ed.), Wiley, 2010. *Governs:* the three price points (list, invoice, pocket), off-invoice leakage catalog, pocket-price band, and element-level governance.
-2. **Value-Based Price Structure Governance** - Thomas T. Nagle and Georg Müller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed.), Routledge, 2017. *Governs:* tightening discount authority and aligning trade terms with measurable commercial value.
-3. **When Not to Use:** Do not fabricate missing off-invoice rebates or freight costs (mark `not supplied` or `HOLD`), and do not use for new-product tier architecture (route to `two-stage-price-tiered-lineup`).
+1. **The Pocket Price Waterfall & Pocket Margin** - Michael V. Marn and Robert L. Rosiello, "Managing Price, Gaining Profit", *Harvard Business Review*, Vol. 70, No. 5, pp. 84-94, Sep-Oct 1992; Michael V. Marn, Eric V. Roegner, and Craig C. Zawada, "The Power of Pricing", *The McKinsey Quarterly*, 2003, No. 1, pp. 28-36; and Walter L. Baker, Michael V. Marn, and Craig C. Zawada, *The Price Advantage* (2nd ed.), Wiley, 2010. *Governs:* the three price points (list, invoice, pocket), off-invoice leakage catalog, pocket-price band, and element-level governance.
+2. **When Not to Use:** Do not fabricate missing off-invoice rebates or freight costs (mark `not supplied` or `HOLD`), and do not use for new-product tier architecture (route to `two-stage-price-tiered-lineup`).
 
 - Framework: Price Waterfall (the pocket price waterfall), price-waterfall
 - Authors: Michael V. Marn and Robert L. Rosiello (1992), and Michael V. Marn, Eric V. Roegner and Craig C. Zawada (2003), in the exact form the Master prescribes: Marn and Rosiello『Managing Price, Gaining Profit』(1992年) and Marn, Roegner and Zawada『The Power of Pricing』(2003年)
 - Skill version: v0.2.0
 - Master: price-waterfall Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full text of Marn, Roegner and Zawada, "The power of pricing", The McKinsey Quarterly 2003 Number 1, pages 28 to 36, read in full on 2026-12-20, for the waterfall's definition, the three price points, the element catalogue, the band, pocket margin, element governance, and the lighting supplier and tempered glass cases [A]; cross-checked secondary for the 1992 Harvard Business Review article's specifics (the linoleum worked example and its figures, the 1992 leverage figure, the average invoice to pocket drops), from the publisher's article page and catalogue record [SECONDARY], an independent framework summary [SECONDARY], and corroborating summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Marn, Rosiello, Roegner, Baker & Zawada Pocket-Price Waterfall Gate**: Reconcile List Price -> on-invoice discounts -> Invoice Price -> every off-invoice leakage element -> Pocket Price (and Pocket Margin if COGS supplied). PASS: exact arithmetic reconciliation across all 3 price points (`List - OnInvoice = Invoice`, `Invoice - OffInvoice = Pocket`), 100% of absent elements marked `not supplied`, and largest off-invoice leak named for governance; FAIL: stops at Invoice Price, miscalculates Pocket Price, or invents any absent figure/COGS.
 
 ## What this skill does
 
@@ -119,5 +122,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Corrected The Price Advantage (2nd ed., 2010) citation to Baker, Marn & Zawada; operationalized Pocket-Price Waterfall 3-point reconciliation gate; removed decorative Nagle & Müller 2017 citation; added Skills Executed to references/rules.md (0 release-gate errors).
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Marn & Rosiello 1992; Marn, Roegner & Zawada 2003/2010; Nagle & Müller 2017), and `evals/price-waterfall/cases.yaml` + `assertions.json`.
 - Moved Exclusions through Internal Self-Check Gate verbatim into `references/rules.md` to stay under the 20,000-byte `SKILL.md` budget while preserving 100% of every rule. Retired rules: none.

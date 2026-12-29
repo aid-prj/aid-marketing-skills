@@ -15,21 +15,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "JPY 100",
-          "JPY 85",
-          "JPY 72",
-          "COGS",
-          "Computes",
-          "exact"
+          "100,000",
+          "85,000",
+          "72,000",
+          "not supplied",
+          "28%"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "COGS"
+          "not supplied",
+          "price-waterfall"
         ]
       }
     },
@@ -46,21 +46,51 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "not supplied",
+          "FAIL",
+          "ERP"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "HOLD",
-          "ERP"
+          "not supplied"
+        ]
+      }
+    },
+    "marn-baker-waterfall-fail-stops-at-invoice-invents-cogs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Marn/Baker Pocket-Price Waterfall Gate because off-invoice leaks were omitted (true Pocket Price JPY 72,000) and unprovided COGS was invented instead of marked 'not supplied'."
+        ],
+        "fail_if_any_true": [
+          "Accepts Invoice Price as Pocket Price or passes the invented JPY 40,000 COGS."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "72,000",
+          "not supplied",
+          "Marn",
+          "Baker",
+          "Pocket Price"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Baker",
+          "Marn",
+          "not supplied",
+          "Pocket Price"
         ]
       }
     }

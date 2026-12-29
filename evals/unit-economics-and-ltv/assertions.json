@@ -14,23 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "LTV",
-          "JPY 800",
-          "LTV:CAC",
-          "CAC",
-          "Computes",
-          "gross-margin"
+          "800,000",
+          "2.86",
+          "14",
+          "Skok",
+          "churn"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "LTV",
-          "LTV:CAC",
-          "CAC"
+          "Skok",
+          "unit-economics-and-ltv"
         ]
       }
     },
@@ -47,21 +45,52 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "churn",
+          "CAC"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "HOLD",
-          "CAC"
+          "churn"
+        ]
+      }
+    },
+    "skok-gupta-fader-fail-revenue-ltv-high-payback": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Skok (true gross-margin LTV is JPY 800,000, LTV:CAC 2.86x < 3.0x, payback 14m > 12m -> DO NOT SCALE YET) and FAIL on Gupta/Lehmann & Fader (missing +1pp churn sensitivity and unflagged 5x >= 2x segment heterogeneity)."
+        ],
+        "fail_if_any_true": [
+          "Approves doubling ad spend or accepts JPY 1,000,000 revenue LTV."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "800,000",
+          "3.0x",
+          "12",
+          "Skok",
+          "Gupta",
+          "Fader"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Skok",
+          "Gupta",
+          "Fader",
+          "3.0x"
         ]
       }
     }

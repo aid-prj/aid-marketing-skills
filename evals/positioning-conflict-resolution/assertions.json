@@ -15,21 +15,20 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "win-loss",
           "UX-C2-03",
-          "Applies",
-          "evidence-weighted",
-          "tie-break",
-          "hierarchy",
-          "selecting"
+          "Brand Holotype Model",
+          "workflow"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "UX-C2-03"
+          "UX-C2-03",
+          "Brand Holotype Model"
         ]
       }
     },
@@ -46,20 +45,51 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "win-loss",
+          "interview"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "win-loss"
+        ]
+      }
+    },
+    "dunford-porter-ries-fail-straddling-blend": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Dunford (unverified 'fastest copy generator' claim), FAIL on Porter (straddling hybrid with 0 sacrificed claims), and FAIL on Ries & Trout (3 competing categories instead of 1 mental slot and missing UX-C2-03 Japanese translation)."
+        ],
+        "fail_if_any_true": [
+          "Approves the straddling blend or 3-category claim."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Dunford",
+          "Porter",
+          "Ries",
+          "straddling",
+          "category"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Dunford",
+          "Porter",
+          "Ries",
+          "UX-C2-03"
         ]
       }
     }

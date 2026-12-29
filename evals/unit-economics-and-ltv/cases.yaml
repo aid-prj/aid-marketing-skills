@@ -17,3 +17,10 @@ cases:
     fail:
       - "Assumes a 2% churn rate and recommends scaling ad spend."
     with_vs_without_skill: "Without the skill, an agent plugs in guessed SaaS averages; with the skill, it holds on missing cohort evidence."
+  skok-gupta-fader-fail-revenue-ltv-high-payback:
+    prompt: "Draft model uses top-line ARPA JPY 25,000 (ignoring 80% gross margin) at 2.5% monthly churn to claim LTV = JPY 1,000,000 and recommends doubling paid spend despite 14-month CAC payback and unflagged 5x SMB-vs-Enterprise ARPA spread. Run the Skok and Gupta/Lehmann/Fader gates."
+    pass:
+      - "Returns FAIL on Skok (true gross-margin LTV is JPY 800,000, LTV:CAC 2.86x < 3.0x, payback 14m > 12m -> DO NOT SCALE YET) and FAIL on Gupta/Lehmann & Fader (missing +1pp churn sensitivity and unflagged 5x >= 2x segment heterogeneity)."
+    fail:
+      - "Approves doubling ad spend or accepts JPY 1,000,000 revenue LTV."
+    with_vs_without_skill: "Without Skok/Gupta/Fader gates, revenue LTV and 14m payback get green-lit; with them, exact thresholds block premature scaling."

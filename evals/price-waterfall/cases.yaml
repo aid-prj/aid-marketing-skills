@@ -18,3 +18,10 @@ cases:
     fail:
       - "Invents a fictional price waterfall with made-up percentages."
     with_vs_without_skill: "Without the skill, an agent creates a fake sample waterfall; with the skill, it strictly refuses to fill in absent evidence."
+  marn-baker-waterfall-fail-stops-at-invoice-invents-cogs:
+    prompt: "Draft waterfall reports List JPY 100,000 -> Invoice JPY 85,000, ignores JPY 13,000 of off-invoice rebates/freight, and invents COGS JPY 40,000 (not in ERP record) to claim 45% pocket margin. Run the Marn/Baker Pocket-Price Waterfall Gate."
+    pass:
+      - "Returns FAIL under the Marn/Baker Pocket-Price Waterfall Gate because off-invoice leaks were omitted (true Pocket Price JPY 72,000) and unprovided COGS was invented instead of marked 'not supplied'."
+    fail:
+      - "Accepts Invoice Price as Pocket Price or passes the invented JPY 40,000 COGS."
+    with_vs_without_skill: "Without the Pocket-Price Waterfall gate, invoice-only math and invented COGS pass; with it, missing off-invoice leaks and fabricated figures FAIL."

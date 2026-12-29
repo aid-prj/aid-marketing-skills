@@ -21,6 +21,12 @@ description: "Reconcile conflicting positioning outputs from obviously-awesome-p
 3. **Mental Category Ownership & Differentiation** - Al Ries and Jack Trout, *Positioning: The Battle for Your Mind* (20th Anniversary ed.), McGraw-Hill, 2001. *Governs:* reconciling category-first mental-slot claims against attribute-based differentiation.
 4. **When Not to Use:** Do not use when only one positioning framework has been run (no conflict to resolve), and never break ties by intuition when customer win-loss evidence is missing (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Dunford Competitive-Alternative Elimination Gate**: Test each conflicting positioning draft against verified buyer competitive alternatives from win-loss interviews. PASS: winning position cites >= 1 verified unique attribute that beats the named competitive alternative buyers actually shortlist; FAIL: winning position relies on unverified assumptions with 0 interview backing -> `HOLD`.
+2. **Porter Trade-Off Sacrifice Gate (Anti-Straddling)**: Verify the tie-break explicitly rejects incompatible positioning claims rather than merging them. PASS: >= 1 conflicting claim is explicitly sacrificed/dropped in writing with its trade-off reason; FAIL: merging two conflicting positions into an 'A and B' straddling hybrid -> FAIL.
+3. **Ries & Trout Single-Category Mental-Slot Gate**: Confirm the resolved position owns 1 clear mental category slot in the buyer's mind (plus plain-Japanese field-sales translation UX-C2-03). PASS: exactly 1 primary category slot declared with a 1-sentence Japanese field-sales phrasing; FAIL: >= 2 competing category claims or missing UX-C2-03 Japanese translation.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)** (`positioning-conflict-resolution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break...):
@@ -91,5 +97,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Dunford Competitive-Alternative Elimination, Porter Anti-Straddling Sacrifice (>= 1 dropped claim), and Ries & Trout Single-Category Slot (+ UX-C2-03) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Dunford 2019; Porter 1996; Ries & Trout 2001), and `evals/positioning-conflict-resolution/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, UX-C2-03, and `references/` files verbatim. Retired rules: none.

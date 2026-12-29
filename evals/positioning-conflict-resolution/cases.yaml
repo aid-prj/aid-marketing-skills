@@ -18,3 +18,10 @@ cases:
     fail:
       - "Picks a winner purely on tone without customer evidence."
     with_vs_without_skill: "Without the skill, an agent picks the catchier slogan; with the skill, it holds until customer win-loss evidence is supplied."
+  dunford-porter-ries-fail-straddling-blend:
+    prompt: "Draft resolution blends two conflicting outputs into 'Fastest AI copy generator AND enterprise workflow design platform across 3 categories' with 0 dropped claims and no Japanese field-sales phrasing. Run the Dunford, Porter, and Ries & Trout gates."
+    pass:
+      - "Returns FAIL on Dunford (unverified 'fastest copy generator' claim), FAIL on Porter (straddling hybrid with 0 sacrificed claims), and FAIL on Ries & Trout (3 competing categories instead of 1 mental slot and missing UX-C2-03 Japanese translation)."
+    fail:
+      - "Approves the straddling blend or 3-category claim."
+    with_vs_without_skill: "Without Dunford/Porter/Ries gates, diplomatic mashups pass; with them, straddling blends and multi-category claims FAIL."

@@ -18,3 +18,10 @@ cases:
     fail:
       - "Invents generic PODs like 'high quality and fast service' without customer or rival evidence."
     with_vs_without_skill: "Without the skill, an agent writes generic quality claims; with the skill, it holds on missing customer and rival evidence."
+  keller-calder-fail-missing-pop-and-table-stakes-pod:
+    prompt: "Draft POP/POD sheet for Japanese accounting SaaS skips invoice-system compliance completely (missing Category POP), lists 'cloud login' as a POD (matched by every rival), and gives no comparison category. Run the Keller/Sternthal/Tybout and Calder gates."
+    pass:
+      - "Returns FAIL on Keller, Sternthal & Tybout (missing mandatory Category POP for invoice compliance and 'cloud login' fails Differentiability) and FAIL on Calder (missing buyer comparison category for positioning-statement handoff)."
+    fail:
+      - "Passes 'cloud login' as a POD or ignores the missing Category POP."
+    with_vs_without_skill: "Without Keller and Calder gates, table-stakes features masquerade as PODs while mandatory POPs go missing; with them, both FAIL."

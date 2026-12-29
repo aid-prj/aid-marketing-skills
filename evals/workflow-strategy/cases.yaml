@@ -17,3 +17,10 @@ cases:
     fail:
       - "Invents a Q1 strategy and waves creative forward without an approved brief or bottleneck data."
     with_vs_without_skill: "Without the skill, an agent rushes out generic tactics; with the skill, it enforces the Step 2 upstream gate."
+  rumelt-lafley-binet-fail-wishlist-no-tradeoffs:
+    prompt: "Approved brief shows 4% trial-activation bottleneck. Draft Step 2 strategy says 'Goal: grow 50% by running TikTok, TV, PR, SEO, and webinars for all Japanese businesses' with 0 bottleneck diagnosis, 0 exclusions, and 7-day click KPIs for TV. Run the Rumelt, Lafley & Martin, and Binet & Field gates."
+    pass:
+      - "Returns FAIL on Rumelt (wish-list goal ignoring the 4% activation bottleneck), FAIL on Lafley & Martin (0 'will not do' exclusions; targets all businesses on 5 channels), and FAIL on Binet & Field (mismatched 7-day click KPI on brand TV and ignoring activation leak)."
+    fail:
+      - "Passes the wish-list 5-channel plan."
+    with_vs_without_skill: "Without Rumelt/Lafley/Binet gates, sprawling wish-list plans pass; with them, missing diagnosis, 0 exclusions, and mismatched KPIs FAIL."

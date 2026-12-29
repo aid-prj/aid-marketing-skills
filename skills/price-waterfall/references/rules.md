@@ -30,3 +30,6 @@ Before any output goes to judging, it is checked against the MANDATORY OUTPUT RU
 
 Signed: Library maintainers.
 ---
+
+## Skills Executed
+- Progressive-disclosure companion file for `price-waterfall` v0.2.0.

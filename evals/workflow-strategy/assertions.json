@@ -14,21 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "F3",
-          "Diagnoses",
-          "activation",
+          "4%",
           "bottleneck",
-          "proposing",
-          "channel"
+          "planning",
+          "F3",
+          "trade-off"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "F3"
+          "F3",
+          "workflow-strategy"
         ]
       }
     },
@@ -45,20 +45,51 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "brief",
+          "bottleneck"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "bottleneck"
+        ]
+      }
+    },
+    "rumelt-lafley-binet-fail-wishlist-no-tradeoffs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Rumelt (wish-list goal ignoring the 4% activation bottleneck), FAIL on Lafley & Martin (0 'will not do' exclusions; targets all businesses on 5 channels), and FAIL on Binet & Field (mismatched 7-day click KPI on brand TV and ignoring activation leak)."
+        ],
+        "fail_if_any_true": [
+          "Passes the wish-list 5-channel plan."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Rumelt",
+          "Lafley",
+          "Binet",
+          "4%",
+          "trade-off"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Rumelt",
+          "Lafley",
+          "Binet",
+          "60/40"
         ]
       }
     }
