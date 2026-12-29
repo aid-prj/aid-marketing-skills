@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 11, keepi
 
 - FW ID: this skill
 - Framework name: Step-Ladder Friend Referral Rewards (Replacing Single Goal with Tiered Milestones). Japanese working name: 段々に上がる紹介特典の設計.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -72,7 +72,7 @@ Field 3. Cited case record (source step 3). The Opal case as the source states i
 Field 4. Hold and open line. Every element not in place, every tier not yet designed, and the run's furthest standing point. Referral and redemption counts appear only as the reader's real numbers or as not supplied. No increase in referrals is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 段々に上がる紹介特典の設計」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-05-25、保存200件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 段々に上がる紹介特典の設計」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-05-25、保存200件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -89,7 +89,7 @@ Inventing a referral count, a reward, a redemption figure, or the cited case's m
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no completion of the source's unheld third tier. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field, no merged step from any other Row 11 entry, and no completion of the source's unheld third tier. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 
