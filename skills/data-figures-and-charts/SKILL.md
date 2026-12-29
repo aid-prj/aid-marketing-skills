@@ -1,5 +1,6 @@
 ---
 name: data-figures-and-charts
+version: "0.1.0"
 legacy_id: data-figures-and-charts
 description: "Specify one chart or data figure from supplied numbers: chart type, axes, scales, labels and honesty rules. Use before a figure is drawn. To audit an existing graph, use graphical-perception."
 ---
@@ -8,7 +9,7 @@ description: "Specify one chart or data figure from supplied numbers: chart type
 
 ## F1 Header block
 
-Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.2.4 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the AID Skills Map v0.3, Part A, skill 8 entry only (AID-original) | Master template of record: Framework Study Master v1.4.
+Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.0 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the AID Skills Map v0.3, Part A, skill 8 entry only (AID-original) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one figure specification at F3. The Master limits this skill to specifying figures and charts: the data, the chart type, the axes, the scales, the labels, and the honesty rules. This skill does NOT render images; rendering belongs to the reader's own charting or layout route, which follows the specification exactly. The Master's own scope statement stands: a book's own figure may be used only under the R5 conditions (primary text held, one figure per article, cropped to the figure, credited with author, title and page, never as cover art), and this skill's own charts are built from the run's data, never copied from a book. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this skill's scope. There is no other addition layer in this skill.
 
