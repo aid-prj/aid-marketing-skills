@@ -7,16 +7,16 @@ description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trus
 # Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate)
 
 ## F1 Header block
-Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries targeting Japanese corporate marketers.
+Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries targeting Japanese corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese Web Page UX and Trust Simulation Report at F3 (page intake and desktop/mobile evidence lock, 5-second first-impression trust check, 4-persona skeptical Japanese corporate marketer walkthrough, 6-dimension 30-point rubric score, friction and red-flag ledger, prioritized root-cause fixes, and pass/fail disposition). It is strictly model-agnostic and tool-agnostic: it evaluates rendered screenshots, live HTML/copy, or wireframes from any web platform or CMS without naming or requiring any vendor tool or AI model. It does not replace real user analytics after launch and does not fabricate test telemetry. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
-  1. `six-reader-decisions-check` (live AID skill): structured reader decision-point verification (attention, comprehension, trust, relevance, friction, action).
-  2. `landing-page-conversion-diagnosis` and `landing-page-section-blueprint` (live AID skills): above-the-fold clarity, single-CTA hierarchy, objection handling, and friction removal.
-  3. `jp-owned-media-design-system` (companion AID design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), `#111111` ink discipline, and 100% Japanese UI chrome.
-  4. `publishing-qa` (live AID skill): pre-release completeness gate.
-- Evidence labels: `[SUPPLIED]` the submitted page URL/HTML, desktop (1366x768 or 1440x900) and mobile (375px) screenshots, copy, and interactive flows; `[AID]` the 4-persona Japanese corporate marketer simulation rubric and `>= 27/30` quality bar in this skill.
+  1. `six-reader-decisions-check` (live the library skill): structured reader decision-point verification (attention, comprehension, trust, relevance, friction, action).
+  2. `landing-page-conversion-diagnosis` and `landing-page-section-blueprint` (live the library skills): above-the-fold clarity, single-CTA hierarchy, objection handling, and friction removal.
+  3. `jp-owned-media-design-system` (companion the library design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), `#111111` ink discipline, and 100% Japanese UI chrome.
+  4. `publishing-qa` (live the library skill): pre-release completeness gate.
+- Evidence labels: `[SUPPLIED]` the submitted page URL/HTML, desktop (1366x768 or 1440x900) and mobile (375px) screenshots, copy, and interactive flows; `[Local]` the 4-persona Japanese corporate marketer simulation rubric and `>= 27/30` quality bar in this skill.
 - If desktop or mobile visual evidence is missing, mark the missing viewport as "not supplied" (in Japanese reader text: 材料なし) and cap the disposition at `HOLD / INCOMPLETE` rather than guessing layout quality.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -66,7 +66,7 @@ Field 7. Pass/fail disposition:
   4. **Primary pass/fail bar:** at least 3 of 4 personas (target 4/4) answer `YES, I would trust this hub and try a skill`, with zero `CRITICAL` red flags.
 - Output exact disposition: `PASS (launch-ready)`, `FIX AND RE-SIMULATE` (scores `< 27/30` or any condition unmet), or `HOLD (missing viewport evidence)`.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -75,7 +75,7 @@ Credit: AID
 - 6-dimension 30-point rubric scored with concrete page evidence; `>= 27/30`, zero `< 4/5`, at least three `5/5`, and primary trial-intent bar enforced strictly.
 - Zero grade inflation: a 22/30 or 24/30 page MUST return `FIX AND RE-SIMULATE`, never a soft pass.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not modify live production websites or CSS directly.
@@ -93,7 +93,7 @@ No extra personas beyond the locked 4, no soft-pass exceptions below `27/30`, no
 - D5: Leaking AI model/vendor names, em dashes, or internal IDs into the report.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 root-cause fixes before re-testing) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 root-cause fixes before re-testing) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.

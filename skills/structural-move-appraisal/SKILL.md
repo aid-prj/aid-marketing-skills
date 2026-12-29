@@ -9,8 +9,8 @@ description: "Judge whether one planned move would change an industry's five for
 ## Header block (F1)
 - **FW ID**: structural-move-appraisal
 - **Framework name**: Five Forces as Strategy (Strategy Core). Runtime name: five-forces-as-strategy (Structural move appraisal).
-- **Author credit (exact form prescribed by the Master)**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E. This is an AID structural-appraisal application, not a new Porter framework.
-- **Skill version**: v0.7 (2026-12-20, AID rebuild build under an AID decision of 2026-12-20 that AID does all secondary model tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 - custody record at the end of this file).
+- **Author credit (exact form prescribed by the Master)**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E. This is a library structural-appraisal application, not a new Porter framework.
+- **Skill version**: v0.7 (2026-12-20, the library rebuild build under a library decision of 2026-12-20 that the library does all secondary model tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 - custody record at the end of this file).
 - **Master**: Master v1.3 (2026-12-19).
 - **Status**: BUILT, UNTESTED. Fidelity self-check passed by the builder (record in the sweep log below). Quality judging has not run on this version.
 - **Job (one line)**: Given a dated industry diagnosis and a specified move, appraise how that move could change structural pressures and the focal firm's retained margin relative to current policy.
@@ -18,7 +18,7 @@ description: "Judge whether one planned move would change an industry's five for
 ## Source pin and evidence labels (F2)
 - **Pinned source**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E; English; no translation used. The exact 19-page reprint PDF the Master pins (IBM-hosted) is (Porter-2008-The-Five-Competitive-Forces-That-Shape-Strategy-HBR.pdf, 420,255 bytes; verified 2026-12-20 by pdfinfo page count and pdftotext read of the title page, reprint number and closing pages - see source-audit-2026-12-20.md).
 - **Locators** use the reprint's printed footer numbers. Printed p.14 is the 15th PDF page; printed pp.11–16 correspond to PDF pages 12–17. Do not confuse these with the magazine edition's page numbers.
-- **Evidence labels**: [A] author statement; [C] author-reported case; [I] analyst inference; [P] provisional or pending source pointer; [AID] AID design or policy. Absent evidence is written “author does not say” (about the source) or “not supplied” (about a case), never filled in.
+- **Evidence labels**: [A] author statement; [C] author-reported case; [I] analyst inference; [P] provisional or pending source pointer; [Local] the library design or policy. Absent evidence is written “author does not say” (about the source) or “not supplied” (about a case), never filled in.
 - Every sourced rule carries its locator. Verbatim quotations are at most 15 words and are verified against the held PDF before use (Gate 1 record in the sweep log).
 
 ## Master settlement (sequenced step 1, recorded before the build)
@@ -44,17 +44,17 @@ Before producing any final recommendation, diagnosis, or commitment with **Five 
 ## MANDATORY OUTPUT RULES (F3) - the Master's output specification, verbatim
 Master Part 2, Finished output (field table and blank template, word for word):
 
-[AID] Field | Type | Allowed unknowns | Dependencies | Next decision supported | Tag
-[AID] Boundary | product/service, geography, date, cycle | geography may branch; final scope cannot be silent | all force records | which business is being decided | AID
-[AID] Force records N/S/B/T/R | driver, evidence, ordinal exposure, economic route | author does not say permitted with hold | boundary and source ledger | which exposure controls | AID
-[AID] Profit bridge P | price/cost/investment hypothesis, no summed force score | ranges and missing quantities explicit | force records and accounts | size relevant stakes | AID
-[AID] Action A | defend/avoid/exploit/reshape, owner, reversible first step | capability unknown produces a branch | controlling exposure and capability | resource choice | AID
-[AID] Reaction/reopen record | affected edges, trigger, measurement date | no assumed response probability | proposed action and P | commit, pilot or hold | AID
-[AID] Blank template: Boundary=author does not say; N=author does not say; S=author does not say; B=author does not say; T=author does not say; R=author does not say; P=author does not say; A=author does not say; reversal observation=author does not say; evidence ledger=author does not say.
+[Local] Field | Type | Allowed unknowns | Dependencies | Next decision supported | Tag
+[Local] Boundary | product/service, geography, date, cycle | geography may branch; final scope cannot be silent | all force records | which business is being decided | the library
+[Local] Force records N/S/B/T/R | driver, evidence, ordinal exposure, economic route | author does not say permitted with hold | boundary and source ledger | which exposure controls | the library
+[Local] Profit bridge P | price/cost/investment hypothesis, no summed force score | ranges and missing quantities explicit | force records and accounts | size relevant stakes | the library
+[Local] Action A | defend/avoid/exploit/reshape, owner, reversible first step | capability unknown produces a branch | controlling exposure and capability | resource choice | the library
+[Local] Reaction/reopen record | affected edges, trigger, measurement date | no assumed response probability | proposed action and P | commit, pilot or hold | the library
+[Local] Blank template: Boundary=author does not say; N=author does not say; S=author does not say; B=author does not say; T=author does not say; R=author does not say; P=author does not say; A=author does not say; reversal observation=author does not say; evidence ledger=author does not say.
 
 Master Part 2, decision trail (word for word):
 
-[AID] Decision trail: every output value carries evidence ID, observation date, boundary, confidence, alternative interpretation and edge ID. Keep interview transcripts and calculations in reasoning notes; deliver the compact chosen option, decisive uncertainty and reopen trigger.
+[Local] Decision trail: every output value carries evidence ID, observation date, boundary, confidence, alternative interpretation and edge ID. Keep interview transcripts and calculations in reasoning notes; deliver the compact chosen option, decisive uncertainty and reopen trigger.
 
 Master Part 2, the minimal valid output and the polished invalid output (word for word; these fix the permitted shape - an output may leave forces honestly unresolved, and may never carry a summed score):
 
@@ -63,22 +63,22 @@ Master Part 2, the minimal valid output and the polished invalid output (word fo
 
 Master Part 13, runtime output rule (word for word):
 
-[AID] Output Boundary; dated evidence-linked N/S/B/T/R with unknowns; P by price/cost/investment route; feasible options and provisional action/hold; response scenarios; decisive uncertainty; next observation and reversal trigger. Preserve source, uncertainty and scope at downstream handoff. Attach fact IDs and locators. Put unsupported ideas under “What would have to be true” with required evidence. No numerical score, ranking contribution or inferred result for unassessed elements.
+[Local] Output Boundary; dated evidence-linked N/S/B/T/R with unknowns; P by price/cost/investment route; feasible options and provisional action/hold; response scenarios; decisive uncertainty; next observation and reversal trigger. Preserve source, uncertainty and scope at downstream handoff. Attach fact IDs and locators. Put unsupported ideas under “What would have to be true” with required evidence. No numerical score, ranking contribution or inferred result for unassessed elements.
 
 The base runtime's return rule, which states the same spec in appraisal form, is carried word for word inside the Runtime section below. Per the base Job: use the diagnosis as input; if disputed, branch on the disputed premise and explain its effect. Do not select a strategy, prescribe rollout or calculate ROI. The Action field is the appraisal's provisional response type toward the controlling exposure (defend / avoid / exploit / reshape, or hold), with owner and a reversible first step; it is not a rollout plan.
 
 ## Elements and edges (Master Parts 3 and 6, verbatim extracts)
 Element rows, Part 3 (word for word):
 
-[I] N | Threat of entry; official published JP term: author does not say; operational JP 新規参入の脅威; false equivalent: number of firms already present | [A] 2008 p.3, “New entrants”; potential competitive arrival | R: present competitors are different actors | [I] Compare actual entrant economics with incumbent economics; record feasible/conditional/unsupported, never a universal entry-barrier score | licensing, scale economics, access terms and plausible entrant resources, dated primary records | [AID] branch on entrant identity; ask which entrant could meet the constraint | [C] specialty coffee, p.3 | constructed N-P: competitor can qualify using leased accredited equipment | constructed N-NM: no entry last year proves entry impossible; history alone omits threat | constructed N-BD: expensive assets with a liquid resale market | [I] infer absent entry from expensive assets alone | mixed tags as shown
-[I] S | Supplier power; official JP: author does not say; operational JP 売り手の交渉力; false equivalent: every supplier's size | [A] 2008 p.6, “higher prices”; upstream value capture | B: the focal industry buys from S and sells to B | [I] Audit replacement time, input-specific alternatives, forward integration and reciprocal dependence; adverse/offset/unknown | contracts, qualified-alternative quotes and transition costs; one-sided sales claims insufficient | [AID] ask for viable alternative; use named quote proxy with lower confidence | [C] PC operating systems, p.6 | constructed S-P: unique assay material cannot be qualified elsewhere before renewal | constructed S-NM: supplier is famous, so contract terms must worsen | constructed S-BD: two providers rely heavily on this purchaser | [I] mark power from concentration without substitution evidence | mixed tags as shown
-[I] B | Buyer power; official JP: author does not say; operational JP 買い手の交渉力; false equivalent: customer satisfaction | [A] 2008 p.7, “forcing down prices”; downstream bargaining | T: alternative function versus negotiating customer | [I] Separate leverage from desire to bargain; record each group's ability, incentive and observed contractual result | purchase concentration, switching work and end-use economics; actual bids preferable | [AID] ask or branch by buyer group; no aggregate average hiding disagreement | [C] owner-operators, pp.12–13 | constructed B-P: one purchaser can credibly make the service internally | constructed B-NM: a vocal small buyer represents all buyer leverage | constructed B-BD: concentrated buyer values uptime more than discount | [I] equate price complaint with demonstrated bargaining power | mixed tags as shown
-[I] T | Threat of substitutes; official JP: author does not say; operational JP 代替品の脅威; false equivalent: another brand of the same offer | [A] 2008 p.8, “similar function”; alternative means | R: same-industry offer versus a different way to accomplish the use | [I] Describe task, alternative, total switching effort and performance; actionable/conditional/unknown | customer task observation and comparable delivered price/performance, including doing without | [AID] branch on use; decline numerical ceiling without comparable evidence | [C] remote conferencing versus travel, p.8 | constructed T-P: sensor monitoring replaces periodic manual inspection | constructed T-NM: a renamed incumbent service is counted as substitution | constructed T-BD: alternative works only for nonregulated jobs | [I] infer usable substitution from technical availability alone | mixed tags as shown
-[I] R | Rivalry; official JP: author does not say; operational JP 既存競合間の競争; false equivalent: all competition for value | [A] 2008 p.9, “price discounting”; incumbent competitive conduct | N: potential arrival is separate | [I] Observe actual response basis, capacity constraints and exit options; distinguish price matching from differentiated service; no fixed high threshold | dated bids, capacity/exit records and comparable terms; announcements alone weak | [AID] ask for response records; preserve competing explanations | [C] heavy trucks, p.12 | constructed R-P: spare capacity leads to repeated comparable bid matching | constructed R-NM: many logos prove destructive price rivalry | constructed R-BD: rivals serve distinct needs at different prices | [I] equate all active rivalry with lower profit | mixed tags as shown
+[I] N | Threat of entry; official published JP term: author does not say; operational JP 新規参入の脅威; false equivalent: number of firms already present | [A] 2008 p.3, “New entrants”; potential competitive arrival | R: present competitors are different actors | [I] Compare actual entrant economics with incumbent economics; record feasible/conditional/unsupported, never a universal entry-barrier score | licensing, scale economics, access terms and plausible entrant resources, dated primary records | [Local] branch on entrant identity; ask which entrant could meet the constraint | [C] specialty coffee, p.3 | constructed N-P: competitor can qualify using leased accredited equipment | constructed N-NM: no entry last year proves entry impossible; history alone omits threat | constructed N-BD: expensive assets with a liquid resale market | [I] infer absent entry from expensive assets alone | mixed tags as shown
+[I] S | Supplier power; official JP: author does not say; operational JP 売り手の交渉力; false equivalent: every supplier's size | [A] 2008 p.6, “higher prices”; upstream value capture | B: the focal industry buys from S and sells to B | [I] Audit replacement time, input-specific alternatives, forward integration and reciprocal dependence; adverse/offset/unknown | contracts, qualified-alternative quotes and transition costs; one-sided sales claims insufficient | [Local] ask for viable alternative; use named quote proxy with lower confidence | [C] PC operating systems, p.6 | constructed S-P: unique assay material cannot be qualified elsewhere before renewal | constructed S-NM: supplier is famous, so contract terms must worsen | constructed S-BD: two providers rely heavily on this purchaser | [I] mark power from concentration without substitution evidence | mixed tags as shown
+[I] B | Buyer power; official JP: author does not say; operational JP 買い手の交渉力; false equivalent: customer satisfaction | [A] 2008 p.7, “forcing down prices”; downstream bargaining | T: alternative function versus negotiating customer | [I] Separate leverage from desire to bargain; record each group's ability, incentive and observed contractual result | purchase concentration, switching work and end-use economics; actual bids preferable | [Local] ask or branch by buyer group; no aggregate average hiding disagreement | [C] owner-operators, pp.12–13 | constructed B-P: one purchaser can credibly make the service internally | constructed B-NM: a vocal small buyer represents all buyer leverage | constructed B-BD: concentrated buyer values uptime more than discount | [I] equate price complaint with demonstrated bargaining power | mixed tags as shown
+[I] T | Threat of substitutes; official JP: author does not say; operational JP 代替品の脅威; false equivalent: another brand of the same offer | [A] 2008 p.8, “similar function”; alternative means | R: same-industry offer versus a different way to accomplish the use | [I] Describe task, alternative, total switching effort and performance; actionable/conditional/unknown | customer task observation and comparable delivered price/performance, including doing without | [Local] branch on use; decline numerical ceiling without comparable evidence | [C] remote conferencing versus travel, p.8 | constructed T-P: sensor monitoring replaces periodic manual inspection | constructed T-NM: a renamed incumbent service is counted as substitution | constructed T-BD: alternative works only for nonregulated jobs | [I] infer usable substitution from technical availability alone | mixed tags as shown
+[I] R | Rivalry; official JP: author does not say; operational JP 既存競合間の競争; false equivalent: all competition for value | [A] 2008 p.9, “price discounting”; incumbent competitive conduct | N: potential arrival is separate | [I] Observe actual response basis, capacity constraints and exit options; distinguish price matching from differentiated service; no fixed high threshold | dated bids, capacity/exit records and comparable terms; announcements alone weak | [Local] ask for response records; preserve competing explanations | [C] heavy trucks, p.12 | constructed R-P: spare capacity leads to repeated comparable bid matching | constructed R-NM: many logos prove destructive price rivalry | constructed R-BD: rivals serve distinct needs at different prices | [I] equate all active rivalry with lower profit | mixed tags as shown
 
 Quantitative spine, Part 3 (word for word):
 
-[AID] Quantitative Spine: the framework does not compute a force total. [A] Contextual ratio in canonical 2008 p.5 exhibit: EBIT / (average invested capital less excess cash); quotation “earnings before interest and taxes”. [AID] This historical accounting exhibit is not treated as a predictive equation.
+[Local] Quantitative Spine: the framework does not compute a force total. [A] Contextual ratio in canonical 2008 p.5 exhibit: EBIT / (average invested capital less excess cash); quotation “earnings before interest and taxes”. [Local] This historical accounting exhibit is not treated as a predictive equation.
 
 The three v0.2 edges that bind this line, Part 6.1 (word for word). E0 is the non-force mediation lock: industry growth rate, technology, government and complements act on returns only through the five forces, never as sixth forces. E9-v0.2 is read subject to settlement ruling 2 above (its locator is corrected to printed p.14 and its threshold wording is superseded by A-S5):
 
@@ -92,26 +92,26 @@ Non-links, Part 6.4 (word for word):
 
 Handoff discipline, Part 10 (word for word):
 
-[AID] Bound-by-Edges: a downstream price or channel change reopens E4/E5/E6; input redesign reopens E3/E7; material strategic expansion reopens E8 and any changed boundary. Preserve source, uncertainty and valid scope with every handed field; no stripped “high attractiveness” label is a valid handoff.
+[Local] Bound-by-Edges: a downstream price or channel change reopens E4/E5/E6; input redesign reopens E3/E7; material strategic expansion reopens E8 and any changed boundary. Preserve source, uncertainty and valid scope with every handed field; no stripped “high attractiveness” label is a valid handoff.
 
 ## Mandatory self-check list (F4) - verbatim, complete, in the Master's order
 Invariants V1–V6, Master Part 6.3 (word for word):
 
-[AID] V1: Is every force tied to the same explicit industry and period?
-[AID] V2: Are potential entrants, current rivals, buyers, suppliers and alternate methods distinguished without double-counting unsupported mechanisms?
-[AID] V3: Does the selected action address a controlling exposure and carry a capability check?
-[AID] V4: Does P identify price, cost or investment routes without a summed force score?
-[AID] V5: Are anticipated reactions, alternative explanations and one reversal observation visible?
-[AID] V6: Are conditional judgments and unverified quantities still marked uncertain at handoff?
+[Local] V1: Is every force tied to the same explicit industry and period?
+[Local] V2: Are potential entrants, current rivals, buyers, suppliers and alternate methods distinguished without double-counting unsupported mechanisms?
+[Local] V3: Does the selected action address a controlling exposure and carry a capability check?
+[Local] V4: Does P identify price, cost or investment routes without a summed force score?
+[Local] V5: Are anticipated reactions, alternative explanations and one reversal observation visible?
+[Local] V6: Are conditional judgments and unverified quantities still marked uncertain at handoff?
 
 Release checks, Master Part 13.1 (word for word):
 
 | Yes/no check | Yes requires | If no or unknown |
-| [AID] Scope, V1/E9-v0.2 | All force records share explicit boundary/date; material structural divergence reviewed | Split/recheck scope or hold |
-| [AID] Classification, V2/E0-v0.2 | Actors differentiated and context factors routed through five forces | Repair classification/path; no sixth force |
-| [AID] Economics, V4/E1–E7 | Named price/cost/investment routes and conditions; no summed force score | Remove score/unsupported magnitude and request economics |
-| [AID] Action, V3/V5/E8 | Capability, response alternatives and reversal observation stated | Reopen affected paths; branch or withhold commitment |
-| [AID] Evidence, V6/claim gate | Every factual claim traceable, unknowns retained, teaching exclusions enforced | Withdraw unsupported fact/score, state required evidence and keep output provisional |
+| [Local] Scope, V1/E9-v0.2 | All force records share explicit boundary/date; material structural divergence reviewed | Split/recheck scope or hold |
+| [Local] Classification, V2/E0-v0.2 | Actors differentiated and context factors routed through five forces | Repair classification/path; no sixth force |
+| [Local] Economics, V4/E1–E7 | Named price/cost/investment routes and conditions; no summed force score | Remove score/unsupported magnitude and request economics |
+| [Local] Action, V3/V5/E8 | Capability, response alternatives and reversal observation stated | Reopen affected paths; branch or withhold commitment |
+| [Local] Evidence, V6/claim gate | Every factual claim traceable, unknowns retained, teaching exclusions enforced | Withdraw unsupported fact/score, state required evidence and keep output provisional |
 
 The base runtime's closing check, the same list in runtime form, is carried word for word at the end of the Runtime section. This list is run at the end of every output (F9). Nothing may be added to it and nothing dropped.
 
@@ -143,11 +143,11 @@ Before answering, check: same comparator/scope/period; each material path tracea
 ## Rule reference and provenance (carried in full from v0.4, word for word)
 
 Rule reference and provenance - not extra cases
-Framework credit: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” HBR January 2008, R0801E. This is an AID structural-appraisal application, not a new Porter framework. Primary reprint: printed footer p.6 is PDF page 7; p.14 is PDF page 15. Source-derived support is distinct from an AID workflow and from practical efficacy.
+Framework credit: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” HBR January 2008, R0801E. This is a library structural-appraisal application, not a new Porter framework. Primary reprint: printed footer p.6 is PDF page 7; p.14 is PDF page 15. Source-derived support is distinct from a library workflow and from practical efficacy.
 Source capsule [A]: input-cost pressure harms margins when recovery is limited (p.6); reciprocal dependence and switching costs moderate supplier leverage, and buyer leverage differs from price sensitivity (pp.6–8). Competitive pressures affect prices, costs and investment; different rivalry bases have different economics (pp.6,8–9). Context factors work through the forces (pp.10–11). Shaping can redistribute value or enlarge the pool, provoke adverse feedback, and leave capture to bargaining (pp.14–16). Large differences in any force together with differences beyond it suggest, rather than require, distinct industries (p.14). These are paraphrases; no source illustration is reproduced.
-Rebuild source [I/AID]: Exact v1.2 Master, observed revision AIABs580sXmZAFrZ579riAfG-zxhMNAzpqZjofSCbsZbmWDP5ElUQ0aD4ciLiZ9ob8R4VarD67SYcwx8k1b4MqOXrg6F2Q4v5diG8JS_Cw4. Operative recovery uses source/element/mechanism and non-case operating records in Tab 1, especially M1/M3, E3/E4/E6/E8 and V2/V4–V6; Strategy precision revision v0.2 (t.q4dfec5cpyhg), A-S1/A-S4–6 and H1–3/H5–6; case-free P1/P2 correction for pagination and nonexclusive mechanisms. H4’s strategy-choice obligation is outside this job. Superseded E9 counts/automatic split and any unsupported old E7 association are not operative.
-Preserved repair [I/AID]: v0.2.1 active Rule reference and exact independent R1 applied-delta ruling. E7’s either-side activation, combined state, unchanged baseline, non-firing and unknown branches are preserved. E9’s conjunction, tentative status and printed p.14 locator are preserved. The receipt supports that earlier delta, not this rebuild’s performance or a new independent acceptance.
-AID design map: step 1 narrows H1/H2 to a fixed supplied move and comparator; steps 2–3 adapt H2/H3, M1/M3 and E8 to changed-driver and reciprocal-response appraisal. Steps 4–6 operationalize the Master’s price/cost/investment bridge, capability/cost dependencies and industry-versus-firm safeguard with a payment/service reconciliation. This reconciliation is an AID accounting safeguard, not a Porter equation. Step 7 adapts H6 to a reversal observation without choosing another strategy. Output categories, missing-data requests and checks are AID policy. The primary supports their economic motivation, not a measured universal causal effect.
+Rebuild source [I/the library]: Exact v1.2 Master, observed revision AIABs580sXmZAFrZ579riAfG-zxhMNAzpqZjofSCbsZbmWDP5ElUQ0aD4ciLiZ9ob8R4VarD67SYcwx8k1b4MqOXrg6F2Q4v5diG8JS_Cw4. Operative recovery uses source/element/mechanism and non-case operating records in Tab 1, especially M1/M3, E3/E4/E6/E8 and V2/V4–V6; Strategy precision revision v0.2 (t.q4dfec5cpyhg), A-S1/A-S4–6 and H1–3/H5–6; case-free P1/P2 correction for pagination and nonexclusive mechanisms. H4’s strategy-choice obligation is outside this job. Superseded E9 counts/automatic split and any unsupported old E7 association are not operative.
+Preserved repair [I/the library]: v0.2.1 active Rule reference and exact independent R1 applied-delta ruling. E7’s either-side activation, combined state, unchanged baseline, non-firing and unknown branches are preserved. E9’s conjunction, tentative status and printed p.14 locator are preserved. The receipt supports that earlier delta, not this rebuild’s performance or a new independent acceptance.
+The library design map: step 1 narrows H1/H2 to a fixed supplied move and comparator; steps 2–3 adapt H2/H3, M1/M3 and E8 to changed-driver and reciprocal-response appraisal. Steps 4–6 operationalize the Master’s price/cost/investment bridge, capability/cost dependencies and industry-versus-firm safeguard with a payment/service reconciliation. This reconciliation is a library accounting safeguard, not a Porter equation. Step 7 adapts H6 to a reversal observation without choosing another strategy. Output categories, missing-data requests and checks are the library policy. The primary supports their economic motivation, not a measured universal causal effect.
 Owner boundary: Full tie correction, approved 16 December 2026 governs. This is the one core-20 Master rebuild, prepared after reported parity, without using prior case outputs, scores or judge reasoning as design input. The older parity-completes disposition is superseded. A future single retest uses three entirely fresh cases and internal reviewer alone; another parity eliminates, only a substantive win ships, and a loss routes via another reader to internal reviewer before changes. No run or judging is authorized in this preparation.
 Packaging: case-free by explicit owner instruction, so no worked pair or prior fixture is embedded. The Master and all earlier artifacts remain intact. This document and a separate fresh public-evidence packet/rubric are private Working preparation only. No model execution, external transfer, internal reviewer, publication, scheduling, ACL change, Index edit or final filing is performed. Static source alignment and readback do not establish lift or completeness.
 
@@ -183,8 +183,8 @@ The Master's Part 12 test pack (P00–P11, R01–R16) runs against this skill un
 - v0.5 is a new version saved as a new Doc beside v0.4; v0.4 and the Master are untouched; the Master Index is not edited.
 - What changed from v0.4: the Master settlement is recorded (E9 correction made explicit with its corrected locator); the Master's output specification (Part 2 and Part 13) and self-check list (Part 6.3 and Part 13.1) are carried verbatim in dedicated F3/F4 sections; the element rows and the E0/E6/E9 edges are carried verbatim; exclusions are named in F5; the reader-layer order, the internal self-check gate and the test hooks are stated as F8/F9/F10; the sweep log is added. The v0.4 Runtime, its Rule reference and provenance, and its plain-explanation rule and check are carried in full, word for word. Nothing was removed, condensed or rewritten.
 
-Plain-explanation output rule (AID) - added in v0.4, 2026-12-19
-Every output of this skill ends with a plain-explanation block (AID), placed after the full framework output, never instead of it:
+Plain-explanation output rule (the library) - added in v0.4, 2026-12-19
+Every output of this skill ends with a plain-explanation block (the library), placed after the full framework output, never instead of it:
 - 結論 (one sentence): what to do.
 - なぜ (2 to 3 sentences): the real cause, in everyday words.
 - 次にやること (up to 3 concrete actions, this week).
@@ -192,19 +192,19 @@ Every output of this skill ends with a plain-explanation block (AID), placed aft
 No unexplained jargon. If a term is needed, explain it once in plain words. The block must say the same thing as the framework output: no new claims, no softening of the result.
 
 
-Plain-explanation check (AID) - added in v0.4, 2026-12-19
-Plain-explanation check (AID): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
+Plain-explanation check (the library) - added in v0.4, 2026-12-19
+Plain-explanation check (the library): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
 ---
 
 ## Version note (2026-12-27)
-- v0.7.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.7.1 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `structural-move-appraisal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Five Forces as Strategy / 戦略としてのファイブフォース
 - **Subject:** Strategy
 - **Core question:** Would this move leave us with more money?
@@ -213,7 +213,7 @@ A run of `structural-move-appraisal` is **NOT complete** until the filled framew
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -221,7 +221,7 @@ A run of `structural-move-appraisal` is **NOT complete** until the filled framew
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

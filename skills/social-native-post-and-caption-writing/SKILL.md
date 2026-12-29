@@ -7,17 +7,17 @@ description: "Strictly model-agnostic, tool-agnostic Japanese corporate social c
 # Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)
 
 ## F1 Header block
-Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
+Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
 Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `japanese-x-channel` (single X cut-downs from a Note article), `ai-output-quality-and-voice-control` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
+- Basis: [Local] the library Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
 - Practitioner evidence addressed:
   1. Single posts can read smoothly while a full week of posts repeats the same opening pattern (such as consecutive `〜していますか？` hooks), creating unmistakable "AIっぽさ" across the feed.
   2. AI drafts frequently preserve numbers accurately while inventing impressions, feelings, or examples the writer never stated ("数字は全部合っていたのに、言っていない感想が足されていた").
   3. Skipping first-hand facts and a human voice pass produces "誰の投稿でもない文章" that readers scroll past.
 - Canonical downstream QA chain (fixed order): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. Company-level voice standards come upstream from `ai-output-quality-and-voice-control`. If that upstream skill is not present in the working tree, use the voice reference samples supplied in Field 1 and mark the upstream standard as not supplied; do not invent a substitute. Land the change that adds `ai-output-quality-and-voice-control` before or together with this skill so the slug resolves.
-- Evidence labels (working record only): [SUPPLIED] writer's first-hand facts, approved source article, voice reference samples, Brand Holotype Model positioning; [AID] platform constraints, series variation caps, and audit rubric.
+- Evidence labels (working record only): [SUPPLIED] writer's first-hand facts, approved source article, voice reference samples, Brand Holotype Model positioning; [Local] platform constraints, series variation caps, and audit rubric.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -72,7 +72,7 @@ Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
 - Chain C6 Stage 9 queue handoff: take the weekly slot plan from `weekly-social-content-loop`, and after Owner approval route the cleared copy to `scheduled-queue-qa` (post-owner-approval scheduling gate).
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
+`Source: Library maintainers Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -115,10 +115,10 @@ Credit line (verbatim at bottom of working record):
 - T3 (Note promo set test): supply one approved Japanese Note article; confirm distinct native outputs for Threads, Instagram, LinkedIn, and a 4-post X thread.
 
 ## F11 No leakage
-- Strip all internal working tags (`[SUPPLIED]`, `[AID]`, `材料なし`, `【要確認】`, pattern codes) from delivered client copy sheets unless the client explicitly asks for an editorial audit view.
+- Strip all internal working tags (`[SUPPLIED]`, `[Local]`, `材料なし`, `【要確認】`, pattern codes) from delivered client copy sheets unless the client explicitly asks for an editorial audit view.
 
 ## F12 Custody
-- Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`.
+- Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`.
 
 ## Procedure
 1. **Collect Primary Facts (3-4 questions max):** Build Field 1 Fact Sheet from the marketer's lived experience or approved source asset; lock the Zero-Added-Opinions boundary.
