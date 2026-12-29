@@ -7,7 +7,7 @@ description: "Configure and audit domain authentication (SPF, DKIM, DMARC), Japa
 # B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox)
 
 ## F1 Header block
-Skill: B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-deliverability-and-compliance-ja | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch and periodic technical deliverability, DNS authentication, Japanese legal compliance, and corporate-inbox placement verification for B2B newsletters.
+Skill: B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-deliverability-and-compliance-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch and periodic technical deliverability, DNS authentication, Japanese legal compliance, and corporate-inbox placement verification for B2B newsletters.
 Scope statement: this skill produces only the seven-field Deliverability and Compliance Verification Record defined at F3. It verifies SPF, DKIM, DMARC alignment, Japan's Act on Regulation of Transmission of Specified Electronic Mail (`特定電子メール法`) and APPI (`個人情報保護法`) disclosures, one-click unsubscribe mechanics, and a mandatory 3-address Japanese corporate-inbox placement test before any public signup link is exposed. It is strictly model-agnostic, platform-agnostic, and tool-agnostic: it never locks to a single email service provider or AI vendor, and never claims a DNS record or inbox test passed without observed evidence.
 
 ## F2 Source pin and evidence discipline
@@ -82,7 +82,7 @@ Gate rule:
 - **HOLD** if any DNS record is unverified, any legal item is missing, or any of the 3 corporate test inboxes landed in spam/quarantine or was not tested.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: the library
+- Author credit: Library maintainers
 - Handoff targets: `consent-first-lead-capture-and-onboarding-ja` (opt-in form and welcome flow), `b2b-newsletter-writing-and-subject-line-ja` (issue copy), `owned-media-list-hygiene-and-kill-audit-ja` (ongoing list health).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->

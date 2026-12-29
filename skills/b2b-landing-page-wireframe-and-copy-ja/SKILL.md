@@ -7,7 +7,7 @@ description: "Architect and write conversion-ready wireframes and Japanese copy 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
 ## F1 Header block
-Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: the library | Skill version: v1.0.2 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
+Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
 Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
 
 ## F2 Source pin and evidence discipline
@@ -103,7 +103,7 @@ Gate rule:
 - **HOLD** if any dimension < 4, if multiple competing CTAs appear anywhere on the page (hero, body, or close), if the reusable next-time template is missing or is only a filled example, if proof is fabricated or missing, or if NDA guidance is absent.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: the library
+- Author credit: Library maintainers
 - Handoff targets: `jp-owned-media-design-system` (typography & color tokens), `responsive-theme-customization-and-a11y-ja` (CSS implementation & WCAG AA), `landing-page-cro-and-design-qa-ja` (7-layer CRO & design-taste QA), `web-page-ux-and-trust-simulator-ja` (4-persona trust simulation).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
