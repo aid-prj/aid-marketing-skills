@@ -1,0 +1,3 @@
+## Changelog
+- v1.0.1 (2026-12-29): Added `## Required Evidence Inputs` (current channels and owned assets, dated platform facts with the 30-day fee rule, operator capacity and send approver, owner platform policy) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X1 for the C18 Stage 1 platform and role decision.
+- v1.0.0 (2026-12-28): Initial release. Role Split Audit, 6-Axis Evaluation Matrix, Phased Rollout and Launch Trigger Gate, Kill / Rollback Criteria, and the A4 1枚 Japanese Decision Sheet, closing the owned-media platform selection gap.

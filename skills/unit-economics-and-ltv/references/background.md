@@ -1,0 +1,2 @@
+## F2 Source pin
+Pin: Skok, "SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters" and "SaaS Metrics 2.0 - Detailed Definitions", forEntrepreneurs (primary: formulae, both guidelines with their conditions and context, HubSpot case), held as quoted in source-gate-v2.md; the four image formulae cross-checked there against three independent witnesses. Labels: [A] Skok primary, [Local] local design. Absent evidence: "not supplied".
