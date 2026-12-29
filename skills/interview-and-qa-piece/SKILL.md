@@ -1,5 +1,6 @@
 ---
 name: interview-and-qa-piece
+version: "0.1.0"
 legacy_id: SK-W33
 description: "Turn a real exchange into an interview or Q&A without changing what was said, or prepare the questions. Use for interviews with owners, customers or experts."
 ---
@@ -7,7 +8,7 @@ description: "Turn a real exchange into an interview or Q&A without changing wha
 # Interview and Q&A Pieces
 
 ## F1 Header block
-FW ID: SK-W33 | Framework: Interview and Q&A pieces | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W33 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W33 | Framework: Interview and Q&A pieces | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W33 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field interview check at F3 (exchange intake, answer inventory, verdict per pair and form verdict, the piece or the question set, fidelity check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: SK-W23 Case studies writes from a case record; SK-W32 Opinion essays argues a position; this skill produces an interview or Q&A piece from an actual exchange (questions asked, answers given), or from a supplied answer record when no live exchange exists. This skill never invents an answer, a quote, or an interviewee, and it does not publish anything.
 
 ## F2 Source pin
