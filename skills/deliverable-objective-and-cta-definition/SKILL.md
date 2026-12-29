@@ -7,7 +7,7 @@ description: "Universal pre-draft gate that runs before outlining or drafting an
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)
 
 ## F1 Header block
-Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
+Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
 Scope statement: this skill produces only the Locked Deliverable Objective and CTA Brief at F3. It runs before outlining and drafting. Its locked brief feeds the outlining and drafting skills, and it feeds `cta-achievement-reader-test` at the end of the chain, which tests the finished draft against the locked Target CTA with a hard bar of at least 9 of 10 `ACHIEVED` verdicts. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Strategy and Funnel Stage, Deliverable Type and Channel Slot, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -74,7 +74,7 @@ Field rules:
 5. **Anti-Goals / Out-of-Scope CTAs:** at least one entry. Include every rejected additional CTA.
 6. The brief is locked once issued. A change to the Target Reader, strategy, funnel stage, or Target CTA creates a new dated version of the brief, and any draft built on the old brief must be re-tested by `cta-achievement-reader-test`.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -107,7 +107,7 @@ Only the Locked Deliverable Objective and CTA Brief at F3, in the F8 order. No e
 - D5: Embedding a brand name, tagline, vendor or model name, internal path, em dash, or horizontal bar.
 
 ## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Locked Deliverable Objective and CTA Brief with its five fields and handoff block, ending with `Credit: AID`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the drafter. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain summary (at most 2 numbers), (2) the Locked Deliverable Objective and CTA Brief with its five fields and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the drafter. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
@@ -122,7 +122,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the locked field names and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills` at `skills/deliverable-objective-and-cta-definition/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/deliverable-objective-and-cta-definition/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. On any missing, generic, or unconfirmed required input, return `HOLD: Research Required` and stop.

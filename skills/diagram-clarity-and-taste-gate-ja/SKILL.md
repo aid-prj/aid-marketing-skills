@@ -7,16 +7,16 @@ description: "Pre-output clarity, honesty, and visual taste gate for Japanese ma
 # Diagram Clarity and Taste Gate (Japanese Dual-Audience QA)
 
 ## F1 Header block
-Skill slug: diagram-clarity-and-taste-gate-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
+Skill slug: diagram-clarity-and-taste-gate-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
 Scope statement: this skill produces only the seven-field Diagram Clarity and Taste Gate report at F3 (asset intake and style-token lock, semantic pattern and complexity-budget audit, connector and Japanese label-legibility audit, anti-slop visual taste gate, chart honesty and encoding audit, dual-audience paired Markdown twin check, and pass/fix disposition). It is strictly model-agnostic and tool-agnostic: every rule applies to static SVG, PNG, PDF, slide graphics, or HTML diagrams authored in any drawing, charting, or publishing environment without naming or requiring any vendor tool. It does not invent data, does not replace upstream framework analysis, and does not perform statutory legal clearance. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. `cathrynlavery/diagram-design` (MIT License): style-guide gate, semantic-pattern-first selection, universal anti-pattern list, complexity budget (max 9 nodes, max 12 transitions, max 2 accent elements, max 2 annotation callouts), mandatory connector rules, and pre-output taste gate checklist.
-  2. `graphical-perception` (live AID skill): perceptual encoding accuracy (position along common scale over area or angle), honest baselines, and distortion-free labeling.
-  3. `grid-systems` (live AID skill): structural grid alignment, hierarchy, and whitespace discipline.
-  4. `publishing-qa` (live AID skill): final pre-release asset completeness and consistency gate.
-- Evidence labels: `[SUPPLIED]` the submitted diagram asset, source data table, brand color tokens, and paired Markdown twin; `[AID]` Japanese dual-audience readability and honesty rules in this skill.
+  2. `graphical-perception` (live the library skill): perceptual encoding accuracy (position along common scale over area or angle), honest baselines, and distortion-free labeling.
+  3. `grid-systems` (live the library skill): structural grid alignment, hierarchy, and whitespace discipline.
+  4. `publishing-qa` (live the library skill): final pre-release asset completeness and consistency gate.
+- Evidence labels: `[SUPPLIED]` the submitted diagram asset, source data table, brand color tokens, and paired Markdown twin; `[Local]` Japanese dual-audience readability and honesty rules in this skill.
 - Missing source data or missing paired Markdown twin is recorded as "not supplied" (in Japanese reader text: 材料なし) and blocks a PASS verdict until resolved.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -25,7 +25,7 @@ Deliver the seven fields in exact order. Every check must end with an explicit s
 
 Field 1. Asset intake and style-token lock:
 - Record diagram title, target channel (Note article, owned hub, executive deck, or X visual card), canvas aspect ratio, and primary takeaway (one sentence in plain Japanese stating what the reader must understand in 5 seconds).
-- **Style-guide lock:** confirm the diagram uses the active brand palette (for AID deliverables: `#111111` primary ink on clean light paper, at most 1 restrained editorial accent used on no more than 2 elements) rather than unbranded defaults or dark-mode neon glow.
+- **Style-guide lock:** confirm the diagram uses the active brand palette (for the library deliverables: `#111111` primary ink on clean light paper, at most 1 restrained editorial accent used on no more than 2 elements) rather than unbranded defaults or dark-mode neon glow.
 - **No-hidden-disclosure rule:** confirm the default static frame carries every essential fact without requiring hover tooltips, accordions, or click-to-reveal panels (static PNG, PDF, print, and vision AI readers capture only the default frame).
 
 Field 2. Semantic pattern and complexity-budget audit:
@@ -83,7 +83,7 @@ Field 7. Gate score and pass/fix disposition:
 - **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, and zero `BLOCK` flags.
 - Output exact disposition: `PASS (ready to publish)` or `FIX REQUIRED` with an ordered list of exact edits to apply before re-rendering.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -93,7 +93,7 @@ Credit: AID
 - Paired Markdown twin parity and plain-Japanese `alt` text verified.
 - Passing bar `>= 27/30` with zero dimension `< 4/5` and at least three `5/5` enforced strictly.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not fabricate data, benchmarks, or citations for charts.
@@ -111,7 +111,7 @@ No extra decorative elements, no unverified numbers, no vendor tool lock-in, and
 - D5: Passing a diagram scoring `< 27/30` or with any dimension `< 4/5`.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 concrete visual fixes) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 concrete visual fixes) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.
