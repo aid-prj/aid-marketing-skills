@@ -1,7 +1,7 @@
 ---
 name: workflow-media
 legacy_id: WF-05
-description: "Step 5 of the the library campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018."
+description: "Step 5 of the library campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018."
 version: "0.3.4"
 ---
 
@@ -9,7 +9,7 @@ version: "0.3.4"
 
 ## F1 Header block
 
-FW ID: WF-05 | Framework: 05 Media (Agency Workflow, step 5 of 8) | Author credit: the library only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.3 | Master: WF-05 Master v1.2 (settled 2026-12-20; section 2S amended 2026-12-20), basis the WF-05 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-05 | Framework: 05 Media (Agency Workflow, step 5 of 8) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.3 | Master: WF-05 Master v1.2 (settled 2026-12-20; section 2S amended 2026-12-20), basis the WF-05 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one media placement set specified at F3. The Master limits this step to deciding placements from the finished production assets and the plan's channel intent, and handing the set to WF-06 Launch; it defines no new framework, and the media choice method it calls (MT-018, Reach × Efficiency × Effectiveness) is a method this step uses, never a framework it redefines, scores, or restates. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the WF amendments: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill.
 
@@ -25,7 +25,7 @@ Absent evidence is written "not supplied" (in Japanese reader text: まだ決ま
 - Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Workflow: Media** (`workflow-media`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 5 of the the library campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018):
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Media** (`workflow-media`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 5 of the library campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018):
 
 1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
 2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
@@ -51,7 +51,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 [Local] Table=Output specification | Field=Human approval point | Type=the owner approves the placement set before it goes to launch; any placement needing a decision only the owner can make is named here as the owner's | Allowed unknowns=none allowed to pass silently: if no approver is named in the received material, the hand is marked HOLD and returned to the plan step | Dependencies=whole placement set | Next decision=launch receives the set only after this approval
 [Local] Item=Decision trail | Value=Every fact in the placement set traces to the production hand, the plan's channel intent, or the observables as carried, or is marked not supplied. A change to an asset, a channel, or an observable reopens this step; a change to wording alone does not.
 出典行：最後に次の1行をそのまま書く。
-出典：ライブラリ管理者「05 Media」（the library、2026年12月20日）。本スキルはAIDの内製手順であり、外部の著者の理論ではない。
+出典：ライブラリ管理者「05 Media」（ライブラリ、2026年12月20日）。本スキルはライブラリの内製手順であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 The eleven fields are produced in the block's order: Media decision; Exclusions surfaced; Received check; Channel intent and observables carried; Placement set; What each placement must achieve; Media choice check; Cost and effort per placement; What is not placed, and why; Hand to WF-06 Launch; Human approval point. After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.

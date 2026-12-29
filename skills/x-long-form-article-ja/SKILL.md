@@ -7,7 +7,7 @@ description: "Draft and package a native Japanese X long-form Article paired wit
 # X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
+Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
 Scope statement: this skill produces only the seven-field X Long-Form Article + 5-Card Hybrid Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or 5-card carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
