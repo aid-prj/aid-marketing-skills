@@ -1,4 +1,4 @@
-manifest_version: "1.0"
+manifest_version: "2.0"
 run_id: example-profile-header-01
 deliverable:
   id: example-profile-header-01
@@ -26,10 +26,11 @@ research:
   sources:
     - measured live profile page at desktop and mobile widths
 skills_loaded:
-  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "1.0.1"}
-  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0"}
-  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.0.1"}
-  - {name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0"}
+  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: generated-asset-acceptance-check, repository: aid-marketing-skills, version: "1.0.3", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: brand-visual-lock-and-series-consistency, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
 reuse_freshness:
   result: Fresh
 drafts:
@@ -37,6 +38,7 @@ drafts:
 reviewer:
   name: independent-reviewer
   verdict: PASS
+  review_file: records/review_independent.md
 live_surface:
   items:
     - platform: example-profile
@@ -45,6 +47,13 @@ live_surface:
       mobile_screenshot: evidence/live_mobile.png
       measured_visible_area: {desktop: "1440x240 px", mobile: "390x63 px"}
       content_inside_visible_area: true
+visual_design:
+  template_id: header-v1
+  template_path: records/template_header.html
+  tokens_path: records/design_tokens.json
+  token_lint_result: PASS
+  exemplar_comparison_path: records/exemplar_comparison.md
+  exemplar_verdict: PASS
 score_ledger:
   path: ledgers/score_ledger.md
   row_ref: example-article-01
