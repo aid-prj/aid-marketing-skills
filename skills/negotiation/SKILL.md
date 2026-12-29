@@ -1,5 +1,6 @@
 ---
 name: negotiation
+version: "0.1.0"
 legacy_id: SK-B26
 description: "Prepare and record a negotiation: mandate, facts, limits, walk-away point and trades. Use for price, terms or scope talks with a client or supplier."
 ---
@@ -7,7 +8,7 @@ description: "Prepare and record a negotiation: mandate, facts, limits, walk-awa
 # Negotiation
 
 ## F1 Header block
-FW ID: this skill | Framework: Negotiation | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Negotiation | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field negotiation record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as observations, checks, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, and never decides in the framework's place. Boundaries: this skill (in build) owns the sales conversation, this skill (in build) owns its objections, this skill (passed) judges fit before any negotiation is owed. this skill and this skill bind in full.
 
 ## F2 Source pin
