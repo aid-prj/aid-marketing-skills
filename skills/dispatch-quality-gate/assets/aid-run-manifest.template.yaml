@@ -125,3 +125,32 @@ output_type:
 #   observable_test: "Regression test fails on old code and passes on new code."
 #   missed_objective_id: OBJ-PFM-001
 #   missed_stage: perception_flow
+
+# Required at --stage show for deliverable.type: visual_identity (or when visual_identity is present)
+# visual_identity:
+#   research_record:
+#     path: records/vi_research_record.md
+#     run_by_generator: true
+#     sources_count: 5
+#   full_brief_record:
+#     path: records/vi_full_brief.md
+#     fragment_only: false
+#     includes_full_wordmark: true
+#     includes_logo_asset: true
+#     includes_tagline: true
+#   range_check:
+#     path: records/vi_range_check.md
+#     checked_before_scoring: true
+#     status: PASS
+#     distinct_directions_count: 4
+#     distinct_axes: [type_classification, construction, weight_contrast, composition]
+#     near_duplicates_rejected: true
+#   complete_lockup_evidence:
+#     path: records/vi_complete_lockups.md
+#     all_options_complete: true
+#     missing_assets: []
+#   routing:
+#     routing_config_path: config/image-routing.json  # required; gate reads routes.<image_class>.tool
+#     image_class: non_photographic
+#     routed_tool: "<optional; must match the project routing config>"
+#     tool_used: "<tool actually used>"

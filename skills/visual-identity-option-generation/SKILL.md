@@ -1,0 +1,132 @@
+---
+name: visual-identity-option-generation
+version: "1.0.0"
+description: "Layer 1 brand-agnostic skill for generating and screening visual-identity and logo-lockup option sets via the project image routing config. Enforces objective cascade, generator-led reference research, full-brief and real-asset handoff, complete lockups only, pre-scoring stylistic-range checks, live-size reader tests, and non-maker picks. For resizing an approved master, see brand-visual-lock-and-series-consistency. Returns HOLD: Research Required when inputs are missing."
+---
+
+# Visual Identity Option Generation
+
+## F1 Header block
+Skill slug: visual-identity-option-generation | Skill: Visual Identity Option Generation | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: generating, screening, and testing a stylistically diverse option set for a brand visual identity, logo lockup, wordmark pairing, or profile header identity before locking one approved master.
+
+Core objective: a visual-identity or logo-lockup option set that reaches the owner looks professionally stylish, covers a genuinely different range of styles, and is complete (every asset in place), so the owner never has to steer the generation himself.
+
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- Brand Context Pack: locked brand objective, full brand/wordmark text, primary logo asset file(s), exact tagline (or explicit confirmation of no tagline), locked palette tokens, and target display surfaces with live dimensions.
+- Project image routing config: maps each image class (such as non-photographic visual identity, photographic imagery, and code-rendered framework sheets) to the routed generation tool and states whether the routed tool supports web-search reference research.
+- Target reader definition and locked live-size preview dimensions (desktop and mobile).
+
+**Outputs**
+- A Visual Identity Option Generation Packet containing:
+  1. Objective Cascade Record (brand objective -> lockup STAC objective -> acceptance criteria locked before generation).
+  2. Generator-Led Reference Research Record (current stylish references with dated sources).
+  3. Full-Brief and Routed-Tool Record (confirming the routed tool received the complete brief and every real asset, with zero fragment-only prompts).
+  4. Complete-Lockup Option Pool (every option rendered as a complete lockup with every required asset in place).
+  5. Pre-Scoring Stylistic-Range Check Record (explicitly verifying N distinct directions across declared visual axes and rejecting near-duplicates before scoring).
+  6. Live-Size Reader Test and Non-Maker Pick Record (live desktop and mobile test evidence and independent reviewer pick).
+
+**Failure behaviour**
+- If any required input in `Required Evidence Inputs` or the `Project image routing config` is missing, stop and return `HOLD: Research Required`. Never invent a tagline, palette, logo asset, or tool choice.
+- If the image tool used does not match the `Project image routing config` for the image class, stop and re-run on the routed tool.
+- If any prompt sent only a fragment (such as a partial wordmark without the real logo and tagline), discard the run and rebuild from the full brief and real assets.
+- If the option pool fails the pre-scoring stylistic-range check (for example, one typeface hand at different weights), do not score or show it; widen the directions and regenerate.
+- Never show an incomplete lockup or a maker-only pick to the owner.
+
+## Required Evidence Inputs
+
+| Input | Required | Notes |
+|---|---|---|
+| Brand objective (locked upstream) | Yes | Objective ID and version/SHA from Strategy or Brand Holotype Model |
+| Full wordmark, primary logo asset, and exact tagline | Yes | Real files and exact copy; never placeholders or partial fragments |
+| Locked palette and surface dimensions | Yes | Color tokens and target desktop/mobile sizes (including crop/avatar zones) |
+| Project image routing config | Yes | Names the routed tool per image class and whether it runs web search |
+| Target reader profile for live-size test | Yes | Cold readers matching the target audience |
+
+If any required row above is missing or unreadable, return `HOLD: Research Required` and list the missing inputs before any research or generation begins.
+
+## Objective Cascade
+
+Every option set inherits its purpose from the upstream chain so design choices never drift into taste-only tinkering or rule-patching (see `stac-objective-setting` and `dispatch-quality-gate`):
+
+1. **Brand objective (parent):** what the brand must establish in the target reader's mind, linked by `parent_objective_ref` (objective ID plus locked version or SHA-256).
+2. **Lockup objective (STAC):** specific, testable, achievable, and consistent statement of what a cold target reader must recognize, read accurately, and feel when seeing the complete lockup on the live surface, plus `serves_parent` explaining how it serves the brand objective.
+3. **Acceptance criteria (locked before generation):** observable pass/fail rubric (readability as one word/unit, live-size legibility on phone and desktop, stylistic craft, guardrail compliance, and minimum stylistic-range floor) timestamped strictly before the first generation prompt runs.
+
+## Procedure
+
+Every step below states the objective it serves. Mechanical constraints are labelled explicitly as backstops.
+
+### Step 1. Confirm inputs and routed tool
+- **Objective:** ensure generation starts from verified brand assets and the project's approved image tool for this image class, so the team never wastes a run on the wrong tool or invented assets.
+- Read the `Project image routing config`, a JSON file whose `routes` mapping gives each image class a `tool` and a `research_mode`. Record `routing_config_path`, `image_class`, the `routed_tool` read from `routes.<image_class>.tool`, and the research mode. The gate reads this same file; see [manifest format](../dispatch-quality-gate/references/manifest-format.md).
+- If any required input or routing entry is missing, return `HOLD: Research Required`.
+- *Labelled backstop:* the `tool_used` recorded at show must equal `routed_tool` from the config.
+
+### Step 2. Lock the objective cascade and acceptance criteria before generation
+- **Objective:** make "professionally stylish" and "works on live surfaces" testable before anyone sees a candidate, preventing post-hoc rationalization.
+- Write the Objective Cascade Record using `stac-objective-setting` and lock the acceptance criteria with a timestamp earlier than any generation run.
+
+### Step 3. Run generator-led reference research
+- **Objective:** ground the visual options in current, professionally stylish design craft rather than generic default fonts or hand-picked free-font guesses.
+- When the routed tool supports web search, instruct the routed generator itself to research current, stylish visual-identity and lockup references for the target aesthetic and category before generating options. When the routed tool cannot search the web, run structured reference research first (see `research-skills-before-iterating-output`) and attach the dated visual references to the brief.
+- Save a **Research Record** listing dated sources, URLs or publication titles, and the concrete craft principles extracted (for example: stroke weight contrast, baseline alignment, letter spacing, negative space, and surface restraint).
+- *Labelled backstop:* zero dated reference sources blocks generation and fails the show gate.
+
+### Step 4. Hand the full brief and all real assets to the routed tool
+- **Objective:** let the image tool design every part of the lockup in true visual relationship with the real logo, full wordmark, tagline, palette, and surface proportions.
+- Assemble the delegation brief per `delegation-contract-enforcer` containing: the locked lockup STAC objective, the extracted reference craft principles, the full wordmark, the real primary logo asset file, the exact tagline, locked color tokens, and target surface dimensions.
+- **Why fragment-only prompts are forbidden:** handing the image tool only a partial fragment (for example, half of a wordmark without the real logo and tagline) severs proportion, baseline alignment, stroke-weight contrast, and negative-space harmony, forcing manual compositing that looks stitched together and amateurish.
+- Save a **Full-Brief Record** confirming `fragment_only: false`, `includes_full_wordmark: true`, `includes_logo_asset: true`, and `includes_tagline: true` (or explicit no-tagline confirmation).
+
+### Step 5. Generate complete lockups only
+- **Objective:** evaluate options as finished, real-world brand identities rather than unfinished pieces that require the owner to imagine how the parts fit together.
+- Every option entering the pool must be a complete lockup with every required asset (logo, full wordmark, tagline, background/palette) in place.
+- Save **Complete-Lockup Evidence** listing each option ID, its rendered file path, and verification that zero required assets are missing.
+
+### Step 6. Run the pre-scoring stylistic-range check
+- **Objective:** give the reviewer and owner genuine strategic choice across distinct, professionally stylish directions instead of minor variations of one look.
+- Require at least `N >= 3` clearly distinct directions (or the higher `N` specified in the brief). Declare how each direction differs across concrete visual axes:
+  1. **Type classification** (for example: geometric sans, humanist sans, neo-grotesque, editorial serif, monoline script, brush script, calligraphic, display).
+  2. **Construction** (for example: upright vs. tilted pairing, shared baseline vs. stacked, ligature/join vs. separated, modular vs. organic).
+  3. **Weight and stroke contrast** (for example: bold emblem paired with hairline script, high-contrast modulation, uniform monoline).
+  4. **Composition and negative space** (for example: horizontal lockup, asymmetric tension, wide tracking, tight editorial lock).
+  5. **Color and accent logic** (within locked brand palette tokens: monochrome ink, single semantic accent, inverted contrast).
+- Run the **Range Check BEFORE scoring** any candidate. Reject near-duplicates (such as one typeface hand repeated at different weights or angles) and regenerate missing distinct directions before scoring starts.
+- *Labelled backstop:* an option pool with fewer than 3 genuinely distinct directions across at least 2 declared axes, or any unrejected near-duplicate pair, fails the range check and cannot be scored or shown.
+
+### Step 7. Run live-size reader testing and a non-maker pick
+- **Objective:** confirm that cold target readers read the lockup accurately and perceive it as professionally stylish at real display sizes, without maker bias.
+- Preview surviving complete lockups at live desktop and mobile sizes (including platform crop and avatar exclusion zones; see `visual-template-and-token-gate` when rendering on a registered template).
+- Score against the locked STAC criteria with cold target readers, run `generated-asset-acceptance-check` for text accuracy and craft defects, and obtain a **non-maker pick** (see `self-check-of-own-work`).
+- Once one master lockup is approved, hand it to `brand-visual-lock-and-series-consistency` so every subsequent size, crop, or channel version derives from that single approved master.
+
+## Output Specification
+
+Emit a **Visual Identity Option Generation Packet** with these six records:
+1. `Objective Cascade Record`: `brand_objective_ref`, `lockup_stac_objective`, `serves_parent`, `acceptance_criteria_locked_at`.
+2. `Research Record`: `run_by_generator` (true/false), `research_date`, dated source list with URLs/titles, extracted craft principles.
+3. `Full-Brief and Routed-Tool Record`: `image_class`, `routing_config_path`, `routed_tool`, `tool_used`, `fragment_only: false`, asset checklist (`full_wordmark`, `logo_asset`, `tagline`).
+4. `Complete-Lockup Option Pool`: option IDs, file paths, `all_options_complete: true`, `missing_assets: []`.
+5. `Pre-Scoring Range Check Record`: `checked_before_scoring: true`, `distinct_directions_count`, `distinct_axes`, per-option axis matrix, `near_duplicates_rejected: true`, `status: PASS`.
+6. `Live-Size Reader Test and Non-Maker Pick Record`: desktop and mobile live-size previews, reader scores against locked STAC criteria, `generated-asset-acceptance-check` verdict, and non-maker reviewer pick.
+
+## Cross-References
+- `stac-objective-setting`: sets and locks the lockup STAC objective and acceptance criteria before generation.
+- `research-skills-before-iterating-output`: governs dated external reference research before generating or iterating.
+- `delegation-contract-enforcer`: structures the full brief and asset handoff to the generation seat or tool.
+- `generated-asset-acceptance-check`: runs post-generation PASS / FIX / HOLD acceptance checks on returned assets.
+- `self-check-of-own-work`: enforces independent non-maker review before showing options to the owner.
+- `brand-visual-lock-and-series-consistency`: governs all downstream size, crop, and scene derivations after one master lockup is approved.
+- `visual-template-and-token-gate`: checks design tokens and measured live safe zones when placing the lockup on templated surfaces.
+- `dispatch-quality-gate`: mechanically enforces all five visual-identity show-packet checks before showing to the owner.
+
+## Behaviour evals
+See [evals/evals.md](evals/evals.md).
+
+## Changelog
+- v1.0.0 (2026-12-29): Initial release of Layer 1 `visual-identity-option-generation`.
+  - Objective: ensure every visual-identity or logo-lockup option set reaching the owner looks professionally stylish, covers a genuinely different range of styles, and is complete with every asset in place, so the owner never has to steer generation himself.
+  - Routing: the project's image routing config is the single source of tool choice, and the dispatch gate reads that config.
+  - Fix record (missed objective and stage): a prior banner and lockup run missed this objective at the brief and generation stages due to (1) no reference research into current stylish craft (hand-picked free fonts looked basic), (2) using an unrouted generic image tool that produced one typeface hand at different weights, (3) fragment-only prompts omitting the real logo and tagline, and (4) no pre-scoring stylistic-range check.

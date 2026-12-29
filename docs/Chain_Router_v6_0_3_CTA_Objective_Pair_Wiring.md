@@ -1,6 +1,6 @@
 # Chain Router v6.0.3 CTA Objective Pair Wiring (Additive Addendum to Router v6)
 
-**Update for Router v6.0.26 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.0.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.2.0 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6026) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
+**Update for Router v6.0.27 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.0.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.2.0 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6026) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
 
 **Document:** Chain_Router_v6_0_3_CTA_Objective_Pair_Wiring
 **Date:** 2026-12-29 (JST)

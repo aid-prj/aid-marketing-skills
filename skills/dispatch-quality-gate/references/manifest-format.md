@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.2.0)
+# Run manifest format (dispatch-quality-gate v2.3.0)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -112,3 +112,38 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 N/A: `marketing_brief: {na: true, na_reason: not_reader_facing}` is allowed only for `internal_research` and `skill_change`.
 
 Refusal codes: `MARKETING_BRIEF_MISSING` (no brief named or file missing), `MARKETING_BRIEF_INCOMPLETE` (a required decision is missing; each problem is listed), `MARKETING_BRIEF_CHECKER_MISSING` (the checker is not installed), `MARKETING_BRIEF_UNREADABLE`.
+
+## Visual-Identity Option-Generation Show Packet (v2.3.0)
+
+Deliverables of type `visual_identity` (or any visual manifest declaring a `visual_identity` section) are checked at `--stage show` for five mandatory records:
+
+- `visual_identity.research_record`: `path` (non-empty file on disk) and `sources_count >= 1` (refusal code `VI_MISSING_RESEARCH`).
+- `visual_identity.full_brief_record`: `path` (non-empty file on disk), `fragment_only: false`, `includes_full_wordmark: true`, `includes_logo_asset: true`, and `includes_tagline: true` (or `no_tagline_confirmed: true`) (refusal code `VI_FRAGMENT_ONLY`).
+- `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, `distinct_directions_count >= 3`, `distinct_axes` with at least 2 axes, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`).
+- `visual_identity.complete_lockup_evidence`: `path` (non-empty file on disk), `all_options_complete: true`, and empty `missing_assets` (refusal code `VI_INCOMPLETE_LOCKUP`).
+- `visual_identity.routing`: required `routing_config_path`, `image_class`, and `tool_used`; optional `routed_tool` (refusal code `VI_UNROUTED_TOOL`).
+
+### Project image routing config
+
+Objective: tool choice comes from one project configuration, so a manifest cannot approve its own tool choice. `routing_config_path` is absolute or relative to the run root and names a JSON file:
+
+```json
+{
+  "routes": {
+    "non_photographic": {
+      "tool": "<routed tool>",
+      "research_mode": "<how this image class researches references>"
+    },
+    "photographic": {
+      "tool": "<routed tool>",
+      "research_mode": "<how this image class researches references>"
+    },
+    "framework_sheet": {
+      "tool": "<routed tool>",
+      "research_mode": "<how this image class researches references>"
+    }
+  }
+}
+```
+
+The gate reads `routes[<visual_identity.routing.image_class>].tool` and compares it with `visual_identity.routing.tool_used`, ignoring surrounding whitespace and letter case. If the manifest also records `routed_tool`, it must match the config too. Other entry fields, such as `research_mode`, guide the maker. A missing config, invalid JSON, duplicate JSON keys, an unknown image class, or an empty tool is refused with `VI_UNROUTED_TOOL`.

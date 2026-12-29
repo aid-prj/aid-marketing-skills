@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.2.0"
+VERSION = "2.3.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -238,6 +238,7 @@ def strictly_before(a, b):
 
 TYPES = {
     "profile_visual": {"visual_or_profile": True, "creative": True, "visual": True},
+    "visual_identity": {"visual_or_profile": True, "creative": True, "visual": True},
     "visual": {"visual_or_profile": True, "creative": True, "visual": True},
     "carousel": {"visual_or_profile": True, "creative": True, "visual": True},
     "profile_text": {"visual_or_profile": True, "creative": True, "visual": False},
@@ -301,6 +302,7 @@ FIELD_LABEL = {
     "objective_cascade": "objective cascade and parent links",
     "marketing_brief": "marketing brief with its required sections",
     "fix_record": "fix record objective and missed stage",
+    "visual_identity": "visual-identity option-generation packet",
 }
 
 FIELD_TO_SKILL = {
@@ -318,6 +320,7 @@ FIELD_TO_SKILL = {
     "drafts": "dispatch-quality-gate",
     "objective_cascade": "dispatch-quality-gate / stac-objective-setting",
     "fix_record": "root-cause-before-action / feedback-to-system-loop",
+    "visual_identity": "visual-identity-option-generation",
     "owner_questions": "delegation-contract-enforcer",
     "output_type": "output-type-onboarding",
     "deliverable": "front-door-triage",
@@ -408,6 +411,8 @@ def required_skills_for(dtype, manifest):
         ])
     if dtype == "carousel":
         reqs.append("carousel-and-diagram-sequence-brief")
+    if dtype == "visual_identity":
+        reqs.append("visual-identity-option-generation")
     seen, out = set(), []
     for r in reqs:
         if r not in seen:
@@ -1078,6 +1083,159 @@ def check_objective_cascade(rep, m, dtype, root, stage, resolve_fn):
                     "[OBJ_CASCADE_STALE_PARENT] Stage '%s' was locked at %s, before its parent '%s' was locked at %s. Re-lock downstream stages after upstream changes."
                     % (st_name, child_meta["raw_locked_at"], expected_parent_stage, parent_meta["raw_locked_at"]),
                 )
+
+
+
+def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
+    """Enforce visual-identity option-generation show-packet checks (v2.3.0).
+
+    Objective: every visual-identity or logo-lockup option set reaching the owner
+    looks professionally stylish, covers a genuinely different range of styles,
+    and is complete with every asset in place, using the project's routed tool.
+    """
+    if stage != "show":
+        return
+    vi = m.get("visual_identity")
+    required = (dtype == "visual_identity")
+    if vi is None or is_na(vi):
+        if required:
+            rep.fail("visual_identity", "[VI_MISSING_RESEARCH] Visual-identity show packet requires a dated reference research record (visual_identity.research_record).")
+            rep.fail("visual_identity", "[VI_FRAGMENT_ONLY] Visual-identity show packet requires a full-brief record with real assets and fragment_only: false (visual_identity.full_brief_record).")
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Visual-identity show packet requires a pre-scoring stylistic-range check (visual_identity.range_check).")
+            rep.fail("visual_identity", "[VI_INCOMPLETE_LOCKUP] Visual-identity show packet requires complete-lockup evidence (visual_identity.complete_lockup_evidence).")
+            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Visual-identity show packet requires routed-tool verification (visual_identity.routing).")
+        return
+    if not isinstance(vi, dict):
+        rep.fail("visual_identity", "[VI_MISSING_RESEARCH] visual_identity must be a mapping with research_record, full_brief_record, range_check, complete_lockup_evidence, and routing.")
+        return
+
+    def _file_ok(path_val):
+        if not path_val or not isinstance(path_val, str):
+            return False
+        rp = resolve_fn(path_val, root)
+        return os.path.isfile(rp) and os.path.getsize(rp) > 0
+
+    # 1. Research record
+    rr = vi.get("research_record")
+    if isinstance(rr, str):
+        rr = {"path": rr}
+    if not isinstance(rr, dict) or not _file_ok(rr.get("path")):
+        rep.fail("visual_identity", "[VI_MISSING_RESEARCH] Visual-identity show packet is missing a non-empty dated reference research record on disk (visual_identity.research_record.path).")
+    else:
+        sc = rr.get("sources_count")
+        sources = rr.get("sources")
+        if sc is not None:
+            try:
+                if int(sc) < 1:
+                    rep.fail("visual_identity", "[VI_MISSING_RESEARCH] visual_identity.research_record.sources_count must be at least 1 dated reference source.")
+            except (TypeError, ValueError):
+                rep.fail("visual_identity", "[VI_MISSING_RESEARCH] visual_identity.research_record.sources_count must be an integer >= 1.")
+        elif isinstance(sources, list) and len(sources) == 0:
+            rep.fail("visual_identity", "[VI_MISSING_RESEARCH] visual_identity.research_record.sources must list at least 1 dated reference source.")
+
+    # 2. Full-brief record (no fragment-only generation)
+    fb = vi.get("full_brief_record")
+    if isinstance(fb, str):
+        fb = {"path": fb}
+    if not isinstance(fb, dict) or not _file_ok(fb.get("path")):
+        rep.fail("visual_identity", "[VI_FRAGMENT_ONLY] Visual-identity show packet is missing a non-empty full-brief record on disk (visual_identity.full_brief_record.path).")
+    else:
+        if fb.get("fragment_only") is True:
+            rep.fail("visual_identity", "[VI_FRAGMENT_ONLY] Fragment-only generation is refused; the routed tool must receive the full brief, full wordmark, real logo asset, and tagline.")
+        missing_brief_assets = []
+        if fb.get("includes_full_wordmark") is not True:
+            missing_brief_assets.append("includes_full_wordmark")
+        if fb.get("includes_logo_asset") is not True:
+            missing_brief_assets.append("includes_logo_asset")
+        if fb.get("includes_tagline") is not True and fb.get("no_tagline_confirmed") is not True:
+            missing_brief_assets.append("includes_tagline")
+        if missing_brief_assets:
+            rep.fail("visual_identity", "[VI_FRAGMENT_ONLY] Full-brief record must confirm real assets were handed to the generator (%s)." % ", ".join(missing_brief_assets))
+
+    # 3. Pre-scoring stylistic-range check
+    rc = vi.get("range_check")
+    if isinstance(rc, str):
+        rc = {"path": rc}
+    if not isinstance(rc, dict) or not _file_ok(rc.get("path")):
+        rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Visual-identity show packet is missing a non-empty pre-scoring range check record on disk (visual_identity.range_check.path).")
+    else:
+        if rc.get("checked_before_scoring") is not True:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Stylistic-range check must run before scoring (checked_before_scoring: true).")
+        if str(rc.get("status", "")).strip().upper() != "PASS":
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Stylistic-range check status must be PASS (got %r)." % rc.get("status"))
+        min_dirs = rc.get("min_directions", 3)
+        try:
+            min_dirs = max(2, int(min_dirs))
+        except (TypeError, ValueError):
+            min_dirs = 3
+        dcount = rc.get("distinct_directions_count")
+        try:
+            if dcount is None or int(dcount) < min_dirs:
+                rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool needs at least %d genuinely distinct directions (got %r)." % (min_dirs, dcount))
+        except (TypeError, ValueError):
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_directions_count must be an integer >= %d." % min_dirs)
+        axes = rc.get("distinct_axes")
+        if not isinstance(axes, list) or len(axes) < 2:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Range check must declare at least 2 visual differentiation axes (distinct_axes).")
+        if rc.get("near_duplicate_detected") is True or rc.get("near_duplicates_rejected") is False:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool contains unrejected near-duplicates (e.g. one typeface hand at different weights).")
+
+    # 4. Complete-lockup evidence
+    cl = vi.get("complete_lockup_evidence")
+    if isinstance(cl, str):
+        cl = {"path": cl}
+    if not isinstance(cl, dict) or not _file_ok(cl.get("path")):
+        rep.fail("visual_identity", "[VI_INCOMPLETE_LOCKUP] Visual-identity show packet is missing non-empty complete-lockup evidence on disk (visual_identity.complete_lockup_evidence.path).")
+    else:
+        if cl.get("all_options_complete") is not True:
+            rep.fail("visual_identity", "[VI_INCOMPLETE_LOCKUP] Complete-lockup evidence must confirm all_options_complete: true (every asset in place).")
+        ma = cl.get("missing_assets")
+        if isinstance(ma, list) and len(ma) > 0:
+            rep.fail("visual_identity", "[VI_INCOMPLETE_LOCKUP] Complete-lockup evidence reports missing assets: %s." % ", ".join(str(x) for x in ma))
+
+    # 5. Routed tool check: the project routing config is the source of truth.
+    rt = vi.get("routing")
+    if not isinstance(rt, dict):
+        rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Visual-identity show packet is missing visual_identity.routing naming routing_config_path, image_class, and tool_used.")
+    else:
+        def _text(v):
+            return v.strip() if isinstance(v, str) else ""
+
+        def _unique(pairs):
+            d = {}
+            for k, v in pairs:
+                if k in d:
+                    raise ValueError("duplicate key %r" % k)
+                d[k] = v
+            return d
+
+        cfg_path = rt.get("routing_config_path")
+        img_cls = _text(rt.get("image_class"))
+        used = _text(rt.get("tool_used"))
+        routed = ""
+        if not _file_ok(cfg_path):
+            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] visual_identity.routing.routing_config_path must name an existing non-empty JSON routing config: %s." % cfg_path)
+        else:
+            try:
+                with open(resolve_fn(cfg_path, root), encoding="utf-8") as fh:
+                    cfg = json.load(fh, object_pairs_hook=_unique)
+                routes = cfg.get("routes") if isinstance(cfg, dict) else None
+                if not isinstance(routes, dict):
+                    raise ValueError("top-level 'routes' mapping is missing")
+                if img_cls:
+                    entry = routes.get(img_cls)
+                    if not isinstance(entry, dict) or not _text(entry.get("tool")):
+                        raise ValueError("routes.%s.tool is missing or empty" % img_cls)
+                    routed = _text(entry.get("tool"))
+            except (OSError, UnicodeError, ValueError) as e:
+                rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Cannot read the routed tool from %s: %s." % (cfg_path, e))
+        if not img_cls or not used:
+            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] visual_identity.routing must declare non-empty image_class and tool_used.")
+        if routed:
+            if used and used.lower() != routed.lower():
+                rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Tool used (%s) does not match the project routing config tool (%s) for image class '%s'." % (used, routed, img_cls))
+            if rt.get("routed_tool") is not None and _text(rt.get("routed_tool")).lower() != routed.lower():
+                rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Manifest routed_tool (%s) does not match the project routing config tool (%s) for image class '%s'." % (rt.get("routed_tool"), routed, img_cls))
 
 
 def check_owner_questions(rep, m, root, packets=()):
@@ -2057,6 +2215,9 @@ class Gate:
             rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] --require-objective-cascade is set, but manifest has no objective_cascade or fix_record block.")
         check_objective_cascade(rep, m, dtype, root, stage, self.resolve)
         check_marketing_brief(rep, m, dtype, root, stage, self.resolve, getattr(self.o, "require_marketing_brief", False), getattr(self.o, "marketing_brief_checker", None))
+        if getattr(self.o, "require_visual_identity", False) and stage == "show" and m.get("visual_identity") is None:
+            rep.fail("visual_identity", "[VI_MISSING_RESEARCH] --require-visual-identity is set, but manifest has no visual_identity block.")
+        check_visual_identity(rep, m, dtype, root, stage, self.resolve)
 
         log_path = getattr(self.o, "failure_log", None) or os.environ.get("DISPATCH_GATE_FAILURE_LOG")
         if log_path and rep.missing:
@@ -2188,6 +2349,7 @@ def main(argv=None):
     ap.add_argument("--public-raw", default="https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main")
     ap.add_argument("--require-sha256", action="store_true")
     ap.add_argument("--require-objective-cascade", action="store_true")
+    ap.add_argument("--require-visual-identity", action="store_true")
     ap.add_argument("--require-visual-design", action="store_true")
     ap.add_argument("--visual-gate-script", help="Optional external visual design gate script")
     ap.add_argument("--failure-log", help="Append failed check rows to this JSONL file")
