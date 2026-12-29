@@ -62,7 +62,7 @@ def record(role="maker", judgments=None):
             "id": n,
             "from": "The brake noise is normal.",
             "to": "The brakes need checking.",
-            "stimulus": [f"Brake pad wear slows the downhill stop.", f"Dry chain noise rises on the morning climb.", f"Loose cable tension delays the rear lever.", f"Wet rim grit extends the corner glide.", f"Low tire pressure drags on the bridge.", f"Bent rotor rub clicks at every turn.", f"Fresh pad check restores crisp control."][n - 1],
+            "stimulus": ["Brake pad wear slows the downhill stop.", "Dry chain noise rises on the morning climb.", "Cable tension was fixed, and the rear lever moved.", "Wet rim grit was wiped, and the corner glide came back.", "Low tire pressure was corrected, and the bridge drag dropped.", "Same request and check fixed the rotor, and clicks stopped.", "Pad check notes were passed onward, and crisp control stayed."][n - 1],
             "voc_refs": [f"V{n:02d}"],
             "statement_form": "checkable_statement",
             "reader_check": f"Whether statement {n} is true of the reader's own work.",
@@ -101,7 +101,7 @@ def record(role="maker", judgments=None):
             "id": f"V{i:02d}",
             "url": f"https://example.org/voc/{i}",
             "date": "2026-12-20",
-            "quote": "Brake pad wear slows downhill stop; dry chain noise rises morning climb; loose cable tension delays rear lever; wet rim grit extends corner glide; low tire pressure drags bridge; bent rotor rub clicks turn; fresh check restores crisp control.",
+            "quote": "Brake pad wear slows downhill stop; dry chain noise rises morning climb; loose cable tension delays rear lever; wet rim grit extends corner glide; low tire pressure drags bridge; bent rotor rub clicks turn; fresh check restores crisp control. Cable tension was fixed, and the rear lever moved. Wet rim grit was wiped, and the corner glide came back. Low tire pressure was corrected, and the bridge drag dropped. Same request and check fixed the rotor, and clicks stopped. Pad check notes were passed onward, and crisp control stayed.",
             "closeness": "target",
             "pfm_state": "state_a",
         }
@@ -140,7 +140,7 @@ def record(role="maker", judgments=None):
         }
         for n in range(1, 8)
     ]
-    return {
+    rec = {
         "method": "test fixture",
         "panel_id": "panel-test-1",
         "role": role,
@@ -190,7 +190,9 @@ def record(role="maker", judgments=None):
             "read_by_role": "non-maker",
             "quotes": ["That is my commute. The stop was longer than usual."],
         },
-    }, sheet
+    }
+    upgrade_v031_en(rec, sheet)
+    return rec, sheet
 
 
 class StimulusReadAloudTest(unittest.TestCase):
@@ -629,3 +631,55 @@ class PrePanelGateTest(unittest.TestCase):
                 resp.pop("moves_when_met", None)
         errors = mod.check(r, s, panel())[0]
         self.assertTrue(any("R08 is judged reached without applying" in e for e in errors), errors)
+
+
+def upgrade_v031_en(record, sheet=None):
+    """Make the generic English fixture satisfy the v0.2.31 rules."""
+    events = {
+        3: "the rear lever moved",
+        4: "the corner glide came back",
+        5: "the bridge drag dropped",
+        6: "clicks stopped",
+        7: "crisp control stayed",
+    }
+    evidence = {
+        1: "Brake pad wear",
+        2: "Dry chain noise",
+        **events,
+    }
+    for x in record["stimuli"]:
+        n = x["id"]
+        if n >= 3:
+            x["statement_form"] = "witnessed_event"
+            x["observed_event"] = events[n]
+        if n == 7:
+            x["solo_viable"] = True
+            x["solo_rationale"] = "One rider can pass the notes onward without a team or reviewer."
+    if isinstance(sheet, dict):
+        for entry, x in zip(sheet["stimuli"], record["stimuli"]):
+            for k in ("statement_form", "observed_event", "solo_viable", "solo_rationale", "reader_check"):
+                if k in x:
+                    entry[k] = x[k]
+    blind = record.get("blind_reaction_pretest")
+    if isinstance(blind, dict):
+        blind["transitions"] = [
+            dict({"id": n, "from": f"Start state {n}", "to": f"Next state {n}", "required_evidence": evidence[n]},
+                 **({"evidence_parts": ["request", "verify"]} if n in (6, 7) else {}),
+                 **({"solo_viable": True, "solo_rationale": "One rider can pass the notes onward without a team or reviewer."} if n == 7 else {}))
+            for n in range(1, 8)
+        ]
+    def mark(items):
+        if not isinstance(items, list):
+            return
+        for it in items:
+            if not isinstance(it, dict):
+                continue
+            readers = it.get("readers") if isinstance(it.get("readers"), list) else it.get("responses")
+            for r in readers or []:
+                if isinstance(r, dict) and "reaction_type" not in r:
+                    r["reaction_type"] = "intended_shift" if r.get("reacted") is True else "none"
+    mark(record.get("busy_one_read"))
+    mark(record.get("standalone_read"))
+    if isinstance(blind, dict):
+        mark(blind.get("busy_one_read"))
+        mark(blind.get("standalone_read"))

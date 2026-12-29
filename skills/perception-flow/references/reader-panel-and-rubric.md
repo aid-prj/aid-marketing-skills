@@ -183,3 +183,19 @@ Per-box floors stay, so a weak box cannot hide behind the sequence. An objection
   - **Role:** `role` / `role_category` against `allowed_roles` and `excluded_roles`.
   - **AI use:** `ai_use` / `ai_stance` against `allowed_ai_use`.
   - **Redo evidence:** `redo_evidence` / `problem_evidence` non-empty (and matching `redo_keywords` when declared).
+
+## Intended-shift scoring and blind packet instructions (v0.2.31)
+
+**Objective:** The panel decides whether the reader moved to the box's next state, not whether the reader recognised the current situation ("that is me").
+
+Blind packet instructions:
+
+- For each reader and each box, record `reaction_type` as one of `intended_shift`, `recognition_only` or `none`.
+- `intended_shift`: the reader moved toward the box's next state.
+- `recognition_only`: the reader recognised the current situation and did not move.
+- `none`: the reader neither recognised nor moved.
+- Only `intended_shift` counts toward the locked 6/10 floor. Log `recognition_only` separately. For boxes 2 to 7, recognition alone cannot pass (`RECOGNITION_ONLY_NOT_SHIFT`).
+- A missing or unknown `reaction_type` fails `REACTION_TYPE_MISSING`.
+- Maker versus blind agreement is computed on `intended_shift` for the same reader IDs, and must be at least 80 percent.
+- `--blind-only` applies the same intended-shift scoring, the event-form checks when the blind file carries box text, and the required-evidence checks.
+- Include the from-to transitions, each with `required_evidence`.

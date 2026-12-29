@@ -291,3 +291,17 @@ A discovery can still be part of the message, but only as something the message 
 
 5. **Repetition lint across boxes (`ADJACENT_PHRASE_REUSE`, mechanical backstop):**
    - Flags any exact shared sentence or shared key phrase across any two boxes (default: >= 8 consecutive Japanese characters excluding stopwords, or >= 4 consecutive English words containing at least one content word; configurable via `--phrase-min-jp` and `--phrase-min-en`).
+
+## Witnessed-event form (v0.2.31)
+
+**Objective:** Every box causes its intended perception shift in at least 6 of 10 blind readers. Later readers move when they watch an event or result. They do not move when they read a general claim, even if they understand it.
+
+- **Owner constraint:** Stimuli are statements that create the shift, not first-person narration. The witnessed-event form is a declarative sentence, addressed to the reader, that shows an observable event or result. It never narrates the reader's inner state.
+- **Per-box form policy (configurable data):** Boxes 1 and 2 may declare `checkable_statement` or `witnessed_event`. Boxes 3 to 7 must declare `witnessed_event` and `observed_event`, the event or result the reader observes. Override the policy with `form_policy` or `--form-policy`.
+- **Claims in event boxes:** A later box that is a general claim, a capability statement or a comparison fails `GENERAL_CLAIM_IN_EVENT_BOX`. The pattern list is a mechanical backstop, configurable with `--claim-patterns`.
+- **Endings:** A past or completed witnessed ending is allowed in an event box, for example 〜と返ってくる or 返ってきた. The sentence-final past-tense check is relaxed for `witnessed_event` only. Still refused: inner-state narration, quoted inner thoughts, ad-style before/after wording (なくなった), 今回は anecdotes, and hook questions.
+- **Hidden company name:** No earlier checker rule covered this. `COMPANY_NAME_HIDDEN` is a configurable backstop (`--company-hiding-patterns`). A generic placeholder such as 某社 or A社, or wording that hides the company name, fails. The event must stand on what is shown.
+- **Required evidence:** Each transition record names the observable evidence its box must show (`required_evidence`). The box `observed_event` must match it (`REQUIRED_EVIDENCE_MISSING`, `REQUIRED_EVIDENCE_MISMATCH`).
+- **Request-and-verify pair:** Boxes 6 and 7 together must cover both requesting work and verifying output. The pair is configurable per brief.
+- **Solo practitioner:** Box 7 declares `solo_viable: true` and a `solo_rationale`. A boss, team or reviewer named as a required actor fails `SOLO_NOT_VIABLE`.
+- **Upstream terms:** In any box, a term from a locked upstream record is accepted only as a documented deliberate paraphrase with the source record ID or file, its lock version or date, and the source text cited. A bare or undocumented entry fails `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. Other terms absent from the voice-of-customer file stay under the CTA-only `--brand-terms` rule.
