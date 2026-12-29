@@ -127,6 +127,15 @@ Secondary mechanical backstop: the form check refuses first-person markers, inne
 
     python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --form SHEET-DATA.json
 
+
+## Pre-panel gate before scoring
+
+The objective is a statement that creates the desired perception shift on one read. Before judging panel answers, confirm the pre-panel gate in writing-stimuli.md: form, a fresh busy-reader one-read test of at least 8 of 10, plainness of one idea and at most one clause turn, and causation for every so/therefore claim.
+
+Record the busy-reader test in busy_one_read. Record causal_support and causal_evidence when a stimulus uses a causal connector and is not marked as an example.
+
+For every named skeptic judged reached or softened, record moves_when_cited with that persona's moves_when text, and moves_when_met true only if the box meets that condition. A shift judgment that does not apply moves_when is not valid.
+
 ## Sequence coverage
 
 Across the seven boxes, every named skeptic must meet at least one of two alternatives, and the designed-stage requirement applies to both: (1) reach at least 1 box, where at least one of the reached boxes is a stage designed to answer that objection, or (2) reach or soften at least 3 boxes, where at least one of those reached or softened boxes is a stage designed to answer that objection.

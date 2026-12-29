@@ -22,6 +22,20 @@ Primary test, outcome-based: after one read, does the simulated reader's percept
 
 Secondary mechanical backstop: the checker can refuse first-person markers, inner-state markers, sentence-final narration endings, and sentences that are too long or stack too many clauses. These checks catch likely failures of the objective. They do not replace the outcome test, and passing them does not show that the shift happened.
 
+
+## Pre-panel gate
+
+Objective: each stimulus is a statement that creates the desired perception shift in a busy reader's mind on one read. A panel score cannot rescue a statement that is the wrong kind of artifact, that a busy reader cannot take in once, or that asks the reader to accept a cause the statement does not support.
+
+Run this gate before panel scoring. A box that fails form or the busy-reader one-read test fails, whatever the panel score.
+
+- Form. The box is a statement addressed to the reader, because that is the thing the reader reads. It is not the reader's first-person narration, and it does not describe the shift instead of causing it.
+- One-read comprehension. Use 10 fresh busy readers who are not the locked panel. Each sees the box once and paraphrases what the statement says. At least 8 of 10 must paraphrase it accurately. A shift that needs re-reading does not happen.
+- Plainness. One idea per sentence, and at most one clause turn. A sentence over 52 characters fails this screen. The 52-character limit is the median sentence length in the owner-tone corpus. This screen is secondary to the outcome test.
+- Causation. Every so/therefore claim, such as ので or だから, must be supported inside the statement, or the statement must mark the claim as an example, such as たとえば. An unsupported causal leap makes a busy reader stop.
+
+The maker pretest applies each skeptic's moves_when literally. When a skeptic is judged reached or softened, cite that persona's moves_when condition on the response, and record moves_when_met true only when the box meets that condition.
+
 ## Write the stimulus itself
 
 Start from the locked perception change of that one transition. Ask what single moment, sentence, figure or object would make this reader say the next perception without being told it.
