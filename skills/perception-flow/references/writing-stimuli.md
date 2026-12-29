@@ -115,6 +115,8 @@ Record format:
 
     {
       "method": "who or what simulated the readers, and the date",
+      "panel_id": "id of the locked reader panel",
+      "role": "maker or non-maker",
       "stimuli": [
         {
           "id": 1,
@@ -122,10 +124,12 @@ Record format:
           "to": "next perception",
           "stimulus": "exact box text",
           "responses": [
-            {"persona": "reader 1", "answer": "reader's own words", "pass": true, "evidence": "part of the stimulus that caused it"}
+            {"persona": "R01 reader 1", "answer": "reader's own words", "judgment": "reached", "pass": true, "evidence": "part of the stimulus that caused it"}
           ]
         }
       ]
     }
 
 The example shows one stimulus and one response for brevity. A real record contains seven stimuli with ten responses each.
+
+The panel, the rubric and the rule that both tests use them are in [reader-panel-and-rubric.md](reader-panel-and-rubric.md). Lock the panel before drafting.

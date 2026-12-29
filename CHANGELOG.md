@@ -5,6 +5,7 @@ This list covers the library as a whole. The newest version is at the top.
 ## Unreleased - 2026-12-29
 
 - Fixed 21 skill descriptions whose pointer to a neighbouring skill named the skill itself or an old code ID. Each now names the right neighbouring skill, so the description routes to the intended skill.
+- [perception-flow](./skills/perception-flow/SKILL.md) v0.2.20 locks a fixed reader panel and a judging rubric before stimuli are drafted, requires the maker pretest and the non-maker review to use the same panel and rubric, and makes the read-aloud checker enforce the same panel_id in both records.
 - Added a runnable eval harness, scripts/run_evals.py. It builds prompts with and without each skill, runs them against a model when one is configured, and otherwise writes a reviewable transcript. Added eval cases for the 11 of the 20 most-used chain skills that had none, so all 20 now have cases. evals/README.md explains how to run them.
 - Progressive disclosure, batch 3: 20 more long skills, the next most often named in the chain documents, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the 153 skills still over 20,000 bytes.
 - Progressive disclosure, batch 2: 20 more long chain skills, including perception-flow, japanese-note-channel, x-hook-and-post-scorer-ja and the slide and reader review skills, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the skills still over 20,000 bytes.
