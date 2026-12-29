@@ -1,5 +1,6 @@
 ---
 name: self-managed-flyer-posting-playbook
+version: "0.1.0"
 legacy_id: SK-EX-POSTING-PLAYBOOK
 description: "Plan and record handing out your own flyers: versions by area, how to drop them, and a decision after one week. Use for ポスティング by a local shop. Draft."
 ---

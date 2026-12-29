@@ -1,5 +1,6 @@
 ---
 name: self-check-of-own-work
+version: "0.1.0"
 legacy_id: SK-B35
 description: "Check a finished output before handing it over: numbers recalculated, claims traced, promises and form checked. Use as the maker's own last check."
 ---
@@ -7,7 +8,7 @@ description: "Check a finished output before handing it over: numbers recalculat
 # Self-checking and Verification of Its Own Work
 
 ## F1 Header block
-FW ID: SK-B35 | Framework: Self-checking and verification of its own work | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-B35 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B35 | Framework: Self-checking and verification of its own work | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B35 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field self-check record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill is the producer-side self-check that runs before anything reaches a gate; SK-A16 Publishing QA (passed) is the final gate before publishing, and Quality judging stays with the judges. This skill judges no other skill and hands nothing to publishing.
 
 ## F2 Source pin
