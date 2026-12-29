@@ -7,12 +7,12 @@ description: "Run the deterministic Saturday Japanese X and Note performance sco
 # Social Weekly Scorecard and Re-Sequencing (Japanese X and Note)
 
 ## F1 Header block
-Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
+Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
 Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to the brand's editorial calendar orchestration workflow under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `japanese-x-channel`, and `japanese-note-channel`.
-- Evidence labels (working record only): `[SUPPLIED]` dated 7-day X metrics, dated 7-day Note metrics, active week's published slate log, and prior 2 weeks' scorecard history; `[AID]` BM/L, conversion, completion proxy, 6 re-sequencing triggers, swipe-file discipline, and Day 30+ governance rules.
+- Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `japanese-x-channel`, and `japanese-note-channel`.
+- Evidence labels (working record only): `[SUPPLIED]` dated 7-day X metrics, dated 7-day Note metrics, active week's published slate log, and prior 2 weeks' scorecard history; `[Local]` BM/L, conversion, completion proxy, 6 re-sequencing triggers, swipe-file discipline, and Day 30+ governance rules.
 - **Directional-Only X Ranking Guardrail:** Behavioral directions (author-engaged replies, profile conversion, native dwell, zero negative feedback) are directional craft principles only. Never hard-code historical 2023 X Heavy Ranker numeric weights as live guarantees.
 - **Epistemic Tagging:** Label all pre-baseline threshold expectations (`BM/L >= 1.0x`, expected lift) strictly as `仮説` until real account data confirms them; tag verified measured metrics `確認済み` and missing metrics `未確認`.
 
@@ -55,7 +55,7 @@ Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient 
 Field 5. Live Outlier Swipe File Update (Cognitive Mechanics Only):
 - Log 1 to 3 observed Japanese or global corporate-marketing craft outliers from the week.
 - Record **underlying cognitive mechanics only** (hook tension, dual-coded visual layout, trade-off structure, proof specificity, or save trigger).
-- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to AID's locked `#FFFFFF` / `#111111` / `#C62128` palette, corporate-marketer audience, and full `Brand Holotype Model` craft.
+- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to the library's locked `#FFFFFF` / `#111111` / `#C62128` palette, corporate-marketer audience, and full `Brand Holotype Model` craft.
 
 Field 6. Day 30+ Governance Gates (Gated Until Baseline Volume Exists):
 Evaluate each gate; return `HOLD: Pre-Day-30` or `HOLD: Insufficient Runs` whenever gating criteria are not yet met:
@@ -67,7 +67,7 @@ Field 7. Next-Week Calendar Handoff and Owner Approval Note:
 - Summarize the top 1 to 3 concrete re-sequencing actions for the brand's editorial calendar orchestration workflow for next week (Monday to Sunday).
 - Confirm all recommendations are draft operational adjustments pending Owner approval; nothing is auto-scheduled or auto-published.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -77,7 +77,7 @@ Credit: AID
 4. All 6 Saturday re-sequencing triggers evaluated explicitly?
 5. Live Outlier Swipe File logs cognitive mechanics only with zero surface copying?
 6. Day 30+ gates and 3-run kill/rework rule return `HOLD: Insufficient Runs` / `HOLD: Pre-Day-30` when history is absent?
-7. Zero hard-coded 2023 X Heavy Ranker numeric weights, zero em dashes (U+2014) or horizontal bars (U+2015), full `Brand Holotype Model`, strictly model-agnostic and tool-agnostic, and `Credit: AID` last?
+7. Zero hard-coded 2023 X Heavy Ranker numeric weights, zero em dashes (U+2014) or horizontal bars (U+2015), full `Brand Holotype Model`, strictly model-agnostic and tool-agnostic, and `Credit: Library maintainers` last?
 
 ## F5 Exclusions
 - Does not scrape social APIs, auto-post, or auto-edit live calendars.
@@ -96,7 +96,7 @@ Only the F3 seven-field output in F8 reader layers. No vanity-impression hype, n
 - D5: Leaking AI model/vendor names, em dashes, or internal IDs.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese weekly headline (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: AID`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 next-week calendar moves) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain-Japanese weekly headline (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 next-week calendar moves) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed gate stops delivery until fixed.
@@ -108,7 +108,7 @@ Verify (a) missing 7-day Note metrics return `HOLD: Research Required`, (b) Week
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
 
 ## Procedure
 1. Verify Inputs 1 to 4 against recency rules; issue `HOLD: Research Required` if Inputs 1 to 3 are missing or stale.
