@@ -1,6 +1,6 @@
 ---
 name: root-cause-before-action
-version: "1.0.0"
+version: "1.0.1"
 description: "Pauses for a file-level diagnosis before any patch when a flaw is flagged, a quality gate fails, or someone wants to add a new rule or skill. Use when an output fails or a fix is proposed. Classifies the failure as Missing Skill, Unwired Skill, Skipped Skill, or Wrong Objective, and routes to the matching remedy."
 ---
 
@@ -36,8 +36,9 @@ BEGIN OUTPUT SPEC
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
-### Step 1: Pause Before Patching
-- **Objective:** Stop the reflex to fix the visible output or add a rule before the cause is known.
+### Step 1: Ask Which Objective Was Missed and at Which Stage, Then Pause Before Patching
+- **Objective:** Trace every flaw to the exact chain objective it missed and stop rule-patching before the cause is known.
+- **First Question (Mandatory):** Before inspecting rules or proposing any edit, answer: **which objective was missed, at which stage?** Name the missed `objective_id` and stage (`Strategy`, `Canonical Quadrant`, `Brand Holotype Model`, `Perception Flow Model`, `brief`, or `output`) using the cascade schema in `dispatch-quality-gate` (`references/objective-cascade.md`).
 - **Why It Matters:** The first remedy that comes to mind usually targets the symptom. A patch applied to the symptom leaves the cause in place, and a new rule added for an execution gap duplicates guidance that already exists.
 - **Guiding Principle:** When a flaw is flagged, take a brief, bounded diagnostic pause before proposing any edit, rule, or skill. The pause is short and time-boxed, for example about 15 seconds to start the inspection and decide what to read, and it ends when the file-level evidence for classification has been gathered. During the pause, do not edit the output, draft a rule, or propose a skill.
 - **Example Implementation:** Record the time the pause began, the files opened, and the statement "no patch proposed yet".

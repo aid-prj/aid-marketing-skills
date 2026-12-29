@@ -1,6 +1,6 @@
 ---
 name: delegation-contract-enforcer
-version: "1.2.0"
+version: "1.2.1"
 description: "Checks every handoff to a worker, subagent, teammate, or external agent. Use before dispatch and when delegated work comes back. The brief must name the objective and target action, the exact skill and template paths, the quality gates, and the proof-of-execution record required on return. Rejects a return that lacks that record or skipped a required step."
 ---
 
@@ -41,7 +41,7 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 - **Objective:** Give the worker everything needed to produce the intended deliverable without guessing or improvising.
 - **Why It Matters:** Drift begins in the brief. A brief that paraphrases skills, omits templates, or leaves gates unnamed invites the worker to fill the gaps with its own habits.
 - **Guiding Principle:** Every handoff brief specifies all five parts:
-  - **(a) Objective and Target CTA:** the deliverable, who it is for, the outcome it must produce, and the Target CTA.
+  - **(a) Objective and Target CTA (Lead with Objective):** open the brief with the objective it serves (a `parent_objective_ref` into the chain per `dispatch-quality-gate` `references/objective-cascade.md`), the observable test that shows the objective is met, who the deliverable is for, the Target CTA, and (for fixes) which objective the failed output missed and at which stage. Mechanical rules or bans are allowed only as labelled backstops subordinate to the objective.
   - **(b) Exact skill files to read and execute verbatim:** the exact `SKILL.md` paths of every governing skill, with versions, and an instruction to read and execute them verbatim. Never a hand-written summary or bullet paraphrase. If the worker cannot open the paths, embed the full text of each file. For any reader-facing or visual deliverable (in a chain or a one-off route), part (b) must include `foundation-order-gate` and `research-skills-before-iterating-output` (pre-design research step).
   - **(c) Exact template paths:** the exact paths of the templates, design systems, or reference assets to build from. When a template exists, state that ad-hoc substitutes are not allowed.
   - **(d) Mandatory quality and taste gates:** every review, critique, taste, or mechanical gate that must pass before return, with pass conditions where defined. For any reader-facing or visual deliverable, part (d) must name `foundation-order-gate`, the pre-design research record, and a final check by someone other than the maker (for visuals: `generated-asset-acceptance-check`). For platform visuals, part (d) must also require live visible-area measurement and live-render verification at desktop and mobile widths (per `social-image-and-carousel-packet` and `headers-thumbnails-social-cards`).
@@ -51,7 +51,7 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 ### Step 2: Check the Contract Before Dispatch
 - **Objective:** Send only briefs that meet the five-part contract.
 - **Why It Matters:** A missing part is easier to fix before dispatch than after the worker returns drifted work.
-- **Guiding Principle:** Check that all five parts are present and specific; that every skill, template, and gate path exists in the inventories; that the skills and templates match the locked Execution Manifest, or that any difference has a recorded reason; that part (b) contains paths or full embedded text, not summaries; and that part (e) requires the return manifest. Do not dispatch a brief that fails any check, unless the Owner for confirmation records an exception.
+- **Guiding Principle:** Check that the brief opens with a chain-linked objective and observable test (never rules or bans alone), that all five parts are present and specific; that every skill, template, and gate path exists in the inventories; that the skills and templates match the locked Execution Manifest, or that any difference has a recorded reason; that part (b) contains paths or full embedded text, not summaries; and that part (e) requires the return manifest. Do not dispatch a brief that fails any check, unless the Owner for confirmation records an exception.
 - **Example Implementation:** A dispatch check table with part, present, specific, path verified, and note.
 
 ### Step 3: Check the Return Manifest
