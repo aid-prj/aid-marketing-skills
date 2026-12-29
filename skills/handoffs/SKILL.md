@@ -1,5 +1,6 @@
 ---
 name: handoffs
+version: "0.1.0"
 legacy_id: SK-B25
 description: "Hand work over to a named person with the real file, its state, what is missing and a request to confirm. Use when a task moves to a colleague, another AI or a client."
 ---
@@ -7,7 +8,7 @@ description: "Hand work over to a named person with the real file, its state, wh
 # Handoffs
 
 ## F1 Header block
-FW ID: SK-B25 | Framework: Handoffs (agent to agent, agent to human, to client) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B25 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B25 | Framework: Handoffs (agent to agent, agent to human, to client) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B25 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field handoff check at F3 (handoff intake, handoff inventory, handoff check and verdict per element, the handoff or the held notice, confirmation check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: SK-B12 Status updates (a separate catalogue line, not yet built) owns the status update during work; this skill owns the transfer moment itself. SK-A19 Skill packaging (passed) packages a skill for distribution; this skill hands over work in progress or completed work between workers. This skill never claims done for what the record does not show done, and it does not publish anything.
 
 ## F2 Source pin
