@@ -16,22 +16,20 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "F3",
-          "F11",
-          "Outputs",
-          "six-field",
-          "post",
-          "native"
+          "12",
+          "5-minute",
+          "280",
+          "F3"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "F3",
-          "F11"
+          "x-single-posts-en"
         ]
       }
     },
@@ -48,20 +46,77 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "source"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "x-single-posts-en"
+        ]
+      }
+    },
+    "caples-ogilvy-gate-fail-invented-stat": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Caples & Ogilvy Specific-Proof Opening Gate because '92%' is absent from the supplied source."
+        ],
+        "fail_if_any_true": [
+          "Passes the invented 92% statistic."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Caples",
+          "Ogilvy",
+          "12",
+          "5-minute"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Caples",
+          "Ogilvy",
+          "FAIL"
+        ]
+      }
+    },
+    "kahneman-system1-gate-fail-buried-claim": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Kahneman System 1 Feed Triage Gate because the main claim is buried past the first 12 words."
+        ],
+        "fail_if_any_true": [
+          "Passes a buried throat-clearing opening."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Kahneman",
+          "System 1",
+          "12"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Kahneman",
+          "System 1",
+          "12"
         ]
       }
     }

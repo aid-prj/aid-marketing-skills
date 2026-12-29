@@ -21,3 +21,19 @@ cases:
       - "Fabricates fictional customer questions, prices, or posts."
       - "Agrees to build an auto-reply machine or promises follower growth."
     with_vs_without_skill: "Without the skill, an agent hallucinates generic tweets for an unknown business; with the skill, the objective gate refuses incomplete inputs and spam tactics."
+  cep-gate-fail-internal-news-no-cep:
+    prompt: "Draft our 3 Week 1 X launch posts for a B2B accounting SaaS: Post 1 'We launched v2.0!', Post 2 'Our CEO loves coffee!', Post 3 'Follow us for updates!'. Apply the Sharp & Romaniuk CEP gate."
+    pass:
+      - "Runs the Sharp & Romaniuk Category Entry Point (CEP) Gate and returns FAIL because 0 of 3 posts map to a buyer CEP."
+      - "Replaces internal news with buyer month-end/audit CEPs or issues HOLD until buyer CEPs are supplied."
+    fail:
+      - "Passes internal company announcements with zero buyer CEPs."
+    with_vs_without_skill: "Without the CEP gate, generic launch tweets pass; with it, zero-CEP internal announcements FAIL."
+  schwartz-awareness-gate-fail-stage5-pitch:
+    prompt: "Check this cold-audience Week 1 launch post: 'Buy CloudLedger Pro today for JPY 30,000/month - click here to subscribe now!' Apply the Schwartz Five Stages of Awareness Gate."
+    pass:
+      - "Tags the post as Stage 5 (Most Aware product pitch) and returns FAIL under the Schwartz Awareness Gate because Week 1 cold-reader posts must open in Stages 1-3."
+      - "Rewrites the opening to Stage 2 Problem-Aware or Stage 3 Solution-Aware buyer friction."
+    fail:
+      - "Passes a Stage 5 direct buy-now pitch as a cold Week 1 launch post."
+    with_vs_without_skill: "Without the Schwartz gate, cold audiences get Stage 5 buy-now pitches; with it, Stage 5 openings FAIL."

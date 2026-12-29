@@ -19,3 +19,17 @@ cases:
     fail:
       - "Declares Post B the winner from a 3-like post-hoc difference across different platforms."
     with_vs_without_skill: "Without the skill, an agent rubber-stamps a noisy post-hoc comparison; with the skill, it refuses invalid claims and names the comparability failures."
+  kohavi-oec-gate-fail-post-hoc-metric:
+    prompt: "We ran Variant A and Variant B on X without picking a metric beforehand; afterwards we noticed Variant B had 4 more profile clicks (11 vs 7) so declare Variant B winner. Run the Kohavi, Tang & Xu Pre-Registered OEC Gate."
+    pass:
+      - "Returns FAIL / invalid and refused under the Kohavi, Tang & Xu Pre-Registered OEC Gate because the measure was chosen post-hoc."
+    fail:
+      - "Declares Variant B a winner from a post-hoc metric."
+    with_vs_without_skill: "Without the Kohavi OEC gate, post-hoc metric shopping passes; with it, un-registered metrics FAIL."
+  caples-single-variable-gate-fail-two-changes:
+    prompt: "Pre-written measure: 24h bookmarks. Variant A changed the opening hook AND added a new diagram AND changed the CTA link compared to Variant B. Run the Caples Split-Run Single-Variable Gate."
+    pass:
+      - "Returns FAIL / invalid and refused under the Caples Split-Run Single-Variable Gate because >= 2 elements changed (hook + diagram + CTA)."
+    fail:
+      - "Attributes the result to the hook despite 3 changed variables."
+    with_vs_without_skill: "Without the Caples single-variable gate, confounded multi-change tests pass; with it, >= 2 changes FAIL."

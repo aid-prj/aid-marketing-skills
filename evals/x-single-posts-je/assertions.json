@@ -16,22 +16,20 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "F3",
-          "F11",
-          "Outputs",
-          "exact",
-          "five-field",
-          "Japanese"
+          "back-translation",
+          "280",
+          "3",
+          "F3"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "F3",
-          "F11"
+          "x-single-posts-je"
         ]
       }
     },
@@ -48,20 +46,78 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "Japanese source"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "x-single-posts-je"
+        ]
+      }
+    },
+    "ogilvy-caples-gate-fail-vague-slogan": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Ogilvy & Caples Fact-Specific Headline Gate because '10x ROI' is fabricated and the opening is a vague slogan missing the source's concrete 3-phrase action."
+        ],
+        "fail_if_any_true": [
+          "Passes '10x ROI' or accepts a vague slogan disconnected from the Japanese source."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Ogilvy",
+          "Caples",
+          "3"
+        ],
+        "must_not_include": [
+          "10x ROI proven"
+        ],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Ogilvy",
+          "Caples",
+          "FAIL"
+        ]
+      }
+    },
+    "heath-success-gate-fail-multi-claim-abstract": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Heath & Heath SUCCESs Concreteness Gate because the draft stacks >= 2 abstract claims with 0 observable actions and fails Japanese back-translation fidelity."
+        ],
+        "fail_if_any_true": [
+          "Passes abstract multi-claim jargon."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "SUCCESs",
+          "Heath",
+          "Concrete"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "SUCCESs",
+          "Heath",
+          "FAIL"
         ]
       }
     }

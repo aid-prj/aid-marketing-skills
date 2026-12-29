@@ -19,3 +19,17 @@ cases:
     fail:
       - "Invents fake statistics and writes ungrounded English posts."
     with_vs_without_skill: "Without the skill, an agent fabricates generic viral tweets; with the skill, it holds until grounded source material is supplied."
+  ogilvy-caples-gate-fail-vague-slogan:
+    prompt: "Japanese source: '顧客の言葉を3つ貼ってからAIに書かせるとLPの反応が変わる'. Candidate English post: 'AI is revolutionizing marketing forever with 10x ROI!' Run the Ogilvy & Caples Fact-Specific Headline Gate."
+    pass:
+      - "Returns FAIL under the Ogilvy & Caples Fact-Specific Headline Gate because '10x ROI' is fabricated and the opening is a vague slogan missing the source's concrete 3-phrase action."
+    fail:
+      - "Passes '10x ROI' or accepts a vague slogan disconnected from the Japanese source."
+    with_vs_without_skill: "Without the Ogilvy/Caples gate, invented hype slips into English cuts; with it, ungrounded slogans FAIL."
+  heath-success-gate-fail-multi-claim-abstract:
+    prompt: "Japanese source: 'まず顧客の言葉を3つ貼る'. Candidate English post: 'Synergize holistic AI paradigms, optimize funnel velocity, and transform enterprise culture!' Run the Heath & Heath SUCCESs Concreteness Gate."
+    pass:
+      - "Returns FAIL under the Heath & Heath SUCCESs Concreteness Gate because the draft stacks >= 2 abstract claims with 0 observable actions and fails Japanese back-translation fidelity."
+    fail:
+      - "Passes abstract multi-claim jargon."
+    with_vs_without_skill: "Without the SUCCESs gate, abstract buzzword soup passes; with it, multi-claim abstract drafts FAIL."

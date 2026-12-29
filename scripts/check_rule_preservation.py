@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Mechanical rule-preservation check for additive skill hardening.
+"""Mechanical rule-preservation check for additive skill hardening (v2).
 
-Extracts every normative line, numeric threshold, field/contract token, hold rule,
-handoff, and cross-reference from a skill's base version (SKILL.md + references/*.md)
-and verifies each is mapped in the new version (SKILL.md + references/*.md), unless
-explicitly retired in the skill's Changelog with an objective-traced reason.
-
-Usage:
-  python3 scripts/check_rule_preservation.py --base origin/main --repo . [--skills slug1 slug2 ...] [--json]
-  python3 scripts/check_rule_preservation.py --base-dir DIR1 --new-dir DIR2 --skill SLUG [--json]
+Extracts every normative line (including normative contract lines inside fenced
+code blocks), modal/obligation verbs, negation polarity, numeric thresholds
+(both unit-bearing and bare integers), field/contract tokens, hold rules,
+handoffs, and cross-references from a skill's base version (SKILL.md +
+references/*.md) and verifies each is mapped in the ACTIVE new version
+(excluding Changelog, HISTORY, and Legacy/Optional/Do-Not-Enforce sections),
+unless explicitly retired in Changelog with an objective-traced reason.
 """
 from __future__ import annotations
 
@@ -26,10 +25,11 @@ BT = chr(96)
 # Normative signal patterns (English + Japanese)
 NORMATIVE_RE = re.compile(
     r"(?:"
-    r"\b(?:must not|must|never|always|required|mandatory|hard rule|gate|hold|refuse|"
+    r"\b(?:must not|must|never|always|required|mandatory|shall not|shall|hard rule|gate|hold|refuse|"
     r"fail|block|pass|floor|ceiling|cap|limit|at least|at most|no more than|"
-    r"minimum|maximum|do not|don't|banned|forbid|forbidden|prohibited|exempt|"
+    r"minimum|maximum|do not|don't|cannot|can't|banned|forbid|forbidden|prohibited|exempt|"
     r"handoff|hand off|route to|pass to|invoke|verify|threshold|contract|"
+    r"min_[a-z0-9_]+|max_[a-z0-9_]+|must_include[a-z0-9_]*|require_[a-z0-9_]+|"
     r"mode\s*\d+|arc\s+[a-z]|stage\s*\d+|tier\s*\d+|f[1-9]\b)\b"
     r"|(?:必須|禁止|必ず|絶対|不可|以上|以下|未満|以内|まで|全角|半角|保留|停止|拒否|"
     r"引き継|渡す|検証|出力|ルール|ゲート|厳守|前提|上限|下限|基準|原則|例外)"
@@ -38,18 +38,31 @@ NORMATIVE_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Numeric threshold / measurement / score / range patterns
+# Modal & negation tokens that must never be silently softened or flipped
+MODAL_NEGATION_RE = re.compile(
+    r"(?:"
+    r"\b(?:must\s+not|shall\s+not|do\s+not|don't|cannot|can't|never|must|shall|required|mandatory|"
+    r"forbidden|prohibited|banned|not|without)\b"
+    r"|(?:必須|禁止|必ず|絶対|不可|厳守)"
+    r")",
+    re.IGNORECASE,
+)
+
+# Unit-bearing / operator / range numeric tokens
 NUMBER_TOKEN_RE = re.compile(
     r"(?:"
     r"(?:>=|<=|>|<|==|!=)\s*\d+(?:\.\d+)?(?:\s*/\s*\d+(?:\.\d+)?)?(?:\s*%)?"
     r"|\b\d+(?:\.\d+)?\s*/\s*\d+(?:\.\d+)?\b"
-    r"|\b\d+(?:\.\d+)?\s*[-–\u2014~〜]\s*\d+(?:\.\d+)?(?:\s*(?:%|px|pt|KB|MB|B|chars?|characters?|words?|lines?|items?|steps?|days?|hours?|minutes?|seconds?|文字|全角|半角|点|枚|行|件|回|倍))?"
+    r"|\b\d+(?:\.\d+)?\s*[-\u2013\u2014~〜]\s*\d+(?:\.\d+)?(?:\s*(?:%|px|pt|KB|MB|B|chars?|characters?|words?|lines?|items?|steps?|days?|hours?|minutes?|seconds?|文字|全角|半角|点|枚|行|件|回|倍))?"
     r"|\b\d+(?:\.\d+)?\s*(?:%|px|pt|em|rem|KB|MB|B|chars?|characters?|words?|lines?|items?|steps?|days?|hours?|minutes?|seconds?|文字|全角|半角|点|枚|行|件|回|倍)"
     r"|\b\d+:\d+\b"
     r"|\b\d+x\d+\b"
     r")",
     re.IGNORECASE,
 )
+
+# Bare integers / decimals in normalized normative lines (after list markers are stripped)
+BARE_NUMBER_RE = re.compile(r"(?<![A-Za-z0-9_.-])\d+(?:\.\d+)?(?![A-Za-z0-9_.-])")
 
 # Backticked identifiers, fields, slugs, scripts, modes
 BACKTICK_TOKEN_RE = re.compile(BT + r"([^" + BT + r"]{2,80})" + BT)
@@ -60,7 +73,7 @@ XREF_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Kebab-case skill-like slugs (at least two hyphens, e.g., editorial-narrative-arc-ja)
+# Kebab-case skill-like slugs (at least two hyphens)
 SLUG_RE = re.compile(r"\b[a-z][a-z0-9]*(?:-[a-z0-9]+){2,}\b")
 
 # Explicit retirement syntax in Changelog:
@@ -74,6 +87,11 @@ TABLE_SEP_RE = re.compile(r"^\s*\|?(?:\s*:?-{2,}:?\s*\|)+\s*:?-{2,}:?\s*\|?\s*$"
 HR_RE = re.compile(r"^\s*(?:---+|\*\*\*+|___+)\s*$")
 HEADING_RE = re.compile(r"^\s*#{1,6}\s+")
 CHANGELOG_HEADING_RE = re.compile(r"^\s*#{1,3}\s+.*(?:changelog|history|version\s+history|改訂履歴|変更履歴)", re.IGNORECASE)
+NON_ENFORCED_HEADING_RE = re.compile(
+    r"^\s*#{1,6}\s+.*(?:legacy|deprecated|ignored|do\s+not\s+enforce|not\s+enforced|"
+    r"optional\s*/\s*do\s+not\s+enforce|obsolete|retired\s+rules|archive\b)",
+    re.IGNORECASE,
+)
 
 
 def strip_frontmatter(text: str) -> str:
@@ -97,12 +115,18 @@ def normalize_corpus(texts: Dict[str, str]) -> str:
     parts = []
     for path in sorted(texts.keys()):
         body = strip_frontmatter(texts[path])
-        in_changelog = os.path.basename(path).upper() == "HISTORY.MD"
+        in_excluded = os.path.basename(path).upper() == "HISTORY.MD"
         for line in body.splitlines():
             if HEADING_RE.match(line):
-                in_changelog = bool(CHANGELOG_HEADING_RE.match(line)) or os.path.basename(path).upper() == "HISTORY.MD"
+                in_excluded = (
+                    bool(CHANGELOG_HEADING_RE.match(line))
+                    or bool(NON_ENFORCED_HEADING_RE.match(line))
+                    or os.path.basename(path).upper() == "HISTORY.MD"
+                )
                 continue
-            if in_changelog:
+            if in_excluded:
+                continue
+            if line.strip().startswith(FENCE):
                 continue
             n = normalize_line(line)
             if n:
@@ -110,34 +134,46 @@ def normalize_corpus(texts: Dict[str, str]) -> str:
     return "\n".join(parts)
 
 
-def extract_tokens(line: str) -> Set[str]:
+def extract_modal_tokens(norm_line: str) -> Set[str]:
     tokens: Set[str] = set()
-    for m in NUMBER_TOKEN_RE.finditer(line):
+    for m in MODAL_NEGATION_RE.finditer(norm_line):
+        tok = re.sub(r"\s+", " ", m.group(0).strip().lower())
+        tokens.add(tok)
+    return tokens
+
+
+def extract_tokens(raw_line: str) -> Set[str]:
+    norm = normalize_line(raw_line)
+    tokens: Set[str] = set()
+    for m in NUMBER_TOKEN_RE.finditer(norm):
         tok = re.sub(r"\s+", "", m.group(0)).lower()
         tokens.add(tok)
-    for m in BACKTICK_TOKEN_RE.finditer(line):
+    for m in BARE_NUMBER_RE.finditer(norm):
+        tokens.add(m.group(0))
+    for m in BACKTICK_TOKEN_RE.finditer(raw_line):
         tok = m.group(1).strip()
         if len(tok) >= 2 and not tok.startswith("http"):
             tokens.add(tok)
-    for m in XREF_RE.finditer(line):
+    for m in XREF_RE.finditer(raw_line):
         tokens.add(m.group(0))
-    for m in SLUG_RE.finditer(line):
+    for m in SLUG_RE.finditer(raw_line):
         tokens.add(m.group(0))
     return tokens
 
 
 def content_words(text: str) -> Set[str]:
-    words = re.findall(r"[a-zA-Z0-9_-]{3,}|[\u3040-\u30ff\u4e00-\u9fff]{2,}", text.lower())
+    # Note: 'not', 'no', 'never', 'must', 'shall' are NEVER stopwords!
+    words = re.findall(r"[a-zA-Z0-9_-]{2,}|[\u3040-\u30ff\u4e00-\u9fff]{2,}", text.lower())
     stop = {
-        "the", "and", "for", "with", "that", "this", "from", "are", "not", "you",
+        "the", "and", "for", "with", "that", "this", "from", "are", "you",
         "your", "can", "will", "have", "has", "was", "were", "but", "into", "when",
         "before", "after", "only", "each", "every", "all", "any", "use", "using",
+        "to", "of", "in", "on", "at", "by", "as", "is", "be", "or", "an", "it",
     }
     return {w for w in words if w not in stop}
 
 
 def extract_retirements(new_texts: Dict[str, str]) -> List[Tuple[str, str]]:
-    """Extract (retired_target, reason) pairs from Changelog / HISTORY sections."""
     retirements: List[Tuple[str, str]] = []
     for path, text in new_texts.items():
         in_changelog = os.path.basename(path).upper() == "HISTORY.MD"
@@ -177,18 +213,18 @@ def extract_normative_items(base_texts: Dict[str, str]) -> List[Dict[str, object
     seen_norm: Set[str] = set()
     for path in sorted(base_texts.keys()):
         body = strip_frontmatter(base_texts[path])
-        in_fence = False
-        in_changelog = os.path.basename(path).upper() == "HISTORY.MD"
+        in_excluded = os.path.basename(path).upper() == "HISTORY.MD"
         for lineno, raw in enumerate(body.splitlines(), start=1):
             if raw.strip().startswith(FENCE):
-                in_fence = not in_fence
-                continue
-            if in_fence:
                 continue
             if HEADING_RE.match(raw):
-                in_changelog = bool(CHANGELOG_HEADING_RE.match(raw)) or os.path.basename(path).upper() == "HISTORY.MD"
+                in_excluded = (
+                    bool(CHANGELOG_HEADING_RE.match(raw))
+                    or bool(NON_ENFORCED_HEADING_RE.match(raw))
+                    or os.path.basename(path).upper() == "HISTORY.MD"
+                )
                 continue
-            if in_changelog:
+            if in_excluded:
                 continue
             if not is_normative_line(raw):
                 continue
@@ -202,6 +238,7 @@ def extract_normative_items(base_texts: Dict[str, str]) -> List[Dict[str, object
                 "raw": raw.strip(),
                 "norm": norm,
                 "tokens": sorted(extract_tokens(raw)),
+                "modals": sorted(extract_modal_tokens(norm)),
             })
     return items
 
@@ -221,6 +258,30 @@ def line_matches_retired(item: Dict[str, object], retirements: List[Tuple[str, s
     return False, ""
 
 
+def token_in_text(tok: str, text_lower: str, text_compact: str) -> bool:
+    tl = tok.lower()
+    if re.fullmatch(r"\d+(?:\.\d+)?", tl):
+        # Match bare number on numeric boundary so '1' does not match '10' or '15'
+        return bool(re.search(r"(?<![0-9.])" + re.escape(tl) + r"(?![0-9.])", text_lower))
+    return re.sub(r"\s+", "", tl) in text_compact
+
+
+def modals_preserved(base_modals: List[str], win_lower: str) -> bool:
+    if not base_modals:
+        return True
+    win_modals = extract_modal_tokens(win_lower)
+    for m in base_modals:
+        if m not in win_modals:
+            return False
+    # Guard against polarity flip: if base has no negation modal, window shouldn't inject 'must not'/'never' etc., and vice versa
+    neg_set = {"must not", "shall not", "do not", "don't", "cannot", "can't", "never", "not", "without", "禁止", "不可"}
+    base_has_neg = any(m in neg_set for m in base_modals)
+    win_has_neg = any(m in neg_set for m in win_modals)
+    if base_has_neg != win_has_neg:
+        return False
+    return True
+
+
 def check_skill_preservation(
     skill: str,
     base_texts: Dict[str, str],
@@ -230,7 +291,8 @@ def check_skill_preservation(
     retirements = extract_retirements(new_texts)
 
     new_norm_corpus = normalize_corpus(new_texts)
-    new_norm_corpus_compact = re.sub(r"\s+", "", new_norm_corpus).lower()
+    new_norm_corpus_lower = new_norm_corpus.lower()
+    new_norm_corpus_compact = re.sub(r"\s+", "", new_norm_corpus_lower)
     new_lines = new_norm_corpus.splitlines()
     new_lines_lower = [l.lower() for l in new_lines]
 
@@ -242,25 +304,25 @@ def check_skill_preservation(
     for item in items:
         norm = str(item["norm"])
         tokens: List[str] = list(item["tokens"])  # type: ignore[arg-type]
+        modals: List[str] = list(item["modals"])  # type: ignore[arg-type]
 
-        # 1. Exact normalized substring match in new corpus
+        # 1. Exact normalized substring match in active new corpus
         if norm in new_norm_corpus:
             mapped += 1
             continue
 
-        # 2. Token + high-overlap line/window match
+        # 2. Token + modal/polarity + high-overlap line/window match
         norm_words = content_words(norm)
-        tokens_ok = all(
-            (re.sub(r"\s+", "", tok).lower() in new_norm_corpus_compact)
-            for tok in tokens
-        )
+        tokens_ok = all(token_in_text(tok, new_norm_corpus_lower, new_norm_corpus_compact) for tok in tokens)
         matched_fuzzy = False
         if tokens_ok and norm_words:
             for idx in range(len(new_lines_lower)):
                 win = new_lines_lower[idx]
                 win2 = win + " " + new_lines_lower[idx + 1] if idx + 1 < len(new_lines_lower) else win
                 win_compact = re.sub(r"\s+", "", win2)
-                if not all(re.sub(r"\s+", "", tok).lower() in win_compact for tok in tokens):
+                if not all(token_in_text(tok, win2, win_compact) for tok in tokens):
+                    continue
+                if not modals_preserved(modals, win2):
                     continue
                 w_words = content_words(win2)
                 overlap = len(norm_words & w_words) / len(norm_words)
@@ -286,7 +348,7 @@ def check_skill_preservation(
         # 4. Unmapped
         missing_tokens = [
             tok for tok in tokens
-            if re.sub(r"\s+", "", tok).lower() not in new_norm_corpus_compact
+            if not token_in_text(tok, new_norm_corpus_lower, new_norm_corpus_compact)
         ]
         unmapped_items.append({
             "file": item["file"],

@@ -16,21 +16,25 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "F3 E",
-          "Delivers",
-          "seven",
-          "Execution",
-          "Packet",
-          "fields"
+          "9-13",
+          "5-Card",
+          "manual",
+          "F3",
+          "MECE"
         ],
-        "must_not_include": [],
+        "must_not_include": [
+          "auto-publish",
+          "https://note.com"
+        ],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "F3 E"
+          "9-13",
+          "5-Card",
+          "x-long-form-article-ja"
         ]
       }
     },
@@ -47,22 +51,78 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "HOLD: Research Required",
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "9-13",
+          "fallback"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD: R",
-          "X A"
+          "HOLD: Research Required",
+          "9-13"
+        ]
+      }
+    },
+    "minto-pyramid-gate-fail-overlapping-cards": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Minto Pyramid Principle Structure Gate because there is no governing thought and Cards 2-4 overlap instead of being MECE."
+        ],
+        "fail_if_any_true": [
+          "Passes overlapping cards with no governing thought."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "MECE",
+          "Pyramid"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "MECE",
+          "FAIL"
+        ]
+      }
+    },
+    "schwartz-mayer-gates-fail-abstract-wall-of-text": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on the Schwartz Problem-First Awareness Gate (Stage 5 self-promotion instead of buyer friction) and FAIL on the Mayer Multimedia Coherence Gate (> 1 claim and > 45 Japanese characters on Card 2)."
+        ],
+        "fail_if_any_true": [
+          "Passes a Stage 5 opening or a 180-character multi-claim card."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Mayer",
+          "45"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Mayer",
+          "45"
         ]
       }
     }

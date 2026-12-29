@@ -20,6 +20,11 @@ description: "Write single English X posts for a Japanese writer, with the inten
 2. **SUCCESs Memorability & Concrete Framing**  -  Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*, Random House, 2007. *Governs:* distilling a Japanese source idea into one simple, concrete, self-contained English single post without diluting the core insight.
 3. **When Not to Use:** Do not use for native English source pieces (route to `x-single-posts-en`) or multi-post threads / long-form X Articles (route to `x-long-form-article-ja`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Ogilvy & Caples Fact-Specific Headline Gate**: Inspect the opening line of every cut English single post against the supplied Japanese source. PASS: opening line contains >= 1 concrete fact, number, or specific action traceable to the Japanese source with 0 invented claims; FAIL: opening line is a vague slogan or introduces any number/claim absent from the Japanese source.
+2. **Heath & Heath SUCCESs Concreteness Gate**: Score the cut post on Simple (1 single core claim) and Concrete (observable object/action rather than abstract nouns) plus back-translation fidelity. PASS: exactly 1 core claim, >= 1 observable action/object, and 100% meaning match on Japanese back-translation; FAIL: >= 2 competing claims, abstract-only phrasing, or back-translation drift.
+
 ## F1 Header block
 FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
@@ -76,5 +81,6 @@ Master section 7 order: build the intent sheet in Japanese, name the form and on
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized Ogilvy/Caples Fact-Specific Headline Gate and Heath & Heath SUCCESs Concreteness Gate with explicit PASS/FAIL criteria and dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Ogilvy 1983; Caples 1997; Heath & Heath 2007), missing-source `HOLD` refusal, and `evals/x-single-posts-je/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules verbatim. Retired rules: none.

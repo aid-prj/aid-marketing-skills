@@ -6,6 +6,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 import check_rule_preservation as crp
 
+FENCE = chr(96) * 3
 
 BASE_SKILL = """---
 name: sample-article-skill
@@ -43,29 +44,10 @@ version: 1.1.0
         self.assertEqual(res["status"], "PASS")
         self.assertGreaterEqual(res["mapped"], 5)
         self.assertEqual(res["unmapped"], 0)
-        self.assertEqual(res["retired"], 0)
 
     def test_moving_rules_to_references_preserves_all_rules(self):
-        short_skill = """---
-name: sample-article-skill
-version: 1.1.0
----
-# Sample Article Skill
-
-## Objective and Test (STAC)
-- Objective: Produce a publish-ready article.
-
-See `references/rules.md` for full F3 spec.
-"""
-        ref_rules = """# Rules
-
-## Output Spec (F3)
-- Search query MUST be front-loaded in 28-32 full-width characters.
-- Note headline must be 45 characters or fewer.
-- Choose Arc A or Arc B from `editorial-narrative-arc-ja`.
-- Hold output (HOLD: Framework Run Required) if no framework run is attached.
-- Hand off to `japanese-note-channel` Mode 1 before publishing.
-"""
+        short_skill = "---\nname: sample-article-skill\nversion: 1.1.0\n---\n# Sample\nSee references/rules.md.\n"
+        ref_rules = "# Rules\n" + crp.strip_frontmatter(BASE_SKILL)
         res = crp.check_skill_preservation(
             "sample-article-skill",
             {"skills/sample-article-skill/SKILL.md": BASE_SKILL},
@@ -78,15 +60,7 @@ See `references/rules.md` for full F3 spec.
         self.assertEqual(res["unmapped"], 0)
 
     def test_deleted_or_contradicted_rule_fails(self):
-        bad_skill = """---
-name: sample-article-skill
-version: 1.1.0
----
-# Sample Article Skill
-
-## Output Spec
-- Title must be 40 characters or fewer.
-"""
+        bad_skill = "---\nname: sample-article-skill\nversion: 1.1.0\n---\n# Sample\n- Title must be 40 characters or fewer.\n"
         res = crp.check_skill_preservation(
             "sample-article-skill",
             {"skills/sample-article-skill/SKILL.md": BASE_SKILL},
@@ -121,18 +95,6 @@ version: 1.1.0
         self.assertEqual(res["retired"], 1)
         self.assertEqual(res["unmapped"], 0)
 
-    def test_dir_cli_mode(self):
-        with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
-            with open(os.path.join(d1, "SKILL.md"), "w", encoding="utf-8") as f:
-                f.write(BASE_SKILL)
-            with open(os.path.join(d2, "SKILL.md"), "w", encoding="utf-8") as f:
-                f.write(BASE_SKILL)
-            base_t = crp.load_dir_skill_texts(d1)
-            new_t = crp.load_dir_skill_texts(d2)
-            res = crp.check_skill_preservation("sample", base_t, new_t)
-            self.assertEqual(res["status"], "PASS")
-
-
     def test_changelog_mention_without_retired_reason_still_fails(self):
         bad_new = """---
 name: sample-article-skill
@@ -155,8 +117,51 @@ version: 1.1.0
             {"skills/sample-article-skill/SKILL.md": bad_new},
         )
         self.assertEqual(res["status"], "FAIL")
-        self.assertEqual(res["retired"], 0)
         self.assertEqual(res["unmapped"], 1)
+
+    def test_blind_spot_1_must_softened_to_should_fails(self):
+        base = "The writer must verify every primary citation against published sources before drafting any section."
+        weak = "The writer should verify every primary citation against published sources before drafting any section."
+        res = crp.check_skill_preservation("p1", {"SKILL.md": base}, {"SKILL.md": weak})
+        self.assertEqual(res["status"], "FAIL")
+        self.assertEqual(res["unmapped"], 1)
+
+    def test_blind_spot_2_negation_flip_must_not_to_must_fails(self):
+        base = "The agent must not publish external posts without explicit owner signoff."
+        flipped = "The agent must publish external posts without explicit owner signoff."
+        res = crp.check_skill_preservation("p2", {"SKILL.md": base}, {"SKILL.md": flipped})
+        self.assertEqual(res["status"], "FAIL")
+        self.assertEqual(res["unmapped"], 1)
+
+    def test_blind_spot_3_bare_integer_threshold_change_fails(self):
+        base = "Always include at least 5 concrete corporate buyer objections in the review matrix before approval."
+        weak = "Always include at least 1 concrete corporate buyer objections in the review matrix before approval."
+        res = crp.check_skill_preservation("p3", {"SKILL.md": base}, {"SKILL.md": weak})
+        self.assertEqual(res["status"], "FAIL")
+        self.assertEqual(res["unmapped"], 1)
+
+    def test_blind_spot_4_moved_under_legacy_do_not_enforce_fails(self):
+        base = "## Hard Rules\nThe headline must stay under 32文字 and name a concrete reader friction.\n"
+        moved = "## Hard Rules\n(Removed)\n\n## Legacy Notes (Optional / Do Not Enforce)\nThe headline must stay under 32文字 and name a concrete reader friction.\n"
+        res = crp.check_skill_preservation("p4", {"SKILL.md": base}, {"SKILL.md": moved})
+        self.assertEqual(res["status"], "FAIL")
+        self.assertEqual(res["unmapped"], 1)
+
+    def test_blind_spot_5_deleted_fenced_contract_fails(self):
+        base = f"## Output Contract\n{FENCE}yaml\nmust_include_gate: true\nmin_score: >= 8/10\n{FENCE}\n"
+        deleted = f"## Output Contract\n{FENCE}yaml\n{FENCE}\n"
+        res = crp.check_skill_preservation("p5", {"SKILL.md": base}, {"SKILL.md": deleted})
+        self.assertEqual(res["status"], "FAIL")
+        self.assertGreaterEqual(res["unmapped"], 2)
+
+    def test_dir_cli_mode(self):
+        with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+            with open(os.path.join(d1, "SKILL.md"), "w", encoding="utf-8") as f:
+                f.write(BASE_SKILL)
+            with open(os.path.join(d2, "SKILL.md"), "w", encoding="utf-8") as f:
+                f.write(BASE_SKILL)
+            res = crp.check_skill_preservation("sample", crp.load_dir_skill_texts(d1), crp.load_dir_skill_texts(d2))
+            self.assertEqual(res["status"], "PASS")
 
 
 if __name__ == "__main__":

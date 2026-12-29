@@ -20,6 +20,11 @@ description: "Finish the first week on X for an in-house corporate marketing tea
 2. **Five Stages of Market Awareness**  -  Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* opening cold-reader Week 1 posts at Problem-Aware / Solution-Aware stages (Stages 1-3) instead of Stage 5 product-only pitches.
 3. **When Not to Use:** Do not use for ongoing multi-week X editorial calendars, paid X ad campaigns, or accounts lacking a clear offer and target buyer (issue `HOLD` first).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Sharp & Romaniuk Category Entry Point (CEP) Gate**: Map the pinned post, all 3 launch posts, and all 5 reply-search phrases to named buyer buying situations / CEPs supplied by the owner. PASS: >= 4 of 4 posts (pinned + 3 launch) and >= 5 reply-search phrases cite a concrete buyer CEP; FAIL: any post opens with internal company news or generic advice without a buyer CEP.
+2. **Schwartz Five Stages of Awareness Gate**: Tag each launch post with its target Schwartz Awareness Stage (Stage 1 Unaware, Stage 2 Problem-Aware, Stage 3 Solution-Aware, Stage 4 Product-Aware, Stage 5 Most Aware). PASS: 100% of Week 1 cold-reader launch posts open in Stages 1-3 before mentioning the brand; FAIL: any Week 1 launch post opens at Stage 5 product-only pitch without establishing buyer friction.
+
 SK-GROWTH-X v0.5.0, 29 December 2026. Skill version: v0.5.0. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, town, what they sell). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
@@ -51,5 +56,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.5.0 (2026-12-29)
+- Operationalized Sharp/Romaniuk CEP Gate (>= 4/4 posts + 5 reply phrases mapped to buyer CEPs) and Schwartz Awareness Gate (100% Stage 1-3 opening) with dedicated failure evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Sharp 2010; Romaniuk 2023; Schwartz 1966), explicit missing-input `HOLD` refusal criteria, and `evals/first-week-on-x/cases.yaml` + `assertions.json`.
 - Preserved all existing rules and `references/` files verbatim. Retired rules: none.
