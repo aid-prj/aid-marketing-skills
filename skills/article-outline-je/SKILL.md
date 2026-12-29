@@ -1,5 +1,6 @@
 ---
 name: article-outline-je
+version: "0.1.0"
 legacy_id: SK-W05-JE
 description: "Outline an article for a Japanese writer: claims, places for evidence, outline, draft check. Use before writing from Japanese notes. For native English writers, use SK-W05-EN."
 ---
@@ -7,7 +8,7 @@ description: "Outline an article for a Japanese writer: claims, places for evide
 # Article Structure and Outlining (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W05-JE | Framework: Article structure and outlining, Japanese-writer variant | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W05-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W05-JE | Framework: Article structure and outlining, Japanese-writer variant | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W05-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field outlining output at F3 (intake, claim inventory with evidence slots, outline, draft, draft check with the framework fidelity check, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as outlining and checking steps. JE variant only: this file routes its drafting through SK-W36; the EN file is a separate line and carries none of this route.
 
 ## F2 Source pin

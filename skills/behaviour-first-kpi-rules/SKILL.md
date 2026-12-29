@@ -9,7 +9,7 @@ description: "Choose a final measure that counts what people do, not how often s
 
 ## F1 Header block
 
-FW ID: MT-019 | Framework: Behaviour-first KPI rules (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 | Master: MT-019 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-019 | Framework: Behaviour-first KPI rules (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.7 | Master: MT-019 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the KPI record specified at F3. It sets the final KPI as a behaviour indicator, keeps exposure counts supporting or refused, and names the counting method. It chooses no action, no channel, and no target value. The plain-explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as record keeping and checks for the counting method.
 
