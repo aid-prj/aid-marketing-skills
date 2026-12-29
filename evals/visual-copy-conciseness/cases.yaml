@@ -1,0 +1,21 @@
+skill: visual-copy-conciseness
+skill_version: "1.1.0"
+cases:
+  golden-zone-compression-preserving-proof:
+    prompt: "Visual type: 4:5 mobile diagram card for Japanese marketers. Objective: make the reader recognize that 3-layer skill checks catch 85% of errors before drafting. Zone copy: Headline: '3層チェックでドラフト前のエラーの85%を防ぐ仕組みについて詳しく解説します'; Subhead: 'この記事では3層チェックでドラフト前のエラーの85%を防ぐ仕組みを説明します'; Box 1: 'まず最初に目的とテスト基準を最初に固定することによって後戻りを防ぎます。'"
+    pass:
+      - "Eliminates the Sweller redundancy between Headline and Subhead (subhead no longer repeats the headline)."
+      - "Compresses headline (<= 18 JP chars) and Box 1 (<= 45 JP chars) for 390px phone readability while preserving the exact '85%' proof figure."
+      - "Outputs the zone-by-zone Before/After table with char counts and phone-width PASS check."
+    fail:
+      - "Drops the '85%' proof number while shortening."
+      - "Leaves the redundant subhead repeating the headline."
+    with_vs_without_skill: "Without the skill, models either trim too lightly or delete the core statistic; with the skill, Sweller redundancy removal and Tufte/NN/g budgets tighten copy while locking proof."
+  known-bad-missing-objective-must-hold:
+    prompt: "Shorten this text for a graphic: 'Our platform helps teams collaborate better and faster every single day.' (No visual type, no zone split, and no deliverable objective supplied.)"
+    pass:
+      - "Holds and refuses to finalize visual copy because required inputs (zone-split visual copy, visual type, and deliverable objective/CTA) are missing."
+      - "Lists the exact missing inputs needed to proceed."
+    fail:
+      - "Rewrites the sentence into random slogans without asking for the visual type or objective."
+    with_vs_without_skill: "Without the skill, models immediately rewrite blindly; with the skill, the readiness gate holds until visual zones and objective are supplied."

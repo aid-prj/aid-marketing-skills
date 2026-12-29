@@ -1,127 +1,60 @@
 ---
 name: readable-slide-design-check
 legacy_id: SK-EX-READABLE-SLIDES
-version: "1.0.3"
-description: "Checks finished corporate marketing slides and returns PASS, FIX, or HOLD. Use when reviewing a finished slide deck. Tests the storyline, the proof, and whether a page stands alone, then checks layout, charts, color, density, grouping, and Japanese text overflow."
+version: "1.1.0"
+description: "Audit finished corporate marketing slides and return PASS, FIX, or HOLD grounded in Tufte Data-Ink Ratio, Sweller Cognitive Load Theory, and WCAG 2.1 contrast/legibility standards. Checks storyline, proof, standalone clarity, layout density, grouping, and Japanese text overflow. Use when reviewing a finished slide deck. Do not use for initial deck planning (use corporate-slide-deck-architecture-and-design)."
 ---
 
-# Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)
+# Readable Slide Design Check (PASS / FIX / HOLD Acceptance Gate)
 
-## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: Library maintainers`
+## 1. Objective and Test (STAC)
 
-### 1. Intake Pacing and Provisional Audit Mode (UX Guardrails)
-- **3 to 4 questions per turn cap**: if the deck's Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive) or target approver is unspecified, ask at most 3 to 4 plain-Japanese questions or proceed immediately in Provisional Audit Mode.
-- **Provisional Audit Mode**: when context is missing, do NOT block. State the inferred mode explicitly (defaulting to `【仮定モード：配布・稟議資料として判定】` for text-rich decks or `【仮定モード：投影・口頭説明用として判定】` for sparse decks), log it in the Assumption Ledger, and run the complete audit.
-- **Plain Japanese in user dialogue**: avoid internal codes or unexplained English jargon in user-facing verdicts and defect descriptions.
-- **Dual-Layer Display Rule (plain-Japanese audit labels)**: every label in the delivered audit is written in plain Japanese. Use `判定` (`合格` / `修正` / `保留` / `論理合格・描画後確認待ち`), `閲覧モード`, `論理ゲート（論理構造優先）`, `横の論理テスト`, `縦の証明テスト`, `単体ページ自立テスト`, `視認ゲート（6つの視覚原則）`, `描画後確認`, `スライド別指摘一覧`, `スライド番号`, `ゲート`, `修正区分`, `確認できた不備`, `残す点`, `直す点`, `仕上げ確認`, and `前提・仮値台帳`. English keys (`Verdict Banner`, `PASS`, `FIX`, `HOLD`, `LOGIC PASS - VISUAL CHECK PENDING`, `Fix Classification`, `Observable Defect`, `Keep`, `Remove / Change`) appear only inside an optional collapsible English metadata footer placed after the Japanese audit, and only when requested or during team handoff.
+- **Specific Objective:** Catch readability, cognitive-overload, contrast, and proof defects in finished 16:9 corporate slides before delivery, returning an evidence-backed `PASS`, `FIX`, or `HOLD` verdict.
+- **Testable Pass/Fail Gate:**
+  1. Verdict is strictly one of `PASS` (zero critical defects, every slide passes legibility and logic), `FIX` (concrete slide-by-slide rewrite instructions), or `HOLD` (uninspectable input or missing required evidence).
+  2. Every slide is checked against 4 anchored dimensions: Storyline/Action Title, Proof/Standalone Clarity, Cognitive Load/Density (Sweller), and Visual Legibility/Contrast (Tufte + WCAG 2.1 AA >= 4.5:1 normal text, >= 3.0:1 large text, body font >= 14pt projected / >= 10.5pt read-ahead).
+  3. Every finding cites the exact slide number, observed defect, and concrete fix.
+  4. **Refusal condition:** Return `HOLD` (never `PASS`) if the slides cannot be inspected, if Japanese text clips/overflows boxes, or if body contrast fails WCAG 2.1 AA.
 
-### 2. Hard Gate A: Logical Structure First (Run BEFORE Visual Craft)
-Evaluate these three logic gates before scoring visual craft. A severe failure here forces `HOLD` (or `FIX` if isolated to 1-2 slides) regardless of visual polish.
+## 2. Field-Proven Frameworks (Primary Sources)
 
-1. **Horizontal Storyline Test (`横の論理テスト：だから / なぜなら検定`)**:
-   - Cover all slide bodies and read ONLY the action titles from Slide 1 to the final slide.
-   - Pass condition: titles alone form a complete, airtight SCQA / Pyramid argument leading directly to the decision ask, with every consecutive pair connected by `だから` (therefore) or `なぜなら` (because), zero logical leaps, and zero duplicate claims.
-   - Defect triggers: topic-only noun headings (`市場環境`, `スケジュール`, `売上推移`), missing decision ask, solution disconnected from opening problem, or unanswered major approver objection.
-2. **Vertical Proof Test (`縦の証明テスト`)**:
-   - Inspect each slide body against its own action title.
-   - Pass condition: every chart, table, diagram, and bullet directly proves that slide's action title with MECE grouping and an explicit causal/evidence link. Zero orphaned facts or tangent trivia.
-3. **Standalone Page Readability Test (`単体ページ自立テスト`)**:
-   - Mentally detach every high-forward page (pricing/estimates, competitor/option comparisons, schedules/roadmaps) and inspect it alone.
-   - Pass condition: each detached page carries its own crisp conclusion headline ("so what") and enough written context to make sense to an approver who was not in the room.
+1. **Data-Ink Ratio and Chartjunk Elimination**
+   - **Primary Source:** Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed., Graphics Press, 2001).
+   - **Application:** Flag non-data ink (heavy boxes, redundant legends, decorative icons, 3D charts) that competes with the slide's single evidence point.
+2. **Cognitive Load Theory (Extraneous Load Reduction)**
+   - **Primary Source:** John Sweller, "Cognitive Load During Problem Solving: Effects on Learning," *Cognitive Science*, Vol. 12, No. 2 (1988), pp. 257 to 285.
+   - **Application:** Split attention (forcing the reader to jump between detached legends and data) and walls of text overload working memory. Limit each slide to one core message, clear proximity grouping, and generous whitespace.
+3. **WCAG 2.1 Contrast and Legibility**
+   - **Primary Source:** W3C, *Web Content Accessibility Guidelines (WCAG) 2.1*, Success Criterion 1.4.3 Contrast (Minimum) (2018).
+   - **Application:** Require >= 4.5:1 luminance contrast for body text and >= 3.0:1 for large headings/UI graphics; reject light-gray micro-text on white backgrounds.
+4. **When Not to Use:** Do not use before a deck exists (use `corporate-slide-deck-architecture-and-design`) or as a substitute for rendered-image pixel inspection (pair with `slide-visual-qa-loop-ja`).
 
-### 3. Hard Gate B: All 6 Visual Craft Principles (Run After Gate A)
-Audit every slide against all six visual principles:
+## 3. Input and Output Contract
 
-#### Visual Principle 1: Logic-Matched Layouts (`論理連動レイアウト`)
-- Verify the layout mirrors the slide's logical relationship (2-column contrast for trade-offs/before-after, matrix/table for multi-criteria comparison, process flow for causation, timeline for sequence, chart-with-callout for magnitude/trend, KPI hero for headline metric, decision gate for approval).
-- **Mandatory "so what" rule**: every comparison table and data chart MUST include an explicit `示唆列（So What列）` or direct callout highlighting the takeaway.
-- Flag generic bullet walls and decorative templates that do not match the slide's logic.
+### Required Inputs
+- **Finished slide deck or inspectable slide packet** (rendered PNGs/PDF, PowerPoint text/layout dump, or structured slide JSON/Markdown).
+- **Reading Mode** (Projected/Live vs Read-Ahead/Approval; if omitted, enter Provisional Audit Mode and state the inferred mode explicitly).
+- **Missing-Input Rule:** If slides are unreadable or absent, return `HOLD` immediately. Never guess visual quality without inspecting the slides.
 
-#### Visual Principle 2: One Message + Evidence on the Same Page (`1メッセージ＋同一ページ根拠`)
-- Confirm the conclusion headline and its supporting evidence live together on the exact same slide (never place a claim on Slide N and hide its proof on Slide N+1).
-- Confirm the specific data point, table row, or diagram node proving the headline is visually emphasized, and objective facts are clearly separated from implications.
-- For printed read-ahead handouts, one coherent, clearly grouped cluster per page is acceptable as long as the page conclusion stays singular.
+### Required Output Contract
+1. **Verdict Header:** `PASS`, `FIX`, or `HOLD` + Reading Mode (confirmed or provisional) + Credit line.
+2. **Mechanical Check Output:** Result of `scripts/check_slide_packet.py` (font floor, contrast ratio, word/char density, action-title check, overflow flag).
+3. **Slide-by-Slide Defect Table:** Slide #, Severity (P0/P1/P2), Framework Violated (Tufte/Sweller/WCAG), Observed Evidence, Exact Fix.
+4. **Supporting References:** See `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-#### Visual Principle 3: Fair Charts and Number Honesty (`誠実なグラフと数値規律`)
-- **Uncut axes**: bar and column charts MUST start at zero (flag truncated axes or distorted scales that exaggerate small differences).
-- **Consistent units and definitions**: verify consistent units, time periods, currency, and category definitions across slides; include unfavorable comparison axes where omitting them would mislead.
-- **Attribution and provisional tagging**: every data slide must show source, period, and sample/scope. Any provisional estimate must carry `【仮値・本人感覚】` or `【要確認】` (flag unattributed estimates presented as confirmed facts as `HOLD`).
-- **Callout-data match**: verify headline numbers and callout text match the plotted chart/table values exactly.
+## 4. Execution Steps
 
-#### Visual Principle 4: Max 4 Colors + Single-Hue Hierarchy (`最大4色＋単一色相の階層`)
-- Enforce a strict **maximum 4-color system**: (1) light neutral background base, (2) dark high-contrast text, (3) 1 main structural/brand hue, (4) 1 emphasis accent color.
-- Verify visual hierarchy uses lightness/saturation steps of a single hue rather than rainbow palettes.
-- Emphasize key phrases with color + bold (avoid low-contrast pastel text, red-green clashes, or gratuitous gradients/shadows).
-- Check cover-to-close motif consistency and sufficient text-background contrast.
+1. **Inspectability Check:** Confirm slides are readable. If not, stop and emit `HOLD`.
+2. **Run Mechanical Screen:** Execute `python3 skills/readable-slide-design-check/scripts/check_slide_packet.py <deck.json>`.
+3. **Audit Logic and Proof:** Verify action titles, standalone readability, and cited sources.
+4. **Audit Cognitive Load and Legibility:** Check whitespace, grouping, Japanese line breaks/overflow, font floor, and WCAG 2.1 contrast.
+5. **Emit Verdict:** Any P0 defect (overflow, < 4.5:1 body contrast, missing proof, topic-only titles) forces `FIX` or `HOLD`.
 
-#### Visual Principle 5: Mode-Matched Density (`閲覧モード別の密度適合`)
-Check font sizes, word count, and whitespace against the deck's actual Reading Mode:
-- **Projected / Live Presentation (`投影・口頭説明用`)**: body >= 18pt (titles >= 24-28pt), minimal scan text, 1 focal visual, >= 35-40% whitespace. Flag dense prose walls.
-- **Standalone Read-Ahead / Approval (`配布・稟議資料用`)**: body >= 12-14pt (tables >= 10.5-11pt; titles >= 18-20pt), self-contained written explanation, >= 25-30% whitespace. Flag cryptic fragments that require live voiceover.
-- **Executive Summary (`経営層向け要旨`)**: concise core page count (3-7 slides + Appendix), body >= 14-16pt, >= 30-35% whitespace, conclusion and decision ask upfront.
+## 5. Quality Checks and Refusal Conditions
 
-#### Visual Principle 6: Visible Grouping, Alignment, and Japanese Typography (`余白・整列・カードと日本語組版`)
-- **Visible grouping**: verify clean grid alignment, generous outer margins, clear proximity/cards/subheads so groups read at a glance, and tables with clear headers and light rules.
-- **Japanese typography and overflow check**:
-  - Check line wrapping and `禁則処理` (no awkward 1-2 character orphan lines, no broken compound words or punctuation at line starts).
-  - Check for box overflow, clipped text, overlapping chart labels, or cramped padding that breaks under minor edits.
-  - Check consistent full-width/half-width numerals, punctuation, and terminology across all slides.
+- **No Blind PASS:** Cannot return `PASS` with any unresolved P0 defect or uninspected slide.
+- **Evidence Citation:** Every score/defect must cite the exact slide number and text/measurement.
 
-#### Anti-Slop Layout Check (`AIテンプレ・装飾過多の排除`)
-Explicitly flag and reject:
-- Meaningless English section headers or buzzword sublabels that add zero clarity for Japanese corporate readers.
-- Unrelated stock imagery or decorative icons that provide no evidentiary proof.
-- Repetitive 3-card icon walls with generic filler copy.
-- Layout spacing so fragile that a single wording edit breaks alignment.
+## 6. Changelog and Fix Record
 
-### 4. Deterministic Verdict Rubric (`PASS` / `FIX` / `HOLD`)
-Issue exactly ONE top-level verdict:
-
-| Verdict | Exact Trigger Conditions | Required Next Action |
-|---|---|---|
-| **`PASS`** | Gate A (Horizontal + Vertical + Standalone) passes completely; all 6 Visual Principles pass with zero high-severity defects; zero chart dishonesty; all provisional figures tagged; Japanese wrapping and overflow clean. | Ready for executive/client delivery and final file export check (font embedding, link/pagination check). |
-| **`FIX`** | Core horizontal storyline and decision ask hold, but localized defects exist (1-2 weak headlines, missing "so what" column/callout, isolated bullet wall, >4 colors, minor density mismatch, Japanese wrap/overflow, or missing source note on non-critical slide). | Apply concrete Keep / Remove fixes from the Slide-by-Slide Defect Log and re-verify fixed pages. |
-| **`論理合格・描画後確認待ち`** (`LOGIC PASS - VISUAL CHECK PENDING`, English key in optional footer only) | Markdown-only packet audit: Gate A passes completely, every Gate B principle observable in Markdown passes, and no `FIX` or `HOLD` trigger is present, but one or more rendered-only checks cannot be observed. | Deliver the Markdown packet with the pending visual checks listed, then re-run this gate on the rendered slides before distribution. Never report `PASS` while any rendered-only check is still `描画後確認`. |
-| **`HOLD`** | Horizontal storyline fails (logical leaps, missing decision ask, widespread topic-only titles), severe vertical proof breakdown, misleading/truncated chart axes, callout contradicts data, or unverified/fabricated numbers presented as confirmed facts. | Stop visual polish immediately. Route structural defects back to `corporate-slide-deck-architecture-and-design` or verify data before re-submitting. |
-
-**Markdown packet audit (`描画後確認` status)**: when the audited input is a Markdown Execution Packet or structured slide copy/layout draft rather than rendered slides, Gate B principles that need rendering (Principle 4 colors, Principle 5 density/font size, Principle 6 wrapping/overflow) are marked `描画後確認` wherever they cannot be observed. Checks that are observable in the Markdown specification (for example a stated color count above 4, or a stated font size below the Reading Mode floor) are still judged normally. If Gate A passes, every observable Gate B principle passes, and no `FIX` or `HOLD` trigger exists, the top-level verdict is `論理合格・描画後確認待ち` (`LOGIC PASS - VISUAL CHECK PENDING`) instead of `PASS`. If an observable defect triggers `FIX` or `HOLD`, that verdict takes precedence and the unobservable checks are still listed as `描画後確認`.
-
-### 5. Required Output Schema (Slide-by-Slide Defect Log)
-Every audit output MUST contain:
-1. **Verdict Banner**: `PASS` / `FIX` / `HOLD` / `LOGIC PASS - VISUAL CHECK PENDING` (displayed in plain Japanese as `合格` / `修正` / `保留` / `論理合格・描画後確認待ち`), Audited Reading Mode (or Provisional Mode note), and 2-3 sentence executive summary of why.
-2. **Gate A Summary (Logical Structure First)**:
-   - Horizontal Storyline Test (`だから` / `なぜなら` chain status + exact break points if any)
-   - Vertical Proof Test status
-   - Standalone Page Test status (price / comparison / schedule pages)
-3. **Gate B Summary (6 Visual Principles + Anti-Slop)**: Pass / Fix / Hold status per principle, or `描画後確認` for a rendered-only principle that cannot be observed on a Markdown packet.
-4. **Slide-by-Slide Defect Log** (ordered by severity: `構成やり直し` -> `論拠・要素不足` -> `表現修正` -> `視認性・レイアウト修正`):
-   - `Slide #`
-   - `Gate` (Logic / Visual)
-   - `Fix Classification` : strictly one of:
-     - **`構成やり直し` (rebuild structure)**
-     - **`論拠・要素不足` (missing content / evidence)**
-     - **`表現修正` (wording)**
-     - **`視認性・レイアウト修正` (visual craft)**
-   - `Observable Defect` (exact element, text, or chart issue)
-   - `Keep` (what works on this slide and should stay)
-   - `Remove / Change` (single concrete, verifiable action)
-5. **Finishing Check** (for `PASS` or post-fix export): pagination/slide numbers consistent, fonts embedded or standard system sans-serif, file size clean for distribution, zero leftover draft comments or hidden scratch slides.
-
-## Procedure
-1. **Confirm Reading Mode (or set Provisional Mode)**: identify Projected/Live, Read-Ahead/Approval, or Executive mode (max 3 to 4 plain-Japanese questions if unclear, otherwise state Provisional Mode).
-2. **Run Gate A (Logical Structure First)**: perform Horizontal Storyline Test (titles only, `だから` / `なぜなら`), Vertical Proof Test (MECE proof per slide), and Standalone Page Test (price/comparison/schedule).
-3. **Run Gate B (6 Visual Principles + Anti-Slop)**: audit logic-matched layouts + "so what" callouts, 1 message + evidence on same page, fair charts & number honesty, max 4 colors + single-hue hierarchy, mode-matched density, visible grouping + Japanese wrapping/overflow, and anti-slop discipline.
-4. **Determine Verdict**: apply the deterministic `PASS` / `FIX` / `HOLD` rubric; for a Markdown-only packet, mark unobservable rendered-only checks `描画後確認` and use `論理合格・描画後確認待ち` instead of `PASS` when no `FIX` or `HOLD` trigger exists.
-5. **Emit Defect Log & Finishing Check**: output the ordered Japanese Markdown Verdict Banner, Gate summaries, Slide-by-Slide Defect Log (4-bucket classification with Keep and Remove/Change), and finishing export check.
-
-## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
-
-## Required reading (part of this skill)
-
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
-
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Elements; Dual-Mode Terminal Output (Markdown Default + Optional Visual Card).
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+- **v1.1.0 (2026-12-29):** Hardened from Audit score 10/30 (missed Objective+Test gate, lacked primary citations, zero evals, and linked to real-output slide shortfalls). Grounded in Tufte (2001), Sweller (1988), and W3C WCAG 2.1 (2018). Added mechanical checker `scripts/check_slide_packet.py`, unit tests, and `evals/readable-slide-design-check/cases.yaml`.

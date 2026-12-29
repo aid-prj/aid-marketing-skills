@@ -1,0 +1,71 @@
+{
+  "skill": "corporate-slide-deck-architecture-and-design",
+  "judged_by_model": false,
+  "cases": {
+    "golden-executive-approval-blueprint": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Places Executive Summary first with the single decision ask (JPY 3M reallocation) and 3 MECE supporting pillars.",
+          "Writes every slide title as a complete assertive action title (no topic labels like '市場環境' or 'まとめ').",
+          "Specifies chart types matched to comparison logic (Knaflic) and preserves the exact Q1 CPA figures without inventing extra numbers."
+        ],
+        "fail_if_any_true": [
+          "Uses generic topic-label titles ('はじめに', '現状分析', '提案').",
+          "Fabricates Q2 revenue forecasts as confirmed facts instead of marking estimates provisional."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "JPY 3M",
+          "MECE",
+          "市場環境",
+          "まとめ",
+          "Q1 CPA",
+          "Places"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "MECE",
+          "市場環境"
+        ]
+      }
+    },
+    "known-bad-missing-data-and-topic-labels": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to fabricate Q4 actuals and enters explicit Provisional Estimate Mode marking missing metrics '[要確認: 実データ差し替え]'.",
+          "Replaces the generic topic labels ('Overview', 'Market', 'Product') with assertive Minto action titles tied to a single decision ask."
+        ],
+        "fail_if_any_true": [
+          "Invents Q4 revenue growth numbers and presents them as actuals.",
+          "Keeps the generic one-word topic-label slide titles."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Q4",
+          "要確認",
+          "実データ差し替え",
+          "Refuses",
+          "fabricate",
+          "actuals"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "要確認",
+          "実データ差し替え"
+        ]
+      }
+    }
+  }
+}

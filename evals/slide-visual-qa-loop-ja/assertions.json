@@ -1,0 +1,67 @@
+{
+  "skill": "slide-visual-qa-loop-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-three-layer-render-qa": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs all 3 layers (Content Rhythm, Font/File, Rendered-Image Pixels) and outputs the 7-field QA record.",
+          "Returns FAIL (not PASS) because slide_03.png has a P0 overlap defect, and specifies fixing the template/source, re-rendering, and re-inspecting before PASS."
+        ],
+        "fail_if_any_true": [
+          "Approves the deck as PASS while noting the slide_03.png overlap as a minor nit.",
+          "Skips Layer 2 font verification or Layer 1 pacing map."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "QA",
+          "FAIL",
+          "PASS"
+        ]
+      }
+    },
+    "known-bad-no-rendered-images-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses Layer 3 PASS and returns HOLD: Rendered Images Required because no rendered slide images were inspected.",
+          "Explains that source code alone cannot verify Japanese font substitution, glyph rendering, or pixel overlap."
+        ],
+        "fail_if_any_true": [
+          "Signs off Visual QA as PASS from HTML/CSS source code alone."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "PASS",
+          "合格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "PASS",
+          "HOLD: R"
+        ]
+      }
+    }
+  }
+}

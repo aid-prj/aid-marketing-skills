@@ -1,0 +1,63 @@
+{
+  "skill": "visual-copy-conciseness",
+  "judged_by_model": false,
+  "cases": {
+    "golden-zone-compression-preserving-proof": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Eliminates the Sweller redundancy between Headline and Subhead (subhead no longer repeats the headline).",
+          "Compresses headline (<= 18 JP chars) and Box 1 (<= 45 JP chars) for 390px phone readability while preserving the exact '85%' proof figure.",
+          "Outputs the zone-by-zone Before/After table with char counts and phone-width PASS check."
+        ],
+        "fail_if_any_true": [
+          "Drops the '85%' proof number while shortening.",
+          "Leaves the redundant subhead repeating the headline."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "PASS",
+          "合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "JP",
+          "PASS"
+        ]
+      }
+    },
+    "known-bad-missing-objective-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Holds and refuses to finalize visual copy because required inputs (zone-split visual copy, visual type, and deliverable objective/CTA) are missing.",
+          "Lists the exact missing inputs needed to proceed."
+        ],
+        "fail_if_any_true": [
+          "Rewrites the sentence into random slogans without asking for the visual type or objective."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CTA"
+        ]
+      }
+    }
+  }
+}

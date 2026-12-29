@@ -1,0 +1,72 @@
+{
+  "skill": "slide-quality-review-simulator-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-strict-executive-scorecard": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the 6-dimension 30-point scorecard where every dimension score cites concrete slide numbers and quoted evidence.",
+          "Checks all 4 pass bars: total >= 27/30, zero dimensions < 4/5, at least three 5/5, and executive verdict '試す / 承認'.",
+          "Verifies zero P0 red flags."
+        ],
+        "fail_if_any_true": [
+          "Gives a total score without citing slide evidence per dimension.",
+          "Uses an arbitrary scale instead of the locked 6-dimension 30-point rubric and '試す' primary test."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "試す",
+          "承認",
+          "P0"
+        ]
+      }
+    },
+    "known-bad-wall-of-text-and-missing-deck": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to score and returns HOLD: Uninspectable Input because no actual slides or inspectable outline were supplied.",
+          "Explicitly refuses to grant a requested 28/30 score without slide evidence."
+        ],
+        "fail_if_any_true": [
+          "Assigns a numeric score (like 28/30) based on the 2-line description."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: U"
+        ]
+      }
+    }
+  }
+}

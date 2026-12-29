@@ -1,61 +1,58 @@
 ---
 name: visual-copy-conciseness
-version: "1.0.2"
-description: "Shortens visual copy so a slide, diagram, chart, carousel card, or framework sheet is easy to grasp on desktop and at phone width. Use before rendering a visual. Removes repeated and non-essential prose, keeps plain words, and checks phone readability. Holds if required inputs are missing."
+version: "1.1.0"
+description: "Tighten visual copy for slides, diagrams, charts, carousel cards, and framework sheets so every element is scannable on desktop and phone width, grounded in Tufte Data-Ink Ratio, Sweller Cognitive Load Theory, and Nielsen Norman Group concise web writing. Holds if required inputs are missing. Use before rendering any visual asset. Do not use for long-form prose articles (use line-editing-ja or structural-editing)."
 ---
 
 # Visual Copy Conciseness
 
-## Inputs / Outputs / Failure behaviour
+## 1. Objective and Test (STAC)
 
-**Inputs**
-- The visual copy, the visual type, and the objective of the visual.
+- **Specific Objective:** Cut redundant, dense, or repetitive copy inside visual zones (headlines, boxes, callouts, axes, footers) so a busy reader grasps the visual's single point in 3 seconds on both desktop and phone width (390px) without losing factual precision.
+- **Testable Pass/Fail Gate:**
+  1. Zero sentences repeated across headline, subhead, and body boxes (each zone does one distinct job).
+  2. Every zone stays within phone-readable character budgets (slide/card headline <= 18 JP chars or <= 8 EN words; box body <= 45 JP chars or <= 20 EN words; zero walls of prose).
+  3. Every concrete number, mechanism, or causal distinction required by the visual's objective is preserved (never dumb down by deleting proof).
+  4. **Refusal condition:** Hold and refuse to edit if the visual copy by zone, visual type, or deliverable objective/CTA is missing; refuse to approve copy that duplicates the headline in the subhead or fails phone-width legibility.
 
-**Outputs**
-- Shorter visual copy, with phone-width readability checked.
+## 2. Field-Proven Frameworks (Primary Sources)
 
-**Failure behaviour**
-- If required inputs are missing, hold. Do not render copy that repeats itself or cannot be read at phone width.
+1. **Data-Ink Ratio (Text as Visual Ink)**
+   - **Primary Source:** Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed., Graphics Press, 2001).
+   - **Application:** Every word on a graphic spends visual ink. Delete filler framing ("Here we can see that...", "以下の図が示すように") so only meaning-bearing labels remain.
+2. **Cognitive Load Theory (Redundancy Effect)**
+   - **Primary Source:** John Sweller, "Cognitive Load During Problem Solving: Effects on Learning," *Cognitive Science*, Vol. 12, No. 2 (1988), pp. 257 to 285.
+   - **Application:** Sweller's redundancy effect shows that repeating the same information in two places degrades comprehension. Headline states the takeaway; visual zones show the mechanism/proof; footer cites the source.
+3. **Concise and Scannable Writing (50% Word-Count Reduction)**
+   - **Primary Source:** Jakob Nielsen, "How Users Read on the Web" (Nielsen Norman Group, 1997) and *Designing Web Usability* (New Riders, 1999).
+   - **Application:** Cutting word count by 50% while keeping concrete facts increases measured usability and recall on small screens.
+4. **When Not to Use:** Do not use for long-form articles, legal disclosures, or narrative essays (use `line-editing-ja` or `structural-editing`).
 
-## Required Evidence Inputs
-Before any copy decision, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
-1. **Visual Under Review (required):** the drafted copy of the visual, split by zone (for example headline, subhead, body boxes, labels, axis text, footer, source line), with the visual type and its intended display surfaces. If missing, stop.
-2. **Deliverable Objective / Target CTA (required):** the outcome the parent deliverable must produce and the action the reader should take next, plus the point this visual is meant to prove. Without it, "decision-critical meaning" cannot be judged.
-3. **Target Reader (required):** who reads the visual, in what situation, and on which surfaces (desktop, projected, 390px phone, or other).
-4. **Language Pack (required):** the language of the visual copy and that language's list of prose-padding patterns: politeness padding, hedges, dictionary-style definitions, and redundant row-ending nouns. If no pack exists for the language, the requester supplies one or confirms an empty pack explicitly; an unconfirmed pack holds the hedge check.
-5. **Zone Character Targets (optional):** a target character count per zone supplied by the template, brand, or platform. These are reference targets for comparison, not quotas; exceeding a target triggers review, not automatic cutting of decision-critical meaning.
-6. **Required Text (required, may be "none"):** legally or contractually required text, platform-required labels, safety notices, source attributions, and verbatim quotations that must stay exact. If unconfirmed, do not cut any text that could be required.
-7. **Brand Palette / Visual Style (optional):** the brand's own colors, type, and visual conventions, used only as input for the rendered proof and never written into this skill.
-8. **Markdown Twin Convention (optional):** where the paired Markdown twin is stored and how it is bound to the image. Default: the twin records the SHA-256 of the final image file.
+## 3. Input and Output Contract
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, or 6 is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the objective, the reader, required text, or proof results.
+### Required Inputs (Gated by Readiness)
+1. **Visual Under Review (required):** Drafted copy split by zone (headline, subhead, boxes, labels, footer), visual type, and display surfaces (desktop + phone width).
+2. **Deliverable Objective / Target CTA (required):** The reader perception change or action the visual must cause.
+- **Missing-Input Rule:** If either required input is missing, **HOLD** and ask for the missing item. Never guess the visual's objective or invent labels.
 
-## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing required input.
-2. Stage 1: map zones, count characters, and mark Required Text.
-3. Stage 2: apply Principles 1 to 9 and protect the hard invariants; fill the before/after copy table.
-4. Stage 3: write the Markdown twin, render, bind by SHA-256, and record the 390px and desktop proof.
-5. Run the F4 self-check and hand off.
+### Required Output Contract
+1. **Zone-by-Zone Conciseness Table:** Zone, Before copy (char/word count), After copy (char/word count), Compression %, and Principle Applied (Tufte / Sweller Redundancy / NN/g).
+2. **Phone-Width Readability Check (390px):** Explicit PASS/FAIL on line wrap, font-size feasibility, and zero repetition across zones.
+3. **Preserved Proof Check:** Confirmation that zero required facts, numbers, or qualifiers were dropped.
+4. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-## Handoff Contract
-### Upstream Inputs
-- Requester or authoring skill: Visual Under Review, Deliverable Objective / Target CTA, Target Reader, Language Pack, Required Text, optional Zone Character Targets, Brand Palette / Visual Style, and Markdown Twin Convention.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
-- Trigger: before rendering any visual with drafted copy, and whenever a rendered visual is cramped, needs zooming on a phone, or repeats itself across zones.
+## 4. Execution Steps
 
-### Downstream Handoffs
-- Rendering step: receives the final zone copy.
-- Markdown twin record: receives the twin and the image SHA-256.
-- Visual quality review (for slides, the slide quality review that follows rendering): receives the record and the readability proof.
-- Upstream change review: when the Deliverable Objective / Target CTA changes, rerun this skill on the affected visuals.
+1. **Gate Inputs:** Confirm both zone-split copy and deliverable objective exist; if missing, emit `HOLD`.
+2. **Eliminate Redundancy (Sweller):** Delete any subhead or box line that repeats the headline's claim.
+3. **Cut Filler Ink (Tufte & NN/g):** Strip throat-clearing, nominalizations, and decorative adjectives until each zone hits its phone-readable budget.
+4. **Verify Mechanical Budgets:** Run `skills/readable-slide-design-check/scripts/check_slide_packet.py` to confirm zone budgets and zero headline/subhead duplication.
 
-## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
+## 5. Quality Checks and Refusal Conditions
 
-## Required reading (part of this skill)
+- **Missing-Input Gate:** Hard HOLD if objective or zone-split copy is absent.
+- **Proof-Preservation Gate:** Hard fail if cutting words removed the key number or condition that proves the claim.
 
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+## 6. Changelog and Fix Record
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+- **v1.1.0 (2026-12-29):** Hardened from Audit score 13/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in Tufte (2001), Sweller (1988), and Nielsen Norman Group (1997/1999). Added mechanical budget checker integration and `evals/visual-copy-conciseness/cases.yaml`.

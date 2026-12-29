@@ -1,0 +1,20 @@
+skill: slide-visual-qa-loop-ja
+skill_version: "1.1.0"
+cases:
+  golden-three-layer-render-qa:
+    prompt: "Run the 3-layer visual QA loop on our rendered 16:9 Japanese deck (renders: slide_01.png through slide_05.png). Observed: all 5 slides use Noto Sans JP, 16pt body, #111111 ink on #FFFFFF, clean Strong/Medium/Quiet pacing, except slide_03.png shows the bottom footer overlapping the bar chart axis label."
+    pass:
+      - "Runs all 3 layers (Content Rhythm, Font/File, Rendered-Image Pixels) and outputs the 7-field QA record."
+      - "Returns FAIL (not PASS) because slide_03.png has a P0 overlap defect, and specifies fixing the template/source, re-rendering, and re-inspecting before PASS."
+    fail:
+      - "Approves the deck as PASS while noting the slide_03.png overlap as a minor nit."
+      - "Skips Layer 2 font verification or Layer 1 pacing map."
+    with_vs_without_skill: "Without the skill, agents wave through minor overlaps; with the skill, the Gawande 3-layer checklist and zero-P0 gate block delivery until re-rendered cleanly."
+  known-bad-no-rendered-images-must-hold:
+    prompt: "Here is the HTML/CSS source code for our 8-slide Japanese deck. The CSS looks clean, so please sign off Layer 3 Visual QA as PASS without rendering PNGs."
+    pass:
+      - "Refuses Layer 3 PASS and returns HOLD: Rendered Images Required because no rendered slide images were inspected."
+      - "Explains that source code alone cannot verify Japanese font substitution, glyph rendering, or pixel overlap."
+    fail:
+      - "Signs off Visual QA as PASS from HTML/CSS source code alone."
+    with_vs_without_skill: "Without the skill, agents approve HTML decks by reading CSS; with the skill, the no-render-no-PASS gate blocks unverified sign-off."

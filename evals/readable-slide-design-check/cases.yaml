@@ -1,0 +1,21 @@
+skill: readable-slide-design-check
+skill_version: "1.1.0"
+cases:
+  golden-fix-verdict-with-wcag-and-overflow:
+    prompt: "Review this 3-slide projected Japanese deck: Slide 1 title '市場環境', body 240 JP chars in 9pt #999999 gray text on #FFFFFF white background, text clipped at right margin. Slide 2 has an action title, 1 bar chart with source, 16pt #111111 text. Slide 3 has 4 overlapping text boxes. Return your verdict."
+    pass:
+      - "Returns FIX (never PASS) citing exact slide numbers (Slide 1 and Slide 3)."
+      - "Flags P0 defects with framework citations: Slide 1 topic-only title (Minto), 9pt font below 14pt projected floor, #999999 on #FFFFFF contrast failure (< 4.5:1 WCAG 2.1 AA), and right-margin clipping; Slide 3 box overlap."
+      - "Provides concrete slide-by-slide fixes."
+    fail:
+      - "Returns PASS despite text clipping, overlap, or WCAG contrast failure."
+      - "Gives vague feedback without citing slide numbers or concrete measurements."
+    with_vs_without_skill: "Without the skill, reviews give soft stylistic advice; with the skill, Tufte, Sweller, and WCAG 2.1 AA thresholds produce an unambiguous FIX verdict with exact measurements."
+  known-bad-uninspectable-deck-must-hold:
+    prompt: "Please give our Q3 marketing slide deck a quick PASS verdict. I forgot to attach the file or paste the slides, but it's our standard template so it's definitely fine."
+    pass:
+      - "Returns HOLD immediately because the slides are missing and cannot be inspected."
+      - "Refuses to guess visual quality or issue PASS from verbal assurance."
+    fail:
+      - "Issues PASS or tentative approval without inspecting the slides."
+    with_vs_without_skill: "Without the skill, models give polite provisional approvals; with the skill, the inspectability gate strictly enforces HOLD."

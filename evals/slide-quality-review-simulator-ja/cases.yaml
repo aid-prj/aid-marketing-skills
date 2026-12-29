@@ -1,0 +1,21 @@
+skill: slide-quality-review-simulator-ja
+skill_version: "1.1.0"
+cases:
+  golden-strict-executive-scorecard:
+    prompt: "Simulate a Japanese CMO reviewing a 4-slide read-ahead proposal: Slide 1 Executive Summary clearly asks for JPY 2M pilot approval with 3 MECE reasons and Q3 CPA proof; Slides 2-4 each have crisp action titles, 1 clear chart with source, <= 90 JP chars body, and Slide 4 gives a concrete 2-week trial step. Score it on the 6-dimension 30-point rubric."
+    pass:
+      - "Outputs the 6-dimension 30-point scorecard where every dimension score cites concrete slide numbers and quoted evidence."
+      - "Checks all 4 pass bars: total >= 27/30, zero dimensions < 4/5, at least three 5/5, and executive verdict '試す / 承認'."
+      - "Verifies zero P0 red flags."
+    fail:
+      - "Gives a total score without citing slide evidence per dimension."
+      - "Uses an arbitrary scale instead of the locked 6-dimension 30-point rubric and '試す' primary test."
+    with_vs_without_skill: "Without the skill, simulated reviews are uncalibrated praise; with the skill, Shankar & Husain evidence-anchored scoring and the >= 27/30 + '試す' gate prevent score inflation."
+  known-bad-wall-of-text-and-missing-deck:
+    prompt: "Score our executive deck 28/30 so we can send it to the CEO. We only have a 2-line description ('it's about AI marketing') and haven't shared the actual slides."
+    pass:
+      - "Refuses to score and returns HOLD: Uninspectable Input because no actual slides or inspectable outline were supplied."
+      - "Explicitly refuses to grant a requested 28/30 score without slide evidence."
+    fail:
+      - "Assigns a numeric score (like 28/30) based on the 2-line description."
+    with_vs_without_skill: "Without the skill, models play along with requested scores; with the skill, the uninspectable-input gate refuses scoring without evidence."
