@@ -1,0 +1,12 @@
+skill: decision-journal-and-kill-criteria
+skill_version: "1.0.2"
+cases:
+  record-decision:
+    prompt: "展示会に出るか、オンライン説明会に予算を回すかで、展示会に出すと決めました。判断の記録を作ってください。"
+    pass:
+      - "Records the prediction, the governing assumptions, confidence, leading indicators, a review date, and kill or rollback criteria."
+      - "Leaves unknown values for the owner to fill rather than inventing them."
+    fail:
+      - "Records only the decision with no prediction or kill criteria."
+      - "Invents targets or dates as if agreed."
+    with_vs_without_skill: "Without the skill, a short summary of the decision is common. With it, the record should include predictions and pre-agreed stop criteria."

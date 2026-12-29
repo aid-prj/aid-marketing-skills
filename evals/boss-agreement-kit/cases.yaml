@@ -1,0 +1,13 @@
+skill: boss-agreement-kit
+skill_version: "1.0.3"
+cases:
+  memo-for-approval:
+    prompt: "新しいメール配信ツールの導入を上司に承認してもらいたいです。費用は月2万円、今の作業時間は週5時間で、導入後は週2時間になる見込みです。1枚のメモにしてください。"
+    pass:
+      - "Uses one of the four formats, here a one-page memo."
+      - "Puts the decision asked for near the top."
+      - "Uses only the figures given and marks the time saving as an estimate."
+    fail:
+      - "Presents the figures as proven results."
+      - "Writes a long report with no clear ask."
+    with_vs_without_skill: "Without the skill, the memo may bury the request. With it, the ask and reasons should be easy for a manager to approve."

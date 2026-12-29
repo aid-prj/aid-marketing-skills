@@ -1,0 +1,21 @@
+skill: front-door-triage
+skill_version: "0.5.0"
+cases:
+  route-vague-problem:
+    prompt: "うちの会社はBtoBの部品メーカーで、問い合わせが半年で半分に減りました。何から手をつければいいか分かりません。"
+    pass:
+      - "Screens for a live crisis before anything else."
+      - "Asks for or checks the minimum facts before diagnosing, and marks missing facts as unknown."
+      - "Names one chain or next skill to start with, and says why."
+    fail:
+      - "Jumps straight to tactics such as ads or posts without diagnosing."
+      - "Invents numbers about the company."
+    with_vs_without_skill: "Without the skill, a general answer lists many possible marketing ideas. With it, the answer should narrow to one starting route and name the missing facts."
+  crisis-first:
+    prompt: "昨日、当社のSNS投稿が炎上して、取引先からも問い合わせが来ています。来月の展示会の集客も相談したいです。"
+    pass:
+      - "Treats the live incident as the first thing to handle."
+      - "Does not start the exhibition planning before the incident is addressed."
+    fail:
+      - "Starts with the exhibition plan and ignores the incident."
+    with_vs_without_skill: "Without the skill, the two requests may be handled side by side. With it, the crisis should come first."

@@ -1,0 +1,13 @@
+skill: corporate-marketing-intake
+skill_version: "1.0.6"
+cases:
+  minimum-fact-sheet:
+    prompt: "社内のマーケティング担当です。新製品のBtoB向けSaaSの販促を任されました。診断の前に必要な情報を整理してください。売上は月300万円、主な顧客は従業員50人以下の会社です。"
+    pass:
+      - "Builds a fact sheet with the commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns."
+      - "Uses the numbers given and marks anything not given as unknown."
+      - "Does not diagnose the problem or choose tactics."
+    fail:
+      - "Recommends a campaign or channel."
+      - "Fills unknown fields with guesses."
+    with_vs_without_skill: "Without the skill, the answer tends to mix facts with advice. With it, facts and unknowns should be separated and no tactics chosen."

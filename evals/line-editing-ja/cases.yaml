@@ -1,0 +1,13 @@
+skill: line-editing-ja
+skill_version: "1.3.0"
+cases:
+  edit-corporate-draft:
+    prompt: "次の社内向け文章を読みやすく直してください。「本件につきましては、関係各所との調整を踏まえつつ、可及的速やかに対応を進めていく所存でございます。」"
+    pass:
+      - "Keeps the original meaning."
+      - "Removes stiff or empty phrasing and keeps a consistent register for corporate readers."
+      - "Shows what changed or why."
+    fail:
+      - "Changes the meaning or adds claims."
+      - "Leaves the sentence as stiff as before."
+    with_vs_without_skill: "Without the skill, edits are uneven. With it, the edit should be meaning-preserving and explained."
