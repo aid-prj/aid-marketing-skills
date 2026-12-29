@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowi
 
 - FW ID: this skill
 - Framework name: Batch Ad Hit-Rate Calculation (4x Target CPA Minimum Spend + 7-Day Window). Japanese working name: 広告の当たり率の数え方.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are two X posts by one practitioner, merged as one technique in the discovery record, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -73,7 +73,7 @@ Field 3. Hit-rate record. The count of hits, the count of total qualifying ads l
 Field 4. Hold and open line. Every ad not yet qualified, every benchmark not fixed, and the period's furthest point (for example: window still open, day 4 of 7). No result is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 広告の当たり率の数え方」v0.1、2026-12-21。土台はXの実務投稿2件（DTC Midas @DTCMidas、2025-07-16と2025-08-10、保存231件と228件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 広告の当たり率の数え方」v0.1、2026-12-21。土台はXの実務投稿2件（DTC Midas @DTCMidas、2025-07-16と2025-08-10、保存231件と228件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -90,7 +90,7 @@ Inventing a target CPA, a spend figure, or a KPI result; judging an ad before it
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any other Row 12 entry, and no second window or threshold. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field, no merged step from any other Row 12 entry, and no second window or threshold. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

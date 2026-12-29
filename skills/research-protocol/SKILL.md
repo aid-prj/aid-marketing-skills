@@ -16,7 +16,7 @@ description: "Decide what to research for one marketing decision, find the evide
 
 ## F2. Source pin and evidence discipline
 - Source pin: references/originals/kikaku/02_Research_Protocol.md in the installed Marketer, read in full, plus Methods Index row TT-02 and its extraction.
-- Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
+- Evidence labels used in the Master only: [A] held primary, [I] inference, [Local] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. No research is claimed where tools or sources were unavailable. The companion text 08_Marketing_Foundation.md is not held and is never quoted or paraphrased as content.
 
 ## Required Evidence Inputs

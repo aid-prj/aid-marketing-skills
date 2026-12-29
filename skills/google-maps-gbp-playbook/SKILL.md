@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website. Japanese working name: Googleマップで見つけてもらう実行プレイブック.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X article, held in full in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -40,7 +40,7 @@ Tool dependency judgment (the wide-acceptance rule): Google Business Profile and
 
 Recorded caution from the discovery record, carried as the record's note and never presented as the source's own words: the article is framed around US home-service businesses; Japanese shop owners adapt the phone, UTM, and neighborhood check to local Japanese keywords and station names. That adaptation changes the words searched, not the order or the steps.
 
-Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. A rank position, a review count, or a competitor number enters the record only as the reader measured or supplied it. No step, number, or check enters this skill from anywhere but the pinned source. There is no [AID] addition in this skill.
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. A rank position, a review count, or a competitor number enters the record only as the reader measured or supplied it. No step, number, or check enters this skill from anywhere but the pinned source. There is no [Local] addition in this skill.
 
 Drops, with reasons: the source's title claim ("#1 Ranking") and any promise of a top position are dropped. Reason: a ranking outcome is not a step the reader performs, and the claim is the author's framing; the queue's caution on the neighbouring Japanese entry (Q01-05) names the same shape of claim ("guaranteed top ranking") as exaggerated. The skill teaches the work and records the baseline so change can be seen; it promises no position.
 
@@ -74,7 +74,7 @@ Field 5. Website record (source Part 5). Served cities listed in plain text on t
 Field 6. Hold and open line. Every part not run, every setup item not set, every element not performed, and the run's furthest completed part (for example: run stands at Part 2, profile set, review system not yet set). Where a later run re-measures against Field 1, the comparison is recorded here in the reader's own numbers.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill Googleマップで見つけてもらう実行プレイブック」v0.1、2026-12-21。土台はXの実務記事1件（Sarvesh Shrivastava @bloggersarvesh、2026-11-23、保存1,464件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill Googleマップで見つけてもらう実行プレイブック」v0.1、2026-12-21。土台はXの実務記事1件（Sarvesh Shrivastava @bloggersarvesh、2026-11-23、保存1,464件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -93,7 +93,7 @@ Inventing a rank position, a review, a review count, a competitor figure, or any
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any cluster alternate (Q01-02, Q01-05, Q01-06, Q01-08, Q29-02), and no step from any distinct sub-job entry. Where a reader needs one of those jobs, it is a separate line, per the queue's rulings recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field, no merged step from any cluster alternate (Q01-02, Q01-05, Q01-06, Q01-08, Q29-02), and no step from any distinct sub-job entry. Where a reader needs one of those jobs, it is a separate line, per the queue's rulings recorded at F1.
 
 ## F7 Deviation classes
 

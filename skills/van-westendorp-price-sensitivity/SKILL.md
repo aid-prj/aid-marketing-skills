@@ -11,7 +11,7 @@ description: "Find an acceptable price range by asking four questions about too 
 - Author: Peter H. van Westendorp, in the exact form the Master prescribes: Peter H. van Westendorp『NSS-Price Sensitivity Meter (PSM)』(1976年)
 - Skill version: v0.1.8
 - Master: van-westendorp-price-sensitivity Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
-- Source pin: held primary, the complete paper "NSS-Price Sensitivity Meter (PSM) – A new approach to study consumer perception of price" (Proceedings of the 29th ESOMAR Congress, 1976), as republished in full by ESOMAR's Research World, read end to end and verified by its citation line, section order, author byline, and reference list [A]; secondary only for the proceedings page range [S1], and for naming the Newton, Miller and Smith extension [S2] and the practitioner variant of the marginal definitions [S3] as exclusions. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
+- Source pin: held primary, the complete paper "NSS-Price Sensitivity Meter (PSM) – A new approach to study consumer perception of price" (Proceedings of the 29th ESOMAR Congress, 1976), as republished in full by ESOMAR's Research World, read end to end and verified by its citation line, section order, author byline, and reference list [A]; secondary only for the proceedings page range [S1], and for naming the Newton, Miller and Smith extension [S2] and the practitioner variant of the marginal definitions [S3] as exclusions. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
 
@@ -82,18 +82,18 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the governing principles, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
-Signed: AID.
+Signed: Library maintainers.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Price Sensitivity Meter / 価格感度測定（PSM）
 - **Subject:** Offer and price
 - **Core question:** What price feels neither cheap nor expensive?
@@ -102,7 +102,7 @@ Signed: AID.
 
 **Visual rendering and verification rules:**
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -113,7 +113,7 @@ Signed: AID.
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -167,7 +167,7 @@ Source: van-westendorp-price-sensitivity Master v1.0 (Drive ID `1zkNpYtt2x1ulmBQ
 
 14.6 Who runs it: Independent non-maker verification pass (model-agnostic).
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -184,5 +184,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
+- v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.

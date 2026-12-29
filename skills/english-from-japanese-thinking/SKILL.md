@@ -12,7 +12,7 @@ FW ID: SK-W36 | Framework: English drafting from Japanese thinking | Author cred
 Scope statement: this skill produces only the Master's six-field drafting output at F3 (contract, brief, English draft, back-translation check, defendability pass, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps. JE only: no EN variant exists, by definition.
 
 ## F2 Source pin
-Pin: momong, Medium, December 7, 2026; Erika (エリカ), note; Yasui Takashi (保井崇志), note; all verified first-hand by page fetch, passages in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+Pin: momong, Medium, December 7, 2026; Erika (エリカ), note; Yasui Takashi (保井崇志), note; all verified first-hand by page fetch, passages in Master source-gate. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -35,7 +35,7 @@ Credit line, written exactly as the last line of every output: 出典：momong, 
 - ED7. Does every surviving sentence pass the defendability test, and does Field 6 keep unknowns unknown?
 
 ## F5 Exclusions
-Native English composition with no Japanese source; literal translation delivered without the contract and checks; SK-W18 glossary and register work; growth, posting, and scheduling; invented facts, examples, or numbers; idioms the writer cannot explain in Japanese; any presentation of the credited writers' methods as AID's invention.
+Native English composition with no Japanese source; literal translation delivered without the contract and checks; SK-W18 glossary and register work; growth, posting, and scheduling; invented facts, examples, or numbers; idioms the writer cannot explain in Japanese; any presentation of the credited writers' methods as the library's invention.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.

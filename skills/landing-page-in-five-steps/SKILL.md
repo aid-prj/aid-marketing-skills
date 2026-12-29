@@ -13,13 +13,13 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 1, Row 
 
 - FW ID: SK-EX-LP5
 - Framework name: LP in 5 Steps: Purpose, Finished Image, Then Code. Japanese working name: 画像から作るLP 5ステップ.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in full in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one offer (a product or service the reader sells) and the reader's answers to the four purpose questions, run the source's five steps in order and produce (a) a landing page draft as HTML, CSS and JavaScript, with the real materials swapped in and the phone view fixed, and (b) the run record of F3.
 - Scope statement: one landing page for one offer. Not a full website build, not a multi-page site, not ad operation, and not copywriting for the page's sections (the section structure comes from the step 1 structure the AI produces; the copy-structure complement Q02-02 converts separately, see the disposition record below). The page this skill produces is a draft the reader publishes by their own route; publishing is outside this skill.
-- Disposition of the other Row 2 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md sections 2C.6 and 2D.9): Q02-01 is the survivor and is this skill. Q02-02 (834-Word LP Blueprint, @DTCMidas) is a complement, copy structure rather than build workflow; it converts separately and is not merged here. Q02-03 (trust logos on the inquiry page, @appmarkelabo) and Q02-04 (dual-CTA pairing, @appmarkelabo) are conversion parts and convert separately. Q02-05 (4-Step AI Website Build, @CryptooGG_) is a distinct alternate build workflow with a developer-leaning setup (Claude Code, MCP connectors, Playwright) and paid-API dependence; it is not built in this batch and is not an alternate step inside this skill. Q02-06 (5 First-View Patterns, @CMOAI_icra) is a first-view checking complement and converts separately. Q10-04 (Design System to LP Draft with ChatGPT Alone, @mmmiyama_D) is the brand-system-first variant, filed under Row 10; it converts as the Row 10 to Row 2 bridge, not as a second LP build, and is not built here. Silo candidate K7 (KAWAI web page rules, items 073 to 084) is the checking standard named by the queue for this row's procedures; the one place it enters this skill is labelled at F3 Field 7 as an [AID] addition.
+- Disposition of the other Row 2 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md sections 2C.6 and 2D.9): Q02-01 is the survivor and is this skill. Q02-02 (834-Word LP Blueprint, @DTCMidas) is a complement, copy structure rather than build workflow; it converts separately and is not merged here. Q02-03 (trust logos on the inquiry page, @appmarkelabo) and Q02-04 (dual-CTA pairing, @appmarkelabo) are conversion parts and convert separately. Q02-05 (4-Step AI Website Build, @CryptooGG_) is a distinct alternate build workflow with a developer-leaning setup (Claude Code, MCP connectors, Playwright) and paid-API dependence; it is not built in this batch and is not an alternate step inside this skill. Q02-06 (5 First-View Patterns, @CMOAI_icra) is a first-view checking complement and converts separately. Q10-04 (Design System to LP Draft with ChatGPT Alone, @mmmiyama_D) is the brand-system-first variant, filed under Row 10; it converts as the Row 10 to Row 2 bridge, not as a second LP build, and is not built here. Silo candidate K7 (KAWAI web page rules, items 073 to 084) is the checking standard named by the queue for this row's procedures; the one place it enters this skill is labelled at F3 Field 7 as an [Local] addition.
 
 ## F2 Source pin and evidence discipline
 
@@ -40,7 +40,7 @@ The source's technique, in the source's own order (this is the whole of what the
 
 Tool dependency judgment (the wide-acceptance rule): ChatGPT with its image generation and Codex are widely used, mainstream tools a reader can realistically obtain, so depending on them is acceptable for an execution skill even where a paid plan is needed for full access. The access requirement is stated on the skill's face, from the source's own caution: this workflow needs Codex access and image generation access. No obscure or vendor-locked tool appears in the survivor's steps. (The alternate Q02-05's setup is developer-leaning and paid-API dependent; that judgment is recorded at F1 and is one reason it is not this skill.)
 
-Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. No step, prompt, check, or number enters this skill from anywhere but the pinned source, except the one labelled [AID] addition at F3 Field 7. The source's hype framing (「LP制作会社が完全に終わる」, 「月50万円を狙う」) is not carried anywhere in this skill: it is framing, not technique, and the drop is recorded here and in the self-check.
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. No step, prompt, check, or number enters this skill from anywhere but the pinned source, except the one labelled [Local] addition at F3 Field 7. The source's hype framing (「LP制作会社が完全に終わる」, 「月50万円を狙う」) is not carried anywhere in this skill: it is framing, not technique, and the drop is recorded here and in the self-check.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -59,12 +59,12 @@ Field 5. Real materials record (source step 4). Item by item against the source'
 
 Field 6. Phone view record (source step 5). The source's four checks, each marked pass or fixed (with the fix named): (1) text is not too small; (2) buttons are easy to press; (3) spacing is not too tight; (4) the first screen conveys the product. A check not performed is recorded as not performed. Every check is a check of the phone view, which is the step's subject; a look only at a desktop preview performs none of them.
 
-Field 7. Pre-publish operation check ([AID] addition, from silo K7, the checking standard the build queue names for this row: before publishing, links are opened and menus and forms actually operated). Each link on the page opened once, and the inquiry or purchase form operated once end to end, each marked done or not done. This field is an AID addition under the queue's ruling; it is not in the source post and is never presented as the source's step.
+Field 7. Pre-publish operation check ([Local] addition, from silo K7, the checking standard the build queue names for this row: before publishing, links are opened and menus and forms actually operated). Each link on the page opened once, and the inquiry or purchase form operated once end to end, each marked done or not done. This field is a library addition under the queue's ruling; it is not in the source post and is never presented as the source's step.
 
 Field 8. Hold and open line. Every step not done, every placeholder not swapped, every check not performed, and the author's time claim restated only as the author's claim where it is mentioned at all. The run is marked by its furthest completed step (for example: run stands at step 3, code produced, real materials not yet swapped).
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-LP5 画像から作るLP 5ステップ」v0.2、2026-12-21。土台はXの実務投稿1件（あい @ai_300、2026-07-15、保存4,242件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「SK-EX-LP5 画像から作るLP 5ステップ」v0.2、2026-12-21。土台はXの実務投稿1件（あい @ai_300、2026-07-15、保存4,242件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -75,7 +75,7 @@ Field 8. Hold and open line. Every step not done, every placeholder not swapped,
 - CL4. Does Field 4 record the Codex instruction in the source's form and list every deviation Codex introduced, as found?
 - CL5. Does Field 5 account for all five real materials (product images, logo, customer voices, price, CTA wording), each as swapped or as still a placeholder, with no invented customer voice anywhere on the page?
 - CL6. Does Field 6 mark each of the four phone view checks pass, fixed, or not performed, with no check claimed that was not done?
-- CL7. Is Field 7 marked as the [AID] addition it is, and is every link and the form recorded as operated or not operated?
+- CL7. Is Field 7 marked as the [Local] addition it is, and is every link and the form recorded as operated or not operated?
 - CL8. Does Field 8 name every open item, and does the output carry no hype claim, no income figure, and no time promise (the author's time claim appears, if at all, as the author's claim)?
 - CL9. Is the credit line exact and last?
 
@@ -85,7 +85,7 @@ Inventing a purpose answer, a customer voice, a price, or any material the reade
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. The one addition admitted is Field 7, labelled [AID] with its source (silo K7) named, admitted under the build queue's ruling that K7 is this row's checking standard. No other tactic, tool, or step enters.
+Only the F3 output, in the F8 layers. The one addition admitted is Field 7, labelled [Local] with its source (silo K7) named, admitted under the build queue's ruling that K7 is this row's checking standard. No other tactic, tool, or step enters.
 
 ## F7 Deviation classes
 

@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 29, getti
 
 - FW ID: this skill
 - Framework name: Small Local-Business SEO & Blog Procedure Against Giant Portals (5 Parts). Japanese working name: 小さな店のSEOとブログの手順（大手ポータルと戦わない進め方、5部構成）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -79,7 +79,7 @@ Field 6. Part 5 record (the balance). How the run balances SEO with GBP/MEO and 
 Field 7. Hold and open line. Every part or step not performed, named with the reason, and the run's state. No traffic, ranking, or inquiry result is promised anywhere in the record; the source shows no before/after traffic counts, and that absence is recorded here.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 小さな店のSEOとブログの手順」v0.1、2026-12-21。土台はXの実務記事1件（デジタルSEO @digital_seo100、2026-12-01、保存278件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 小さな店のSEOとブログの手順」v0.1、2026-12-21。土台はXの実務記事1件（デジタルSEO @digital_seo100、2026-12-01、保存278件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -97,7 +97,7 @@ Promising traffic, rankings, or inquiries; presenting the source's real-estate c
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no merged step from any other entry, including this row's other line (this skill), which is a complement under its own build. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field and no merged step from any other entry, including this row's other line (this skill), which is a complement under its own build. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

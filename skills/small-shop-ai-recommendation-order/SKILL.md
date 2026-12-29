@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions B
 
 - FW ID: this skill
 - Framework name: Small-Shop Order of Work for AI Recommendations: Basics First, Local Instagram Ads, Then Customer Voices and Case Stories. Japanese working name: AIにすすめられる店になるための、小さな店の仕事の順番.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -40,7 +40,7 @@ Tool dependency judgment (the wide-acceptance rule): Instagram and its ads, Goog
 
 Recorded caution from the discovery record, carried as the record's note and never presented as the source's own words: the author states they are not an LLMO specialist and that nobody knows exactly how AI tools choose shops. This skill carries that limit on its face: the order of work is the source's practice, not a proven account of how AI recommendations are decided, and no field below promises a recommendation.
 
-Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. The ad cost figures (roughly 6 to 12 yen per profile visit, about 9 yen on average) are the author's cited figures for their area and stand in this skill as the author's citation only; the reader's own ad results enter the record only as the reader ran and measured them. No step, number, or angle enters this skill from anywhere but the pinned source. There is no [AID] addition in this skill.
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. The ad cost figures (roughly 6 to 12 yen per profile visit, about 9 yen on average) are the author's cited figures for their area and stand in this skill as the author's citation only; the reader's own ad results enter the record only as the reader ran and measured them. No step, number, or angle enters this skill from anywhere but the pinned source. There is no [Local] addition in this skill.
 
 Drops, with reasons: none of the source's technique is dropped. The source's implied promise (that this order makes AI recommend the shop) is not carried as a promise anywhere; the caution above governs.
 
@@ -74,7 +74,7 @@ Field 5. Review integrity line (source part 5). The standing statement of the ru
 Field 6. Hold and open line. Every part not run, every basic not yet uniform, and the run's position in the source's order (for example: run stands at part 2, ads running, voices not yet asked). No AI recommendation, ranking, or customer count is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill AIにすすめられる店になるための、小さな店の仕事の順番」v0.1、2026-12-21。土台はXの実務投稿1件（なつゆめ @hatsu_note、2026-11-30、保存358件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill AIにすすめられる店になるための、小さな店の仕事の順番」v0.1、2026-12-21。土台はXの実務投稿1件（なつゆめ @hatsu_note、2026-11-30、保存358件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -93,7 +93,7 @@ Writing, scripting, or polishing a customer review, in whole or in part; offerin
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any cluster alternate (Q01-02, Q01-05, Q01-06, Q01-08, Q29-02), and no step from any distinct sub-job entry. Where a reader needs one of those jobs, it is a separate line, per the queue's rulings recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field, no merged step from any cluster alternate (Q01-02, Q01-05, Q01-06, Q01-08, Q29-02), and no step from any distinct sub-job entry. Where a reader needs one of those jobs, it is a separate line, per the queue's rulings recorded at F1.
 
 ## F7 Deviation classes
 

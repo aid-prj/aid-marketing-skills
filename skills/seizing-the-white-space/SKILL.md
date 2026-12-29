@@ -16,7 +16,7 @@ description: "Design or test a new business model with Johnson's four parts: cus
 ## F2. Source pin
 
 - Exact source: Mark W. Johnson, Seizing the White Space: Business Model Innovation for Growth and Renewal, Harvard Business Press, first eBook edition February 2010, ISBN 978-1-4221-2481-9, foreword by A. G. Lafley. Full text held: complete PDF copy found by the title plus pdf search route and read in full in the lane; identity verified from the copy's copyright page, contents, and foreword (verification method and record in source-gate-v2.md).
-- Evidence labels: [A] the held primary, chapter locators; [C] the author's documented cases in the book (Apple iPod and iTunes, Dow Corning and Xiameter, Hilti, Shakti, Tata Nano); [I] an inference labelled as such in the Master; [AID] a local design choice of this skill line. Secondary sources S-A and S-B in the source gate are corroboration only and carry no element.
+- Evidence labels: [A] the held primary, chapter locators; [C] the author's documented cases in the book (Apple iPod and iTunes, Dow Corning and Xiameter, Hilti, Shakti, Tata Nano); [I] an inference labelled as such in the Master; [Local] a local design choice of this skill line. Secondary sources S-A and S-B in the source gate are corroboration only and carry no element.
 - Locators: chapter level only. The held copy carries no stable print pagination, and no page number is claimed for any element (U1).
 - Absent evidence is written "not supplied" in working notes and 「未確認」 inside reader outputs, never filled in.
 - Scope: claimable set C1 to C15 of the source gate record v2 only.
@@ -49,7 +49,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Seizi
 出典：Mark W. Johnson『Seizing the White Space: Business Model Innovation for Growth and Renewal』（Harvard Business Press、2010年）。
 <!-- END OUTPUT SPEC -->
 
-Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, checks, and evidence-gathering steps the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, checks, and evidence-gathering steps the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 
 ## F4. Runtime self-check
 
@@ -98,18 +98,18 @@ White space: the range of potential activities the current business model does n
 
 - v0.1.0 (2026-12-20): first build against Master v1.0, held primary, claimable set only. F3 spliced from the Master's section 2 block and character-compared at Gate 1 (record in gate-record.md).
 
-Signed: AID
+Signed: Library maintainers
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `seizing-the-white-space` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Seizing the white space / ホワイトスペース戦略
 - **Subject:** Strategy
 - **Core question:** How would this new business work?
@@ -118,18 +118,18 @@ A run of `seizing-the-white-space` is **NOT complete** until the filled framewor
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

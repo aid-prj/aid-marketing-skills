@@ -1,0 +1,65 @@
+---
+name: visual-template-and-token-gate
+version: "1.0.0"
+description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that prevents off-standard visuals structurally. Use before rendering, reviewing, or showing any HTML/CSS visual, profile header, carousel card, slide, framework sheet, diagram, or OGP card. Enforces a single design-token file, template-only rendering from a registry, measured live safe-zone crop overlays, side-by-side exemplar comparison, automated checks, and a 5-field visual manifest gate."
+---
+
+# Visual Template and Token Gate
+
+## F1 Header block
+Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
+
+Core objective: make it structurally impossible to produce or show an off-standard visual, so brand consistency and real-page legibility are guaranteed by code rather than by memory or prose reminders.
+
+Companion skills (referenced, not duplicated):
+- `brand-visual-lock-and-series-consistency` (single approved master and series consistency)
+- `generated-asset-acceptance-check` v1.0.3 (non-maker visual final check, Japanese text proofing, rights/likeness, AI disclosure)
+- `carousel-and-diagram-sequence-brief` (one point per slide and sequence brief)
+- `visual-copy-conciseness` (copy density and aspect-ratio conventions)
+
+## STAC Objective
+- **Specific:** Every programmatic visual is rendered exclusively from a registered template ID importing a single `design_tokens.json`, checked against measured live desktop and mobile safe zones, compared side by side with 2 to 3 approved exemplars, and verified by an independent non-maker reviewer before being shown.
+- **Testable:** Four mechanical checks run with deterministic exit codes (0 PASS, 1 FAIL): `scripts/token_lint.py`, `scripts/template_render.py`, automated geometry/palette/mobile-legibility checks, and `scripts/visual_gate.py`.
+- **Achievable:** Uses standard-library Python 3.9+, Pillow, and headless Chromium; any brand supplies its own Layer 2 overlay (`design_tokens.json`, `template_registry.json`, templates, and exemplars).
+- **Consistent:** Shares the 5-field visual manifest contract (`template_id`, `exemplars_compared`, `token_lint_pass`, `safe_zone_evidence`, `non_maker_review`) with the dispatch quality gate and never contradicts the companion skills above.
+
+## Required Evidence Inputs
+Before running this skill, the caller must supply:
+1. `design_tokens.json` (single source of truth for colors, fonts, type scale, spacing, and approved logo asset paths).
+2. `template_registry.json` (registered deliverable template IDs, canvas dimensions, exemplar image paths, and live-measured desktop/mobile safe-zone rectangles).
+3. Structured slot payload JSON for the chosen registered `template_id`.
+4. Live-page safe-zone measurement evidence (URL, viewport, rendered bounding box, and `object-fit` / crop behavior) for any platform surface that crops uploaded images.
+
+If any required input is missing, or if a platform safe zone is marked `unmeasured`, return **HOLD: Research Required** and stop before showing the deliverable. Never substitute upload-dimension guesses or hand-coded freehand HTML.
+
+## Workflow (4 Mechanical Stages)
+
+### Stage 1: Token Discipline (`scripts/token_lint.py`)
+All visual HTML/CSS must import the brand's single `design_tokens.json` via CSS custom properties (`var(--...)`). The linter fails any file that:
+- omits token imports / `var(--...)` usage,
+- hard-codes raw hex, `rgb()`, `rgba()`, or `hsl()` colors outside the generated `:root` token block,
+- uses any color outside the approved palette for the surface mode (`standard` vs `framework_sheet`),
+- hard-codes raw `font-family` stacks or uses unapproved fonts, or
+- fakes a brand logo using typed text instead of an `<img>` or `<svg>` asset from `design_tokens.json`.
+
+### Stage 2: Template-Only Render Pipeline (`scripts/template_render.py`)
+Freehand HTML/CSS authoring is blocked. `template_render.py` refuses to run unless `--template-id` exists in `template_registry.json` and is active. It:
+1. Injects the `:root` token block and logo `file://` URI from `design_tokens.json`.
+2. Runs `token_lint.py` and aborts on any violation.
+3. Renders the PNG at exact canvas dimensions in headless Chromium and measures every visible text and logo DOM bounding box.
+4. Auto-generates desktop and mobile crop previews with the measured safe zone and any avatar/UI exclusion zones overlaid.
+5. Auto-generates a side-by-side exemplar comparison sheet placing the candidate next to 2 to 3 registered approved exemplars.
+6. Runs automated checks: rendered PNG palette conformity, all text/logo bounding boxes inside the safe zone and outside exclusion zones, and minimum text size at mobile display width (default `>= 12px` at 390px viewport). Any failure exits 1.
+
+### Stage 3: Independent Non-Maker Visual Check
+Pass the rendered PNG, the safe-zone crop previews, and the side-by-side exemplar comparison sheet to a reviewer who did not produce the visual, using `generated-asset-acceptance-check` v1.0.3. Self-scoring is rejected mechanically.
+
+### Stage 4: Manifest Gate (`scripts/visual_gate.py`)
+Run `visual_gate.py MANIFEST --stage dispatch|show --registry REG --tokens TOK`.
+- `--stage dispatch` verifies a valid active `template_id` is locked before work starts.
+- `--stage show` verifies all 5 required fields: `template_id`, `exemplars_compared` (>=2 exemplars + existing sheet), `token_lint_pass` (true + existing JSON report with `pass: true`), `safe_zone_evidence` (desktop and mobile measured, existing crop previews, no clipping, mobile text size pass), and `non_maker_review` (reviewer != maker, `is_maker != true`, verdict `PASS`).
+
+See `references/registry-schema.json` for the token and registry schemas and `references/dispatch-gate-wiring.md` for wiring into the dispatch quality gate manifest.
+
+## F3 Credit Line
+Framework / Skill credit: Visual Template and Token Gate (visual-template-and-token-gate v1.0.0).

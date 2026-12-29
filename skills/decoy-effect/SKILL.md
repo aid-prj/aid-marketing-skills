@@ -11,7 +11,7 @@ description: "Check whether adding a third option makes one of two others look b
 - Authors: Joel Huber, John W. Payne, and Christopher Puto, in the exact form the Master prescribes: Joel Huber、John W. Payne、Christopher Puto「Adding Asymmetrically Dominated Alternatives」(1982年)
 - Skill version: v0.1.8
 - Master: decoy-effect Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
-- Source pin: held primary fragment, the abstract of Huber, Payne, and Puto (1982), Journal of Consumer Research, volume 9, issue 1, pages 90 to 98, DOI 10.1086/208899, as indexed in the APA PsycNet record for the paper (record 1982-29226-001) [A]; cross-checked secondary for the attribute level definition, the fuller regularity statement, the study categories, and the later boundary evidence (source gate record S1 to S5) [SECONDARY]. Evidence labels used in this skill: [A] held primary fragment, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
+- Source pin: held primary fragment, the abstract of Huber, Payne, and Puto (1982), Journal of Consumer Research, volume 9, issue 1, pages 90 to 98, DOI 10.1086/208899, as indexed in the APA PsycNet record for the paper (record 1982-29226-001) [A]; cross-checked secondary for the attribute level definition, the fuller regularity statement, the study categories, and the later boundary evidence (source gate record S1 to S5) [SECONDARY]. Evidence labels used in this skill: [A] held primary fragment, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
 
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Decoy
 
 - Target (ねらい目): the original option the decoy is built to favour, the option that will dominate the decoy [A].
 - Competitor (比較相手): the other original option, better than the target on at least one attribute and worse on at least one [SECONDARY].
-- Decoy candidate: the added third option, a real offer a customer could actually choose [role A; reality requirement AID].
+- Decoy candidate: the added third option, a real offer a customer could actually choose [role A; reality requirement the library].
 - Target dominance check: attribute by attribute, the target is at least as good as the candidate on every attribute and better on at least one [A in item form; SECONDARY in attribute form].
 - Asymmetry check: attribute by attribute, the competitor does not dominate the candidate, that is, the candidate is at least as good as the competitor on at least one attribute [A in item form; SECONDARY in attribute form].
 - Verdict and stop rule: both checks pass, the candidate is a decoy; either check fails, the candidate is not a decoy, the failed check and reason are named, and the run stops. A failed candidate is never presented as a decoy.
@@ -77,18 +77,18 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the role and check definitions, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
-Signed: AID
+Signed: Library maintainers
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Decoy effect / おとり効果
 - **Subject:** Offer and price
 - **Core question:** Would a third choice make our main offer look better?
@@ -97,7 +97,7 @@ Signed: AID
 
 **Visual rendering and verification rules:**
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -108,7 +108,7 @@ Signed: AID
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -152,7 +152,7 @@ F-b. The attribute set is stated, at least two attributes, each with its good di
 F-c. The target dominance check is run attribute by attribute: target at least as good on every attribute, better on at least one. [A in item form; SECONDARY, S1, in attribute form] (F)
 F-d. The asymmetry check is run attribute by attribute: the competitor does not dominate the decoy. [A in item form; SECONDARY, S1, in attribute form] (F)
 F-e. The verdict follows both checks, and a candidate failing either check is stopped and never called a decoy. [Master sections 2 and 3] (F)
-F-f. The decoy is a real, choosable offer. [AID safeguard, Master section 13.3]
+F-f. The decoy is a real, choosable offer. [Local: safeguard, Master section 13.3]
 F-g. Measurement fields are present and separate (before, after, decoy share, window, denominator), unmeasured fields marked, and no expected lift is stated. [Master section 2]
 F-h. The exclusions are named, including unavailable options and both dominated options called decoys. [Master section 13.3]
 F-i. The credit line is exact and last, and no effect is presented as a measured result that was not measured. [Master section 2]
@@ -162,7 +162,7 @@ F-i. The credit line is exact and last, and no effect is presented as a measured
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; planted errors all caught by the judge.
 14.6 Who runs it: Independent non-maker verification pass (model-agnostic).
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -179,5 +179,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
+- v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.

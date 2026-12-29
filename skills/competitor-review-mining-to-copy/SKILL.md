@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 - FW ID: this skill
 - Framework name: Competitor Review Mining to a Ranked Complaint-to-Differentiator Copy Table. Japanese working name: 競合レビュー採掘とコピー表.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -70,7 +70,7 @@ Field 5. First copy record (source step 4). The first batch of ads or product co
 Field 6. Hold and open line. Every unfilled row, every unsupplied fact, and any stop at Field 1, listed plainly.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
+出典：ライブラリ管理者「this skill 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

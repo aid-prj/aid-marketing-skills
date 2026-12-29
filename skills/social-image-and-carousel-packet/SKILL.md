@@ -1,13 +1,13 @@
 ---
 name: social-image-and-carousel-packet
-version: "1.0.4"
+version: "1.1.0"
 description: "Strictly model-agnostic, tool-agnostic vendor-neutral Execution Packet builder for social banners, single images, multi-slide carousels and swipe sequences, Story and Reel covers, and short-video thumbnails. Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift."
 ---
 
 # Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails)
 
 ## F1 Header block
-Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: social-image-and-carousel-packet, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
+Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: social-image-and-carousel-packet, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-29) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a complete, vendor-neutral visual Execution Packet for social banners, single images, multi-slide carousels and swipe-picture sequences, vertical Story/Reel cover images, and short-video thumbnails. It is strictly model-agnostic and tool-agnostic: it outputs structured visual briefs, fixed template slots, and deterministic Japanese text layers that work with any image generator or layout tool the marketer already uses. It never renders pixels itself, never names AI models or design vendors, and never instructs an image generator to bake Japanese text into raster pixels. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -149,7 +149,7 @@ Before building a visual Execution Packet, verify the following inputs are suppl
    - **Objective:** Every social image, carousel, cover, or thumbnail a reader sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
    - **Guiding Principle:** Before choosing brand visual lock invariants or writing any visual direction or text layer, read the written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner, and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions from the approved source copy or from product photos alone.
-3. **Target placement and platform dimension specification:** confirmed aspect ratio, pixel dimensions, and UI safe-zone margins (dated within 90 days of platform spec check).
+3. **Live visible-area measurement and live-render verification:** before designing any platform visual, measure each platform's actual visible area on the live rendered page at desktop and mobile widths (visible width/height, safe zone vs. upload canvas, measured date, live source URL). Help-page upload sizes are inputs, never proof. Verify the final asset on the live page with desktop and mobile screenshots before the non-maker final check (`generated-asset-acceptance-check`).
 
 If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the missing asset or spec before drafting the packet.
 
@@ -167,6 +167,7 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
      - **Card 3:** Underlying mechanism or framework breakdown (filled Brand Holotype Model or structural comparison; zero text wall).
      - **Card 4:** 3-step Monday corporate-marketer takeaway + calm attribution line (zero bare external URL baked into the image).
 
-## Changelog (v1.0.2)
-- v1.0.2 (2026-12-28): Added Required Evidence Inputs + HOLD: Research Required gate; encoded Card 1 6-to-12 char deliverable-promise title + 1-line asset subtitle, dual-coded spatial layout and uniform card stamps (handle top-left, series top-right, 1/N bottom-right from card 2 onward), 4-card 1536x2048 teardown specimen blueprint, and corporate-marketer audience lock.
-- v1.0.4 (2026-12-29): Required a written brand sheet before generating reader-facing creative, and replaced organization-specific wording with generic wording.
+## Changelog
+- v1.1.0 (2026-12-29): Required live visible-area measurement and desktop/mobile live-render verification before final check; help-page sizes are inputs, never proof.
+- v1.0.4 (2026-12-29): Required a written brand sheet before generating creative; neutralized organization wording.
+- v1.0.2 (2026-12-28): Added Required Evidence Inputs, Card 1 title/subtitle, uniform stamps, and 4-card blueprint.

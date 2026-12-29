@@ -12,7 +12,7 @@ ID: SK-W05-EN | Skill: Article Structure and Outlining, native-English variant |
 Scope statement: this skill produces only the Master's six-field outline and draft check at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside outlining, evidence gathering, and checking. This EN file contains no cross-language material of any kind.
 
 ## F2 Source pin
-Pin: channel drafting plan Section 5.5 (SK-W05 entry) plus AID Article Production Waterfall skill. Labels: [A] held plan basis, [AID] local design. Absent evidence: "not supplied".
+Pin: channel drafting plan Section 5.5 (SK-W05 entry) plus the library Article Production Waterfall skill. Labels: [A] held plan basis, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +22,7 @@ Field 3. Outline: the sections in final order, each with a heading that states w
 Field 4. Evidence gate: the decision for every NO EVIDENCE claim, recorded before drafting: cut it from the piece, or demote it to a stated unknown written into the outline as an open question the piece names honestly; a NO EVIDENCE claim is never carried into the draft as a claim, never supported by invented material, and never left for the draft stage to fix.
 Field 5. Draft check: after drafting, a line by line comparison of the draft against Fields 1 to 4, recording for each section whether the draft matches the outline, and for every difference one of two recorded outcomes: the draft is brought back to the outline, or the outline is amended with the reason for the change written beside the amended item; a difference with neither outcome recorded is silent drift and fails the check.
 Field 6. Plain-layer close: after the draft check, a separate bounded plain block headed Conclusion, Why, Next steps, How to tell staff, stating the piece's own conclusion in plain words, up to three next steps for this week that stay inside outlining, evidence gathering, and checking, and no claim the outline and draft check do not support.
-Credit line, written exactly as the last line of every output: Credit: AID.
+Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

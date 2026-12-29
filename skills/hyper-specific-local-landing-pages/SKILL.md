@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions B
 
 - FW ID: this skill
 - Framework name: Hyper-Specific Local Landing Pages: Specific Service by Smaller Nearby Area, in the Source Case's Phase Order. Japanese working name: 狭く絞った地域ページの作り方（サービス×近くの小さなエリア）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying a case study, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -42,7 +42,7 @@ Tool dependency judgment (the wide-acceptance rule): the shop's own website and 
 
 Recorded caution from the discovery record, carried as the record's note and never presented as the source's own words: the case is a law firm with about $12,000 spent on backlinks; the results are the author's own claims. The overlap note (this entry adds the specific-service by smaller-area targeting logic to the one-page-per-service-per-location idea in Q01-02) is also the record's, and is carried at F1. Both bind this skill: the spend is recorded as the case's spend, never as a step the reader must match, and no field reports the case's click figures as an expectation.
 
-Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. The reader's own click and ranking figures enter the record only as the reader measured them. The case's month spans are the case's timeline; a reader running slower or faster records their own dates beside the phase, and the phase order does not change. No step, figure, or page element enters this skill from anywhere but the pinned source. There is no [AID] addition in this skill.
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. The reader's own click and ranking figures enter the record only as the reader measured them. The case's month spans are the case's timeline; a reader running slower or faster records their own dates beside the phase, and the phase order does not change. No step, figure, or page element enters this skill from anywhere but the pinned source. There is no [Local] addition in this skill.
 
 Drops, with reasons: the case's result (clicks rising from 200 to 1,200 per month over 7 months) is dropped as a claim and carried only as the author's reported case at this F2 pin. Reason: the discovery record's caution states the results are the author's own claims, from a law-firm case with about $12,000 spent on backlinks. The $12,000 spend itself is likewise carried only as the case's fact, never as a recommended budget.
 
@@ -78,7 +78,7 @@ Field 6. Extension record (source phase 6, the case's months 6 to 7). The more s
 Field 7. Hold and open line. Every phase not run, every page not built, every element missing, and the run's position in the phase order (for example: run stands at phase 3, four of six pages built). The reader's own measured figures, if any, stand here in the reader's numbers only. No click figure, ranking, or inquiry count from the case appears anywhere in the record as the reader's expectation.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 狭く絞った地域ページの作り方（サービス×近くの小さなエリア）」v0.1、2026-12-21。土台はXの実務投稿1件（The SEO Guy @theseoguy_、2025-12-11、保存160件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 狭く絞った地域ページの作り方（サービス×近くの小さなエリア）」v0.1、2026-12-21。土台はXの実務投稿1件（The SEO Guy @theseoguy_、2025-12-11、保存160件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -98,7 +98,7 @@ Presenting the case's click growth (200 to 1,200 per month) or its month spans a
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field, no merged step from any cluster alternate (Q01-02, Q01-05, Q01-06, Q01-08, Q29-02), and no step from any distinct sub-job entry. Where a reader needs one of those jobs, it is a separate line, per the queue's rulings recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field, no merged step from any cluster alternate (Q01-02, Q01-05, Q01-06, Q01-08, Q29-02), and no step from any distinct sub-job entry. Where a reader needs one of those jobs, it is a separate line, per the queue's rulings recorded at F1.
 
 ## F7 Deviation classes
 

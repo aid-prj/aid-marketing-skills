@@ -12,8 +12,8 @@ Skill ID: this skill | Skill: Leverage Points, Places to Intervene in a System (
 Scope statement: this skill produces only the leverage-point assessment specified at F3. It is the third step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [A] Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999), and Donella Meadows, Thinking in Systems: A Primer (Chelsea Green, 2008), chapter on leverage points. [AID] the grouping into weakest, mid-level, and strongest bands and the Stage 0 routing are AID design choices for readability, labelled as such; the twelve points and their order are Meadows'.
-- Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
+- Basis: [A] Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999), and Donella Meadows, Thinking in Systems: A Primer (Chelsea Green, 2008), chapter on leverage points. [Local] the grouping into weakest, mid-level, and strongest bands and the Stage 0 routing are the library design choices for readability, labelled as such; the twelve points and their order are Meadows'.
+- Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [Local] a local design choice.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred.
 
 ## Required Evidence Inputs
@@ -47,7 +47,7 @@ Field 3. The twelve leverage points, weakest to strongest, as Meadows orders the
 3. The goals of the system.
 2. The mindset or paradigm out of which the system arises.
 1. The power to transcend paradigms.
-Working bands [AID]: weakest (12 to 9: parameters, buffers, structure of flows, delays), mid-level (8 to 6: feedback loops and information flows), strongest (5 to 1: rules, self-organization, goals, paradigms, transcending paradigms).
+Working bands [Local]: weakest (12 to 9: parameters, buffers, structure of flows, delays), mid-level (8 to 6: feedback loops and information flows), strongest (5 to 1: rules, self-organization, goals, paradigms, transcending paradigms).
 
 Field 4. Placement of each intervention: each intervention from Field 2 placed at one of the twelve points, with one sentence on why it sits there and the evidence for that placement.
 
@@ -72,7 +72,7 @@ Credit line, written exactly as the last line of the Field 1 to Field 7 output: 
 
 ## F5 Exclusions
 - Presenting a budget, target, or parameter change as the fix for a root problem that sits in a rule, goal, or paradigm.
-- Reordering, dropping, or renumbering Meadows' twelve points, or presenting the AID working bands as Meadows' own grouping.
+- Reordering, dropping, or renumbering Meadows' twelve points, or presenting the library working bands as Meadows' own grouping.
 - Ranking interventions without a diagnosed root problem.
 - Strategy construction or quadrant choices: those belong to Stage 1 and later skills.
 

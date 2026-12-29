@@ -18,7 +18,7 @@ description: "Design two or three versions of one offer at different prices, aft
 ## F2 Source pin and evidence discipline
 
 - Pinned source: the Master above. Its source layers, never equated: (1) the bounded core [A]: Mohammed's own 2013 creator-site reprint, "Why Good-Better-Best Prices Are So Effective" (pricingforprofit.com, 8 Feb 2013), held in full; an earlier, shorter exposition, never presented as the 2018 article. (2) The canonical pin, the 2018 HBR article: HOLD SOURCE. Its structure and implementation steps are used only as [secondary: publisher-exposed hbr.org text and HBSP product record], consistent with the 2013 reprint; no 2018 quotation beyond the short anchors sealed in the Master's Annex B review. The third-party flipbook mirror of the Sept/Oct 2018 issue is never used, in any form. (3) The optional theory module [A]: Hal R. Varian, "Versioning Information Goods" (13 March 1997), held in full, 13 pages; a separate module, not the 2018 pin and not Shapiro & Varian 1998. (4) Named practitioner material [P]: Michael Stanisz, Revenue Management Labs (2026), used only where the Master names it (the two-tier route, fence and cost-to-serve guidance), with its conflicts held, never merged.
-- Evidence labels: [A] a held primary actually read; [C] a source-reported illustration or observation, not independent causal proof; [P] a named secondary or practitioner version; [I] inference; [AID] a constructed safeguard, fixture or local design choice; [secondary] the publisher-exposed 2018 layer.
+- Evidence labels: [A] a held primary actually read; [C] a source-reported illustration or observation, not independent causal proof; [P] a named secondary or practitioner version; [I] inference; [Local] a constructed safeguard, fixture or local design choice; [secondary] the publisher-exposed 2018 layer.
 - Every sourced rule carries its locator (Master Part A section, element or edge ID). Evidence absent from the case facts or the Master is written "未評価" (not assessed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Case status discipline: SeaWorld is a prospective illustration; Southwest Business Select figures are the author's estimates/anecdote (2013 reprint: +$100M first-year revenue estimate, +10% operating profit; 2018 publisher-exposed: $73M first-full-year incremental revenue; the two are never merged); Allstate Your Choice Auto is the 2018 lead case, known only through the publisher-exposed opening [secondary]. Financing/payment-timing as a fence, the exact 2018 step wording, and any causal profit claim are STILL HOLD and are never produced. Shapiro & Varian 1998 ch. 3 and Mohammed's books are STILL HOLD, unread, and are never cited for content. The 2018 pagination discrepancy (11 vs 12 pages) is unadjudicated and is never asserted either way.
 
@@ -148,7 +148,7 @@ Missing decisive evidence: ask, branch with explicit assumptions, or return 未�
 
 ## Elements (summary; the Master's Part A, Part 3 is the record)
 
-Customer heterogeneity (needs/WTP differences); versioned value/price menu; premium and entry roles; customer choice and communication; fence attributes (named later extension); cost-to-serve and incremental economics (later practitioner/AID accounting); tier count, differentiation and adjustment (RML variant); information-goods incentive compatibility (separate Varian theory); choice-set context (separate theory/experiment account). Confusables kept apart, per the Master: versioning vs observable-group discounts; Best vs most profitable; share vs growth vs contribution; Varian's "quality" (a desirable characteristic such as timeliness) vs conformance quality.
+Customer heterogeneity (needs/WTP differences); versioned value/price menu; premium and entry roles; customer choice and communication; fence attributes (named later extension); cost-to-serve and incremental economics (later practitioner/the library accounting); tier count, differentiation and adjustment (RML variant); information-goods incentive compatibility (separate Varian theory); choice-set context (separate theory/experiment account). Confusables kept apart, per the Master: versioning vs observable-group discounts; Best vs most profitable; share vs growth vs contribution; Varian's "quality" (a desirable characteristic such as timeliness) vs conformance quality.
 
 ## Changelog
 
@@ -157,14 +157,14 @@ Customer heterogeneity (needs/WTP differences); versioned value/price menu; prem
 ---
 
 ## Version note (2026-12-27)
-- v0.1.2 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.2 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `good-better-best-tiering` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Good-better-best pricing / グッド・ベター・ベスト（価格の段階づけ）
 - **Subject:** Offer and price
 - **Core question:** Can we sell one thing in two or three versions?
@@ -173,7 +173,7 @@ A run of `good-better-best-tiering` is **NOT complete** until the filled framewo
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -181,7 +181,7 @@ A run of `good-better-best-tiering` is **NOT complete** until the filled framewo
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -199,7 +199,7 @@ Source: good-better-best-tiering Master v1.0 (settled) Good-Better-Best 2026-12-
 
 The job the adopted core states for this framework: to break out of the single-price "Pricing Catch-22", in which any one price leaves money uncollected from customers who would have paid more and excludes customers who would have bought at less, by offering meaningful versions at several price points so customers choose for themselves. Anchor quotes from the held 2013 reprint: "no matter what price you set, you'll inevitably create missed profit opportunities" (Pricing Catch-22 paragraph) and "allows customers to choose which price works best for them" (multi-price paragraph). The reviewer asks whether this output does that job within its evidence: m
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -216,5 +216,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.2 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.3.3 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.3.2 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim Sec 14); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.3.3 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

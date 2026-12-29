@@ -12,7 +12,7 @@ Basis, on the skill's face: held primary, Eliyahu M. Goldratt, "The Five Steps o
 Scope statement, on the skill's face: this skill produces only the Master's own output, a focusing plan for one named system against its stated goal, specified at F3. It defines the goal and the three measures, identifies the one constraint, decides exploitation and subordination, gates any elevation behind those steps, and carries the repeat step with the inertia warning. It does not design drum-buffer-rope schedules, run throughput accounting as a method, fix every weak point at once, or push any part to outproduce the constraint. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, identifications, and decisions the framework itself calls for. There is no other addition layer in this skill. v0.2.0 adds one plain measuring step inside step 2 (addition M below), used only when the constraint is the owner's own hours spread across several products or channels. It is a division of the owner's own weekly figures, not throughput accounting as a method, and it promises no gain.
 
 ## F2 Source pin and evidence discipline
-Pin: Eliyahu M. Goldratt, "The Five Steps of Focusing", in "What is this thing called the Theory of Constraints?", adapted from What Is This Thing Called Theory of Constraints (North River Press, 1990), ©1990, revised 2018, Goldratt1, Ltd.; publisher's free download PDF read first hand on 2026-12-20 (6 pages; locators are the document's own footer page numbers). Cross-checks [P, SECONDARY]: Wikipedia, "Theory of constraints" (the three measures' definitions; the commercial goal statement; internal and external constraints; a breakdown is not a constraint), and Air Force Journal of Logistics Vol. 16 No. 3 (1992), DTIC ADA423411 (corroboration of the goal, the measures, and the steps). Evidence labels: [A] the pinned essay, [C] a documented case in a source, [I] interpretation, [P] named practitioner or reference material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, capacity figure, or improvement rate for the focusing steps is supplied by the pinned source, and no run states one; figures in a run come only from the case facts.
+Pin: Eliyahu M. Goldratt, "The Five Steps of Focusing", in "What is this thing called the Theory of Constraints?", adapted from What Is This Thing Called Theory of Constraints (North River Press, 1990), ©1990, revised 2018, Goldratt1, Ltd.; publisher's free download PDF read first hand on 2026-12-20 (6 pages; locators are the document's own footer page numbers). Cross-checks [P, SECONDARY]: Wikipedia, "Theory of constraints" (the three measures' definitions; the commercial goal statement; internal and external constraints; a breakdown is not a constraint), and Air Force Journal of Logistics Vol. 16 No. 3 (1992), DTIC ADA423411 (corroboration of the goal, the measures, and the steps). Evidence labels: [A] the pinned essay, [C] a documented case in a source, [I] interpretation, [P] named practitioner or reference material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, capacity figure, or improvement rate for the focusing steps is supplied by the pinned source, and no run states one; figures in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Theor
 10. 出典行：最後に次の行をそのまま置く。
 出典：Eliyahu M. Goldratt「The Five Steps of Focusing」（『What Is This Thing Called Theory of Constraints』North River Press、1990年所収、2018年改訂版）。全体の目標を制限する制約に集中する5つのステップは、同じ著者の『ザ・ゴール』（1984年）で示された継続的改善の手順である。
 
-追加M（v0.2.0、AIDの設計。上の10項目の順序と文言は変えない）：
+追加M（v0.2.0、ライブラリの設計。上の10項目の順序と文言は変えない）：
 項目4の「目標にいちばん効く仕事を先に回すこと」は、何をもって「効く」とするかを必ず書く。制約が本人（オーナー）の時間で、その時間が複数の商品や売り方に分かれているときは、次の「週の、制約1時間あたりに残るお金」で測る。
    - 商品や売り方ごとに、週に手元に残るお金（売上から、材料、包装、手数料、その売り方にかかる費用を引いたもの。家賃など売り方ごとの固定費も含める）と、週に本人が使う時間を並べる。
    - 週に手元に残るお金 ÷ 週の本人の時間 ＝ 制約1時間あたりに残るお金。
@@ -109,14 +109,14 @@ Status: self-run simulated smoke test only. Not judged for fidelity, not run col
 ---
 
 ## Version note (2026-12-27)
-- v0.2.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.2.1 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `theory-of-constraints` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Theory of Constraints / 制約理論（TOC）
 - **Subject:** Running and improving
 - **Core question:** Which one spot slows everything down?
@@ -125,7 +125,7 @@ A run of `theory-of-constraints` is **NOT complete** until the filled framework 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -133,7 +133,7 @@ A run of `theory-of-constraints` is **NOT complete** until the filled framework 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

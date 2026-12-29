@@ -12,7 +12,7 @@ Basis, on the skill's face: SECONDARY, cross-checked. No primary text by Dave Gr
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shared knowledge picture for one person or one narrow segment in one situation: verbatim Says, observed Does, Thinks and Feels marked as inference with their basis, pains and gains drawn from those entries, the contradictions and blanks, and the next research. It does not fill quadrants from impressions, does not mix segments, does not import pains or gains from an offer, and does not decide an offer, price, message, or campaign, or predict the person's behavior; those are the decider's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the material gathering and entry checking the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc was a blank template and its Sources subfolder was empty). Dave Gray's Gamestorming (2010) and the Empathy Map Canvas (2017) are cited as lineage only; neither was read first hand in this line and no page in either is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. No numeric rule for the method is supplied by the basis, and no run states one; counts in a run are counts of the case material itself and nothing else.
+Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc was a blank template and its Sources subfolder was empty). Dave Gray's Gamestorming (2010) and the Empathy Map Canvas (2017) are cited as lineage only; neither was read first hand in this line and no page in either is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. No numeric rule for the method is supplied by the basis, and no run states one; counts in a run are counts of the case material itself and nothing else.
 
 ## Required Evidence Inputs
 
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Empat
 8. やらないこと：この方法で扱わないものを名前で挙げる（例：材料のない推測で区分を埋めること、対象者と別の層を1枚に混ぜること、この図から施策を決めること、その人の今後の行動を断定すること）。
 9. 記録の項目：対象者と場面、材料の出所と件数、言うこと・することの全項目、考えること・感じることの全項目とその根拠、痛みと得たいこと、食い違いと空白。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：デイブ・グレイ（XPLANE）に由来する共感マップ。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：AID。
+出典：デイブ・グレイ（XPLANE）に由来する共感マップ。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：ライブラリ管理者。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -89,28 +89,28 @@ Every change is a new version saved as a new file beside the old; a new version 
 State the person or segment, their situation, and the goal or decision the map is about, and name the material and its sources; if there is no material, the output names what material to gather first and no map is drawn. Place Says: the person's own words, verbatim; mark paraphrase as paraphrase or leave it out. Place Does: observed actions only; mark anything merely reported as reported. Read Says and Does together; write Thinks, each entry an inference with its basis named; write Feels, each entry an adjective plus a reason, with its basis named. Draw pains and gains from the quadrants only, checking each against its trace. Name contradictions and blanks: Says against Thinks, Says against Does, and every empty quadrant. From the blanks and contradictions, name the next material to gather or the next check. Branches: the decider asks for a completely filled map, the output records the request, states that unevidenced entries are not written, and offers the map with its blanks plus the research that would fill them; the material covers two segments, the map is split and one segment is mapped, the other named as a separate map; a participant offers an impression as a Thinks entry, it is written only if a Says or Does basis in the material can be named for it, otherwise it is recorded as an impression to test, not as a map entry.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 小規模事業者が「お客さんが何を考えているか整理したい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+[Local] 小規模事業者が「お客さんが何を考えているか整理したい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
 1. 知りたい相手（例：近所の子育て中の親）と、その人がいる場面。
 2. 知りたい行動や判断（例：なぜこの店を選ぶか）。
 3. 手元の材料（聞き取り、観察、記録）と、その件数。なければ「未確認」。
 4. 本人が実際に言った言葉のメモ（あれば、言葉のまま）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 聞き取りや観察の材料がない場合、考えること・感じること・痛みを作って埋めてはならない。その場合は各区分を「材料からは分からない」とし、次に集める材料を書く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+[Local] 聞き取りや観察の材料がない場合、考えること・感じること・痛みを作って埋めてはならない。その場合は各区分を「材料からは分からない」とし、次に集める材料を書く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
 Bumped from v0.1.2 to v0.1.3. Removed the reference to a sibling skill ID that is not in the Drive skill library, and described it without a skill ID. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. Version lines updated (2). All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `empathy-map` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Empathy map / 共感マップ
 - **Subject:** Know your customers
 - **Core question:** What is this customer thinking and feeling?
@@ -119,7 +119,7 @@ A run of `empathy-map` is **NOT complete** until the filled framework template b
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -127,7 +127,7 @@ A run of `empathy-map` is **NOT complete** until the filled framework template b
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

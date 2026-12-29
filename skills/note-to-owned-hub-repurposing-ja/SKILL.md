@@ -7,11 +7,11 @@ description: "Repurpose each flagship Japanese discovery article (such as a Note
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)
 
 ## F1 Header block
-Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
+Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
 Scope statement: this skill produces only the seven-field Single-Source Repurposing Pack defined at F3. It eliminates redundant rewriting while preventing search cannibalization between discovery platforms and the owned hub, preserving factual fidelity (zero new unverified claims added during repurposing), and keeping total repurposing effort within a `<= 45`-minute operational ceiling per flagship piece. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates new proof, quotes, or metrics when adapting an article.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID single-source content operations and anti-cannibalization standard (2026-12-28).
+- Basis: [Local] the library single-source content operations and anti-cannibalization standard (2026-12-28).
 - Evidence labels: [SOURCE] verified published or approved flagship article text and URL; [PROOF] verbatim receipt/output excerpt already verified inside `[SOURCE]`; [RULE] canonical/repurposing rule applied; [MISSING] required source URL or asset not yet supplied.
 - Absent evidence is written "not supplied" (材料なし). Never invent numbers, case details, or quotes that do not appear in `[SOURCE]`.
 
@@ -75,7 +75,7 @@ Gate rule:
 - **HOLD** if canonical mode is ambiguous, if new unverified claims were invented during repurposing, or if the digest exceeds 3 minutes / 850 full-width characters.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: Library maintainers
 - Handoff targets: `receipt-library-curation-and-packaging-ja` (proof library filing), `b2b-newsletter-writing-and-subject-line-ja` (pre-send email gate), `owned-hub-architecture-and-ja-localization` (taxonomy governance).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -120,7 +120,7 @@ Never print internal build notes, personal names, vendor/model names, or unverif
 - v1.0.0 (2026-12-28): Initial release.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/note-to-owned-hub-repurposing-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/note-to-owned-hub-repurposing-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read `[SOURCE]` and `[PROOF]`; record any missing URL or receipt as `[MISSING]`.

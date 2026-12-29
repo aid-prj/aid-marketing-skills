@@ -13,7 +13,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Meta Ads Small-Test Playbook (one campaign per market, broad targeting, purchase-only judgement, single budget owner). Japanese working name: Meta広告 小さく試す7つの決めごと.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are practitioners' X posts, held in full in the discovery Doc export, and every rule below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -45,7 +45,7 @@ Scaling note, stated on the face of the skill (from the queue's Caution on Q08-0
 
 Tool dependency judgment (the wide-acceptance rule): Meta Ads is the platform itself and is the standing example of a widely accepted tool. general AI assistant, writing AI assistant, and coding AI assistant class AI assistants and their image generators are mainstream and realistically obtainable; depending on them for creative volume is acceptable, and the plan names whichever one the reader actually has rather than prescribing one. Graphed (named only by the variant source, as its author's own product link) is a vendor's own tool, not widely accepted on this record: no step in the variant note depends on it, and it is named only in this judgment, never as a step.
 
-Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. No rule, figure, or step enters this skill from anywhere but the two pinned sources, except items labelled [AID]. The two sources disagree in one visible place, and the disagreement is carried open, not resolved: the survivor source says optimise directly for purchases and calls a lead-first campaign a mistake, while the variant source is built entirely on a leads objective for local businesses. The skill's resolution is scope, stated openly: the main body governs where the reader sells online and a purchase is the countable event; the variant note governs where the reader's business takes leads (calls, forms, bookings) and there is no online purchase to optimise for. Where a reader has both, the plan says so and applies the main body to the selling side. This scoping is an [AID] reading of the two sources together and is labelled as such wherever it is used.
+Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. No rule, figure, or step enters this skill from anywhere but the two pinned sources, except items labelled [Local]. The two sources disagree in one visible place, and the disagreement is carried open, not resolved: the survivor source says optimise directly for purchases and calls a lead-first campaign a mistake, while the variant source is built entirely on a leads objective for local businesses. The skill's resolution is scope, stated openly: the main body governs where the reader sells online and a purchase is the countable event; the variant note governs where the reader's business takes leads (calls, forms, bookings) and there is no online purchase to optimise for. Where a reader has both, the plan says so and applies the main body to the selling side. This scoping is an [Local] reading of the two sources together and is labelled as such wherever it is used.
 
 ## Required Evidence Inputs
 
@@ -83,7 +83,7 @@ Field 8. Budget ownership record (source rule 7). The one named person or single
 Local variant note (from source 2, outline level, applied only where Field 1 records a local business taking leads; labelled on its face as the variant, never merged into the fields above): (a) readiness, checked before spend: a clear offer, real photos and videos of the work, a phone someone answers, and what a customer is worth, each as ready or not ready; (b) the 4 money leaks checked in the reader's account: wrong objective, Audience Network placements, leads nobody answers, tired ads; (c) the 5 setup decisions as the source lists them; (d) answering within the hour, and the ad schedule on a lifetime budget; (e) lead filtering by form questions, with lead quality checked weekly; (f) all 5 primary texts and 5 headlines filled; (g) the weakest ad replaced every month; (h) the pause rule: an ad that has spent 2 to 3 times the target cost per lead with zero leads is paused; (i) the switch from Highest Volume to a cost-per-result goal once leads come steadily; (j) the learning-phase warning: about 50 leads a week per ad set, so a small budget split across ad sets stays stuck; (k) the 30-minute weekly routine, its contents as the source's outline gives them; (l) the budget math, the outline's opening point: the math of the reader's small Facebook Ads budget worked in the reader's own figures, with the source's point stated, that junk leads eat into booked jobs; (m) targeting against creative, as the outline gives it: the ad does most of the finding, and the record states how the finding work is split between the targeting set in Field 5 and the creative recorded in Field 7; (n) the one starter campaign for a local business, identified (its settings detail is in the video and not held, as the note states wherever the outline runs out). The variant note also carries the source's pricing point: Facebook prices an impression as bid × estimated action rate + ad quality, so better ads get cheaper leads. Where the video holds detail the outline does not state, the note says the detail is in the video and not held; nothing is filled in.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill Meta広告 小さく試す7つの決めごと」v0.2、2026-12-21。土台はXの実務投稿2件（Joshua @joshiii999、2026-12-11、保存7,374件。Cody Schneider @codyschneider、2026-12-16、保存162件、動画の概要のみ）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill Meta広告 小さく試す7つの決めごと」v0.2、2026-12-21。土台はXの実務投稿2件（Joshua @joshiii999、2026-12-11、保存7,374件。Cody Schneider @codyschneider、2026-12-16、保存162件、動画の概要のみ）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -105,7 +105,7 @@ Judging any ad by click price; adding interest targeting without recorded data; 
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. The one [AID] item admitted is the scope reading of the two sources' disagreement, labelled at F2 and used openly; it adds no step. No other tactic, platform, or figure enters.
+Only the F3 output, in the F8 layers. The one [Local] item admitted is the scope reading of the two sources' disagreement, labelled at F2 and used openly; it adds no step. No other tactic, platform, or figure enters.
 
 ## F7 Deviation classes
 

@@ -12,7 +12,7 @@ FW ID: SK-W11-EN | Skill: Substack posts, native-English variant | Author credit
 Scope statement: this skill produces only the Master's six-field Substack post package at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin
-Pin: Substack writer documentation and support pages held via channel plan Section 3.3 (2026-12-20); worked examples AID-38 and AID-39 Substack drafts (held). Labels: [A] platform facts, [AID] local craft design. Absent evidence: "not supplied".
+Pin: Substack writer documentation and support pages held via channel plan Section 3.3 (2026-12-20); worked examples draft 38 and draft 39 Substack drafts (held). Labels: [A] platform facts, [Local] local craft design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +22,7 @@ Field 3. Post body, email-final: the complete post text or its complete structur
 Field 4. Email-final pre-send check, completed and recorded in the output: test-send read of the exact sending text, title and subtitle checked against the body, every name, number, date and link checked against the brief, subtitle promise checked against the body, and any deliberate or accidental error found named and corrected or the send held; an emailed post cannot be corrected after sending, so a failed check holds the post.
 Field 5. Notes written alongside the post: two or three Substack Notes drafted with the post as its discovery surface, each standing alone, each carrying one idea from the post and no claim the post does not carry, ending with a plain invitation to read or subscribe.
 Field 6. Recommendation and close: any publication recommendation named only where the writer can vouch for it from their own reading, with no reciprocal promise stated or implied as fact, the post's closing line, and the credit line exactly as the last line.
-Credit line, written exactly as the last line of every output: Source: Substack writer documentation and support pages (held via channel plan Section 3.3, 2026-12-20); worked examples: AID-38 and AID-39 Substack drafts (held).
+Credit line, written exactly as the last line of every output: Source: Substack writer documentation and support pages (held via channel plan Section 3.3, 2026-12-20); worked examples: draft 38 and draft 39 Substack drafts (held).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

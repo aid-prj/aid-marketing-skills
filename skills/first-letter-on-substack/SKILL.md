@@ -7,13 +7,13 @@ description: "Start a letter on Substack that people want to read, for a small b
 
 # The first letter on Substack, finished / Substackの最初の1通を仕上げる
 
-SK-GROWTH-SUBSTACK v0.3.3, 24 December 2026. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+SK-GROWTH-SUBSTACK v0.3.3, 24 December 2026. Made by the library (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (who they are, what they do or sell). What customers ask, an old text of theirs, or a story from work helps. **What they get:** one honest sentence on whether Substack fits, the promise of the letter, the About page, the welcome mail, the first issue finished, three Notes, how the first readers come, and a rhythm that fits their hours.
 
 **What this is not:** a way to mail offers, a course on newsletters, or a promise of subscribers or income.
 
-**There may be another page with this name,** `SK-GROWTH-SUBSTACK-AID`. It is AID's own record for its own account. Nothing here needs it, and nothing from it belongs in another person's letter.
+**There may be another page with this name,** the older single-account page. It is the library's own record for its own account. Nothing here needs it, and nothing from it belongs in another person's letter.
 
 **The ideas this page rests on**
 - **People sign up for what they would miss.** Not for news about a business. So the promise comes first: what they get, again and again, that they can't get by looking once.
@@ -76,7 +76,7 @@ The owner sees one sentence of it, near the top: "Everything here starts from th
 - Every layer (idea, lettering, composition, light; for words the manner, rhythm, length) follows one of these pieces. A picture tool gets them attached, each with what to look at and what to leave. "Take the reason, never the words or pictures" is about their content, not about hiding them from the tool.
 - Make several, drop the weak ones, and lay the best one beside the examples. Look at the whole first: would people say a beginner made it? Then again, before any small check. Then show the examples right under it, numbered: name as a link, maker, one plain line. "I started from 2 and 5. Does another one make you stop? One number gives you another direction."
 - They pick? Say in one sentence what clicked, make it again from those parts, and write the picks into the Business File beside row 17. Every later piece of this kind starts there.
-- A look or a line that is settled stays. The examples are then only for the idea of this piece. The full way: `skills/SK-RESEARCH-BOARD.md`.
+- A look or a line that is settled stays. The examples are then only for the idea of this piece.
 
 - Posts come in a row. One board and one set of picks serve the whole row. Look again when new posts look like the last ones or people stop reacting.
 
@@ -168,7 +168,7 @@ One question: **could this owner write twelve letters that somebody would read w
 | Everybody who could buy lives nearby | "Not first. A letter reaches people everywhere, and yours have to be near" | Google Maps and the place where they look come first. They want to write all the same? Then the monthly rhythm |
 | The customer needs this once in a life (a repair, a move, a wedding) | "Yes, but not for selling again." Who would stay, and why? | The promise is made for people who like the subject and pass it on, not for the one job |
 
-The numbers twelve and four are AID's own judgment. Whether their customers read letters on Substack at all, you usually can't see: say so, and give the owner one question to ask three customers ("Do you read any newsletter? Which one, and where?").
+The numbers twelve and four are the library's own judgment. Whether their customers read letters on Substack at all, you usually can't see: say so, and give the owner one question to ask three customers ("Do you read any newsletter? Which one, and where?").
 
 ### 3.2 The promise and the name
 
@@ -237,7 +237,7 @@ A Note is how strangers on Substack meet a writer. Each carries one thought from
 | About 6 hours a month (between 3 and 6: once a month, longer if it needs it) | 1 every two weeks | 3 after each letter |
 | More than 3 hours a week | 1 a week | 1 or 2 on working days |
 
-(A letter takes about two hours with this page's help, the answers and Notes one. AID's own estimate: they write down how long the first one took. The first month gets too full? The three Notes move to the second letter. Setting up the page comes on top, once, about two hours.) Write the dates of the first three letters and their subjects. Busy month? The letter gets shorter. It isn't skipped, and nobody apologizes for it.
+(A letter takes about two hours with this page's help, the answers and Notes one. the library's own estimate: they write down how long the first one took. The first month gets too full? The three Notes move to the second letter. Setting up the page comes on top, once, about two hours.) Write the dates of the first three letters and their subjects. Busy month? The letter gets shorter. It isn't skipped, and nobody apologizes for it.
 
 **No paid subscription at the start.** Charging money is a promise to deliver. Three letters out, and people answering? Then it's a question to ask again.
 
@@ -373,6 +373,6 @@ Read on 24 December 2026, most of them in stored copies whose day isn't always s
 
 **Not read on an official page, so look on your screen:** the buttons for a new post, a test mail, recommendations and imports, length limits of name and line, which postal address stands in the mails, the Japanese names of all buttons.
 
-**AID's own judgment:** the table in 3.1, all lengths, the forms, the hours, the three Notes.
+**The library's own judgment:** the table in 3.1, all lengths, the forms, the hours, the three Notes.
 
 END OF FILE. Word: まどのあかり

@@ -18,7 +18,7 @@ description: "Write only the opening of a document as situation, complication, q
 
 ## F2 Source pin and evidence discipline
 
-- Pinned source: the Master above. Its layers, never merged: [A] the project-held 1987 text (Ch 2, book pp. 24-26; Ch 4, book pp. 41-67; Complication at book p. 46; the recheck rule at book p. 30) and the author's official site (M013-1 "Situation, Complication, Question Framework"; M013-2 "identifying the question in your reader's mind"); [P] named practitioner material (Warfield's SCQA guide, K13 and P013-1 to P013-3 with their locators; Monash University's teaching page; the Commonwealth Scholarship Commission's 2025 slides); [secondary] two cross-checked secondary sources (Useful Consulting Frameworks; Whyston), admitted under an AID decision of 2026-12-20; [AID] local design choices.
+- Pinned source: the Master above. Its layers, never merged: [A] the project-held 1987 text (Ch 2, book pp. 24-26; Ch 4, book pp. 41-67; Complication at book p. 46; the recheck rule at book p. 30) and the author's official site (M013-1 "Situation, Complication, Question Framework"; M013-2 "identifying the question in your reader's mind"); [P] named practitioner material (Warfield's SCQA guide, K13 and P013-1 to P013-3 with their locators; Monash University's teaching page; the Commonwealth Scholarship Commission's 2025 slides); [secondary] two cross-checked secondary sources (Useful Consulting Frameworks; Whyston), admitted under a library decision of 2026-12-20; [Local] local design choices.
 - HOLD register (binding): H13-1 residual, the 1996 edition's edition-specific passages, locators and quote gate are STILL HOLD. Never quote or paraphrase 1996 wording, never present a 1987 locator as a 1996 locator. H13-3: contemporary prescriptions stay labelled [P] at every appearance, never attributed to Minto. H13-4: practitioner examples are illustrative; no efficacy claim is ever made.
 - Minto's own name for the component is SCQ [A, official site; secondary]; the Answer follows at the top of the pyramid. The four-letter form SCQA is the form most other writers use; this skill uses it as the line's name without claiming it is Minto's book term.
 - No rule, quote, number, or case may be used that is not in the Master. Evidence absent from the Master is written "not supplied", never filled in.
@@ -28,14 +28,14 @@ description: "Write only the opening of a document as situation, complication, q
 === OUTPUT SPECIFICATION BEGINS ===
 ## 出力仕様（FW-DM-013 SCQA 導入の型）
 
-出力は、1つの文書・提案・説明の「導入（書き出し）」だけを作る。文書全体の組み立て（ピラミッド全体）は扱わない。書かれていない事実は作らず、分からないことは「要確認」と書く。出典の印 [A]（1987年テキスト）・[P]（現代の実務資料）・[AID]（このスキルの運用情報）を混ぜない。1996年版の言い回しやページ番号は、原文が確認できていないので使わない。
+出力は、1つの文書・提案・説明の「導入（書き出し）」だけを作る。文書全体の組み立て（ピラミッド全体）は扱わない。書かれていない事実は作らず、分からないことは「要確認」と書く。出典の印 [A]（1987年テキスト）・[P]（現代の実務資料）・[Local]（このスキルの運用情報）を混ぜない。1996年版の言い回しやページ番号は、原文が確認できていないので使わない。
 
 1. 範囲と出典の印：文書の件名、読み手、決めてほしいことを書く。あわせて、この導入が [A] 1987年テキストの導入の型にもとづくこと、並べ方の実務バリエーションを使う場合は [P] と記すことを書く。
 2. 状況（S）：読み手がすでに知っていて認めている、安定した状態を書く。根拠（いつの、どんな事実か）を添える。読み手が認めていない主張や、まだ決まっていない解釈はここに置かない。
 3. 変化（C）：その安定した状態に起きた変化を書く（何か起きた／何か起きそう／何か変わった／何か変わりそう／見つけると期待していたもの／別の見方を持つ人／選択肢が複数ある、のいずれか）。変化は「問題そのもの」ではなく、安定した状態への変化として書く。根拠を添える。
 4. 問い（Q）：変化からそのまま生まれる問いを1つだけ書く。変化と関係のない話題を持ち込まない。問いが言い切れない場合は「要確認」とし、誰が決めるかを書く。
 5. 答え（A）：問いへの答えを、提案として1文で書く。証拠が足りない場合は断定せず、「条件つきの提案」か「証拠待ち（保留）」とはっきり書く。答えは必ず問いの答えになっていなければならない。答えを支える根拠の並べ方は、この出力の範囲外（文書本体の仕事）として切り分ける。
-6. 型の選択（F）[AID]：導入の並べ方（状況→変化→問い→答えの順、または答えを先に置く形）を、読み手と場面に合わせて選び、選んだ理由を書く。これは [AID] の運用情報であり、Minto 本人の規則ではない。並べ方を変えても事実は変えない。
+6. 型の選択（F）[Local]：導入の並べ方（状況→変化→問い→答えの順、または答えを先に置く形）を、読み手と場面に合わせて選び、選んだ理由を書く。これは [Local] の運用情報であり、Minto 本人の規則ではない。並べ方を変えても事実は変えない。
 7. 根拠の一覧：S・C・A に書いた事実を1つずつ挙げ、出典（与えられた事実のどこか）、いつの情報か、確かさ（確か／要確認）を書く。出典のない事実は書かない。
 8. 決め方の記録：前回から変えた点、確かめ直した点、直した点、次に見ることを書く。担当が決まっていないものは「担当未定」と書く。
 9. 空欄の型（次回用の雛形）：範囲［要確認］；S［要確認］；C［要確認］；Q［要確認］；A［要確認］；F［要確認］；根拠［要確認］；次の確認［要確認］；公開［根拠の確認が済むまで保留］。
@@ -58,7 +58,7 @@ Run these five checks before a future output. They diagnose needed repair/hold/e
 ## F5 Exclusions (named)
 
 - The full Pyramid Principle (governing thought, Key Line, grouped support, transitions through a whole document) is line 15's lane (FW-DM-005). This skill produces the opening only and never rebuilds the pyramid, never writes the document body, and never presents the opening as proof of the recommendation.
-- No other framework's terms, grids, or moves: no JTBD job statements, no positioning statements, no Five Forces, no KPI trees. The elements stay S, C, Q, A in the Master's own terms and order, plus F as [AID] metadata.
+- No other framework's terms, grids, or moves: no JTBD job statements, no positioning statements, no Five Forces, no KPI trees. The elements stay S, C, Q, A in the Master's own terms and order, plus F as [Local] metadata.
 - No 1996-edition content of any kind (H13-1 residual HOLD): no wording, no locators, no "Minto says" claims beyond the held 1987 passages and the official-site fragments pinned in F2.
 - No contemporary prescription without its [P] label: answer-first routing, SCR, SCQ variants and urgency framings are practitioner material, never Minto rules.
 - No measured outcome, success case, or efficacy claim (H13-4): practitioner examples are illustrations, not evidence.
@@ -113,7 +113,7 @@ The Master's fidelity pack runs against this skill unchanged. The pack itself is
 
 ## F11 No leakage
 
-Internal tags, rule numbers, other skills' framework IDs, evidence labels (except the provenance marks the F3 specification itself prescribes inside ②), and builder commentary never appear in reader-facing output. The provenance marks [A], [P], [secondary] and [AID] appear only where the F3 specification or this skill's rules place them, inside ② or in builder-facing fields.
+Internal tags, rule numbers, other skills' framework IDs, evidence labels (except the provenance marks the F3 specification itself prescribes inside ②), and builder commentary never appear in reader-facing output. The provenance marks [A], [P], [secondary] and [Local] appear only where the F3 specification or this skill's rules place them, inside ② or in builder-facing fields.
 
 ## F12 Custody
 
@@ -132,7 +132,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Elements (summary; the Master's section 3 is the record)
 
-S Situation: the accepted stable state [A 1987, book pp. 24-26; P013-1 gloss "shared ground, not analysis" [P]]. C Complication: an alteration to a stable situation, rather than a problem per se [A 1987, book p. 46]. Q Question: the one question the Complication immediately raises [A 1987, book pp. 25, 30]. A Answer: the proposed response that resolves Q, held separately from its supporting argument [A 1987 pattern; bounded interpretation [I] with Monash [P]]. F Format choice: [AID] metadata, never a Minto rule.
+S Situation: the accepted stable state [A 1987, book pp. 24-26; P013-1 gloss "shared ground, not analysis" [P]]. C Complication: an alteration to a stable situation, rather than a problem per se [A 1987, book p. 46]. Q Question: the one question the Complication immediately raises [A 1987, book pp. 25, 30]. A Answer: the proposed response that resolves Q, held separately from its supporting argument [A 1987 pattern; bounded interpretation [I] with Monash [P]]. F Format choice: [Local] metadata, never a Minto rule.
 
 ## Contrastive pair (from the candidate's Part 13.1; study material only, never test material)
 
@@ -145,14 +145,14 @@ A fictional two-site brief asks about Site South. The input gives Site North's s
 ---
 
 ## Version note (2026-12-27)
-- v0.1.2 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.2 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-DM-013` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** SCQA (the opening) / SCQA（導入の型）
 - **Subject:** Deciding
 - **Core question:** What are the first four lines that keep people reading?
@@ -161,7 +161,7 @@ A run of `FW-DM-013` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -169,7 +169,7 @@ A run of `FW-DM-013` is **NOT complete** until the filled framework template bel
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -181,7 +181,7 @@ The verification checklists and test definitions below are embedded directly ins
 ### Master Section 14 Fidelity Test Pack
 NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `FW-DM-013`. Settling source: FW-DM-013 | SCQA | Master v1.0 (settled) 2026-12-20. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -198,5 +198,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.4 (2026-12-28): Astra batch 1 class fix applied: Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.5 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.4 (2026-12-28): Astra batch 1 class fix applied: Item 3 (Sec 14 NOT HELD note); Item 4 (design tokens + AQ8d + aid_design_standards v1.2).
+- v0.1.5 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.

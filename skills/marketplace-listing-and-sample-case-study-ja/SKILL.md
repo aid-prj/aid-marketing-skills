@@ -7,7 +7,7 @@ description: "Write Japanese fixed-package service listings for both Coconala an
 # Marketplace Listing and Sample Case Study (JA) (マーケットプレイス出品文と実例ケーススタディ作成)
 
 ## F1 Header block
-Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: AID | Skill version: v1.1.0 (2026-12-29) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
+Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: Library maintainers | Skill version: v1.1.0 (2026-12-29) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
 Scope statement: the existing Coconala listing package skill covers Coconala only and excludes CrowdWorks. This skill closes that gap by defining a shared listing core plus platform adapters for Coconala and for CrowdWorks fixed packages. It mandates upfront AI-involvement disclosure in the settled neutral sense: a structured AI marketing process enables low pricing, fast turnaround, and transparent review before delivery. It mandates a real sample case study built from a verified chain output, showing the actual problem-to-framework or before-and-after transformation. A blank template alone never satisfies the sample requirement. It produces drafts for owner review. It publishes, posts, edits, and messages nothing. It is strictly model-agnostic and tool-agnostic: disclosure refers to "a structured AI marketing process" and never names an AI model, vendor, or tool.
 
 ## Required Evidence Inputs
@@ -25,7 +25,7 @@ Before writing any listing, run `decision-research-readiness-gate` with this lis
 | E8 | Owner AI-disclosure stance and low-price rationale | Latest recorded owner decision | Latest recorded decision |
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] Coconala listing package skill v0.3 and its dated platform ledger (2026-12-04 to 2026-12-21), marketplace research records (2026-12-03 to 2026-12-23), the offer scope sheet, and the owner marketplace decisions of 2026-12-28 (fixed offers only; upfront AI disclosure; explicitly low price because output is AI-produced; real sample case studies rather than blank templates; owner sign-off before posting).
+- Basis: [Local] Coconala listing package skill v0.3 and its dated platform ledger (2026-12-04 to 2026-12-21), marketplace research records (2026-12-03 to 2026-12-23), the offer scope sheet, and the owner marketplace decisions of 2026-12-28 (fixed offers only; upfront AI disclosure; explicitly low price because output is AI-produced; real sample case studies rather than blank templates; owner sign-off before posting).
 - Evidence discipline:
   1. Platform limits and rules are quoted with their as-of date and `RE-VERIFY BEFORE USE`.
   2. Seller facts not supplied are recorded as not supplied and never invented.
@@ -221,7 +221,7 @@ Check F3, F4, F5, F6, and F11 before judging; record with the build.
 Zero internal framework IDs, zero private file paths, zero real client names, zero personal names, zero retired taglines, zero AI vendor or seat names, and zero em dashes (U+2014/U+2015). Buyer-facing copy carries no skill slugs, versions, or gate language.
 
 ## F12 Custody
-- **Maintainer**: AID Skills Architecture
+- **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
 - **Path**: `skills/marketplace-listing-and-sample-case-study-ja/SKILL.md`
 

@@ -13,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 3, Row 
 
 - FW ID: this skill
 - Framework name: 10-Rule Self-Managed Local Flyer Posting Playbook (Multi-Variant Split, Area Logging, Unfolded Drops, Detached-House Priority, 1-Week Cut). Japanese working name: 自分で配るポスティング10のルール.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every rule below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -78,7 +78,7 @@ Field 4. One-week judgment record. Per variant: the response counted within 7 da
 Field 5. Labour and permission record. The labour as it actually fell: drops per outing and time taken, against the author's 800 to 1,000 in 1.5 hours stated as his figure; and the permission state of the areas covered: no-posting buildings met, asks made and their answers, and refusals, each refusal recorded as final for that building. Local law questions the shop cannot answer from its own knowledge are recorded as open, and the run does not distribute in an area whose state is open and contested.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 自分で配るポスティング10のルール」v0.1、2026-12-21。土台はXの実務投稿1件（宮下聖也 @miya_jusei、2024-06-25、保存130件）であり、外部の著者の理論ではない。10のルールは投稿の順序のままに記し、数値はすべて著者の実務の数値として記した。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 自分で配るポスティング10のルール」v0.1、2026-12-21。土台はXの実務投稿1件（宮下聖也 @miya_jusei、2024-06-25、保存130件）であり、外部の著者の理論ではない。10のルールは投稿の順序のままに記し、数値はすべて著者の実務の数値として記した。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -96,7 +96,7 @@ Folding flyers for speed (rule 5 forbids it); dropping into a building that refu
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No [AID] addition is admitted in this skill.
+Only the F3 output, in the F8 layers. No [Local] addition is admitted in this skill.
 
 ## F7 Deviation classes
 

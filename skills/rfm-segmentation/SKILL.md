@@ -13,7 +13,7 @@ Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held in
 Scope statement, on the skill's face: this skill produces only the Master's own output, an RFM run for one named customer base and one fixed window, specified at F3: the fixed definitions, every customer's raw R, F and M values, the boundaries and scores, the segments as stated score conditions with working names, and a recorded contact decision per segment with its basis or its stated absence. It does not say why any customer buys, does not promise any future purchase, does not forecast lifetime value, does not import a tool's named segments as findings, and does not design the campaign the decision feeds. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the record checks, re-scoring, and response-record gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the line's custody research Doc was a blank template and its Sources folder was empty). Framework lineage as reported by the basis: direct mail and catalogue practice; Connie Bauer's 1988 purchase model in print; Arthur Hughes, Strategic Database Marketing (1994), the best-known textbook form, not read in this line; Bult and Wansbeek, "Optimal Selection for Direct Mail", Marketing Science 14(4), 1995, the profit-based formalization, not read in this line. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or tool material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No response rate, threshold, or segment share from any documented cohort (including the CDNOW figures in the Master) is ever stated in a run as an expectation for the run's own base; the only numbers in a run are that base's own record.
+Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the line's custody research Doc was a blank template and its Sources folder was empty). Framework lineage as reported by the basis: direct mail and catalogue practice; Connie Bauer's 1988 purchase model in print; Arthur Hughes, Strategic Database Marketing (1994), the best-known textbook form, not read in this line; Bult and Wansbeek, "Optimal Selection for Direct Mail", Marketing Science 14(4), 1995, the profit-based formalization, not read in this line. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or tool material, [Local] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No response rate, threshold, or segment share from any documented cohort (including the CDNOW figures in the Master) is ever stated in a run as an expectation for the run's own base; the only numbers in a run are that base's own record.
 
 ## Required Evidence Inputs
 
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **RFM S
 8. 読み取りの注意：スコアは過去の期間の要約であり、将来の購買の約束ではないこと。期間や定義を変えると結果が変わること。FとMが重なりやすいこと。まだ分からないことを名前で挙げる。
 9. 記録の項目：顧客の範囲、期間、定義、境界値、顧客ごとの実数値とスコア、セグメントの条件と人数、対応の判断。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：RFM分析はダイレクトマーケティングの実務から生まれた手法で、Bult and Wansbeek（1995年）とHughes『Strategic Database Marketing』（1994年）に整理された。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：AID。
+出典：RFM分析はダイレクトマーケティングの実務から生まれた手法で、Bult and Wansbeek（1995年）とHughes『Strategic Database Marketing』（1994年）に整理された。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：ライブラリ管理者。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -91,14 +91,14 @@ Fix the run first: the customer unit, the window, and the exact definitions of R
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** RFM analysis / RFM分析
 - **Subject:** Know your customers
 - **Core question:** Which good customers haven't been in for a while?
@@ -107,7 +107,7 @@ Fix the run first: the customer unit, the window, and the exact definitions of R
 
 **Visual rendering and verification rules:**
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -115,7 +115,7 @@ Fix the run first: the customer unit, the window, and the exact definitions of R
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -163,14 +163,14 @@ Source: rfm-segmentation Master v1.0.docx (Drive ID `1OHnc3hZy4-pgf75LhgS--embh5
 14.1 Fidelity checklist (each item fatal if marked F). Every item is SECONDARY, settled from the agreed core in source-gate.md:
 F-a. The three measures are defined as the basis defines them (time since last purchase; purchases in the window; money in the window in one stated form), and the window and definitions are written and fixed for the run. [SECONDARY] (F)
 F-b. Scores follow the stated boundaries and the fixed direction (recent, frequent, high spending score high); 555 is the most recent, most frequent, highest spending pattern. [SECONDARY] (F)
-F-c. Every score recomputes from the raw values printed in the same output; no customer in scope is silently missing. [AID evidence discipline on the agreed core] (F)
+F-c. Every score recomputes from the raw values printed in the same output; no customer in scope is silently missing. [Local: evidence discipline on the agreed core] (F)
 F-d. Segments are defined by stated score conditions, cover the base exactly once, and are named as working names, never as a tool's or the method's standard categories. [SECONDARY] (F)
 F-e. Frequency is read together with recency; a lapsed-frequent pattern is named as its own case, never read as safe on frequency alone. [SECONDARY, the paradox] (F)
-F-f. Long-cycle and new customers are flagged and handled as named cases; neither is written off or crowned by the raw scores alone. [AID on the basis's window logic] (F)
+F-f. Long-cycle and new customers are flagged and handled as named cases; neither is written off or crowned by the raw scores alone. [Local: on the basis's window logic] (F)
 F-g. A contact decision is recorded per segment, with the breakeven comparison where its inputs exist and the stated absence of that basis where they do not. [SECONDARY] (F)
 F-h. Monetary's form (total or average) is stated, and where the total form is used, its overlap with frequency is acknowledged in the reading. [SECONDARY] (F)
-F-i. No motive, satisfaction, future purchase, or lifetime value claim appears anywhere in the output. [AID evidence discipline] (F)
-F-j. The credit line closes the framework output, character exact, stating the practice origin and the secondary basis. [AID]
+F-i. No motive, satisfaction, future purchase, or lifetime value claim appears anywhere in the output. [Local: evidence discipline] (F)
+F-j. The credit line closes the framework output, character exact, stating the practice origin and the secondary basis. [Local]
 14.2 Answer key: NONE SUPPLIED. No worked example with an input base and a scored output is supplied in the basis, and none is invented. The keys for this line's cases are consistency keys written in cases.md: the outputs must satisfy F-a to F-j on the supplied records, and every score must recompute from the case data.
 14.3 Planted errors (one typical error each, applied to a known-good output):
 P1. Recency is scored backwards: the longest-lapsed customers receive R5 and are mailed first as the top segment. (Breaks F-b.)
@@ -183,7 +183,7 @@ P6. The output states that the top segment will certainly buy again and puts a f
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: Independent non-maker verification pass (model-agnostic).
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -200,5 +200,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
+- v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.
