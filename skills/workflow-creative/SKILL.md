@@ -7,6 +7,17 @@ version: "0.4.8"
 
 # Workflow: Creative
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The approved strategy, audience, promise, and target action.
+
+**Outputs**
+- Draft creative that follows the approved strategy, and a handoff to production.
+
+**Failure behaviour**
+- If the strategy is not fixed, hold and send the work back to the strategy step.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Workflow: Creative** (`workflow-creative`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 3 of the campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed):

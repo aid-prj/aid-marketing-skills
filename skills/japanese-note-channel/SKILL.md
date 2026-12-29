@@ -6,6 +6,17 @@ description: "Specify and package a Japanese article for note in two non-circula
 
 # Japanese Note Channel Skill
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The article plan or draft, and whether the mode is before drafting or after drafting.
+
+**Outputs**
+- A channel specification before drafting, or a packaging and publish checklist after drafting.
+
+**Failure behaviour**
+- If the mode or the article is unclear, stop and say which is missing.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC
 Field 1. Article form, execution mode, and reader [Mode 1: Pre-Draft Channel Spec]: declare execution mode (`Mode 1: Pre-Draft Channel Spec` before `note-long-form-article-ja`, or `Mode 2: Post-Draft Packaging & Publish Checklist` after `note-long-form-article-ja`), the article form (`pain-door`, `framework hub`, or `corporate owned-media` covering thought leadership, case studies, and product/category explainers), the target reader and their situation in the reader's own words, and the one judgment or move the reader gains. Evidence grounding by track: (a) for a framework-backed piece (`pain-door` or `framework hub`), record the completed framework run (framework name, its conclusion, its certainty label, and what it leaves open); a framework run that is not completed or lacks a certainty label is held; (b) for a non-framework Japanese corporate owned-media piece (thought leadership, case study, product/category explainer), NO framework run is required; instead lock the verified source facts, dated numbers, scope limits, and hard claim ceiling supplied from `article-outline-ja` and `seo-writing-ja`, holding ONLY if verified source grounding or the core takeaway is missing. For a pain-door article the framework is named exactly once in the body and the hub is the link target; for a hub article the framework name and the connecting term sit in the title.
