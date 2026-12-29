@@ -1,13 +1,13 @@
 ---
 name: deliverable-objective-and-cta-definition
-version: "1.0.0"
+version: "1.0.1"
 description: "Universal pre-draft gate that runs before outlining or drafting any deliverable (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email). Locks one Deliverable Objective, exactly one Target CTA, the Value Exchange, the measurable success criterion (at least 9 of 10 ACHIEVED verdicts, 90% or more, in cta-achievement-reader-test), and the Anti-Goals, from the Target Reader in the brand's Brand Holotype Model. Halts with HOLD: Research Required when the Target Reader or business context is missing, generic, or unconfirmed. Layer 0 universal meta-process: strictly project-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)
 
 ## F1 Header block
-Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
+Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
 Scope statement: this skill produces only the Locked Deliverable Objective and CTA Brief at F3. It runs before outlining and drafting. Its locked brief feeds the outlining and drafting skills, and it feeds `cta-achievement-reader-test` at the end of the chain, which tests the finished draft against the locked Target CTA with a hard bar of at least 9 of 10 `ACHIEVED` verdicts. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Strategy and Funnel Stage, Deliverable Type and Channel Slot, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -24,6 +24,7 @@ Scope statement: this skill produces only the Locked Deliverable Objective and C
 Before locking any brief, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Target Reader Description (required):** pulled directly from the brand's Brand Holotype Model living doc (`brand-holotype-lock.md` or the equivalent Brand Holotype Model specification), including the reader's role, situation, pains, decision criteria, and objections. If it is missing, generic, stale, or unconfirmed, stop immediately.
 2. **Strategy and Funnel Stage / Business Context (required):** the approved strategy and target lock (`strategy-and-target-lock.md` or equivalent), the funnel stage (awareness, consideration, decision, retention), the business goal this deliverable serves, and the offer or next step the brand actually provides.
+2a. **Perception Flow Model stage (required, v1.0.1):** the locked Perception Flow Model sheet (`pfm-lock.md` or equivalent), and the one Perception Flow Model stage this deliverable serves, named as that sheet names it (the book's standard form: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信), with the current perception and the intended perception at that stage. If the stage is not stated but is obvious from common sense, given the deliverable type, placement, and surrounding chain, infer it and mark it `inferred` with a one-line reason. If `pfm-lock.md` is missing, stale, or provisional, or the stage is genuinely ambiguous, stop and return `HOLD: Research Required`, naming the Perception Flow Model as the missing input. Run `foundation-order-gate` first when it is available, to confirm the foundation order.
 3. **Deliverable Type and Channel Slot (required, generic input slot):** the deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other) and the channel and placement where the reader will meet it.
 4. **Brand Voice and House Style (optional):** the brand's voice living doc (`brand-voice-lock.md` or equivalent), used only to phrase the CTA in the brand's register.
 5. **Existing CTA or offer constraints (optional):** any approved CTA wording, link destination, form, or compliance limit that the Target CTA must respect.
@@ -42,6 +43,10 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 
 ## 1. Locked Deliverable Objective
 <One sentence naming one concrete shift in the reader's belief or decision, from the current state to the target state. Not a topic summary.>
+
+Perception Flow Model stage: <stage name from pfm-lock.md> | declared / inferred (reason)
+Target perception change: <current perception -> intended perception, in the reader's words>
+Objective format: STAC, as defined by `stac-objective-setting` v1.0.0
 
 ## 2. Single Target CTA
 <Exactly one concrete, verifiable action the reader executes immediately after reading.>
@@ -76,6 +81,12 @@ Field rules:
 
 Credit: AID
 <!-- END OUTPUT SPEC -->
+
+## Perception Flow Model stage, STAC format, and scoring criteria (v1.0.1)
+- **Objective:** the deliverable objective is one perception change at one stage of the Perception Flow Model, and the scoring criteria derived from it must be fixed before any draft exists, so the draft is tested against the objective rather than the objective being fitted to the draft.
+- Name the Perception Flow Model stage and the target perception change in the locked brief, read from `pfm-lock.md`.
+- Write the objective in the STAC format defined by `stac-objective-setting` v1.0.0. This skill does not define that format.
+- **Scoring criteria locked before drafting:** before handing the brief to outlining or drafting, write each scoring dimension as observable reader evidence tied to the objective, meaning what the Target Reader would understand, believe, or do, with anchored levels, at least for 3, 4, and 5. The criteria are locked with the brief and are not rewritten after seeing the draft. If they cannot be written, return `HOLD: Research Required` naming the missing scoring criteria.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 | # | Check | Pass condition |
@@ -157,6 +168,7 @@ Locked brief (abridged):
 5. Anti-Goals: will not ask for a demo booking; will not ask the reader to start a paid trial; will not argue for replacing the reader's whole scheduling system.
 
 ## Changelog
+- v1.0.1 (2026-12-29): Tied the objective to one Perception Flow Model stage read from pfm-lock.md, with declared or inferred marking; required the STAC objective format by reference to `stac-objective-setting` v1.0.0; and required scoring criteria, written as observable reader evidence with anchored levels, to be locked before drafting.
 - v1.0.0 (2026-12-29): Initial release of the pre-draft objective and CTA definition gate, paired with `cta-achievement-reader-test`.
 
 ## Skills Executed

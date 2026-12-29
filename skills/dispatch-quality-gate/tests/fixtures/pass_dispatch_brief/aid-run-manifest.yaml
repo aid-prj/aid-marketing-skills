@@ -1,0 +1,32 @@
+manifest_version: "1.0"
+run_id: example-brief-01
+deliverable:
+  id: example-brief-01
+  type: brief
+  public_facing: false
+  maker: lead-seat
+foundation:
+  result: GO
+  checked_at: "2026-12-29 08:50 JST"
+  layers:
+    strategy: {path: locks/strategy-lock.md, lock_status: locked}
+    canonical_quadrant: {path: locks/canonical-quadrant-lock.md, lock_status: locked}
+    brand_holotype: {path: locks/brand-holotype-lock.md, lock_status: locked}
+    perception_flow: {path: locks/perception-flow-lock.md, lock_status: locked}
+stac_objective:
+  path: records/STAC_objective.md
+  locked_at: "2026-12-29 09:00 JST"
+scoring_criteria:
+  path: records/scoring_criteria.md
+  locked_at: "2026-12-29 09:00 JST"
+research:
+  status: planned
+  planned_sources:
+    - best-practice sources for this article type
+skills_loaded:
+  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "1.0.1"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0"}
+  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.0.1"}
+  - {name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0"}
+reuse_freshness:
+  result: Fresh
