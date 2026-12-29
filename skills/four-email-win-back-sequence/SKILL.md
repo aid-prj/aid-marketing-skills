@@ -12,7 +12,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 - FW ID: four-email-win-back-sequence
 - Framework name: 4-Email Win-Back Re-Engagement Sequence and Lapsed-Customer Angles (Day 0 / Day 3 / Day 8 / Day 13). Japanese working name: 眠ったお客様を戻す4通のメール.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.

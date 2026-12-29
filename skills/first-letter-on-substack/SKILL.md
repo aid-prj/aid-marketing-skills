@@ -12,7 +12,7 @@ SK-GROWTH-SUBSTACK v0.3.3, 24 December 2026. Made by the library (free). Built, 
 
 **What this is not:** a way to mail offers, a course on newsletters, or a promise of subscribers or income.
 
-**There may be another page with this name,** `SK-GROWTH-SUBSTACK-the library`. It is the library's own record for its own account. Nothing here needs it, and nothing from it belongs in another person's letter.
+**There may be another page with this name,** the older single-account page. It is the library's own record for its own account. Nothing here needs it, and nothing from it belongs in another person's letter.
 
 **The ideas this page rests on**
 - **People sign up for what they would miss.** Not for news about a business. So the promise comes first: what they get, again and again, that they can't get by looking once.
@@ -372,6 +372,6 @@ Read on 24 December 2026, most of them in stored copies whose day isn't always s
 
 **Not read on an official page, so look on your screen:** the buttons for a new post, a test mail, recommendations and imports, length limits of name and line, which postal address stands in the mails, the Japanese names of all buttons.
 
-**the library's own judgment:** the table in 3.1, all lengths, the forms, the hours, the three Notes.
+**The library's own judgment:** the table in 3.1, all lengths, the forms, the hours, the three Notes.
 
 END OF FILE. Word: まどのあかり

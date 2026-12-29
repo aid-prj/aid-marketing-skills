@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, decid
 
 - FW ID: this skill
 - Framework name: 7-Phase Who/What Concept & Differentiation Playbook with AI-vs-Human Boundaries. Japanese working name: Who/Whatコンセプト決定7フェーズ（AIと人の分担つき）.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.

@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 3, Row 
 
 - FW ID: this skill
 - Framework name: 10-Rule Self-Managed Local Flyer Posting Playbook (Multi-Variant Split, Area Logging, Unfolded Drops, Detached-House Priority, 1-Week Cut). Japanese working name: 自分で配るポスティング10のルール.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every rule below carries that pin.
 - Last checked against sources: 2026-12-21.

@@ -8,7 +8,7 @@ description: "Audit funnel tracking integrity, attribution comparability, denomi
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
+Skill ID: this skill | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
 Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -77,7 +77,7 @@ Field 6. Measurement Trust Verdict and Routing Handoff: issue exactly one verdic
 - `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis as a final judgment, issue the prioritized tracking-fix ticket list, and set the re-audit date. Alongside that ticket list and re-audit date, always append a clearly bannered **Provisional Bottleneck Hypothesis Preview** headed `[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`: list the candidate bottleneck hypotheses the available (untrusted) numbers and qualitative signals suggest, each tagged as a hypothesis with the tracking fix that would confirm or reject it, so the team can prepare internal alignment before the re-audit without treating any number as final.
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: the library - Funnel Measurement Trust Check` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
+`Author credit: Library maintainers - Funnel Measurement Trust Check` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
 - Lead every Japanese output with a plain-Japanese 3-line summary (`計測の信頼度と今すぐ取る一手`) and place English statistical/audit tokens (`alpha = 0.05`, `MDE`, `POWERED FOR A/B TEST`, `CI1-CI7`) inside an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).

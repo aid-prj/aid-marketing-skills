@@ -7,7 +7,7 @@ description: "Decide which verified the library chains and skills become fixed s
 # Marketplace Offer Portfolio and Pricing (JA) (マーケットプレイス出品ポートフォリオと価格設計)
 
 ## F1 Header block
-Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified the library chains for Japanese skill marketplaces, before any listing copy is written.
+Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified the library chains for Japanese skill marketplaces, before any listing copy is written.
 Scope statement: this skill governs the portfolio decision (which verified chains become offers, on which marketplace, in which order) and the price decision (the price band and the exact listed price for each offer). It brings the service-pricing rules previously held only outside the repository (price tiers, growth points, floor computation, job-board budget rule) into repository custody, and adds the marketplace offer rules set on 2026-12-28: fixed packages only with no bidding when that policy is configured, safety-tier gating, explicitly low pricing with a transparent AI rationale, and coverage of the full verified chain catalog rather than a hand-picked few. It outputs one structured offer portfolio table. It writes no listing copy (that is `marketplace-listing-and-sample-case-study-ja`), publishes nothing, changes no live price, and sends nothing. Every price it outputs is a proposal for owner approval. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
@@ -154,7 +154,7 @@ Deliver the Output Contract in Section 8 in exact order.
 
 ## F8 Reader layers
 Plain Japanese explanation layer:
-「このスキルは、検証済みのAIDチェーンのうち、どれをマーケットプレイスの固定パッケージとして出品できるかを、安全度（そのまま提供できる／人の確認が必要／保留）で仕分けし、プラットフォーム手数料と最低価格を踏まえた下限を計算したうえで、『AIによる構造化された制作プロセスだから低価格』という理由を明示した価格案を一覧にするスキルです。必要な根拠が足りない場合は『HOLD: Research Required』で止まり、出品や価格変更はオーナーの承認なしに行いません。」
+「このスキルは、検証済みのライブラリチェーンのうち、どれをマーケットプレイスの固定パッケージとして出品できるかを、安全度（そのまま提供できる／人の確認が必要／保留）で仕分けし、プラットフォーム手数料と最低価格を踏まえた下限を計算したうえで、『AIによる構造化された制作プロセスだから低価格』という理由を明示した価格案を一覧にするスキルです。必要な根拠が足りない場合は『HOLD: Research Required』で止まり、出品や価格変更はオーナーの承認なしに行いません。」
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, and F11 before judging; record with the build.

@@ -8,7 +8,7 @@ description: "Reconcile conflicting positioning outputs from obviously-awesome-p
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
+Skill ID: this skill | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
 Scope statement: this skill takes the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die` (plus buyer and competitive evidence from `jobs-to-be-done-demand`, `jobs-based-competition`, and `kantar-meaningful-different-salient`), classifies every divergence as either a complementary layer split or a genuine strategic collision, resolves collisions using a fixed four-tier evidence-weighted tie-break hierarchy, and produces one reconciled positioning contract that feeds directly into `brand-holotype` (Brand Holotype Model). It does not invent new positioning doctrines, does not author the eight elements of the Brand Holotype Model itself, and never blends incompatible claims into a diluted compromise. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -63,7 +63,7 @@ Field 6. Resolution Verdict and Gate Status: issue exactly one verdict:
 - `HOLD - BUYER EVIDENCE REQUIRED`: Tier 1 cannot run for final sign-off because buyer/switching evidence is thin or missing; keep final sign-off gated and return to `corporate-marketing-intake` or `research-protocol`, **AND** emit a clearly bannered **Provisional Positioning Comparison + Top 3 Buyer Verification Questions** (`[暫定プレビュー：購買切替データ未取得のため最終承認は保留]`) so the marketer can run next week's internal alignment meeting without walking in empty-handed.
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: the library - Positioning Conflict Resolution` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
+`Author credit: Library maintainers - Positioning Conflict Resolution` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Reader-Facing Japanese Presentation & Field-Sales Translation (UX-C2-03)
 - Lead every Japanese output with a plain-Japanese executive summary (`結論と合意ポイント`) in business Japanese; move English audit codes (`ALIGNED`, `COMPLEMENTARY LAYER`, `GENUINE COLLISION`, `CI1-CI7`) into an optional collapsible audit footer (`<details><summary>検証メモ（任意）</summary>...</details>`).

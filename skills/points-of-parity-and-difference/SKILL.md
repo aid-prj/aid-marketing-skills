@@ -61,7 +61,7 @@ Before producing any final recommendation, diagnosis, or commitment with **| Poi
 8. 引き継ぎ行：次の担当への引き継ぎを1行で書く。対象、枠、守る同等点、今すぐ使える差別化点、残っている穴を含める。
 9. 事実シートと全文の記録：求められた場合だけ、答えの後に付録として付ける（主張ごとに、主張・証拠と場所・日付と範囲・解釈と不確かさ・最後に確かめた日・再開のきっかけ）。求められなければ付けない。
 10. 出典行：最後に次の1行をそのまま書く。
-出典：Kevin Lane Keller、Brian Sternthal、Alice M. Tybout「Three Questions You Need to Ask About Your Brand」（Harvard Business Review、2002年9月、再版R0209F）の枠組みに基づく。望ましさと届けやすさの基準は同論文のもので、後の教科書の基準ではない。表の形式はAIDの設計。
+出典：Kevin Lane Keller、Brian Sternthal、Alice M. Tybout「Three Questions You Need to Ask About Your Brand」（Harvard Business Review、2002年9月、再版R0209F）の枠組みに基づく。望ましさと届けやすさの基準は同論文のもので、後の教科書の基準ではない。表の形式はライブラリの設計。
 === OUTPUT SPECIFICATION ENDS ===
 
 
@@ -140,7 +140,7 @@ Job (rule 27 / Master rule 13): For a brand in a chosen frame of reference, set 
 
 Version: CJ-1.2, internal rebuild, 2026-12-17, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54).
 Status: working folder. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by the library).
-Version: CJ-1.3, 2026-12-19 - added the the library plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
+Version: CJ-1.3, 2026-12-19 - added the library plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
 
 
 
@@ -388,7 +388,7 @@ Fix 12: Do not tune the skill to one checker's comments on the spent cases (Mast
 
 
 ================================================================
-the library plain-explanation layer (added 2026-12-19)
+The library plain-explanation layer (added 2026-12-19)
 ================================================================
 
 

@@ -7,7 +7,7 @@ description: "Shape a page so that AI answers can quote it: clear definition, di
 # GEO Writing (Being Cited by AI Answers)
 
 ## F1 Header block
-FW ID: geo-writing-for-ai-answers | Skill: GEO Writing (Being Cited by AI Answers), the library writing workflow, no external author | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: geo-writing-for-ai-answers Master v1.1 (2026-12-20, amendment 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: geo-writing-for-ai-answers | Skill: GEO Writing (Being Cited by AI Answers), the library writing workflow, no external author | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: geo-writing-for-ai-answers Master v1.1 (2026-12-20, amendment 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six field GEO writing output at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking, observation, and evidence gathering steps.
 
 ## F2 Source pin

@@ -72,7 +72,7 @@ Credit line, written exactly as the last line of the Field 1 to Field 7 output: 
 
 ## F5 Exclusions
 - Presenting a budget, target, or parameter change as the fix for a root problem that sits in a rule, goal, or paradigm.
-- Reordering, dropping, or renumbering Meadows' twelve points, or presenting the the library working bands as Meadows' own grouping.
+- Reordering, dropping, or renumbering Meadows' twelve points, or presenting the library working bands as Meadows' own grouping.
 - Ranking interventions without a diagnosed root problem.
 - Strategy construction or quadrant choices: those belong to Stage 1 and later skills.
 

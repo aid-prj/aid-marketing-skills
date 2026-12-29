@@ -8,7 +8,7 @@ description: "Plan and shape native Japanese SEO articles around verified Japane
 # SEO Writing, Search Intent and On-Page (Native Japanese)
 
 ## F1 Header block
-Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `seo-writing-je` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -60,7 +60,7 @@ Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
   5. **`publishing-qa`** (release decision)
 
 Credit line, written exactly as the last line of the framework output:
-出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はAIDの独自メソッドです。
+出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

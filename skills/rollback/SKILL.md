@@ -29,7 +29,7 @@ Pin: the three secondary sources above, as recorded in source-gate-v2.md with th
 8. 前提の確認：戻す先の版や記録が残っていること、復旧の試し済みかどうか、実行に必要な権限や道具、担当と代わりの人がその時間帯に連絡がつくことを、それぞれ確かめたかどうか書く。欠けているものは「未確認」または「なし」と書き、埋める手順と担当を置く。
 9. 戻ったことの確かめと記録：戻した後に行う確かめを書く（仕事の中心の作業が最後まで通ること、データの件数や金額が変更前と合うこと、数字が変更前の水準に戻ること）。ツールの成功表示だけでは「戻った」としない。誰が「戻った」と受け入れるかを書く。記録する項目（合図が起きた時刻、決めた時刻と決めた人、実行の時刻、確かめの結果、残っている問題とその担当）も書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：Rollback（変更を元に戻す手順）は二次資料に基づく。ITserva『What Is a Rollback Plan?』、ITILigence『Rollback Planning: Controls, Risks and Recovery』、Ovoco『How to Configure Rollback Plans and Impact Reports in Any Change Management System』を照合してAIDが作成した。[SECONDARY basis, see Master section 0.]
+出典：Rollback（変更を元に戻す手順）は二次資料に基づく。ITserva『What Is a Rollback Plan?』、ITILigence『Rollback Planning: Controls, Risks and Recovery』、Ovoco『How to Configure Rollback Plans and Impact Reports in Any Change Management System』を照合してライブラリが作成した。[SECONDARY basis, see Master section 0.]
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 

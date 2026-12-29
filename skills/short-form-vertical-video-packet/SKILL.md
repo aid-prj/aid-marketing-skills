@@ -7,7 +7,7 @@ description: "Strictly model-agnostic, tool-agnostic 6 to 30 second 9:16 short-f
 # Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity)
 
 ## F1 Header block
-Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
+Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a generation-ready, vendor-neutral Execution Packet for 6 to 30 second `9:16` vertical videos (Reels, TikTok, YouTube Shorts, and short corporate/PR clips). It is strictly model-agnostic and tool-agnostic: it writes the script, first-2-second hook, narrative arc, timed beat sheet, continuity lock list, Japanese text safe zones, sound-off subtitle pacing, voice/sound direction, and concrete retake criteria in plain structured fields that any video engine or shooting/editing team can execute via an optional external adapter note. It never names AI video models, voice vendors, or editing apps, and never outputs engine-specific reference-tag syntax. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -79,7 +79,7 @@ Field 9. Acceptance & Chain Handoff (`acceptance_and_handoff`):
 - Downstream QA: `generated-asset-acceptance-check` -> `google-abcd` / `rule-of-six-editing` (when ad/edit audit applies) -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
 
 Credit line (verbatim at bottom of working record):
-`Source: the library Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
+`Source: Library maintainers Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

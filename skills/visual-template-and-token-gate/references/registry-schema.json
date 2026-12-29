@@ -1,0 +1,97 @@
+{
+  "$comment": "Brand-agnostic reference schema for design_tokens.json and template_registry.json",
+  "design_tokens_example": {
+    "version": "1.0.0",
+    "colors": {
+      "core": {
+        "bg": "#FFFFFF",
+        "ink": "#111111",
+        "accent": "#C62128"
+      },
+      "framework_sheet_structural": {
+        "rule": "#BDBDBD",
+        "soft_fill": "#F2F2F2",
+        "secondary_label": "#666666",
+        "accent_tint": "#FBE7E8"
+      }
+    },
+    "typography": {
+      "primary_stack": "\"Noto Sans JP\", sans-serif",
+      "allowed_font_families": [
+        "Noto Sans JP",
+        "sans-serif"
+      ]
+    },
+    "type_scale": {
+      "display": "72px",
+      "h1": "54px",
+      "body": "24px"
+    },
+    "spacing": {
+      "sm": "16px",
+      "md": "32px",
+      "lg": "64px"
+    },
+    "logos": {
+      "primary_png": "/path/to/brand_logo.png"
+    }
+  },
+  "template_registry_example": {
+    "registry_version": "1.0.0",
+    "tokens_file": "design_tokens.json",
+    "templates": [
+      {
+        "template_id": "profile-header",
+        "deliverable_type": "Platform profile header banner",
+        "status": "active",
+        "surface_mode": "standard",
+        "template_path": "../templates/profile-header.html",
+        "canvas": {
+          "width": 1280,
+          "height": 670
+        },
+        "mobile_display_width_px": 390,
+        "mobile_min_text_px": 12,
+        "safe_zones": {
+          "desktop": {
+            "measurement_status": "measured",
+            "live_url": "https://example.com/profile",
+            "visible_area_px": "1425x240",
+            "safe_box_canvas_px": {
+              "x": 48,
+              "y": 235,
+              "w": 1184,
+              "h": 200
+            },
+            "exclusion_boxes_canvas_px": []
+          },
+          "mobile": {
+            "measurement_status": "measured",
+            "live_url": "https://example.com/profile",
+            "visible_area_px": "390x66",
+            "safe_box_canvas_px": {
+              "x": 48,
+              "y": 235,
+              "w": 1184,
+              "h": 200
+            },
+            "exclusion_boxes_canvas_px": []
+          }
+        },
+        "exemplars": [
+          {
+            "id": "ex-01",
+            "path": "/path/to/approved_exemplar_1.png",
+            "status": "approved_reference"
+          },
+          {
+            "id": "ex-02",
+            "path": "/path/to/approved_exemplar_2.png",
+            "status": "approved_reference"
+          }
+        ],
+        "open_conflicts": []
+      }
+    ]
+  }
+}

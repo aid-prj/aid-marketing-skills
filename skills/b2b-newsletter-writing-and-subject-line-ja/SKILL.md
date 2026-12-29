@@ -7,7 +7,7 @@ description: "Write and pre-send test concise Japanese B2B newsletter issues and
 # B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox)
 
 ## F1 Header block
-Skill: B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-writing-and-subject-line-ja | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: single-issue Japanese B2B newsletter writing, subject-line + preview-text craft, plain-text desk readability, and pre-send 4-persona open/click simulation.
+Skill: B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-writing-and-subject-line-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: single-issue Japanese B2B newsletter writing, subject-line + preview-text craft, plain-text desk readability, and pre-send 4-persona open/click simulation.
 Scope statement: this skill produces only the seven-field Newsletter Issue and Pre-Send Simulation Pack defined at F3. It complements `b2b-newsletter-sequence-ja` (multi-email lifecycle sequence architecture) by governing the exact Japanese prose, subject-line craft, plain-text parity, and pre-send corporate-reader simulation of every individual newsletter issue. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates open rates, click rates, or unverified claims.
 
 ## F2 Source pin and evidence discipline
@@ -72,7 +72,7 @@ Gate rule:
 - **HOLD** if any condition fails; list exact edits needed and re-simulate before scheduling.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: the library
+- Author credit: Library maintainers
 - Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (if new domain/template needs 3-inbox check), `owned-media-list-hygiene-and-kill-audit-ja` (post-send click-to-trial tracking).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->

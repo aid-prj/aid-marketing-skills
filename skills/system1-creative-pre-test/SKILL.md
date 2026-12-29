@@ -62,7 +62,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the the library Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
+- system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the library Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
 - Test Your Brand and brand tracking: a different System1 platform and stage; its brand Star translation is not used for a creative piece.
 - Computing, estimating, or reconstructing a Star Rating, Spike Rating, or Fluency Rating, and converting an AI screening range into one.
 - Rational message testing and purchase intention questions as the basis of a state: the method measures feeling.

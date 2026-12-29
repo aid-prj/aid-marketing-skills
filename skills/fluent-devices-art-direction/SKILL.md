@@ -49,7 +49,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- Distinctive Asset Grid and Distinctive Brand Assets (separate disciplines; skill IDs not currently in the the library Drive library / 未収録): separate lines; their evidence may be an input state here, their grids, scores, and text are never imported, and a strong asset result never converts into device status.
+- Distinctive Asset Grid and Distinctive Brand Assets (separate disciplines; skill IDs not currently in the library Drive library / 未収録): separate lines; their evidence may be an input state here, their grids, scores, and text are never imported, and a strong asset result never converts into device status.
 - Logos, colours, fonts, and packaging shapes treated as devices in themselves: the loose use recorded in Master section 0; such elements are assets, judged by the asset lines.
 - Positioning, value proposition, message, offer, and media plan decisions.
 - Mascot design, character drawing, casting, and slogan writing as crafts: this framework judges a candidate, it does not create one.
@@ -151,7 +151,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 Never route the user to missing skill IDs; if distinctive brand assets (logo, color, font) are raised, note plainly that asset-grid scoring is a separate discipline outside this skill.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
-Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets) by naming them in plain text as separate disciplines currently not in the the library library, and added a 4-item Solo-Owner Minimum Intake. All Master F3 rules, D-class checks, and earlier amendments are preserved untouched.
+Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets) by naming them in plain text as separate disciplines currently not in the library, and added a 4-item Solo-Owner Minimum Intake. All Master F3 rules, D-class checks, and earlier amendments are preserved untouched.
 ---
 
 ## Version note (2026-12-27)

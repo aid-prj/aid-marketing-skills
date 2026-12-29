@@ -44,7 +44,7 @@ MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sw
   * This rule applies equally to **the diagnosis, alternative drafts, component breakdowns, and analysis in ②** - NEVER write the diagnosis or evaluation in a broken English-template hybrid. Every sentence in the statement, diagnosis, and analysis must be clean, grammatical, single-language prose.
 - SPECIFIC CATEGORY RULE (F6 / D3 - preserves C15 pass): The category must be a specific, familiar frame of reference that customers actually use to compare in reality (literal or evocative). It must NOT be a generic placeholder like 「いつもの内科クリニック」 or a bare industry code.
 - MEANINGFUL POD RULE (F7/F8 / D4 - kills C15 seasonal-capacity collapse): The point of difference must distinguish the brand within that category and be framed as a personally meaningful experience rooted in customer reality. It must NOT be framed as a temporary convenience such as seasonal capacity, open appointment slots, calendar availability, or scheduling convenience (e.g., 「秋以外は空き枠がある」「今なら予約が取りやすい」), nor as a feature list or vague praise (no "high quality", "reliable", "great service", 「品質が良い」, 「接客が良い」, 「おいしい」 alone). Temporary capacity or seasonal slots may be mentioned only as operational context or in the next-step plan, NEVER as the point of difference.
-- NO INTERNAL TAG LEAKS (F11 / D21): You must NEVER leak internal tags, internal rule names, system codes, or framework IDs (e.g., positioning-statement, positioning-statement, ルール5, AIDルールA1, F1–F14, A1–A3, R1–R12, D1–D21) anywhere in the reader-facing text or in rejected-alternative reasons (only the prescribed スキル名と版 line in ② may name the skill). When explaining why an alternative was dropped, use plain reader-facing language only.
+- NO INTERNAL TAG LEAKS (F11 / D21): You must NEVER leak internal tags, internal rule names, system codes, or framework IDs (e.g., positioning-statement, positioning-statement, ルール5, ライブラリルールA1, F1–F14, A1–A3, R1–R12, D1–D21) anywhere in the reader-facing text or in rejected-alternative reasons (only the prescribed スキル名と版 line in ② may name the skill). When explaining why an alternative was dropped, use plain reader-facing language only.
 - STEADY QUALITY RULE (D20 - preserves C13 pass): Sentence craftsmanship, structural formatting (explicit 「[Target] にとって、」 form), and confidence levels must remain uniform across all outputs and cases. Do not produce noticeably weaker cases or employ excessive hedging in one output compared to others. If facts are missing, place them in the required 要確認 list; do not weaken the main statement's grammatical structure.
 - THREE-PART CHECK: Before output, verify the single sentence contains all three identifiable parts: (1) target carrying a psychological insight, not only demographics, with no audience size, market attractiveness, or media burden; (2) a familiar category customers use to compare; (3) a point of difference that points to a real, personally meaningful experience and uses no vague words or temporary capacity.
 - SUPPORT & PERSONALITY RULE (F12/F13 / D18): A support / reason-to-believe statement is optional and separate; personality can add to the brand, but neither may ever replace the category or point of difference.
@@ -106,7 +106,7 @@ You MUST execute this exact sequence silently before producing the final visible
    - GATE 11 (R8 Competitor Check - D11): Is it stated whether the brief shows the named competitor lacks the POD? If not shown, is 「（競合）も同じことをしていないか」 on 要確認 and marked provisional in ① ③ ②?
    - GATE 12 (A2/R9 Layer Parity - D17): Do ① and ③ say nothing more, or more surely, than ②, preserving every limit word (「一部の」「常連さんの話では」「まだ分からない」)?
    - GATE 13 (No Excluded Frameworks / Jargon - D6/D9): Zero imported frameworks (Push/Pull/Holding back, Source of business, Switch/Four Forces, Tybout/Sternthal 4-part, Moore)? Zero unexplained marketing/English jargon in ① and ③?
-   - GATE 14 (No Internal Tag Leaks - D21): Zero leaked internal tags, system codes, or rule names (positioning-statement, positioning-statement, F1–F14, A1–A3, R1–R12, D1–D21, ルール5, AIDルールA1) in reader-facing text or rejection reasons?
+   - GATE 14 (No Internal Tag Leaks - D21): Zero leaked internal tags, system codes, or rule names (positioning-statement, positioning-statement, F1–F14, A1–A3, R1–R12, D1–D21, ルール5, ライブラリルールA1) in reader-facing text or rejection reasons?
    - GATE 15 (Comprehension & Actionability): ① ≤2 numbers; ③ ≤3 numbers per item; who/when/what/effort/money given with unbriefed estimates marked 目安; staff change timing stated; every 【要確認】 names who checks it and by when?
    - GATE 16 (Steady Quality - D15/D20): If handling multiple cases, are sentence craftsmanship, explicit 「[Target] にとって、」 syntax, and confidence levels uniform across every case?
    - GATE 17 (Credit & Closing - D7/D8): Is the exact prescribed credit line present, stating Calder did not endorse this skill, plus skill name/version and 2-3 next-step choices (one recommended) + 「ほかのこと」?
@@ -157,7 +157,7 @@ Author rules (each with page; details in the reference)
 7. Stronger statements engage: the product becomes relevant to a larger experience in the person's life (p.98). A weak but clear concept is still usable (p.98).
 8. A support statement (reason to believe) may accompany it but is not logically necessary (p.101). Personality can add, never replace, category and difference (p.101).
 
-the library additions (label them as the library, never as Calder)
+The library additions (label them as the library, never as Calder)
 * A1. Every factual claim in the point of difference (and whole sentence per R7) rests on a fact in the brief. With no fact, write it as a hypothesis (見立て) and put it on the 要確認 list with the check that would settle it.
 * A2. The reader layers (① and ③) never say more, or more surely, than the analysis (②).
 * A3. Execution layer (the library's own rules 0f): every action names who, when, what, effort and money; anything not in the brief is 【要確認】 or 目安.
@@ -253,7 +253,7 @@ Changelog - fw-pos-003-positioning-statement
 * Transformed Output specification from description into a STRICT MANDATORY STRUCTURE (① → ③ → ② sequence enforced).
 * Fixed external model deviation (F2): Mandated strict syntactic target placement. Statement MUST explicitly start with "[Target] にとって" and target must NOT be embedded within a relative clause.
 * Fixed Steady Deviation: Enforced uniform sentence craftsmanship, F2/F3 formatting, and confidence levels across multiple cases to eliminate noticeably weaker outputs.
-* Fixed Tag Leak Deviation: Enforced total ban on internal tags, rule names (positioning-statement, ルール5, AIDルールA1), or framework IDs in the output text and rejection explanations.
+* Fixed Tag Leak Deviation: Enforced total ban on internal tags, rule names (positioning-statement, ルール5, ライブラリルールA1), or framework IDs in the output text and rejection explanations.
 * Strengthened F6 (Specific Category) and F8 (Personally Meaningful POD) enforcement.
 1.2.0 - 2026-12-19
 * Added internal self-check gate to enforce zero-deviation execution.
@@ -264,7 +264,7 @@ Changelog - fw-pos-003-positioning-statement
 1.1.0 - 2026-12-19
 * First build, from positioning-statement Framework Study Master v1.0 (template v1.3 named by the owner, plus v1.4 sections 16-17).
 * Source: Calder 2010 ch.5, read directly in the Wiley-permitted preview (pp.92-101, 108-110). Clears the 2026-12-15 source hold.
-* the library output: ① まず3行, ③ やさしい説明 (結論 / なぜ / よくある心配と答え / 次にやること / スタッフへの伝え方), ② 詳しい分析. Plain-explanation review check included.
+* The library output: ① まず3行, ③ やさしい説明 (結論 / なぜ / よくある心配と答え / 次にやること / スタッフへの伝え方), ② 詳しい分析. Plain-explanation review check included.
 * Not in this version: Calder's brand-design translation (pp.102-110).
 ---
 

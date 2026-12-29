@@ -54,7 +54,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Reson
 11. 判断と条件：いま言える判断を書く。判断が成り立つために必要な条件（「〜が本当なら」）を分けて書く。判断を変える観察が何かも書く。証拠が足りなければ、判断ではなく「保留」とし、次に確かめることを書く。
 12. 事実シート：主張ごとに、主張、根拠、出典と場所、日付と範囲、最後に確かめた日、分からないことを表で書く。確かめた事実と、仮説と、提案を混ぜない。
 13. 出典行：最後に次の1行をそのまま書く。
-出典：James C. Anderson、James A. Narus、Wouter van Rossum「Customer Value Propositions in Business Markets」（Harvard Business Review, 2006）の方法に基づく。金額や効果は同論文の条件つきの推定であり、この案件の実績や約束ではない。ブリーフの形式はAIDの設計。
+出典：James C. Anderson、James A. Narus、Wouter van Rossum「Customer Value Propositions in Business Markets」（Harvard Business Review, 2006）の方法に基づく。金額や効果は同論文の条件つきの推定であり、この案件の実績や約束ではない。ブリーフの形式はライブラリの設計。
 === OUTPUT SPECIFICATION ENDS ===
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1S; run at the end of every output)

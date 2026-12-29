@@ -55,7 +55,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 - Peirce's icon, index, symbol taxonomy: secondary summaries only, not in the pinned chapters.
 - Gestalt principle checklists, universal color-psychology claims ("red always means urgency"), and any numeric design score or ten-point grade.
 - AIDA and funnel models, trend and fashion advice, and platform format advice.
-- Any other the library framework's fields or terms, including Brand Holotype Model and Perception Flow: separate queue lines with their own Masters.
+- Any other library framework's fields or terms, including Brand Holotype Model and Perception Flow: separate queue lines with their own Masters.
 - The maker's stated purpose used as the function, and aesthetic praise (beauty, professional finish) used as an evaluation verdict.
 
 ## F6 No additions rule

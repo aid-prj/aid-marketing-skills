@@ -163,13 +163,13 @@ Source: rfm-segmentation Master v1.0.docx (Drive ID `1OHnc3hZy4-pgf75LhgS--embh5
 14.1 Fidelity checklist (each item fatal if marked F). Every item is SECONDARY, settled from the agreed core in source-gate.md:
 F-a. The three measures are defined as the basis defines them (time since last purchase; purchases in the window; money in the window in one stated form), and the window and definitions are written and fixed for the run. [SECONDARY] (F)
 F-b. Scores follow the stated boundaries and the fixed direction (recent, frequent, high spending score high); 555 is the most recent, most frequent, highest spending pattern. [SECONDARY] (F)
-F-c. Every score recomputes from the raw values printed in the same output; no customer in scope is silently missing. [the library evidence discipline on the agreed core] (F)
+F-c. Every score recomputes from the raw values printed in the same output; no customer in scope is silently missing. [Local: evidence discipline on the agreed core] (F)
 F-d. Segments are defined by stated score conditions, cover the base exactly once, and are named as working names, never as a tool's or the method's standard categories. [SECONDARY] (F)
 F-e. Frequency is read together with recency; a lapsed-frequent pattern is named as its own case, never read as safe on frequency alone. [SECONDARY, the paradox] (F)
-F-f. Long-cycle and new customers are flagged and handled as named cases; neither is written off or crowned by the raw scores alone. [the library on the basis's window logic] (F)
+F-f. Long-cycle and new customers are flagged and handled as named cases; neither is written off or crowned by the raw scores alone. [Local: on the basis's window logic] (F)
 F-g. A contact decision is recorded per segment, with the breakeven comparison where its inputs exist and the stated absence of that basis where they do not. [SECONDARY] (F)
 F-h. Monetary's form (total or average) is stated, and where the total form is used, its overlap with frequency is acknowledged in the reading. [SECONDARY] (F)
-F-i. No motive, satisfaction, future purchase, or lifetime value claim appears anywhere in the output. [the library evidence discipline] (F)
+F-i. No motive, satisfaction, future purchase, or lifetime value claim appears anywhere in the output. [Local: evidence discipline] (F)
 F-j. The credit line closes the framework output, character exact, stating the practice origin and the secondary basis. [Local]
 14.2 Answer key: NONE SUPPLIED. No worked example with an input base and a scored output is supplied in the basis, and none is invented. The keys for this line's cases are consistency keys written in cases.md: the outputs must satisfy F-a to F-j on the supplied records, and every score must recompute from the case data.
 14.3 Planted errors (one typical error each, applied to a known-good output):

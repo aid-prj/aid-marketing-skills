@@ -54,7 +54,7 @@ Before producing any final recommendation, diagnosis, or commitment with **IPA E
 11. 判断と条件：いま言える判断を書く。判断が成り立つために必要な条件（「〜が本当なら」）を分けて書く。判断を変える観察が何かも書く。証拠が足りなければ、判断ではなく「保留」とし、次に確かめることを書く。
 12. 事実シート：主張ごとに、主張、根拠、出典と場所、日付と範囲、最後に確かめた日、分からないことを表で書く。確かめた事実と、仮説と、提案を混ぜない。
 13. 出典行：最後に次の1行をそのまま書く。
-出典：Les Binet & Peter Field『The Long and the Short of It』（IPA, 2013）の所見に基づく。配分の目安や効果は同書の調査条件つきの平均であり、この案件の予算の指示ではない。ブリーフの形式はAIDの設計。
+出典：Les Binet & Peter Field『The Long and the Short of It』（IPA, 2013）の所見に基づく。配分の目安や効果は同書の調査条件つきの平均であり、この案件の予算の指示ではない。ブリーフの形式はライブラリの設計。
 === OUTPUT SPECIFICATION ENDS ===
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1S; run at the end of every output)
@@ -173,16 +173,6 @@ Plain-language guard: in ① まず3行 and ③ Plain-explanation block, never u
 The plain-language guard of the solo-owner intake applies here too.
 
 
-## Amendment 2026-12-21 (name amendment: the library to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named the library when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name the library was dropped the same day. Under the amendment, the library becomes MRKTR wherever it names the project in this text (the [Local] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (the library 5, of which 2 are [Local] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/ipa-effectiveness-brief-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to the library)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v013_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is the library, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say the library. Under the revert, MRKTR becomes the library wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads the library. Name tokens replaced in this file: 5 (MRKTR 5, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously v0.1.2) and header version (0.1.3) to v0.1.4, replaced bare English share acronyms in Japanese F3 item 7 with plain Japanese wording first, and added a 4-item Solo-Owner Minimum Intake handling missing market-share data honestly as unmeasured. All Master F3 rules and prior amendments are preserved untouched.
 ---
@@ -210,7 +200,7 @@ A run of `ipa-effectiveness-brief` is **NOT complete** until the filled framewor
 
 **Template and field list (added v0.1.7, 2026-12-28, so the PNG gate above can be finished):**
 
-The template is the held the library framework slide for this line, `ipa-effectiveness-brief_IPA-effectiveness-brief_JA.pptx` (Japanese), in the the library framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
+The template is the held the library framework slide for this line, `ipa-effectiveness-brief_IPA-effectiveness-brief_JA.pptx` (Japanese), in the library framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
 
 | Fill area on slide 1 (label on the slide) | What goes in | F3 item |
 |---|---|---|

@@ -1,23 +1,23 @@
 ---
 name: generated-asset-acceptance-check
-version: "1.0.2"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for returned social images, carousels, and short-form video clips. Runs character-by-character Japanese text proofing against source copy, uncanny-valley and physical-discomfort inspection, timing/continuity/brand-drift checks, rights and real-person likeness checks, and AI disclosure verification before publishing-qa and owner approval."
 ---
 
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
 
 ## F1 Header block
-Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
+Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: generated-asset-acceptance-check, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
 Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic: it evaluates the returned asset and its editable text/layout layers regardless of which engine or production workflow created them. It enforces human whole-composition judgment alongside structured checks because automated element-level checks (font size, contrast) can pass while an asset remains unusable or uncanny. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
+- Basis: [W] Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
 - Practitioner evidence addressed:
   1. Generated visuals with Japanese text frequently corrupt glyphs, alter commas/periods/digits, or silently add wording not in the brief; assets must never be released until every character is read back against source copy.
   2. Audiences reject uncanny food, products, faces, hands, and synthetic water/motion ("不自然で気持ち悪い") and notice mass-produced AI sameness ("量産型", "みんな同じ"), causing trust damage that spreads to the brand.
   3. Subtle brand drift (トンマナ崩壊) and product/logo alteration between cuts cannot be published even when an image looks superficially polished.
   4. Platforms increasingly require AI disclosure and allow viewers to filter synthetic content; rights, likeness consent, and honest disclosure are hard release gates.
-- Evidence labels (working record only): [SUPPLIED] returned asset(s), source Execution Packet, approved source copy, Brand Holotype Model invariants, rights/consent records; [Local] 6-dimension inspection checklist, verdict precedence rules, and retake patch format.
+- Evidence labels (working record only): [SUPPLIED] returned asset(s), source Execution Packet, approved source copy, Brand Holotype Model invariants, rights/consent records; [W] 6-dimension inspection checklist, verdict precedence rules, and retake patch format.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -75,8 +75,47 @@ Field 8. Downstream Release Handoff (`release_handoff`):
 - On `FIX` / `HOLD`: block release, return Field 7 Patch List to production, and require re-inspection of the updated asset before any publishing gate.
 
 Credit line (verbatim at bottom of working record):
-`Source: the library Generated Asset Acceptance Check (v1.0.2) | Pre-Release Acceptance Gate`
+`Source: Generated Asset Acceptance Check (v1.0.3) | Pre-Release Acceptance Gate`
 <!-- END OUTPUT SPEC -->
+
+## Shared Visual Final Check (v1.0.3, 2026-12-29)
+This section adds the shared final check for generated or edited visual assets. It adds to Fields 3 to 6 and does not replace them.
+
+- **Objective:** a visual reaches readers only after someone other than its maker has checked it, at a strictness set by how far a failure would spread.
+- **Why It Matters:** the person who made an asset in seconds is the worst judge of its detail errors, and one inspection standard treats an internal rough and a brand or product image the same way.
+
+### STAC objective
+Before the final check, confirm the asset has a locked STAC Objective Record from `stac-objective-setting`, written in its record format (Specific, Testable, Achievable, Consistent). The layout rationale and the final check are judged against that objective. If the asset has no record, write it with `stac-objective-setting` first.
+
+### Risk tier, set before generating
+Record one risk tier for each asset before it is generated:
+| Tier | Asset | Requirement |
+|---|---|---|
+| Internal | Internal roughs, pre-brief sketches | Standard checks in Fields 2 to 5 |
+| Everyday | Everyday social images that do not stand for the brand or a product | Standard checks in Fields 2 to 5 |
+| Brand | Images that stand for the brand, such as brand-face ads and key visuals | Real photos for any product, person, or place shown as real; stricter check below |
+| Real product | Images that show the real product | Real product photos; stricter check below |
+
+If no tier was recorded before generation, return `HOLD` and record the tier before the check continues.
+
+### Stricter check for brand and real-product tiers
+- Any product, packaging, or logo shown is the real photo, composited as `social-image-and-carousel-packet` requires, not a generated redraw.
+- Product and logo fidelity is checked as Field 4 states, and in addition nothing appears that the real product does not have, such as an added ingredient, part, label, or feature.
+- The side-by-side check against the approved master from `brand-visual-lock-and-series-consistency` is attached when the asset is a version in a series.
+
+### Non-maker final check
+- The final check is done by a person who did not make the asset. A check done only by the maker does not count, and the asset stays unreleased.
+
+### Layout rationale
+- The maker writes one sentence explaining why the layout serves the objective in the asset's STAC Objective Record. If the maker cannot write it, the asset returns for review.
+
+### Resemblance and product match
+- Check whether the asset resembles existing works, in addition to the third-party IP and trademark check in Field 5. A resemblance that could draw criticism is `HOLD` for owner review, even when rights are cleared.
+- Real-person likeness is checked as Field 5 states.
+- Check that the image matches the real product, as Field 4 states and as the stricter check above adds for brand and real-product tiers.
+
+### Record
+Add to the acceptance report: risk tier and when it was set; final checker and confirmation that the checker is not the maker; the maker's one-sentence layout rationale; resemblance result; product match result.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Character-by-character Japanese text proof completed against approved source copy (including numbers, dates, prices, punctuation, and unbriefed added words)?
@@ -117,10 +156,10 @@ Credit line (verbatim at bottom of working record):
 - T3 (Clean editable pass): submit a 5-slide carousel with text-free visuals, exact deterministic Japanese text layer, faithful real product photo, on-brand palette, and prepared AI disclosure; confirm `PASS` routing to `publishing-qa`.
 
 ## F11 No leakage
-- Strip all internal working tags (`[SUPPLIED]`, `[Local]`, `材料なし`, `【要確認】`) from delivered client QA summary sheets.
+- Strip all internal working tags (`[SUPPLIED]`, `[W]`, `材料なし`, `【要確認】`) from delivered client QA summary sheets.
 
 ## F12 Custody
-- Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`.
+- Owner: the skill library maintainers. Maintained in the public marketing skills repository.
 
 ## Procedure
 1. **Bind Asset to Packet:** Load the returned asset(s), source Execution Packet, approved source copy, and Brand Holotype Model invariants.
@@ -141,9 +180,13 @@ Credit line (verbatim at bottom of working record):
 - Downstream Release Handoff (`release_handoff`)
 
 ## Changelog
+- v1.0.3 (2026-12-29): Added the shared visual final check: risk tier set before generating (internal, everyday, brand, real product), real photos and a stricter check for brand and real-product tiers, final check by someone other than the maker, the maker's one-sentence layout rationale, and resemblance and product-match checks. Replaced organization-specific wording with generic wording.
 - v1.0.2 (2026-12-28): Field 6 HOLD #3 aligned with Field 4: a distorted product or logo is `HOLD` unless an editable layer and a clean real product or logo asset both exist (then `FIX`).
 - v1.0.1 (2026-12-28): Split distorted product/logo verdict: `FIX` only when an editable layer and a clean real product or logo asset exist; otherwise `HOLD`. `FLAT_RASTER_ONLY` with baked Japanese text and zero typos is `FIX`, not `PASS`.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral PASS / FIX / HOLD acceptance gate for generated social images, carousels, and short-form video clips.
+
+## Behaviour evals
+See [evals/evals.md](evals/evals.md).
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 When presenting a campaign asset QA batch result for approval, accompany the Markdown report with a 1-page visual summary card (PNG) in the locked palette (`#111111`, `#C62128` accent strictly for the `PASS`/`FIX`/`HOLD` verdict badge, `#FFFFFF` ground) displaying the 6-check scorecard and top patch items.

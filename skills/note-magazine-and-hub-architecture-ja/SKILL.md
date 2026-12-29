@@ -7,7 +7,7 @@ description: "Design and maintain a Japanese Note creator's multi-article librar
 # Note Magazine and Hub Architecture (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
+Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note Magazine and Hub Architecture blueprint at F3. It is strictly model-agnostic and tool-agnostic: it does not edit live Note accounts, does not publish articles, and does not alter locked body text of already-approved launch articles. It operates additively on creator-page topology, Magazine grouping, pin order, and tag spread. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

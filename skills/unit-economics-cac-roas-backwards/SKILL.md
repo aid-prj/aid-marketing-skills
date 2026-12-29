@@ -13,7 +13,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 - FW ID: this skill
 - Framework name: Working Backwards from Unit Economics (CM2 -> Target CAC -> Required ROAS). Japanese working name: 1件あたりの経済から逆算する広告の物差し.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.

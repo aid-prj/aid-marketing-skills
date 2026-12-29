@@ -8,7 +8,7 @@ description: "Build a native Japanese article outline with Japanese reader claim
 # Article Structure and Outlining (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `japanese-note-channel`, and outline readiness verdict). It replaces the wrong-language `article-outline-je` (which orders claims for English readers and drafts through `english-from-japanese-thinking`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `japanese-note-channel` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -61,7 +61,7 @@ Field 5. Outline Readiness Verdict:
 - Confirm zero body prose was prematurely drafted here and zero ungrounded claims remain in `keep`.
 
 Credit line, written exactly as the last line of the framework output:
-出典：article-outline-ja「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はAIDの独自メソッドです。
+出典：article-outline-ja「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

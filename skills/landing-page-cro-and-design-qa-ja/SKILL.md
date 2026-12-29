@@ -7,7 +7,7 @@ description: "Conversion rate optimization (CRO) and design-taste QA for Japanes
 # Landing Page CRO and Design QA (Japanese B2B Owned Hubs)
 
 ## F1 Header block
-Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: the library only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
+Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
 Scope statement: this skill produces only the seven-field Landing Page CRO and Design QA Record specified at F3. It audits conversion clarity, Japanese B2B trust signals, UX/accessibility heuristics, and anti-slop visual craft, and issues a recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS platforms, or vendor CLI tools, and works inside whatever design, coding, or publishing workflow the marketer already uses. It never fabricates testimonials, customer logos, conversion benchmarks, or metrics, and never deploys live code or edits production pages directly.
 
 ## F2 Source pin and evidence discipline
@@ -78,7 +78,7 @@ Field 7. Handoff and Scope Boundary:
 - Next skill handoff: route copy polish to `line-editing-ja`, factual proof checks to `fact-checking-ja`, or visual asset fixes to the design owner.
 - One sentence stating what this pass did not do (it did not deploy code, did not run live traffic A/B tests, and did not fabricate testimonials or analytics).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.1、2026-12-29。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.1、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

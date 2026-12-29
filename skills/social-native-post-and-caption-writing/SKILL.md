@@ -7,7 +7,7 @@ description: "Strictly model-agnostic, tool-agnostic Japanese corporate social c
 # Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)
 
 ## F1 Header block
-Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
+Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
 Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `japanese-x-channel` (single X cut-downs from a Note article), `ai-output-quality-and-voice-control` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -72,7 +72,7 @@ Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
 - Chain C6 Stage 9 queue handoff: take the weekly slot plan from `weekly-social-content-loop`, and after Owner approval route the cleared copy to `scheduled-queue-qa` (post-owner-approval scheduling gate).
 
 Credit line (verbatim at bottom of working record):
-`Source: the library Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
+`Source: Library maintainers Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

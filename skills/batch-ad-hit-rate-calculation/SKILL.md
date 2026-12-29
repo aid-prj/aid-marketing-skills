@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowi
 
 - FW ID: this skill
 - Framework name: Batch Ad Hit-Rate Calculation (4x Target CPA Minimum Spend + 7-Day Window). Japanese working name: 広告の当たり率の数え方.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are two X posts by one practitioner, merged as one technique in the discovery record, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.

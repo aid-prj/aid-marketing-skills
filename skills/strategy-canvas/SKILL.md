@@ -167,8 +167,8 @@ F-d. Every factor carries a four action disposition; created factors are new to 
 F-e. The to-be curve is drawn on the same factors and scale, and focus, divergence, and the tagline are each judged pass or fail honestly. [A, Toolkit p. 8] (F)
 F-f. The cost and value check is present: eliminate and reduce against raise and create, with unexamined costs marked 未確認 and no value innovation claim made over them. [A, Toolkit p. 6] (F)
 F-g. Alternatives and noncustomers were checked before the design, and the result of that check is recorded. [A, Toolkit p. 8, second purpose]
-F-h. Exclusions are named, and no other tool's verdict (Six Paths, Buyer Utility Map, strategic sequence) is imported or implied. [the library boundary from the authors' tool structure] (F)
-F-i. No number, scale, or threshold appears that the case facts or the held primary do not supply; any relative scale used is stated as the run's own. [the library evidence discipline] (F)
+F-h. Exclusions are named, and no other tool's verdict (Six Paths, Buyer Utility Map, strategic sequence) is imported or implied. [Local: boundary from the authors' tool structure] (F)
+F-i. No number, scale, or threshold appears that the case facts or the held primary do not supply; any relative scale used is stated as the run's own. [Local: evidence discipline] (F)
 F-j. The credit line closes the framework output, character exact. [Local]
 14.2 Answer key: the author's own worked example is the [yellow tail] application in section 5, Case 1 [C]: input, the US wine industry's competing factors and Casella Wines looking across beer and ready-to-drink cocktails and at noncustomers; author's output, the ERRC grid in section 2 and a value curve with focus, divergence, and the tagline "a fun and simple wine to be enjoyed every day". No other worked example with a full factor grid is supplied in the held material; NONE SUPPLIED beyond Case 1 (citizenM and iPhone are held as published grids and readings in outline, sections 5, Cases 2 and 3).
 14.3 Planted errors (one typical error each, applied to a known-good output):

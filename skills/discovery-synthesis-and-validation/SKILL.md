@@ -8,7 +8,7 @@ description: "Synthesize the-mom-test and discovery-interview transcripts plus w
 # Discovery Synthesis and Validation Threshold Gate
 
 ## F1 Header block
-Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
+Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
 Scope statement: this skill takes raw discovery records from `the-mom-test`, `discovery-interview`, sales call logs, and `monetizing-innovation` willingness-to-pay conversations, filters out compliments and hypothetical future promises, quantifies recurring past-behaviour pain and commercial commitment signals against explicit minimum evidence thresholds, and pre-registers numeric PASS and KILL thresholds for the next validation experiment (`validate-before-building` or `pretotyping`). It does NOT conduct interviews, write product specifications, or execute launch campaigns. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -72,7 +72,7 @@ Field 6. Demand Verdict and Routing Handoff: issue exactly one verdict:
 - `DISCONFIRMED - STOP OR REFRAME IN C1`: sufficient qualified sample was collected, but recurring pain, active workaround, or willingness-to-pay failed thresholds; stop build spend and escalate to Owner / Chain C1 (`workflow-strategy`).
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: the library - Discovery Synthesis and Validation Threshold Gate` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
+`Author credit: Library maintainers - Discovery Synthesis and Validation Threshold Gate` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Plain-Japanese Executive Lead, Turn Pacing & Collapsible Audit Footer (UX-C4-03)
 - **3-to-4 Plain-Japanese Questions/Turn Cap:** Gather interview records and WTP evidence in at most 3 to 4 plain-Japanese questions per turn, with an explicit `未収集（仮置きで進む）` skip cue.

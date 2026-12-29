@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 - FW ID: SK-EX-READER-DECISIONS
 - Framework name: Six Reader Decisions Check and Rewrite (Stop, Care, Keep Reading, Remember, Feel Easy, Come Back). Japanese working name: 読者の6つの決断チェックと書き直し.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in full in the discovery Doc export, and every decision below carries that pin.
 - Last checked against sources: 2026-12-21.

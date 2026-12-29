@@ -163,7 +163,7 @@ F-a. One segment and one offer per canvas; B2B stakeholders unbundled. [A, pp. 2
 F-b. Jobs written in the customer's perspective and words, in the three kinds, with context and importance rank. [A, pp. 12 to 13, 20] (F)
 F-c. Pains written around the jobs (before, during, after), concrete in the customer's measure, ranked by severity. [A, pp. 14 to 15, 20] (F)
 F-d. Gains written in the four kinds, ranked by relevance. [A, pp. 16 to 17, 20] (F)
-F-e. Every profile item carries its evidence state; assumptions are 未確認 and enter the test list. [the library evidence discipline on A, pp. 20 to 21] (F)
+F-e. Every profile item carries its evidence state; assumptions are 未確認 and enter the test list. [Local: evidence discipline on A, pp. 20 to 21] (F)
 F-f. Products and services list only this segment's bundle, present and future apart, ranked. [A, pp. 28 to 29; P] (F)
 F-g. Every pain reliever names its pain; every gain creator names its gain; no product items inside those fields. [A, pp. 30 to 33, 38 to 39] (F)
 F-h. Focus held: top items addressed extremely well or openly forgone; not everything claimed. [A, pp. 38 to 39, 42 to 43] (F)

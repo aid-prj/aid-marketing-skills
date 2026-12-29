@@ -22,7 +22,8 @@ Checks (ERROR fails the run, WARN is reported only):
   E-LINK         relative Markdown links resolve to existing files
   E-XREF         paths skills/<name>/SKILL.md and skills/<name>.md name an existing skill
   E-SECRET       no secret-like tokens (keys, tokens, private key blocks)
-  E-BRAND        (only with --brand-boundary) a file contains the bare project name
+  E-BRAND        (only with --brand-boundary) a file contains the bare project name;
+                 the copyright line of the root LICENSE is allowed
   W-DESC-WHEN    description says when to use the skill (heuristic)
   W-DESC-LONG    description over 500 characters
   W-SIZE-LINES   SKILL.md over 500 lines
@@ -383,7 +384,10 @@ def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
             probe = line.replace("\ufeff", "") if n == 1 else line
             if INVISIBLE_RE.search(probe):
                 findings.append(Finding("WARN", "W-INVISIBLE", rp, "invisible Unicode character", n))
-            if brand_boundary and BRAND_RE.search(line):
+            # The copyright holder named in the root LICENSE stays as written; a copyright
+            # holder name is normal in an open-source license.
+            license_copyright = rp == "LICENSE" and line.startswith("Copyright ")
+            if brand_boundary and not license_copyright and BRAND_RE.search(line):
                 # One finding per file (detail has no count), so cleaning some but not
                 # all mentions in a known file does not create a new finding, while a
                 # file that had none and gains one does.
