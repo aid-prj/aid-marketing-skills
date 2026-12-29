@@ -20,9 +20,9 @@ Read on 24 December 2026, some of them in a stored copy up to three days old (No
 
 **The Library maintainers' own judgment:** the table in 3.1, the amounts and minutes in 3.2, the forms in 3.4, five phrases, seven days.
 
-## 9. Worked example: a fictional in-house marketing team account
+## 9. Worked example: a fictional account
 
-Everything in this section is made up to show the method. Northfield Office Supplies is a fictional company that sells office stationery and meeting supplies to other companies. Its in-house marketing team starts an X account for office managers and procurement staff. None of these names, numbers or choices belong to another business.
+Everything in this section is made up to show the method. Northfield Office Supplies is a fictional company that sells office stationery and meeting supplies to other companies. Its owners start an X account for office managers and procurement staff. None of these names, numbers or choices belong to another account.
 
 **The account's settings (fictional).** The team has 90 minutes a week. Three people rotate through the account. The readers are office managers who prepare for a new fiscal year or a new office. The voice is plain, practical and calm: write down the voice before writing the posts. The team displays the company name, and uses words alone when the words carry the answer.
 
@@ -46,17 +46,17 @@ Everything in this section is made up to show the method. Northfield Office Supp
 
 **Replies.** Search for phrases such as "office supplies ordering", "storeroom inventory", "prepare meeting room", "new office checklist" and "procurement request". Answer a question with one useful detail. Leave unrelated arguments alone.
 
-| What the example decides | Is it a method or a setting? | For this business |
+| What the example decides | Is it a method or a setting? | For this account |
 |---|---|---|
-| Northfield Office Supplies | setting | this business |
+| Northfield Office Supplies | setting | this account |
 | Office managers and procurement staff | setting | the reader named in section 0b |
 | Plain, practical and calm voice | setting: **only the requirement to write a voice down travels** | row 16, or section 0b |
-| The four lines of the pinned post | method; the facts are this company's | write the four lines from this business's facts (3.3) |
+| The four lines of the pinned post | method; the facts are this company's | write the four lines from this account's facts (3.3) |
 | Displaying the company name | setting | this owner's name and face may stand there, if they want that |
 | Three posts in 90 minutes a week | setting | the hours decide (3.2) |
 | Posts of words alone | setting | see 3.4 |
-| All examples are about office supplies | setting | use examples from this one business |
-| Monthly stock list as the headline | setting | this business's own result, such as enquiries, bookings or orders |
+| All examples are about office supplies | setting | use examples from this one account |
+| Monthly stock list as the headline | setting | this account's own result, such as enquiries, bookings or orders |
 | A person on the team approves and posts | method | the owner posts when they like |
 
 **What travels as it is:** the four lines, the sentence "who sends it to whom", the kinds of reply, a second better version after a post that did well, thirty posts looked at together, keep a form that works and change only the subject, a source and a last day for news. A setting never travels. Take it from section 0b and from the owner's hours.
