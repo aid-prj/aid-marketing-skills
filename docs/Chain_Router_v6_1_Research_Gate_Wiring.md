@@ -74,7 +74,7 @@ These four items are the declared inputs of front-door-triage v0.4.2 on main aft
 | 3 | Available team capacity, timeline, and budget envelope: confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible | Team capacity, timeline, and budget record | Dated within 30 days |
 | 4 | Explicit success criterion for the routed engagement: agreed deliverable, decision owner, and definition of done before dispatching downstream skills | Requester brief or owner statement | Current cycle |
 
-Supporting routing skills carry the same routing list: cynefin-problem-routing v1.0.3, corporate-marketing-intake v1.0.6, solo-marketer-capacity-triage v1.0.5, workflow-media v0.3.4, and workflow-iteration v0.4.4. problem-framing v0.1.3 carries the decision list in Section 3.1 (S2). constraint-closest-to-sales v0.4.8, used at R4, carries the strategy list in Section 3.1 (S1).
+Supporting routing skills carry the same routing list: cynefin-problem-routing v1.0.3, corporate-marketing-intake v1.0.6, solo-marketer-capacity-triage v1.0.5, workflow-media v0.3.4, and workflow-iteration v0.4.5. problem-framing v0.1.3 carries the decision list in Section 3.1 (S2). constraint-closest-to-sales v0.4.8, used at R4, carries the strategy list in Section 3.1 (S1).
 
 ### 2.3 Router-level HOLD routing row
 
@@ -124,7 +124,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Explicit alternatives and downside or risk evidence | At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice | Current cycle |
 | 4 | Pre-committed kill criteria and review milestones | Measurable indicators and review dates that define success, course-correction, or stop conditions | Current cycle |
 
-**S3 Routing list** (front-door-triage v0.4.2, cynefin-problem-routing v1.0.3, corporate-marketing-intake v1.0.6, solo-marketer-capacity-triage v1.0.5, workflow-media v0.3.4, workflow-iteration v0.4.4): see Section 2.2.
+**S3 Routing list** (front-door-triage v0.4.2, cynefin-problem-routing v1.0.3, corporate-marketing-intake v1.0.6, solo-marketer-capacity-triage v1.0.5, workflow-media v0.3.4, workflow-iteration v0.4.5): see Section 2.2.
 
 ### 3.2 Positioning, brand, and purpose lists
 
@@ -394,7 +394,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 - **G0 before Stage 6, competitive threat branch (strategy and positioning):** dynamic-capabilities v0.1.6 (List R3), scenario-planning v1.2.2 (List S1), repositioning-the-competition v0.1.5 (List P1).
 
 ### Chain 11: Measurement, Reporting and Iteration
-- **G0 before Stage 6, decide the change (strategy or iteration decision):** workflow-iteration v0.4.4. List S3. The decision-journal-and-kill-criteria v1.0.2 Review Record at Stage 5 supplies the locked prediction and kill criteria as evidence.
+- **G0 before Stage 6, decide the change (strategy or iteration decision):** workflow-iteration v0.4.5. List S3. The decision-journal-and-kill-criteria v1.0.2 Review Record at Stage 5 supplies the locked prediction and kill criteria as evidence.
 
 ### Chain 12: Marketing AI Adoption, Governance and Output Quality
 - **G0 before Stage 1, adoption readiness (strategy):** marketing-ai-adoption-readiness v1.0.3. List O1.
@@ -544,7 +544,7 @@ Versions below were re-read from the skill files on main 78fac4b on 2026-12-29 (
 | landing-page-section-blueprint | v1.0.1 | v1.0.3 | v1.0.3 | v1.0.3 |
 | client-health-monitoring | v0.2.1 | v0.2.3 | v0.2.3 | v0.2.3 |
 | quote-and-proposal-audit | v0.1.7 | v0.1.10 | v0.1.10 | v0.1.10 |
-| workflow-iteration | v0.4.3 | v0.4.4 | v0.4.4 | v0.4.4 |
+| workflow-iteration | v0.4.5 | v0.4.5 | v0.4.5 | v0.4.5 |
 | monthly-marketing-calendar | v0.3.0 | v0.3.3 | v0.3.3 | v0.3.3 |
 | publishing-qa | v0.1.6 | v0.1.14 | v0.1.14 | v0.1.14 |
 | x-hook-and-post-scorer-ja | v1.0.0 | v1.0.4 | v1.0.4 | v1.0.4 |

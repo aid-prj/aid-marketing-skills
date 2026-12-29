@@ -17,7 +17,7 @@ Cross-check source: `CITATION_CHECK.md` (2026-12-29), the working citation audit
 | SKILL.md line 31 at 97b82598 | Pre-Launch loyalist archetype and 4P stimulus quality | pp. 308-311 | pp. 308-311 | correct | C195 | 2026-12-29 |
 | SKILL.md line 36 at 97b82598 | In-Flight verification | pp. 312-315 | pp. 312-314 | fixed | C196 | 2026-12-29 |
 | SKILL.md line 38 at 97b82598 | 1st Fish check | pp. 314-315 | pp. 313-314 | fixed | C197 | 2026-12-29 |
-| SKILL.md line 39 at 97b82598 | Two-pillar VUCA triage | pp. 312-314 | pp. 312-313 | fixed | C196 | 2026-12-29 |
+| SKILL.md line 39 at 97b82598 | Two-pillar VUCA triage | pp. 312-314 | pp. 312-314 | correct (original range restored from the intervening pp. 312-313) | C196 | 2026-12-29 |
 | SKILL.md line 44 at 97b82598 | Post-Launch learning for repetition rather than blame | pp. 315-316 | pp. 315-316 | correct | C199 | 2026-12-29 |
 | SKILL.md line 46 at 97b82598 | Explain results through consumer perception and behavior | p. 317 | pp. 317-318 | fixed | C200 | 2026-12-29 |
 | SKILL.md line 48 at 97b82598 | Separate Mechanism from Intervention | pp. 317-321 | pp. 316-321 | fixed | C200 | 2026-12-29 |

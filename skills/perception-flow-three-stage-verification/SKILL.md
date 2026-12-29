@@ -38,7 +38,7 @@ If the request is only to choose between a customer journey map and a Perception
 2. **Stage 2 - In-Flight Verification uses "1st Fish" reading and Two-Pillar VUCA Triage (pp. 312-314).**
    - Objective: adjust stimuli early from real market signals without panicking or thrashing strategy.
    - **"1st Fish" Check (pp. 313-314):** like an angler reading the day's pattern from the first catch, inspect early adopters' and test-market reactions closely (who bought, what surprised them, which transition stalled) to tune stimuli before scaling spend.
-   - **Two-Pillar VUCA Triage (pp. 312-313):** when an unexpected external shock or rival move hits, check the two pillars of Strategy first before touching tactics:
+   - **Two-Pillar VUCA Triage (pp. 312-314):** when an unexpected external shock or rival move hits, check the two pillars of Strategy first before touching tactics:
      1. **Did the Objective change?**
      2. **Did total available Resources change significantly?**
    - If neither pillar changed, keep Strategy locked and adjust 4P stimuli inside the Perception Flow Model; if either pillar shifted materially, escalate upstream to `strategic-syntax-model` before re-allocating.
