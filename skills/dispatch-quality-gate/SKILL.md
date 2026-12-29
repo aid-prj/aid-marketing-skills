@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.0.2"
+version: "2.0.3"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
@@ -39,14 +39,14 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 1. **Foundation order**: all four lock files (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`) must exist and read `LOCKED` on disk. `GO_INFERRED` is forbidden when `perception_flow` is not `LOCKED`.
 2. **STAC before draft**: `stac_objective.locked_at` and `scoring_criteria.locked_at` must be strictly earlier than every draft's `created_at` (or file mtime). A lock time later than or equal to a draft is a hard **FAIL**.
 3. **Research before show**: a missing research record is a hard **FAIL** (holds the output).
-4. **Skill version and SHA-256**: every listed skill must match main's version and (in manifest v2.0 or with `--require-sha256`) its `SKILL.md` SHA-256 digest. A manifest with `frozen_main_sha` must match each skill's full hash at that saved commit; a mismatch fails. If live main later changes only the file and keeps the same version, the gate warns and lists the change. A newer live version fails, because the work must be re-run under the new version. Without a saved commit, the gate compares directly with live main. See `references/HOWTO.md`.
+4. **Skill version and SHA-256**: every listed skill must match main's version and (in manifest v2.0 or with `--require-sha256`) its `SKILL.md` SHA-256 digest. A manifest with `frozen_main_sha` must match each skill's full hash at that saved commit; a mismatch fails. If live main later changes only the file and keeps the same version, the gate warns and lists the change. A newer live version fails, because the work must be re-run under the new version. Without a saved commit, the gate compares directly with live main. The gate locates the private skill library automatically. Private skills that cannot be verified fail at show, and frozen private pins must be Git commit IDs. See `references/HOWTO.md`.
 5. **Non-maker reviewer + review file**: at `show`, the reviewer must differ from the maker, record `PASS`, and attach a non-empty `reviewer.review_file` on disk.
 6. **Live-surface verification**: visuals and profile items require real `live_platform_page` desktop and mobile screenshots with measured visible areas and `content_inside_visible_area: true`.
 7. **Visual design plug-in & one-off receipt**: validates `visual_design` (template, tokens, token lint, exemplar comparison, optional `--visual-gate-script` hook) and `one_off_visual_receipt` when present.
 8. **Append-only failure log**: pass `--failure-log <path>` to log every missed step and `--summarize-failures <path>` to surface repeated misses and the skill to fix.
 
 9. **Owner-question filter**: every planned question to the owner in the manifest or an attached approval packet is classified as strategy, money, legal, irreversible, or creative. A creative question fails, even if it is labelled as another category. Decide it with a target-reader test against the locked STAC criteria and a non-maker check. Use `--owner-packet` to check a standalone approval packet.
-10. **Output-type library**: every creative deliverable names `output_type` with a project registry. No registered template or no approved exemplar is a hard **FAIL** until `output-type-onboarding` is complete. Dispatch may send the first piece only after research, live measurement, template registration, and the STAC lock are recorded; showing it still requires the approved exemplar.
+10. **Output-type library**: every creative deliverable names `output_type` with a project registry. No registered template or no approved exemplar is a hard **FAIL** until `output-type-onboarding` is complete. Dispatch may send the first piece only after research, live measurement, template registration, and the STAC lock are recorded. With `output_type.first_piece: true`, that first piece may be shown after a passing reader test and non-maker review, and is registered as the exemplar on approval. Refuse this exception once an approved exemplar exists.
 
 ## Failure Handling
 

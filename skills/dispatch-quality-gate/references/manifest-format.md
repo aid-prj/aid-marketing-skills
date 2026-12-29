@@ -51,7 +51,7 @@ Write `{na: true, na_reason: <code>}`. The reason must be allowed for the field 
 ## Version checks
 
 - Public skill repository: the script reads `skills/<name>/SKILL.md` from main over the network.
-- Private skill repository: pass `--private-clone <folder>` with a local clone. Without it, the check is skipped with a warning.
+- Private skill repository: the gate uses `--private-clone` or locates the library as described in `HOWTO.md`. If it cannot verify a private skill at `show`, the check fails.
 - `--versions-file <json>` supplies versions directly, for tests and offline runs.
 - The version is read from frontmatter `version:`, or from a body line such as `Skill version: v1.0.1` or `**Version:** v0.8.1`.
 
@@ -72,7 +72,7 @@ frozen_main_sha:
   locked_at: "2026-12-29 10:30 JST"
 ```
 
-Use real Git commit IDs, quoted. The older plural field `frozen_main_shas`, with underscores in repository names, is also accepted. A library without a saved commit is checked against live main as before.
+Use real Git commit IDs, quoted, preferably the full 40 characters. The older plural field `frozen_main_shas`, with underscores in repository names, is also accepted. A frozen manifest must include a commit for the private library if it lists private skills. Without any frozen field, skills are checked against live main.
 
 1. Each recorded skill hash must match the full SHA-256 of that skill at the saved commit. The recorded version must also match. Otherwise the check fails.
 2. If current main has different file content under the same version, the gate lists each difference as a warning. The check can still pass.
@@ -81,7 +81,7 @@ Use real Git commit IDs, quoted. The older plural field `frozen_main_shas`, with
 
 The gate reads saved commits from `--public-clone` or `--private-clone` when those folders are Git copies. Public skills can otherwise be read from GitHub. For offline or private checks, `--frozen-versions-file <json>` supplies saved records, grouped by commit ID, then library, then skill, with `version` and `sha256` for each skill. `DISPATCH_GATE_FROZEN_VERSIONS_FILE` sets the same file for all gate commands.
 
-As before, private skills are skipped with a warning when no private source is supplied. Supply the private library to verify those skills too.
+Private skills are never skipped at `show`. If no current private source can verify them, the check fails. At dispatch, missing current private data remains a warning unless another check fails.
 
 ## Lock status
 
@@ -91,4 +91,4 @@ The script reads the `Status:` line in the first 40 lines of each lock file. `PA
 
 Record planned questions to the owner under `owner_questions`. Each item is a question string or a mapping with `question`, optional `options`, and optional `category`. The gate classifies the question itself. Allowed categories are `strategy`, `money`, `legal`, and `irreversible`; `creative` fails. Unrecognized questions also fail closed. Attach approval packets with `approval_packet` or pass `--packet`.
 
-Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/output-type-onboarding/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.
+Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. The exception for the first reviewed piece of a new type is described in `HOWTO.md`. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/output-type-onboarding/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.

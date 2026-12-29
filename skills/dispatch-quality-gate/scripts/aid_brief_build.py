@@ -75,6 +75,8 @@ def build_brief(manifest_path, opts):
         repo = entry.get("repository") or entry.get("repo") or opts.public_repo
         if "/" in repo:
             repo = repo.split("/", 1)[1]
+        if repo in gate_mod.PRIVATE_REPO_ALIASES and opts.private_repo in gate_mod.PRIVATE_REPO_ALIASES:
+            repo = opts.private_repo
         ver = entry.get("version", "")
         rec_sha = (entry.get("sha256") or "").strip().lower()
         frozen = g.frozen_refs(m)
