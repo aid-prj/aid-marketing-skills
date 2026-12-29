@@ -22,9 +22,9 @@ description: "Strictly model-agnostic, tool-agnostic Japanese executive presenta
 
 ## Framework Operational Gates (Mandatory Before Release)
 
-1. **Minto Pyramid 3-Second Executive Scan Gate**: Test Slide 1 and each section opener in 3 seconds. PASS: governing recommendation and decision ask are explicit on Slide 1 and every section opener states 1 assertive claim backed by 3-5 MECE proof points; FAIL: Slide 1 omits the decision ask or uses topic-only headers.
-2. **Gawande Verification Checklist Red-Flag Gate**: Run all instant red-flag items before summing rubric points. PASS: 0 red flags triggered across the deck (no missing decision ask, no unbacked numbers, no unreadable dense slide); FAIL: >= 1 instant red flag triggered -> deck automatically fails executive PASS regardless of raw point sum.
-3. **Knaflic Data-Storytelling Focus Gate**: Inspect every quantitative slide for focal emphasis and takeaway clarity. PASS: 100% of chart/table slides highlight 1 focal data series/cell and state its business implication in the header; FAIL: any raw data dump lacking visual focus or implication.
+1. **Minto Pyramid 3-Second Executive Scan Gate**: Test Slide 1 and each section opener in 3 seconds. PASS: governing recommendation and decision ask are explicit on Slide 1 and every section opener states 1 assertive claim backed by 3-5 MECE proof points; FAIL: Slide 1 omits the decision ask or uses topic-only headers. Library operating threshold (not from Minto): the 3-second scan timer and 3-5 proof-point range are library review limits, not figures stated by Minto.
+2. **Gawande Verification Checklist Red-Flag Gate**: Run all instant red-flag items before summing rubric points. PASS: 0 red flags triggered across the deck (no missing decision ask, no unbacked numbers, no unreadable dense slide); FAIL: >= 1 instant red flag triggered -> deck automatically fails executive PASS regardless of raw point sum. Library operating threshold (not from Gawande): the >= 1 red-flag trigger is a library rule, not a count stated by Gawande.
+3. **Knaflic Data-Storytelling Focus Gate**: Inspect every quantitative slide for focal emphasis and takeaway clarity. PASS: 100% of chart/table slides highlight 1 focal data series/cell and state its business implication in the header; FAIL: any raw data dump lacking visual focus or implication. Library operating threshold (not from Knaflic): the 100% focal-highlight coverage rule is a library completeness check, not a figure stated by Knaflic.
 
 ## Inputs / Outputs / Failure behaviour
 

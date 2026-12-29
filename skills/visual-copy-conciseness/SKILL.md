@@ -23,8 +23,8 @@ description: "Shortens visual copy so a slide, diagram, chart, carousel card, or
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Mayer Coherence & Signaling Gate**: Compare every visual label against the stated visual objective. PASS: 0 extraneous words/decorative sub-clauses unrelated to the objective, and 1 explicit visual signal (bold/number/heading) per unit; FAIL: any redundant explanatory clause that repeats the graphic.
-2. **Sweller Phone-Width Cognitive Load Gate**: Check line length and chunk count at 375px phone width. PASS: <= 2 lines per label/box (<= 30 Japanese chars or <= 12 English words per line) and <= 4 chunks per card/diagram; FAIL: >= 3-line wrapped prose blocks or >= 5 chunks on one phone screen.
-3. **Nielsen Scannability & Strunk-White Omission Gate**: Audit every sentence for needless filler words and front-loaded verbs/nouns. PASS: >= 25% reduction in word/char count on verbose drafts with 0 loss of core meaning and 0 filler phrases (`まず最初に`, `極めて重要です`, `in order to`); FAIL: filler phrases remain or core facts are deleted.
+2. **Sweller Phone-Width Cognitive Load Gate**: Check line length and chunk count at 375px phone width. PASS: <= 2 lines per label/box (<= 30 Japanese chars or <= 12 English words per line) and <= 4 chunks per card/diagram; FAIL: >= 3-line wrapped prose blocks or >= 5 chunks on one phone screen. Library operating threshold (not from Sweller): the 375px width, <= 2 lines, <= 30 Japanese chars, <= 12 English words and <= 4 chunks caps are library phone-width limits, not figures stated by Sweller.
+3. **Nielsen Scannability & Strunk-White Omission Gate**: Audit every sentence for needless filler words and front-loaded verbs/nouns. PASS: >= 25% reduction in word/char count on verbose drafts with 0 loss of core meaning and 0 filler phrases (`まず最初に`, `極めて重要です`, `in order to`); FAIL: filler phrases remain or core facts are deleted. Library operating threshold (not from Nielsen & Strunk-White): the >= 25% reduction target is a library editing target, not a figure stated by Nielsen or Strunk & White.
 
 ## Inputs / Outputs / Failure behaviour
 
