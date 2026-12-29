@@ -1,10 +1,23 @@
 ---
 name: deliverable-objective-and-cta-definition
-version: "1.0.1"
+version: "1.0.2"
 description: "Locks one objective, exactly one target action, the value exchange, the success criterion, and the anti-goals before outlining or drafting. Use before drafting an article, post, landing page, carousel, offer page, slide deck, or email. Holds if the target reader or business context is missing or unconfirmed."
 ---
 
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -19,7 +32,7 @@ description: "Locks one objective, exactly one target action, the value exchange
 - If the reader is unknown, stop before outlining or drafting.
 
 ## F1 Header block
-Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
+Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
 Scope statement: this skill produces only the Locked Deliverable Objective and CTA Brief at F3. It runs before outlining and drafting. Its locked brief feeds the outlining and drafting skills, and it feeds `cta-achievement-reader-test` at the end of the chain, which tests the finished draft against the locked Target CTA with a hard bar of at least 9 of 10 `ACHIEVED` verdicts. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Strategy and Funnel Stage, Deliverable Type and Channel Slot, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

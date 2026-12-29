@@ -1,13 +1,26 @@
 ---
 name: repositioning-the-competition
-version: "0.1.5"
+version: "0.1.6"
 description: "Decide whether and how to change what people believe about a rival with one fact they can check, after Ries and Trout. Use when no open position is left. It keeps to true, checkable statements."
 ---
 
 # Repositioning the Competition
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Canonical slug: repositioning-the-competition | Framework: Repositioning the Competition, the challenger move inside positioning for when no creneau is left | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: repositioning-the-competition Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: repositioning-the-competition | Framework: Repositioning the Competition, the challenger move inside positioning for when no creneau is left | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: repositioning-the-competition Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Al Ries and Jack Trout, Positioning: The Battle for Your Mind, 20th Anniversary Edition (McGraw-Hill, 2001), Chapter 8 read first hand in full. No element of this skill rests on an unread chapter, no printed page number is claimed, and Trout and Rivkin's Repositioning (2009) is not a source of this skill.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a repositioning decision for one named competitor in one category, specified at F3. It checks whether an open hole exists, states the prospect's current belief about the competitor, selects one undercutting fact the prospect can check against the competitor's own material, states the new belief that fact leaves behind, and places the challenger's own product in the space created. It does not write a better-than campaign, does not use an unverified fact, does not set prices, and does not design the challenger's product. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the precondition check, the fact verification, the wording check, and the decider's own decision named as the decider's. There is no other addition layer in this skill.
 
@@ -25,6 +38,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Repos
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 BEGIN OUTPUT SPEC
@@ -96,6 +110,8 @@ Run the creneau check first: list the category's occupied positions from the mat
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `repositioning-the-competition` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Repositioning the competition / リポジショニング

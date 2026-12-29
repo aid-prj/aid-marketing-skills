@@ -1,5 +1,7 @@
 # Router v6 C12 Regression Guardrail Loop Addendum
 
+> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+
 **Document:** Router_v6_C12_Regression_Guardrail_Loop_Addendum
 **Date:** 2026-12-29 (JST)
 **Amends:** Chain 12 of Marketer_Problem_Spectrum_Chain_Router_v6; to be folded into the next router version
@@ -102,9 +104,9 @@ v6 Chain 12 keeps Stages 0 to 6 and the weekly Living-Chain Refresh Protocol. Th
 2. Stage 2, governance and guidelines (unchanged).
 3. Stage 3, governance mandate lock (unchanged).
 4. Stage 4, output quality and voice control (unchanged). Output: AI Output Quality Standard.
-4A. Stage 4A, conditional: `skill-prose-ablation-and-determinism-audit` v1.0.0 when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested.
+4A. Stage 4A, conditional: `skill-prose-ablation-and-determinism-audit` v1.0.1 when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested.
 5. Stage 5, quality checks on sample output (unchanged skills). Failed samples are recorded for Stage 5A.
-5A. Stage 5A: `regression-guardrail-mining` v1.0.0 over failed samples, 差し戻し records, and reviewer findings. Also runs inside the weekly C12-R refresh.
+5A. Stage 5A: `regression-guardrail-mining` v1.0.1 over failed samples, 差し戻し records, and reviewer findings. Also runs inside the weekly C12-R refresh.
 6. Stage 6, exit and handoff. AIAdoptionGovernancePack now includes the prose audit record when Stage 4A ran and the guardrail coverage ledger when Stage 5A ran.
 
 ## 3. New V2 handoff contracts

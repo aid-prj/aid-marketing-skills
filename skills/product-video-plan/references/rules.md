@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is the library only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is the library only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No single-author primary is held and none is claimed. The convergent secondary record is: What a Story, "How to Write a Product Demo Video Script (+ Template)", and UGCMade, "The Product Videos Playbook: Strategy, Story, and Conversion" (2025-11-08), both read first hand 2026-12-20, cross-checked against the Poindeo demo script template, with Wistia length data used only as reported inside those guides. Nothing in this skill is an author's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shootable plan for one product video, specified at F3. It decides the one viewer, the one problem, the one workflow to show, the one proof or its honest absence, the placement fit, and the one next step, and it writes the brief, the timed script, and the shot list. It does not buy advertising, schedule posts, promise views or sales, show features the product does not have, or present a feature tour as a product video. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the brief confirmations, claim checks, and measurement reads the framework itself calls for. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `product-video-plan` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Product video plan / 商品動画の企画

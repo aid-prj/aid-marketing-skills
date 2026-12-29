@@ -1,17 +1,30 @@
 ---
 name: naming-process-eat-my-words
-version: "0.3.2"
+version: "0.3.3"
 description: "Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a business, product or service from the beginning. To check names you already have, use smile-and-scratch-name-test."
 ---
 
 # Naming Process (Alexandra Watkins, Eat My Words)
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
 - Canonical slug: naming-process-eat-my-words
 - Framework name: Naming Process (Copy and Naming). The process is the five-stage naming process of the Eat My Words article; the Igor Naming Guide is a separate comparator framework, never part of this skill's process (see F2, F5).
 - Author credit: Alexandra Watkins (Eat My Words), "Coming Up with a Brand Name in Five Easy Steps" (2022). Attribution per the Master's settlement record item 2 (register R10; the article's retrieved metadata names a writer field "david" and displays no personal byline; the publisher identity page verifies Watkins as Eat My Words' founder and the book's author). Igor material, where the Master records it, carries Igor International's own credit, never Watkins's.
-- Skill version: 0.3.2 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.3.3 (first compiled skill for this line, 2026-12-20)
 - Master: naming-process-eat-my-words Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one naming project (a brand, company, product or service) and its brief evidence, run the five stages in order and produce the output of F3: a brief, a creative territory, candidates with derivations, a twelve-criterion evaluation with honest unknowns, a scoped screening handoff (screening itself NOT RUN), and a status/fact sheet, followed by the reader layers of F8.
 
@@ -35,6 +48,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Namin
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (parent-brand association audit, target-category buyer overlap check, and internal portfolio revenue/cannibalization review). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
@@ -158,6 +172,8 @@ W1 Creative Brief; W2 Think Creatively (creative research lists); W3 Brainstorm 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `naming-process-eat-my-words` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Twelve checks for a name / 名前の12の点検

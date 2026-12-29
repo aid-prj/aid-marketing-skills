@@ -1,13 +1,26 @@
 ---
 name: diffusion-and-crossing-the-chasm
-version: "0.1.6"
+version: "0.1.7"
 description: "Judge which adopter group a new offer has reached and what stops the next one, after Everett M. Rogers and Geoffrey A. Moore. Use when early customers came and growth then stopped."
 ---
 
 # Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Canonical slug: diffusion-and-crossing-the-chasm | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: diffusion-and-crossing-the-chasm Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: diffusion-and-crossing-the-chasm | Framework: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm | Author credit: Everett M. Rogers and Geoffrey A. Moore, kept distinct, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: diffusion-and-crossing-the-chasm Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: graded. Rogers's definitions, five perceived attributes, five-step decision process and five adopter categories rest on a published document reproducing Rogers's own text (sourced within it to Rogers 1995), read first hand and cross-checked against independent records; the book itself is not held and no page is claimed. Moore's chasm, whole product and beachhead rest on three independent secondary records that agree and are marked SECONDARY in the Master; Crossing the Chasm is not held, and no element of this skill presents secondary material as Moore's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an adoption position judgement for one named offer in one named market, specified at F3: the continuity judgement, the category placements of the buyers so far from their recorded timing and reasons, the five perceived attributes as buyers receive them, the next group's stopping stage, the chasm judgement, the missing whole product pieces by name, and one narrow beachhead segment with the checks that would make a crossing honest. It does not forecast or schedule adoption, does not classify any person by character, does not use the category percentages as arithmetic on a headcount, does not design campaigns, prices, or copy, and does not attribute Moore's additions to Rogers or Rogers's research basis to Moore. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the record keeping, group asking, and reference and piece checks the framework itself calls for. Master section 7.1 adds one library extension, the triage for continuous and local offers, marked [Local] there and in the Procedure below: a continuous offer runs the short form centred on the five attributes, the stopping stage and the missing whole-product pieces, with the chasm apparatus recorded as not applicable, and a discontinuous offer runs the full form. There is no other addition layer in this skill.
 
@@ -25,6 +38,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffu
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 BEGIN OUTPUT SPEC
@@ -98,6 +112,8 @@ Triage for continuous and local offers (Master section 7.1, [Local] extension): 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `diffusion-and-crossing-the-chasm` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Diffusion and crossing the chasm / 普及の5グループとキャズム（溝）

@@ -1,6 +1,9 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
-FW ID: gacc-marketing-brief | Framework: GACC (The GACC Marketing Brief) | Author credit: Emily Kramer, MKT1 Newsletter (2021), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.8 (first compiled skill for this line; no prior skill exists) | Master: gacc-marketing-brief Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: gacc-marketing-brief | Framework: GACC (The GACC Marketing Brief) | Author credit: Emily Kramer, MKT1 Newsletter (2021), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.9 (first compiled skill for this line; no prior skill exists) | Master: gacc-marketing-brief Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the GACC brief specified at F3 with its four fields in order, two principles audit, verdict and hold line. The Master limits the framework to one brief for one creation, written before creation, inside upstream OKRs, perceptions and a roadmap that the brief consumes and never sets. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the verdict rests on. There is no other addition layer in this skill.
 

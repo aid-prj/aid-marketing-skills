@@ -1,9 +1,12 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
 - FW ID: constraint-closest-to-sales (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
 - Author credit, in the exact form the Master prescribes: the library (the owner), the library's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
-- Skill version: v0.4.8 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
+- Skill version: v0.4.9 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
 - Master: constraint-closest-to-sales Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
 - Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 

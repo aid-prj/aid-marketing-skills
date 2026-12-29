@@ -1,5 +1,7 @@
 # Rules and Governance (F4-F12) - slide-visual-qa-loop-ja
 
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 Moved verbatim from `SKILL.md` under progressive disclosure (zero rules removed).
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

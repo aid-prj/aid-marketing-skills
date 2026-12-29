@@ -1,22 +1,26 @@
 # Chain Router v6.1 Brand Sheet Entry Gate Wiring (Additive Addendum to Router v6)
 
-**Update for Router v6.0.45 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.45 pins dispatch-quality-gate v2.5.9; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths.
+> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
-**Update for Router v6.0.44 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.44 pins dispatch-quality-gate v2.5.8 and note-long-form-article-ja v0.8.3; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths.
+**Update for Router v6.0.46 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.46 adds the run-on rule (Section 0R): the front door asks what problem to solve, then the chain runs without further stops.
 
-**Update for Router v6.0.43 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.43 pins dispatch-quality-gate v2.5.7, which checks the skills used for a content brief and the SEO and title gates for Japanese Note articles; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths.
+**Update for Router v6.0.45 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.45 pins dispatch-quality-gate v2.5.9; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.42 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.42 updates the reported current pins for reader simulation, research refresh, Japanese copywriting and delegation contracts; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths.
+**Update for Router v6.0.44 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.44 pins dispatch-quality-gate v2.5.8 and note-long-form-article-ja v0.8.3; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes and perception-flow v0.3.3 in current Perception Flow Model routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths.
+**Update for Router v6.0.43 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.43 pins dispatch-quality-gate v2.5.7, which checks the skills used for a content brief and the SEO and title gates for Japanese Note articles; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths.
+
+**Update for Router v6.0.42 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.42 updates the reported current pins for reader simulation, research refresh, Japanese copywriting and delegation contracts; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths.
+
+**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes and perception-flow v0.3.3 in current Perception Flow Model routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths.
 
 **Update for Router v6.0.40 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.40 pins perception-flow v0.3.2 and dispatch-quality-gate v2.5.6.
 
 **Update for Router v6.0.39 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.39 refreshes current skill pins; historical entries keep their versions.
 
-**Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins workflow-iteration v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths.
+**Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins workflow-iteration v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.9 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6045) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
+**Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.9 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6046) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
 
 **Update for Router v6.0.36 (2026-12-29):** Objective: current wiring points to the current router. Fix record: updated the link to Router v6 Section 7.12. Router v6.0.36 pins perception-flow v0.3.0.
 
@@ -24,7 +28,7 @@
 **Date:** 2026-12-29 (JST)
 **Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace
 **Type:** Additive addendum. Router v6 is not edited by this document. Every rule here is written as an insertion at a named v6 stage, so it can land beside other open router addenda without a text conflict.
-**Audit decision:** EXISTING CHAIN UPGRADE PROPOSED (skill-to-chain-expansion-audit v1.0.1, merge trigger PR #71)
+**Audit decision:** EXISTING CHAIN UPGRADE PROPOSED (skill-to-chain-expansion-audit v1.0.2, merge trigger PR #71)
 **Chain IDs:** no new chain, no renumbering, no new routing row
 **Scope:** 100% brand-agnostic, domain-agnostic, model-agnostic, and tool-agnostic. Any organization's voice, visual identity, do's and don'ts, or target enters only through the written brand sheet slot named by the skill.
 
@@ -127,7 +131,7 @@ Quoted input name (workflow-creative Required Evidence Input #5):
 | Chain ID | C5 (Campaign, Creative and Media Execution). Also the C5-Lite path named in account-planning, and the Lightweight Campaign Entry Bridge named in workflow-creative |
 | Stage | Brand-sheet entry check inserted before C5 Stage 4 Creative. The same check runs at Lightweight Campaign Entry Bridge entry, and before `workflow-creative` on the C5-Lite path |
 | Old skill and version | C5 Stage 4 already ran workflow-creative. Router v6 named no brand-sheet pre-check. workflow-creative before v0.4.7 had no Required Evidence Input #5 |
-| New skill and version | workflow-creative v0.4.7 introduced the check (PR #71). Current main file is v0.4.8, with the same check. Fail route uses brand-holotype v1.22.0 then brand-holotype-check v0.1.6 at C2 Stage 5 |
+| New skill and version | workflow-creative v0.4.7 introduced the check (PR #71). Current main file is v0.4.8, with the same check. Fail route uses brand-holotype v1.22.1 then brand-holotype-check v0.1.6 at C2 Stage 5 |
 | Why the upgrade improves the job | The marketer learns that the written brand sheet is missing before Stage 4 starts, and the chain routes the case to the stage that builds and checks the sheet, then returns to Stage 4 with the sheet as the input artifact |
 | Contracts that change | Stage 3 (and C5-CEP, when that addendum is in force) to the brand-sheet entry check; the check to C5 Stage 4; the check to C2 Stage 5 on HOLD; C2 Stage 5 back to C5 Stage 1 with the sheet. Lightweight bridge entry and C5-Lite entry gain the same pair of contracts. All other C5 contracts are unchanged |
 | Renumbering | None. C5 Stage numbers 1 to 9 keep their v6 meaning. No new chain ID |
@@ -301,7 +305,7 @@ C2 Stage 5 in Router v6 continues after the check with positioning-statement and
 
 ## 6. Changes to the C5 record in v6 (read with this addendum)
 
-- **Skill versions:** workflow-creative v0.4.8 on current main, carrying the v0.4.7 brand-sheet check. Fail route: brand-holotype v1.22.0, brand-holotype-check v0.1.6.
+- **Skill versions:** workflow-creative v0.4.9 on current main, carrying the v0.4.7 brand-sheet check. Fail route: brand-holotype v1.22.1, brand-holotype-check v0.1.6.
 - **C5 Stage 4 entry:** add the brand-sheet entry check before Stage 4.
 - **C5 entry artifact (Section 7.2, read with this addendum):** Approved strategy hand, plus the written brand sheet before Stage 4. The Lightweight bridge still uses the 4-Item Mini Strategy Lock, and still requires the written brand sheet before drafting.
 - **Verification bar:** add "Before Stage 4: written brand sheet present, with voice, visual identity, do's and don'ts, and target filled. Missing sheet or field: HOLD: Research Required, no draft."
@@ -324,7 +328,7 @@ C2 Stage 5 in Router v6 continues after the check with positioning-statement and
 
 ## 8. Later chain wiring for other skills
 
-PR #73 has already merged written brand sheet checks onto main for copywriting v0.1.7, eighteen-beat-ad-script v0.1.1, social-image-and-carousel-packet v1.0.4, reference-swap-ai-ugc-video-test v0.1.2, and a lighter check on creativity-templates v0.1.6 (required only when promoting an idea to a draft). This addendum does not wire those skills into chain stages and does not restate their rules. Wire each of those checks on a later router addendum, after this C5 Stage 4 handoff is in place.
+PR #73 has already merged written brand sheet checks onto main for copywriting v0.1.7, eighteen-beat-ad-script v0.1.1, social-image-and-carousel-packet v1.0.4, reference-swap-ai-ugc-video-test v0.1.2, and a lighter check on creativity-templates v0.1.7 (required only when promoting an idea to a draft). This addendum does not wire those skills into chain stages and does not restate their rules. Wire each of those checks on a later router addendum, after this C5 Stage 4 handoff is in place.
 
 ## 9. Dry-run scenario (anonymized)
 
@@ -363,7 +367,7 @@ Unverified. A C5 dry run with the Section 9 scenario (no brand sheet: HOLD, no d
 
 | Object | V1 Structural audit | V2 Contract check | V3 Dry-run | Status | Remaining items |
 |---|---|---|---|---|---|
-| C5 brand-sheet entry gate (this addendum) | Check placed before Stage 4, at Lightweight bridge entry, and on C5-Lite; quoted from workflow-creative v0.4.8 / v0.4.7 rule | Contracts C5-BS-01 to C5-BS-04 written | Not yet run | Unverified | Dry-run Section 9 HOLD path and PASS path after merge |
+| C5 brand-sheet entry gate (this addendum) | Check placed before Stage 4, at Lightweight bridge entry, and on C5-Lite; quoted from workflow-creative v0.4.9 / v0.4.7 rule | Contracts C5-BS-01 to C5-BS-04 written | Not yet run | Unverified | Dry-run Section 9 HOLD path and PASS path after merge |
 
 ## 12. Verification and merge-safety notes
 

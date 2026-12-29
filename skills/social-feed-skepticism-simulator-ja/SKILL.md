@@ -1,11 +1,24 @@
 ---
 name: social-feed-skepticism-simulator-ja
 legacy_id: SK-SS-001
-version: "1.1.0"
+version: "1.1.1"
 description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator. Stress-tests any Japanese X post, X thread, or Threads post through 4 realistic corporate marketer social-feed personas (cynical X quote-tweeter, morning-commute thumb-scroller, senior brand/strategy skeptic, and Threads-native conversational peer) using a 6-dimension 30-point rubric and a mandatory 'Would I Actually Try It?' trial-intent gate before publishing."
 ---
 
 # Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター)
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -28,7 +41,7 @@ description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adve
 3. **Petty & Cacioppo ELM Central-Route Proof Gate**: Verify whether trial-intent flips rely on central-route substance (concrete mechanism/receipt) rather than peripheral hype (emojis, bold claims). PASS: >= 1 concrete mechanism/receipt cited by personas voting `試す (Yes)`; FAIL: peripheral-only hype with 0 central proof -> verdict cannot be `合格`. Library operating threshold (not from Petty & Cacioppo): the >= 1 mechanism/receipt rule is a library evidence rule, not a count stated by Petty & Cacioppo.
 
 ## F1 Header block
-Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-feed-skepticism-simulator-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
+Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-feed-skepticism-simulator-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.1 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
 Scope statement: this skill simulates four realistic Japanese corporate marketing readers scrolling X and Threads on mobile to expose scroll-past friction, cynical quote-post (引用リポスト) dunk vectors, AI-slop or thread-bro tells, platform tone mismatch, and weak trial intent before a post goes live. It is strictly model-agnostic and tool-agnostic: it works inside whatever AI runtime the marketer already uses and evaluates text drafts for X or Threads without coupling to any vendor tool. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point scorecard, exact simulated cynical quote-posts/replies, explicit per-persona `試す (Yes)` / `保留 (Maybe)` / `試さない (No)` trial-intent verdicts, and concrete rewrites that neutralize dunk vectors and flip hesitant readers to `試す`. It does not impersonate any living individual, does not publish or schedule posts, and does not replace legal/disclosure sign-off (`platform-disclosure-rules`) or final pre-publish verification (`publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

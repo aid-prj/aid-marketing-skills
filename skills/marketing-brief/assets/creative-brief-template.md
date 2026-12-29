@@ -1,4 +1,4 @@
-# Creative brief template (marketing-brief v1.2.0)
+# Creative brief template (marketing-brief v1.2.1)
 
 A one-page brief for commissioning one creative stimulus that moves one Perception Flow Model transition. It is a companion layout to [brief-template.md](brief-template.md): use it when a client team briefs an agency or another creative specialist on one stimulus. The field labels below are paraphrased from the creative brief format in 『ブランディングの文法』 (figure 6-2 and its notes, pp. 289 to 293). The layout is described, not reproduced.
 

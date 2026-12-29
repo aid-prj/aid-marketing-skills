@@ -1,5 +1,7 @@
 # Chain Router v6.1 Layer 0 Feedback, Plain-Language and Objective-First Gate Wiring (Additive Addendum to Router v6)
 
+> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+
 **Document:** Chain_Router_v6_1_Layer0_Feedback_PlainLanguage_ObjectiveFirst_Wiring
 **Date:** 2026-12-29 (JST)
 **Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace. It continues the cross-chain Layer 0 gate series started by docs/Chain_Router_v6_1_Layer0_Meta_Process_Gate_Wiring.md (gates `L0-G1` to `L0-G4`) and continued by docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md (gate `L0-G5`).
@@ -67,15 +69,15 @@ Each of the three skills already runs `decision-research-readiness-gate` as its 
 
 ## 1. Cross-Chain Gate Placement Map (Chains C1 to C21)
 
-**Gate IDs.** `L0-G1` to `L0-G4` are taken by the Layer 0 Meta-Process Gate Wiring addendum. `L0-G5` is assigned to `reuse-freshness-gate` v1.0.0 by `docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md` (merged in PR #69). This addendum therefore uses `L0-G6`, `L0-G7`, and `L0-G8`, and does not edit that file.
+**Gate IDs.** `L0-G1` to `L0-G4` are taken by the Layer 0 Meta-Process Gate Wiring addendum. `L0-G5` is assigned to `reuse-freshness-gate` v1.0.1 by `docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md` (merged in PR #69). This addendum therefore uses `L0-G6`, `L0-G7`, and `L0-G8`, and does not edit that file.
 
 Every chain in Router v6 (C1 through C21) inherits three cross-chain Layer 0 stage gates. No chain needs to copy or restate their rules; the chain simply invokes each gate at its trigger point.
 
 | Gate ID | Skill Slug and Version | Exact Trigger Point Across C1 to C21 | Core Output Record | Blocking Rule |
 |---|---|---|---|---|
 | **L0-G6** | `feedback-to-system-loop` v1.0.1 | **Whenever a feedback signal arrives**: human feedback, a review correction, a reusable insight, reader or user feedback from any channel (including free readers and open-source users), or an output flaw found by a check. Also **whenever `L0-G4` routes a systemic remedy** (a change to a shared skill, chain, or upstream objective), and **whenever `delete-and-rebuild-rule` hands over a systemic change** | `Feedback-to-System Loop Record` (including its Feedback Ledger entry) | No feedback or QA failure is closed as handled until the ledger entry is `VERIFIED` and the Owner for confirmation accepts closure. The affected deliverable is never patched in place; it is rebuilt from scratch under `delete-and-rebuild-rule`. |
-| **L0-G7** | `plain-language-as-intelligence-test` v1.0.0 | **Pre-QA gate**: after the draft text of a content, slide, offer, skill, standard, brief, memo, or plan deliverable exists, and **before** its first line-editing, reader-simulation, taste, or `publishing-qa` stage. Also whenever a reviewer says a text is hard to follow, sounds impressive but says little, or sounds dumbed down. Re-run after every rebuild. | `Plain Language as Intelligence Test Record` (Before/After Rewrite Table, Upstream Returns, Terms Kept, Reader Check, QC Gate) | No deliverable enters QA while any core claim lacks a plain statement, any rewritten row records "Insight preserved?" as no, or any passage is listed in Upstream Returns. Unfinished thinking returns upstream; it is never polished. |
-| **L0-G8** | `objective-first-rule-refactoring` v1.0.0 | **Before adopting, importing, or drafting** any rule, checklist item, quota, or constraint that states what to do without stating why. Also **at `L0-G6` Step 3** on every lesson, **on the `L0-G4` `Missing Skill` remedy** when a skill or rule is designed or refactored, and **when the Deliverable Objective / Target CTA changes** (rerun on the affected rules) | `Objective-First Rule Refactoring Record` (Rule Classification Table, Refactored Rule Set, Owner Confirmation Questions, Verification Log, QC Gate) | No objective-less rule, checklist item, or quota is adopted until it is classified and refactored. Adoption requires Verification Log `Verdict = PASS`; a missing edge-case set returns `HOLD: Research Required` for adoption. |
+| **L0-G7** | `plain-language-as-intelligence-test` v1.0.1 | **Pre-QA gate**: after the draft text of a content, slide, offer, skill, standard, brief, memo, or plan deliverable exists, and **before** its first line-editing, reader-simulation, taste, or `publishing-qa` stage. Also whenever a reviewer says a text is hard to follow, sounds impressive but says little, or sounds dumbed down. Re-run after every rebuild. | `Plain Language as Intelligence Test Record` (Before/After Rewrite Table, Upstream Returns, Terms Kept, Reader Check, QC Gate) | No deliverable enters QA while any core claim lacks a plain statement, any rewritten row records "Insight preserved?" as no, or any passage is listed in Upstream Returns. Unfinished thinking returns upstream; it is never polished. |
+| **L0-G8** | `objective-first-rule-refactoring` v1.0.1 | **Before adopting, importing, or drafting** any rule, checklist item, quota, or constraint that states what to do without stating why. Also **at `L0-G6` Step 3** on every lesson, **on the `L0-G4` `Missing Skill` remedy** when a skill or rule is designed or refactored, and **when the Deliverable Objective / Target CTA changes** (rerun on the affected rules) | `Objective-First Rule Refactoring Record` (Rule Classification Table, Refactored Rule Set, Owner Confirmation Questions, Verification Log, QC Gate) | No objective-less rule, checklist item, or quota is adopted until it is classified and refactored. Adoption requires Verification Log `Verdict = PASS`; a missing edge-case set returns `HOLD: Research Required` for adoption. |
 
 ### 1.1 Chain-by-Chain Application Matrix (C1 to C21)
 
@@ -201,7 +203,7 @@ Give special weight to cases where free users got stuck while running a starter 
 | Step 6 Cascade and Rebuild | Paved change | Tier 1, Tier 2, Tier 3 impact list and top-down lock order from `feedback-to-system-loop` Step 6; the upstream-change dependency cascade process once it exists on `main`. Each affected deliverable is rebuilt through `delete-and-rebuild-rule` (archive, regenerate from scratch, provenance `generation_mode: from_scratch`) | Step 7 | Tier list recorded; rebuilt outputs recorded with new versions, or "no cascade needed" with the reason | Tier 3 rebuilt before Tier 1 and Tier 2 locked, or hand-patched: return to Step 6 |
 | Step 7 Independent Verification and Knowledge Capture | Paved change and rebuilt outputs | Independent Verifier checks against the underlying objective, the Deliverable Objective / Target CTA, and any hard invariant, and reruns the upgraded chain on the same or a similar case | Owner for confirmation (closure), maintainer (ledger) | Result = PASS; ledger status = VERIFIED | FAIL: return to the step where the failure began |
 
-### 2.2 Gate L0-G7: `plain-language-as-intelligence-test` v1.0.0 (Pre-QA Gate)
+### 2.2 Gate L0-G7: `plain-language-as-intelligence-test` v1.0.1 (Pre-QA Gate)
 
 ~~~
 HandoffContract
@@ -258,7 +260,7 @@ HandoffContract
   owner_gate: Owner for confirmation confirms the Target Reader and vocabulary, accepts an upstream return, and approves the rewritten text
 ~~~
 
-### 2.3 Gate L0-G8: `objective-first-rule-refactoring` v1.0.0 (Rule Adoption Gate)
+### 2.3 Gate L0-G8: `objective-first-rule-refactoring` v1.0.1 (Rule Adoption Gate)
 
 ~~~
 HandoffContract
@@ -331,11 +333,11 @@ The contracts below extend Router v6 Section 7.4 and the C12 Regression Guardrai
 
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|
-| **C12-L0-06** | Stage 2 Draft AI Marketing Guideline | Stage 3 governance mandate lock | **L0-G8** (`objective-first-rule-refactoring` v1.0.0), then **L0-G7** (`plain-language-as-intelligence-test` v1.0.0) | Objective-First Rule Refactoring Record; Plain Language as Intelligence Test Record | Every guideline rule classified and traced to an objective; `Verdict = PASS` or provisional with adoption held; every guideline passage has a plain statement with insight preserved and no upstream returns | `L0-G8` `FAIL`: return to Step 2 or Step 3 of `L0-G8`. `L0-G7` upstream return: back to Stage 2 to clarify the rule. HOLD: stay until the missing input is supplied |
+| **C12-L0-06** | Stage 2 Draft AI Marketing Guideline | Stage 3 governance mandate lock | **L0-G8** (`objective-first-rule-refactoring` v1.0.1), then **L0-G7** (`plain-language-as-intelligence-test` v1.0.1) | Objective-First Rule Refactoring Record; Plain Language as Intelligence Test Record | Every guideline rule classified and traced to an objective; `Verdict = PASS` or provisional with adoption held; every guideline passage has a plain statement with insight preserved and no upstream returns | `L0-G8` `FAIL`: return to Step 2 or Step 3 of `L0-G8`. `L0-G7` upstream return: back to Stage 2 to clarify the rule. HOLD: stay until the missing input is supplied |
 | **C12-L0-07** | Stage 4 AI Output Quality Standard | Stage 4A (when its condition holds) or Stage 5 | **L0-G8**, then **L0-G7** | Same two records for the quality standard | Same as C12-L0-06, applied to the quality standard; restored objectives preserved for Stage 4A | `L0-G8` `FAIL`: revise and rerun. `L0-G7` upstream return: back to Stage 4. HOLD: Stage 4A and Stage 5 do not start |
 | **C12-L0-08** | Stage 5 sample text (before `stop-ai-slop-jp`) | Stage 5 `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa` | **L0-G7** | Plain Language as Intelligence Test Record for each sample | Every sample claim can be said plainly; insight preserved; no upstream returns | Upstream return: back to the sample author or Stage 4 standard. Insight lost: restore and rerun `L0-G7` |
 | **C12-L0-09** | Stage 5 failed samples, Stage 5A defect clusters, weekly C12-R findings, or any reader or user feedback on AI output or shared skills | `L0-G4` `root-cause-before-action`, then the matching remedy | **L0-G6** (`feedback-to-system-loop` v1.0.1) | Feedback-to-System Loop Record and Feedback Ledger entry | Signal captured with locator and date; root cause located; lesson objective-first; layer chosen; change proposed by pull request and wired; cascade recorded; independent verification `PASS` | Step 7 `FAIL`: return to the step where the failure began. HOLD: ledger entry stays open; no closure |
-| **C12-L0-10** | `L0-G6` Step 6 cascade and rebuild | Stage 5 re-check of rebuilt samples, then Stage 5A | `delete-and-rebuild-rule` v1.0.1 | Delete and Rebuild record with `generation_mode: from_scratch`, `upstream_skill_fix_ref`, `archived_output_ref` | Failed sample archived, not patched; rebuilt from the fixed standard or skill; all Stage 5 checks rerun | Rebuilt sample fails again: restart `delete-and-rebuild-rule` Step 1 and reopen the ledger entry |
+| **C12-L0-10** | `L0-G6` Step 6 cascade and rebuild | Stage 5 re-check of rebuilt samples, then Stage 5A | `delete-and-rebuild-rule` v1.0.2 | Delete and Rebuild record with `generation_mode: from_scratch`, `upstream_skill_fix_ref`, `archived_output_ref` | Failed sample archived, not patched; rebuilt from the fixed standard or skill; all Stage 5 checks rerun | Rebuilt sample fails again: restart `delete-and-rebuild-rule` Step 1 and reopen the ledger entry |
 
 ---
 

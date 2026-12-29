@@ -24,6 +24,10 @@ Rules that come from the Agent Skills specification (https://agentskills.io/spec
 
 Quote a description that contains a colon followed by a space, so that YAML readers do not fail on it.
 
+## Run-on rule
+
+A skill must run from whatever it is given, even one line. Do not add a stop that waits for the requester: missing inputs are looked up, then guessed and listed as assumed. Only publishing, sending, spending, things that cannot be undone, and the safety holds named in the rule wait for a yes. A new skill that has any stop, hold or approval step carries the "Run from whatever you are given" section right under its title; copy it from any skill.
+
 ## Checks to run before opening a pull request
 
     python3 -m unittest discover -s tests -v

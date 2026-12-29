@@ -1,9 +1,12 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
 - FW ID: FW-CN-028
 - Framework name: Ogilvy on Advertising, copy and layout evidence. The print advertisement doctrine of David Ogilvy: upstream, what the advertisement is to promise, for whom, and in whose image (chapter 2); in construction, its headline, illustration, body copy, layout and typography (chapter 7); beneath both, the research the rules rest on (chapter 15).
 - Author credit: David Ogilvy, Ogilvy on Advertising (1983). Pinned edition: the Welbeck English Kindle edition (see F2).
-- Skill version: 0.1.4 (reader-order patch, 2026-12-20; the v0.1 text is otherwise unchanged)
+- Skill version: 0.1.5 (reader-order patch, 2026-12-20; the v0.1 text is otherwise unchanged)
 - Master: FW-CN-028 Master v0.3 (reader-order patch, 2026-12-20; local file master-v030.md). Judged Master: v0.2 Working draft (2026-12-20). Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 - Job of this skill: given one print advertisement or draft (or the facts needed to draft one), settle the upstream basis first (homework, positioning, brand image, promise), then produce the output of F3: a specification or audit of the advertisement's headline, illustration, body copy, layout and typography against the author's research-reported rules, with a departures list, followed by the reader layers of F8.
 
@@ -102,6 +105,8 @@ Confusables: readership is not recall is not sales; chapter 7's five-times/90 pe
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-CN-028` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Ogilvy on Advertising: the print ad / Ogilvy on Advertising（印刷広告）

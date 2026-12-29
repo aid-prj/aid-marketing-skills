@@ -1,13 +1,26 @@
 ---
 name: note-to-owned-hub-repurposing-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Repurpose each flagship Japanese discovery article (such as a Note long-form piece) into three synchronized owned-hub assets without duplicating writing effort: an owned-hub canonical or differentiated mirror edition, a standalone scannable proof receipt card, and a 3-minute work-inbox newsletter digest. Enforces strict canonical anti-cannibalization rules and a <= 45-minute repurposing time ceiling. Includes a >= 27/30 gate. Use when turning a flagship article into owned-hub assets."
 ---
 
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
+Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
 Scope statement: this skill produces only the seven-field Single-Source Repurposing Pack defined at F3. It eliminates redundant rewriting while preventing search cannibalization between discovery platforms and the owned hub, preserving factual fidelity (zero new unverified claims added during repurposing), and keeping total repurposing effort within a `<= 45`-minute operational ceiling per flagship piece. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates new proof, quotes, or metrics when adapting an article.
 
 ## F2 Source pin and evidence discipline

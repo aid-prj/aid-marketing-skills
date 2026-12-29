@@ -1,14 +1,27 @@
 ---
 name: framework-explainer-ja
 legacy_id: SK-W19-JA
-version: "1.1.2"
+version: "1.1.3"
 description: "Explains one checked marketing framework in plain native Japanese: problem, structure, concrete business example, common misuses and a takeaway, with a paired visual sheet and Markdown twin. For English, use framework-explainer-en or framework-explainer-je. Use when explaining one marketing framework in plain Japanese."
 ---
 
 # Framework Explainers (Native Japanese)
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Skill ID: SK-W19-JA | Skill: Framework explainers in native Japanese | Author credit: Library maintainers only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its source prescribes | Skill version: v1.1.2 (2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 Arc A 4-beat prose default for note/long-form explainers, plus prose-first boundary with business-manga-explainer-ja) | Scope: reusable explainer craft for any marketing team that teaches one structured marketing framework in Japanese to Japanese readers.
+Skill ID: SK-W19-JA | Skill: Framework explainers in native Japanese | Author credit: Library maintainers only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its source prescribes | Skill version: v1.1.3 (2026-12-28; wired mandatory pre-publish reader simulation gate output-quality-reader-simulator-ja v1.0.0 before publishing-qa; wired editorial-narrative-arc-ja v1.0.0 Arc A 4-beat prose default for note/long-form explainers, plus prose-first boundary with business-manga-explainer-ja) | Scope: reusable explainer craft for any marketing team that teaches one structured marketing framework in Japanese to Japanese readers.
 Scope statement: this skill produces only the seven-field Japanese framework explainer output at F3. It writes native Japanese for Japanese readers and is explicitly distinct from framework-explainer-je (which drafts an English explainer for a Japanese writer working from Japanese) and framework-explainer-en (which drafts for native English readers). The default reader is an in-house corporate marketer who manages budgets, reporting, and external partners; the skill also serves other marketing teams, and it is not framed for small local shops only. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope as explaining and checking steps. This skill explains a framework; it does not invent one, does not change a framework's claims, and does not publish anything. It pairs with editorial-narrative-arc-ja (default Arc A 4-beat prose story arc for note and long-form explainers, backed by story-spine, storybrand-sb7, and strategy-as-a-story), voice-system-builder (active Brand Voice & House Style contract), stop-ai-slop-jp (AI-tell review), line-editing-ja (native Japanese line edit), fact-checking-ja (sources, numbers, quotations, and Japan regulatory flags), and optionally hands off visual companions to business-manga-explainer-ja without putting panel instructions into prose.
 
 ## F2 Source pin and evidence discipline

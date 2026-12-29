@@ -1,11 +1,24 @@
 ---
 name: x-single-posts-en
-version: "0.2.0"
+version: "0.2.1"
 legacy_id: SK-W08-EN
 description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
 ---
 
 # X Single Posts (Native English)
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -26,7 +39,7 @@ description: "Cut a finished piece into single X posts for native English reader
 2. **Kahneman System 1 Feed Triage Gate**: Test whether a scrolling reader grasps the single governing point in the first 12 words without re-reading. PASS: main claim appears within the first 12 words in plain active syntax (1 claim per post); FAIL: claim is buried after word 12 or requires multi-clause decoding. Library operating threshold (not from Kahneman): the first-12-words placement rule is a library feed-triage limit, not a figure stated by Kahneman.
 
 ## F1 Header block
-FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.2.1 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field post set at F3, for a native English reader, from a supplied source piece. It contains no Japanese source handling, no back-translation check, and no cross-language material; that is SK-W08-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin

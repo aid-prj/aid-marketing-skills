@@ -1,13 +1,26 @@
 ---
 name: copy-editing
 legacy_id: FW-CN-018
-version: "0.1.7"
+version: "0.1.8"
 description: "Copy-edit a finished text at a chosen level (light, medium, heavy) with a change log and questions to the author. Use for grammar, consistency and clarity before publishing. It does not rewrite the message."
 ---
 
 # Copy Editing, skill
 
-Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.7. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.8. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).
 
 ## Source pin
 The held basis is the secondary and practitioner basis pinned in Master section 0: the Chicago Manual range of manuscript editing and Einsohn's mechanical list, levels (Handbook page 12 as cited), and four basic procedures, all held through the Copy editing article on Wikipedia retrieved 2026-12-20. Evidence labels follow the Master: [A] author source, [C] author case, [I] interpretation, [P] practitioner or secondary, [Local] local design. Absent evidence is written not supplied, never filled in.
@@ -67,6 +80,8 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows FW-CN-0
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-CN-018` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Template status:** No pre-built slide template exists for `FW-CN-018` in the 249-framework slide index (A text tool: the result is the edited text and a list of changes). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 

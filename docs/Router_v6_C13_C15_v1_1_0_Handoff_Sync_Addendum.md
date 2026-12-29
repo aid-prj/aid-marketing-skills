@@ -1,5 +1,7 @@
 # Router v6 Addendum: Chains 13 to 15 Skill Upgrade (v1.1.0) and Handoff Contract Sync
 
+> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+
 Date: 2026-12-29
 Applies to: `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`, Section 7.5 (stage-level contracts for Chains 13 to 15), Section 9 (verification matrix rows C13 to C15), and Section 10 (skill status rows for C13 to C15).
 Trigger: PR #33 merged to `main`, which upgraded all 20 skills in Chains 13 to 15 from v1.0.0 to v1.1.0.

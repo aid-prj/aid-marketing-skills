@@ -2,14 +2,27 @@
 name: workflow-launch
 legacy_id: WF-06
 description: "Step 6 of the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
-version: "0.2.4"
+version: "0.2.5"
 ---
 
 # Workflow: Launch
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
 
-FW ID: WF-06 | Framework: 06 Launch (the library workflow, execution step) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.4 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
+FW ID: WF-06 | Framework: 06 Launch (the library workflow, execution step) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.5 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one launch pack specified at F3. The Master limits this step to preparing, checking, putting live or stopping, and recording a launch. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the approved row: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill. Nothing in this skill publishes anything in its own case runs: the cases are fictional preparation and recording exercises.
 
@@ -34,6 +47,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 

@@ -1,4 +1,4 @@
-"""Tests for the Perception Flow Model transition fields (marketing-brief v1.2.0).
+"""Tests for the Perception Flow Model transition fields (marketing-brief v1.2.1).
 
 Objective: a brief under the transition contract records the transition row, the
 perception before and after contact, the Brand Holotype Model personality tone, the

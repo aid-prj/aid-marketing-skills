@@ -1,12 +1,25 @@
 ---
 name: brand-personality-dimensions
-version: "1.2.4"
+version: "1.2.5"
 description: "Describe a brand's personality on Jennifer L. Aaker's five dimensions: sincerity, excitement, competence, sophistication and ruggedness. Use when asking what kind of person the brand would be, before setting tone or look."
 ---
 
 # Brand Personality Dimensions (Aaker 1997)
 
-Header: FW ID brand-personality-dimensions. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.4. Master: brand-personality-dimensions Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+Header: FW ID brand-personality-dimensions. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.5. Master: brand-personality-dimensions Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
 Source pin: primary held, Jennifer L. Aaker, "Dimensions of Brand Personality", Journal of Marketing Research, Vol. 34, No. 3 (August 1997), pp. 347-356, read in full on 2026-12-20 (settlement record in the Master). The culture limit rests on Aaker, Benet-Martinez and Garolera (2001), abstract only, marked secondary wherever it appears. Evidence labels used in this skill file only: [A] the held 1997 paper, with page locator; [secondary] the 2001 abstract record; [Local] the library working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to profiling perceived brand personality on the paper's five dimensions, fifteen facets and 42 traits. It states on its face that the Master limits the framework to that scope, that the plain explanation block at the end of every output is explanatory and is not the Master's framework content, and that the excluded frameworks and moves named below are not part of this skill.
 
@@ -21,6 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Brand
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## MANDATORY OUTPUT RULES
 MANDATORY OUTPUT RULES, brand-personality-dimensions Brand Personality Dimensions. Every run produces exactly these fields, in this order, for one brand as perceived by one respondent group in one cultural context:
@@ -73,6 +87,8 @@ Normalized skill version to semver v1.2.1 in title and header, added a 3-item So
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `brand-personality-dimensions` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Brand personality dimensions / ブランド・パーソナリティの5次元

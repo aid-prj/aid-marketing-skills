@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-Canonical slug: personas | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: personas Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: personas | Framework: Personas (composite user archetypes and type designation, inside Goal-Directed Design) | Author credit: Alan Cooper and Robert Reimann, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: personas Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Alan Cooper and Robert Reimann, About Face 2.0: The Essentials of Interaction Design (Sams Publishing, 2003), Chapter 5 read first hand (the sections "Personas", "Goals", and "Constructing Personas" in full); Pruitt and Grudin and Dubberly used as labelled cross-checks [P]. No element of this skill rests on an unread chapter, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a designated cast of personas for one named product or service, specified at F3. It builds the cast from observed behavior (variables, mapping, patterns), synthesizes personas with goals, and designates one primary persona per interface. It does not produce feature lists, screen designs, prices, or campaigns; it does not segment a market by demographics; it never presents an average, a stereotype, or an invented cast as personas. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observation, checking, and designation steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `personas` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Personas / ペルソナ

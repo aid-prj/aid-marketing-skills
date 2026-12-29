@@ -1,10 +1,23 @@
 ---
 name: social-execution-packet-spec
-version: "1.0.2"
+version: "1.0.3"
 description: "Strictly model-agnostic, tool-agnostic shared Execution Packet specification for social copy, social images and carousels, and short-form vertical video. Plugs into Chain C5 Stage 6 and Chain C6 Stage 9 with an explicit external-adapter boundary rule, observable-terms visual briefing, brand-lock invariants, deterministic Japanese text placement, and concrete keep/remove single-weakest-point retake criteria. Use when preparing a social copy, image or video brief for production."
 ---
 
 # Social Execution Packet Spec (Shared Vendor-Neutral Output Contract)
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -19,7 +32,7 @@ description: "Strictly model-agnostic, tool-agnostic shared Execution Packet spe
 - A packet that leaves text placement or retake criteria unspecified is not complete.
 
 ## F1 Header block
-Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
+Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
 Scope statement: this skill defines and assembles the vendor-neutral Execution Packet that connects strategy, voice, and brand standards to finished social copy, social images and carousels, and short-form vertical video. It is strictly model-agnostic and tool-agnostic: the deliverable is a plain-text structured Execution Packet with zero engine syntax, zero reference-tag dialect, and zero vendor parameters. Engine-specific adapter notes live strictly outside core skills as optional runtime translation sheets. This skill does not write platform-specific copy (see `social-native-post-and-caption-writing`), build image/carousel slide specs (see `social-image-and-carousel-packet`), build short-video shot sheets (see `short-form-vertical-video-packet`), or run post-generation asset QA (see `generated-asset-acceptance-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

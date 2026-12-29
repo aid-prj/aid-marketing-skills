@@ -1,3 +1,6 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## How to run
 1. Check for the product marketing context the source names (a product-marketing.md context file in the project setup); read it first where it exists, including its Learnings, and ask only for what it does not cover.
 2. Gather context: page purpose (page type, the one primary action), audience (ideal customer, problem, objections, their own words), product and offer (what is sold, the difference, the transformation, proof points), and traffic context.
@@ -47,6 +50,8 @@ Fix note, 2026-12-21 (fidelity fix lane 1, cure cycle 1): v0.1.1 changes only th
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-CN-009` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Template status:** No pre-built slide template exists for `FW-CN-009` in the shared 249-framework slide index (A text tool: the result is the text on a page or in an ad). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 

@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-FW ID: FW-OQA-015 | Framework: Rollback (the prepared route back from a failed change) | Author credit: no single author; the credit line prescribed in the Master section 2, naming the three cross-checked secondary sources | Skill version: v0.1.4 | Master: FW-OQA-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-015 | Framework: Rollback (the prepared route back from a failed change) | Author credit: no single author; the credit line prescribed in the Master section 2, naming the three cross-checked secondary sources | Skill version: v0.1.5 | Master: FW-OQA-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. Rollback planning is a standard change and operations practice with no single framework author and no authored primary text. The basis is three secondary sources read first hand on 2026-12-20: ITserva, "What Is a Rollback Plan? Definition, Examples and How It Works" (2026); ITILigence, "Rollback Planning: Controls, Risks and Recovery"; Ovoco, "How to Configure Rollback Plans and Impact Reports in Any Change Management System". No element is presented as an author's verbatim words, no direct quotes are used, and no book or page numbers are claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a rollback arrangement for one named change, specified at F3. It records the known-good state, sets the measurable trigger, names the authority and the decision deadline, examines reversibility and the data statement per part, writes the ordered reversal steps, checks the prerequisites, states the rehearsal status, and defines verification and the record. It does not design or approve the change itself, does not run the incident or the root-cause investigation after a recovery, does not choose backup products, and does not design deployment methods. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the recording, checking, rehearsal, and verification steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-OQA-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Rollback plan / ロールバック（元に戻す手順）

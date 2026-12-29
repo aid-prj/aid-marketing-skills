@@ -21,16 +21,16 @@ Downstream copy and briefs start only from stimuli proven to move the target rea
 
 | Handoff | Chain | From | To |
 |---|---|---|---|
-| C2-TG-01 (existing, strengthened) | C2 | C2 Stage 5 brand-holotype and brand-holotype-check; C2 Stage 9 perception-flow | C2 Stage 9 `tagline` v0.1.4 |
-| C2-TG-03 (existing, strengthened) | C2 | Row 9A front-door intake, reuse-freshness check, or Section 4C cascade | C2 Stage 9 `tagline` v0.1.4 Revalidation Mode |
-| PF-RA-01 | C2 to C5, C6 | C2 Stage 9 perception-flow v0.3.3, directly or through C2 Stage 9 tagline | C2 Stage 9 locked `pfm-lock.md`, then C2 exit to C5 and C6 |
-| PF-RA-02 | C5 | C5 Stage 3 Plan layer (perception-flow v0.3.3), run before the brief, or a saved locked Perception Flow | C5 Stage 2 Brief |
-| PF-RA-03 | C5 | C5 Stage 3 Plan layer (perception-flow v0.3.3) | C5 Stage 4 Creative, including C5-CEP and C5-BS-01, C5-BS-02 |
-| PF-RA-04 | C6 | Saved locked `pfm-lock.md` from perception-flow v0.3.3 | C6 Stage 2 Content architecture, Stage 4 Calendar, and Stage 5 Per article planning (including C6-CEP) |
-| PF-RA-05 | C3, C4, C5, C6, C7, C8, C12, C13, C14, C15, C17 to C21 | Saved locked `pfm-lock.md` from perception-flow v0.3.3 | Stage 0 entry of C3, C4, C5, C6, C7, C8, C12, C13, C14, C15, C17, C18, C19, C20, and C21 |
-| PF-RA-06 | C9, C10, C16 | Saved locked `pfm-lock.md` from perception-flow v0.3.3 | C9 audit verdict and recommendation; C10 public crisis statements and competitive responses; C16 memo or deck briefs and rewrites |
-| PF-RA-07 | Any calling chain; Section 4A.1 | Saved or changed `pfm-lock.md` from perception-flow v0.3.3 (Section 4C) | `content-type-optimizer`, `monthly-marketing-calendar`, `social-execution-packet-spec`, and locked taglines and customer-facing slogans, in any calling chain |
-| PF-RA-08 | Section 4D; C1, C11, and any other receiving stage | Saved locked `pfm-lock.md` from perception-flow v0.3.3 | Section 4D one-off and visual deliverables, and any other chain stage that receives or reuses a Perception Flow, including C1 and C11 |
+| C2-TG-01 (existing, strengthened) | C2 | C2 Stage 5 brand-holotype and brand-holotype-check; C2 Stage 9 perception-flow | C2 Stage 9 `tagline` v0.1.5 |
+| C2-TG-03 (existing, strengthened) | C2 | Row 9A front-door intake, reuse-freshness check, or Section 4C cascade | C2 Stage 9 `tagline` v0.1.5 Revalidation Mode |
+| PF-RA-01 | C2 to C5, C6 | C2 Stage 9 perception-flow v0.3.4, directly or through C2 Stage 9 tagline | C2 Stage 9 locked `pfm-lock.md`, then C2 exit to C5 and C6 |
+| PF-RA-02 | C5 | C5 Stage 3 Plan layer (perception-flow v0.3.4), run before the brief, or a saved locked Perception Flow | C5 Stage 2 Brief |
+| PF-RA-03 | C5 | C5 Stage 3 Plan layer (perception-flow v0.3.4) | C5 Stage 4 Creative, including C5-CEP and C5-BS-01, C5-BS-02 |
+| PF-RA-04 | C6 | Saved locked `pfm-lock.md` from perception-flow v0.3.4 | C6 Stage 2 Content architecture, Stage 4 Calendar, and Stage 5 Per article planning (including C6-CEP) |
+| PF-RA-05 | C3, C4, C5, C6, C7, C8, C12, C13, C14, C15, C17 to C21 | Saved locked `pfm-lock.md` from perception-flow v0.3.4 | Stage 0 entry of C3, C4, C5, C6, C7, C8, C12, C13, C14, C15, C17, C18, C19, C20, and C21 |
+| PF-RA-06 | C9, C10, C16 | Saved locked `pfm-lock.md` from perception-flow v0.3.4 | C9 audit verdict and recommendation; C10 public crisis statements and competitive responses; C16 memo or deck briefs and rewrites |
+| PF-RA-07 | Any calling chain; Section 4A.1 | Saved or changed `pfm-lock.md` from perception-flow v0.3.4 (Section 4C) | `content-type-optimizer`, `monthly-marketing-calendar`, `social-execution-packet-spec`, and locked taglines and customer-facing slogans, in any calling chain |
+| PF-RA-08 | Section 4D; C1, C11, and any other receiving stage | Saved locked `pfm-lock.md` from perception-flow v0.3.4 | Section 4D one-off and visual deliverables, and any other chain stage that receives or reuses a Perception Flow, including C1 and C11 |
 | C5-BS-01 (existing addendum contract, strengthened) | C5 | C5 Stage 3 Plan layer (perception-flow), or the existing alternative C5 entries | Brand-sheet entry check |
 
 **Update for Router v6.0.39 (2026-12-29):** The perception-flow pins in this handoff table now name v0.3.0, replacing v0.2.19, so each handoff uses the current Perception Flow Model.

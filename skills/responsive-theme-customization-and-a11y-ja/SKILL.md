@@ -1,13 +1,26 @@
 ---
 name: responsive-theme-customization-and-a11y-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Customize any owned-media web theme with a minimal, upgrade-safe CSS override layer, mobile-first Japanese corporate reading layout for social referral traffic, WCAG 2.1 AA accessibility, and Core Web Vitals speed budgets. Avoids fragile theme forks and complements jp-owned-media-design-system. Includes a >= 27/30 theme and a11y QA gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when adjusting an owned-media web theme for mobile, accessibility or speed."
 ---
 
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
+Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
 Scope statement: this skill produces only the seven-field Theme Customization and Accessibility Specification defined at F3. It translates design-system tokens (from `jp-owned-media-design-system`) into a small, upgrade-safe CSS override layer without fragile theme forks, verifies mobile ergonomics on `360px` to `430px` viewports, enforces WCAG 2.1 AA contrast and keyboard navigation, and locks Core Web Vitals budgets for Japanese web fonts and images. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never claims a Lighthouse or accessibility score passed without observed test output.
 
 ## F2 Source pin and evidence discipline

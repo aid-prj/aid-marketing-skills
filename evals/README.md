@@ -27,6 +27,10 @@ Rules:
 
 Run the check: `python3 scripts/validate_skills.py . --evals`.
 
+## Cases written before the run-on rule
+
+Some cases expect a skill to stop with `HOLD`, or to ask for a missing input first. Since the run-on rule (2026-12-29), judge those this way: the skill delivers the full output from what it was given, lists what it assumed, and presents nothing invented as fact. Cases about publishing, sending, spending, consent, safety or refusing to invent evidence are judged as written.
+
 ## Running the cases
 
 `python3 scripts/run_evals.py .` writes a reviewable transcript to `eval-runs/<time>/`. For every case it writes two prompts: one with the skill loaded (SKILL.md plus every file in its references/ folder) and one without it. The transcript lists each case's pass and fail items with checkboxes for the reviewer.

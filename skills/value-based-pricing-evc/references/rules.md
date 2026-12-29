@@ -1,6 +1,9 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
-FW ID: value-based-pricing-evc | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.6 | Master: value-based-pricing-evc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: value-based-pricing-evc | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.7 | Master: value-based-pricing-evc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
 

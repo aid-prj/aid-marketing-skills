@@ -1,14 +1,27 @@
 ---
 name: small-n-measurement
 legacy_id: small-n-measurement
-version: "0.1.6"
+version: "0.1.7"
 description: "Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a change helped."
 ---
 
 # Small-N Measurement (one before-and-after test)
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-FW ID: small-n-measurement | Framework: Small-N Measurement (one before-and-after test) | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: small-n-measurement Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 | Catalogue entry: 606 (proposal P12 of the 2026-12-20 audit reconciliation)
+FW ID: small-n-measurement | Framework: Small-N Measurement (one before-and-after test) | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: small-n-measurement Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 | Catalogue entry: 606 (proposal P12 of the 2026-12-20 audit reconciliation)
 Basis, on the skill's face: LIBRARY ORIGINAL. This skill is the library's own procedure, settled as the project's own practice: pick one change, one number, one period, and a decision rule stated in advance, before the change is made. No external author stands behind it, no output attributes it to any external author or named external test framework, and it borrows no machinery from the enterprise experimentation family (small-n-measurement onward), which is resequenced behind the demand matched lines per reconciliation findings A2 and A8.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a small-N measurement record specified at F3: a reading of one change against a decision rule recorded in advance, on the shop's own counts, with the confounder screen, the size floor, and the cause boundary the Master prescribes. It produces no significance statement, no comparison group claim, and no cause claim. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the counting, checking, and record steps the framework itself calls for, plus naming a decision that only the owner can make, as the owner's, where the framework output leaves it open. There is no other addition layer in this skill.
 
@@ -26,6 +39,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Small
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 BEGIN OUTPUT SPEC
