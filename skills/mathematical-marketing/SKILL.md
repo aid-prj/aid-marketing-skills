@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Katan
 8. 組み立ての順序：WHO（誰に）、WHAT（何の価値を）、HOW（どう届けるか）の順に書き、HOWから始まっている案があれば、その旨を書いてWHOに戻す。
 9. 需要予測と検証：次の期間の需要の予測値、その根拠にしたデータ、予測が外れた場合に翌週または次の周期でずれの要因を分析する手順を書く。予測は保守的に置くこと、都合のよいデータだけを選んでいないかを点検する行を置くこと。精度の約束は書かない。
 10. 出典行：最後に次の行をそのまま置く。
-出典：森岡毅・今西聖貴『確率思考の戦略論 USJでも実証された数学マーケティングの力』（KADOKAWA、2016年）に基づく数学マーケティング（株式会社刀）。本出力は二次資料に基づく要約であり、著者の原文そのものではない。the library
+出典：森岡毅・今西聖貴『確率思考の戦略論 USJでも実証された数学マーケティングの力』（KADOKAWA、2016年）に基づく数学マーケティング（株式会社刀）。本出力は二次資料に基づく要約であり、著者の原文そのものではない。ライブラリ
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
