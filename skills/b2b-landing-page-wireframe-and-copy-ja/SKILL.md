@@ -7,11 +7,11 @@ description: "Architect and write conversion-ready wireframes and Japanese copy 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
 ## F1 Header block
-Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: AID | Skill version: v1.0.2 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
+Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: the library | Skill version: v1.0.2 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
 Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese B2B front-door wireframe and editorial copy standard (2026-12-28).
+- Basis: [Local] the library Japanese B2B front-door wireframe and editorial copy standard (2026-12-28).
 - Evidence labels: [BRIEF] supplied target persona, offer, and traffic source; [PROOF] verified side-by-side receipt or live output excerpt; [STARTER] verified copy-paste starter workflow; [MISSING] required proof or asset not yet supplied.
 - Absent evidence is written "not supplied" (材料なし). Never invent customer quotes, logos, user counts, or conversion lift claims.
 
@@ -103,7 +103,7 @@ Gate rule:
 - **HOLD** if any dimension < 4, if multiple competing CTAs appear anywhere on the page (hero, body, or close), if the reusable next-time template is missing or is only a filled example, if proof is fabricated or missing, or if NDA guidance is absent.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: the library
 - Handoff targets: `jp-owned-media-design-system` (typography & color tokens), `responsive-theme-customization-and-a11y-ja` (CSS implementation & WCAG AA), `landing-page-cro-and-design-qa-ja` (7-layer CRO & design-taste QA), `web-page-ux-and-trust-simulator-ja` (4-persona trust simulation).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -147,7 +147,7 @@ Output is valid only when Field 6 records a 6-dimension score and explicit PASS/
 Never print internal build notes, personal names, vendor/model names, or invented proof.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
 
 ## Procedure
 1. Read `[BRIEF]`, `[PROOF]`, and `[STARTER]`; mark any missing evidence `[MISSING]`.

@@ -7,16 +7,16 @@ description: "Design and audit Japanese B2B corporate marketer newsletters and w
 # B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox)
 
 ## F1 Header block
-Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
+Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese B2B Newsletter and Sequence Blueprint at F3 (sequence intake and job-per-email map, welcome/nurture cadence and trigger logic, subject-line and preview-text specification, individual email body and plain-text/HTML readability structure, Japanese corporate spam-filter and deliverability hygiene audit, consent and opt-out compliance check, and pre-send quality score and disposition). It is strictly model-agnostic and tool-agnostic: it works with any email service provider, CRM, or owned-media newsletter platform without naming or locking into any vendor tool or AI model. It does not configure DNS records automatically and does not constitute legal advice. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. `coreyhaines31/marketingskills` (`emails`, MIT License): one email one job, value before ask, sequence timing and trigger discipline, clear-over-clever subject lines, preview-text pairing, and zero AI tells (no fake `Re:` prefixes, no formulaic "not X, it's Y" boilerplate).
   2. `charlie947/social-media-skills` (`newsletter-voice`, MIT License): consistent newsletter voice structure (audience, opening rhythm, section flow, evidence handling, signoff).
-  3. `four-email-win-back-sequence`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa` (live AID skills): sequence pacing, Japanese prose clarity, and pre-release QA.
+  3. `four-email-win-back-sequence`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa` (live the library skills): sequence pacing, Japanese prose clarity, and pre-release QA.
   4. Japan's Act on Regulation of Transmission of Specified Electronic Mail (特定電子メール法): explicit opt-in consent record, sender identity, contact address, and working opt-out mechanism.
-- Evidence labels: `[SUPPLIED]` verified subscriber context, product/skill facts, links, and sender details; `[AID]` Japanese B2B corporate-inbox rules in this skill.
+- Evidence labels: `[SUPPLIED]` verified subscriber context, product/skill facts, links, and sender details; `[Local]` Japanese B2B corporate-inbox rules in this skill.
 - Missing sender details, consent basis, or verified URLs are recorded as "not supplied" (in Japanese reader text: 材料なし) and block a send-ready verdict.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -74,7 +74,7 @@ Field 7. Pre-send quality score and disposition:
 - **Passing bar (strict `>= 27/30` gate):** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, and zero `BLOCK` items in Fields 5 and 6.
 - Output exact deterministic disposition token (`C18-07` contract): `PASS (ready for 3-inbox test send)` (advancing directly to live DNS/compliance and 3-inbox placement verification in `b2b-newsletter-deliverability-and-compliance-ja`) or `FIX REQUIRED` with ordered edits.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -84,7 +84,7 @@ Credit: AID
 - Zero URL shorteners, zero unsolicited attachments, and explicit opt-out + sender identity verified.
 - Passing bar `>= 27/30` with zero dimension `< 4/5` and at least three `5/5` enforced strictly.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not send emails, manage subscriber databases, or configure DNS/SMTP servers directly.
@@ -102,7 +102,7 @@ No fake `Re:` subject lines, no URL shorteners, no image-only blasts, no competi
 - D5: Passing a sequence scoring `< 27/30` or with any dimension `< 4/5`.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 pre-send actions) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 pre-send actions) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.

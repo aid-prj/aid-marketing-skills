@@ -7,11 +7,11 @@ description: "Configure and audit domain authentication (SPF, DKIM, DMARC), Japa
 # B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox)
 
 ## F1 Header block
-Skill: B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-deliverability-and-compliance-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch and periodic technical deliverability, DNS authentication, Japanese legal compliance, and corporate-inbox placement verification for B2B newsletters.
+Skill: B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-deliverability-and-compliance-ja | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch and periodic technical deliverability, DNS authentication, Japanese legal compliance, and corporate-inbox placement verification for B2B newsletters.
 Scope statement: this skill produces only the seven-field Deliverability and Compliance Verification Record defined at F3. It verifies SPF, DKIM, DMARC alignment, Japan's Act on Regulation of Transmission of Specified Electronic Mail (`特定電子メール法`) and APPI (`個人情報保護法`) disclosures, one-click unsubscribe mechanics, and a mandatory 3-address Japanese corporate-inbox placement test before any public signup link is exposed. It is strictly model-agnostic, platform-agnostic, and tool-agnostic: it never locks to a single email service provider or AI vendor, and never claims a DNS record or inbox test passed without observed evidence.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese B2B corporate-inbox deliverability and compliance standard (2026-12-28); Japan Specified Electronic Mail Act (`特定電子メール法`); bulk-sender authentication requirements (SPF/DKIM/DMARC, RFC 8058 one-click unsubscribe).
+- Basis: [Local] the library Japanese B2B corporate-inbox deliverability and compliance standard (2026-12-28); Japan Specified Electronic Mail Act (`特定電子メール法`); bulk-sender authentication requirements (SPF/DKIM/DMARC, RFC 8058 one-click unsubscribe).
 - Evidence labels: [DNS] observed TXT/CNAME/MX lookup output with date; [HEADER] observed raw email authentication headers (`Authentication-Results`, `List-Unsubscribe`); [INBOX] observed placement screenshot or log from a real test inbox; [LEGAL] observed footer/form compliance text; [MISSING] unverified item (triggers automatic HOLD).
 - Absent evidence is written "not supplied" (材料なし). Never mark a DNS record or inbox test PASS on assumption.
 
@@ -82,7 +82,7 @@ Gate rule:
 - **HOLD** if any DNS record is unverified, any legal item is missing, or any of the 3 corporate test inboxes landed in spam/quarantine or was not tested.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: the library
 - Handoff targets: `consent-first-lead-capture-and-onboarding-ja` (opt-in form and welcome flow), `b2b-newsletter-writing-and-subject-line-ja` (issue copy), `owned-media-list-hygiene-and-kill-audit-ja` (ongoing list health).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -124,7 +124,7 @@ Never issue PASS when any `[DNS]`, `[HEADER]`, or `[INBOX]` item is `[MISSING]`.
 Never print internal build notes, personal names, vendor/model names, or unverified pass claims.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-newsletter-deliverability-and-compliance-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/b2b-newsletter-deliverability-and-compliance-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Collect `[DNS]`, `[HEADER]`, `[INBOX]`, and `[LEGAL]` inputs; tag every unverified item `[MISSING]`.
