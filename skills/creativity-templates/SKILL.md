@@ -31,7 +31,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Creat
 - **Hard-stop rule:** If any required evidence input above is missing (item 5 is required only when promoting an idea to a draft), unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Message and attribute: the product, the one message the ad must carry in plain words naming its audience, and the key attribute of the product the message rests on, each from the case facts or written not supplied. No template work begins before this field is written.
 Field 2 Template trials: one entry for each of the six templates, in the paper's order (Pictorial Analogy, Extreme Situation, Consequences, Competition, Interactive Experiment, Dimensionality Alteration). Each entry states either a candidate idea in one sentence with its version and linking operator named, or a non-fit reason in one sentence tied to a case fact. No template is skipped silently.
 Field 3 Selected idea: the one candidate carried forward, in one sentence, with its template and version named, and its linking operator stated in one clause (what is replaced, linked, exaggerated, inverted, set in competition, made interactive, or altered in dimension). If no candidate carries Field 1, the output holds here and says so.
@@ -41,7 +41,7 @@ Field 6 Retained alternative: the strongest non selected candidate, its template
 Field 7 Hold and next evidence: what is unknown, what would change the selection, and the one check that resolves it. No creativity score, award, sales, response, or recall claim is made in any field.
 Credit line: last, exactly as follows.
 出典：Creativity Templates（creativity-templates）は Goldenberg, Mazursky and Solomon「The Fundamental Templates of Quality Ads」Marketing Science 18(3), 1999, pp.333-351 に基づきます。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

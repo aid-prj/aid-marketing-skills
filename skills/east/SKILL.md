@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **EAST*
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Target behaviour and person: the one behaviour to encourage, stated as an observable act, the group who is to do it, the situation they are in, how the behaviour will be counted (or "not supplied"), and the time and money limits the plan must fit.
 Field 2. Context and current path: what the person does now, step by step as supplied, where the effort, confusion, or missed moment sits on that path, and what is not supplied. No barrier is invented; an unexamined step is marked as a check, not a finding.
 Field 3. Make it easy: (a) defaults: the pre-set option the person meets, changed only where a real pre-set choice exists and is named, otherwise "no default in this path"; (b) reduce the effort required: the steps, waits, or forms removed or done for the person, each tied to Field 2; (c) simplify messages: the one message rewritten in plain words, naming the single next action.
@@ -35,7 +35,7 @@ Field 5. Make it social: (a) show that most people perform the desired behaviour
 Field 6. Make it timely: (a) choose the right moment: the moment chosen and why it fits the person's routine or a change in it, from the case facts; (b) immediate costs and benefits: what is brought forward or pushed back so the benefit lands sooner or the cost later, or "no change"; (c) help people plan their response to events: the prompt that gets the person to name when, where, and what they will do next, or the reason no prompt fits.
 Field 7. Combined plan and decision: the changes from Fields 3 to 6 in run order, each with who does it and when, fitted inside the Field 1 time and money limits; what the plan deliberately does NOT do and why; the one observable count and window that will be checked after the run (or "not supplied"); and one decision, adopt the plan or hold it, with the open decision that belongs to the reader named as the reader's where the plan depends on it.
 Credit line, written exactly as the last line of every output: 出典：Behavioural Insights Team, "EAST: Four simple ways to apply behavioural insights", revised and updated edition (Behavioural Insights Team, framework first released 2014).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - EA1. Is one target behaviour and group named, with count and limits, in Field 1?

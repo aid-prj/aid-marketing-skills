@@ -44,7 +44,7 @@ Evidence discipline: the symptoms, failed alternatives, mechanisms, timeline, an
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The script itself accompanies the record; the record is what is checked.
 
 Field 1. Offer and length record. The offer as supplied (what is sold, to whom, the problem it answers, the price and the action wanted), each as supplied or recorded as not supplied; and the target length recorded before drafting (the source's 4-minute form, or the caution's 30 to 60 second compression for a local shop). No offer record, no run.
@@ -57,7 +57,7 @@ Field 4. Hold and open line. Every beat unfilled, every fact not supplied, and e
 
 出典行：最後に次の1行をそのまま書く。
 出典：eighteen-beat-ad-script「SK-EX-AD-SCRIPT-18 問題からオファーへの18ビート広告台本」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-09、保存629件）であり、外部の著者の理論ではない。18ビートの順序は投稿のままに記し、発見記録の注意（短縮と誇張表現の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

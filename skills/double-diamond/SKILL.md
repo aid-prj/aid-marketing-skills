@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Doubl
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の課題または仕事の名前、進める人の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Doubl
 9. 戻る条件：新しい学びが出たら、どの段階へ戻るかを書く。問題そのものが違うと分かった場合は最初へ戻る、と明記する。戻った記録（いつ、何が分かって、どこへ戻ったか）を付ける欄を置く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Design Council『Framework for Innovation』（Design Council公式ページ）。ダブルダイヤモンドは、問題と解決策のそれぞれについて、広げてから絞る進め方である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

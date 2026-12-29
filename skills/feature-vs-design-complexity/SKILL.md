@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Featu
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=対象のビジュアル | Type=診断する広告ビジュアル1点（何の媒体の、何を伝えるものか）、版の状態（下書き／完成）、画像のピクセル寸法が分かる場合はその寸法 | Allowed unknowns=寸法が分からない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=診断の土台になる
 [Local] Table=Output specification | Field=特徴の複雑さ（フィーチャー） | Type=色・明るさ・輪郭の細かさとばらつきが画像全体としてどの程度か。JPEGファイルサイズが測れる場合は、寸法をそろえたうえでの数値と、その測り方。測れない場合は、密集した質感・色数・細かい模様の有無からの判定と、その根拠 | Allowed unknowns=ファイルサイズが測れない場合は「未測定」と書き、判定の根拠だけを示す | Dependencies=対象のビジュアル | Next decision=減らすべきものがあるかが決まる
 [Local] Table=Output specification | Field=デザインの複雑さ（6原則） | Type=6原則それぞれについて「あり／なし」と、そのビジュアルのどこが根拠か。ありの数を合計し、6で割った割合も書く | Allowed unknowns=画像が粗くて判定できない原則は「判定できない」と書き、理由を示す | Dependencies=対象のビジュアル | Next decision=足すべき原則と残すべき原則が決まる
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Featu
 [Local] Table=Output specification | Field=直した後の確かめ方 | Type=直した版で、同じ寸法のJPEGファイルサイズ、6原則の数、ブランドの見つけやすさの4原則をどう確かめるかを書く。直した版のファイルがまだ無い場合は、ファイルができた時点で、規定の設定（標準ツールに同梱のlibjpegエンコーダ、品質85、同一ピクセル寸法）で実ファイルから測る手順を書き、その時点では未測定と明記する。規定の設定で撮られていない測定は比較に使えず、確かめ直しでは直す前と直した後の両版を規定の設定で測り直す。効果の数値目標は書かない | Allowed unknowns=なし（必ず書く） | Dependencies=判定 | Next decision=直した版を受け取ったときの確認が決まる
 出典行：最後に次の1行をそのまま書く。
 出典：Pieters, Wedel & Batra「The Stopping Power of Advertising」（Journal of Marketing, 2010年）に基づく診断です。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The nine fields are produced in the block's order: 対象のビジュアル; 特徴の複雑さ（フィーチャー）; デザインの複雑さ（6原則）; ブランドの見つけやすさ（4原則）; 判定（2つの複雑さの切り分け）; 減らすこと（特徴の側）; 足す・残すこと（デザインの側）; この案件でやらないこと; 直した後の確かめ方. Then the credit line, character-exact, as the output's last element.
 

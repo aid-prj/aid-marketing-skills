@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffe
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の商品、サービス、または事業の名前、その種類（カテゴリ）、比べられる競合の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffe
 9. 維持の確かめ：違いが薄れていないかを確かめる日と担当、競合が同じ違いを言い始めた時にどう扱うか、品ぞろえや対象を広げる話が出た時にこの出力へ戻ることを書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Jack Trout with Steve Rivkin『Differentiate or Die: Survival in Our Era of Killer Competition』（John Wiley & Sons、第2版、2008年）。差別化は買い手の頭の中で起き、選んだ1つの違いを、裏づけとともにすべての接点で伝え続けることが本書の中心である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

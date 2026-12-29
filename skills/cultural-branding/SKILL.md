@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Cultu
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の事業またはブランド名、対象とする人々（誰か、具体的に）、地域と時期、決める人の名前、実施する日。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Cultu
 10. やらないことと記録の項目：この枠組みで扱わないものを名前で挙げる（例：機能の優劣の主張、値引きの決定、抽象的なブランドの性格づけ、社会全体への一般化）。記録の項目（対象、緊張とその材料、神話市場、神話、ポピュリストワールドと真正性の根拠、文化的コード、文化ブリーフ、残った分からないこと）もこの項目に書く。この項目で記録する、と書く。
 11. 出典行：最後に次の行をそのまま置く。
 出典：ダグラス・B・ホルト『How Brands Become Icons』（Harvard Business School Press、2004年）に由来するカルチュラル・ブランディング。この説明は二次資料で確認した考え方にもとづき、ホルトの原文の引用は含まない。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

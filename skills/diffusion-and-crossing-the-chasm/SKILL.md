@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffu
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：新しい商品またはサービスの名前、対象とする市場（誰の集まりか）、決める人の名前、判断する日。これまでに買った人の数と、その記録の出所。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffu
 9. 記録の項目：市場の範囲、買い手の記録（時期と理由）、グループ判定の根拠、5つの性質の分かったことと分からないこと、止まっている段階、キャズムの判定、不足の一覧。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Everett M. Rogers『Diffusion of Innovations』に由来する普及の考え方と、Geoffrey A. Moore『Crossing the Chasm』（1991年）のキャズムの考え方にもとづく。この説明は公表資料で確認した内容にもとづき、原文の直接の引用は含まない。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

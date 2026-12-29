@@ -31,7 +31,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Copy-
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Validation target and criterion: the copy-test measure or method under judgment, stated exactly as supplied; the independent sales criterion (what sales outcome, for which products or offers, measured how, over what window), fixed before any counting. Where no criterion independent of the test itself is supplied, the output states HOLD: no validity statement can be made, and fields 2 to 5 are reported as not applicable rather than filled in.
 2. Unit and denominator: the number of distinct commercial pairs (the independent units) and the number of method or measure cells (repeated readings on those pairs), stated separately. Cells are never reported as pairs. Where either count is not supplied, it is written not supplied and every rate in field 3 is marked provisional.
 3. Two win counts, kept separate: (a) directional wins: in how many counted comparisons the measure scored the known sales winner higher, out of the stated denominator, as a count and a percentage; (b) significant wins: in how many the difference was also significant at the stated level, as a count and a percentage, plus the index against the random level for that significance level (at the 80 percent level the random level is 20 percent, index = significant-win percentage divided by 20 percent, times 100). The two counts are never merged, and a directional percentage is never used in the index.
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Copy-
 6. Claim ceiling and decision: the strongest statement the evidence supports, one of: validated for this use (criterion independent, denominator of distinct pairs stated, both win counts reported); descriptive only (counts reported but the criterion, the denominator, or one win count is missing or the pairs were not independent); or HOLD (no independent criterion, or the only evidence is the test supplier's own report). Then the decision the owner faces, and the next evidence step that would raise the ceiling. No causal sales claim, no universal ranking of measures or vendors, and no rejection of a measure is ever stated.
 Credit line, exact, as the last line of every output:
 出典：ARFコピーリサーチ妥当性プロジェクト（Haley and Baldinger、Journal of Advertising Research、2000年再掲版）。本スキルは検証の手続きと公表された知見だけを使い、プロジェクトの未公表データや各社のテスト方式そのものは扱わない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
 INV1. The criterion is independent of the test and was fixed before counting, or the output is HOLD.

@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field drafting output
 Pin: momong, Medium, December 7, 2026; Erika (エリカ), note; Yasui Takashi (保井崇志), note; all verified first-hand by page fetch, passages in Master source-gate. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. The Japanese contract, copied from the writer's note before any drafting: (a) the one sentence the reader should remember, (b) the facts that sentence depends on, listed one per line with any date a fact depends on, (c) what the writer does not know or is still unsure about, listed one per line. Nothing is drafted before this field is complete; a missing part is written "not supplied" and drafting holds.
 Field 2. The drafting brief: the target channel and form, the structure named in advance (title, subtitle where the channel has one, body sections, closing), the facts-only instruction (use only the Field 1 facts; a number not in Field 1 does not go in), and any channel friction the piece must respect (for Substack: the subtitle is a drafted field, an emailed text cannot be corrected after sending, and subscribe and follow are different things).
 Field 3. The English draft: drafted from Field 1 facts only, in the Field 2 structure. Short sentences are preferred; a long sentence is split. No idiom the writer could not explain in Japanese. A date a claim depends on is written inside the sentence. Japanese ambiguous subjects are made explicit. No claim is stronger, wider, or more certain than its Field 1 source.
@@ -23,7 +23,7 @@ Field 4. The back-translation check: each main claim of the English draft restat
 Field 5. The defendability pass: each remaining sentence is one the writer can defend, meaning the writer can say in Japanese where it came from (their own experience or a checked source) and what it does and does not claim. Sentences the writer cannot defend are cut, however good they sound. Where the channel sends email (Substack), the pre-send check runs here: subtitle present, facts rechecked against Field 1, and the test send treated as the last check, because the emailed text cannot be corrected after sending.
 Field 6. Result and decision: one decision (release as the writer's own, hold and fix, or return for facts), the drift found and fixed in Field 4 stated in one line, what remains unknown from Field 1(c) stated as still unknown, and one sentence on what this draft does not claim.
 Credit line, written exactly as the last line of every output: 出典：momong, "I Think in Japanese and Publish in English. Here's How I Keep AI From Rewriting What I Meant", Medium, December 7, 2026; エリカ, 「音読で見えてくる：ClaudeとNotebookLMでnote記事を翻訳してMediumでグローバル展開」, note; 保井崇志, 「Substackのすすめ」, note.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - ED1. Is Field 1 complete (point, facts, unknowns) and copied before drafting?

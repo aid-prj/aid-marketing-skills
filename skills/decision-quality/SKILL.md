@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Decis
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 決めることと枠組み：決めることを一文で書く。目的、含める範囲と含めない範囲、決める人と期限も同じ項目に書く。最初に思いついた聞き方と違う言い方も1つ書き、どちらの枠組みで進めるかを書く。
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Decis
 8. 実行への約束：決めた場合は、誰が、いつまでに、何をするか、最初にかける人とお金を書く。まだ決めない場合は、約束がまだないことを書き、決める人が約束する相手と場面を書く。
 9. 出典行：最後に次の行をそのまま置く。
 出典：Carl Spetzler、Hannah Winter、Jennifer Meyer『Decision Quality: Value Creation from Better Business Decisions』（Wiley、2016年）。Decision Qualityの6つの要件は、適切な枠組み、創造的な選択肢、関連性のある信頼できる情報、明確な価値観と譲ること、筋の通った考え方、実行への約束である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order 1: the 3-line box, 2: the framework output, 3: the plain-explanation block exactly as specified above. The plain layers are a chartered explanatory layer of the Minna no Marketer template, not the Master's framework content, and they claim no more than the framework output. Limits: at most 2 numbers in layer 1, at most 3 in layer 3; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in layers 1 and 3; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

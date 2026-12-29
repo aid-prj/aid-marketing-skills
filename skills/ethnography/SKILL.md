@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ethno
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：調べる場面の名前と場所、観察する人、決める人の名前、始める日と観察の期間。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ethno
 9. 倫理と同意：観察することの許しを誰からどう得たか、相手の名前や素性が分からないようにする方法、相手に不利になる使い方をしないことを書く。許しが得られていない場面は観察しない、と明記する。
 10. 出典行：最後に次の行をそのまま置く。
 出典：James P. Spradley『Participant Observation』（Holt, Rinehart and Winston、1980年）。エスノグラフィーは、人の暮らしを、その人たち自身の見方から理解する方法である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

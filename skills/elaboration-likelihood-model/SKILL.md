@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Elabo
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Route decision line, one sentence: the audience, the message, the route determination (central route dominant, peripheral route dominant, or moderate and mixed), and the one design consequence that follows. One audience, one message, one determination.
 2. ELABORATION field: the position on the elaboration continuum (high, moderate, or low), stated as a continuum position and never as a fixed type of person, with the basis for the position. Plus its evidence state: case fact, provisional reading, or not supplied.
 3. MOTIVATION field: each motivation factor the case supplies, assessed separately: personal relevance of the issue to the recipient, personal responsibility or accountability, and dispositional enjoyment of thinking (need for cognition) only where the case supplies it. A factor the case does not supply is marked not supplied, never guessed. Plus the evidence state of each factor.
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Elabo
 11. Hold and unresolved line: every factor, argument or cue whose evidence is not supplied or only provisional is named here, and the whole determination is marked settled or provisional accordingly. A determination whose motivation or ability basis is invented is a hold, not a determination.
 出典行：最後に次の1行をそのまま書く。
 出典：Richard E. Petty、John T. Cacioppo『Communication and Persuasion: Central and Peripheral Routes to Attitude Change』（1986年）の Elaboration Likelihood Model（ELM）。原典1986年版の序文と目次、および著者の1人による1992年の解説章の再録を所持し、それに基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the route decision line; ELABORATION; MOTIVATION; ABILITY; ARGUMENT; CUE; ROLE; CONSEQUENCE; DESIGN DECISION; the route audit; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

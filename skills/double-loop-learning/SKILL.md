@@ -30,7 +30,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Doubl
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Error or mismatch named: the gap between what was intended or expected and what actually happened, stated as one concrete, observable mismatch, with the record that shows it (what, when, where, how often). A vague complaint is rewritten as an observable mismatch or held as "not supplied".
 
 Field 2. Fixes already tried, and their loop: every fix already applied to this problem, each classified as single-loop (it changed an action, setting, or effort inside the existing rules) or double-loop (it changed a rule, metric, assumption, or incentive). If the problem returned after single-loop fixes, say so with the record. This field shows why another symptom patch is not the answer.
@@ -48,7 +48,7 @@ Field 7. Recurrence guard and pairing: how the rewritten rule will be checked af
 Field 8. Handoff: the verified root problem and rewritten rule passed to meadows-leverage-points (to check the intervention sits at a strong enough level of the system), then to Stage 1 strategy construction. Where the mismatch came from a current-reality-tree run, name the root cause it handed over.
 
 Credit line, written exactly as the last line of the Field 1 to Field 8 output: Source: Chris Argyris and Donald Schön, Organizational Learning: A Theory of Action Perspective (Addison-Wesley, 1978); Chris Argyris, "Double Loop Learning in Organizations", Harvard Business Review (1977).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - DL1. Does Field 1 name one concrete, observable mismatch with the record that shows it?

@@ -38,7 +38,7 @@ Before any writing, verify that all required inputs are supplied, specific, and 
 If input 1, 2, 3, 4, 5, or 6 is missing, stale, or too vague to use, stop and return **`HOLD: Research Required`**, naming each missing input and where it should come from. Never invent reader language, a core promise, or a brand decision.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Record the run date and inputs 1 to 6 with their sources and dates. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop. Confirm the upstream inputs are current; if an upstream strategy or brand input changed after an input was made, treat that input as stale.
@@ -154,7 +154,7 @@ Removed, with reason:
 Recommendation:
 Owner decision: pending
 ```
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ### Objective anchor, score ledger, and research refresh (v1.0.1)
 - **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.

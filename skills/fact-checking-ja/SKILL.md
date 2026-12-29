@@ -17,7 +17,7 @@ Scope statement: this skill produces only the six-field Japanese fact-checking o
 - Absent evidence is written "not supplied" (材料なし) and triggers UNVERIFIED, never assumed true.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Verification Scope and Source Inventory: the exact Japanese draft under review (surface, title or identifier, character count); every primary source and supplied record held and inspected in this check (listed with title, publisher/author, publication or access date, and URL or locator); and every cited source that was NOT held or could not be accessed (marked [UNHELD]). If no draft is supplied, hold in this field.
 
 Field 2. Claim-by-Claim Verification Table (VERIFIED / UNVERIFIED / REMOVED):
@@ -55,7 +55,7 @@ Field 6. Final Cuts/Restorations Log and Release Decision:
 - One explicit sentence stating what this check did NOT verify (for example, unheld paywalled sources or formal legal sign-off).
 
 Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「fact-checking-ja Fact-Checking and Citations (Native Japanese)」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - FC1. Does Field 1 inventory the draft and separate held primary sources from unheld sources?

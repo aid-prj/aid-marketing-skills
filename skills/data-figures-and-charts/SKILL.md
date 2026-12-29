@@ -20,7 +20,7 @@ Absent evidence is written "not supplied", never filled in, never inferred. Data
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Figure request check | Type=the figure requested, the data as handed over, and its source named (the run, table, or record), with each gap named, or none | Allowed unknowns=a gap is named and stops or limits the specification, never filled by inventing data | Dependencies=the handed data and its named source | Next decision=data with no held or named source is not charted; the output is a stop specification naming what is missing
 [Local] Table=Output specification | Field=Decision | Type=one line: specify, refuse, or stop, with the reason in the same line | Allowed unknowns=none: where the data cannot support an honest figure, the decision is refuse or stop, never a weakened specify | Dependencies=figure request check | Next decision=the renderer works only from a specify decision
 [Local] Table=Output specification | Field=Chart type and why | Type=the chart type chosen (radar, bar, leaderboard table, win/tie/loss table, or another named type) and the reader job it serves, plus the nearest alternative and why it was not chosen | Allowed unknowns=none | Dependencies=the data's shape: number of series, number of axes or categories, whether exact values or overall shape is the reader's job | Next decision=a chart type that cannot carry the data honestly is changed here, never patched by the renderer
@@ -33,7 +33,7 @@ Absent evidence is written "not supplied", never filled in, never inferred. Data
 [Local] Table=Output specification | Field=Handoff to renderer | Type=the instruction the renderer follows: draw exactly this specification, change no number, scale, order, or label, and return any impossibility to this skill instead of solving it in the drawing | Allowed unknowns=none | Dependencies=whole specification | Next decision=rendering starts only from this handoff
 [Local] Item=Decision trail | Value=Every value traces to the handed data or reads not supplied. A change to any value, scale, axis order, or ranking measure reopens this specification; a change to wording alone does not, unless the wording is the title's claim.
 Credit: Library maintainers.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The ten fields are produced in the block's order: Figure request check; Decision; Chart type and why; Data table; Axes and scales; Labels and titles; Honesty checks; What is refused or not shown; Data source line; Handoff to renderer. Every output opens with the decision in one line, then carries the framework output in that field order, then the plain explanation block, and the credit line as the output's last element, character exact.
 

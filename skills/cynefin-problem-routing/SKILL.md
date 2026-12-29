@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Cynef
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Fast-Pass Bypass (Chain 10 R1 Handoff): When invoked from `front-door-triage` R1 with `chain_id: C10` (live crisis or sudden competitive threat), do NOT re-run the four Field 2 predictability checks or ask duplicate intake questions. Inherit the R1/R2 domain in 1 line and hand off immediately to `incident-fact-base`. For a live crisis already screened as Chaotic, the inherited line reads "Inherited from front-door-triage R1: Chaotic / live crisis - immediate stabilization first"; for a sudden competitive threat, the inherited line records the R1/R2 domain as routed (for example "Inherited from front-door-triage R1: competitive threat routed to C10 - proceed to incident-fact-base"). For all non-bypass runs, cap interactive intake at 3-4 plain-Japanese questions per turn and use an explicit Assumption Ledger for thin facts.
 
 Field 1. Situation and scope: the incoming problem or decision request, the organizational unit or brand involved, the time horizon, and the current observed state as supplied. If any element is missing, write "not supplied" and do not invent it.
@@ -56,7 +56,7 @@ Field 6. Misclassification risk and guardrail: state the specific failure mode t
 Field 7. Handoff: name the exact receiving skill(s), the evidence package handed forward, and the explicit entry condition before the next stage begins.
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: Source: David J. Snowden and Mary E. Boone, "A Leader's Framework for Decision Making," Harvard Business Review (November 2007), Cynefin Framework.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CR1. Does Field 1 state the situation, organizational scope, horizon, and current observed state, using "not supplied" for any missing item?

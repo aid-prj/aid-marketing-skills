@@ -23,7 +23,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Field=Campaign header | Content=the one named campaign or series, the brand, the executions it covers or will cover (media and count, from case facts only), the period, and the audience it is shown to | Unknowns=any item not supplied is written not supplied | Next decision=fixes what recurrence and recognition are judged against
 [Local] Field=Candidate row, one per candidate device | Content=the candidate exactly as it appears (character, recurring situation, or slogan or song, with its exact wording or form); its form type; the drives the story test (remove the candidate: the story of the executions falls apart, is weakened but stands, or stands unchanged, with the reason from the execution facts); the recurrence record (in how many separate executions it has already carried the story, over what period, or none yet); the recognition state (evidence that the audience names this brand from the device without the brand name shown, assessed with its source and date, or Not assessed, no score); the enjoyment state (evidence that the audience likes or looks forward to the device, assessed with its source and date, or Not assessed, no score); the one treatment for this campaign (carry the campaign, feature only, build by recurrence, or do not use) | Unknowns=an unassessed state is never scored, never zero, and never inferred from team opinion, follower counts, sales, or how long the team has used the candidate | Next decision=states what this candidate may and may not do in this campaign
 [Local] Field=Media carry row | Content=for the candidate treated as carry or build: the media the campaign actually runs in, and in which of them the device itself appears as the story carrier; any medium where the device is absent is named | Unknowns=media facts not supplied are written not supplied, never assumed | Next decision=states whether recognition can carry across the whole campaign or only part of it
@@ -32,7 +32,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [Local] Field=Campaign decision | Content=one of: build around the named device; keep and extend the named device; hold, with the decisive missing evidence named; or no device for this campaign; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and no device are valid decisions and are never hidden | Next decision=closes the run
 出典行：最後に次の1行をそのまま書く。
 出典：System1 Group（Orlando Wood ほか）「Introducing Fluent Devices」「Mystery, Mustard and Marketing: The Birth of the Fluent Device」「Fluent Devices 2: This Time It's Digital」System1 Group 公式サイト（2026年12月20日取得）。書籍『Lemon』『Look Out』は未読であり、本書の言い回しは示していません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The six fields are produced in the block's order: Campaign header; Candidate row (one per candidate); Media carry row; Consistency row; Exclusions for this campaign; Campaign decision; and the credit line as the output's last element, character exact.
 

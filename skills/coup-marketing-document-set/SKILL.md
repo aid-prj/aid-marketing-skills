@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Coup Marketing Company Inc., official site, FRAMEWORK section (coupmarketing.jp), read 2026-12-20; and Coup Marketing Company, パーセプションフロー・モデル概説, 2020-05-20, an excerpt from マーケティングプロフェッショナルの視点 as the article itself states, read 2026-12-20. Evidence labels: [A] the pinned pages, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold for any item is supplied by the pinned source, and no run states one; numbers in a run come only from the case facts, and an objective is converted into people or amount units only where a case fact supports the conversion.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象のブランドまたは事業の名前、今回の戦略または位置づけの仕事の名前、決める人の名前、適用を始める日。小規模モードが適用される場合は、その旨も同じ行に書く。
@@ -29,7 +29,7 @@ Pin: Coup Marketing Company Inc., official site, FRAMEWORK section (coupmarketin
 8. 確認の記録の項目：日付、目的のSMAC結果、メモの版、設計図との照合結果、ブリーフィングを出したかどうか、次に確かめる日。この項目で記録する、と書く。小規模モードでは、この項目は1行で書く。
 9. 出典行：最後に次の行をそのまま置く。
 出典：Coup Marketing Company（クー・マーケティング・カンパニー）公式サイト「FRAMEWORK」欄および同社「パーセプションフロー・モデル概説」（2020年）。本スキルはライブラリが同社の公開資料にもとづいて構成したものである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The nine items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

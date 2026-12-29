@@ -44,7 +44,7 @@ Before locking any brief, verify that all required inputs are supplied, specific
 If input 1, 2, or 3 is missing, generic, or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and the exact living doc or record that must supply it. Never fill a missing Target Reader or business context from memory or assumption.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the Locked Deliverable Objective and CTA Brief with the five locked fields below, in exact order, followed by the handoff block.
 
 ```
@@ -92,7 +92,7 @@ Field rules:
 6. The brief is locked once issued. A change to the Target Reader, strategy, funnel stage, or Target CTA creates a new dated version of the brief, and any draft built on the old brief must be re-tested by `cta-achievement-reader-test`.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Perception Flow Model stage, STAC format, and scoring criteria (v1.0.1)
 - **Objective:** the deliverable objective is one perception change at one stage of the Perception Flow Model, and the scoring criteria derived from it must be fixed before any draft exists, so the draft is tested against the objective rather than the objective being fitted to the draft.

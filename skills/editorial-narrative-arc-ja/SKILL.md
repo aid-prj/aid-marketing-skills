@@ -22,7 +22,7 @@ Scope statement: this skill produces only the seven-field Japanese editorial nar
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Every created illustrative scene must be labeled `架空の例` at the exact place it appears.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Credit line (required once, placed last in the Field output): `Credit: Library maintainers`
 
 Field 1. Narrative intake and upstream locks:
@@ -81,7 +81,7 @@ Record the exact next skills in order and confirm no step is skipped:
 6. Record every executed skill and version in the deliverable's `Skills Executed` block.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every beat in Field 3 passes the causal-link check (no coincidences, ending contrasts with opening).

@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 - **Entry Step Roadmap (directors, 1 line):** at the first intake turn, right after the opening and the Turn 1 provisional draft below, show busy directors the remaining path in one plain-Japanese line: 「上に、いまのご依頼だけで作った仮の下書きを置きました。このあと、下の3問の確認と戦略の整理を経て、1枚メモに仕上げます。」 Do not add steps, codes, or skill names to that line.
 - **Turn 1 provisional draft (first-turn value):** on Turn 1, when the requester asks for a deliverable, return a short provisional draft first, built only from the facts in the prompt, and mark every missing item `[要確認: <missing item>]`. Place the 3-question Fast-Track Core under that draft, so the marketer gets immediate draft value on the very first turn instead of questions alone. Keep the 3-question limit. The provisional draft restates the requested deliverable from prompt facts only: it does not diagnose a root cause, name a constraint, choose a tactic, or invent figures, and it never presents itself as a finished or approved deliverable. On later turns, update the same draft with the answers received and replace filled `[要確認: ...]` slots with supplied facts.
 
@@ -67,7 +67,7 @@ Field 6. Intake readiness verdict and re-entry handoff:
 
 Credit line, written exactly as the last line of the framework output:
 出典：corporate-marketing-intake「コーポレート・マーケティング・インテーク（社内マーケター向け事実整理シート）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Read the raw request and any attached internal documents or notes from `front-door-triage` R0.
