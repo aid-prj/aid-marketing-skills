@@ -2289,6 +2289,21 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
             lines.append("sequence: PASS")
         else:
             lines.append("sequence: FAIL")
+    # v0.3.0 Perception Flow Model v5.0 structural checks when v5.0 is declared or v5 keys are present
+    v5_src = {}
+    if isinstance(sheet, dict):
+        for k in V5_STRUCTURAL_KEYS:
+            if k in sheet:
+                v5_src[k] = sheet[k]
+    if isinstance(record, dict):
+        for k in V5_STRUCTURAL_KEYS:
+            if k in record:
+                v5_src[k] = record[k]
+    if v5_src:
+        strict_v5 = str(v5_src.get("pfm_version") or "").strip() == "5.0"
+        v5_errs, v5_lines = check_v5_structure(v5_src, strict=strict_v5)
+        errors.extend(v5_errs)
+        lines.extend(v5_lines)
     return errors, lines
 
 
@@ -3337,6 +3352,255 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+
+# ---------------------------------------------------------------------------
+# v0.3.0 Perception Flow Model v5.0 structural checks (book pp. 166-298)
+# ---------------------------------------------------------------------------
+V5_STATES_JA = ("現状", "課題認知", "興味", "購入", "第一印象", "使用体験", "愛着", "発信")
+V5_STATES_EN = (
+    "current state",
+    "problem recognition",
+    "interest",
+    "purchase",
+    "first impression",
+    "usage experience",
+    "attachment",
+    "advocacy",
+)
+V5_READ_ALOUD_ORDER = (
+    "a", "1", "①",
+    "b", "2", "②",
+    "c", "3", "③",
+    "d", "4", "④",
+    "e", "5", "⑤",
+    "f", "6", "⑥",
+    "g", "7", "⑦",
+    "h", "8",
+)
+V5_KPI_TYPES = ("perception_behavior_shift", "stimulus_quality", "stimulus_volume_reach")
+V5_STEP4_CHECKLIST_KEYS = (
+    "no_tactic_first",
+    "no_crammed_duplicates",
+    "no_wishful_story",
+    "consumer_evidence_basis",
+    "optimal_media_match",
+)
+V5_ADVOCACY_CRITERIA_KEYS = (
+    "known_topic",
+    "unknown_worthwhile_story",
+    "self_image_consistent",
+    "simple_four_beat_arc",
+)
+V5_PLANE_CHECK_KEYS = (
+    "diagnoses_stage_failure",
+    "detects_competitor_moves",
+    "third_party_or_executive_review",
+)
+V5_STEP2_ANCHORS_JA = ("現状", "興味", "購入", "愛着")
+V5_STEP2_ANCHORS_EN = ("current state", "interest", "purchase", "attachment")
+V5_STEP3_BRIDGES_JA = ("使用体験", "発信", "第一印象", "課題認知")
+V5_STEP3_BRIDGES_EN = ("usage experience", "advocacy", "first impression", "problem recognition")
+V5_STRUCTURAL_KEYS = (
+    "pfm_version",
+    "v5_states",
+    "read_aloud_order",
+    "kpis",
+    "kpi_types",
+    "kpi_objective_rollup",
+    "plane_check",
+    "step4_checklist",
+    "advocacy_criteria",
+    "target_exclusion",
+    "build_order",
+)
+
+
+def _v5_norm_state(entry):
+    if isinstance(entry, dict):
+        val = entry.get("name") or entry.get("state") or entry.get("label") or ""
+    else:
+        val = entry or ""
+    return re.sub(r"\s+", " ", str(val)).strip()
+
+
+def _v5_norm_token(tok):
+    return str(tok).strip().rstrip(".").lower()
+
+
+def _v5_item_passed(val):
+    if val is True:
+        return True
+    if isinstance(val, str) and val.strip():
+        return True
+    if isinstance(val, dict) and val.get("passed") is True:
+        return True
+    return False
+
+
+def check_v5_structure(data, strict=True):
+    """v0.3.0 Perception Flow Model v5.0 structural checks (book pp. 166-298).
+
+    Objective: verify that a Perception Flow Model v5.0 record uses the canonical
+    eight-state split, Elevator Model target exclusion, two-pass build order,
+    Step 4 five-item checklist, p. 284 read-aloud flow order, three KPI types
+    with objective roll-up and plane check, and Transition 7 four advocacy criteria.
+    """
+    errors, lines = [], []
+    if not isinstance(data, dict):
+        return ["PFM_V5_INVALID: v5 check input must be a JSON object"], lines
+
+    # 1. Canonical v5.0 stage split (book pp. 166-167, 174-175)
+    raw_states = data.get("v5_states") if data.get("v5_states") is not None else data.get("states")
+    if strict or raw_states is not None:
+        if data.get("variant_declared") is True and filled(data.get("variant_rationale")):
+            lines.append("v5 states: declared project variant PASS")
+        elif not isinstance(raw_states, list) or len(raw_states) != 8:
+            errors.append("PFM_V5_STAGE_INVALID: v5.0 requires 8 states in canonical order (book pp. 166-167, 174-175)")
+        else:
+            norm_ja = tuple(_v5_norm_state(x) for x in raw_states)
+            norm_en = tuple(s.lower() for s in norm_ja)
+            if norm_ja == V5_STATES_JA or norm_en == V5_STATES_EN:
+                lines.append("v5 states: canonical 8-state v5.0 split PASS")
+            else:
+                errors.append(
+                    f"PFM_V5_STAGE_INVALID: states {list(norm_ja)} do not match canonical v5.0 split "
+                    f"{list(V5_STATES_JA)} (book pp. 166-167, 174-175)"
+                )
+
+    # 2. Elevator Model target exclusion (book pp. 172-175)
+    tex = data.get("target_exclusion")
+    if strict or "target_exclusion" in data:
+        ok_tex = (isinstance(tex, str) and bool(tex.strip())) or (
+            isinstance(tex, list) and bool(tex) and all(isinstance(x, str) and x.strip() for x in tex)
+        )
+        if ok_tex:
+            lines.append("target_exclusion: PASS")
+        else:
+            errors.append(
+                "TARGET_EXCLUSION_MISSING: Elevator Model requires target_exclusion naming who to avoid acquiring "
+                "at upper stages (book pp. 172-175)"
+            )
+
+    # 3. Two-pass build order (book pp. 251-269)
+    bo = data.get("build_order")
+    if strict or bo is not None:
+        if not isinstance(bo, dict):
+            errors.append(
+                "BUILD_ORDER_INVALID: build_order must record step2_anchors and step3_bridges (book pp. 251-269)"
+            )
+        else:
+            a = tuple(_v5_norm_state(x) for x in (bo.get("step2_anchors") or []))
+            b = tuple(_v5_norm_state(x) for x in (bo.get("step3_bridges") or []))
+            a_ok = a == V5_STEP2_ANCHORS_JA or tuple(x.lower() for x in a) == V5_STEP2_ANCHORS_EN
+            b_ok = b == V5_STEP3_BRIDGES_JA or tuple(x.lower() for x in b) == V5_STEP3_BRIDGES_EN
+            if a_ok and b_ok:
+                lines.append("build_order: Step 2 anchors -> Step 3 bridges PASS")
+            else:
+                errors.append(
+                    "BUILD_ORDER_INVALID: step2_anchors must be 現状->興味->購入->愛着 and "
+                    "step3_bridges must be 使用体験->発信->第一印象->課題認知 (book pp. 251-269)"
+                )
+
+    # 4. Step 4 five-item diagnostic checklist (book p. 280)
+    chk = data.get("step4_checklist")
+    if strict or chk is not None:
+        if not isinstance(chk, dict):
+            errors.append("STEP4_CHECKLIST_INCOMPLETE: step4_checklist must be an object with all 5 items (book p. 280)")
+        else:
+            missing = [k for k in V5_STEP4_CHECKLIST_KEYS if not _v5_item_passed(chk.get(k))]
+            if missing:
+                errors.append(
+                    f"STEP4_CHECKLIST_INCOMPLETE: Step 4 checklist failed or missing items: {', '.join(missing)} (book p. 280)"
+                )
+            else:
+                lines.append("step4_checklist: 5/5 PASS")
+
+    # 5. Read-aloud flow order (book p. 284)
+    order = data.get("read_aloud_order")
+    if strict or order is not None:
+        if not isinstance(order, list):
+            errors.append(
+                "READ_ALOUD_ORDER_INVALID: read_aloud_order must list the 23-step alternating trace "
+                "a->1->①->...->h->8 (book p. 284)"
+            )
+        else:
+            got = tuple(_v5_norm_token(x) for x in order)
+            if got == V5_READ_ALOUD_ORDER:
+                lines.append("read_aloud_order: a->1->①->...->h->8 PASS")
+            else:
+                errors.append(
+                    f"READ_ALOUD_ORDER_INVALID: read_aloud_order has {len(got)} tokens and does not match "
+                    "exact p. 284 sequence a->1->①->b->2->②->...->h->8 (book p. 284)"
+                )
+
+    # 6. Three KPI types, objective roll-up, and plane check (book pp. 284-289)
+    kpis_raw = data.get("kpis") if data.get("kpis") is not None else data.get("kpi_types")
+    if strict or kpis_raw is not None:
+        types_found = []
+        if isinstance(kpis_raw, list) and len(kpis_raw) == 7:
+            for i, entry in enumerate(kpis_raw, 1):
+                kt = entry.get("kpi_type") or entry.get("type") if isinstance(entry, dict) else entry
+                if not isinstance(kt, str) or kt.strip() not in V5_KPI_TYPES:
+                    errors.append(
+                        f"KPI_TYPE_INVALID: KPI {i} has invalid type {kt!r}; must be one of {', '.join(V5_KPI_TYPES)} (book p. 284)"
+                    )
+                else:
+                    types_found.append(kt.strip())
+        else:
+            errors.append(
+                f"KPI_TYPE_INVALID: kpis/kpi_types must supply 7 entries tagged with {', '.join(V5_KPI_TYPES)} (book p. 284)"
+            )
+        if types_found and "perception_behavior_shift" not in types_found:
+            errors.append(
+                "KPI_TYPE_INVALID: at least one KPI must be perception_behavior_shift, the primary KPI type (book p. 284)"
+            )
+        elif len(types_found) == 7:
+            lines.append("kpi_types: 7/7 tagged PASS")
+
+    if strict or "kpi_objective_rollup" in data:
+        if data.get("kpi_objective_rollup") is True:
+            lines.append("kpi_objective_rollup: PASS")
+        else:
+            errors.append(
+                "KPI_OBJECTIVE_ROLLUP_MISSING: confirm kpi_objective_rollup true so all 7 KPIs logically imply "
+                "the top-right objective (book p. 284)"
+            )
+
+    pc = data.get("plane_check")
+    if strict or pc is not None:
+        if not isinstance(pc, dict):
+            errors.append(
+                "KPI_PLANE_CHECK_MISSING: plane_check must verify stage-failure diagnosis, competitor-move detection, "
+                "and third-party or executive review (book pp. 288-289)"
+            )
+        else:
+            missing = [k for k in V5_PLANE_CHECK_KEYS if not _v5_item_passed(pc.get(k))]
+            if missing:
+                errors.append(
+                    f"KPI_PLANE_CHECK_MISSING: plane_check missing or false: {', '.join(missing)} (book pp. 288-289)"
+                )
+            else:
+                lines.append("plane_check: 3/3 PASS")
+
+    # 7. Transition 7 four advocacy ("gossip") criteria (book p. 279)
+    adv = data.get("advocacy_criteria")
+    if strict or adv is not None:
+        if not isinstance(adv, dict):
+            errors.append(
+                "ADVOCACY_CRITERIA_INCOMPLETE: advocacy_criteria must score all 4 advocacy criteria for Transition 7 (book p. 279)"
+            )
+        else:
+            missing = [k for k in V5_ADVOCACY_CRITERIA_KEYS if not _v5_item_passed(adv.get(k))]
+            if missing:
+                errors.append(
+                    f"ADVOCACY_CRITERIA_INCOMPLETE: Transition 7 missing advocacy criteria: {', '.join(missing)} (book p. 279)"
+                )
+            else:
+                lines.append("advocacy_criteria: 4/4 PASS")
+
+    return errors, lines
+
+
 def main(argv):
     args = list(argv[1:])
     patterns = None
@@ -3354,6 +3618,22 @@ def main(argv):
             print("FAIL: capability patterns must be a JSON list of strings", file=sys.stderr)
             return 2
         del args[i:i + 2]
+    if args and args[0] == "--v5-check":
+        if len(args) != 2:
+            print("usage: check_stimulus_read_aloud.py --v5-check RECORD-OR-SHEET.json", file=sys.stderr)
+            return 2
+        try:
+            data = read_json(args[1])
+        except (OSError, ValueError) as e:
+            print(f"FAIL: {e}", file=sys.stderr)
+            return 2
+        errs, v5_lines = check_v5_structure(data, strict=True)
+        for line in v5_lines:
+            print(line)
+        for e in errs:
+            print("FAIL: " + e)
+        print("V5 RESULT: " + ("FAIL" if errs else "PASS"))
+        return 1 if errs else 0
     if args and args[0] == "--form":
         if len(args) != 2:
             print("usage: check_stimulus_read_aloud.py --form SHEET-DATA.json [--capability-patterns PATTERNS.json]", file=sys.stderr)

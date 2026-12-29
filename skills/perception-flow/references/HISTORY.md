@@ -1,5 +1,19 @@
 ## Changelog
 
+- **v0.3.0 (2026-12-29):**
+  - **Objective:** Align the Perception Flow Model skill with the latest canonical source framework (Perception Flow Model v5.0, 『The Art of Branding : beyond Marketing ブランディングの文法』, 2026; full citation in `references/sources.md`) with verified page citations and deterministic checks, while preserving every v0.2.32 stimulus, tournament, blind-panel, control-item, and evidence-span check.
+  - **Fix record:** Under v0.2.32, the skill still carried the 2021 edition's four superseded state names (`認知/試用/満足/再購入`), left the official template verification pending, used a legacy Step 2 fill order instead of the v5.0 two-pass order, and lacked deterministic checks for the v5.0 stage split, the p. 284 read-aloud order, the 3 KPI types and "plane check", the p. 280 Step 4 5-item checklist, the p. 279 4 advocacy criteria, and the pp. 172-175 Elevator Model target exclusion.
+  - **Upgrades applied (with book page citations):**
+    1. **Official v5.0 template verification and stage split (book pp. 166-167, 174-175):** Closed the pending verification note in `template-spec.md`, updated `template/perception-flow-sheet.html` to template v1.5 (SHA-256 `a4bc06117a7bf1d9973362ccae06a2eb8543151cfbfa1e3b85e8fb44987fd786`) with the canonical v5.0 states (`現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信`), and documented the `paid / owned / earned / その他` media grid, frame fields, and `h -> ①-⑦へ` advocacy loop.
+    2. **Elevator Model and target exclusion (book pp. 172-175):** Added the Elevator Model principle and required `target_exclusion` (who to avoid acquiring at upper stages) in `references/background.md` and `references/rules.md`.
+    3. **Two-pass build order (book pp. 251-269):** Updated `SKILL.md` Step 2 and `references/rules.md` to enforce Step 2 core anchor states first (`現状 -> 興味 -> 購入 -> 愛着`) and Step 3 logical bridge states second (`使用体験 -> 発信 -> 第一印象 -> 課題認知`).
+    4. **Step 4 five-item diagnostic checklist (book p. 280):** Added all five checklist items to `references/rules.md`, `references/writing-stimuli.md`, and the checker.
+    5. **Read-aloud flow order verification (book p. 284):** Cited p. 284 for the mandatory read-aloud check and added deterministic sequence verification (`a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8`).
+    6. **Three KPI types, objective roll-up, and "plane check" (book pp. 284-289):** Required every KPI to declare one of `perception_behavior_shift`, `stimulus_quality`, or `stimulus_volume_reach`, plus objective roll-up and the diagnostic "plane check".
+    7. **Transition 6 switching costs and Transition 7 four advocacy criteria (book pp. 278-279):** Added healthy switching-cost guidance and the 4 advocacy ("gossip") criteria rubric in `references/writing-stimuli.md`.
+    8. **Fifty-touchpoint media catalog and "symphony, not unison" rule (book p. 298):** Paraphrased the four-category touchpoint breadth (including AI advice) and orchestra principle in `references/rules.md`.
+    9. **Deterministic checker (`--v5-check` and `check_v5_structure`):** Added mechanical checks in `scripts/check_stimulus_read_aloud.py` and regression tests in `tests/test_perception_flow_v03_0.py`. All v0.2.32 rules remain active unchanged.
+
 - **v0.2.32 (2026-12-29):**
   - **Objective:** Prove each event box shows its required evidence, independent of the language used to describe that evidence, and read every transitions file that exists or fail loudly.
   - **Fix record:** Under v0.2.31, at the evidence-checking stage, REQUIRED_EVIDENCE_MISMATCH compared the transition required_evidence, often an English description, with the Japanese observed_event by substring, so valid witnessed-event candidates failed. At the transitions-loading stage, a transitions.md file holding a fenced json block yielded zero transitions without an error.

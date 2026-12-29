@@ -387,3 +387,28 @@ The block may also be a JSON list. Optional transition fields are `evidence_part
 Any other key that looks like a control flag, such as `is_control`, `isControl`, `control_item` or `Control`, and any `control` value that is not a boolean, such as `"True"`, `1`, `null`, a list or an object, fails `CONTROL_FLAG_INVALID` in both the checker and `template/render_sheet.py`. The check applies to candidates, winners, selections, locks, final boxes and reactions. The checker also uses the internal marker `_control_final_box` between its own stages; input files must not supply it.
 
 - Control reactions never count toward box floors or agreement. Its blind reactions are reported in a separate `panel calibration:` section.
+
+
+## Perception Flow Model v5.0 stimulus rules (v0.3.0; book pp. 278-284)
+
+Full bibliographic entry lives in [sources.md](sources.md).
+
+### Transition 6 (Usage experience to Attachment): switching costs (book p. 278)
+- **Objective:** Build voluntary habit and attachment without trapping users in resentment.
+- Three approaches support Transition 6: (1) encouraging habit formation, (2) raising involvement (co-creation, personal use, visible identity), and (3) helping users recognize genuine switching costs (time, learning, fit, or continuity saved by staying). Improve comfort with your own brand rather than erecting punitive cancellation or lock-in barriers that harm reputation (book p. 278).
+
+### Transition 7 (Attachment to Advocacy): four advocacy ("gossip") criteria (book p. 279)
+- **Objective:** Make the shareable story behind Transition 7 travel naturally in everyday conversation, not only through paid influencers.
+- Score Transition 7 against all four advocacy criteria (book p. 279):
+  1. `known_topic`: concerns a topic everyone already knows;
+  2. `unknown_worthwhile_story`: offers a worthwhile angle or story that few people know yet;
+  3. `self_image_consistent`: fits the self-image the teller wants to project;
+  4. `simple_four_beat_arc`: follows a simple four-beat arc (起承転結) that an ordinary speaker can tell well.
+
+### Step 4 five-item diagnostic checklist (book p. 280)
+- **Objective:** Audit all seven stimuli and media pairings before panel testing or production.
+- Confirm every item before advancing to Step 5: (1) no tactic-first stimuli (`no_tactic_first`), (2) no crammed duplicates or waste (`no_crammed_duplicates`), (3) no marketer-convenient wishful stories (`no_wishful_story`), (4) consumer-evidence basis for every shift (`consumer_evidence_basis`), and (5) optimal media match between stimulus and target (`optimal_media_match`) (book p. 280).
+
+### Read-aloud flow order (book p. 284)
+- **Objective:** Verify seamless causal flow across the entire sheet before locking KPIs.
+- Read the sheet aloud in the exact alternating order `a -> 1 -> ① -> b -> 2 -> ② -> c -> 3 -> ③ -> d -> 4 -> ④ -> e -> 5 -> ⑤ -> f -> 6 -> ⑥ -> g -> 7 -> ⑦ -> h -> 8` (book p. 284). Run `scripts/check_stimulus_read_aloud.py --v5-check RECORD.json` to verify the sequence mechanically alongside the other v5.0 structural checks.
