@@ -1,13 +1,13 @@
 ---
 name: social-weekly-scorecard-and-resequencing-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Run the deterministic Saturday Japanese X and Note performance scorecard and next-week calendar re-sequencing decision: computes X BM/L (>=1.0x provisional magnet threshold), profile-click-to-follow conversion, Note completion proxy split by GOOGLE SEARCH vs NOTE SUGGESTIONS, evaluates 6 Saturday re-sequencing triggers, maintains the cognitive-mechanics-only Live Outlier Swipe File, and gates Day 30+ monthly visibility checks, pinned-post swaps, and 3-run bottom-quartile kill/rework rules. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Social Weekly Scorecard and Re-Sequencing (Japanese X and Note)
 
 ## F1 Header block
-Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
+Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-29) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
 Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to the brand's editorial calendar orchestration workflow under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -42,8 +42,10 @@ Field 3. Note Completion Proxy Scorecard (Split by Discovery Surface):
 - Split every measured Note article by declared discovery surface: `GOOGLE SEARCH` vs `NOTE SUGGESTIONS`.
 - Compute per-article **like-to-view ratio**, comment count, and **Magazine follow lift**.
 - Flag any `NOTE SUGGESTIONS` case/experiment piece below the 1,800-character depth floor or showing high views with near-zero likes/Magazine follows as a completion-friction candidate for review.
+- **Separate Note Rankings (v1.0.2).** Objective: judge each Note article by the metric that matches its purpose, so next-period topics are not chosen from likes alone. Rank the measured Note articles three times, separately: by impressions (times shown), by page views, and by likes. Record each article's rank and raw count in each ranking; a metric not supplied is 未確認, never estimated. State each article's purpose and the one metric chosen for it, and read the article against that metric. Do not merge the three rankings into one score.
 
 Field 4. Six Deterministic Saturday Re-Sequencing Triggers:
+**Platform Incident Check Before Creative Changes (v1.0.2).** Objective: avoid blaming creative for a drop that a platform problem caused. Before any trigger or diagnosis below recommends changing a thumbnail, hook, topic, or other creative after a drop in views, impressions, or clicks, check the platform's official status or announcement records for an incident, counting delay, or measurement change covering the same days, and record what was found with its source and date. If such a record exists, mark the creative change HOLD: Platform Incident Check until the affected days are separated. If no record is found, say so; a missing record does not prove there was no incident. A drop is not always a technical issue, so this check delays a creative verdict and does not replace it.
 Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient Runs`) and state the exact next-week calendar adjustment for the brand's editorial calendar orchestration workflow:
 1. **Trigger 1 (High-Save Magnet Repeat):** An X format or topic hits `BM/L >= 1.0x` with strong saves -> schedule a follow-on `RETURN` angle or companion worksheet in the next open slot (respecting `>= 7d` / `>= 21d` spacing).
 2. **Trigger 2 (Profile Conversion Leak):** Profile clicks rise week-over-week while net follows stall -> prioritize bio, banner, and pinned-post clarity audit before expanding reach volume.
@@ -73,7 +75,8 @@ Credit: Library maintainers
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Inputs 1 to 3 supplied and dated within 7 days (else `HOLD: Research Required`)?
 2. Every `BM/L`, profile-click-to-follow rate, and Note completion proxy calculated strictly from supplied numbers with zero invented baselines?
-3. Note metrics split cleanly by `GOOGLE SEARCH` vs `NOTE SUGGESTIONS`?
+3. Note metrics split cleanly by `GOOGLE SEARCH` vs `NOTE SUGGESTIONS`, with Note articles ranked separately by impressions, page views, and likes?
+3a. Was any platform incident or measurement change for the same days checked and recorded before a creative change was recommended after a drop?
 4. All 6 Saturday re-sequencing triggers evaluated explicitly?
 5. Live Outlier Swipe File logs cognitive mechanics only with zero surface copying?
 6. Day 30+ gates and 3-run kill/rework rule return `HOLD: Insufficient Runs` / `HOLD: Pre-Day-30` when history is absent?
@@ -118,6 +121,9 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 5. Update the cognitive-mechanics-only Live Outlier Swipe File in Field 5.
 6. Evaluate or hold Day 30+ governance gates in Field 6.
 7. Package the next-week handoff to the brand's editorial calendar orchestration workflow in Field 7 and run the F4 self-check.
+
+## Changelog
+- v1.0.2 (2026-12-29): Added the platform incident check before recommending a creative change after a drop, and separate Note rankings by impressions, page views, and likes, each article read against the metric chosen for its purpose.
 
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
