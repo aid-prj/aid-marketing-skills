@@ -1,13 +1,13 @@
 ---
 name: skill-to-chain-expansion-audit
 version: "1.0.1"
-description: "Periodically (daily scan, pull-request merge trigger, or weekly deep review) audit newly added or upgraded skills across the the library skill repositories to decide whether they unlock new Japanese corporate marketer user-need chains or upgrade existing chains in the Marketer Problem-Spectrum Chain Router. Applies strict inclusion criteria: real corporate marketer job-to-be-done, non-overlapping with existing chains, verified stage-to-stage handoff contracts, zero bloat, and explicit Stop/Hold gates. Strictly model-agnostic and tool-agnostic."
+description: "Periodically (daily scan, pull-request merge trigger, or weekly deep review) audit newly added or upgraded skills across the library skill repositories to decide whether they unlock new Japanese corporate marketer user-need chains or upgrade existing chains in the Marketer Problem-Spectrum Chain Router. Applies strict inclusion criteria: real corporate marketer job-to-be-done, non-overlapping with existing chains, verified stage-to-stage handoff contracts, zero bloat, and explicit Stop/Hold gates. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Skill-to-Chain Expansion Audit (スキル追加に伴うチェーン拡張監査)
 
 ## F1 Header block
-Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded the library skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
+Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded the library skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
 Scope statement: this skill replaces judgment calls about chain expansion with a repeatable procedure. It inventories skill changes since the last audit, maps them to Japanese corporate marketer jobs-to-be-done, tests each candidate chain against strict inclusion criteria, assigns chain IDs without colliding with existing IDs, drafts router changes on a feature branch, and reports the result. It never merges to main and never edits the router on main directly. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
@@ -147,7 +147,7 @@ Deliver the Output Contract in Section 7 in exact order.
 
 ## F8 Reader layers
 Plain Japanese explanation layer:
-「このスキルは、新しく追加・改善されたAIDスキルを定期的に確認し、事業会社のマーケターの新しい課題に応えるチェーンを作れるか、既存チェーンを強化できるかを判定します。実際の仕事上の課題であること、既存チェーンと重複しないこと、段階間の受け渡し条件が定義されていること、無駄な段階がないこと、停止・保留の条件が明示されていることを採用基準として確認します。変更は作業ブランチとPRにとどめ、オーナーの承認なしにmainへ反映しません。」
+「このスキルは、新しく追加・改善されたライブラリスキルを定期的に確認し、事業会社のマーケターの新しい課題に応えるチェーンを作れるか、既存チェーンを強化できるかを判定します。実際の仕事上の課題であること、既存チェーンと重複しないこと、段階間の受け渡し条件が定義されていること、無駄な段階がないこと、停止・保留の条件が明示されていることを採用基準として確認します。変更は作業ブランチとPRにとどめ、オーナーの承認なしにmainへ反映しません。」
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, and F11 before judging; record with the build.
