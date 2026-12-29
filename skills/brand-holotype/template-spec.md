@@ -1,8 +1,8 @@
 # Brand Holotype Model Locked Sheet Specification (Template v1.3, Skill v1.21.1)
 
-**Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; AID template design governs visual design).
+**Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; library template design governs visual design).
 **Template file:** `template/brand-holotype-sheet.html`
-**Template SHA-256:** `beeca91cb1b04fb7e02f9ebf19ab799350a79df48217d09c5b130494db1766cc`
+**Template SHA-256:** `5a7c263e1031b8e60da3ca13a8f61cdfa8ffe83e3fbaf9ea733249a24367bae0`
 **Canvas:** A4 landscape `3508 x 2480` px (`842 x 595` pt @ 300 DPI), deterministic HTML-to-PNG via `template/render_sheet.py` (AQ8e).
 
 ## 1. Structure & Content (Faithful to Original Figure)
@@ -18,11 +18,11 @@
 | Bottom (4 equal cols) | Col 3 (y 372, h 188) | `アイコン` | Perceptible symbols, colours, design |
 | Bottom (4 equal cols) | Col 4 (y 372, h 188) | `機能・性能` | Physical/performance requirements (verbatim `機能・性能`, eighth / bottom-right as in the original figure) |
 
-## 2. Visual Design (AID Template Design, Owner Ruling 2026-12-27 20:22 JST)
+## 2. Visual Design (library Template Design, Owner Ruling 2026-12-27 20:22 JST)
 
 - **Palette (AQ1 + AQ8c only):** `#111111` (foreground), `#C62128` (brand accent: 2.8 pt top rule and `大義` heading on Tier 1), `#FFFFFF` (ground and Tier 2/3 cards), `#F2F2F2` (Tier 1 `大義` soft structural fill), `#BDBDBD` (Tier 2/3 1.0 pt card frames, never text), `#666666` (sub-labels, subtitle, credit line, blank prompts).
-- **Zero author per-box colour tints:** Author green, yellow, pink, orange, and blue box fills/borders are NOT copied into AID's template.
-- **Zero underlined headings:** Headings use clean AID typographic hierarchy (`Noto Sans JP`, 11.5 pt bold) with generous spacing and no decorative underlines.
+- **Zero author per-box colour tints:** Author green, yellow, pink, orange, and blue box fills/borders are NOT copied into the library's template.
+- **Zero underlined headings:** Headings use clean library typographic hierarchy (`Noto Sans JP`, 11.5 pt bold) with generous spacing and no decorative underlines.
 
 ## 3. Prohibitions & Legibility Gate (Conditions 1 to 5, AQ8d)
 

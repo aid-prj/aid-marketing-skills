@@ -5,7 +5,7 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; AID template design governs visual design; skill v1.21.0).
+// LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; library template design governs visual design; skill v1.21.0).
 // Palette: #111111, #C62128, #FFFFFF + AQ8c structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, no Purpose row, no arrows, no added glosses, no disclaimers.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
@@ -122,13 +122,13 @@ function draw(d){
   const E=!d;SG=typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter("ja",{granularity:"word"}):null;
   g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
   const M=28,G=10;
-  // Top header (AID editorial typography)
+  // Top header (library editorial typography)
   font(15,true);g.fillStyle=INK;g.fillText("ブランド・ホロタイプ・モデル",M,28);
   font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype Model",M+222,28);
   const metaRight=E?"ブランド名：＿＿＿＿＿＿＿＿　作成日：　　年　月　日":d.brand+"　｜　"+d.date;
   font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),28);
   const col=E?MUTE:INK;
-  // Tier 1: 大義 (full width, AID soft fill + #111111 border + #C62128 top accent rule)
+  // Tier 1: 大義 (full width, library soft fill + #111111 border + #C62128 top accent rule)
   const y1=38,h1=126,w1=W-2*M;
   drawCard(M,y1,w1,h1,{fill:SOFT,stroke:INK,lw:1.2,topAccent:RED});
   drawHeading("大義",M+14,y1+24,RED);
@@ -152,7 +152,7 @@ function draw(d){
     if(!E)drawn[pth]=val;
     ty+=17;
   }
-  // Tier 2: 3 equal boxes (AID white ground + #BDBDBD structural frame, no tints, no underlines)
+  // Tier 2: 3 equal boxes (library white ground + #BDBDBD structural frame, no tints, no underlines)
   const y2=y1+h1+G,h2=188,w2=(w1-2*G)/3;
   // 市場・競合
   drawCard(M,y2,w2,h2);
