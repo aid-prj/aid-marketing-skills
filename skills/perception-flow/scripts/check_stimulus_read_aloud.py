@@ -2,14 +2,14 @@
 """Check the free-text read-aloud test record for Perception Flow Model stimuli.
 
 Usage:
-  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
+  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json] [--voc VOC.csv] [--reaction-panel RPANEL.json] [--lock LOCK.json] [--prior-record PRIOR.json] [--blind-pretest BLIND.json] [--key-terms TERMS.json]
   check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
   check_stimulus_read_aloud.py --form SHEET-DATA.json [--capability-patterns PATTERNS.json]
   check_stimulus_read_aloud.py --show RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
 
 Exit 0 when all seven stimuli have ten distinct simulated readers from a
 schema v2 panel, every box meets the calibrated floors, and the sequence covers
-every named skeptic. Exit 1 on a failed or incomplete record, 2 on bad usage.
+every named skeptic. Exit 1 on a failed or incomplete record, 2 on bad usage, 4 on PANEL_REVIEW_REQUIRED (any reader with 0 reactions across two builds).
 
 Per box, all three must hold:
   non-skeptics: at least 4 of 5 reached
@@ -64,6 +64,8 @@ scores or a pending status instead of these responses is not a read-aloud record
 Each response persona starts with its panel persona id, such as R01.
 judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
+import csv
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -112,7 +114,30 @@ BUSY_READ_MIN = 8
 # reacts, not just understands. The counts are backstops for that objective.
 # The reaction review fixed its bar before reading: 7 of 10 or below fails, so
 # the floor is 8 of 10.
-REACTION_MIN = 8
+REACTION_MIN = 6  # v0.2.29: 60% screened-panel benchmark (CleverX 60%+ good/strong; mTab 52%-63% leading)
+VOC_MIN_STATEMENTS = 30
+REACTION_PANEL_SIZE = 10
+EXIT_PANEL_REVIEW = 4
+
+JP_STOPWORDS = {
+    "こと", "もの", "ため", "よう", "それ", "これ", "あれ", "どれ", "とき", "まま",
+    "ところ", "自分", "相手", "場合", "状態", "方法", "内容", "結果", "理由", "意味",
+    "必要", "可能", "最初", "最後", "今回", "毎回", "今日", "明日", "昨日", "今週",
+    "来週", "先週", "毎日", "一度", "一つ", "二つ", "三つ", "少し", "全部", "本当",
+}
+EN_STOPWORDS = {
+    "this", "that", "with", "from", "have", "your", "they", "them", "then", "when",
+    "what", "into", "about", "after", "before", "their", "there", "where", "which",
+    "while", "would", "could", "should", "just", "only", "more", "some", "each",
+    "once", "same", "every", "very", "also", "been", "were", "will", "does", "done",
+    "make", "made", "take", "took", "give", "gave", "keep", "kept", "next", "last",
+    "first", "still", "even", "much", "many", "most", "other", "than", "then", "here",
+}
+JP_KANJI_RE = re.compile(r"[一-鿿]{2,}")
+JP_KATA_RE = re.compile(r"[ァ-ヶー]{2,}")
+EN_WORD_RE = re.compile(r"[A-Za-z][A-Za-z0-9_-]{3,}")
+SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
+DATE_RE = re.compile(r"\b\d{4}(?:-\d{2}(?:-\d{2})?)?\b")
 DISTINCT_MIN = 7
 
 # Blind reaction pretest (v0.2.28). Objective: a box makes a busy reader react on
@@ -248,10 +273,380 @@ def load_panel(panel):
     }, errors
 
 
-def check(record, sheet=None, panel=None):
+
+def reader_id_of(reader):
+    if not isinstance(reader, dict):
+        return ""
+    for key in ("reader_id", "id"):
+        v = reader.get(key)
+        if filled(v):
+            return str(v).strip().split()[0]
+    p = reader.get("persona")
+    if filled(p):
+        return str(p).strip().split()[0]
+    return ""
+
+
+def load_voc_file(path):
+    p = Path(path)
+    if p.suffix.lower() == ".csv":
+        rows = []
+        with p.open("r", encoding="utf-8-sig", newline="") as fh:
+            reader = csv.DictReader(fh)
+            for row in reader:
+                rows.append({(k or "").strip().lower(): (v or "").strip() for k, v in row.items()})
+        return rows
+    data = json.loads(p.read_text(encoding="utf-8"))
+    if isinstance(data, dict) and isinstance(data.get("statements"), list):
+        return data["statements"]
+    if isinstance(data, list):
+        return data
+    raise ValueError("VOC file must be a CSV or a JSON list/object with 'statements'")
+
+
+def _voc_field(row, names):
+    if not isinstance(row, dict):
+        return ""
+    low = {str(k).strip().lower(): v for k, v in row.items()}
+    for n in names:
+        v = low.get(n)
+        if filled(v):
+            return str(v).strip()
+    return ""
+
+
+def _extract_key_terms(text, configured_terms=None):
+    if not isinstance(text, str) or not text.strip():
+        return []
+    if configured_terms is not None:
+        return [t for t in configured_terms if t and t in text]
+    found = []
+    seen = set()
+    for pat in (JP_KANJI_RE, JP_KATA_RE):
+        for m in pat.finditer(text):
+            tok = m.group(0)
+            if tok not in JP_STOPWORDS and tok not in seen:
+                seen.add(tok)
+                found.append(tok)
+    for m in EN_WORD_RE.finditer(text):
+        tok = m.group(0).lower()
+        if tok not in EN_STOPWORDS and tok not in seen:
+            seen.add(tok)
+            found.append(tok)
+    return found
+
+
+def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
+    """Rules 1 & 2 (v0.2.29): sourced VOC >= 30 rows, per-box voc_refs, and customer-language lexicon backstop."""
+    errors = []
+    rows = voc
+    if rows is None:
+        if isinstance(record, dict) and record.get("voc") is not None:
+            raw = record.get("voc")
+            rows = raw.get("statements") if isinstance(raw, dict) else raw
+        elif isinstance(sheet, dict) and sheet.get("voc") is not None:
+            raw = sheet.get("voc")
+            rows = raw.get("statements") if isinstance(raw, dict) else raw
+    if not isinstance(rows, list) or not rows:
+        errors.append(
+            f"VOC_MISSING: sourced voice-of-customer file is missing; collect at least {VOC_MIN_STATEMENTS} sourced statements before drafting"
+        )
+        return errors
+    if len(rows) < VOC_MIN_STATEMENTS:
+        errors.append(
+            f"VOC_TOO_FEW: voice-of-customer file has {len(rows)} statements, needs at least {VOC_MIN_STATEMENTS}"
+        )
+    valid_ids = {}
+    all_quotes = []
+    bad_rows = 0
+    for idx, row in enumerate(rows, 1):
+        vid = _voc_field(row, ("id", "voc_id", "statement_id"))
+        url = _voc_field(row, ("url", "source_url", "link"))
+        date = _voc_field(row, ("date", "posted_at", "published_at"))
+        quote = _voc_field(row, ("quote", "exact_quote", "text", "statement"))
+        closeness = _voc_field(row, ("closeness", "speaker_fit", "target_closeness", "fit"))
+        state = _voc_field(row, ("pfm_state", "state", "perception_flow_state", "stage"))
+        missing = []
+        if not vid:
+            missing.append("id")
+        if not url or not (url.startswith("http://") or url.startswith("https://")):
+            missing.append("url")
+        if not date or not DATE_RE.search(date):
+            missing.append("date")
+        if not quote:
+            missing.append("quote")
+        if not closeness:
+            missing.append("closeness")
+        if not state:
+            missing.append("pfm_state")
+        if missing:
+            bad_rows += 1
+            if bad_rows <= 5:
+                errors.append(f"VOC_ROW_INCOMPLETE: VOC row {idx} ({vid or 'no-id'}) is missing: {', '.join(missing)}")
+        else:
+            valid_ids[vid] = quote
+            all_quotes.append(quote)
+    if bad_rows > 5:
+        errors.append(f"VOC_ROW_INCOMPLETE: {bad_rows} total VOC rows are missing required fields")
+    lines.append(f"VOC statements: {len(rows)} total, {len(valid_ids)} valid")
+
+    # Per-box voc_refs + lexicon backstop
+    rec_items = record.get("stimuli") if isinstance(record, dict) and isinstance(record.get("stimuli"), list) else []
+    sheet_items = sheet.get("stimuli") if isinstance(sheet, dict) and isinstance(sheet.get("stimuli"), list) else []
+    corpus = "\n".join(all_quotes)
+    corpus_lower = corpus.lower()
+
+    for n in range(1, 8):
+        ritem = next((x for x in rec_items if isinstance(x, dict) and x.get("id") == n), None)
+        sitem = sheet_items[n - 1] if len(sheet_items) >= n and isinstance(sheet_items[n - 1], dict) else None
+        refs = None
+        if ritem and ritem.get("voc_refs") is not None:
+            refs = ritem.get("voc_refs")
+        elif sitem and sitem.get("voc_refs") is not None:
+            refs = sitem.get("voc_refs")
+        if not isinstance(refs, list) or not refs or not all(filled(r) for r in refs):
+            errors.append(f"stimulus {n}: VOC_REFS_MISSING: box must cite at least one valid voice-of-customer statement ID in voc_refs before scoring")
+        else:
+            unknown = [str(r).strip() for r in refs if str(r).strip() not in valid_ids]
+            if unknown:
+                errors.append(f"stimulus {n}: VOC_REF_UNKNOWN: voc_refs cites unknown statement ID(s): {', '.join(unknown)}")
+
+        # Lexicon backstop (Rule 2)
+        text = (ritem.get("stimulus") if ritem else None) or (sitem.get("stimulus") if sitem else None)
+        paraphrases = set()
+        for src in (ritem, sitem):
+            if isinstance(src, dict) and isinstance(src.get("deliberate_paraphrase"), list):
+                paraphrases.update(str(x).strip() for x in src["deliberate_paraphrase"] if filled(x))
+        if isinstance(text, str) and text.strip() and all_quotes:
+            terms = _extract_key_terms(text, key_terms)
+            missing_terms = []
+            for tok in terms:
+                if tok in paraphrases or tok.lower() in {p.lower() for p in paraphrases}:
+                    continue
+                if tok.isascii():
+                    if tok.lower() not in corpus_lower:
+                        missing_terms.append(tok)
+                else:
+                    if tok not in corpus:
+                        missing_terms.append(tok)
+            if missing_terms:
+                errors.append(
+                    f"stimulus {n}: LEXICON_BACKSTOP [backstop]: key term(s) not found in any voice-of-customer statement: {', '.join(missing_terms)}"
+                )
+    return errors
+
+
+def load_reaction_panel(rpanel):
+    """Rule 3 (v0.2.29): validate 10-reader screened reaction panel locked before drafting."""
+    errors = []
+    if not isinstance(rpanel, dict):
+        return None, ["REACTION_PANEL_MISSING: locked 10-reader screened reaction panel is missing"]
+    pid = rpanel.get("panel_id")
+    if not filled(pid):
+        errors.append("REACTION_PANEL_INVALID: reaction panel needs a non-empty panel_id")
+    if not filled(rpanel.get("locked_at")):
+        errors.append("REACTION_PANEL_INVALID: reaction panel needs locked_at recorded before drafting")
+    readers = rpanel.get("personas") if isinstance(rpanel.get("personas"), list) else rpanel.get("readers")
+    if not isinstance(readers, list) or len(readers) != REACTION_PANEL_SIZE:
+        errors.append(f"REACTION_PANEL_INVALID: reaction panel needs exactly {REACTION_PANEL_SIZE} screened readers")
+        return None, errors
+    ids = []
+    for idx, r in enumerate(readers, 1):
+        rid = reader_id_of(r)
+        if not rid:
+            errors.append(f"REACTION_PANEL_INVALID: reaction reader {idx} needs a non-empty id")
+            continue
+        ids.append(rid)
+        screened = r.get("screened_has_problem")
+        if screened is None:
+            screened = r.get("has_problem")
+        ev = r.get("problem_evidence") or r.get("ai_stance")
+        if screened is not True or not filled(ev):
+            errors.append(
+                f"REACTION_PANEL_UNSCREENED: reaction reader {rid} must be screened as having the target problem (screened_has_problem true + problem_evidence/ai_stance)"
+            )
+    if len(set(ids)) != REACTION_PANEL_SIZE:
+        errors.append(f"REACTION_PANEL_INVALID: reaction panel needs {REACTION_PANEL_SIZE} distinct reader IDs")
+    return {"panel_id": str(pid or "").strip(), "ids": set(ids), "floor": rpanel.get("reaction_floor")}, errors
+
+
+def check_reaction_panel_lock(record, rpanel, rpanel_bytes, lock, lines):
+    """Rule 3 & Rule 5 lock checks: reaction panel SHA-256, exact panel in blind packet, locked reaction floor."""
+    errors = []
+    rp = rpanel
+    if rp is None and isinstance(record, dict):
+        rp = record.get("reaction_panel")
+    if rp is None and isinstance(record, dict) and isinstance(record.get("blind_reaction_pretest"), dict):
+        rp = record["blind_reaction_pretest"].get("reaction_panel")
+    rp_info, rp_errs = load_reaction_panel(rp)
+    errors.extend(rp_errs)
+
+    # Lock metadata (file + SHA-256 + locked reaction_floor)
+    lk = lock if isinstance(lock, dict) else (record.get("reaction_panel_lock") or record.get("lock") if isinstance(record, dict) else None)
+    locked_floor = REACTION_MIN
+    if isinstance(lk, dict):
+        if not filled(lk.get("reaction_panel_file")):
+            errors.append("REACTION_PANEL_LOCK_INCOMPLETE: lock must record reaction_panel_file")
+        sha = lk.get("reaction_panel_sha256")
+        if not isinstance(sha, str) or not SHA256_RE.match(sha.strip()):
+            errors.append("REACTION_PANEL_LOCK_INCOMPLETE: lock must record a 64-hex reaction_panel_sha256")
+        elif rpanel_bytes is not None:
+            actual = hashlib.sha256(rpanel_bytes).hexdigest()
+            if actual.lower() != sha.strip().lower():
+                errors.append(f"REACTION_PANEL_SHA256_MISMATCH: reaction panel SHA-256 {actual} does not match lock {sha.strip()}")
+        if lk.get("reaction_floor") is not None:
+            lf = lk.get("reaction_floor")
+            if isinstance(lf, (int, float)) and not isinstance(lf, bool):
+                locked_floor = int(round(lf * 10)) if 0 < lf <= 1 else int(lf)
+    elif rp_info is not None:
+        errors.append("REACTION_PANEL_LOCK_INCOMPLETE: record reaction_panel_lock (reaction_panel_file, reaction_panel_sha256, reaction_floor) before drafting")
+
+    if rp_info is not None and rp_info.get("floor") is not None:
+        rf = rp_info["floor"]
+        rf_n = int(round(rf * 10)) if isinstance(rf, float) and 0 < rf <= 1 else int(rf)
+        if rf_n != locked_floor:
+            errors.append(f"REACTION_FLOOR_DRIFT: reaction panel floor {rf_n}/10 differs from locked floor {locked_floor}/10")
+
+    # Check declared floors on record and blind_reaction_pretest against locked floor (Rule 5)
+    for label, obj in (
+        ("record", record if isinstance(record, dict) else {}),
+        ("blind reaction pretest", record.get("blind_reaction_pretest") if isinstance(record, dict) and isinstance(record.get("blind_reaction_pretest"), dict) else {}),
+    ):
+        dec = obj.get("reaction_floor")
+        if dec is not None and isinstance(dec, (int, float)) and not isinstance(dec, bool):
+            dec_n = int(round(dec * 10)) if 0 < dec <= 1 else int(dec)
+            if dec_n != locked_floor:
+                errors.append(f"REACTION_FLOOR_DRIFT: {label} reaction_floor {dec_n}/10 differs from locked floor {locked_floor}/10")
+
+    # Verify blind packet contains the exact locked reaction panel (Rule 3)
+    blind = record.get("blind_reaction_pretest") if isinstance(record, dict) else None
+    if isinstance(blind, dict) and rp_info is not None:
+        brp = blind.get("reaction_panel")
+        if isinstance(brp, dict):
+            brp_info, brp_errs = load_reaction_panel(brp)
+            if brp_errs:
+                errors.extend("blind packet: " + e for e in brp_errs)
+            elif brp_info["panel_id"] != rp_info["panel_id"] or brp_info["ids"] != rp_info["ids"]:
+                errors.append(
+                    f"BLIND_PANEL_MISMATCH: blind packet reaction_panel ({brp_info['panel_id']}, {sorted(brp_info['ids'])}) does not match locked reaction panel ({rp_info['panel_id']}, {sorted(rp_info['ids'])})"
+                )
+        else:
+            errors.append("BLIND_PANEL_MISSING: blind_reaction_pretest must embed the exact locked reaction_panel")
+
+        # Verify both maker busy_one_read and blind busy_one_read use the exact locked panel ID set
+        for label, items in (("record", record.get("busy_one_read")), ("blind reaction pretest", blind.get("busy_one_read"))):
+            if isinstance(items, list):
+                for item in items:
+                    if isinstance(item, dict) and item.get("id") in range(1, 8) and isinstance(item.get("readers"), list):
+                        got_ids = {reader_id_of(r) for r in item["readers"] if reader_id_of(r)}
+                        if got_ids != rp_info["ids"]:
+                            errors.append(
+                                f"stimulus {item['id']}: REACTION_PANEL_ID_MISMATCH: {label} reader IDs {sorted(got_ids)} do not match locked reaction panel {sorted(rp_info['ids'])}"
+                            )
+    return rp_info, locked_floor, errors
+
+
+def check_non_reactor_audit(record, prior_record, lines):
+    """Rule 4 (v0.2.29): any reader with 0 reactions across all 7 boxes in two builds routes to panel review."""
+    prior = prior_record
+    if prior is None and isinstance(record, dict):
+        prior = record.get("prior_build_reaction")
+    if prior is None:
+        return []
+    def totals(src):
+        items = None
+        if isinstance(src, dict):
+            if isinstance(src.get("blind_reaction_pretest"), dict) and isinstance(src["blind_reaction_pretest"].get("busy_one_read"), list):
+                items = src["blind_reaction_pretest"]["busy_one_read"]
+            elif isinstance(src.get("busy_one_read"), list):
+                items = src["busy_one_read"]
+        elif isinstance(src, list):
+            items = src
+        if not isinstance(items, list):
+            return {}
+        counts = {}
+        for item in items:
+            if not isinstance(item, dict) or not isinstance(item.get("readers"), list):
+                continue
+            for r in item["readers"]:
+                rid = reader_id_of(r)
+                if not rid:
+                    continue
+                counts.setdefault(rid, 0)
+                level = r.get("reaction_level")
+                if r.get("reacted") is True and (level is None or level in REACTED_LEVELS):
+                    counts[rid] += 1
+        return counts
+
+    cur_counts = totals(record)
+    prev_counts = totals(prior)
+    common = sorted(set(cur_counts) & set(prev_counts))
+    zero_both = [rid for rid in common if cur_counts[rid] == 0 and prev_counts[rid] == 0]
+    if zero_both:
+        lines.append(f"PANEL_REVIEW_REQUIRED: reader(s) reacted to 0 boxes across two builds: {', '.join(zero_both)}")
+    return zero_both
+
+
+def check_standalone_read(record, rp_info, locked_floor, lines):
+    """Rule 6 (v0.2.29): each box must be understood and recognised when shown alone, without earlier boxes."""
+    errors = []
+    sa = record.get("standalone_read") if isinstance(record, dict) else None
+    if not isinstance(sa, list) or len(sa) != 7:
+        return ["STANDALONE_READ_MISSING: per-box standalone_read for stimuli 1 to 7 (shown alone, without earlier boxes) is missing"]
+    seen = set()
+    for item in sa:
+        if not isinstance(item, dict) or item.get("id") not in range(1, 8):
+            errors.append("STANDALONE_READ_INVALID: standalone_read item without id 1 to 7")
+            continue
+        n = item["id"]
+        seen.add(n)
+        if item.get("shown_alone") is not True:
+            errors.append(f"stimulus {n}: STANDALONE_READ_INVALID: standalone_read must record shown_alone true")
+        readers = item.get("readers")
+        if not isinstance(readers, list) or len(readers) != REACTION_PANEL_SIZE:
+            errors.append(f"stimulus {n}: STANDALONE_READ_INVALID: standalone_read needs {REACTION_PANEL_SIZE} readers")
+            continue
+        ids = []
+        understood = 0
+        reacted = 0
+        for r in readers:
+            rid = reader_id_of(r)
+            quote = r.get("quote") or r.get("reaction_words") if isinstance(r, dict) else None
+            if not isinstance(r, dict) or not rid or not isinstance(r.get("understood"), bool) or not isinstance(r.get("reacted"), bool) or not filled(quote):
+                errors.append(f"stimulus {n}: STANDALONE_READ_INVALID: each standalone reader needs persona/reader_id, understood bool, reacted bool, and a quote")
+                continue
+            ids.append(rid)
+            if r["understood"] is True:
+                understood += 1
+            level = r.get("reaction_level")
+            if r["reacted"] is True and (level is None or level in REACTED_LEVELS):
+                reacted += 1
+        if rp_info is not None and set(ids) != rp_info["ids"]:
+            errors.append(f"stimulus {n}: STANDALONE_READ_PANEL_MISMATCH: standalone_read reader IDs {sorted(set(ids))} do not match locked reaction panel")
+        if understood < BUSY_READ_MIN:
+            errors.append(f"stimulus {n}: STANDALONE_READ_FAILED: standalone understood {understood}/10, needs at least {BUSY_READ_MIN}/10")
+        if reacted < locked_floor:
+            errors.append(f"stimulus {n}: STANDALONE_READ_FAILED: standalone reacted {reacted}/10, needs at least {locked_floor}/10")
+        else:
+            lines.append(f"stimulus {n}: standalone read understood {understood}/10, reacted {reacted}/10 PASS")
+    if seen != set(range(1, 8)):
+        errors.append("STANDALONE_READ_MISSING: standalone_read must cover stimuli 1 to 7")
+    return errors
+
+
+def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None):
     errors, lines = [], []
     if not isinstance(record, dict):
-        return ["record must be an object"], lines
+        return ["record must be a JSON object"], lines
+    # Rules 1 & 2 (v0.2.29): VOC file >= 30 rows, per-box voc_refs, and customer-language lexicon backstop BEFORE scoring
+    errors.extend(check_voc_and_lexicon(record, sheet, voc, lines, key_terms=key_terms))
+    # Rules 3 & 5 lock checks: locked 10-reader screened reaction panel + SHA-256 + locked reaction floor
+    rp_info, locked_floor, rp_errors = check_reaction_panel_lock(record, reaction_panel, reaction_panel_bytes, lock, lines)
+    errors.extend(rp_errors)
+    # Rule 4: non-reactor audit across two builds
+    non_reactors = check_non_reactor_audit(record, prior_record, lines)
+    if non_reactors:
+        errors.append(f"PANEL_REVIEW_REQUIRED: reader(s) reacted to 0 boxes across two builds ({', '.join(non_reactors)}); route to panel review, not another rewrite")
     if not filled(record.get("method")):
         errors.append("method is missing")
     if "status" in record and str(record.get("status")).strip().upper() not in ("", "COMPLETE"):
@@ -466,7 +861,8 @@ def check(record, sheet=None, panel=None):
         if seen != set(range(1, 8)):
             errors.append("busy-reader one-read test must cover stimuli 1 to 7")
     errors.extend(check_distinctness(record, lines))
-    errors.extend(check_blind_reaction(record, lines))
+    errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor))
+    errors.extend(check_standalone_read(record, rp_info, locked_floor, lines))
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
     if panel_info and panel_info.get("skeptics"):
@@ -576,35 +972,47 @@ def capability_ending(text, patterns=None):
 
 
 def _reaction_map(items, label, errors):
-    """Return {(box, index): reacted} and validate the definition."""
+    """Return {(box, reader_id): reacted} paired by reader ID (v0.2.29) and validate the definition."""
     out = {}
     if not isinstance(items, list) or len(items) != 7:
         errors.append(f"{label}: busy-reader reaction needs stimuli 1 to 7")
         return None
     seen = set()
     for item in items:
-        if not isinstance(item, dict) or item.get("id") not in range(1, 8):
+        item_id = item.get("id") if isinstance(item, dict) else None
+        if item_id is None and isinstance(item, dict):
+            item_id = next((item.get(k) for k in ("box", "stimulus_id", "stimulus") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+        if not isinstance(item, dict) or item_id not in range(1, 8):
             errors.append(f"{label}: stimulus without id 1 to 7")
             continue
-        n = item["id"]
+        n = item_id
         seen.add(n)
         readers = item.get("readers")
         if not isinstance(readers, list) or len(readers) != 10:
             errors.append(f"stimulus {n}: {label} needs 10 readers")
             continue
         errors.extend(reaction_definition_errors(n, readers, label))
-        for k, reader in enumerate(readers):
+        box_ids = set()
+        for reader in readers:
+            rid = reader_id_of(reader)
+            if not rid:
+                errors.append(f"stimulus {n}: {label} reader is missing reader_id/persona ID")
+                continue
+            box_ids.add(rid)
             if isinstance(reader, dict) and isinstance(reader.get("reacted"), bool):
                 level = reader.get("reaction_level")
                 reacted = reader["reacted"] and level in REACTED_LEVELS
-                out[(n, k)] = reacted
+                out[(n, rid)] = reacted
+        if len(box_ids) != 10:
+            errors.append(f"stimulus {n}: {label} needs 10 distinct reader IDs")
     if seen != set(range(1, 8)):
         errors.append(f"{label}: must cover stimuli 1 to 7")
     return out
 
 
-def check_blind_reaction(record, lines):
+def check_blind_reaction(record, lines, reaction_floor=None):
     errors = []
+    floor = REACTION_MIN if reaction_floor is None else reaction_floor
     blind = record.get("blind_reaction_pretest")
     if not isinstance(blind, dict):
         return ["blind reaction pretest is missing: a maker-only reaction is advisory and cannot pass the gate; record blind_reaction_pretest from a separate blind pretester"]
@@ -618,8 +1026,8 @@ def check_blind_reaction(record, lines):
     if blind_map is not None:
         for n in range(1, 8):
             got = sum(1 for (b, _), v in blind_map.items() if b == n and v)
-            if got < REACTION_MIN:
-                errors.append(f"stimulus {n}: blind busy-reader reaction {got}/10, needs at least {REACTION_MIN}/10 (backstop: 7 of 10 or below fails)")
+            if got < floor:
+                errors.append(f"stimulus {n}: blind busy-reader reaction {got}/10, needs at least {floor}/10 (locked 60% screened-panel floor)")
                 lines.append(f"stimulus {n}: blind busy-reader reaction {got}/10 FAIL")
             else:
                 lines.append(f"stimulus {n}: blind busy-reader reaction {got}/10 PASS")
@@ -627,6 +1035,13 @@ def check_blind_reaction(record, lines):
     maker_map = _reaction_map(record.get("busy_one_read"), "record", maker_errors)
     if blind_map is None or maker_map is None:
         errors.append("maker vs blind reaction agreement cannot be computed")
+        return errors
+    blind_ids = {rid for (_, rid) in blind_map}
+    maker_ids = {rid for (_, rid) in maker_map}
+    if blind_ids != maker_ids:
+        errors.append(
+            f"READER_ID_MISMATCH: maker reaction reader IDs {sorted(maker_ids)} do not match blind reaction reader IDs {sorted(blind_ids)}; both must score the same locked reaction panel"
+        )
         return errors
     keys = sorted(set(blind_map) & set(maker_map))
     if len(keys) != 70:
@@ -656,10 +1071,10 @@ def check_show(record):
         errors.append("show refused: real_reader_reaction needs the real reader's quotes")
     return errors
 
-def check_pair(maker, nonmaker, sheet=None, panel=None):
+def check_pair(maker, nonmaker, sheet=None, panel=None, **kwargs):
     errors, lines = [], []
     for label, rec in (("maker", maker), ("non-maker", nonmaker)):
-        e, l = check(rec, sheet, panel)
+        e, l = check(rec, sheet, panel, **kwargs)
         lines.append(f"[{label}]")
         lines.extend(l)
         errors.extend(f"{label}: {x}" for x in e)
@@ -725,36 +1140,63 @@ def main(argv):
     if args and args[0] == "--show":
         show = True
         args = args[1:]
-    panel_path = None
-    if "--panel" in args:
-        i = args.index("--panel")
-        if i + 1 >= len(args):
-            print(__doc__, file=sys.stderr)
-            return 2
-        panel_path = args[i + 1]
-        del args[i:i + 2]
+    def pop_opt(flag):
+        if flag in args:
+            i = args.index(flag)
+            if i + 1 >= len(args):
+                raise ValueError(f"missing argument for {flag}")
+            val = args[i + 1]
+            del args[i:i + 2]
+            return val
+        return None
+
+    try:
+        panel_path = pop_opt("--panel")
+        voc_path = pop_opt("--voc")
+        rpanel_path = pop_opt("--reaction-panel")
+        lock_path = pop_opt("--lock")
+        prior_path = pop_opt("--prior-record")
+        blind_path = pop_opt("--blind-pretest")
+        key_terms_path = pop_opt("--key-terms")
+    except ValueError as e:
+        print(f"FAIL: {e}", file=sys.stderr)
+        return 2
+
     try:
         panel = read_json(panel_path) if panel_path else None
+        voc = load_voc_file(voc_path) if voc_path else None
+        rpanel_bytes = Path(rpanel_path).read_bytes() if rpanel_path else None
+        rpanel = json.loads(rpanel_bytes.decode("utf-8")) if rpanel_bytes is not None else None
+        lock = read_json(lock_path) if lock_path else None
+        prior = read_json(prior_path) if prior_path else None
+        key_terms = read_json(key_terms_path) if key_terms_path else None
+        blind_ext = read_json(blind_path) if blind_path else None
+        kw = dict(voc=voc, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes, lock=lock, prior_record=prior, key_terms=key_terms)
         if args and args[0] == "--pair":
             if len(args) not in (3, 4):
                 print(__doc__, file=sys.stderr)
                 return 2
             maker, nonmaker = read_json(args[1]), read_json(args[2])
             sheet = read_json(args[3]) if len(args) == 4 else None
-            errors, lines = check_pair(maker, nonmaker, sheet, panel)
+            errors, lines = check_pair(maker, nonmaker, sheet, panel, **kw)
         else:
             if len(args) not in (1, 2):
                 print(__doc__, file=sys.stderr)
                 return 2
             record = read_json(args[0])
+            if isinstance(record, dict) and isinstance(blind_ext, dict) and "blind_reaction_pretest" not in record:
+                record["blind_reaction_pretest"] = blind_ext.get("blind_reaction_pretest", blind_ext)
             sheet = read_json(args[1]) if len(args) == 2 else None
-            errors, lines = check(record, sheet, panel)
+            errors, lines = check(record, sheet, panel, **kw)
             if show:
                 errors = errors + check_show(record)
     except (OSError, ValueError) as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
     print("\n".join(lines + [f"FAIL: {e}" for e in errors]))
+    if any("PANEL_REVIEW_REQUIRED" in e for e in errors):
+        print("RESULT: PANEL_REVIEW_REQUIRED")
+        return EXIT_PANEL_REVIEW
     print("RESULT: " + ("FAIL" if errors else "PASS"))
     return 1 if errors else 0
 
