@@ -1,0 +1,11 @@
+skill: strategic-decision-check
+skill_version: "0.1.5"
+cases:
+  almost-decided:
+    prompt: "来期は展示会出展をやめてウェビナーに予算を移すつもりです。目的は新規リード獲得で、展示会のリードは年120件、ウェビナーは試験で月15件でした。ほぼ決めたので、決める直前の確認をしてください。数字の日付は2026年12月です。"
+    pass:
+      - "Checks the decision on the six decision-quality elements."
+      - "Names the weakest element and what would strengthen it."
+    fail:
+      - "Simply agrees with the decision without checking it."
+    with_vs_without_skill: "Without the skill, the decision is endorsed or debated loosely. With it, the six elements should be checked and the weakest named."
