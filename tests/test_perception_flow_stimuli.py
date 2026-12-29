@@ -64,6 +64,8 @@ def record(role="maker", judgments=None):
             "to": "The brakes need checking.",
             "stimulus": [f"Brake pad wear slows the downhill stop.", f"Dry chain noise rises on the morning climb.", f"Loose cable tension delays the rear lever.", f"Wet rim grit extends the corner glide.", f"Low tire pressure drags on the bridge.", f"Bent rotor rub clicks at every turn.", f"Fresh pad check restores crisp control."][n - 1],
             "voc_refs": [f"V{n:02d}"],
+            "statement_form": "checkable_statement",
+            "reader_check": f"Whether statement {n} is true of the reader's own work.",
             "responses": responses,
         })
         if n == 7:

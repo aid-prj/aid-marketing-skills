@@ -51,14 +51,18 @@ An answer that repeats the target wording without showing the reader got there f
 
 Worked examples, generic, for a bicycle shop reader moving from "the brake noise is normal" to "the noise comes from how I brake, so I should change how I brake":
 
-Box: 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」
+Every box is a present-tense statement about the reader's work that the reader can check as true or false. Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story. Before scoring answers, refuse a box that tells a past anecdote or a 今回は ("this time") story, or that does not declare `statement_form: "checkable_statement"` with a `reader_check`.
+
+Non-example: 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」 (*"On the downhill slope, I pulled the brake hard all at once. It squeaked and kept squeaking until I got home."*) fails because it tells a past anecdote.
+
+Box: 「下り坂でブレーキを一気に握ると、鳴る音が家まで続く。」 (*"When you pull the brake hard at once on a downhill slope, the squeak continues all the way home."*)
 
 | Answer | Judgment | Why |
 | --- | --- | --- |
-| 「一気に握ったから鳴ったんだと思う。握り方を変えれば減りそう。」 | reached | Connects the rider's own action to the noise and to a change. |
-| 「下り坂でブレーキが鳴って、家まで鳴り続けた、という話。」 | restated | Retells the scene and stops there. |
-| 「ブレーキの部品が古いだけでしょう。」 | other | Places the cause elsewhere. |
-| 「整備の手順の説明ですね。」 | other | Reads the box as an instruction. |
+| 「一気に握ったから鳴ったんだと思う。握り方を変えれば減りそう。」 (*"I think it squeaked because I pulled hard. Changing how I brake would reduce it."*) | reached | Connects the rider's own action to the noise and to a change. |
+| 「下り坂で一気に握ると、ブレーキの音が家まで続く、という話。」 (*"It's saying that pulling hard on a downhill slope makes the brake noise continue home."*) | restated | Retells the statement and stops there. |
+| 「ブレーキの部品が古いだけでしょう。」 (*"The brake parts are probably just old."*) | other | Places the cause elsewhere. |
+| 「整備の手順の説明ですね。」 (*"This is an explanation of a maintenance procedure."*) | other | Reads the box as an instruction. |
 
 Record the judgment on every response, with the evidence: the part of the answer and the part of the box that decided it.
 

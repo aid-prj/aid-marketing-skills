@@ -2,7 +2,7 @@
 """Check the free-text read-aloud test record for Perception Flow Model stimuli.
 
 Usage:
-  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json] [--voc VOC.csv] [--reaction-panel RPANEL.json] [--lock LOCK.json] [--prior-record PRIOR.json] [--blind-pretest BLIND.json] [--key-terms TERMS.json]
+  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json] [--voc VOC.csv] [--reaction-panel RPANEL.json] [--lock LOCK.json] [--prior-record PRIOR.json] [--blind-pretest BLIND.json] [--key-terms TERMS.json] [--brand-terms BRAND-TERMS.json]
   check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
   check_stimulus_read_aloud.py --form SHEET-DATA.json [--capability-patterns PATTERNS.json]
   check_stimulus_read_aloud.py --show RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
@@ -66,6 +66,7 @@ Each response persona starts with its panel persona id, such as R01.
 judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
 import csv
+import datetime
 import hashlib
 import json
 import sys
@@ -153,6 +154,8 @@ DEFAULT_NARRATION_PATTERNS = [
     ("hook_question", r"(?:ませんか|でしょうか)[。？?]|(?:[？?])$"),
     ("before_after_claim", r"(?:がなくなった|はなくなった|ゼロになった|いらなくなった)"),
     ("en_past_anecdote", r"(?i)\b(?:last week|this time|yesterday|when i tried)\b"),
+    ("past_tense_ending", r"(?:た|でした|ました)(?=[。！!]|\s*$)"),
+    ("en_first_person_past", r"(?i)\b(?:i|we)\s+(?:asked|wrote|tried|did|was|were|had|saw|got|made|sent|checked|fixed|ended)\b"),
 ]
 EMP_COUNT_RE = re.compile(r"(?:従業員\s*(\d{1,6})\s*名|(\d{1,6})\s*(?:employees|staff|people))", re.I)
 EMP_RANGE_RE = re.compile(r"(\d{1,6})\s*(?:to|-|~|〜)\s*(\d{1,6})\s*(?:employees|名)", re.I)
@@ -178,7 +181,7 @@ REACTION_ANCHORS = (
     "that's exactly us", "that's me", "that is me", "surpris", "recognis", "recogniz", "sting",
 )
 # Backstop only. A final clause that states a capability, permission or
-# availability is a likely flat ending. The primary method is a lived moment.
+# availability is a likely flat ending. The primary method is a checkable present-tense statement.
 CAPABILITY_ENDINGS = (
     "できます", "試せます", "出せます", "不要です", "戻りました", "使えます", "頼めます",
     "you can", "can try", "is available", "not needed", "no need",
@@ -355,7 +358,150 @@ def _extract_key_terms(text, configured_terms=None):
     return found
 
 
-def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
+FINAL_CTA_BOX = 7
+CHECKABLE_STATEMENT = "checkable_statement"
+LEGACY_FORM_FIELDS = ("form", "stimulus_form", "writing_form", "writing_method")
+
+
+def _documented(v):
+    if not filled(v):
+        return False
+    t = v.strip()
+    return t.lower() not in ("todo", "tbd", "placeholder", "none", "n/a", "unknown") and not (t.startswith("<") and t.endswith(">"))
+
+
+def _contains_term(text, term):
+    if term.isascii():
+        return bool(re.search(r"(?<![A-Za-z0-9_-])" + re.escape(term) + r"(?![A-Za-z0-9_-])", text, re.I))
+    return term in text
+
+
+def resolve_brand_terms(record, sheet, brand_terms):
+    """Validate a documented brand-term exemption list. Only the final CTA box may use it."""
+    errors, valid, listed = [], [], []
+    raw = brand_terms
+    if raw is None:
+        for src in (record, sheet):
+            if isinstance(src, dict) and src.get("brand_terms") is not None:
+                raw = src.get("brand_terms")
+                break
+    if raw is None:
+        return valid, listed, errors
+    if isinstance(raw, dict):
+        raw = raw.get("brand_terms")
+    if not isinstance(raw, list):
+        return valid, listed, ["BRAND_TERM_EXEMPTION_INVALID [backstop]: brand terms must be a JSON list of entries with term, objective, and source or date"]
+    for i, entry in enumerate(raw, 1):
+        if not isinstance(entry, dict):
+            if filled(entry):
+                listed.append(entry.strip())
+            errors.append(f"BRAND_TERM_EXEMPTION_INVALID [backstop]: brand term entry {i} is undocumented; record term, objective, and source or date")
+            continue
+        term = entry.get("term")
+        if _documented(term):
+            listed.append(term.strip())
+        missing = []
+        if not _documented(term):
+            missing.append("term")
+        if not _documented(entry.get("objective")):
+            missing.append("objective")
+        source = entry.get("source")
+        date = entry.get("date")
+        valid_date = False
+        if _documented(date):
+            try:
+                datetime.date.fromisoformat(date.strip())
+                valid_date = True
+            except ValueError:
+                valid_date = False
+        if not _documented(source) and not valid_date:
+            missing.append("source or date")
+        if missing:
+            errors.append(f"BRAND_TERM_EXEMPTION_INVALID [backstop]: brand term entry {i} ({term if isinstance(term, str) else 'no term'}) is missing: {', '.join(missing)}")
+        else:
+            valid.append(term.strip())
+    return valid, listed, errors
+
+
+def _legacy_declarations(obj, label):
+    errors = []
+    if not isinstance(obj, dict):
+        return errors
+    for key in LEGACY_FORM_FIELDS:
+        if key in obj:
+            val = obj.get(key)
+            if val != CHECKABLE_STATEMENT:
+                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: legacy field {key} declares {val!r}; only checkable_statement is accepted; the retired lived-moment and past-anecdote forms are refused")
+    return errors
+
+
+def check_statement_declarations(record, sheet, candidates=None):
+    """Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story."""
+    errors = []
+    rec_items = record.get("stimuli") if isinstance(record, dict) and isinstance(record.get("stimuli"), list) else []
+    sheet_items = sheet.get("stimuli") if isinstance(sheet, dict) and isinstance(sheet.get("stimuli"), list) else []
+    for label, top in (("record", record), ("sheet", sheet)):
+        if not isinstance(top, dict):
+            continue
+        for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
+            if key in top and top.get(key) != CHECKABLE_STATEMENT:
+                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: {key} declares {top.get(key)!r}; only checkable_statement is accepted")
+        if label == "record" and filled(top.get("method")):
+            m = top["method"].strip().lower().replace("-", "_").replace(" ", "_")
+            if m in ("lived_moment", "lived_or_witnessed_moment", "present_tense_lived_moment", "past_anecdote", "anecdote", "narration"):
+                errors.append(f"record: STIMULUS_NARRATION [backstop]: method declares retired form {top['method']!r}")
+    for n in range(1, 8):
+        ri = next((x for x in rec_items if isinstance(x, dict) and x.get("id") == n), None)
+        si = sheet_items[n - 1] if len(sheet_items) >= n and isinstance(sheet_items[n - 1], dict) else None
+        errors.extend(declaration_errors(n, [ri, si]))
+    pool = candidates
+    if pool is None and isinstance(record, dict):
+        pool = record.get("candidates") or record.get("candidate_pool")
+    if isinstance(pool, dict):
+        pool = pool.get("boxes") or pool.get("stimuli") or pool.get("candidates")
+    if isinstance(pool, list):
+        for idx, box in enumerate(pool, 1):
+            if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                for ci, c in enumerate(box["candidates"], 1):
+                    if not isinstance(c, dict):
+                        continue
+                    label = f"stimulus {box.get('id', idx)} candidate {ci}"
+                    errors.extend(_legacy_declarations(c, label))
+                    if "statement_form" in c and c.get("statement_form") != CHECKABLE_STATEMENT:
+                        errors.append(f"{label}: STIMULUS_NARRATION [backstop]: statement_form declares {c.get('statement_form')!r}; only checkable_statement is accepted")
+                    mech = c.get("mechanism")
+                    if filled(mech) and re.search(r"(?i)lived[ _-]*moment|witnessed[ _-]*moment|anecdote|past[ _-]*tense", mech):
+                        errors.append(f"{label}: STIMULUS_NARRATION [backstop]: mechanism {mech!r} is a retired narration form")
+    return errors
+
+
+def declaration_errors(n, sources):
+    errors = []
+    declarations = []
+    reads = []
+    for src in sources:
+        if not isinstance(src, dict):
+            continue
+        errors.extend(_legacy_declarations(src, f"stimulus {n}"))
+        if "statement_form" in src:
+            declarations.append(("statement_form", src.get("statement_form")))
+        else:
+            for key in LEGACY_FORM_FIELDS:
+                if src.get(key) == CHECKABLE_STATEMENT:
+                    declarations.append((key, src.get(key)))
+        if "reader_check" in src:
+            reads.append(src.get("reader_check"))
+    if not declarations:
+        errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: statement_form is missing; declare checkable_statement")
+    for key, val in declarations:
+        if val != CHECKABLE_STATEMENT:
+            errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: {key} declares {val!r}; only checkable_statement is accepted; the retired lived-moment and past-anecdote forms are refused")
+    if not reads or not all(_documented(x) for x in reads):
+        errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: reader_check must state what the reader can verify as true or false about their own work")
+    return errors
+
+
+def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None, brand_terms=None):
     """Rules 1 & 2 (v0.2.29): sourced VOC >= 30 rows, per-box voc_refs, and customer-language lexicon backstop."""
     errors = []
     rows = voc
@@ -366,6 +512,8 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
         elif isinstance(sheet, dict) and sheet.get("voc") is not None:
             raw = sheet.get("voc")
             rows = raw.get("statements") if isinstance(raw, dict) else raw
+    exempt_brands, listed_brands, brand_errors = resolve_brand_terms(record, sheet, brand_terms)
+    errors.extend(brand_errors)
     if not isinstance(rows, list) or not rows:
         errors.append(
             f"VOC_MISSING: sourced voice-of-customer file is missing; collect at least {VOC_MIN_STATEMENTS} sourced statements before drafting"
@@ -437,7 +585,14 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
             if isinstance(src, dict) and isinstance(src.get("deliberate_paraphrase"), list):
                 paraphrases.update(str(x).strip() for x in src["deliberate_paraphrase"] if filled(x))
         if isinstance(text, str) and text.strip() and all_quotes:
-            terms = _extract_key_terms(text, key_terms)
+            lex_text = text
+            if n == FINAL_CTA_BOX:
+                for bt in sorted(exempt_brands, key=len, reverse=True):
+                    if bt.isascii():
+                        lex_text = re.sub(r"(?<![A-Za-z0-9_-])" + re.escape(bt) + r"(?![A-Za-z0-9_-])", " ", lex_text, flags=re.I)
+                    else:
+                        lex_text = lex_text.replace(bt, " ")
+            terms = _extract_key_terms(lex_text, key_terms)
             missing_terms = []
             for tok in terms:
                 if tok in paraphrases or tok.lower() in {p.lower() for p in paraphrases}:
@@ -448,6 +603,15 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
                 else:
                     if tok not in corpus:
                         missing_terms.append(tok)
+            if n != FINAL_CTA_BOX:
+                for bt in listed_brands:
+                    in_voc = bt.lower() in corpus_lower if bt.isascii() else bt in corpus
+                    if not in_voc and _contains_term(text, bt):
+                        # A brand-term exemption never applies outside the final CTA box,
+                        # even when that box marks the term as a deliberate paraphrase.
+                        shown = bt.lower() if bt.isascii() else bt
+                        if shown.lower() not in {x.lower() for x in missing_terms}:
+                            missing_terms.append(shown)
             if missing_terms:
                 errors.append(
                     f"stimulus {n}: LEXICON_BACKSTOP [backstop]: key term(s) not found in any voice-of-customer statement: {', '.join(missing_terms)}"
@@ -1010,12 +1174,12 @@ def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=
     return errors, lines
 
 
-def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS):
+def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None):
     errors, lines = [], []
     if not isinstance(record, dict):
         return ["record must be a JSON object"], lines
     # Rules 1 & 2 (v0.2.29): VOC file >= 30 rows, per-box voc_refs, and customer-language lexicon backstop BEFORE scoring
-    errors.extend(check_voc_and_lexicon(record, sheet, voc, lines, key_terms=key_terms))
+    errors.extend(check_voc_and_lexicon(record, sheet, voc, lines, key_terms=key_terms, brand_terms=brand_terms))
     # Rules 3 & 5 lock checks: locked 10-reader screened reaction panel + SHA-256 + locked reaction floor
     rp_info, locked_floor, rp_errors = check_reaction_panel_lock(record, reaction_panel, reaction_panel_bytes, lock, lines)
     errors.extend(rp_errors)
@@ -1066,7 +1230,7 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
                 errors.append(f"stimulus {n}: form: {problem}")
             flag = capability_ending(x["stimulus"])
             if flag:
-                errors.append(f"stimulus {n}: capability-ending backstop: final clause ends with {flag}; write the box as a lived or witnessed moment in the reader's own work")
+                errors.append(f"stimulus {n}: capability-ending backstop: final clause ends with {flag}; write the box as a present-tense statement about the reader's work that the reader can check as true or false")
         if filled(x.get("stimulus")) and causal_connectors(x["stimulus"]) and not marked_as_example(x["stimulus"]):
             support = x.get("causal_support")
             evidence = x.get("causal_evidence")
@@ -1248,6 +1412,7 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
         si = sheet_items_for_lint[n - 1] if len(sheet_items_for_lint) >= n and isinstance(sheet_items_for_lint[n - 1], dict) else None
         stim_texts.append((ri.get("stimulus") if ri else None) or (si.get("stimulus") if si else None) or "")
     errors.extend(check_statement_form_narration(stim_texts, narration_patterns=narration_patterns))
+    errors.extend(check_statement_declarations(record, sheet, candidates=candidates))
     errors.extend(check_adjacent_phrase_reuse(stim_texts, jp_min=jp_phrase_min, en_min=en_phrase_min))
     errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor, transitions=transitions))
     errors.extend(check_standalone_read(record, rp_info, locked_floor, lines))
@@ -1513,9 +1678,17 @@ def main(argv):
             print("FAIL: expected a stimuli list")
             return 1
         bad = 0
+        if isinstance(data, dict):
+            for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
+                if key in data and data.get(key) != CHECKABLE_STATEMENT:
+                    print(f"STIMULUS_NARRATION [backstop]: {key} declares {data.get(key)!r}; only checkable_statement is accepted")
+                    bad += 1
         for i, item in enumerate(items, 1):
             text = item.get("stimulus") if isinstance(item, dict) else item
             problems = stimulus_form_errors(text)
+            if isinstance(text, str) and text.strip():
+                problems = problems + [x.split(": ", 1)[1] for x in check_statement_form_narration([text])]
+            problems = problems + [x.split(": ", 1)[1] for x in declaration_errors(i, [item])]
             flag = capability_ending(text, patterns) if isinstance(text, str) else None
             if flag:
                 problems = problems + [f"capability-ending backstop: final clause ends with {flag}"]
@@ -1557,6 +1730,7 @@ def main(argv):
         narration_path = pop_opt("--narration-patterns")
         jp_min_str = pop_opt("--phrase-min-jp")
         en_min_str = pop_opt("--phrase-min-en")
+        brand_terms_path = pop_opt("--brand-terms")
     except ValueError as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
@@ -1576,7 +1750,11 @@ def main(argv):
         narration_patterns = read_json(narration_path) if narration_path else None
         jp_phrase_min = int(jp_min_str) if jp_min_str else JP_PHRASE_MIN_CHARS
         en_phrase_min = int(en_min_str) if en_min_str else EN_PHRASE_MIN_WORDS
+        brand_terms = read_json(brand_terms_path) if brand_terms_path else None
+        if brand_terms_path and not isinstance(brand_terms, (list, dict)):
+            raise ValueError(f"{brand_terms_path}: BRAND_TERM_EXEMPTION_INVALID: brand terms must be a JSON list")
         kw = dict(
+            brand_terms=brand_terms,
             voc=voc, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes, lock=lock,
             prior_record=prior, key_terms=key_terms, candidates=candidates, selection=selection,
             transitions=transitions, narration_patterns=narration_patterns,

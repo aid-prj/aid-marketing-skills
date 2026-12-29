@@ -117,7 +117,7 @@ def build_v030_fixture(tmp: Path, reaction_count: int = 6):
             responses.append(resp)
         it = {
             "id": n, "from": f"Start {n}", "to": f"Next {n}",
-            "stimulus": text, "voc_refs": [f"V{n:02d}"], "responses": responses,
+            "stimulus": text, "voc_refs": [f"V{n:02d}"], "statement_form": "checkable_statement", "reader_check": f"Whether statement {n} is true of the reader's own work.", "responses": responses,
         }
         if n == 7:
             it["action_result"] = text
@@ -202,7 +202,7 @@ def build_v030_fixture(tmp: Path, reaction_count: int = 6):
             "quotes": ["That rework scene is literally my week."],
         },
     }
-    sheet = {"stimuli": [{"stimulus": x["stimulus"], "voc_refs": x["voc_refs"]} for x in items]}
+    sheet = {"stimuli": [{"stimulus": x["stimulus"], "voc_refs": x["voc_refs"], "statement_form": x["statement_form"], "reader_check": x["reader_check"]} for x in items]}
     cand_path = tmp / "candidates.json"
     cand_path.write_text(json.dumps({"boxes": candidates_pool}, ensure_ascii=False, indent=2), encoding="utf-8")
     panel_path = tmp / "shift_panel.json"

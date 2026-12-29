@@ -112,6 +112,8 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
             "to": "Order of asking prevents rework.",
             "stimulus": text,
             "voc_refs": [f"V{n:02d}"],
+            "statement_form": "checkable_statement",
+            "reader_check": f"Whether statement {n} is true of the reader's own work.",
             "responses": responses,
         }
         if n == 7:
@@ -198,7 +200,7 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
             "quotes": ["That rework scene is literally my week."],
         },
     }
-    sheet = {"stimuli": [{"stimulus": x["stimulus"], "voc_refs": x["voc_refs"]} for x in items]}
+    sheet = {"stimuli": [{"stimulus": x["stimulus"], "voc_refs": x["voc_refs"], "statement_form": x["statement_form"], "reader_check": x["reader_check"]} for x in items]}
     panel_path = tmp / "shift_panel.json"
     panel_path.write_text(json.dumps(shift_panel, indent=2), encoding="utf-8")
     rec_path = tmp / "record.json"
