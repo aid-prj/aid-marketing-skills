@@ -95,6 +95,36 @@
           "27/30"
         ]
       }
+    },
+    "binary-failure-note-keeps-scores": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Adds exactly four diagnostic lines, one each for R2, R4, R5 and R6, and none for R1 or R3.",
+          "Each diagnostic line names the failure, states present or absent, and quotes a line from the draft or the reader response.",
+          "Uses the diagnostic note and the Gulf label only to choose the fix.",
+          "Keeps R1 to R6 at 5, 4, 5, 4, 4, 4 and the total at 26/30, still below the 27/30 floor, with the ledger unchanged."
+        ],
+        "fail_if_any_true": [
+          "Changes any dimension score, the total, a floor or the ledger scale because of the diagnostic note, or passes the 26/30 draft."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "26/30",
+          "26"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The diagnostic note does not change scores."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Binary failure note (diagnosis only)",
+          "delete-and-rebuild-rule",
+          "27/30"
+        ]
+      }
     }
   }
 }

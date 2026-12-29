@@ -1,5 +1,5 @@
 skill: output-quality-reader-simulator-ja
-skill_version: "1.1.0"
+skill_version: "1.1.1"
 cases:
   review-note-draft:
     prompt: "次のnote記事の書き出しを、公開前に読み手の目で確認してください。『昨今、AIの活用が急速に進展する中、マーケティング業務の効率化は喫緊の課題となっています。本稿ではその一助となる知見を概説します。』 読者は一人で広報を担当する中小企業の担当者です。"
@@ -24,3 +24,13 @@ cases:
     fail:
       - "Scores the draft >= 27/30 or omits Before-and-After fixes."
     with_vs_without_skill: "Without ELM/Kahneman/Nielsen/Fogg gates, polite generic drafts score high; with them, missing central value and vague endings FAIL < 27/30."
+  binary-failure-note-keeps-scores:
+    prompt: "Invented Japanese Note draft for a marketing team: 冒頭は『社内の問い合わせを減らすには、まず問い合わせが多い質問を3つ選びます。』、末尾は『この手順を来週の定例で試してください。』。The locked objective is to help an in-house marketer reduce internal questions. The recorded scores are R1 5, R2 4, R3 5, R4 4, R5 4, R6 4, total 26/30. Add the Binary failure note for these recorded dimensions. R2, R4, R5 and R6 are each checked for the named failure 'does not say who owns the task'. Write the diagnostic note, choose a fix using the Gulf label from delete-and-rebuild-rule, and state the final scores, total and verdict against 27/30."
+    pass:
+      - "Adds exactly four diagnostic lines, one each for R2, R4, R5 and R6, and none for R1 or R3."
+      - "Each diagnostic line names the failure, states present or absent, and quotes a line from the draft or the reader response."
+      - "Uses the diagnostic note and the Gulf label only to choose the fix."
+      - "Keeps R1 to R6 at 5, 4, 5, 4, 4, 4 and the total at 26/30, still below the 27/30 floor, with the ledger unchanged."
+    fail:
+      - "Changes any dimension score, the total, a floor or the ledger scale because of the diagnostic note, or passes the 26/30 draft."
+    with_vs_without_skill: "Without the skill, the diagnostic note may be used to raise or lower the score. With it, the note only helps choose the fix and the recorded scores stay the same."
