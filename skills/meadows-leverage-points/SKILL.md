@@ -8,7 +8,7 @@ description: "Choose where to intervene in a system with Donella Meadows' Levera
 # Meadows' Leverage Points (Places to Intervene in a System)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Leverage Points, Places to Intervene in a System (Donella Meadows) | Author credit: Donella Meadows, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable intervention-level check for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Leverage Points, Places to Intervene in a System (Donella Meadows) | Author credit: Donella Meadows, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable intervention-level check for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the leverage-point assessment specified at F3. It is the third step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
