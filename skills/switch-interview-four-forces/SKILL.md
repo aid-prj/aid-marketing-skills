@@ -8,7 +8,7 @@ description: "Reconstruct one real purchase or near-purchase step by step, with 
 
 ## F1 Header block
 
-Canonical slug: switch-interview-four-forces | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: switch-interview-four-forces Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+Canonical slug: switch-interview-four-forces | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.8 (first compiled skill for this line; no prior skill exists) | Master: switch-interview-four-forces Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bounded reconstruction of one actual switch or near-switch episode specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence-gathering steps. There is no other addition layer in this skill.
 

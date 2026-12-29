@@ -8,7 +8,7 @@ description: "Look at one owned problem from new viewpoints with William J. J. G
 
 ## F1 Header block
 
-Canonical slug: synectics | Framework: Synectics | Author credit: William J. J. Gordon, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: synectics Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: synectics | Framework: Synectics | Author credit: William J. J. Gordon, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: synectics Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the synectics run record for one problem specified at F3. The Master limits the framework to producing tested viewpoints on one owned problem; it makes no strategy choice, writes no plan, and carries out no solution. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as the excursion and test steps the framework itself calls for. There is no other addition layer in this skill.
 

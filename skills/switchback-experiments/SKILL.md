@@ -7,7 +7,7 @@ version: "0.1.7"
 # Switchback Experiments
 
 ## F1 Header block
-Canonical slug: switchback-experiments | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.5 | Master: switchback-experiments Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: switchback-experiments | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.7 | Master: switchback-experiments Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Switchback Experiments design, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
