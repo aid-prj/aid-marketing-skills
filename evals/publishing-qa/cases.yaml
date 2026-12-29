@@ -1,0 +1,12 @@
+skill: publishing-qa
+skill_version: "0.1.14"
+cases:
+  pre-publish-check:
+    prompt: "明日公開するnote記事の最終チェックをお願いします。本文は添付します。アイキャッチ画像と参考リンクが2つあります。"
+    pass:
+      - "Checks the version, images, links, credits, numbers, and search fields."
+      - "Lists problems found and gives a clear ready or not-ready result."
+    fail:
+      - "Says it is ready without checking links or images."
+      - "Rewrites the article instead of checking it."
+    with_vs_without_skill: "Without the skill, the check is a quick read. With it, each publishing item should be checked and reported."

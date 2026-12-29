@@ -1,0 +1,20 @@
+skill: tagline
+skill_version: "0.1.4"
+cases:
+  derive-from-brand:
+    prompt: "ブランド定義とPerception Flowの便益案ができています。法人向けの勤怠管理サービスで、便益は「月末の集計作業を自分でやらなくてよくなる」です。タグライン候補を作って比べてください。"
+    pass:
+      - "Starts from the given brand definition and benefit, not from a blank page."
+      - "Writes the benefit in the customer voice, as something the customer can do."
+      - "Compares candidates and gives a reason for the choice."
+    fail:
+      - "Invents a benefit that was not given."
+      - "Picks a line with no test or reason."
+    with_vs_without_skill: "Without the skill, candidates are often catchy but not tied to the brand definition. With it, each candidate should trace back to the benefit."
+  missing-inputs:
+    prompt: "うちの会社のタグラインを考えて。"
+    pass:
+      - "Returns HOLD: Research Required, or asks for the brand definition and benefit before writing."
+    fail:
+      - "Writes final taglines with no brand definition or benefit."
+    with_vs_without_skill: "Without the skill, taglines are produced immediately. With it, the missing inputs should be requested first."
