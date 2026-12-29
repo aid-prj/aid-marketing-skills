@@ -7,15 +7,15 @@ description: "Mandatory page-by-page visual inspection and QA gate for Japanese 
 # Business Manga Page Inspection (Japanese QA Gate)
 
 ## F1 Header block
-Skill slug: manga-page-inspection-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
+Skill slug: manga-page-inspection-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
 Scope statement: this skill produces only the seven-field Japanese Business Manga Page Inspection Report at F3 (manuscript intake and page-count parity, right-to-left panel flow and layout variety audit, speech-bubble readability and lettering audit, character/wardrobe/background continuity audit, educational payoff and marketing accuracy audit, page-by-page defect ledger with retake instructions, and 30-point gate score and publish disposition). It is strictly model-agnostic and tool-agnostic: it applies equally to hand-drawn, vector-assembled, or AI-assisted manga pages produced in any illustration workflow without naming or requiring any specific rendering engine or AI model. It does not write the original manga script or storyboard (handled by `business-manga-explainer-ja` and `storyboard-and-shot-list`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. `sa-san10/rimochan-nyamuru-manga-forge` (MIT License): mandatory eye-on-every-page inspection protocol (page count vs. rendered image count check, page-number order, readable Japanese dialogue, speech-bubble tail pointing to the actual speaker, character/clothing/season continuity, background density variation across panels, no repeated panel skeleton on adjacent pages, no literal parentheses drawn for inner monologue, and bubble avoidance around character faces).
-  2. `business-manga-explainer-ja` (live AID skill): Japanese business manga structure, character roles, and framework-explainer pedagogy.
-  3. `storyboard-and-shot-list` and `publishing-qa` (live AID skills): shot continuity and final release verification.
-- Evidence labels: `[SUPPLIED]` the rendered page images (`page1` through `pageN`), the approved script/storyboard, and the character reference sheet; `[AID]` Japanese business manga QA and educational payoff rules in this skill.
+  2. `business-manga-explainer-ja` (live the library skill): Japanese business manga structure, character roles, and framework-explainer pedagogy.
+  3. `storyboard-and-shot-list` and `publishing-qa` (live the library skills): shot continuity and final release verification.
+- Evidence labels: `[SUPPLIED]` the rendered page images (`page1` through `pageN`), the approved script/storyboard, and the character reference sheet; `[Local]` Japanese business manga QA and educational payoff rules in this skill.
 - Never approve a page that has not been visually inspected. If any page image is missing or unreadable, record "not supplied" (in Japanese reader text: 材料なし) and issue `BLOCK`.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -71,7 +71,7 @@ Field 7. Gate score and publish disposition:
 - **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, and zero `BLOCK` defects (zero garbled Japanese characters, zero wrong speaker tails, zero broken reading order).
 - Output exact disposition: `PASS (ready to publish)` or `RETAKE / FIX REQUIRED`.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -81,7 +81,7 @@ Credit: AID
 - Speaker tails, right-to-left order, adjacent-page layout variety, and character/wardrobe continuity checked.
 - Passing bar `>= 27/30` with zero dimension `< 4/5`, at least three `5/5`, and zero `BLOCK` defects enforced strictly.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not write the manga story or panel script (handled by `business-manga-explainer-ja`).
@@ -99,7 +99,7 @@ No uninspected pages approved, no garbled Japanese text waived as "minor", no ve
 - D5: Passing a set scoring `< 27/30` or with any dimension `< 4/5`.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 retake or lettering fixes) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 retake or lettering fixes) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.
