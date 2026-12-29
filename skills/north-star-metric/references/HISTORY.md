@@ -1,0 +1,11 @@
+## Changelog
+
+- v0.1.9 (2026-12-29): Added Canonical Living-Doc Exit Save (`kpi-and-decision-journal.md`) and Load -> Detect Delta -> Versioned Update contract.
+- v0.1 (2026-12-20): first compiled skill for north-star-metric, built from Master v1.0 in the settlement run. The base supplement (value-received gate v0.1) is carried in full in the annex, neither duplicated nor dropped, and its gate is operationalized at Procedure step 6. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
+- v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
+- v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with north-star-metric and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
+- v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after the evidence/gate record and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 the library self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
+---
+
+## Version note (2026-12-27)
+- v0.1.6 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.

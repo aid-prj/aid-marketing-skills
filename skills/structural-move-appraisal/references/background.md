@@ -1,0 +1,5 @@
+## Source pin and evidence labels (F2)
+- **Pinned source**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E; English; no translation used. The exact 19-page reprint PDF the Master pins (IBM-hosted) is (Porter-2008-The-Five-Competitive-Forces-That-Shape-Strategy-HBR.pdf, 420,255 bytes; verified 2026-12-20 by pdfinfo page count and pdftotext read of the title page, reprint number and closing pages - see source-audit-2026-12-20.md).
+- **Locators** use the reprint's printed footer numbers. Printed p.14 is the 15th PDF page; printed pp.11–16 correspond to PDF pages 12–17. Do not confuse these with the magazine edition's page numbers.
+- **Evidence labels**: [A] author statement; [C] author-reported case; [I] analyst inference; [P] provisional or pending source pointer; [Local] the library design or policy. Absent evidence is written “author does not say” (about the source) or “not supplied” (about a case), never filled in.
+- Every sourced rule carries its locator. Verbatim quotations are at most 15 words and are verified against the held PDF before use (Gate 1 record in the sweep log).
