@@ -1,4 +1,4 @@
-# Marketing brief template (marketing-brief v1.1.2)
+# Marketing brief template (marketing-brief v1.2.0)
 
 Copy this file for each brief. Replace every prompt in angle brackets with a decision. Keep each section's objective line, so every section says why it is there.
 
@@ -7,6 +7,7 @@ Copy this file for each brief. Replace every prompt in angle brackets with a dec
 Status: <draft | issued | accepted>
 Version: <n>
 Date: <YYYY-MM-DD>
+Brief contract: transition 1.2
 
 ## 1. Why this brief exists
 Objective of this section: the maker knows the problem the work must solve.
@@ -68,10 +69,23 @@ Issued by: <role>
 Approved by: <role>
 Accepted by: <receiver role>
 Accepted at: <YYYY-MM-DD HH:MM>
+Client sign-off: <client lead role>
+Client signed at: <YYYY-MM-DD>
+Agency sign-off: <agency lead role>
+Agency signed at: <YYYY-MM-DD>
 
 ## Objective cascade
 Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output.
 Parent objective ref: <Perception Flow Model objective ID and version or digest>
+
+## 13. Perception Flow Model transition
+Objective of this section: the maker knows the one perception change this piece must cause, the tone it keeps, and the standard it will be judged by.
+Perception Flow Model transition: <the one transition row this piece serves, by number or by its two states>
+Before perception: <what the audience thinks, feels and does before contact with this piece>
+After perception: <what the audience should think, feel and do after contact>
+Personality tone: <the Brand Holotype Model personality, written as a person, that sets the tone>
+Action standards: <the go or no-go standard agreed before the work is judged, with its measure and bar>
+Unbriefed rework: requests not written in this brief are not added after the proposal; a real change goes through a revised, re-signed brief
 
 ## Change log
 <Each change after issue: date, reason, and whether drafts were rebuilt.>

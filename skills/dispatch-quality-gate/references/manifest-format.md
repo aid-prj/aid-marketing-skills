@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.4)
+# Run manifest format (dispatch-quality-gate v2.5.5)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -102,7 +102,7 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
-## Marketing brief (v2.5.4)
+## Marketing brief (v2.5.5)
 
 | Field | Content | dispatch | show |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 ---
 name: stac-objective-setting
-version: "1.0.0"
+version: "1.1.0"
 description: "Writes and locks a creative output's objective in STAC form (Specific, Testable, Achievable, Consistent), and locks its scoring rubric before drafting. Use before outlining or drafting an article, post, slide deck, carousel, landing page, email, or short line. Returns a locked record, or a HOLD when the objective is genuinely ambiguous."
 ---
 
@@ -21,7 +21,7 @@ description: "Writes and locks a creative output's objective in STAC form (Speci
 - Scoring criteria are not written after the draft.
 
 ## F1 Header block
-Skill slug: stac-objective-setting | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: defining the objective of one creative output in STAC form, and deriving and locking the scoring rubric from it before any drafting.
+Skill slug: stac-objective-setting | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: defining the objective of one creative output in STAC form, and deriving and locking the scoring rubric from it before any drafting.
 
 ## Objective of this skill
 The objective is the most important step of any creative output. Every later judgement, including every quality score and reader test, is only meaningful against what the output was meant to do for its reader. If the objective is vague, scoring becomes a matter of taste and can be bent to fit whatever draft appears. This skill makes the objective specific enough to test, writes the test before drafting, and locks both, so the test is the gate the draft must pass rather than a review at the end.
@@ -37,6 +37,18 @@ The AI-era difference: in the old world you set the goal and hoped, and measurem
 | **T** Testable | The objective can be simulated and tested against every draft before release | How will a simulated target reader show, before release, that the change happened? | Names the test method (which reader simulation or reader test), the observable reader evidence for each scoring dimension, anchored score levels, and the pass bar. A draft that fails the test does not ship. |
 | **A** Achievable | Reachable with what this output and this reader actually have | Can this one output plausibly move this reader that far, with the proof, assets, and space available? | States the reader's starting belief, the proof or assets available, and why the step asked is within reach of one output. A change that needs several touches is split or narrowed. |
 | **C** Consistent | Lines up with the foundation above it | Does this objective follow from the strategy and every layer built on it? | Traces, in order, to Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, and the brief, and names the source and date of each. No contradiction with any layer. |
+
+## Which objective uses SMAC and which uses STAC
+
+Objective: each objective is checked by the rule that fits how it will be judged, so a business result is judged by measurement and a creative draft is judged before release.
+
+| Objective type | Rule | Why |
+|---|---|---|
+| Business objective: a strategy objective, a sales, share, growth or profit objective, or the project objective in the frame of a Perception Flow Model | SMAC: Specific, Measurable, Achievable, Consistent | It is judged after the activity, by measuring the result in the market. The book states business and strategy objectives in SMAC (『ブランディングの文法』, pp. 129 to 130) and the Perception Flow Model project objective in SMAC (p. 247). |
+| Post-launch KPI objective: a Perception Flow Model KPI or a later measure read after release | SMAC | It is judged by measurement after launch, and meeting the KPIs must mean meeting the project objective (p. 284). |
+| Pre-release creative objective: the objective of one article, post, slide deck, carousel, page, email, or short line, judged on the draft before it ships | STAC: Specific, Testable, Achievable, Consistent | It is judged before release, by testing the draft against the target reader. Testable replaces Measurable for this case only. |
+
+Routing: if the objective will be measured in the market after launch, write it in SMAC. If a draft will be tested against it before release, write it in STAC. A STAC creative objective stays Consistent with the SMAC business objective above it; the two rules apply to different objectives and do not replace each other. This skill writes and locks STAC creative objectives. It does not rewrite a SMAC business objective.
 
 ## When to use
 - Before outlining or drafting any creative output: article, social post or thread, carousel, slide deck, landing page, email, offer, tagline, headline, or bio.
