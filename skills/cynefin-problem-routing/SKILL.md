@@ -8,7 +8,7 @@ description: "Classify an incoming business or marketing problem into Clear, Com
 # Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Cynefin Problem Routing (Dave Snowden, Cynefin Framework) | Author credit: David J. Snowden and Mary E. Boone, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable Pre-Stage 0 problem-type classification and routing for any organization, brand, or Japanese corporate in-house marketing team.
+Skill ID: this skill | Skill: Cynefin Problem Routing (Dave Snowden, Cynefin Framework) | Author credit: David J. Snowden and Mary E. Boone, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable Pre-Stage 0 problem-type classification and routing for any organization, brand, or Japanese corporate in-house marketing team.
 Scope statement: this skill produces only the Cynefin domain classification and Pre-Stage 0 routing decision specified at F3. It serves as the Pre-Stage 0 domain-classification gate in Chain 1 (and as a fast-pass confirmation step in Chain 10 when invoked after front-door-triage R1). When invoked from `front-door-triage` R1 with `chain_id: C10` (live crisis or sudden competitive threat), inherit the R1/R2 domain in 1 line and hand off to `incident-fact-base` without re-asking Field 2. Its job is to prevent applying linear cause-and-effect root-cause trees to Complex or Chaotic problems where linear causality does not hold. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

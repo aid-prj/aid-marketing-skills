@@ -7,7 +7,7 @@ description: "Work out how long one group of new customers takes to pay back its
 # Customer Equity (CLV-CAC cohort payback)
 
 ## F1 Header block
-Canonical slug: customer-equity-cohort-payback | Framework: Customer Equity (the customer equity test) | Author credit: Robert C. Blattberg and John Deighton, in the exact credit line at F3 | Skill version: v0.1.3 | Master: customer-equity-cohort-payback Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: customer-equity-cohort-payback | Framework: Customer Equity (the customer equity test) | Author credit: Robert C. Blattberg and John Deighton, in the exact credit line at F3 | Skill version: v0.1.5 | Master: customer-equity-cohort-payback Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field customer equity and cohort payback reading at F3. The plain block at F8 is a chartered explanatory layer: separate container, stated on its face as explanatory and not the Master's framework content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as measurement and checking steps. The cohort payback computation is an AID derivation from the primary's contribution and retention structure, marked as such; the Rust, Zeithaml and Lemon three driver model is excluded, never imported.
 
 ## F2 Source pin
