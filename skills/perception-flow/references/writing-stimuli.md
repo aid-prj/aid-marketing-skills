@@ -54,6 +54,28 @@ Each rule below states the objective it serves. The counts are backstops for tha
 
 Cross-reference: the panel floors and the sequence rule stay in [reader-panel-and-rubric.md](reader-panel-and-rubric.md). This section does not change them.
 
+## Blind reaction pretest (v0.2.28)
+
+Objective: a box makes a busy reader react on one read, through recognition, surprise or tension, the "this is me" response, not just understanding. The pretest that gates the build must predict how blind readers react.
+
+Fix record: this is the third round in which the maker pretest passed boxes that blind readers did not react to. In the latest round the maker scored 9 of 10 on every box, while blind scores were 7, 7, 4, 4, 4, 3 and 3 of 10, with 53 percent agreement on reaction. The maker counted understanding or acceptance (納得, "convinced" or "I see") and reassurance (安心感, "a sense of relief") as reaction. Boxes still ended on capability statements: 試せます ("you can try"), 出せます ("you can produce"), 不要です ("not needed"), 戻りました ("it came back").
+
+Premise change: the reaction gate in 0.2.27 and the earlier maker pretest both assumed that the maker's own pretest can predict reaction. Two fixes that shared that premise failed the same gate. This version changes the premise instead of tightening the threshold again. The maker's own reaction score is advisory only and can never pass the gate.
+
+1. Reaction definition. Objective: count only the response that shows the box touched the reader's own work. Each reaction reader records reaction_level:
+   - 0, flat: no response beyond reading. 「説明として平坦」 ("flat as an explanation"). Not reacted.
+   - 1, understanding, agreement, reassurance or intention to try: 「納得した」 ("I see", acceptance), 「安心感がある」 ("it feels reassuring"), 「試してみたい」 ("I want to try it"). Not reacted.
+   - 2, recognition: 「まさにうちだ」 ("that's exactly us"), 「自分のことだ」 ("that's me"), 「心当たりがある」 ("that rings a bell from my own work"). Reacted.
+   - 3, surprise or tension: 「少し驚いた」 ("I was a little surprised"), 「耳が痛い」 ("that stings"). Reacted.
+   The 0.2.27 reacted flag must follow this definition. If reacted is true but reaction_level is 0 or 1, the record fails. If reacted is true and reaction_words matches only a non-reaction anchor, such as 納得, 安心感 or 試してみたい, and no recognition, surprise or tension anchor, the record fails.
+2. Blind reaction pretest. Objective: the gating score comes from a reader of the boxes who does not know what the maker intended. A separate agent, with no access to the maker's intent or draft history, scores reaction on the final boxes. Record it in blind_reaction_pretest: pretester_role, a role and not a name, such as "blind non-maker reaction pretester"; blindness_attestation with inputs_given "final boxes only", maker_intent_seen false and draft_history_seen false; and busy_one_read for stimuli 1 to 7 with the reaction fields above. The blind score must meet the reaction floor in the Reaction gate (v0.2.27) section. A record without a blind reaction pretest is refused, including a maker-only reaction. Calibration: compare the record's own reaction with the blind reaction, per reader per box, across the 70 slots. If agreement is below 80 percent, the record fails and the checker prints the number. The 80 percent figure is a backstop for the objective that the pretest predicts blind reaction.
+3. Box writing method. Objective: the reader meets a moment from their own work, so recognition can happen on one read. Write each box as a lived or witnessed moment in the reader's own work. Generic examples: the moment the reader stops because internal data cannot be pasted into the tool; the review session whose red-pen corrections end; reusing the same request on next month's work. Show the outcome as something that happened to a person in that moment. Backstop: flag a box whose final clause is a capability or availability statement. The default pattern list is できます ("can do"), 試せます ("you can try"), 出せます ("you can produce"), 不要です ("not needed"), 戻りました ("it came back"), 使えます ("can use"), 頼めます ("can request"), and the English equivalents "you can", "can try", "is available", "not needed" and "no need". The list can be replaced with --capability-patterns PATTERNS.json, a JSON list of strings. A flag means rewrite the box as a moment. Passing the backstop does not show that readers reacted.
+4. Real-reader read before show. Objective: the stimulus bar comes from real readers, so one real reader must react before a lock goes to the owner. Before the lock can go to the owner at the show stage, record real_reader_reaction: reader_kind "real", read_by_role "non-maker", and quotes, the real reader's own words. Check it with --show. A missing real-reader read is refused.
+
+    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --show RECORD.json SHEET-DATA.json --panel PANEL.json
+
+Cross-reference: the reaction floor, adjacent-box distinctness, the action box result and maker-pretest honesty stay in the Reaction gate (v0.2.27) section above.
+
 ## Write the stimulus itself
 
 Start from the locked perception change of that one transition. Ask what single moment, sentence, figure or object would make this reader say the next perception without being told it.

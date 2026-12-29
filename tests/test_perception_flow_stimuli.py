@@ -77,6 +77,7 @@ def record(role="maker", judgments=None):
                     "understood": True,
                     "reaction_words": "That long stop on my own ride surprised me.",
                     "reacted": True,
+                    "reaction_level": 3,
                 }
                 for k in range(1, 11)
             ],
@@ -97,6 +98,20 @@ def record(role="maker", judgments=None):
         "stimuli": items,
         "busy_one_read": busy,
         "adjacent_distinctness": distinct,
+        "blind_reaction_pretest": {
+            "pretester_role": "blind non-maker reaction pretester",
+            "blindness_attestation": {
+                "inputs_given": "final boxes only",
+                "maker_intent_seen": False,
+                "draft_history_seen": False,
+            },
+            "busy_one_read": copy.deepcopy(busy),
+        },
+        "real_reader_reaction": {
+            "reader_kind": "real",
+            "read_by_role": "non-maker",
+            "quotes": ["That is my commute. The stop was longer than usual."],
+        },
     }, sheet
 
 
@@ -270,17 +285,23 @@ class ReactionGateTest(unittest.TestCase):
         r, s = record()
         errors, lines = mod.check(r, s, panel())
         self.assertEqual(errors, [])
-        self.assertIn("stimulus 7: busy-reader reaction 10/10 PASS", lines)
+        self.assertIn("stimulus 7: blind busy-reader reaction 10/10 PASS", lines)
         self.assertIn("stimulus 4: adjacent-box distinctness 10/10 PASS", lines)
 
     def test_reaction_at_seven_of_ten_fails_before_panel_scoring(self):
         # Point 1. Seven reactions is at or below the preregistered bar.
         r, s = record()
+        # v0.2.28: the gating reaction is the blind pretest, not the record's own score.
+        for reader in r["blind_reaction_pretest"]["busy_one_read"][1]["readers"][:3]:
+            reader["reacted"] = False
+            reader["reaction_level"] = 0
+            reader["reaction_words"] = "Accurate, but I read it as a flat report."
         for reader in r["busy_one_read"][1]["readers"][:3]:
             reader["reacted"] = False
+            reader["reaction_level"] = 0
             reader["reaction_words"] = "Accurate, but I read it as a flat report."
         errors = mod.check(r, s, panel())[0]
-        self.assertTrue(any("stimulus 2: busy-reader reaction 7/10" in e for e in errors), errors)
+        self.assertTrue(any("stimulus 2: blind busy-reader reaction 7/10" in e for e in errors), errors)
 
     def test_reaction_without_quoted_words_fails(self):
         r, s = record()
@@ -338,6 +359,84 @@ class ReactionGateTest(unittest.TestCase):
         errors = mod.check(r, s, panel())[0]
         self.assertTrue(any("only restates the invitation" in e for e in errors), errors)
         self.assertTrue(any(e.startswith("sequence R07:") for e in errors), errors)
+
+
+class BlindReactionPretestTest(unittest.TestCase):
+    """v0.2.28. Objective: the pretest that gates the build must predict blind readers' reaction."""
+
+    def test_valid_packet_passes(self):
+        r, s = record()
+        errors, lines = mod.check(r, s, panel())
+        self.assertEqual(errors, [])
+        self.assertIn("maker vs blind reaction agreement 70/70 (100%) PASS", lines)
+        self.assertEqual(mod.check_show(r), [])
+
+    def test_maker_only_reaction_is_refused(self):
+        r, s = record(role="maker")
+        r.pop("blind_reaction_pretest")
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("maker-only reaction is advisory" in e for e in errors), errors)
+
+    def test_agreement_below_80_percent_is_refused(self):
+        # Blind readers do not react on boxes 3 to 7 for readers 1 to 4: 20 of 70 slots disagree.
+        r, s = record()
+        for item in r["blind_reaction_pretest"]["busy_one_read"][2:]:
+            for reader in item["readers"][:4]:
+                reader["reacted"] = False
+                reader["reaction_level"] = 1
+                reader["reaction_words"] = "I understood it, and it made sense."
+        errors, lines = mod.check(r, s, panel())
+        self.assertTrue(any("maker vs blind reaction agreement 50/70 (71%)" in e for e in errors), errors)
+        self.assertIn("maker vs blind reaction agreement 50/70 (71%) FAIL", lines)
+
+    def test_capability_ending_box_is_flagged(self):
+        for text in (
+            "社内の資料を伏せれば、1回だけ試せます。",
+            "Next month, you can reuse the same request.",
+        ):
+            with self.subTest(text=text):
+                r, s = record()
+                r["stimuli"][2]["stimulus"] = text
+                s["stimuli"][2]["stimulus"] = text
+                errors = mod.check(r, s, panel())[0]
+                self.assertTrue(any("stimulus 3: capability-ending backstop" in e for e in errors), errors)
+        self.assertEqual(mod.capability_ending("下り坂で、ブレーキを最後まで一気に握った。"), None)
+
+    def test_non_reaction_quote_is_not_counted_as_reacted(self):
+        for quote in ("不明点を分けてくれるのは安心感がある。", "結果が見えて納得した。", "一度試してみたい。"):
+            with self.subTest(quote=quote):
+                r, s = record()
+                reader = r["blind_reaction_pretest"]["busy_one_read"][4]["readers"][0]
+                reader["reaction_words"] = quote
+                reader["reacted"] = True
+                reader["reaction_level"] = 2
+                errors = mod.check(r, s, panel())[0]
+                self.assertTrue(any("matches only a non-reaction category" in e for e in errors), errors)
+
+    def test_level_one_marked_reacted_fails(self):
+        r, s = record()
+        reader = r["blind_reaction_pretest"]["busy_one_read"][0]["readers"][0]
+        reader["reaction_level"] = 1
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("only levels 2 and 3 count as reacted" in e for e in errors), errors)
+
+    def test_missing_real_reader_read_at_show_is_refused(self):
+        r, s = record()
+        r.pop("real_reader_reaction")
+        self.assertEqual(mod.check(r, s, panel())[0], [])
+        errors = mod.check_show(r)
+        self.assertTrue(any("real-reader reaction read is missing" in e for e in errors), errors)
+
+    def test_real_reader_read_by_maker_at_show_is_refused(self):
+        r, s = record()
+        r["real_reader_reaction"]["read_by_role"] = "maker"
+        self.assertTrue(any("read by a non-maker" in e for e in mod.check_show(r)))
+
+    def test_blindness_attestation_required(self):
+        r, s = record()
+        r["blind_reaction_pretest"]["blindness_attestation"]["draft_history_seen"] = True
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("blindness_attestation" in e for e in errors), errors)
 
 
 if __name__ == "__main__":
