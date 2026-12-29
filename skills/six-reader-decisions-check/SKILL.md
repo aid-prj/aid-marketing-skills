@@ -1,11 +1,25 @@
 ---
 name: six-reader-decisions-check
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: SK-EX-READER-DECISIONS
 description: "Check a post or article against six decisions a reader makes, from stopping to acting, and rewrite what fails. Use before publishing on social media or a blog. Draft."
 ---
 
 # Six Reader Decisions Check and Rewrite
+
+## Objective and Test (STAC)
+
+- **Specific:** Audit one supplied social post or blog article against the six sequential decisions a reader makes (from stopping the scroll to acting) and deliver the exact rewrite (including story rewrite and 4-pass edit where needed) plus the run record under the F3 contract.
+- **Testable:** Output passes when (1) all six reader decisions are evaluated with quoted evidence from the supplied draft, (2) every failing decision receives a concrete rewrite without inventing unbacked claims, (3) F4-F12 rules and no-leakage constraints hold, and (4) a missing draft or missing target reader/action triggers `HOLD` instead of fabricated copy.
+- **Achievable:** Deterministic pre-publish editorial check and rewrite packet (never publishes or posts).
+- **Consistent:** Preserves every existing F1-F12 rule, Section W weekly update, and Procedure verbatim.
+
+## Primary Frameworks
+
+1. **Five Stages of Market Awareness & Reader Progression** - Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* diagnosing where a cold reader drops off between initial attention, problem recognition, and action.
+2. **System 1 Triage vs. System 2 Scrutiny** - Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011. *Governs:* the first-second stop decision (System 1) versus credibility and proof scrutiny (System 2).
+3. **Behavior Model (B = MAP: Motivation, Ability, Prompt)** - BJ Fogg, *Tiny Habits: The Small Changes That Change Everything*, Houghton Mifflin Harcourt, 2019. *Governs:* Decision 6 (acting now) by testing whether the prompt is frictionless and matched to reader motivation.
+4. **When Not to Use:** Do not use as a 10-persona binary conversion gate (route to `cta-achievement-reader-test`) or for full-page web UX audits (route to `web-page-ux-and-trust-simulator-ja`).
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-08. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READER-DECISIONS-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a six-decision check of one post or article, the rewrite the check calls for (including a story rewrite and a 4-pass edit where those decisions fail), and its run record.
 
@@ -109,3 +123,9 @@ This skill sits on social writing practice and on the tools the source names (Wi
 ## Procedure
 
 Order of work: record the piece (Field 1); check it against the six decisions in the source's order, naming the line each verdict rests on (Field 2); rewrite each failed decision, with the story rewrite and the 4-pass edit where decisions (4) and (5) call for them (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Kahneman 2011; Fogg 2019), and `evals/six-reader-decisions-check/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules, Section W, and Procedure verbatim. Retired rules: none.

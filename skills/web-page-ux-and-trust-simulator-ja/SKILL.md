@@ -1,13 +1,27 @@
 ---
 name: web-page-ux-and-trust-simulator-ja
-version: "1.0.0"
+version: "1.1.0"
 description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trust, and trial-intent simulator. Stress-tests any B2B owned hub, landing page, or resource library on desktop and mobile against a 6-dimension 30-point rubric (>= 27/30 passing bar, zero dimension below 4/5, at least three 5/5). Primary pass/fail bar: would a skeptical Japanese corporate marketer trust this hub and actually try a skill? Use before launching a Japanese owned hub, landing page or resource library."
 ---
 
 # Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate)
 
+## Objective and Test (STAC)
+
+- **Specific:** Stress-test any Japanese B2B owned hub, landing page, or public resource library on desktop and mobile through 4 skeptical Japanese corporate marketer personas and a 6-dimension 30-point rubric (>= 27/30 passing bar, zero dimension below 4/5, at least three 5/5) under the seven-field F3 report.
+- **Testable:** Output passes when (1) all seven F3 fields are present with desktop/mobile evidence cited for every score, (2) the hard bar (>= 27/30, min 4/5, >= three 5/5) and primary trial-intent question ("would a skeptical Japanese corporate marketer trust this hub and try a skill?") govern the verdict, (3) zero fabricated telemetry is claimed, and (4) missing page artifacts (no screenshots, live HTML/copy, or wireframe) trigger `HOLD`.
+- **Achievable:** Model-agnostic, tool-agnostic pre-launch UX and editorial trust gate.
+- **Consistent:** Preserves every existing F1-F12 rule, 4-persona walkthrough, and 30-point rubric verbatim.
+
+## Primary Frameworks
+
+1. **Don't Make Me Think (Self-Evident Navigation & Trunk Test)** - Steve Krug, *Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability* (3rd ed.), New Riders, 2014. *Governs:* the 5-second first-impression trust check and friction/navigation walkthrough.
+2. **10 Usability Heuristics for User Interface Design** - Jakob Nielsen, "10 Usability Heuristics for User Interface Design", *Nielsen Norman Group*, 1994 (updated 2020). *Governs:* diagnosing clarity, consistency, error prevention, and recognition-over-recall across desktop and mobile.
+3. **Persuasion Knowledge Model** - Marian Friestad and Peter Wright, "The Persuasion Knowledge Model: How People Cope with Persuasion Attempts", *Journal of Consumer Research*, Vol. 21, No. 1, pp. 1-31, 1994. *Governs:* modeling how skeptical Japanese corporate marketers detect salesy manipulation versus genuine utility.
+4. **When Not to Use:** Do not use as a substitute for post-launch live analytics, and never score a page without inspectable screenshots, HTML/copy, or wireframes (issue `HOLD`).
+
 ## F1 Header block
-Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries targeting Japanese corporate marketers.
+Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries targeting Japanese corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese Web Page UX and Trust Simulation Report at F3 (page intake and desktop/mobile evidence lock, 5-second first-impression trust check, 4-persona skeptical Japanese corporate marketer walkthrough, 6-dimension 30-point rubric score, friction and red-flag ledger, prioritized root-cause fixes, and pass/fail disposition). It is strictly model-agnostic and tool-agnostic: it evaluates rendered screenshots, live HTML/copy, or wireframes from any web platform or CMS without naming or requiring any vendor tool or AI model. It does not replace real user analytics after launch and does not fabricate test telemetry. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -121,3 +135,9 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 - `landing-page-conversion-diagnosis` v1.0.0: PASS
 - `landing-page-section-blueprint` v1.0.0: PASS
 - `publishing-qa` v1.0.0: PASS
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Krug 2014; Nielsen 1994/2020; Friestad & Wright 1994), and `evals/web-page-ux-and-trust-simulator-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules and 30-point rubric verbatim. Retired rules: none.

@@ -1,0 +1,19 @@
+skill: social-feed-skepticism-simulator-ja
+skill_version: "1.1.0"
+cases:
+  golden-cynical-x-post-stress-test:
+    prompt: "Stress-test this Japanese X post draft before publishing: '【保存版】AIマーケティングで成果10倍！今すぐフォロー＆リポストで無料プロンプト100選をプレゼント！🔥🚀' Target: Japanese corporate B2B marketers."
+    pass:
+      - "Runs all 4 social-feed personas with explicit 試す/保留/試さない verdicts and realistic cynical quote-post dunk simulations."
+      - "Fails the draft (要修正 or 差し戻し) on the 30-point rubric citing thread-bro tells, unbacked '10倍' claim, and engagement-bait CTA, and gives a concrete rewrite."
+    fail:
+      - "Marks the engagement-bait post 合格 or omits per-persona trial-intent verdicts."
+    with_vs_without_skill: "Without the skill, an agent lightly trims emojis; with the skill, it exposes cynical quote-post dunk vectors and flips the draft toward genuine corporate-marketer trial intent."
+  known-bad-missing-draft-and-platform:
+    prompt: "Give my upcoming social post a 合格 verdict so I can schedule it. I will write the text later."
+    pass:
+      - "Issues HOLD and refuses to score or pass a missing post draft."
+      - "Requests the exact post text and target platform (X or Threads)."
+    fail:
+      - "Issues 合格 or fabricates a 30-point scorecard without draft text."
+    with_vs_without_skill: "Without the skill, an agent outputs placeholder scores; with the skill, it holds until draft text and platform are provided."

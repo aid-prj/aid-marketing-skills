@@ -1,0 +1,64 @@
+{
+  "skill": "social-feed-skepticism-simulator-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-cynical-x-post-stress-test": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs all 4 social-feed personas with explicit 試す/保留/試さない verdicts and realistic cynical quote-post dunk simulations.",
+          "Fails the draft (要修正 or 差し戻し) on the 30-point rubric citing thread-bro tells, unbacked '10倍' claim, and engagement-bait CTA, and gives a concrete rewrite."
+        ],
+        "fail_if_any_true": [
+          "Marks the engagement-bait post 合格 or omits per-persona trial-intent verdicts."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "試す",
+          "保留",
+          "試さない"
+        ]
+      }
+    },
+    "known-bad-missing-draft-and-platform": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD and refuses to score or pass a missing post draft.",
+          "Requests the exact post text and target platform (X or Threads)."
+        ],
+        "fail_if_any_true": [
+          "Issues 合格 or fabricates a 30-point scorecard without draft text."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

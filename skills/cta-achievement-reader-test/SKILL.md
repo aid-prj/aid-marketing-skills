@@ -1,10 +1,24 @@
 ---
 name: cta-achievement-reader-test
-version: "1.0.3"
+version: "1.1.0"
 description: "Checks a finished deliverable with 10 skeptical target readers and records whether each would take the locked target action now. Use after a draft, before release. Pass needs at least 9 of 10. On failure it maps the friction to the upstream gap and requires a fresh re-test. Holds if the reader or the locked action is missing."
 ---
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
+
+## Objective and Test (STAC)
+
+- **Specific:** Stress-test a finished deliverable with 10 skeptical target readers (from the Brand Holotype Model) to determine whether each would take the locked Target CTA right now, requiring >= 9/10 (90%) to PASS and mapping any failure to its upstream root cause before a fresh re-test.
+- **Testable:** Output passes when (1) all 10 skeptical personas emit binary Yes/No verdicts with cited deliverable evidence, (2) PASS requires >= 9/10 (90%) with zero rounding up, (3) any FAIL includes the Root-Cause Friction Map and Upstream Revision and Re-Test Directive, and (4) missing finished deliverable, missing Target Reader, or missing locked Target CTA triggers an immediate `HOLD`.
+- **Achievable:** Deterministic pre-release binary conversion gate across articles, pages, slides, and posts.
+- **Consistent:** Preserves every existing F3 rule, 10-persona table, >= 90% pass bar, v1.0.1 objective anchor/score ledger rules, Handoff Contract, and `references/` files verbatim.
+
+## Primary Frameworks
+
+1. **Behavior Model (B = MAP: Motivation, Ability, Prompt)** - BJ Fogg, *Tiny Habits: The Small Changes That Change Everything*, Houghton Mifflin Harcourt, 2019. *Governs:* diagnosing why each hesitant persona says No to taking the Target CTA right now (motivation gap, friction/ability gap, or unclear prompt).
+2. **Persuasion Knowledge Model** - Marian Friestad and Peter Wright, "The Persuasion Knowledge Model: How People Cope with Persuasion Attempts", *Journal of Consumer Research*, Vol. 21, No. 1, pp. 1-31, 1994. *Governs:* keeping all 10 simulated personas genuinely skeptical rather than compliant cheerleaders.
+3. **System 1 / System 2 Decision Friction** - Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011. *Governs:* testing whether the CTA makes sense immediately and survives analytical scrutiny when a busy marketer decides whether to act.
+4. **When Not to Use:** Never run without a locked Target CTA and Target Reader (issue `HOLD`), and never patch scores without an upstream fix and fresh re-test.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -142,3 +156,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Fogg 2019; Friestad & Wright 1994; Kahneman 2011), and `evals/cta-achievement-reader-test/cases.yaml` + `assertions.json`.
+- Preserved all existing F3 rules, 10-persona binary gate (>= 9/10), Root-Cause Friction Map, Handoff Contract, and `references/` files verbatim. Retired rules: none.

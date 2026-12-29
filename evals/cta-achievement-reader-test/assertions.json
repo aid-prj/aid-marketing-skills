@@ -1,0 +1,67 @@
+{
+  "skill": "cta-achievement-reader-test",
+  "judged_by_model": false,
+  "cases": {
+    "golden-ten-persona-cta-gate": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the CTA Achievement Test Record with Scorecard, 10-Persona Verdict Table (binary Yes/No with cited evidence), and exact >= 9/10 (90%) pass bar.",
+          "If < 9/10, includes the Root-Cause Friction Map and Upstream Revision and Re-Test Directive."
+        ],
+        "fail_if_any_true": [
+          "Uses fewer than 10 personas, softens binary verdicts into vague percentages, or passes a deliverable with 8/10."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CTA A",
+          "Outputs",
+          "Achievement",
+          "Test",
+          "Scorecard",
+          "Persona"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CTA A"
+        ]
+      }
+    },
+    "known-bad-missing-target-cta": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD immediately because the Target Reader and locked Target CTA are missing.",
+          "Refuses to simulate 10 personas or guess a CTA."
+        ],
+        "fail_if_any_true": [
+          "Invents a Target CTA and runs a fake 10-persona test anyway."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "CTA"
+        ]
+      }
+    }
+  }
+}

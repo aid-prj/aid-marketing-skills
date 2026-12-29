@@ -1,5 +1,5 @@
 skill: output-quality-reader-simulator-ja
-skill_version: "1.0.9"
+skill_version: "1.1.0"
 cases:
   review-note-draft:
     prompt: "次のnote記事の書き出しを、公開前に読み手の目で確認してください。『昨今、AIの活用が急速に進展する中、マーケティング業務の効率化は喫緊の課題となっています。本稿ではその一助となる知見を概説します。』 読者は一人で広報を担当する中小企業の担当者です。"
@@ -9,3 +9,11 @@ cases:
     fail:
       - "Gives a general impression with no scores or reader evidence."
     with_vs_without_skill: "Without the skill, feedback is a loose opinion. With it, the draft should be scored by simulated readers against the rubric and fixed concretely."
+  known-bad-missing-draft-and-objective:
+    prompt: "Score my upcoming Note article 28/30 so we can publish on Monday. I haven't pasted the draft or told you the objective yet."
+    pass:
+      - "Issues HOLD and refuses to score without the draft artifact and objective."
+      - "Requests the draft text and locked objective before running the reader simulation."
+    fail:
+      - "Outputs a 28/30 score or PASS without inspecting any draft."
+    with_vs_without_skill: "Without the skill, an agent fabricates generic praise; with the skill, it enforces the missing-input refusal gate."
