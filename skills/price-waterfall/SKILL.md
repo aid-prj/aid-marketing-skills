@@ -9,7 +9,7 @@ description: "Trace what is really left of the list price after discounts, rebat
 
 - Framework: Price Waterfall (the pocket price waterfall), price-waterfall
 - Authors: Michael V. Marn and Robert L. Rosiello (1992), and Michael V. Marn, Eric V. Roegner and Craig C. Zawada (2003), in the exact form the Master prescribes: Marn and Rosiello『Managing Price, Gaining Profit』(1992年) and Marn, Roegner and Zawada『The Power of Pricing』(2003年)
-- Skill version: v0.1.6
+- Skill version: v0.1.7
 - Master: price-waterfall Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full text of Marn, Roegner and Zawada, "The power of pricing", The McKinsey Quarterly 2003 Number 1, pages 28 to 36, read in full on 2026-12-20, for the waterfall's definition, the three price points, the element catalogue, the band, pocket margin, element governance, and the lighting supplier and tempered glass cases [A]; cross-checked secondary for the 1992 Harvard Business Review article's specifics (the linoleum worked example and its figures, the 1992 leverage figure, the average invoice to pocket drops), from the publisher's article page and catalogue record [SECONDARY], an independent framework summary [SECONDARY], and corroborating summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
