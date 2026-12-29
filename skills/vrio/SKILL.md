@@ -7,7 +7,7 @@ description: "Test whether a strength gives a lasting advantage with Jay B. Barn
 # VRIO (Barney 1995)
 
 ## F1 Header block
-Canonical slug: vrio. Framework: VRIO. Author credit: Jay B. Barney, "Looking Inside for Competitive Advantage", Academy of Management Executive 9(4), 1995, pp. 49-61. Skill version: v0.1.3. Master: vrio Master v1.0 (settled 2026-12-20).
+Canonical slug: vrio. Framework: VRIO. Author credit: Jay B. Barney, "Looking Inside for Competitive Advantage", Academy of Management Executive 9(4), 1995, pp. 49-61. Skill version: v0.1.7. Master: vrio Master v1.0 (settled 2026-12-20).
 
 ## F2 Source pin and evidence discipline
 Pinned source: Barney 1995 as above, held through the prior AID source record for this entry (read in full, 14 PDF pages, article page locators in the Master). Evidence labels: [A] author statements in the pinned article, [C] author cases, [I] interpretation, [P] practitioner or secondary material, [AID] local design choices. Absent evidence is written "not supplied", never filled in. Barney 1991 wording and textbook tables are HOLD and never used. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
