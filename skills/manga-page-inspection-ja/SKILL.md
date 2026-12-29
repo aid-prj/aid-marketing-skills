@@ -19,7 +19,7 @@ Scope statement: this skill produces only the seven-field Japanese Business Mang
 - Never approve a page that has not been visually inspected. If any page image is missing or unreadable, record "not supplied" (in Japanese reader text: 材料なし) and issue `BLOCK`.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the seven fields in exact order. Inspect every rendered page individually before issuing a disposition.
 
 Field 1. Manuscript intake and page-count parity:
@@ -72,7 +72,7 @@ Field 7. Gate score and publish disposition:
 - Output exact disposition: `PASS (ready to publish)` or `RETAKE / FIX REQUIRED`.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every single rendered page (`page1` to `pageN`) was visually opened and checked.

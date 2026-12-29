@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Posit
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Input Inventory and Evidence Lock: list the three upstream positioning outputs (`obviously-awesome-positioning`, `ries-trout-positioning`, `differentiate-or-die`) and the supporting buyer evidence records (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss logs, or interview summaries). Record each item's status (`supplied` or `not supplied`), date, and core decision line verbatim. 1-Upstream + Internal-Option Mode (UX-C2-01): if at least one completed upstream positioning output is supplied alongside one or more explicit internal drafts or rival positioning options, proceed directly with side-by-side reconciliation instead of stopping. Only return upstream when zero positioning options are supplied.
 
 Field 2. Divergence Classification Table: compare the three outputs across five fixed dimensions: (a) Market Category Frame, (b) Competitive Alternative / Rival Leader Named, (c) Target Buyer / Mental Ladder Context, (d) Core Differentiating Idea / Owned Concept, and (e) Proof / Reason to Believe. Classify every difference strictly as:
@@ -55,7 +55,7 @@ Credit line (fixed, verbatim, at the close of every output):
 ### Reader-Facing Japanese Presentation & Field-Sales Translation (UX-C2-03)
 - Lead every Japanese output with a plain-Japanese executive summary (`結論と合意ポイント`) in business Japanese; move English audit codes (`ALIGNED`, `COMPLEMENTARY LAYER`, `GENUINE COLLISION`, `CI1-CI7`) into an optional collapsible audit footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 - **営業本部向け翻訳メモ（3行固定）:** Close the reader-facing summary with a 3-line plain-Japanese talking-point block for field sales: (1) なぜ値引きではなくこの立ち位置で勝てるのか, (2) 競合と比較されたときの1行反論トーク, (3) 次の商談で顧客に確認する1つの質問.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die`, plus all available buyer evidence (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss records).

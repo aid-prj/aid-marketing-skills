@@ -23,7 +23,7 @@ Before producing any final recommendation, diagnosis, or commitment with **PACT 
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 MANDATORY OUTPUT RULES, pact-copy-testing PACT. Every run produces exactly these fields, in this order, for one proposed or completed copy test of one advertising execution or one set of alternative executions:
 Field 1 Test and decision line: the execution or executions to be tested (name or description as given in the case material, or not supplied), the advertising objective the test must serve (copied from the case material, or not supplied), and the decision the test results will be used for (copied from the case material, or not supplied). A test with no stated objective or no stated decision is recorded as such, never supplied by the skill.
 Field 2 Advance agreement line: what was agreed, before the test, about how the results will be used, including any pass mark or decision rule the case material states, or not supplied. An agreement invented after results are known is recorded as no advance agreement.
@@ -32,7 +32,7 @@ Field 4 Overall judgment line: one of sound to use for the stated decision, not 
 Field 5 Break and exclusion line: what breaks if each does-not-meet or not-supplied principle is left unfixed, stated as a concrete risk to this decision, and the exclusions from Master section 13.3 that this run applies, stated as guidance for this case.
 Field 6 Next evidence line: for each does-not-meet or not-supplied principle, the one action that would settle it (what to agree, add, change or check, and who owns it where the case material names an owner), and the owner's open decision, where the audit leaves one, named as the owner's. No sales, recall or persuasion result is promised in any field, and no numeric score, norm or cutoff is produced.
 Credit line, printed exactly, as the last line of every framework output: 出典：PACT（Positioning Advertising Copy Testing、Journal of Advertising、第11巻第4号、1982年、3～29ページ）の9原則に基づく。9原則の内容は二次資料の一致により確認し、原典本文は未保持である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## How to run
 1. Write Field 1 from the case facts only: executions, objective, decision, each or not supplied.

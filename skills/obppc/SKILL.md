@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **OBPPC
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Architecture decision | Type=the decision for this portfolio stated first, per demand space: fill, hold, clear overlap, or leave empty, each with its reason, or HOLD for any space whose occasion or channel evidence is not supplied | Allowed unknowns=HOLD is written per space, never filled in with an invented assignment | Dependencies=whole brief | Next decision=fixes every later field
 [Local] Table=Output specification | Field=Demand space grid | Type=the full grid of occasions by channels, with the total number of demand spaces stated, and every space classified as filled, white space, overlap, no viable demand, or not supplied | Allowed unknowns=a space whose evidence is not supplied is classified not supplied, never guessed | Dependencies=brief facts | Next decision=states what exists before anything is assigned
 [Local] Table=Output specification | Field=Occasion assignment | Type=each occasion stated tightly enough to picture the person, the moment and the pack, with the evidence for that occasion and its state: supplied, provisional, or not supplied | Allowed unknowns=an occasion with no evidence stays provisional or not supplied, never presented as researched | Dependencies=brief | Next decision=stops a category wide label being treated as an occasion
@@ -44,12 +44,12 @@ Before producing any final recommendation, diagnosis, or commitment with **OBPPC
 [Local] Item=Decision trail | Value=Keep the architecture decision first. The occasion is defined tightly or the space is HOLD. A new pack is never costless: its cost side is stated or written not supplied. An overlap is named as a cost, never counted as coverage. Every figure that comes from the secondary record is marked SECONDARY in this framework layer.
 出典行：最後に次の1行をそのまま書く。
 出典：obppc OBPPC（The Coca-Cola Company 起源、Coca-Cola Hellenic、2011）。定義は保持した一次資料（Coca-Cola Hellenic 年次報告書、2011）により、それ以外の要素は二次資料に基づく（SECONDARY）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten fields are produced in the block's order: Architecture decision; Demand space grid; Occasion assignment; Brand assignment; Pack assignment; Price assignment; Channel assignment; Overlap, white space and cost check; Exclusions; Evidence ledger and review trigger; and the credit line as the output's last element of the framework layer, character exact. Where the F3-A trigger holds (the brief's portfolio is a single brand), the small-portfolio form at F3-A replaces the presentation of the Brand, Pack, Price and Channel assignment fields and compresses the Evidence ledger as it specifies; every classification and check is unchanged, and the credit line stays last and character exact.
 
 
 ## F3-A Small-portfolio form (verbatim from the Master, section 2S-A)
-<!-- BEGIN SMALL FORM SPEC -->
+BEGIN SMALL FORM SPEC
 [Local] This form is a library presentation form of the section 2S specification. It changes how the record is presented for a small portfolio; it changes no classification, no check, and no claim of the framework, and it drops nothing section 2S requires.
 Trigger: the portfolio in the brief is a single brand, one brand across every served space. When the trigger holds, the output uses this form. When it does not hold, the full form of section 2S is mandatory and this section does not apply.
 Under this form the output carries, in order:
@@ -62,7 +62,7 @@ Under this form the output carries, in order:
 7. Evidence summary and review trigger (compresses the Evidence ledger and review trigger field of section 2S): every not supplied point from every field, listed once and complete; any inference used in the grid or the table, named as inference where it stands; and the review trigger as section 2S states it: the date or observation that reopens the grid, on a yearly refresh with the money carrying spaces re-read sooner, and the next evidence to gather.
 8. The credit line of section 2S, character exact, as the last element of the framework layer.
 Invariants INV1 to INV6 run unchanged; INV3 is read against the assignment table. INV7 in section 13.1 guards this form and is run whenever this form is used.
-<!-- END SMALL FORM SPEC -->
+END SMALL FORM SPEC
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
 [Local] ID=INV1 | Yes/no question=Is the architecture decision stated first, per demand space, with every space classified and any space whose occasion or channel evidence is missing held as HOLD, never assigned an invented fill? | Failure behavior=hold the space and restate the decision before release

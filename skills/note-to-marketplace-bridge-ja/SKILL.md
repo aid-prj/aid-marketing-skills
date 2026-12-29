@@ -25,7 +25,7 @@ Before drafting a Note-to-Marketplace conversion bridge, verify all four inputs 
 If any required input is missing, stale, or points to an ineligible/Tier-C HOLD offer, stop immediately and return **`HOLD: Research Required`** naming the missing verification or eligibility blocker before writing bridge copy.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order. **ZERO Markdown pipe tables** in any Note-ready copy block.
 
 Field 1. Eligibility, Offer Status, and Voice-Contract Gate:
@@ -61,7 +61,7 @@ Field 7. QA Handoff and Owner Approval Gate:
 - Route the finished bridge block alongside the Note draft to `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `output-quality-reader-simulator-ja` (`>= 27/30`, verifying simulated corporate marketers do NOT flag pushy selling) -> `publishing-qa` -> Owner manual approval.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. All four Required Evidence Inputs verified and dated, and offer confirmed Tier-A eligible (else `HOLD: Research Required`)?

@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Obvio
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の商品またはサービスの名前、決める人の名前と立場、適用を始める日。
@@ -47,7 +47,7 @@ S. 看板用の商品と、数を売る商品：信用や評判をつくる高�
    - 看板用の商品：何のために残すか（信用、話題、ブランドの格）。数で勝負しないなら、そう書く。
    - 数を売る商品：どのお客さん、どの場面で数を売るか。位置づけは、数を売る商品について書く。
    - 看板用の商品を、数を売るために値下げしたり、合わない棚に置いたりしない。看板用の商品をやめるかどうかは、根拠がそろうまで「要確認」とし、決める人に残す。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## Procedure (Master section 7 order)

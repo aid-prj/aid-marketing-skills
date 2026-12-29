@@ -19,7 +19,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Owned
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (channel and owned-asset inventory, dated platform fee and feature check on each candidate's own page, operator time and budget confirmation, and owner platform-policy lookup). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Credit line (required once, placed last in the Field output): `Credit: Library maintainers`
 
 Field 1. Decision intake and operating measure:
@@ -106,7 +106,7 @@ Field 7. Downstream handoff and decision record:
 5. Record every executed skill and version in the deliverable's `Skills Executed` block.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Lock Field 1: decision statement, primary operating measure, audience and constraints, candidates including the status quo, and asset inventory.

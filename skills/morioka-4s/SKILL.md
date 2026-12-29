@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Morio
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の事業または店の名前、検証する戦略案の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Morio
 9. 次に確かめること：「満たさない」と「まだ分からない」の項目ごとに、直す内容または確かめる事実、担当、期限を書く。戦術の案はここに書かない。
 10. 出典行：最後に次の行をそのまま置く。
 出典：森岡毅『USJを劇的に変えた、たった1つの考え方 成功を引き寄せるマーケティング入門』（KADOKAWA、2016年）の「優れた戦略を検証する4つのS」（Selective、Sufficient、Sustainable、Synchronized）。本スキルは二次資料に基づき、原著の逐語引用は含まない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

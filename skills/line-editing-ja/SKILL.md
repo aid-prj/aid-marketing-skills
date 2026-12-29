@@ -7,7 +7,7 @@ description: "Line-edit native Japanese drafts for Japanese corporate readers wi
 # Line Editing (Native Japanese Prose Quality Pack)
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Edit Lock, Use-Case Mode, and Surface Contract:
 - Surface being edited and use-case mode: pick one of (a) `長文解説・記事モード` (long-form Note/blog articles), (b) `ビジネス文書・提案書モード` (proposals, memos, reports), or (c) `短文SNS・投稿モード` (short-form social copy).
 - Active brand voice contract carried (or explicitly marked "not supplied").
@@ -64,7 +64,7 @@ Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) reg
 Field 7. Handoff and Release Readiness: one readiness verdict (`READY FOR FACT-CHECK` / `READY FOR RELEASE GATE` / `RETURN TO WRITER`), the exact remaining `【要確認：書き手の判断】` markers if any, and one sentence stating what this pass did not do (it did not verify factual accuracy, did not rewrite the overall document strategy, and did not publish or schedule anything).
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.3.0、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Lock the surface, use-case mode, and brand voice contract (Field 1).

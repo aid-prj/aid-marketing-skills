@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Morph
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Problem and boundary: the problem in one sentence, in the form of a design or choice to be structured, the case facts it rests on, and what this analysis will not decide, each from the case facts or written not supplied. No parameter work begins before this field is written.
 Field 2 Parameters and values: a table with one row per parameter, 3 to 5 parameters in total. Each row names the parameter as an independent question any solution must answer, states why it does not follow from another parameter, and lists 2 to 4 discrete values that exclude each other inside that parameter, each value named in plain words from the case facts or written not supplied. A parameter that follows from another is merged or removed here, with the reason stated.
 Field 3 Field and raw count: the morphological field restated as the value counts in order, and the raw configuration count as their product, shown as the multiplication itself. No configuration is discussed before this count is written.
@@ -37,7 +37,7 @@ Field 6 Named shortlist: up to 3 surviving configurations, each written as one v
 Field 7 Holds and next evidence: what is unknown, which parameter, value, or pair judgment is weakest, and the one check that would strengthen it. No effectiveness, sales, cost saving, or success claim is made for any configuration in any field.
 Credit line: last, exactly as follows.
 出典：Morphological Analysis（morphological-analysis）は Zwicky「Discovery, Invention, Research Through the Morphological Approach」1969 と Ritchey の General Morphological Analysis の公表資料（Swedish Morphological Society）に基づきます。ただし本スキルは二次資料に基づく再構成であり、原著者の逐語表現ではありません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

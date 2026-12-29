@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field edit record at 
 Pin: Channel Drafting Plan 2026-12-20, Section 5.5 (SK-W13 job) and Section 1 (variant rule), held locally and read first-hand; Natural Japanese Gate (the library operating skill) as discipline mirror only. Labels: [A] plan-held or gate-held, [Local] local design. Absent evidence: "not supplied". Credit the library only; no external author.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Draft and claim inventory: the draft identified by title or first line, and every claim it carries listed with its strength, its numbers, and its commitments exactly as the draft states them, with no claim added, strengthened, weakened, or removed.
 Field 2. Tell inventory and edit log: every AI tell or prose fault found, named by class, with the action taken on it (cut, replaced, or kept) and the reason; a passage with no tell is recorded as no tell found, never edited to justify the pass.
 Field 3. Edited text: the full draft after editing, with every claim, number, and commitment from Field 1 present at the same strength, and no new claim, number, cause, or promise added.
@@ -23,7 +23,7 @@ Field 4. Claim preservation check: each Field 1 claim matched to its wording in 
 Field 5. Flags for the writer: every tempting edit that would change a claim, named with the original wording, the tempting wording, and what the change would do to the claim, left unmade for the writer to decide, or none.
 Field 6. Decision: one decision, ready, ready with flags, or held, with the reason; a draft whose claims cannot be inventoried is held, never edited on a guess.
 Credit line, written exactly as the last line of every output: Source: Library maintainers, Line Editing and AI-Tell Removal, native-English variant, 2026. Credit the library only.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - LE1. Was the claim inventory written before any edit, with strength, numbers, and commitments as drafted?

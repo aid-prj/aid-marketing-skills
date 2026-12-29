@@ -3,7 +3,7 @@ Skill: One-Page Memo (FICC Persuasion Architecture) | Canonical slug: one-page-m
 Scope statement: this skill produces only the ten-field One-Page Memo Record specified at F3 (recipient understanding profile, curiosity-calibrated title, proposal purpose distinct from downstream campaign goals, three-beat problem framing, action-before-result one-phrase solution, concern neutralization inside the tolerable range, making refusal irrational, concrete on-the-spot agreement mechanism, standalone one-page text memo with the Text-First Slide Gate, and Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It replaces generic five-section memo templates with the 2016 FICC persuasion sequence. It does not perform upstream root-problem diagnosis (Chain C1), audit external vendor claims or quotes (Chain C9 `quote-and-proposal-audit`), replace the named decider, or generate slide decks before the one-page text memo is locked. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Recipient understanding profile (提案相手の理解: no universal template):
 - Identify the exact decision-maker (role/title, decision scope, and named roles from `rapid-daci-decision-roles` when available, treated strictly as upstream input).
 - Role mapping: the recipient is the single RAPID Decide or DACI Approver. The Recommender (RAPID) or Driver (DACI) is the proposer. RAPID Agree holders are listed as concurrence parties; their grounds feed the Field 6 concerns.
@@ -97,7 +97,7 @@ Field 10. Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment
   - `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`: list exact missing facts to return to `corporate-marketing-intake` or upstream Chain C1 / Chain C9 stage. A HOLD for missing facts returns the missing-fact list to `corporate-marketing-intake`; the memo resumes when intake Field 6 is READY FOR ROUTING or READY WITH PROVISIONAL GAPS with no memo-blocking gap. Field 1 recipient draws on intake Field 4 named decision owners and approvers; Fields 4, 6, and 7 draw on intake Field 2 baseline figures.
 
 Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; the library Corporate Production Layer v1.0.3 (2026-12-28).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Stop-and-ask and escalation gates
 - Missing recipient profile (no named decider role or criteria): stop and request the decider's role, logical criteria, and key concerns via `corporate-marketing-intake` before finalizing Field 1.

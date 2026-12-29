@@ -62,7 +62,7 @@ Before any QC verdict, run `decision-research-readiness-gate` with this list. If
 Any FAIL means `Revise`; a confidentiality FAIL means `Hold`.
 
 ### 5. Gate G5: Hygiene and platform rules
-- `python3 /workspace/scripts/aid_doc_check.py` (or the equivalent hygiene check available) exits 0 on the deliverable.
+- `python3 scripts/aid_doc_check.py` (or the equivalent hygiene check available) exits 0 on the deliverable.
 - Delivery happens inside the platform talk room; no outside links or contact.
 - Delivery message draft lists file names, sources and dates on public data, the fact / hypothesis / unconfirmed separation, and the free correction terms.
 

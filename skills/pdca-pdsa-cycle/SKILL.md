@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **PDCA 
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：このサイクルで試す変更の名前、試す場所、決める人の名前、サイクルの開始日と終了予定日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **PDCA 
 9. 次のサイクルへの受け渡し：次のサイクルで試すことと、その予測の置き場所、または広げる準備の担当と期限を書く。判断が「やめる」の場合は、代わりに次に試す問いを書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：W. Edwards Deming『The New Economics』（1993年）における学習と改善のためのShewhartサイクル（PDSAサイクル：Plan、Do、Study、Act）、およびLangleyほか『The Improvement Guide』（2009年、第2版）のPDSA運用にもとづく。PDCAはデミング自身がPDSAと区別した、日本側で再構成された別形式である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

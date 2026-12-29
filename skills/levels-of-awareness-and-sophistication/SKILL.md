@@ -30,7 +30,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Five 
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Market and desire basis: the desire or need the case supplies that the message channels, stated in one sentence, with its evidence state (case fact, provisional reading, or not supplied). Copy does not create this desire; where no desire or need is supplied, this item is not supplied and the output is a hold.
 2. Awareness level diagnosis: one of the five levels, named exactly as in the Master (Most Aware; Product Aware; Solution Aware; Problem Aware; Completely Unaware), with the case facts that place the reader there, the facts that rule out the neighbouring levels, and the confidence (settled or provisional). A reader who fits two levels is recorded under the less aware level, with the split named.
 3. Sophistication stage diagnosis: one of the five stages, named exactly as in the Master (Stage 1 First in Market; Stage 2 Enlarged Claim; Stage 3 New Mechanism; Stage 4 Elaborated Mechanism; Stage 5 Identification), with the competing claims and mechanisms the case shows the market has already heard, counted or listed from case facts only, and the confidence (settled or provisional). Where the case supplies no competing claims, this item is provisional.
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Five 
 8. Hold and unresolved line: every item whose evidence is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An output whose awareness level or sophistication stage rests on no case fact is a hold.
 出典行：最後に次の1行をそのまま書く。
 出典：二次資料に基づく要約。Eugene M. Schwartz『Breakthrough Advertising』（1966年、Prentice-Hall刊）の枠組みを、権利者および独立した二次資料の言い換えにより示す。原典からの引用ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
   - INV1: Is the desire or need stated from case facts, with copy channeling it rather than claiming to create it?

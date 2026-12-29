@@ -30,7 +30,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Objec
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Objective statement | Type=the communications objective the budget serves, stated measurably: who it addresses, what change is sought, how much, and by when, exactly as supplied or marked provisional where a part is not supplied | Allowed unknowns=HOLD when no measurable objective is supplied; a part not supplied is written not supplied, never filled in | Dependencies=whole brief | Next decision=fixes every later field; tasks are derived from this field only
 [Local] Table=Output specification | Field=Task list | Type=each specific task needed to achieve the objective, each one traced to the objective it serves, with its quantity, frequency, or duration where the brief supplies one | Allowed unknowns=a task whose need rests on an assumption is marked provisional with the assumption named | Dependencies=objective statement | Next decision=fixes what gets costed; no task with no objective trace is admitted
 [Local] Table=Output specification | Field=Cost table | Type=one line per task: the estimated cost, its basis (a supplied quote, a rate, a past actual, or a provisional estimate marked provisional), quantity times unit cost where the task is bought in units, production and measurement costs included as their own lines, and no cost counted twice | Allowed unknowns=a cost with no evidence is a provisional estimate marked provisional, never a firm figure | Dependencies=task list | Next decision=fixes the total
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Objec
 [Local] Item=Decision trail | Value=Keep the budget total first in substance: objective, then tasks, then costs, then the sum. Every provisional point stays marked provisional in every layer. A gap is named, never absorbed silently.
 出典行：最後に次の1行をそのまま書く。
 出典：objective-and-task-budgeting Objective-and-Task Budgeting（目標と課題による予算編成）。本スキルは二次資料に基づく（SECONDARY）。原典の逐語引用ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in the block's order: Objective statement; Task list; Cost table; Budget total; Affordability reconciliation; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element, character exact.
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)

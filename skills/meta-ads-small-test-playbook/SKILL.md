@@ -61,7 +61,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Meta 
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one test plan and run record with the following fields in this order, followed by the local variant note where it applies, and the credit line as the last line.
 
 Field 1. Intake record. As supplied by the reader or recorded as not supplied: what is sold and where the sale completes (online purchase, or leads); the market or markets (country and language for each); the reader's daily test budget per market, in the reader's own currency and figure; who the single budget owner is (rule 7); and whether purchase tracking is in place (the reader's statement of it, never assumed). No intake, no plan.
@@ -84,7 +84,7 @@ Local variant note (from source 2, outline level, applied only where Field 1 rec
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill Meta広告 小さく試す7つの決めごと」v0.2、2026-12-21。土台はXの実務投稿2件（Joshua @joshiii999、2026-12-11、保存7,374件。Cody Schneider @codyschneider、2026-12-16、保存162件、動画の概要のみ）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

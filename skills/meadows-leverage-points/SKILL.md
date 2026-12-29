@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Meado
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. System and root problem received: the system, its current behaviour, and the root cause or rewritten rule handed over from current-reality-tree and double-loop-learning, with its evidence. If no root problem was diagnosed, say so and route back to current-reality-tree before ranking interventions.
 
 Field 2. Interventions on the table: every fix currently proposed or already tried for this problem, each written as one concrete action.
@@ -58,7 +58,7 @@ Field 6. Stronger intervention: where Field 5 finds a mismatch, the intervention
 Field 7. Stage 0 exit and handoff: the verified root problem and the chosen intervention level, passed to Stage 1 strategy construction, starting with ficc-strategy-quadrant. State that the underlying problem and governing assumption are now verified, or name what remains unverified and hold before the quadrant.
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: Source: Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999); Thinking in Systems: A Primer (Chelsea Green, 2008).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - ML1. Does Field 1 carry the root problem from the earlier Stage 0 steps, or route back when none was diagnosed?

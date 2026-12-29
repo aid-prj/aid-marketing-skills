@@ -25,7 +25,7 @@ Before designing or updating a Note Magazine and hub architecture, verify all fo
 If any required input is missing or older than its recency window, stop immediately and return **`HOLD: Research Required`** naming each missing/stale input and the exact verification check needed before issuing an architecture blueprint.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order. Use zero Markdown pipe tables in any Note-ready copy or template block (render structured inventories for Note strictly as H3 + bullet lists or PNG visual cards).
 
 Field 1. Hub Scope and Inventory Lock:
@@ -66,7 +66,7 @@ Field 7. Days 31 to 90 Evolution Hooks and Publication Hold Handoff:
 - State explicit **Publication Hold**: this skill outputs an architecture blueprint only; Owner approves and executes live Note Magazine creation, pinning, and tag assignment.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. All four Required Evidence Inputs verified and dated within recency rules (or `HOLD: Research Required` issued)?

@@ -19,7 +19,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, or 3 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 or 5 is not supplied, return `HOLD: Research Required` for that input. If input 6 is missing, return `HOLD: Research Required` for verification and adoption. Never invent objectives, evidence, constraints, owner decisions, or test results.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
@@ -113,7 +113,7 @@ Verdict: PASS | FAIL | HOLD: Research Required
 - To skill prose ablation and determinism audit: <verified rule set, or not yet ready>
 ```
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.

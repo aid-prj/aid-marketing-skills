@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Katan
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の事業の名前、市場の名前（どのカテゴリーで戦うか）、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Katan
 9. 需要予測と検証：次の期間の需要の予測値、その根拠にしたデータ、予測が外れた場合に翌週または次の周期でずれの要因を分析する手順を書く。予測は保守的に置くこと、都合のよいデータだけを選んでいないかを点検する行を置くこと。精度の約束は書かない。
 10. 出典行：最後に次の行をそのまま置く。
 出典：森岡毅・今西聖貴『確率思考の戦略論 USJでも実証された数学マーケティングの力』（KADOKAWA、2016年）に基づく数学マーケティング（株式会社刀）。本出力は二次資料に基づく要約であり、著者の原文そのものではない。ライブラリ
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

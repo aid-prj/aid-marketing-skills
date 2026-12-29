@@ -16,7 +16,7 @@ Scope statement: this skill produces only the seven-field Single-Source Repurpos
 - Absent evidence is written "not supplied" (材料なし). Never invent numbers, case details, or quotes that do not appear in `[SOURCE]`.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Source Pin and Canonical Strategy Selection
@@ -78,7 +78,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `receipt-library-curation-and-packaging-ja` (proof library filing), `b2b-newsletter-writing-and-subject-line-ja` (pre-send email gate), `owned-hub-architecture-and-ja-localization` (taxonomy governance).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

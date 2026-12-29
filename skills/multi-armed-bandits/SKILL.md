@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Multi
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Decision and reward: the decision the run serves, the one reward measure with its numerator, denominator and observation window, the run horizon or stopping rule fixed before the run, and why adaptive allocation is used instead of equal allocation (the reward expected to be lost by showing worse arms while learning).
 Field 2. Arms: every arm listed, what differs between arms, what is held the same across arms, and any parameter shared across arms, or "none shared" stated.
 Field 3. Policy: exactly one named policy from the covered set (Thompson sampling, also called randomized probability matching; epsilon-greedy; or an upper confidence bound policy), with its setting (prior for Thompson sampling, epsilon value or schedule for epsilon-greedy, confidence form for the upper confidence bound policy). A purely greedy rule may be named only as a comparator, never as the run policy.
@@ -41,7 +41,7 @@ Field 5. Allocation and update rule: how the next allocation is chosen under the
 Field 6. Reporting quantities: for each arm, units allocated, rewards observed and observed reward rate; the current allocation share per arm; for Thompson sampling, the current probability that each arm is the best; the estimated lost reward so far against always showing the currently best-looking arm, with its unit; or "not yet available" per quantity before the run starts.
 Field 7. Stopping and decision: the stopping state reached or not reached, one decision (adopt a named arm, keep running to the fixed horizon, or stop with no arm adopted), and one sentence on what the run does not show, which always includes that the run gives no significance level and no unbiased effect size for the adopted arm.
 Credit line, written exactly as the last line of every output: 出典：Scott, S. L. (2010) "A modern Bayesian look at the multi-armed bandit", Applied Stochastic Models in Business and Industry 26, pp.639-658、および Russo, D. J. et al. (2018) "A Tutorial on Thompson Sampling", Foundations and Trends in Machine Learning 11(1), pp.1-96 に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The seven fields are produced in the block's order, inside layer ②, and the credit line is the output's last element, character exact.
 
