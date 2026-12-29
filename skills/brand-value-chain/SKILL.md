@@ -10,7 +10,7 @@ description: "Trace how marketing spending becomes brand value with Keller and L
 - Framework ID: brand-value-chain
 - Framework name: Brand Value Chain
 - Author credit: 出典：Keller and Lehmann「Brands and Branding: Research Findings and Future Priorities」（Marketing Science、第25巻第6号、2006年）および Keller and Lehmann（2003年）のブランド・バリュー・チェーンの方法に基づく。
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: brand-value-chain Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
