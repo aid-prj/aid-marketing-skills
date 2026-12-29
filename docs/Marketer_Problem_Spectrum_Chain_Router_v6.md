@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.46 (previous version: 6.0.45)
+**Version:** 6.0.47 (previous version: 6.0.46)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -19,6 +19,22 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, halt, return-
 5. The owner approves once, on the finished result, told which assumption would change it most. Decision and commitment records stay drafts until then.
 
 Unchanged: publishing, sending, spending, price changes, public statements and anything that cannot be undone wait for the owner's yes. No invented quote, number, case or source is presented as fact. The crisis screen, the harm check, legal, consent, privacy and safety limits, and the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` work as written.
+
+## 0S. Show the sheet (v6.0.47; applies to every chain run)
+
+This section wins over every line in this router, its wiring notes and addenda, and the skills it calls that keeps framework work out of sight: plain conclusions only, show the sheet on request, one combined answer, reply length caps, hidden framework or field names, or one visual card per run. Section 0R (no stopping) stays in force: sheets are shown as the chain runs and wait for no approval. Internal codes, check records and skill IDs stay hidden as before.
+
+1. **Sheets.** Before Stage 1, pick the five or six frameworks in the chain whose content would change the result. When the job makes reader-facing work or plans how to reach people, they include the Brand Holotype Model and the Perception Flow Model, whichever chain it is.
+2. **One sheet, then the next.** A stage fills its sheet and writes it out before the next stage's skill is opened. No combined plan from skills read in a batch, and no sheet filled after the plan.
+3. **Each sheet ends with** what was decided, why (the facts and the framework question it rests on) and what was not chosen (including the likely answer without the framework). From the second sheet on, it opens with the earlier decisions it uses.
+4. **Templates.** Brand Holotype Model and Perception Flow Model sheets are drawn without being asked: the skill's own template where code can run; otherwise `skills/brand-holotype/template/chat-sheet.html` and `skills/perception-flow/template/chat-sheet.html` shown as HTML with only the data filled; otherwise every field as tables in template order.
+5. **Result order.** Conclusion, sheets, the plan built from them (each item tagged with its sheet), next actions, how to explain it. Credit lines stay. No disclaimers in reader-facing content.
+6. **Publishing plans (any chain whose result is a content or social plan)** also carry: one story that makes people follow, starting from a frustration the reader knows; two or more recurring series; proof posts (failures and fixes, side-by-side tests, build logs) as the largest share, each claim with evidence; ten or more post kinds each marked keep, reshape, merge or cut; a story line for every long piece; a volume sized for AI drafting and a person checking (start at five or six short posts and one long piece each weekday, lower only with a stated reason); every slot of week one in a table; and the path from reading to using, with review dates and stop rules. The front-door page sets out each item.
+
+7. **Work backwards from success.** Before the first sheet of any chain that makes or plans something, open real examples that worked for a similar offer or reader (at least eight, four or more opened in the run, some from outside the trade), table why each worked, and build kinds, story, series and volume from that table, each tagged with its example. Borrow the reason, never the sentences, titles, numbers or pictures. Later stages that make a line, a name, a page or an ad do the same.
+8. **Post kinds.** A publishing plan goes through every line of `skills/content-type-optimizer/references/content-kinds.md` before choosing, and shows what it kept and cut.
+
+9. **Publishing-plan route (any chain whose result is a content or social plan, Chain 6 included).** Run in this order, each stage working from the one before: (1) study what worked: research-protocol, competitor-ad-creative-research, competitor-review-mining-to-copy; (2) strategy sheets: ficc-strategy-quadrant, category-entry-points, brand-holotype, perception-flow; (3) story and proof: strategic-narrative-and-pr-story, story-spine, case-study-writing; (4) kinds, series, calendar: content-type-optimizer, hero-hub-help, monthly-marketing-calendar, with editorial-narrative-arc-ja, japanese-note-channel, japanese-x-channel, x-hook-and-post-scorer-ja and social-hook-test where they apply; (5) compare with the likely plain-AI plan, redo any stage whose result says the same, and check with insight-first-content-gate, six-reader-decisions-check and social-feed-skepticism-simulator-ja. Where a Japanese-only skill does not fit the person's language, skip it and say so in the working record. Write sheets and plan in the language the person wrote in. The story carries one unfinished goal the reader can follow. At least half of the examples show a reaction number and speak to readers of the same language. Nothing not yet done is written as done. The result ends with a short table of differences from the likely plain-AI plan. Where a routed skill forbids a calendar, blocks without an image file, or asks for unverified marks, this section wins.
 
 ## 0V6. What changed from v5
 
@@ -63,6 +79,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.47 (2026-12-29): Objective: a chain run shows why it decided what it did, so its result differs from a plain AI answer. Added Section 0S: reverse engineering from successful examples, the content-kinds list, five or six framework sheets filled and shown one at a time, each with decision, reason and rejected option; Brand Holotype Model and Perception Flow Model drawn on their templates; and the floor for publishing plans. Retired rules: none.
 - v6.0.46 (2026-12-29): Objective: every chain runs from whatever it is given, even one line, and reaches a finished result without stopping for the requester. Added Section 0R and principle 10, and moved current pins to the patch versions that carry the same rule. Retired rules: none.
 - v6.0.45 (2026-12-29): Objective: current routes use the gate that lets only exact per-post publication approval lines through, while every creative choice still fails. Pinned dispatch-quality-gate v2.5.9 in current routes. Historical changelog entries keep their original versions.
 - v6.0.44 (2026-12-29): Objective: content checks fail closed regardless of language values. Pinned `dispatch-quality-gate` v2.5.8 and `note-long-form-article-ja` v0.8.3 in current routes. Fix record: the previous checks let unknown language values skip the Japanese Note checks. The gate refuses `CONTENT_LANGUAGE_UNKNOWN` and `CONTENT_PLATFORM_MISSING`. Historical changelog entries keep their original versions.
@@ -1344,7 +1361,7 @@ python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.j
 
 If the existing revision limit of the chain is reached, the work stays on hold under that chain's existing hold rule. Other owner gates for publication or approval are unchanged.
 
-### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.46)
+### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.47)
 
 **Objective:** Every reader-facing piece starts from one agreed, objective-linked brief, so its maker aims at the intended change in the reader and its reviewer judges the work against that agreement rather than personal taste.
 **Test:** Before the first outline or draft, `python3 skills/marketing-brief/scripts/check_marketing_brief.py <brief.md>` exits 0 on the accepted brief, the dispatch gate passes, and the brief's parent objective traces back to Strategy.

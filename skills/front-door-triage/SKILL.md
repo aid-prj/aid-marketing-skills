@@ -1,6 +1,6 @@
 ---
 name: front-door-triage
-version: "0.5.12"
+version: "0.5.13"
 description: "Front-door router for marketing problems: screens live crises, classifies the problem type, checks evidence, finds the binding constraint, and routes to one of 21 pre-built chains (C1 to C21) with a complete route record. Use when a marketing problem arrives and the right chain is not yet known."
 ---
 
@@ -19,7 +19,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-**In this skill:** first ask the person one question, "What problem do you want to solve?" (解決したい困りごとは何ですか), even when their first message already hints at it (offer that as the first choice). It is the one stop, and it replaces items 1 and 2 above for this question only. Do not ask it again if the request already arrives with the answer to it from the front-door page. A live crisis is handled at once, without waiting for it. When they answer, route and run the chosen chain through to its exit with no further stops.
+**In this skill:** first ask the person one question, "What problem do you want to solve?" (解決したい困りごとは何ですか), even when their first message already hints at it (offer that as the first choice). It is the one stop, and it replaces items 1 and 2 above for this question only. Do not ask it again if the request already arrives with the answer to it from the front-door page. A live crisis is handled at once, without waiting for it. When they answer, route and run the chosen chain through to its exit with no further stops. While the chain runs, fill and show each framework sheet before the next stage, with what was decided, why, and what was not chosen (Router v6 Section 0S). This wins over the lines here and in `references/rules.md` that limit the output to the route record or keep framework work out of sight.
 
 `INTAKE FIRST` does not stop. Fill the intake yourself from what was given and what you find, pick the best-supported chain (Chain 1 when unsure), say which one, and start it in the same reply. The crisis screen and the harm check still apply; a harm finding is an answer to give, not a missing input.
 

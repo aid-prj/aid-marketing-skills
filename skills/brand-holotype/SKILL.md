@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.22.2"
+version: "1.22.3"
 ---
 
 # Brand Holotype Model (ブランド・ホロタイプ・モデル)
@@ -21,6 +21,10 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** with no strategy or Canonical Quadrant, run those steps first. List the brand tracking, sales and trademark records you do not have as assumed or unchecked, and still write all eight elements. The delivered sheet carries no guess marks.
+
+## Chat sheet (where code cannot run)
+
+This section wins over lines that say to deliver text and report the picture missing, or that block a run without an image file, when the chat can show HTML. Open [template/chat-sheet.html](template/chat-sheet.html) (https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/template/chat-sheet.html), replace only `null` with the sheet data (the same keys as `template/sheet-data.example.json`), change no other line, and show it as one HTML page. It counts as the drawn sheet for this run. It holds the same boxes, order, colours and credit as the locked print template, which stays the one for a saved A4 image. The rules on finished values (no placeholders, no disclaimer marks) apply to its data. When the result is shown inside a chain, add under it what was decided, why, and what was not chosen.
 
 ## Required Evidence Inputs
 

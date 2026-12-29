@@ -1,0 +1,19 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Perception Flow Model</title>
+<style>body{margin:0;background:#fff;color:#111;font:12px/1.55 "Noto Sans JP","Hiragino Sans",sans-serif}main{max-width:1100px;margin:0 auto;padding:16px}h1{font-size:19px;margin:0}small,.n{color:#666;font-size:10.5px}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 16px;border-top:2px solid #111;border-bottom:1px solid #111;padding:8px 0;margin:10px 0}.w{overflow-x:auto}table{border-collapse:separate;border-spacing:4px;width:100%;min-width:760px}th{text-align:left;font-weight:500;border-bottom:1px solid #111}th.r{color:#c62128;border-bottom:2px solid #c62128}td{vertical-align:top;padding:4px 6px}.s{background:#f2f2f2;font-size:13px;white-space:nowrap}.b{border:1px solid #bdbdbd}.p{border:1px solid #111}.x{border:1.5px solid #c62128}.k{border-top:1px solid #bdbdbd}.a{text-align:right;color:#666}</style>
+<main id="m"></main>
+<!-- Chat copy of perception-flow-sheet.html: same columns, 8 states, 7 stimuli standing between them, colours, credit. Replace null below with the sheet data and change nothing else.
+Keys: date, frame{brand,campaign,strategy,area,purpose,objective,target,learning}, states[8 x {behavior,perception}] (現状, 課題認知, 興味, 購入, 第一印象, 使用体験, 愛着, 発信), stimuli[7 x {stimulus,kpi,base,window,media}]. Finished values only, no placeholder or disclaimer marks. -->
+<script id="data" type="application/json">null</script>
+<script>
+const d=JSON.parse(document.getElementById("data").textContent)||{},m=document.getElementById("m");
+const el=(p,t,x,c)=>{const e=p.appendChild(document.createElement(t));if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+el(m,"h1","パーセプションフロー・モデル");el(m,"small","Perception Flow® Model　"+(d.date||""));
+const f=el(m,"div",null,"f"),r=d.frame||{};
+for(const[k,n]of[["brand","ブランド名"],["campaign","キャンペーン名（期間）"],["strategy","戦略"],["area","地域"],["purpose","目的"],["objective","目的（数で）"],["target","対象となる人たち"],["learning","学習の目的"]]){const c=el(f,"div");el(c,"div",n,"n");el(c,"div",r[k]||"—")}
+const t=el(el(m,"div",null,"w"),"table"),hr=el(t,"tr");
+for(const n of["状態","行動","パーセプション（認識）","知覚刺激","KPI（確認指標）","メディア／媒体"])el(hr,"th",n,n=="知覚刺激"?"r":"");
+const S=["現状","課題認知","興味","購入","第一印象","使用体験","愛着","発信"],N="①②③④⑤⑥⑦",A="abcdefgh";
+S.forEach((n,i)=>{const s=(d.states||[])[i]||{},a=el(t,"tr");el(a,"td",n,"s");el(a,"td",(i+1)+". "+(s.behavior||"—"),"b");el(a,"td","("+A[i]+"). "+(s.perception||"—"),"p");el(a,"td");el(a,"td");el(a,"td");
+if(i<7){const q=(d.stimuli||[])[i]||{},z=el(t,"tr");el(z,"td");el(z,"td");el(z,"td","↓ ("+A[i]+")→("+A[i+1]+") ←","a");el(z,"td",N[i]+" "+(q.stimulus||"—"),"x");const k=el(z,"td",q.kpi||"—","k");el(k,"div","分母："+(q.base||"—")+"　期間："+(q.window||"—"),"n");el(z,"td",q.media||"—","k")}});
+el(m,"small","パーセプションフロー・モデル（ver. 5.0 標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Branding : beyond Marketing ブランディングの文法』（宣伝会議、2026年）図表4-1、pp. 166-167");
+</script></html>
