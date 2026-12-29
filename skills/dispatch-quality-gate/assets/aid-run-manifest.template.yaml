@@ -1,4 +1,4 @@
-# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.5)
+# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.6)
 # Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
 # A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
 

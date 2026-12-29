@@ -460,3 +460,7 @@ Full bibliographic entry and page map live in [sources.md](sources.md).
   - **Earned:** press coverage, social posts, everyday word of mouth, peer reviews, **AI advice (`AIのアドバイス`)** and recommendation engines.
   - **Other:** third-party ecosystems, partner channels, events, everyday household routines.
 - **Symphony, not unison (book pp. 297-298):** Treat marketing activities like an orchestra. Each touchpoint plays the distinct melody required for its own transition rather than repeating the exact same message across every channel.
+
+## Recorded panel overrides and reader kinds (v0.3.2)
+- **Objective:** A one-point variation in a simulated panel does not by itself stop a lock that an independent reviewer and a reader read support. A main-panel miss of 1 point or less may be overridden with a `panel_overrides` entry as defined in [writing-stimuli.md](writing-stimuli.md#recorded-panel-overrides-and-reader-kinds-v032), keeping the original scores.
+- **Objective:** Public readers are protected by a human read. Internal work may use a declared fresh-context AI reader proxy; Tier A public work requires a human reader.
