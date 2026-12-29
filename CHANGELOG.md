@@ -13,6 +13,7 @@ This list covers the library as a whole. The newest version is at the top.
 - Scoring and ledger skills now point to the STAC Objective Record: `cta-achievement-reader-test` v1.0.3, `output-quality-reader-simulator-ja` v1.0.9, `slide-quality-review-simulator-ja` v1.0.6, `copywriting-craft-ja` v1.0.2, `output-score-ledger` v1.0.2, and `research-skills-before-iterating-output` v1.0.1.
 - Router v6.0.14 lists `stac-objective-setting` in Section 2.7. `foundation-order-gate` v1.0.1 now names `stac-objective-setting` by slug instead of "planned slug".
 - [perception-flow](./skills/perception-flow/SKILL.md) v0.2.18 writes each perceptual stimulus as the concrete thing the reader meets and gates it with a ten-persona read-aloud test, at least 8 of 10 per stimulus, with a record checker and tests.
+- [perception-flow](./skills/perception-flow/SKILL.md) v0.2.19 adds the stimulus anatomy (visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, shareable thing at later stages) with generic bad and good pairs, and makes the read-aloud checker reject records that are not in the documented free-text format.
 
 ## 0.2.0 - 2026-12-27
 
