@@ -139,8 +139,8 @@ Schema: Router v6 Section 7.1. Each contract names the input artifact, the outpu
 | to_stage | Brand-sheet entry check (this addendum) |
 | input_artifact | Written brand sheet: the brand's written Brand Holotype Model sheet, or an equivalent written brand sheet supplied by the brand owner (current cycle). Also the upstream C5 record that would otherwise enter Stage 4 |
 | output_artifact | Brand Sheet Entry Record: sheet source, four field states (voice, visual identity, do's and don'ts, target), verdict |
-| pass_condition | A written sheet is present, and all four fields are filled. No field is blank, a placeholder, or only an oral description |
-| fail_route | Sheet absent, or any field missing: do not start Stage 4. Follow Contract C5-BS-03 |
+| pass_condition | A written sheet is present, and all four fields are filled. No field is blank, a placeholder, or only an oral description. **Read-aloud entry condition (Router v6.0.23):** Objective: downstream copy and briefs start only from stimuli proven to move the target reader. Entry condition: the read-aloud record exists in the working record (`read-aloud.json`) and matches the sheet, and `check_stimulus_read_aloud.py`, run with both `read-aloud.json` and `sheet-data.json`, exits 0 (at least 8 of 10 target readers pass, separately for each of the 7 stimuli) (Router Section 7.11, PF-RA-03) |
+| fail_route | Sheet absent, or any field missing: do not start Stage 4. Follow Contract C5-BS-03. If the read-aloud check fails: Stop this handoff and return to the perception-flow read-aloud step; discard each failing stimulus and write a new one from its transition, never adding phrases to the old one; test the new stimulus with ten readers before trying the handoff again |
 
 ~~~
 HandoffContract
@@ -157,12 +157,14 @@ HandoffContract
     - verdict: PASS | HOLD: Research Required
   input_required:
     - Written brand sheet (current cycle)
+    - Read-aloud record (read-aloud.json) and current sheet data (sheet-data.json)
     - Upstream C5 record that would enter Stage 4, the Lightweight bridge lock, or the C5-Lite brief
   acceptance_check:
+    - Objective: downstream copy and briefs start only from stimuli proven to move the target reader. Read-aloud record exists, matches the sheet, and check_stimulus_read_aloud.py exits 0 with both files (at least 8 of 10 for each of 7 stimuli); Router Section 7.11 PF-RA-03
     - Written sheet present
     - voice, visual identity, do's and don'ts, and target each filled
     - No blank field, placeholder, or oral description counted as present
-  reject_route: sheet absent or any field missing: HOLD: Research Required, name every missing field, do not start Stage 4
+  reject_route: sheet absent or any field missing: HOLD: Research Required, name every missing field, do not start Stage 4. If the read-aloud check fails: Stop this handoff and return to the perception-flow read-aloud step; discard each failing stimulus and write a new one from its transition, never adding phrases to the old one; test the new stimulus with ten readers before trying the handoff again
   owner_gate: none
 ~~~
 

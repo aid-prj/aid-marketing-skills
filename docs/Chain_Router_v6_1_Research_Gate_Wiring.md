@@ -184,7 +184,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.4 Channel, content, budget, and funnel lists
 
-**C1 Channel and media list** (perception-flow v0.2.16, media-choice-reach-efficiency-effectiveness v0.1.6)
+**C1 Channel and media list** (perception-flow v0.2.19, media-choice-reach-efficiency-effectiveness v0.1.6)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -358,7 +358,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 
 ### Chain 5: Campaign, Creative and Media Execution
 - **G0 before Stage 2, brief (offer and audience framing):** account-planning v0.1.6 as the governing communication brief. List C4.
-- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.2.16. List C1.
+- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.2.19. List C1.
 - **G0 before Stage 7, budget, then media (budget and channel):** objective-and-task-budgeting v0.1.6 (List C3), media-choice-reach-efficiency-effectiveness v0.1.6 (List C1), workflow-media v0.3.4 (List S3).
 - Not gated: creative, production, and the social execution output suite are craft and QC stages.
 
