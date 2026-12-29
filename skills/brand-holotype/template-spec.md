@@ -2,7 +2,7 @@
 
 **Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; library template design governs visual design).
 **Template file:** `template/brand-holotype-sheet.html`
-**Template SHA-256:** `b53c2725f54ecb268f10bbbaf30b8ad0481723d1867bfb463d402b47595d779b`
+**Template SHA-256:** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`
 **Canvas:** A4 landscape `3508 x 2480` px (`842 x 595` pt @ 300 DPI), deterministic HTML-to-PNG via `template/render_sheet.py` (AQ8e).
 
 ## 1. Structure & Content (Faithful to Original Figure)
@@ -39,4 +39,4 @@
 - **Data fields:** `taigi.purpose` (drawn) and `taigi.purpose_shown_because` (not drawn; the working-record reason). Both or neither. A Purpose that repeats Vision, Mission or Value word for word is refused, because it adds nothing those rows do not already say.
 - **Layout:** with Purpose, the rows are Purpose, Vision, Mission, Value, Role, with the row step reduced from 17 to 14 units and the first baseline moved up by 4 units. Type stays 9.5 pt. Without Purpose the layout is pixel-identical to template v1.3. Overflow still refuses rendering.
 - **Mechanical backstop:** `template/render_sheet.py` checks the Purpose fields before the browser starts, and the template repeats the check.
-- **Template SHA-256 (v1.4):** `b53c2725f54ecb268f10bbbaf30b8ad0481723d1867bfb463d402b47595d779b`.
+- **Template SHA-256 (v1.4):** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`.
