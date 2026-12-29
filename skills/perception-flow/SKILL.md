@@ -2,17 +2,17 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.17"
+version: "0.2.18"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.18
 
 ## F1 Header block
 
 - FW ID: perception-flow
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
@@ -41,7 +41,7 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 - Keep internal English audit codes (`INV1-INV7`, `D1-D21`) out of reader-facing Japanese body prose; place verification logs in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.18** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
@@ -190,7 +190,7 @@ How layer ② is delivered (v0.2.6): layer ② is the filled sheet image of Sect
 
 ## F9 Internal self-check gate
 
-Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
+Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and against the read-aloud test with `scripts/check_stimulus_read_aloud.py`, item by item, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate's record lives with the build record, never inside the reader-facing output.
 - Dual-mode terminal output gate (UX-LIB-01): default output inside multi-stage chains and text-only runtimes is a clean, copy-pasteable Japanese Markdown memo/table ready for corporate ringi or slides; an optional PNG visual summary card is rendered and visually verified (readable text, zero clipping/overlap, white background #FFFFFF, #111111 text, single #C62128 red accent) when explicitly requested by the user or at final chain exit in a rendering-capable runtime. Never abort a text-only run because PNG rendering is unavailable.
 - Locked sheet gate (v0.2.6): the PNG was drawn by the locked template of Section T, unchanged, and passed all checks of T5 (seven, and the eighth added in v0.2.7). A picture of the same content drawn any other way fails this gate.
 
@@ -257,7 +257,7 @@ The book's standard form （標準型， 図表2-6) as one landscape page: the �
 | `states[].behavior` | 行動 1. to 8., what the person does | 29 |
 | `states[].perception` | パーセプション (a). to (h)., what the person thinks, in words the person would say. Not the seller's explanation, not a stage name, nothing the person cannot know yet | 46 |
 | `states[].mark` | Removed from the sheet data in v0.2.7 (Section T9). The template refuses a `mark` field. In v0.2.6 this field held `実際` measured or observed, `設計` what the plan wants to happen, or `未確認` not known, with state 1 never `設計` (in English `Actual`, `Design`, `Not assessed`). That distinction stays in the F3 working record only |
-| `stimuli[].stimulus` | ① to ⑦, what the person sees, hears or experiences that makes the change. A channel name alone is refused | 42 |
+| `stimuli[].stimulus` | ① to ⑦, the actual scene, line, sourced figure or artifact the person meets, in the person's own words, tested as in [references/writing-stimuli.md](references/writing-stimuli.md). A description of a kind of stimulus or a channel name alone is refused | 42 |
 | `stimuli[].kpi` | (i). to (vii)., what is counted, with its unit | 26 |
 | `stimuli[].base`, `stimuli[].window` | 分母 （out of whom) and 期間 （over what period) | 12 each |
 | `stimuli[].media` | media／carrier, chosen after the stimulus | 18 |
@@ -319,7 +319,7 @@ Rule 5 record, lines that conflict with this section and are left as written, sc
 1. Pin the scope: the canonical-source boundary, the objective interpreted into marketing-role units (people, counts, usage, not a revenue figure alone), the target, geography, time and learning purpose; collect the actual current evidence. Hold on missing decisive scope (Master section 7, step 1).
 2. Set the anchors first, in the source's design order: current state, then the purchase recognition anchor, then satisfaction, repeat purchase and advocacy motives; fill the middle logically (Master section 7, step 2; S1, satisfaction section).
 3. Write the eight state records of F3: behavior and perception separately, actual versus intended distinct, evidence and owner or uncertainty per state; a state with no evidence is Not assessed, never invented.
-4. For each stimulus ① to ⑦ derive the perception change (letter to letter) first, then the concrete stimulus (any of the 4P), then the carrier chosen for that stimulus, then a construct-valid KPI (numerals (i) to (vii)) and an owner (Master section 7, step 3). A channel label alone in a stimulus field is a failed record.
+4. For each stimulus ① to ⑦ derive the perception change (letter to letter) first, then the concrete stimulus (any of the 4P), then the carrier chosen for that stimulus, then a construct-valid KPI (numerals (i) to (vii)) and an owner (Master section 7, step 3). A channel label alone in a stimulus field is a failed record. Write each stimulus as the concrete thing the reader meets, not a description of it, and run the read-aloud test in [references/writing-stimuli.md](references/writing-stimuli.md): ten simulated target readers, each starting in the from-perception, read only that box; at least 8 of 10 must report the to-perception in their own words. Hold the stimulus and write a new one if it fails.
 5. Complete the terminal State 8 contract of F3: content, recipient, motive, occasion, channel, behavior, KPI, window, method, owner, evidence, uncertainty, each defined or explicitly unknown; outgoing stimulus not applicable; recipient effects scoped as a separate journey.
 6. Check the plan against invariants INV1-INV7 (Master section 6): any no or unknown is repaired or held, with the reversing observation named.
 7. Assemble the output in the F3 order, then the reader layers of F8, then run the F4 self-check in full and the F9 gate. Record the gate result with the build.
@@ -416,6 +416,7 @@ Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the exis
 
 ## Changelog
 
+- v0.2.18 (2026-12-29): Each perceptual stimulus is now the concrete scene, line, sourced figure or artifact the reader meets. Added the read-aloud test (at least 8 of 10 simulated target readers per stimulus), a generic bad and good example, and a checker for the test record. Template v1.4 unchanged.
 - v0.2.17 (2026-12-29): Added the upstream foundation (Brand Holotype Model) to Required Evidence Inputs, so the Perception Flow Model is not designed before the brand definition above it is locked.
 - v0.2.16 (2026-12-29): Added Canonical Living-Doc Exit Save (`pfm-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.2.12 (2026-12-28): named Step 9, Reality check, added on the owner's standing conditional of 2026-12-28 and the non-maker check of the first reality check run. Placed after the flow is drafted and its locked sheet is drawn (Procedure step 8) and before any downstream step consumes the flow; Procedure step 9 and a downstream release line under the completion condition point to it. The step carries the six required changes: part-level verdicts with the summary counting parts; single-source marking of any EXISTS verdict resting on one source; the fourth outcome WEAKENED BY SECONDARY EVIDENCE, counted separately; the aligned sheet as an input, with the gap stated on the record's face when it is not held; the Rakko ledger of record reused and named, never re-measured; and UNTESTABLE AT THIS STAGE for behaviour that cannot exist yet, excluded from the NO SIGNAL FOUND count. It also carries the first run's copy finding: stimulus ① copy is checked against the ledger's short forms. The check record is a working record and puts nothing on the delivered sheet. Locked template v1.4, its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, template-spec.md, the renderer and the renders are unchanged.
