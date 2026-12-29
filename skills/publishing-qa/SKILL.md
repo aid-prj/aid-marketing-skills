@@ -7,17 +7,6 @@ description: "Check one piece just before publishing: right version, images, lin
 
 # Publishing QA and Operations
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The piece about to be published, including its version, images, links, credits, numbers, and search fields.
-
-**Outputs**
-- A ready or not-ready result, with the problems found.
-
-**Failure behaviour**
-- If the body, images, or links cannot be checked, do not call it ready. A queue of scheduled posts goes to scheduled-queue-qa.
-
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC
 Field 1. Piece identity and version completeness: the piece named with its platform, its title, and its version set. Where the plan for the piece requires both language versions, the _JA and _EN versions are each present and each is the current version; a missing version, a stale version standing in for the current one, or a version whose language label does not match its contents is a failed check. Where the plan requires one language only, that requirement is stated and the absent version is recorded as not required, never as missing.
