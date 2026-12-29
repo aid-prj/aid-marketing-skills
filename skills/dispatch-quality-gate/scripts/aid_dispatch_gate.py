@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.2"
+VERSION = "2.5.3"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -1088,6 +1088,94 @@ def check_objective_cascade(rep, m, dtype, root, stage, resolve_fn):
 
 
 
+CODE_RENDER_RE = re.compile(r"code[ _-]?render", re.I)
+DATE_RE = re.compile(r"\b(\d{4}-\d{2}-\d{2})\b")
+
+
+def _single_design_problems(vi, root, resolve_fn, run_day=None):
+    """Return refusal messages for visual_identity.mode single_design.
+
+    Objective: when the owner has decided on one design, the show packet proves
+    that decision with a dated owner record, shows exactly one design, and renders
+    exact type by code, while the full-brief and complete-lockup checks still hold.
+    Only the stylistic-range check is waived.
+    """
+    problems = []
+
+    def _file_ok(path_val):
+        if not path_val or not isinstance(path_val, str):
+            return False
+        rp = resolve_fn(path_val, root)
+        return os.path.isfile(rp) and os.path.getsize(rp) > 0
+
+    # 1. Dated owner record.
+    owner = vi.get("owner_record")
+    if isinstance(owner, str):
+        owner = {"path": owner}
+    if not isinstance(owner, dict) or not _file_ok(owner.get("path")):
+        problems.append("[VI_SINGLE_DESIGN_INVALID] single_design mode requires a dated owner record on disk (visual_identity.owner_record.path).")
+    else:
+        text = Path(resolve_fn(owner.get("path"), root)).read_text(encoding="utf-8", errors="replace")
+        declared = str(owner.get("date") or "").strip()
+        found = DATE_RE.findall(declared) if declared else DATE_RE.findall(text)
+        valid = []
+        for d in found:
+            try:
+                valid.append(dt.date.fromisoformat(d))
+            except ValueError:
+                pass
+        if not valid:
+            problems.append("[VI_SINGLE_DESIGN_INVALID] single_design owner record must carry a date (YYYY-MM-DD) in visual_identity.owner_record.date or in the record file.")
+        else:
+            limit = run_day or dt.datetime.now(JST).date()
+            late = [d for d in valid if d > limit]
+            if late:
+                problems.append("[VI_SINGLE_DESIGN_INVALID] single_design owner record is dated %s, after the run date %s." % (late[0].isoformat(), limit.isoformat()))
+            if declared and declared not in text:
+                problems.append("[VI_SINGLE_DESIGN_INVALID] visual_identity.owner_record.date (%s) is not written in the owner record file." % declared)
+
+    # 2. Exactly one design.
+    count = vi.get("design_count")
+    designs = vi.get("designs")
+    n = None
+    if count is not None:
+        try:
+            n = int(count)
+        except (TypeError, ValueError):
+            n = None
+        if isinstance(count, bool):
+            n = None
+    elif isinstance(designs, list):
+        n = len(designs)
+    if n != 1:
+        problems.append("[VI_SINGLE_DESIGN_INVALID] single_design mode requires exactly one design (visual_identity.design_count: 1, or a designs list with one entry; got %r)." % (count if count is not None else designs))
+    elif isinstance(designs, list) and len(designs) != 1:
+        problems.append("[VI_SINGLE_DESIGN_INVALID] single_design mode lists %d designs; exactly one is required." % len(designs))
+
+    # 3. Exact type rendered by code.
+    rt = vi.get("routing") if isinstance(vi.get("routing"), dict) else {}
+    img_cls = rt.get("image_class").strip() if isinstance(rt.get("image_class"), str) else ""
+    if img_cls != "exact_type":
+        problems.append("[VI_SINGLE_DESIGN_INVALID] single_design mode requires visual_identity.routing.image_class exact_type (got %r)." % img_cls)
+    else:
+        cfg_path = rt.get("routing_config_path")
+        tool = ""
+        if _file_ok(cfg_path):
+            try:
+                cfg = json.loads(Path(resolve_fn(cfg_path, root)).read_text(encoding="utf-8"))
+                entry = (cfg.get("routes") or {}).get("exact_type") if isinstance(cfg, dict) else None
+                if isinstance(entry, dict) and isinstance(entry.get("tool"), str):
+                    tool = entry.get("tool").strip()
+            except (OSError, UnicodeError, ValueError):
+                tool = ""
+        if tool and not CODE_RENDER_RE.search(tool):
+            problems.append("[VI_SINGLE_DESIGN_INVALID] single_design mode requires the exact_type route to be code rendering (routing config tool is %r)." % tool)
+        rendering = rt.get("rendering")
+        if rendering is not None and not CODE_RENDER_RE.search(str(rendering)):
+            problems.append("[VI_SINGLE_DESIGN_INVALID] single_design mode requires code rendering (visual_identity.routing.rendering is %r)." % rendering)
+    return problems
+
+
 def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
     """Enforce visual-identity option-generation show-packet checks (v2.3.0).
 
@@ -1154,11 +1242,19 @@ def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
         if missing_brief_assets:
             rep.fail("visual_identity", "[VI_FRAGMENT_ONLY] Full-brief record must confirm real assets were handed to the generator (%s)." % ", ".join(missing_brief_assets))
 
-    # 3. Pre-scoring stylistic-range check
+    # 3. Pre-scoring stylistic-range check.
+    # single_design mode waives this check only (see _single_design_problems).
+    mode = vi.get("mode")
+    mode_text = mode.strip() if isinstance(mode, str) else ("" if mode is None else str(mode))
+    single_design = mode_text == "single_design"
+    if mode_text and mode_text not in ("single_design", "range"):
+        rep.fail("visual_identity", "[VI_SINGLE_DESIGN_INVALID] visual_identity.mode must be 'range' (default) or 'single_design' (got %r)." % mode)
     rc = vi.get("range_check")
     if isinstance(rc, str):
         rc = {"path": rc}
-    if not isinstance(rc, dict) or not _file_ok(rc.get("path")):
+    if single_design:
+        pass
+    elif not isinstance(rc, dict) or not _file_ok(rc.get("path")):
         rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Visual-identity show packet is missing a non-empty pre-scoring range check record on disk (visual_identity.range_check.path).")
     else:
         if rc.get("checked_before_scoring") is not True:
@@ -1238,6 +1334,20 @@ def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
                 rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Tool used (%s) does not match the project routing config tool (%s) for image class '%s'." % (used, routed, img_cls))
             if rt.get("routed_tool") is not None and _text(rt.get("routed_tool")).lower() != routed.lower():
                 rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Manifest routed_tool (%s) does not match the project routing config tool (%s) for image class '%s'." % (rt.get("routed_tool"), routed, img_cls))
+
+    # 6. single_design mode: dated owner record, exactly one design, exact type by code rendering.
+    if single_design:
+        run_day = None
+        fnd = m.get("foundation")
+        if isinstance(fnd, dict) and fnd.get("checked_at"):
+            mm = DATE_RE.search(str(fnd.get("checked_at")))
+            if mm:
+                try:
+                    run_day = dt.date.fromisoformat(mm.group(1))
+                except ValueError:
+                    run_day = None
+        for msg in _single_design_problems(vi, root, resolve_fn, run_day):
+            rep.fail("visual_identity", msg)
 
 
 def check_owner_questions(rep, m, root, packets=()):

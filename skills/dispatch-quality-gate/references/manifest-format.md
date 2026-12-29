@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.2)
+# Run manifest format (dispatch-quality-gate v2.5.3)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -102,7 +102,7 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
-## Marketing brief (v2.5.2)
+## Marketing brief (v2.5.3)
 
 | Field | Content | dispatch | show |
 |---|---|---|---|
@@ -122,6 +122,18 @@ Deliverables of type `visual_identity` (or any visual manifest declaring a `visu
 - `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, `distinct_directions_count >= 3`, `distinct_axes` with at least 2 axes, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`).
 - `visual_identity.complete_lockup_evidence`: `path` (non-empty file on disk), `all_options_complete: true`, and empty `missing_assets` (refusal code `VI_INCOMPLETE_LOCKUP`).
 - `visual_identity.routing`: required `routing_config_path`, `image_class`, and `tool_used`; optional `routed_tool` (refusal code `VI_UNROUTED_TOOL`).
+
+### Single-design mode (v2.5.3)
+
+Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold.
+
+Set `visual_identity.mode: single_design` (the default is `range`). The mode requires:
+
+- `visual_identity.owner_record`: `path` to a non-empty owner decision record on disk that carries a date (`YYYY-MM-DD`), or `date` declared in the manifest and written in that record. The date must not be after the run date (`foundation.checked_at` date when recorded, else today).
+- Exactly one design: `visual_identity.design_count: 1`, or `visual_identity.designs` with one entry.
+- `visual_identity.routing.image_class: exact_type`, and the project routing config route `routes.exact_type.tool` must be code rendering.
+
+`single_design` waives `visual_identity.range_check` only. `research_record`, `full_brief_record`, `complete_lockup_evidence`, and the routed-tool check still apply. Any failed single-design requirement, or an unknown `mode`, is refused with `VI_SINGLE_DESIGN_INVALID`.
 
 ### Project image routing config
 

@@ -1,4 +1,4 @@
-# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.2)
+# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.3)
 # Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
 # A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
 
@@ -156,6 +156,10 @@ output_type:
 #     path: records/vi_complete_lockups.md
 #     all_options_complete: true
 #     missing_assets: []
+#   mode: range  # optional; single_design needs a dated owner_record, exactly one design, and image_class exact_type by code rendering; waives range_check only
+#   owner_record:
+#     path: records/vi_owner_record.md  # single_design only; the record carries a date (YYYY-MM-DD)
+#   design_count: 1  # single_design only; exactly one design
 #   routing:
 #     routing_config_path: config/image-routing.json  # required; gate reads routes.<image_class>.tool
 #     image_class: non_photographic

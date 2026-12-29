@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.32 pins [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.3. Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold. `visual_identity.mode: single_design` waives the stylistic-range check only.
+
 - Router v6.0.31 pins [marketing-brief](./skills/marketing-brief/SKILL.md) v1.1.2 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.2. The strategy record value stops at the next field label, a brief with no labelled strategy line fails `UPSTREAM_LOCK_UNVERSIONED`, and a cascade waiver dated after the run date fails `CASCADE_WAIVER_FUTURE_DATED`.
 
 - Router v6.0.30 keeps [marketing-brief](./skills/marketing-brief/SKILL.md) v1.1.1 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.1 as the per-piece brief and gate. The strategy lock is compared only with the brief's strategy record line, a cited lock with no comparable version or date fails `UPSTREAM_LOCK_UNVERSIONED`, and `require_cascade: false` holds only with a dated overlay waiver that cites its objective. Briefs written under marketing-brief 1.0.0 will HOLD until reissued, as expected.
