@@ -9,7 +9,7 @@ description: "Write a one-line communication brief as GET, WHO, TO, BY, after BB
 
 ## F1 Header block
 
-FW ID: get-who-to-by | Framework: Get, Who, To, By | Author credit: BBDO New York, Martyn Straw, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: get-who-to-by Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: get-who-to-by | Framework: Get, Who, To, By | Author credit: BBDO New York, Martyn Straw, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: get-who-to-by Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one line brief specified at F3 with its fields, coherence audit and hold line. The Master limits the framework to briefing one piece or campaign of communication to one audience. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container after the framework output's place in the reader order is fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the line rests on. There is no other addition layer in this skill.
 
