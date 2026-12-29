@@ -7,7 +7,7 @@ description: "Govern pre-purchase and post-purchase buyer intake for fixed-packa
 # Marketplace Order Intake and Scope Guard (JA) (マーケットプレイス受注ヒアリングとスコープ管理)
 
 ## F1 Header block
-Skill: Marketplace Order Intake and Scope Guard (JA) | Canonical slug: marketplace-order-intake-and-scope-guard-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: every fixed-package marketplace order, from a buyer's pre-purchase question through post-purchase intake, until the order is cleared to production or stopped.
+Skill: Marketplace Order Intake and Scope Guard (JA) | Canonical slug: marketplace-order-intake-and-scope-guard-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: every fixed-package marketplace order, from a buyer's pre-purchase question through post-purchase intake, until the order is cleared to production or stopped.
 Scope statement: this skill turns a purchased order into a scope record checked against the approved scope row and the listing text. It builds the pre-purchase and post-purchase intake questionnaires, writes the scope-boundary notice (`今回含まないこと`), applies the confidential-material branch rules, detects scope creep, and enforces the revision cap. It issues one triage verdict: `Go`, `Hold`, or `Clarify`. It drafts buyer messages for owner approval and never sends them. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
