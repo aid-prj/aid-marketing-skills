@@ -1,5 +1,8 @@
 ## Changelog
 
+- **v0.3.2 (2026-12-29):**
+  - **Objective:** A one-point variation in a simulated panel does not by itself stop a lock, internal work can use a declared reader proxy, and foundation sheets are completed before the marketing brief. Added recorded overrides for main-panel misses of 1 point or less, supported by an independent judgement and a reader read; accepted `ai_proxy_fresh_context` for internal work while retaining human readers for Tier A public work; documented the foundation-sheet brief exemption. The locked template v1.5 is unchanged.
+
 - **v0.3.0 (2026-12-29):**
   - **Objective:** Align the Perception Flow Model skill with the latest canonical source framework (Perception Flow Model v5.0, 『The Art of Branding : beyond Marketing ブランディングの文法』, 2026; full citation in `references/sources.md`) with verified page citations and deterministic checks, while preserving every v0.2.32 stimulus, tournament, blind-panel, control-item, and evidence-span check.
   - **Fix record:** Under v0.2.32, the skill still carried the 2021 edition's four superseded state names (`認知/試用/満足/再購入`), left the official template verification pending, used a legacy Step 2 fill order instead of the v5.0 two-pass order, and lacked deterministic checks for the v5.0 stage split, the pp. 283-284 read-aloud order, the 3 KPI types and "plane check", the p. 280 Step 4 5-item checklist, the p. 279 4 advocacy criteria, and the pp. 172-174 Elevator Model target exclusion.

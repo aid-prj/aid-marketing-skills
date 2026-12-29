@@ -65,6 +65,7 @@ scores or a pending status instead of these responses is not a read-aloud record
 Each response persona starts with its panel persona id, such as R01.
 judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
+import contextlib
 import contextvars
 import copy
 import csv
@@ -2016,6 +2017,138 @@ def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=
     return errors, lines
 
 
+# ---------------------------------------------------------------- recorded panel overrides and reader kinds (v0.3.2)
+
+_EVIDENCE_CONTEXT = contextvars.ContextVar("perception_flow_evidence_context", default=None)
+
+
+@contextlib.contextmanager
+def evidence_context(record_path=None, public=None, maker=None):
+    """Objective: evidence files are found beside their record, and the manifest decides whether work is public."""
+    ctx = {
+        "base": Path(record_path).resolve().parent if record_path else Path.cwd(),
+        "public": public,
+        "maker": maker,
+    }
+    token = _EVIDENCE_CONTEXT.set(ctx)
+    try:
+        yield
+    finally:
+        _EVIDENCE_CONTEXT.reset(token)
+
+
+def _evidence_ctx():
+    return _EVIDENCE_CONTEXT.get() or {"base": Path.cwd(), "public": None, "maker": None}
+
+
+def _is_score(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 10
+
+
+def reader_kind_error(record, reader):
+    """Objective: internal work can use a declared fresh-context proxy, while public work hears from a human reader."""
+    kind = reader.get("reader_kind")
+    if kind == "real":
+        return None
+    if kind != "ai_proxy_fresh_context":
+        return "show refused: real_reader_reaction.reader_kind must be real or ai_proxy_fresh_context"
+    ctx = _evidence_ctx()
+    tier = record.get("risk_tier")
+    if ctx["public"] is True or tier == "A" or record.get("public_facing") is True:
+        return "AI_PROXY_TIER_A_REFUSED: Tier A public work requires a human reader; reader_kind must be real"
+    if tier not in ("B", "C") and ctx["public"] is not False:
+        return "AI_PROXY_NOT_INTERNAL: ai_proxy_fresh_context is accepted only for declared internal work (risk_tier B or C)"
+    return None
+
+
+def _evidence_file(entry):
+    if not isinstance(entry, dict) or not filled(entry.get("file")):
+        return None
+    path = Path(entry["file"])
+    if not path.is_absolute():
+        path = _evidence_ctx()["base"] / path
+    try:
+        text = path.read_text(encoding="utf-8")
+    except (OSError, UnicodeError):
+        return None
+    return text if text.strip() else None
+
+
+def _made_by_maker(record, name):
+    if not filled(name):
+        return False
+    makers = [record.get("maker"), _evidence_ctx()["maker"]]
+    return any(filled(m) and m.strip().casefold() == name.strip().casefold() for m in makers)
+
+
+def apply_panel_override(record, x, sheet_item, count, floor, failure):
+    """Return (accepted, errors, line). The original panel responses are never changed."""
+    n = x["id"]
+    overrides = record.get("panel_overrides")
+    if not isinstance(overrides, list):
+        return False, [], None
+    matches = [o for o in overrides if isinstance(o, dict) and o.get("box") == n]
+    if not matches:
+        return False, [], None
+    exact = [o for o in matches if o.get("floor") == floor]
+    if not exact:
+        # An override written for the other whole-panel metric does not apply here.
+        other_floors = {PANEL_REACH, PANEL_SHIFT} - {floor}
+        if all(o.get("floor") in other_floors for o in matches):
+            return False, [], None
+        exact = matches
+    o = exact[0]
+
+    def refuse(why):
+        return False, [failure, f"stimulus {n}: PANEL_OVERRIDE_REFUSED: {why}"], None
+
+    if floor - count > 1:
+        return refuse(f"the panel missed by {floor - count} points; only a miss of 1 point or less can be overridden")
+    if o.get("original_score") != count or o.get("floor") != floor:
+        return refuse(f"original_score and floor must record the panel result {count}/10 against floor {floor}/10")
+    if o.get("stimulus") != x.get("stimulus") or (isinstance(sheet_item, dict) and sheet_item.get("stimulus") != o.get("stimulus")):
+        return refuse("the stimulus differs from the reviewed version")
+    if not filled(o.get("target")) or o.get("target") != x.get("to"):
+        return refuse("the target differs from the current target")
+
+    judge = o.get("independent_judgement")
+    judge_text = _evidence_file(judge)
+    if judge_text is None:
+        return refuse("independent_judgement and its evidence file are required")
+    if judge.get("reviewer_role") != "non-maker" or not filled(judge.get("reviewer")) or _made_by_maker(record, judge.get("reviewer")):
+        return refuse("the independent judgement must come from a named non-maker reviewer")
+    score = judge.get("score")
+    if not _is_score(score) or score < floor:
+        return refuse(f"the independent judgement must score at least {floor}/10")
+    if f"{score}/10" not in judge_text:
+        return refuse("the independent judgement file does not contain the recorded score")
+
+    reader = o.get("reader_read")
+    reader_text = _evidence_file(reader)
+    if reader_text is None:
+        return refuse("reader_read and its evidence file are required")
+    if reader.get("read_by_role") != "non-maker" or _made_by_maker(record, reader.get("reader")):
+        return refuse("the reader read must be read by a non-maker")
+    problem = reader_kind_error(record, reader)
+    if problem:
+        return refuse(problem)
+    quotes = reader.get("quotes")
+    rscore = reader.get("score")
+    if isinstance(quotes, list) and quotes and all(filled(q) and q in reader_text for q in quotes):
+        pass
+    elif quotes is None and _is_score(rscore) and rscore >= floor and f"{rscore}/10" in reader_text:
+        pass
+    else:
+        return refuse("reader_read needs quotes contained in its evidence file, or a passing score contained in that file")
+    if not filled(o.get("reason")):
+        return refuse("a reason for the override is required")
+    line = (
+        f"stimulus {n}: OVERRIDDEN panel score {count}/10 (floor {floor}/10); "
+        f"independent judgement {score}/10; reader_kind {reader.get('reader_kind')}; reason: {o['reason']}"
+    )
+    return True, [], line
+
+
 def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None, restate_threshold=None, restate_stopwords=None, restate_jp_ngram=None):
     errors, lines = [], []
     if not isinstance(record, dict):
@@ -2174,19 +2307,29 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
                 history.setdefault(pid, {})[n] = "other" if pid in invalid else judgment
             if len(nons) != 5 or len(sk) != 5:
                 errors.append(f"panel must have 5 non-skeptics and 5 named skeptics, found {len(nons)} and {len(sk)}")
+            override_lines = []
             if non_reached < NON_SKEPTIC_REACH:
                 errors.append(f"stimulus {n}: non-skeptics reached {non_reached}/{len(nons)}, needs at least {NON_SKEPTIC_REACH}/5")
-            if panel_reached < PANEL_REACH:
-                errors.append(f"stimulus {n}: panel reached {panel_reached}/10, needs at least {PANEL_REACH}/10")
-            if panel_shift < PANEL_SHIFT:
-                errors.append(f"stimulus {n}: panel reached or softened {panel_shift}/10, needs at least {PANEL_SHIFT}/10")
+            for label, count, floor in (
+                ("panel reached", panel_reached, PANEL_REACH),
+                ("panel reached or softened", panel_shift, PANEL_SHIFT),
+            ):
+                if count < floor:
+                    failure = f"stimulus {n}: {label} {count}/10, needs at least {floor}/10"
+                    sheet_item = sheet_items[n - 1] if sheet_items is not None else None
+                    accepted, override_errors, override_line = apply_panel_override(record, x, sheet_item, count, floor, failure)
+                    if accepted:
+                        override_lines.append(override_line)
+                    else:
+                        errors.extend(override_errors or [failure])
             if sk_shift < SKEPTIC_SHIFT:
                 errors.append(f"stimulus {n}: named skeptics reached or softened {sk_shift}/{len(sk)}, needs at least {SKEPTIC_SHIFT}/5")
             lines.append(
                 f"stimulus {n}: reached {panel_reached}/10, reached or softened {panel_shift}/10, "
                 f"non-skeptics reached {non_reached}/{len(nons)}, skeptics reached or softened {sk_shift}/{len(sk)} "
-                + ("PASS" if len(errors) == before else "FAIL")
+                + (("OVERRIDDEN" if override_lines else "PASS") if len(errors) == before else "FAIL")
             )
+            lines.extend(override_lines)
         else:
             lines.append(f"stimulus {n}: reached {passed}/{len(rs)} FAIL")
     for n in range(1, 8):
@@ -2491,8 +2634,9 @@ def check_show(record):
     real = record.get("real_reader_reaction") if isinstance(record, dict) else None
     if not isinstance(real, dict):
         return ["show refused: real-reader reaction read is missing; one real reader's reaction, read by a non-maker, must be recorded with quotes"]
-    if real.get("reader_kind") != "real":
-        errors.append("show refused: real_reader_reaction.reader_kind must be real")
+    kind_error = reader_kind_error(record, real)
+    if kind_error:
+        errors.append(kind_error)
     if real.get("read_by_role") != "non-maker":
         errors.append("show refused: the real-reader reaction must be read by a non-maker")
     quotes = real.get("quotes")
@@ -3891,9 +4035,10 @@ def main(argv):
             if isinstance(record, dict) and isinstance(blind_ext, dict) and "blind_reaction_pretest" not in record:
                 record["blind_reaction_pretest"] = blind_ext.get("blind_reaction_pretest", blind_ext)
             sheet = read_json(args[1]) if len(args) == 2 else None
-            errors, lines = check(record, sheet, panel, **kw)
-            if show:
-                errors = errors + check_show(record)
+            with evidence_context(args[0]):
+                errors, lines = check(record, sheet, panel, **kw)
+                if show:
+                    errors = errors + check_show(record)
     except (OSError, ValueError) as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2

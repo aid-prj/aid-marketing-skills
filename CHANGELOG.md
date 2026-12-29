@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.40 pins [perception-flow](./skills/perception-flow/SKILL.md) v0.3.2 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.6. Objective: foundation sheets use proportionate reader checks and are completed before their downstream briefs.
+
 - Router v6.0.39 refreshes current skill pins in the router and its addenda. Objective: every chain sends readers to the current skill versions.
 
 - Router v6.0.38 wires seven new branding-grammar skills into Chain 1 and Chain 2, routes Customer Journey Map versus Perception Flow Model selection at C2 Stage 9, and pins [workflow-iteration](./skills/workflow-iteration/SKILL.md) v0.4.5. Current pins for perception-flow v0.3.0, marketing-brief v1.2.0, and dispatch-quality-gate v2.5.5 stay in place. Objective: every strategy, brand-architecture, and Perception Flow Model stage reasons from the latest canonical branding grammar without duplicating existing skills.

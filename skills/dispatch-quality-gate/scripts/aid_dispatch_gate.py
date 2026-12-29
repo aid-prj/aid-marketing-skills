@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.5"
+VERSION = "2.5.6"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -2376,6 +2376,11 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
     N/A, which is allowed only for internal_research and skill_change.
     """
     mb = m.get("marketing_brief")
+    d = m.get("deliverable")
+    # Objective: foundation sheets are completed before the marketing brief is written.
+    if isinstance(d, dict) and d.get("foundation_sheet") in ("perception-flow", "brand-holotype") \
+            and d.get("public_facing") is False and not (dtype in TYPES and TYPES[dtype]["creative"]):
+        return
     mver = str(m.get("manifest_version") or "1.0").strip()
     creative = bool(dtype in TYPES and TYPES[dtype]["creative"]) or dtype == "brief"
     required = bool(required_flag) or creative
@@ -2549,7 +2554,13 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
 
     def refuse(code, msg):
         # Objective: the refusal names the actual cause, so a selected control is not reported as a missing reader read.
-        if "CONTROL_ITEM_SELECTED:" in str(msg):
+        if "AI_PROXY_TIER_A_REFUSED:" in str(msg):
+            code = "AI_PROXY_TIER_A_REFUSED"
+        elif "AI_PROXY_NOT_INTERNAL:" in str(msg):
+            code = "AI_PROXY_NOT_INTERNAL"
+        elif "PANEL_OVERRIDE_REFUSED:" in str(msg):
+            code = "PANEL_OVERRIDE_REFUSED"
+        elif "CONTROL_ITEM_SELECTED:" in str(msg):
             code = "PF_CONTROL_SELECTED"
         elif "CANDIDATE_ID_UNRESOLVED:" in str(msg):
             code = "PF_CHECK_FAILED"
@@ -2605,8 +2616,22 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
         refuse("PF_MISSING_BLIND_PRETEST", str(exc))
         return
 
+    deliverable = m.get("deliverable") if isinstance(m.get("deliverable"), dict) else {}
+    public_flag = deliverable.get("public_facing")
+
+    def in_context(path, fn, *args):
+        if hasattr(mod, "evidence_context"):
+            with mod.evidence_context(path, public=public_flag is not False, maker=deliverable.get("maker")):
+                return fn(*args)
+        return fn(*args)
+
+    def note_overrides(lines):
+        for line in lines:
+            if ": OVERRIDDEN panel score " in line:
+                rep.warn("perception-flow: " + line)
+
     try:
-        for e in mod.check_show(record):
+        for e in in_context(record_path, mod.check_show, record):
             refuse("PF_MISSING_REAL_READER_READ", e)
         blind_errors = list(mod.check_blind_reaction(record, []))
         for e in blind_errors:
@@ -2627,15 +2652,18 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
                 if not isinstance(other, dict):
                     refuse("PF_CHECK_FAILED", "A shown stimulus record is not a JSON object: %s" % p)
                     continue
-                for e in mod.check_show(other):
+                for e in in_context(p, mod.check_show, other):
                     refuse("PF_MISSING_REAL_READER_READ", e)
-                for e in mod.check(other, data["sheet_path"], data["panel_path"]):
+                other_errors, other_lines = in_context(p, mod.check, other, data["sheet_path"], data["panel_path"])
+                note_overrides(other_lines)
+                for e in other_errors:
                     refuse("PF_CHECK_FAILED", e)
             elif kind == "sheet":
                 other = mod.read_json(p)
                 if other != data["sheet_path"]:
                     refuse("PF_CHECK_FAILED", "A shown sheet differs from perception_flow_packet.sheet_path: %s" % p)
-        errors, _ = mod.check(record, data["sheet_path"], data["panel_path"])
+        errors, lines = in_context(record_path, mod.check, record, data["sheet_path"], data["panel_path"])
+        note_overrides(lines)
         remaining = list(blind_errors)
         for e in errors:
             if e in remaining:
