@@ -9,7 +9,7 @@ description: "Layer 1 brand-agnostic gate that checks, before any brief, outline
 ## F1 Header block
 Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every chain stage that writes a brief, a locked deliverable objective, an outline, or a first draft of a reader-facing deliverable, in any project.
 Core objective: every brief and draft rests on the decisions that come before it, and carries an objective that can be tested on every draft before it ships. A draft made without its foundation invents strategy, audience, or intended perception change on the spot, and a score made without a locked objective can be argued after the fact.
-Scope statement: this skill checks order, presence, and objective quality. It does not build strategy, the Canonical Quadrant, the Brand Holotype Model, the Perception Flow Model, or the brief; it sends the work back to the stage that does. It does not define the STAC objective format; that format is defined by `stac-objective-setting`. Every project specific enters only through generic input slots: Foundation Records, Brief or Deliverable Request, Objective Record, Scoring Plan, and Owner for confirmation.
+Scope statement: this skill checks order, presence, and objective quality. It does not build strategy, the Canonical Quadrant, the Brand Holotype Model, the Perception Flow Model, or the brief; it sends the work back to the stage that does. It does not define the STAC objective format; that format is defined by the STAC objective-setting skill (planned slug stac-objective-setting). Every project specific enters only through generic input slots: Foundation Records, Brief or Deliverable Request, Objective Record, Scoring Plan, and Owner for confirmation.
 
 ### Why each layer comes before the next
 | Order | Layer | Why it must come before the next layer |
@@ -53,7 +53,7 @@ If input 1 cannot be inspected at all, return `HOLD: Research Required` and name
 | Brief | One locked brief or locked deliverable objective for this deliverable, meeting Step 2. |
 
 ### Step 2: Check the objective
-- The objective is written in the STAC format defined by `stac-objective-setting`. This gate checks that the objective record follows that format and does not restate it.
+- The objective is written in the STAC format defined by the STAC objective-setting skill (planned slug stac-objective-setting). This gate checks that the objective record follows that format and does not restate it.
 - In addition, the objective record names: the Target Reader from the Brand Holotype Model; the one Perception Flow Model stage the deliverable serves; the target perception change, from the current perception to the intended perception, in words the reader would use; exactly one Target CTA; and the pass criteria that a person, a simulated reader, or an AI judge can run on a draft with a clear pass or fail.
 - **Locked before drafting.** The objective and its pass criteria are written and locked before outlining or drafting. They are not rewritten after seeing the draft. If the objective must change, write a new dated version, and any draft built on the old version is discarded and made again from scratch.
 - **Declared or inferred.** If the objective or Perception Flow Model stage is not stated but is obvious from common sense, given the deliverable type, placement, and surrounding chain, infer it, mark it `inferred` with a one-line reason, and continue. Hold only when it is genuinely ambiguous.
