@@ -14,6 +14,7 @@
     8. **Fifty-touchpoint media catalog and "symphony, not unison" rule (book pp. 297-298):** Paraphrased the four-category touchpoint breadth (including AI advice) and orchestra principle in `references/rules.md`.
     9. **Deterministic checker (`--v5-check` and `check_v5_structure`):** Added mechanical checks in `scripts/check_stimulus_read_aloud.py` and regression tests in `tests/test_perception_flow_v03_0.py`. All v0.2.32 rules remain active unchanged.
   - **Page-cite verification (2026-12-29):** Checked 113 page citations against the book's page images and cross-checked them with `CITATION_CHECK.md`; 45 were correct and 68 were fixed (see `references/sources.md`, Page-cite verification). Updated the template v1.5 comment and its SHA-256 to `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`. Kept skill v0.3.0 and template v1.5 because neither has been merged.
+  - **Review follow-up (2026-12-29):** Router v6.0.36 and its wiring notes pin perception-flow v0.3.0. The default check and the show gate now reject the 2021 labels with `LEGACY_LABELS_UNDECLARED` unless `legacy_variant` is true. Renamed State 2 in the rules table to 課題認知, restored "(planned)" on the three companion skills, and removed the unconfirmed citation for adaptable state names.
 
 - **v0.2.32 (2026-12-29):**
   - **Objective:** Prove each event box shows its required evidence, independent of the language used to describe that evidence, and read every transitions file that exists or fail loudly.

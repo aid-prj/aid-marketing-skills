@@ -2289,6 +2289,7 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
             lines.append("sequence: PASS")
         else:
             lines.append("sequence: FAIL")
+    errors.extend(check_legacy_labels(record, sheet, transitions))
     # v0.3.0 Perception Flow Model v5.0 structural checks when v5.0 is declared or v5 keys are present
     v5_src = {}
     if isinstance(sheet, dict):
@@ -2301,6 +2302,8 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
                 v5_src[k] = record[k]
     if v5_src:
         strict_v5 = str(v5_src.get("pfm_version") or "").strip() == "5.0"
+        if any(isinstance(d, dict) and d.get("legacy_variant") is True for d in (record, sheet)):
+            v5_src["legacy_variant"] = True
         v5_errs, v5_lines = check_v5_structure(v5_src, strict=strict_v5)
         errors.extend(v5_errs)
         lines.extend(v5_lines)
@@ -3437,6 +3440,81 @@ def _v5_item_passed(val):
     return False
 
 
+LEGACY_STATE_LABELS = {"認知": "課題認知", "試用": "第一印象", "満足": "使用体験", "再購入": "愛着"}
+LEGACY_STATES_JA = ("現状", "認知", "興味", "購入", "試用", "満足", "再購入", "発信")
+
+
+def _legacy_state_label(value):
+    """Return a superseded label only when the value itself names a state, not when prose mentions the word."""
+    if not isinstance(value, str):
+        return None
+    v = unicodedata.normalize("NFKC", value).strip()
+    v = v.strip("【】[]").strip()
+    v = re.sub(r"^[1-8](?:[.)]\s*|\s+)", "", v).strip()
+    head = re.split(r"\s*/\s*", v, maxsplit=1)[0].strip()
+    head = head.strip("【】[]").strip()
+    if head in LEGACY_STATE_LABELS:
+        return head
+    return None
+
+
+def check_legacy_labels(record, sheet=None, transitions=None):
+    """Objective: every normal check uses v5.0 state names unless the record explicitly declares a legacy variant."""
+    declared = any(isinstance(d, dict) and d.get("legacy_variant") is True for d in (record, sheet))
+    if declared:
+        return []
+    errors = []
+    label_fields = ("name", "state", "label", "state_label", "state_name", "stage",
+                    "stage_name", "from_stage", "to_stage", "from_state", "to_state")
+
+    def scan(value, path):
+        if isinstance(value, list):
+            for i, x in enumerate(value):
+                scan(x, f"{path}[{i}]")
+        elif isinstance(value, dict):
+            for k, x in value.items():
+                # A mapping keyed by state name also records that state.
+                if k in LEGACY_STATE_LABELS:
+                    scan(k, f"{path}[{k}]")
+                if k in label_fields:
+                    scan(x, f"{path}.{k}")
+        else:
+            old = _legacy_state_label(value)
+            if old:
+                errors.append(
+                    f"LEGACY_LABELS_UNDECLARED: {path} uses the 2021 label {old}; use {LEGACY_STATE_LABELS[old]}, "
+                    "or set legacy_variant to true to declare a legacy variant"
+                )
+
+    def scan_steps(items, path):
+        if not isinstance(items, list):
+            return
+        for i, item in enumerate(items):
+            if isinstance(item, dict):
+                for k in (*label_fields, "from", "to", "states", "state_labels"):
+                    if k in item:
+                        scan(item[k], f"{path}[{i}].{k}")
+
+    for name, data in (("record", record), ("sheet", sheet)):
+        if not isinstance(data, dict):
+            continue
+        for k in ("states", "state_labels", "v5_states", "stages", "stage_labels", "stage_names",
+                  "state", "stage", "from_stage", "to_stage"):
+            if k in data:
+                scan(data[k], f"{name}.{k}")
+        for k in ("stimuli", "transitions", "kpis"):
+            scan_steps(data.get(k), f"{name}.{k}")
+        bo = data.get("build_order")
+        if isinstance(bo, dict):
+            for k in ("step2_anchors", "step3_bridges"):
+                if k in bo:
+                    scan(bo[k], f"{name}.build_order.{k}")
+    if isinstance(transitions, dict):
+        transitions = transitions.get("transitions")
+    scan_steps(transitions, "transitions")
+    return errors
+
+
 def check_v5_structure(data, strict=True):
     """v0.3.0 Perception Flow Model v5.0 structural checks (book pp. 166-298).
 
@@ -3461,6 +3539,8 @@ def check_v5_structure(data, strict=True):
             norm_en = tuple(s.lower() for s in norm_ja)
             if norm_ja == V5_STATES_JA or norm_en == V5_STATES_EN:
                 lines.append("v5 states: canonical 8-state v5.0 split PASS")
+            elif data.get("legacy_variant") is True and norm_ja == LEGACY_STATES_JA:
+                lines.append("v5 states: declared legacy 2021 variant PASS")
             else:
                 errors.append(
                     f"PFM_V5_STAGE_INVALID: states {list(norm_ja)} do not match canonical v5.0 split "
@@ -3491,6 +3571,9 @@ def check_v5_structure(data, strict=True):
         else:
             a = tuple(_v5_norm_state(x) for x in (bo.get("step2_anchors") or []))
             b = tuple(_v5_norm_state(x) for x in (bo.get("step3_bridges") or []))
+            if data.get("legacy_variant") is True:
+                a = tuple(LEGACY_STATE_LABELS.get(x, x) for x in a)
+                b = tuple(LEGACY_STATE_LABELS.get(x, x) for x in b)
             a_ok = a == V5_STEP2_ANCHORS_JA or tuple(x.lower() for x in a) == V5_STEP2_ANCHORS_EN
             b_ok = b == V5_STEP3_BRIDGES_JA or tuple(x.lower() for x in b) == V5_STEP3_BRIDGES_EN
             if a_ok and b_ok:
@@ -3628,6 +3711,7 @@ def main(argv):
             print(f"FAIL: {e}", file=sys.stderr)
             return 2
         errs, v5_lines = check_v5_structure(data, strict=True)
+        errs = check_legacy_labels(data) + errs
         for line in v5_lines:
             print(line)
         for e in errs:

@@ -17,8 +17,8 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 - Spontaneous perception change and three reasons the model works: book pp. 175-176, 182-186 (chart 4-6).
 - Perception Flow Model versus Customer Journey Map: book pp. 187-194.
 - Two blueprints of brand management (Brand Holotype Model and Perception Flow Model): book p. 195.
-- Competitive wargaming workshop: book pp. 223-228 (chart 5-1; see `competitive-perception-flow-wargame`).
-- Three mechanisms of emotional satisfaction: book pp. 235-240 (chart 6-1; see `satisfaction-and-expectation-design`).
+- Competitive wargaming workshop: book pp. 223-228 (chart 5-1; see `competitive-perception-flow-wargame` (planned)).
+- Three mechanisms of emotional satisfaction: book pp. 235-240 (chart 6-1; see `satisfaction-and-expectation-design` (planned)).
 - Five-step build procedure, including Step 2 anchor states first and Step 3 logical bridge states second: book pp. 246-288.
 - Switching costs at Transition 6 (Usage experience to Attachment): book pp. 277-278.
 - Four advocacy ("gossip") criteria at Transition 7 (Attachment to Advocacy): book p. 279.
@@ -26,7 +26,7 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 - Read-aloud flow verification order (`a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8`), three KPI types, and objective roll-up: book pp. 283-284.
 - Stage KPI examples and "do not build a plane that does not fly" diagnostic check: book pp. 285-288.
 - Fifty-touchpoint media catalog (including AI advice) and "symphony, not unison" principle: book pp. 297-298 (chart 6-3).
-- Three-stage verification loop (pre-launch, in-flight, post-launch): book pp. 307-321 (see `perception-flow-three-stage-verification`).
+- Three-stage verification loop (pre-launch, in-flight, post-launch): book pp. 307-321 (see `perception-flow-three-stage-verification` (planned)).
 
 ## Superseded prior edition (historical traceability only)
 
@@ -72,7 +72,7 @@ Conflict: `CITATION_CHECK.md` C149 places the three reasons the model works on p
 | 22 | `references/HISTORY.md:13` | Switching costs and advocacy criteria | pp. 278-279 | pp. 277-279 | fixed | C174, C175 | 2026-12-29 |
 | 23 | `references/HISTORY.md:14` | Media catalog and symphony principle | p. 298 | pp. 297-298 | fixed | C189, C191 | 2026-12-29 |
 | 24 | `references/background.md:7` | Structure and eight canonical states | pp. 166-167, 174-175 | pp. 166-167, 177-178 | fixed | C145 | 2026-12-29 |
-| 25 | `references/background.md:7` | Model variants and adaptable state names | p. 175 | p. 177 | fixed | None | 2026-12-29 |
+| 25 | `references/background.md:7` | Model variants and adaptable state names | p. 175 | p. 177 | fixed; citation removed in review follow-up | None | 2026-12-29 |
 | 26 | `references/background.md:9` | Elevator Model and target exclusion | pp. 172-175 | pp. 172-174 | fixed | C147 | 2026-12-29 |
 | 27 | `references/background.md:12` | Elevator Model and target exclusion | pp. 172-175 | pp. 172-174 | fixed | C147 | 2026-12-29 |
 | 28 | `references/background.md:13` | Starting from interest in the Current State | pp. 165-172 | pp. 169-170 | fixed | C146 | 2026-12-29 |
