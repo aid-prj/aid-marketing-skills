@@ -206,7 +206,7 @@ class NormalisedControlTests(unittest.TestCase):
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         norm = mod.normalise_control_text
-        self.assertEqual(norm("  「ＡＢＣ   テスト。」  "), "ABC テスト")
+        self.assertEqual(norm("  「ＡＢＣ   テスト。」  "), "abcテスト")
         self.assertEqual(norm("a［b］‘c’"), norm("a(b)\"c\""))
         self.assertNotEqual(norm("同じ文。"), norm("少し違う文。"))
 

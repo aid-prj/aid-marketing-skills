@@ -2514,40 +2514,21 @@ SELECTION_KEYS = (
 )
 
 
-_CONTROL_QUOTES = "\"'‘’‚‛“”„‟′″‵‶‹›«»＂" + chr(96)
-_CONTROL_OPEN = "([{（［｛〈《「『【〔〖〘〚"
-_CONTROL_CLOSE = ")]}）］｝〉》」』】〕〗〙〛"
-_CONTROL_TRANSLATION = {}
-for _ch in _CONTROL_QUOTES:
-    _CONTROL_TRANSLATION[ord(_ch)] = '"'
-for _ch in _CONTROL_OPEN:
-    _CONTROL_TRANSLATION[ord(_ch)] = "("
-for _ch in _CONTROL_CLOSE:
-    _CONTROL_TRANSLATION[ord(_ch)] = ")"
-
-
 def normalise_control_text(value):
-    """Shared comparison form for checker and renderer.
+    """Shared comparison key for checker and renderer.
 
-    Objective: changing only the punctuation, width, whitespace, quotes or brackets
-    must not turn a control item into a selectable candidate.
+    Objective: a control can't win under any punctuation, spacing, case, symbol or invisible-character edit.
     """
     if not isinstance(value, str):
         return ""
-    s = unicodedata.normalize("NFKC", value)
-    s = "".join(ch for ch in s if unicodedata.category(ch) != "Cf")
-    s = s.translate(_CONTROL_TRANSLATION)
-    s = " ".join(s.split())
-
-    def edge(ch):
-        return ch.isspace() or unicodedata.category(ch).startswith("P")
-
-    start, end = 0, len(s)
-    while start < end and edge(s[start]):
-        start += 1
-    while end > start and edge(s[end - 1]):
-        end -= 1
-    return s[start:end]
+    s = unicodedata.normalize("NFKC", value).casefold()
+    out = []
+    for ch in s:
+        cat = unicodedata.category(ch)
+        if cat[0] in ("P", "Z", "S") or cat == "Cf" or ch.isspace():
+            continue
+        out.append(ch)
+    return "".join(out)
 
 
 REFERENCE_KEYS = ("candidate_id", "selected_id", "selected_candidate_id", "winner_id",
@@ -2700,6 +2681,59 @@ def control_flag_errors(data):
 
     for name, value in data.items():
         walk(value, name)
+    return errors
+
+
+def duplicate_candidate_id_errors(data):
+    """Reject duplicate candidate ids, so every selected id resolves to one candidate."""
+    own = []
+    for source in [data] + list(_CONTROL_CONTEXT.get()):
+        if source.get("candidates") is not None:
+            own.append(source["candidates"])
+        for key in ("record", "sheet", "blind_data"):
+            for _, c in _containers(key, source.get(key)):
+                for pk in ("candidates", "candidate_pool"):
+                    if c.get(pk) is not None:
+                        own.append(c[pk])
+
+    errors = []
+    seen = {}
+    checked = []
+    for pool in own:
+        # The same pool may be supplied both as a file and inside the record.
+        if any(pool == prev for prev in checked):
+            continue
+        checked.append(pool)
+        pool_no = len(checked)
+        pl = _pool_list(pool)
+        entries = []
+        if isinstance(pl, list):
+            for bi, box in enumerate(pl, 1):
+                if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                    entries.extend((f"box {bi}", c) for c in box["candidates"])
+        if isinstance(pool, dict):
+            for dk in CONTROL_DEDICATED_LISTS:
+                if isinstance(pool.get(dk), list):
+                    entries.extend((dk, c) for c in pool[dk])
+        for where, c in entries:
+            if not isinstance(c, dict):
+                continue
+            keys = []
+            for field in ("id", "candidate_id"):
+                k = _ref_key(c.get(field))
+                if k and k not in keys:
+                    keys.append(k)
+            for k in keys:
+                first = seen.get(k)
+                if first is None:
+                    seen[k] = (pool_no, where, c)
+                    continue
+                if first[0] != pool_no and first[2] == c:
+                    continue
+                msg = (f"CANDIDATE_ID_DUPLICATE: candidate id {k!r} appears more than once "
+                       f"in the candidate pool ({first[1]} and {where}); every candidate id must be unique")
+                if msg not in errors:
+                    errors.append(msg)
     return errors
 
 
@@ -2968,7 +3002,7 @@ def prepare_controls(data):
                     if hit:
                         final_reference_hits.append((label, i - 1, n, hit))
 
-    flag_errors = control_flag_errors(data)
+    flag_errors = control_flag_errors(data) + duplicate_candidate_id_errors(data)
     if not controls and not nested and not lock_controls:
         return data, flag_errors + resolution_errors, [], set()
 

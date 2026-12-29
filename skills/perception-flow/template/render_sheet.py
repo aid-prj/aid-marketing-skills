@@ -60,12 +60,15 @@ def main():
             _, control_errors, _, _ = checker.prepare_controls(context)
             blocking = [e for e in control_errors
                         if e.startswith("CONTROL_ITEM_SELECTED:") or e.startswith("CANDIDATE_ID_UNRESOLVED:")
-                           or e.startswith("CONTROL_FLAG_INVALID:")]
+                           or e.startswith("CONTROL_FLAG_INVALID:")
+                           or e.startswith("CANDIDATE_ID_DUPLICATE:")]
             if flagged or blocking:
                 if flagged or any(e.startswith("CONTROL_ITEM_SELECTED:") for e in blocking):
                     print("NO SHEET SAVED. CONTROL_ITEM_SELECTED: a control calibrates the panel and can never be locked or rendered as a locked sheet.")
                 if any(e.startswith("CONTROL_FLAG_INVALID:") for e in blocking):
                     print("NO SHEET SAVED. CONTROL_FLAG_INVALID: correct the control declaration before rendering.")
+                if any(e.startswith("CANDIDATE_ID_DUPLICATE:") for e in blocking):
+                    print("NO SHEET SAVED. CANDIDATE_ID_DUPLICATE: every candidate id must be unique.")
                 for e in blocking:
                     print(e)
                 sys.exit(1)
