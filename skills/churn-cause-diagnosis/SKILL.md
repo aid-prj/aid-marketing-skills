@@ -1,5 +1,6 @@
 ---
 name: churn-cause-diagnosis
+version: "0.1.0"
 legacy_id: churn-cause-diagnosis
 description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade, or fail to renew by synthesising switch-interview-four-forces, the-mom-test, complaint records, and cohort/CRM evidence before designing any retention or win-back intervention."
 ---
@@ -11,7 +12,7 @@ description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade
 - Skill ID: churn-cause-diagnosis
 - Skill name: Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation). Japanese working name: 解約・離脱原因の特定診断.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28).
+- Skill version: v0.1.0 (2026-12-28).
 - Master equivalent: AID original corporate synthesis combining Bob Moesta and Chris Spiek's Switch Interview Four Forces (`switch-interview-four-forces`), Rob Fitzpatrick's Mom Test evidence discipline (`the-mom-test`), operational complaint records (`complaint-handling`), and CRM/renewal cohort evidence (`evidence-inference-hypothesis-rules`).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a corporate business (B2B annual contract, SaaS subscription, distributor account base, or repeat B2C service) experiencing elevated churn, non-renewal, or contraction, isolate the verified primary and secondary causes of departure before any retention loop, win-back sequence, or pricing change is designed.
