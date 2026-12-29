@@ -72,14 +72,22 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
     voc_lines = ["id,url,date,quote,closeness,pfm_state"]
     for i in range(1, 31):
         voc_lines.append(
-            f'V{i:02d},https://example.org/post/{i},2026-12-{(i % 28) + 1:02d},"AI出力の修正と書き直しを毎回自分でやり直す場面が多い。",target,state_a'
+            f'V{i:02d},https://example.org/post/{i},2026-12-{(i % 28) + 1:02d},"AI出力の修正と書き直し、一般論の企画案と条件、社名を伏せる入力と相談、質問が返る壁打ちと不足条件、差し戻し確認の観点、手順の再利用で準備時間、同僚共有と標準まで現場の悩みが多い。",target,state_a'
         )
     voc_path = tmp / "voc.csv"
     voc_path.write_text("\n".join(voc_lines) + "\n", encoding="utf-8")
 
     items, busy, distinct, standalone = [], [], [], []
     for n in range(1, 8):
-        text = f"AI出力の修正と書き直しを毎回自分でやり直す場面{n}。"
+        text = [
+            "AI出力の修正と書き直しを自分でやり直す。",
+            "一般論の企画案は条件を先に書くと減る。",
+            "社名を伏せる入力なら現場の相談が進む。",
+            "質問が返る壁打ちは不足条件を早く示す。",
+            "差し戻し確認の観点を先に揃えて直す。",
+            "手順の再利用で次の準備時間を短くする。",
+            "同僚共有できる手順が現場の標準になる。",
+        ][n - 1]
         responses = []
         for j in range(10):
             resp = {
@@ -104,6 +112,8 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
             "to": "Order of asking prevents rework.",
             "stimulus": text,
             "voc_refs": [f"V{n:02d}"],
+            "statement_form": "checkable_statement",
+            "reader_check": f"Whether statement {n} is true of the reader's own work.",
             "responses": responses,
         }
         if n == 7:
@@ -155,10 +165,28 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
         "busy_one_read": busy,
         "adjacent_distinctness": distinct,
         "standalone_read": standalone,
+        "candidates": [
+            {
+                "id": n,
+                "candidates": [
+                    {"id": f"c{n}_1", "mechanism": "contrast", "text": items[n - 1]["stimulus"]},
+                    {"id": f"c{n}_2", "mechanism": "constraint", "text": f"別案A{n}"},
+                    {"id": f"c{n}_3", "mechanism": "consequence", "text": f"別案B{n}"},
+                    {"id": f"c{n}_4", "mechanism": "trigger", "text": f"別案C{n}"},
+                    {"id": f"c{n}_5", "mechanism": "evidence", "text": f"別案D{n}"},
+                ],
+            }
+            for n in range(1, 8)
+        ],
         "blind_reaction_pretest": {
             "pretester_role": "blind non-maker reaction pretester",
             "reaction_floor": 6,
             "reaction_panel": copy.deepcopy(rpanel),
+            "transitions": [{"id": n, "from": f"Before {n}", "to": f"After {n}"} for n in range(1, 8)],
+            "candidate_selection": {
+                "selector_role": "blind non-maker reaction pretester",
+                "winners": [{"id": n, "text": items[n - 1]["stimulus"]} for n in range(1, 8)],
+            },
             "blindness_attestation": {
                 "inputs_given": "final boxes only",
                 "maker_intent_seen": False,
@@ -172,7 +200,7 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
             "quotes": ["That rework scene is literally my week."],
         },
     }
-    sheet = {"stimuli": [{"stimulus": x["stimulus"], "voc_refs": x["voc_refs"]} for x in items]}
+    sheet = {"stimuli": [{"stimulus": x["stimulus"], "voc_refs": x["voc_refs"], "statement_form": x["statement_form"], "reader_check": x["reader_check"]} for x in items]}
     panel_path = tmp / "shift_panel.json"
     panel_path.write_text(json.dumps(shift_panel, indent=2), encoding="utf-8")
     rec_path = tmp / "record.json"
@@ -222,7 +250,7 @@ class TestPerceptionFlowV029Rules(unittest.TestCase):
     def test_rule2_lexicon_backstop_flags_invented_term(self):
         fx = make_fixture(self.tmp, reaction_count=6)
         # Inject an invented Japanese term not in any VOC row
-        invented = "赤ペンだらけでAI出力の修正と書き直しを毎回自分でやり直す。"
+        invented = "赤ペンだらけでAI出力の修正と書き直しをやり直す。"
         fx["record"]["stimuli"][0]["stimulus"] = invented
         fx["sheet"]["stimuli"][0]["stimulus"] = invented
         fx["rec_path"].write_text(json.dumps(fx["record"], ensure_ascii=False), encoding="utf-8")

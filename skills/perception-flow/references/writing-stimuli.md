@@ -13,7 +13,7 @@ Objective: the stimulus is a statement that creates the desired perception shift
 
 Every requirement below comes from that objective.
 
-- Addressed to the reader. The stimulus is the thing the reader reads, so it speaks to them: second person, or a direct statement or question put in front of them. It does not have to be a polished catchphrase. It does have to be a statement that can cause the shift.
+- Addressed to the reader. The stimulus is the thing the reader reads, so it speaks to them: a present-tense statement about their work that they can check as true or false. It does not have to be a polished catchphrase. It does have to be a statement that can cause the shift.
 - Plain enough for one read. A shift that needs re-reading does not happen. Use everyday words a busy reader understands on the first read, and keep one idea from being buried under stacked clauses. Apply the plain-language test: if a smart outsider cannot restate the statement after one read, it cannot cause the shift.
 - Not the reader's own narration. Describing the shift does not cause it. A line in the reader's first-person voice, or a line that reports what the reader felt, doubted or realised, tells the shift instead of creating it. The inner shift stays in the perception field, which is the separate place where that shift is described.
 - Concrete inside the statement. The statement can name objects and situations the reader recognises, such as the request, the question that came back, the memo, the next report or the colleague. Concrete does not mean a story narrated from inside the reader's head.
@@ -46,7 +46,7 @@ Fix record: in one reviewed set, the pre-panel gate passed boxes that busy reade
 
 Each rule below states the objective it serves. The counts are backstops for that objective, not the objective itself.
 
-1. Reaction. Objective: the reader reacts to the box, with surprise, recognition, "that is my work", or a mild sting, instead of reading it as accurate but flat. Use the same 10 fresh busy readers as the one-read test. Record each reader's quoted reaction in reaction_words and reacted true or false. At least 8 of 10 must react on every box. The review that found this gap fixed its bar before reading: 7 of 10 or below fails. Primary means: put one concrete moment or outcome from the reader's own work in each box, so the reader meets something they recognise as theirs. This is an objective for what the box shows, not a wording rule.
+1. Reaction. Objective: the reader reacts to the box, with surprise, recognition, "that is my work", or a mild sting, instead of reading it as accurate but flat. Use the same 10 fresh busy readers as the one-read test. Record each reader's quoted reaction in reaction_words and reacted true or false. At least 8 of 10 must react on every box. The review that found this gap fixed its bar before reading: 7 of 10 or below fails. Primary means: write each box as one present-tense statement about the reader's work that the reader can check as true or false. Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story.
 2. Adjacent-box distinctness. Objective: each box moves the reader one stage further, so it must add a shift the box before it did not give. For each box 2 to 7, ask the 10 busy readers what new thing this box told them that the box before it did not. Record the answer and new_shift true or false in adjacent_distinctness. At least 7 of 10 must report something new. A box that only changes the scene, or restates the previous box, fails.
 3. Action box. Objective: box 7 moves the reader from (g) to (h), the final designed stage, so the reader must see why the action is worth taking. The action box shows the result the action causes, for example what changed for a colleague. Record that part of the box as action_result, quoted from the box. Asking without a reason fails.
 4. Maker-pretest honesty. Objective: a reached judgment means the reader reached the next perception, not that the reader repeated the request. On box 7, record reached_basis on every response judged reached: box_result when the answer reaches (h) from the result the box shows, or invitation_only when the answer only restates the invitation. invitation_only does not count as reached. moves_when is applied strictly: a skeptic judged reached or softened records moves_when_evidence, the words from that reader's own answer that meet the cited moves_when. Recognition without the condition moves_when names does not meet it.
@@ -69,7 +69,7 @@ Premise change: the reaction gate in 0.2.27 and the earlier maker pretest both a
    - 3, surprise or tension: 「少し驚いた」 ("I was a little surprised"), 「耳が痛い」 ("that stings"). Reacted.
    The 0.2.27 reacted flag must follow this definition. If reacted is true but reaction_level is 0 or 1, the record fails. If reacted is true and reaction_words matches only a non-reaction anchor, such as 納得, 安心感 or 試してみたい, and no recognition, surprise or tension anchor, the record fails.
 2. Blind reaction pretest. Objective: the gating score comes from a reader of the boxes who does not know what the maker intended. A separate agent, with no access to the maker's intent or draft history, scores reaction on the final boxes. Record it in blind_reaction_pretest: pretester_role, a role and not a name, such as "blind non-maker reaction pretester"; blindness_attestation with inputs_given "final boxes only", maker_intent_seen false and draft_history_seen false; and busy_one_read for stimuli 1 to 7 with the reaction fields above. The blind score must meet the reaction floor in the Reaction gate (v0.2.27) section. A record without a blind reaction pretest is refused, including a maker-only reaction. Calibration: compare the record's own reaction with the blind reaction, per reader per box, across the 70 slots. If agreement is below 80 percent, the record fails and the checker prints the number. The 80 percent figure is a backstop for the objective that the pretest predicts blind reaction.
-3. Box writing method. Objective: the reader meets a moment from their own work, so recognition can happen on one read. Write each box as a lived or witnessed moment in the reader's own work. Generic examples: the moment the reader stops because internal data cannot be pasted into the tool; the review session whose red-pen corrections end; reusing the same request on next month's work. Show the outcome as something that happened to a person in that moment. Backstop: flag a box whose final clause is a capability or availability statement. The default pattern list is できます ("can do"), 試せます ("you can try"), 出せます ("you can produce"), 不要です ("not needed"), 戻りました ("it came back"), 使えます ("can use"), 頼めます ("can request"), and the English equivalents "you can", "can try", "is available", "not needed" and "no need". The list can be replaced with --capability-patterns PATTERNS.json, a JSON list of strings. A flag means rewrite the box as a moment. Passing the backstop does not show that readers reacted.
+3. Box writing method. Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story. Write each box as a statement the reader can check against their own experience: present tense, about their work, verifiable as true or false for them. Generic example: "When you leave out the conditions in a request, the first draft comes back needing your own edits." The reader can answer whether this is true of their own drafts. State one habit, condition and result that the reader can verify. Non-examples: a past anecdote ("Last week I asked the tool for a draft and spent the evening fixing it") and a one-off 今回は ("this time") story both fail. Backstop: flag a box whose final clause is a capability or availability statement. The default pattern list is できます ("can do"), 試せます ("you can try"), 出せます ("you can produce"), 不要です ("not needed"), 戻りました ("it came back"), 使えます ("can use"), 頼めます ("can request"), and the English equivalents "you can", "can try", "is available", "not needed" and "no need". The list can be replaced with --capability-patterns PATTERNS.json, a JSON list of strings. A flag means rewrite the box as a checkable present-tense statement. Passing the backstop does not show that readers reacted.
 4. Real-reader read before show. Objective: the stimulus bar comes from real readers, so one real reader must react before a lock goes to the owner. Before the lock can go to the owner at the show stage, record real_reader_reaction: reader_kind "real", read_by_role "non-maker", and quotes, the real reader's own words. Check it with --show. A missing real-reader read is refused.
 
     python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --show RECORD.json SHEET-DATA.json --panel PANEL.json
@@ -78,9 +78,9 @@ Cross-reference: the reaction floor, adjacent-box distinctness, the action box r
 
 ## Write the stimulus itself
 
-Start from the locked perception change of that one transition. Ask what single moment, sentence, figure or object would make this reader say the next perception without being told it.
+Start from the locked perception change of that one transition. Ask what single checkable statement, supported by a figure or object where useful, would make this reader say the next perception without being told it.
 
-- Put the actual scene, line, sourced figure or artifact into the 知覚刺激 box, in the everyday words the target reader uses.
+- Put a present-tense statement the reader can check against their own work into the 知覚刺激 box (知覚刺激 means "perception stimulus"), in the everyday words the target reader uses. Any supporting line, sourced figure or artifact belongs to that statement.
 - Carry one transition per box. Do not copy the next perception into the box as an instruction; the concrete material should lead the reader there.
 - Use figures only with their real meaning and population. Mark clearly in the working record whether a scene is recorded, sourced or illustrative. Never present an invented customer result as evidence.
 - Keep placement and production notes, such as where the box will appear, in the carrier field or the working record.
@@ -92,24 +92,25 @@ Transition for a bicycle shop reader: from "a bit of noise from my bicycle is no
 
 | | 知覚刺激 |
 | --- | --- |
-| Bad | Show a common scene of bicycle trouble and explain why maintenance matters. |
-| Good | 「雨の朝、交差点でブレーキを握ったら、いつもよりキーッと鳴って、止まるまでが長かった。」 |
+| Bad | 「雨の朝、交差点でブレーキを握ったら、いつもよりキーッと鳴って、止まるまでが長かった。」 (*"On a rainy morning, when I pulled the brake at an intersection, it squeaked more than usual and took longer to stop."*) |
+| Good | 「雨の日の交差点で強く握るブレーキは、鳴って止まりにくい。」 (*"A brake pulled hard at an intersection on a rainy day squeaks and takes longer to stop."*) |
+| Bad | 「今回はブレーキの音を記録するだけで済んだ。」 (*"This time it ended with just recording the brake noise."*) |
 
-The bad example names a category. The good example is the moment itself.
+The bad examples tell a past anecdote or a one-off story. The good example is a present-tense statement the rider can check against their own riding.
 
 ## Stimulus anatomy
 
-A concrete scene can still fail the read-aloud test. Readers then describe the scene, read it as someone else's story, or take a closing sentence as being told what to think. The box has to give the reader enough to reach the next perception on their own, and nothing that decides it for them.
+A concrete statement can still fail the read-aloud test. Readers then restate it, read it as someone else's story, or take a closing sentence as being told what to think. The box has to give the reader enough to reach the next perception on their own, and nothing that decides it for them.
 
 Before writing, name the from-perception and the to-perception of that one transition. Then check the box against each part below.
 
 ### (a) The visible before state
 
-Show what the reader asked, wrote or did first, in their own work context. The starting perception is a habit the reader does not yet see as a cause. When the box shows the earlier request or action, the reader can compare it with what happened next and notice the cause. A box that shows only the trouble, without what came before it, leaves readers at sympathy or at a different explanation.
+State what the reader asks, writes or does first, in their own work context. The starting perception is a habit the reader does not yet see as a cause. When the box states the action, the reader can compare it with the result in their own work and notice the cause. A box that shows only the trouble, without what came before it, leaves readers at sympathy or at a different explanation.
 
 ### (b) An outcome signal inside the box
 
-Show what happened as a result, in a way that cannot be read two ways: how much was revised, whether the result was used, or what came back. Avoid phrases that can mean opposite things, such as a gesture that could be either stopping or starting. Do not end with the writer's conclusion, such as "the difference is clear" or "this seems better". A stated conclusion reads as steering, and skeptical readers push back. Leave the conclusion for the reader to draw from the outcome.
+State the result in the present tense, in a way that cannot be read two ways: how much revision remains, whether the result gets used, or what comes back. Avoid phrases that can mean opposite things, such as a gesture that could be either stopping or starting. Do not end with the writer's conclusion, such as "the difference is clear" or "this seems better". A stated conclusion reads as steering, and skeptical readers push back. Leave the conclusion for the reader to draw from the outcome.
 
 ### (c) Self-contained referents
 
@@ -121,7 +122,7 @@ The target readers work in different industries. A scene tied to one industry, s
 
 ### (e) Later stages carry the shareable thing itself
 
-From satisfaction onward, including the move to repeat use and to advocacy, the box shows the thing the reader would reuse or share: the procedure, the output, or the moment of passing it on, together with the result it produced. Do not compare the reader with a colleague who is doing worse. Readers read that comparison as boasting and reject it, and a comparison gives them nothing to pass on.
+From satisfaction onward, including the move to repeat use and to advocacy, the box states a checkable fact about the thing the reader would reuse or share: the procedure, the output, or passing it on, together with the result it produces. Do not compare the reader with a colleague who is doing worse. Readers read that comparison as boasting and reject it, and a comparison gives them nothing to pass on.
 
 ## Anatomy examples
 
@@ -131,38 +132,38 @@ Before state and outcome, for a reader moving from "my bike is fine" to "the noi
 
 | | 知覚刺激 |
 | --- | --- |
-| Bad | 「坂道でブレーキがキーッと鳴った。点検したほうがいいのかもしれない。」 |
-| Good | 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」 |
+| Bad | 「坂道でブレーキがキーッと鳴った。点検したほうがいいのかもしれない。」 (*"The brake squeaked on the slope. Maybe I should get it checked."*) |
+| Good | 「下り坂でブレーキを一気に握ると、鳴る音が家まで続く。」 (*"When you pull the brake hard at once on a downhill slope, the squeak continues all the way home."*) |
 
-The bad box shows the trouble and then tells the reader the conclusion. The good box shows what the rider did first and what followed, so the rider connects the two.
+The bad box tells a past event and then gives the reader the conclusion. The good box states the rider's action and its result in the present tense, so the rider can check both against their own riding.
 
 Outcome that can be read two ways:
 
 | | 知覚刺激 |
 | --- | --- |
-| Bad | 「整備士のメモを見て、工具を置いた。」 |
-| Good | 「整備士のメモは、直した所と様子を見る所に分かれていた。工具を使わずに、そのまま乗って帰った。」 |
+| Bad | 「整備士のメモを見ると、工具を置く。」 (*"When you see the mechanic's note, you put down the tool."*) |
+| Good | 「整備士のメモで直す所と見る所が分かれる。」 (*"The mechanic's note separates the parts to fix from the parts to watch."*) |
 
 Referent outside the box:
 
 | | 知覚刺激 |
 | --- | --- |
-| Bad | 「あの手順の下に、自転車の状態を一行で書く。」 |
-| Good | 「点検票の『ブレーキ』の欄に、『下り坂で鳴る』と一行だけ書いた。」 |
+| Bad | 「あの手順の下に、自転車の状態を一行で書く。」 (*"You write the bicycle's condition in one line under that procedure."*) |
+| Good | 「点検票の『ブレーキ』の欄は、『下り坂で鳴る』の一行で整備先に伝わる。」 (*"The brake field of the inspection sheet reaches the mechanic with the single line 'squeaks downhill'."*) |
 
 One-industry scene:
 
 | | 知覚刺激 |
 | --- | --- |
-| Bad | 「ロードバイクのカーボンホイールで、下り坂のブレーキングを記録した。」 |
-| Good | 「通勤の自転車で、いつもの下り坂。ブレーキを握ったときの音を、その場でメモした。」 |
+| Bad | 「ロードバイクのカーボンホイールでは、下り坂の制動を毎回記録する。」 (*"With carbon wheels on a road bike, you record your downhill braking every time."*) |
+| Good | 「通勤の自転車では、下り坂のブレーキ音をメモすると点検に出しやすい。」 (*"On a commuter bicycle, writing down the brake noise heard on downhill slopes makes it easier to request an inspection."*) |
 
 Later stage, sharing:
 
 | | 知覚刺激 |
 | --- | --- |
-| Bad | 「隣の人はまだブレーキの音に困っている。自分はもう直して、気持ちよく走っている。」 |
-| Good | 「同僚が『またブレーキが鳴る』と言ったので、点検票に書いた一行を見せた。同僚も同じように書いて、翌日には点検に出した。」 |
+| Bad | 「隣の人はまだブレーキの音に苦しむ。自分は直した自転車で快適に走る。」 (*"The person next to you still suffers from brake noise. You ride comfortably on a fixed bicycle."*) |
+| Good | 「点検票の一行は、ブレーキ音に困る同僚も同じように使える。」 (*"The single line on the inspection sheet works the same way for a colleague troubled by brake noise."*) |
 
 ## Read-aloud test
 
@@ -193,6 +194,8 @@ Record format:
           "from": "starting perception",
           "to": "next perception",
           "stimulus": "exact box text",
+          "statement_form": "checkable_statement",
+          "reader_check": "what the reader can verify as true or false about their own work",
           "responses": [
             {"persona": "R01 reader 1", "answer": "reader's own words", "judgment": "reached", "pass": true, "evidence": "part of the stimulus that caused it"}
           ]
@@ -210,17 +213,17 @@ One box starts the move of one transition. The reader meets that box alone, and 
 
 The seven boxes together carry the sequence. Proof that a way of working repeats, and the removal of doubts that a later stage still names, belong to later boxes and to reader evidence after release. A single box is not required to convince a reader that the result always happens, or that it works for everyone.
 
-Do not write a general claim into a box to satisfy a reader who asks for "always". Show the moment of this transition. If the transition itself is about the next occasion, show that later occasion inside the box.
+Do not write a general claim into a box to satisfy a reader who asks for "always". State this transition as a checkable present-tense statement. If the transition itself is about the next occasion, state that later occasion inside the box.
 
 ## Writing patterns for skeptic types
 
 Use the skeptic types named in the locked panel. Write the box so that type can still start the next perception. These patterns come from the repeated misses of skeptical readers, and from research on proof for skeptical business readers: show the mechanism and the intermediate step, keep conditions visible, and let the reader draw the conclusion.
 
-- Blames the AI tool. Show what the reader did first, and show what came back differently because of that action. A better count alone can be read as the tool's luck. The link between the reader's action and the changed reply is what this reader can attribute to the way of asking.
-- One run proves nothing. Show the intermediate step between the earlier action and the result, so one occasion can still make the next perception plausible. Do not claim that it always works. When the transition is about using the same way again, show a later occasion, not only the first result.
-- Reads a scene as a procedure. Write a past moment that a person lived: what they did, and what followed. Do not write the box as an instruction to follow, and do not write a finished report of something already shared. A record of inputs and counts is read as a procedure.
+- Blames the AI tool. State what the reader does first, and what comes back differently because of that action. A better count alone can be read as the tool's luck. The link between the reader's action and the changed reply is what this reader can attribute to the way of asking.
+- One run proves nothing. State the intermediate step between the action and the result, so the reader can check the link in their own work. Do not claim that it always works. When the transition is about using the same way again, show a later occasion, not only the first result.
+- Reads a scene as a procedure. Write a present-tense statement about the reader's work that the reader can verify as true or false. Do not write the box as an instruction to follow, and do not write a finished report of something already shared. A record of inputs and counts is read as a procedure.
 - Suspects cherry-picked numbers. Keep the conditions of a comparison visible in the box: the same person, the same task, the same day, or whatever was held constant.
-- Doubts second-hand words. Show the observed result after the other person acted, not only what someone said.
+- Doubts second-hand words. State the result the reader can observe, not only what someone says.
 
 ## Fitting the sheet
 
@@ -232,7 +235,7 @@ Do not use a fix count as the main proof of a stimulus.
 
 "Concrete" means the objects and situations inside the brand's message to the reader: the request, the question that came back, the memo, the next report, the colleague. It does not mean a story narrated from inside the reader's head.
 
-Do not write what the reader felt, doubted, or realised. Put that inner shift in the perception field. The stimulus shows the reader the situation or asks the reader about it, so the reader can make the shift.
+Do not write what the reader felt, doubted, or realised. Put that inner shift in the perception field. The stimulus states the reader's situation so that the reader can check it against their own work and make the shift.
 
 A discovery can still be part of the message, but only as something the message puts in front of the reader, such as the question that came back, not as a sentence about the reader realising it.
 
@@ -240,17 +243,51 @@ A discovery can still be part of the message, but only as something the message 
 
 - Box 5, the move into satisfaction, must show a visibly observed reduction in fixing. Do not echo the target wording in place of that observation.
 - Give each box a different concrete discovery. Do not reuse the same business finding in every box.
-- Do not write a box as telegraphic steps, such as an input, then an answer, then a realization joined as a procedure. Show a moment the reader can recognise, as a message to the reader, not as narration of the reader's inner state.
-- Keep the stage designed for each skeptic's objection clearly present: framing contrast on the same tool, two or more distinct tasks at repeat use, a recognisable moment without step syntax, written as a message to the reader, controlled conditions or anonymization, and a discovery the reader observes.
+- Do not write a box as telegraphic steps, such as an input, then an answer, then a realization joined as a procedure. Write a present-tense statement the reader can check against their own work, as a message to the reader, not as narration.
+- Keep the stage designed for each skeptic's objection clearly present: framing contrast on the same tool, two or more distinct tasks at repeat use, a checkable present-tense statement without step syntax, written as a message to the reader, controlled conditions or anonymization, and a discovery the reader observes.
 
 ## Voice-of-customer grounding, screened panel, and standalone check (v0.2.29)
 
 **Objective:** Every Perception Flow Model box makes a real target reader think "that is me", because it is built from things real target readers actually said, and it is tested on readers who genuinely have the problem, against a pass mark grounded in real copy-testing norms.
 
 1. **Sourced voice-of-customer file before drafting:** Collect at least 30 sourced statements (`--voc VOC.csv` or JSON), each with `id`, `url`, `date`, `quote`, `closeness` (closeness to target), and `pfm_state` (Perception Flow Model state). Every box 1 to 7 records `voc_refs` citing the statement IDs it uses. A box with no valid `voc_refs` fails before scoring (`VOC_MISSING`, `VOC_TOO_FEW`, `VOC_REFS_MISSING`).
-2. **Customer-language lexicon check (backstop):** Secondary mechanical backstop (`LEXICON_BACKSTOP`). Extracts key nouns and verbs (Japanese kanji/katakana and English content words, or a configurable `--key-terms` JSON list) and flags any term in a box that appears in no voice-of-customer statement (unless recorded in `deliberate_paraphrase`).
+2. **Customer-language lexicon check (backstop):** Secondary mechanical backstop (`LEXICON_BACKSTOP`). Extracts key nouns and verbs (Japanese kanji/katakana and English content words, or a configurable `--key-terms` JSON list) and flags any term in a box that appears in no voice-of-customer statement (unless recorded in `deliberate_paraphrase`). It stays strict for boxes 1 to 6.
+   - **Final call-to-action box only:** Box 7, the final call-to-action box, may name terms the reader needs in order to take the action, such as the offer's name. Objective: the reader can identify what to act on without letting the brand's own terms replace customer language in the earlier boxes. Pass an optional JSON list with `--brand-terms FILE`, or record it as `brand_terms` in the record or the sheet. Each entry has `term`, `objective` (why the brand must name it), and `source` or `date` (YYYY-MM-DD). Generic invented example: `[{"term": "Zenvora", "objective": "The offer's name, which the reader needs to identify what to act on.", "source": "locked offer definition", "date": "2026-12-20"}]`. Listed terms are exempt only in box 7. The same term in boxes 1 to 6 still fails `LEXICON_BACKSTOP` when it is absent from the voice-of-customer file, even if marked as a deliberate paraphrase. Other undocumented terms in box 7 still fail. An entry missing its term, objective, or both source and date fails (`BRAND_TERM_EXEMPTION_INVALID` backstop). Keep the list in the project's working files; this skill stores no brand terms.
 3. **Locked 10-reader screened reaction panel:** Lock 10 screened readers before drafting, record `reaction_panel_file` and `reaction_panel_sha256` in the lock, embed that exact panel in `blind_reaction_pretest`, and refuse mismatched reader ID sets (`REACTION_PANEL_MISSING`, `REACTION_PANEL_UNSCREENED`, `REACTION_PANEL_SHA256_MISMATCH`, `BLIND_PANEL_MISMATCH`, `REACTION_PANEL_ID_MISMATCH`).
 4. **Non-reactor panel review:** Any reader who reacts to 0 boxes across two builds routes to `PANEL_REVIEW_REQUIRED` (exit 4), not another rewrite.
 5. **Locked 6/10 reaction floor and same-ID agreement:** Replaces the 8/10 floor with 6/10 (level 2 or 3) per box on the screened panel, citing CleverX (https://cleverx.com/blog/concept-testing-benchmarks-what-good-scores-look-like/) and mTab (https://mtab.com/blog/message-testing). Locked before drafting (`REACTION_FLOOR_DRIFT` if changed). Maker vs blind agreement stays at 80% or more, paired by the same reader IDs (`READER_ID_MISMATCH` if different).
 6. **Standalone per-box check:** Record `standalone_read` for stimuli 1 to 7 (`shown_alone: true`), showing each box alone without earlier boxes; each box must clear at least 8/10 understood and the locked 6/10 reacted floor with reader quotes (`STANDALONE_READ_MISSING`, `STANDALONE_READ_FAILED`).
-7. **Retained v0.2.28 checks:** Blind pretest, `--show` real-reader read by a non-maker, lived-moment form, capability-ending backstop, adjacent-box distinctness, action-box result, and schema v2 shift panel checks remain active.
+7. **Retained v0.2.28 checks:** Blind pretest, `--show` real-reader read by a non-maker, statement-form check, capability-ending backstop, adjacent-box distinctness, action-box result, and schema v2 shift panel checks remain active.
+
+## Blind candidate tournament, statement-form lint, and repetition lint (v0.2.30)
+
+**Objective:** A Perception Flow Model locks only when a blind panel, not the maker, chooses lines that make real screened readers react.
+
+1. **Blind candidate tournament (no maker selection or scoring):**
+   - For each of boxes 1 to 7, the maker writes **at least 5 mechanism-varied candidates** in `candidates.json`, each declaring its `mechanism`, with **at least 3 distinct mechanisms per box** (for example: `contrast`, `constraint_exposure`, `cost_of_rework`, `concrete_trigger`, `workflow_consequence`). Justification: 3+ mechanisms prevent the pool from collapsing into five minor rewordings of one maker favourite.
+   - The maker **never** scores or selects lines (no `maker_score`, `maker_rank`, `maker_selected`, `maker_pick`, or `maker_reaction` on candidates).
+   - The blind agent scores every candidate and records the 7 winners in `candidate_selection` (`selector_role` must be a blind/non-maker role, and every final stimulus must match the blind winner from the pool).
+   - Codes: `CANDIDATE_POOL_MISSING` (missing pool, < 5 candidates per box, missing mechanism, or < 3 distinct mechanisms), `MAKER_SELECTED` (maker role selected, winner not in pool, final box differs from blind winner, or maker score present on any candidate).
+
+2. **Statement-form lint (`STIMULUS_NARRATION`, mechanical backstop):**
+   - **Objective (owner's rule):** Stimuli are statements that create the shift, not narration.
+   - **Checkable statement:** The reader recognises themselves by checking the statement against their own work, not by being told a story. This replaces the writing method of v0.2.27 to v0.2.29. Each final box records `"statement_form": "checkable_statement"` and `reader_check`, which names what the reader can verify as true or false about their own work. A missing declaration, `lived_moment`, `past_anecdote`, or any other value fails `STIMULUS_NARRATION`. Both the full check and `--form` enforce this.
+   - **Earlier record fields:** The `--form` command keeps its name because it names a checking mode; it now checks for checkable statements. Earlier per-box fields (`form`, `stimulus_form`, `writing_form`, `writing_method`) are still read only when they declare `checkable_statement`; any narrative value in them fails, even if another field declares the current form. The record-level `method` still describes who simulated the readers, but it fails if it declares a retired narrative form.
+   - The pattern backstops remain active, including sentence-final past tense (〜た, 〜でした, 〜ました, Japanese past endings). A past-tense story, quoted inner monologue, hook question, or before/after claim FAILS.
+   - Worked examples (generic workplace AI rework, with English glosses):
+     - **PASS (checkable present-tense statement):** 「条件を書かずにAIへ下書きを頼むと、出力の修正を自分でやり直す。」 (*"When you ask AI for a draft without stating conditions, you redo the output edits yourself."*): present tense and about the reader's work; the reader can say whether it is true or false that they redo edits in this case.
+     - **FAIL (`past_tense_anecdote_tara_ta`):** 「下書きをAIに頼んだら、翌朝まで直すことになった。」 (*"When I asked AI for a draft, I ended up fixing it until the next morning."*: past-tense `〜たら〜した` anecdote).
+     - **FAIL (`this_time_anecdote`):** 「今回は資料の確認だけで済んだ。」 (*"This time it ended with just checking the document."*: `今回は` "this time" one-off story).
+     - **FAIL (`quoted_inner_monologue`):** 「「社内データを入れていいか不安」。そう思って入力を止める。」 (*"'Unsure whether to paste company data.' Thinking that, you stop."*: quoted thought `「...」` + `そう思って` / `〜と思った` "I thought").
+     - **FAIL (`hook_question`):** 「毎回プロンプトを書き直していませんか。」 (*"Aren't you rewriting prompts every time?"*: box ending in a hook question `ませんか` / `でしょうか` / `?`).
+     - **FAIL (`before_after_claim`):** 「同じ手順で頼めば、手直しの手間がなくなった。」 (*"Asking with the same steps made the rework disappear."*: `がなくなった` "X disappeared" before/after claim).
+   - Configurable via `--narration-patterns PATTERNS.json`.
+
+3. **Blind packet transitions (`BLIND_TRANSITIONS_MISSING`):**
+   - The blind packet must include the `from` and `to` states for all 7 boxes (`blind_reaction_pretest.transitions` or `--transitions transitions.md`), so the blind panel judges whether each candidate actually causes the intended shift.
+
+4. **Standalone blind validation (`--blind-only`):**
+   - Run `check_stimulus_read_aloud.py --blind-only BLIND.json` to validate a standalone blind pretest file without a full maker record. `standalone_read` is read from `blind_reaction_pretest.standalone_read` first, falling back to top-level `standalone_read` for v0.2.29 compatibility.
+
+5. **Repetition lint across boxes (`ADJACENT_PHRASE_REUSE`, mechanical backstop):**
+   - Flags any exact shared sentence or shared key phrase across any two boxes (default: >= 8 consecutive Japanese characters excluding stopwords, or >= 4 consecutive English words containing at least one content word; configurable via `--phrase-min-jp` and `--phrase-min-en`).

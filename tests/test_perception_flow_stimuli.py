@@ -62,12 +62,14 @@ def record(role="maker", judgments=None):
             "id": n,
             "from": "The brake noise is normal.",
             "to": "The brakes need checking.",
-            "stimulus": f"Bicycle scene {n}",
+            "stimulus": [f"Brake pad wear slows the downhill stop.", f"Dry chain noise rises on the morning climb.", f"Loose cable tension delays the rear lever.", f"Wet rim grit extends the corner glide.", f"Low tire pressure drags on the bridge.", f"Bent rotor rub clicks at every turn.", f"Fresh pad check restores crisp control."][n - 1],
             "voc_refs": [f"V{n:02d}"],
+            "statement_form": "checkable_statement",
+            "reader_check": f"Whether statement {n} is true of the reader's own work.",
             "responses": responses,
         })
         if n == 7:
-            items[-1]["action_result"] = "Bicycle scene 7"
+            items[-1]["action_result"] = items[-1]["stimulus"]
     sheet = {"stimuli": [{"stimulus": x["stimulus"]} for x in items]}
     busy = []
     for n in range(1, 8):
@@ -99,7 +101,7 @@ def record(role="maker", judgments=None):
             "id": f"V{i:02d}",
             "url": f"https://example.org/voc/{i}",
             "date": "2026-12-20",
-            "quote": f"Bicycle scene {i}: the brakes took longer to stop on my daily ride.",
+            "quote": "Brake pad wear slows downhill stop; dry chain noise rises morning climb; loose cable tension delays rear lever; wet rim grit extends corner glide; low tire pressure drags bridge; bent rotor rub clicks turn; fresh check restores crisp control.",
             "closeness": "target",
             "pfm_state": "state_a",
         }
@@ -154,10 +156,28 @@ def record(role="maker", judgments=None):
         "busy_one_read": busy,
         "adjacent_distinctness": distinct,
         "standalone_read": standalone,
+        "candidates": [
+            {
+                "id": n,
+                "candidates": [
+                    {"id": f"c{n}_1", "mechanism": "contrast", "text": items[n - 1]["stimulus"]},
+                    {"id": f"c{n}_2", "mechanism": "constraint", "text": f"Alt constraint option {n} for bike check."},
+                    {"id": f"c{n}_3", "mechanism": "consequence", "text": f"Alt consequence option {n} for bike check."},
+                    {"id": f"c{n}_4", "mechanism": "trigger", "text": f"Alt trigger option {n} for bike check."},
+                    {"id": f"c{n}_5", "mechanism": "evidence", "text": f"Alt evidence option {n} for bike check."},
+                ],
+            }
+            for n in range(1, 8)
+        ],
         "blind_reaction_pretest": {
             "pretester_role": "blind non-maker reaction pretester",
             "reaction_floor": 6,
             "reaction_panel": copy.deepcopy(rpanel),
+            "transitions": [{"id": n, "from": f"Start state {n}", "to": f"Next state {n}"} for n in range(1, 8)],
+            "candidate_selection": {
+                "selector_role": "blind non-maker reaction pretester",
+                "winners": [{"id": n, "text": items[n - 1]["stimulus"]} for n in range(1, 8)],
+            },
             "blindness_attestation": {
                 "inputs_given": "final boxes only",
                 "maker_intent_seen": False,

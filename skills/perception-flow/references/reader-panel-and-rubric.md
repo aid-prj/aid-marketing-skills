@@ -51,14 +51,18 @@ An answer that repeats the target wording without showing the reader got there f
 
 Worked examples, generic, for a bicycle shop reader moving from "the brake noise is normal" to "the noise comes from how I brake, so I should change how I brake":
 
-Box: 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」
+Every box is a present-tense statement about the reader's work that the reader can check as true or false. Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story. Before scoring answers, refuse a box that tells a past anecdote or a 今回は ("this time") story, or that does not declare `statement_form: "checkable_statement"` with a `reader_check`.
+
+Non-example: 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」 (*"On the downhill slope, I pulled the brake hard all at once. It squeaked and kept squeaking until I got home."*) fails because it tells a past anecdote.
+
+Box: 「下り坂でブレーキを一気に握ると、鳴る音が家まで続く。」 (*"When you pull the brake hard at once on a downhill slope, the squeak continues all the way home."*)
 
 | Answer | Judgment | Why |
 | --- | --- | --- |
-| 「一気に握ったから鳴ったんだと思う。握り方を変えれば減りそう。」 | reached | Connects the rider's own action to the noise and to a change. |
-| 「下り坂でブレーキが鳴って、家まで鳴り続けた、という話。」 | restated | Retells the scene and stops there. |
-| 「ブレーキの部品が古いだけでしょう。」 | other | Places the cause elsewhere. |
-| 「整備の手順の説明ですね。」 | other | Reads the box as an instruction. |
+| 「一気に握ったから鳴ったんだと思う。握り方を変えれば減りそう。」 (*"I think it squeaked because I pulled hard. Changing how I brake would reduce it."*) | reached | Connects the rider's own action to the noise and to a change. |
+| 「下り坂で一気に握ると、ブレーキの音が家まで続く、という話。」 (*"It's saying that pulling hard on a downhill slope makes the brake noise continue home."*) | restated | Retells the statement and stops there. |
+| 「ブレーキの部品が古いだけでしょう。」 (*"The brake parts are probably just old."*) | other | Places the cause elsewhere. |
+| 「整備の手順の説明ですね。」 (*"This is an explanation of a maintenance procedure."*) | other | Reads the box as an instruction. |
 
 Record the judgment on every response, with the evidence: the part of the answer and the part of the box that decided it.
 
@@ -171,3 +175,11 @@ Per-box floors stay, so a weak box cannot hide behind the sequence. An objection
   - **mTab**, *Message Testing* (https://mtab.com/blog/message-testing): in its worked monadic test (200 category buyers per message), the leading messages scored 52% to 63% on motivation to buy and 60% to 68% on believability (six-message average motivation 51.8%), and small gaps on small samples are noise.
 - Lock `reaction_floor: 6` before drafting; any record whose floor differs from the lock fails (`REACTION_FLOOR_DRIFT`).
 - Keep maker vs blind reaction agreement at **80% or more**, now paired strictly by the **same reader IDs** across all 70 `(box, reader_id)` slots.
+
+### Mechanical panel screening backstop (`PANEL_SCREEN_FAIL`, v0.2.30)
+- **Objective:** Reaction scores come only from readers who mechanically satisfy the panel's declared target criteria, so out-of-range personas never distort the reaction floor.
+- **Backstop checks:** When `screening_criteria` declares numeric ranges or enumerations on the reaction panel, the checker mechanically verifies every reader's:
+  - **Company size:** `company_size` (or employee count parsed from `industry`, e.g. `従業員260名` / `260 employees`) against `company_size_min` / `company_size_max` / `company_size_range` (or a range stated in `screening_criteria.source` / `icp`). Example: a reader at 520 employees fails a 20 to 300 range (`PANEL_SCREEN_FAIL`).
+  - **Role:** `role` / `role_category` against `allowed_roles` and `excluded_roles`.
+  - **AI use:** `ai_use` / `ai_stance` against `allowed_ai_use`.
+  - **Redo evidence:** `redo_evidence` / `problem_evidence` non-empty (and matching `redo_keywords` when declared).

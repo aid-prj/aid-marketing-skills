@@ -2,10 +2,11 @@
 """Check the free-text read-aloud test record for Perception Flow Model stimuli.
 
 Usage:
-  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json] [--voc VOC.csv] [--reaction-panel RPANEL.json] [--lock LOCK.json] [--prior-record PRIOR.json] [--blind-pretest BLIND.json] [--key-terms TERMS.json]
+  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json] [--voc VOC.csv] [--reaction-panel RPANEL.json] [--lock LOCK.json] [--prior-record PRIOR.json] [--blind-pretest BLIND.json] [--key-terms TERMS.json] [--brand-terms BRAND-TERMS.json]
   check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
   check_stimulus_read_aloud.py --form SHEET-DATA.json [--capability-patterns PATTERNS.json]
   check_stimulus_read_aloud.py --show RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
+  check_stimulus_read_aloud.py --blind-only BLIND.json [--reaction-panel RP.json] [--lock LOCK.json] [--transitions T.md] [--candidates C.json]
 
 Exit 0 when all seven stimuli have ten distinct simulated readers from a
 schema v2 panel, every box meets the calibrated floors, and the sequence covers
@@ -65,6 +66,7 @@ Each response persona starts with its panel persona id, such as R01.
 judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
 import csv
+import datetime
 import hashlib
 import json
 import sys
@@ -138,6 +140,26 @@ JP_KATA_RE = re.compile(r"[ァ-ヶー]{2,}")
 EN_WORD_RE = re.compile(r"[A-Za-z][A-Za-z0-9_-]{3,}")
 SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 DATE_RE = re.compile(r"\b\d{4}(?:-\d{2}(?:-\d{2})?)?\b")
+
+# v0.2.30 constants
+CANDIDATE_MIN_PER_BOX = 5
+CANDIDATE_MIN_MECHANISMS = 3
+JP_PHRASE_MIN_CHARS = 8
+EN_PHRASE_MIN_WORDS = 4
+
+DEFAULT_NARRATION_PATTERNS = [
+    ("past_tense_anecdote_tara_ta", r"(?:したら|んだら|ったら|いたら|せたら|見たら|頼んだら|見せたら).{1,60}(?:した|んだ|った|いた|きた|済んだ|使った|進んだ|戻った|変わった)(?:。|$)"),
+    ("this_time_anecdote", r"今回は"),
+    ("quoted_inner_monologue", r"「[^」]{2,60}」[。、]?(?:そう思っ|と思っ|と感じ|と考え)"),
+    ("hook_question", r"(?:ませんか|でしょうか)[。？?]|(?:[？?])$"),
+    ("before_after_claim", r"(?:がなくなった|はなくなった|ゼロになった|いらなくなった)"),
+    ("en_past_anecdote", r"(?i)\b(?:last week|this time|yesterday|when i tried)\b"),
+    ("past_tense_ending", r"(?:た|でした|ました)(?=[。！!]|\s*$)"),
+    ("en_first_person_past", r"(?i)\b(?:i|we)\s+(?:asked|wrote|tried|did|was|were|had|saw|got|made|sent|checked|fixed|ended)\b"),
+]
+EMP_COUNT_RE = re.compile(r"(?:従業員\s*(\d{1,6})\s*名|(\d{1,6})\s*(?:employees|staff|people))", re.I)
+EMP_RANGE_RE = re.compile(r"(\d{1,6})\s*(?:to|-|~|〜)\s*(\d{1,6})\s*(?:employees|名)", re.I)
+JP_CHUNK_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]{2,}")
 DISTINCT_MIN = 7
 
 # Blind reaction pretest (v0.2.28). Objective: a box makes a busy reader react on
@@ -159,7 +181,7 @@ REACTION_ANCHORS = (
     "that's exactly us", "that's me", "that is me", "surpris", "recognis", "recogniz", "sting",
 )
 # Backstop only. A final clause that states a capability, permission or
-# availability is a likely flat ending. The primary method is a lived moment.
+# availability is a likely flat ending. The primary method is a checkable present-tense statement.
 CAPABILITY_ENDINGS = (
     "できます", "試せます", "出せます", "不要です", "戻りました", "使えます", "頼めます",
     "you can", "can try", "is available", "not needed", "no need",
@@ -336,7 +358,150 @@ def _extract_key_terms(text, configured_terms=None):
     return found
 
 
-def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
+FINAL_CTA_BOX = 7
+CHECKABLE_STATEMENT = "checkable_statement"
+LEGACY_FORM_FIELDS = ("form", "stimulus_form", "writing_form", "writing_method")
+
+
+def _documented(v):
+    if not filled(v):
+        return False
+    t = v.strip()
+    return t.lower() not in ("todo", "tbd", "placeholder", "none", "n/a", "unknown") and not (t.startswith("<") and t.endswith(">"))
+
+
+def _contains_term(text, term):
+    if term.isascii():
+        return bool(re.search(r"(?<![A-Za-z0-9_-])" + re.escape(term) + r"(?![A-Za-z0-9_-])", text, re.I))
+    return term in text
+
+
+def resolve_brand_terms(record, sheet, brand_terms):
+    """Validate a documented brand-term exemption list. Only the final CTA box may use it."""
+    errors, valid, listed = [], [], []
+    raw = brand_terms
+    if raw is None:
+        for src in (record, sheet):
+            if isinstance(src, dict) and src.get("brand_terms") is not None:
+                raw = src.get("brand_terms")
+                break
+    if raw is None:
+        return valid, listed, errors
+    if isinstance(raw, dict):
+        raw = raw.get("brand_terms")
+    if not isinstance(raw, list):
+        return valid, listed, ["BRAND_TERM_EXEMPTION_INVALID [backstop]: brand terms must be a JSON list of entries with term, objective, and source or date"]
+    for i, entry in enumerate(raw, 1):
+        if not isinstance(entry, dict):
+            if filled(entry):
+                listed.append(entry.strip())
+            errors.append(f"BRAND_TERM_EXEMPTION_INVALID [backstop]: brand term entry {i} is undocumented; record term, objective, and source or date")
+            continue
+        term = entry.get("term")
+        if _documented(term):
+            listed.append(term.strip())
+        missing = []
+        if not _documented(term):
+            missing.append("term")
+        if not _documented(entry.get("objective")):
+            missing.append("objective")
+        source = entry.get("source")
+        date = entry.get("date")
+        valid_date = False
+        if _documented(date):
+            try:
+                datetime.date.fromisoformat(date.strip())
+                valid_date = True
+            except ValueError:
+                valid_date = False
+        if not _documented(source) and not valid_date:
+            missing.append("source or date")
+        if missing:
+            errors.append(f"BRAND_TERM_EXEMPTION_INVALID [backstop]: brand term entry {i} ({term if isinstance(term, str) else 'no term'}) is missing: {', '.join(missing)}")
+        else:
+            valid.append(term.strip())
+    return valid, listed, errors
+
+
+def _legacy_declarations(obj, label):
+    errors = []
+    if not isinstance(obj, dict):
+        return errors
+    for key in LEGACY_FORM_FIELDS:
+        if key in obj:
+            val = obj.get(key)
+            if val != CHECKABLE_STATEMENT:
+                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: legacy field {key} declares {val!r}; only checkable_statement is accepted; the retired lived-moment and past-anecdote forms are refused")
+    return errors
+
+
+def check_statement_declarations(record, sheet, candidates=None):
+    """Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story."""
+    errors = []
+    rec_items = record.get("stimuli") if isinstance(record, dict) and isinstance(record.get("stimuli"), list) else []
+    sheet_items = sheet.get("stimuli") if isinstance(sheet, dict) and isinstance(sheet.get("stimuli"), list) else []
+    for label, top in (("record", record), ("sheet", sheet)):
+        if not isinstance(top, dict):
+            continue
+        for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
+            if key in top and top.get(key) != CHECKABLE_STATEMENT:
+                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: {key} declares {top.get(key)!r}; only checkable_statement is accepted")
+        if label == "record" and filled(top.get("method")):
+            m = top["method"].strip().lower().replace("-", "_").replace(" ", "_")
+            if m in ("lived_moment", "lived_or_witnessed_moment", "present_tense_lived_moment", "past_anecdote", "anecdote", "narration"):
+                errors.append(f"record: STIMULUS_NARRATION [backstop]: method declares retired form {top['method']!r}")
+    for n in range(1, 8):
+        ri = next((x for x in rec_items if isinstance(x, dict) and x.get("id") == n), None)
+        si = sheet_items[n - 1] if len(sheet_items) >= n and isinstance(sheet_items[n - 1], dict) else None
+        errors.extend(declaration_errors(n, [ri, si]))
+    pool = candidates
+    if pool is None and isinstance(record, dict):
+        pool = record.get("candidates") or record.get("candidate_pool")
+    if isinstance(pool, dict):
+        pool = pool.get("boxes") or pool.get("stimuli") or pool.get("candidates")
+    if isinstance(pool, list):
+        for idx, box in enumerate(pool, 1):
+            if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                for ci, c in enumerate(box["candidates"], 1):
+                    if not isinstance(c, dict):
+                        continue
+                    label = f"stimulus {box.get('id', idx)} candidate {ci}"
+                    errors.extend(_legacy_declarations(c, label))
+                    if "statement_form" in c and c.get("statement_form") != CHECKABLE_STATEMENT:
+                        errors.append(f"{label}: STIMULUS_NARRATION [backstop]: statement_form declares {c.get('statement_form')!r}; only checkable_statement is accepted")
+                    mech = c.get("mechanism")
+                    if filled(mech) and re.search(r"(?i)lived[ _-]*moment|witnessed[ _-]*moment|anecdote|past[ _-]*tense", mech):
+                        errors.append(f"{label}: STIMULUS_NARRATION [backstop]: mechanism {mech!r} is a retired narration form")
+    return errors
+
+
+def declaration_errors(n, sources):
+    errors = []
+    declarations = []
+    reads = []
+    for src in sources:
+        if not isinstance(src, dict):
+            continue
+        errors.extend(_legacy_declarations(src, f"stimulus {n}"))
+        if "statement_form" in src:
+            declarations.append(("statement_form", src.get("statement_form")))
+        else:
+            for key in LEGACY_FORM_FIELDS:
+                if src.get(key) == CHECKABLE_STATEMENT:
+                    declarations.append((key, src.get(key)))
+        if "reader_check" in src:
+            reads.append(src.get("reader_check"))
+    if not declarations:
+        errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: statement_form is missing; declare checkable_statement")
+    for key, val in declarations:
+        if val != CHECKABLE_STATEMENT:
+            errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: {key} declares {val!r}; only checkable_statement is accepted; the retired lived-moment and past-anecdote forms are refused")
+    if not reads or not all(_documented(x) for x in reads):
+        errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: reader_check must state what the reader can verify as true or false about their own work")
+    return errors
+
+
+def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None, brand_terms=None):
     """Rules 1 & 2 (v0.2.29): sourced VOC >= 30 rows, per-box voc_refs, and customer-language lexicon backstop."""
     errors = []
     rows = voc
@@ -347,6 +512,8 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
         elif isinstance(sheet, dict) and sheet.get("voc") is not None:
             raw = sheet.get("voc")
             rows = raw.get("statements") if isinstance(raw, dict) else raw
+    exempt_brands, listed_brands, brand_errors = resolve_brand_terms(record, sheet, brand_terms)
+    errors.extend(brand_errors)
     if not isinstance(rows, list) or not rows:
         errors.append(
             f"VOC_MISSING: sourced voice-of-customer file is missing; collect at least {VOC_MIN_STATEMENTS} sourced statements before drafting"
@@ -418,7 +585,14 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
             if isinstance(src, dict) and isinstance(src.get("deliberate_paraphrase"), list):
                 paraphrases.update(str(x).strip() for x in src["deliberate_paraphrase"] if filled(x))
         if isinstance(text, str) and text.strip() and all_quotes:
-            terms = _extract_key_terms(text, key_terms)
+            lex_text = text
+            if n == FINAL_CTA_BOX:
+                for bt in sorted(exempt_brands, key=len, reverse=True):
+                    if bt.isascii():
+                        lex_text = re.sub(r"(?<![A-Za-z0-9_-])" + re.escape(bt) + r"(?![A-Za-z0-9_-])", " ", lex_text, flags=re.I)
+                    else:
+                        lex_text = lex_text.replace(bt, " ")
+            terms = _extract_key_terms(lex_text, key_terms)
             missing_terms = []
             for tok in terms:
                 if tok in paraphrases or tok.lower() in {p.lower() for p in paraphrases}:
@@ -429,6 +603,15 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None):
                 else:
                     if tok not in corpus:
                         missing_terms.append(tok)
+            if n != FINAL_CTA_BOX:
+                for bt in listed_brands:
+                    in_voc = bt.lower() in corpus_lower if bt.isascii() else bt in corpus
+                    if not in_voc and _contains_term(text, bt):
+                        # A brand-term exemption never applies outside the final CTA box,
+                        # even when that box marks the term as a deliberate paraphrase.
+                        shown = bt.lower() if bt.isascii() else bt
+                        if shown.lower() not in {x.lower() for x in missing_terms}:
+                            missing_terms.append(shown)
             if missing_terms:
                 errors.append(
                     f"stimulus {n}: LEXICON_BACKSTOP [backstop]: key term(s) not found in any voice-of-customer statement: {', '.join(missing_terms)}"
@@ -480,6 +663,7 @@ def check_reaction_panel_lock(record, rpanel, rpanel_bytes, lock, lines):
         rp = record["blind_reaction_pretest"].get("reaction_panel")
     rp_info, rp_errs = load_reaction_panel(rp)
     errors.extend(rp_errs)
+    errors.extend(check_panel_screening_mechanical(rp))
 
     # Lock metadata (file + SHA-256 + locked reaction_floor)
     lk = lock if isinstance(lock, dict) else (record.get("reaction_panel_lock") or record.get("lock") if isinstance(record, dict) else None)
@@ -590,15 +774,22 @@ def check_non_reactor_audit(record, prior_record, lines):
 def check_standalone_read(record, rp_info, locked_floor, lines):
     """Rule 6 (v0.2.29): each box must be understood and recognised when shown alone, without earlier boxes."""
     errors = []
-    sa = record.get("standalone_read") if isinstance(record, dict) else None
+    sa = None
+    if isinstance(record, dict):
+        brp = record.get("blind_reaction_pretest")
+        if isinstance(brp, dict) and brp.get("standalone_read") is not None:
+            sa = brp.get("standalone_read")
+        else:
+            sa = record.get("standalone_read")
     if not isinstance(sa, list) or len(sa) != 7:
         return ["STANDALONE_READ_MISSING: per-box standalone_read for stimuli 1 to 7 (shown alone, without earlier boxes) is missing"]
     seen = set()
     for item in sa:
-        if not isinstance(item, dict) or item.get("id") not in range(1, 8):
+        item_id = next((item.get(k) for k in ("id", "box", "stimulus_id", "stimulus") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None) if isinstance(item, dict) else None
+        if not isinstance(item, dict) or item_id not in range(1, 8):
             errors.append("STANDALONE_READ_INVALID: standalone_read item without id 1 to 7")
             continue
-        n = item["id"]
+        n = item_id
         seen.add(n)
         if item.get("shown_alone") is not True:
             errors.append(f"stimulus {n}: STANDALONE_READ_INVALID: standalone_read must record shown_alone true")
@@ -634,12 +825,361 @@ def check_standalone_read(record, rp_info, locked_floor, lines):
     return errors
 
 
-def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None):
+
+def load_transitions_file(path):
+    """Parse transitions from JSON or Markdown (transitions.md) into a list of {id, from, to}."""
+    p = Path(path)
+    txt = p.read_text(encoding="utf-8")
+    if p.suffix.lower() == ".json":
+        data = json.loads(txt)
+        return data.get("transitions", data) if isinstance(data, dict) else data
+    out = []
+    # Match lines like "1. from -> to" or "| 1 | from | to |"
+    for m in re.finditer(r"(?m)^\s*(?:\|\s*)?(?:box\s*|stimulus\s*)?([1-7])(?:\.|\s*\|)\s*([^|\n]+?)(?:\s*(?:->|→|\|)\s*)([^|\n]+?)(?:\s*\|)?\s*$", txt, re.I):
+        out.append({"id": int(m.group(1)), "from": m.group(2).strip(), "to": m.group(3).strip()})
+    return out
+
+
+def check_candidate_tournament(record, sheet, candidates, selection, lines):
+    """Rule 1 (v0.2.30): >= 5 mechanism-varied candidates (>= 3 distinct mechanisms) per box, blind-selected only."""
+    errors = []
+    pool_raw = candidates
+    if pool_raw is None and isinstance(record, dict):
+        pool_raw = record.get("candidates") or record.get("candidate_pool")
+    if isinstance(pool_raw, dict):
+        pool_list = pool_raw.get("boxes") or pool_raw.get("stimuli") or pool_raw.get("candidates")
+    else:
+        pool_list = pool_raw
+    if not isinstance(pool_list, list) or len(pool_list) != 7:
+        errors.append("CANDIDATE_POOL_MISSING: candidates.json with 5 or more mechanism-varied candidates for each of boxes 1 to 7 is missing")
+        return errors
+
+    by_box = {}
+    for item in pool_list:
+        if not isinstance(item, dict):
+            continue
+        bid = next((item.get(k) for k in ("id", "box", "stimulus", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+        if bid not in range(1, 8):
+            continue
+        cands = item.get("candidates")
+        if not isinstance(cands, list) or len(cands) < CANDIDATE_MIN_PER_BOX:
+            errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: box needs at least {CANDIDATE_MIN_PER_BOX} candidates, found {len(cands) if isinstance(cands, list) else 0}")
+            continue
+        mechs = set()
+        texts = set()
+        for ci, c in enumerate(cands, 1):
+            if not isinstance(c, dict):
+                errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: candidate {ci} must be an object")
+                continue
+            ctext = c.get("text") or c.get("stimulus")
+            mech = c.get("mechanism")
+            if not filled(ctext) or not filled(mech):
+                errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: candidate {ci} must declare text and mechanism")
+                continue
+            texts.add(str(ctext).strip())
+            mechs.add(str(mech).strip().lower())
+            # Maker never scores or selects candidates
+            for forbidden in ("maker_score", "maker_rank", "maker_selected", "maker_pick", "maker_reaction"):
+                if c.get(forbidden) is not None:
+                    errors.append(f"stimulus {bid}: MAKER_SELECTED: candidate {ci} carries forbidden maker field {forbidden}; the maker never scores or selects lines")
+        if len(mechs) < CANDIDATE_MIN_MECHANISMS:
+            errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: box needs at least {CANDIDATE_MIN_MECHANISMS} distinct mechanisms, found {len(mechs)}")
+        by_box[bid] = texts
+    if set(by_box) != set(range(1, 8)):
+        errors.append("CANDIDATE_POOL_MISSING: candidate pool must cover boxes 1 to 7")
+
+    # Blind selection record
+    sel = selection
+    if sel is None and isinstance(record, dict):
+        blind = record.get("blind_reaction_pretest") if isinstance(record.get("blind_reaction_pretest"), dict) else {}
+        sel = blind.get("candidate_selection") or blind.get("selected_candidates") or record.get("candidate_selection")
+    if not isinstance(sel, dict):
+        errors.append("MAKER_SELECTED: blind candidate_selection record is missing; a blind panel, not the maker, must choose winning lines")
+        return errors
+    srole = sel.get("selector_role") or sel.get("pretester_role") or sel.get("role")
+    if not filled(srole) or "maker" == str(srole).strip().lower() or not any(w in str(srole).lower() for w in BLIND_ROLE_WORDS):
+        errors.append(f"MAKER_SELECTED: candidate selection role {srole!r} is not a blind/non-maker role")
+    winners = sel.get("winners") or sel.get("selected") or sel.get("selections")
+    if not isinstance(winners, list) or len(winners) != 7:
+        errors.append("MAKER_SELECTED: blind candidate_selection must record 7 winning lines (boxes 1 to 7)")
+        return errors
+
+    win_by_box = {}
+    for w in winners:
+        if not isinstance(w, dict):
+            continue
+        bid = next((w.get(k) for k in ("id", "box", "stimulus", "stimulus_id") if isinstance(w.get(k), int) and not isinstance(w.get(k), bool)), None)
+        wtext = w.get("text") or w.get("stimulus") or w.get("selected_text")
+        if bid in range(1, 8) and filled(wtext):
+            win_by_box[bid] = str(wtext).strip()
+            if bid in by_box and win_by_box[bid] not in by_box[bid]:
+                errors.append(f"stimulus {bid}: MAKER_SELECTED: selected line is not in the box's candidate pool")
+    if set(win_by_box) != set(range(1, 8)):
+        errors.append("MAKER_SELECTED: blind candidate_selection must name a winning line for each box 1 to 7")
+
+    # Verify final stimuli in record/sheet match the blind winners
+    rec_items = record.get("stimuli") if isinstance(record, dict) and isinstance(record.get("stimuli"), list) else []
+    sheet_items = sheet.get("stimuli") if isinstance(sheet, dict) and isinstance(sheet.get("stimuli"), list) else []
+    for n in range(1, 8):
+        if n not in win_by_box:
+            continue
+        ritem = next((x for x in rec_items if isinstance(x, dict) and x.get("id") == n), None)
+        sitem = sheet_items[n - 1] if len(sheet_items) >= n and isinstance(sheet_items[n - 1], dict) else None
+        final_text = (ritem.get("stimulus") if ritem else None) or (sitem.get("stimulus") if sitem else None)
+        if filled(final_text) and str(final_text).strip() != win_by_box[n]:
+            errors.append(f"stimulus {n}: MAKER_SELECTED: final stimulus does not match the blind panel's selected winner")
+    if not errors:
+        lines.append("candidate tournament: 7 boxes x >=5 candidates (>=3 mechanisms), blind-selected PASS")
+    return errors
+
+
+def check_statement_form_narration(texts, narration_patterns=None):
+    """Rule 2 (v0.2.30, backstop): flag past-tense anecdotes, quoted inner monologue, hook questions, before/after claims."""
+    errors = []
+    pats = DEFAULT_NARRATION_PATTERNS
+    if narration_patterns is not None:
+        if isinstance(narration_patterns, dict):
+            pats = list(narration_patterns.items())
+        elif isinstance(narration_patterns, list):
+            pats = [(f"custom_{i+1}", pat) for i, pat in enumerate(narration_patterns)]
+    for n, text in enumerate(texts, 1):
+        if not isinstance(text, str) or not text.strip():
+            continue
+        t = text.strip()
+        for label, rx in pats:
+            m = re.search(rx, t)
+            if m:
+                errors.append(
+                    f"stimulus {n}: STIMULUS_NARRATION [backstop]: statement uses narration/question form ({label}: {m.group(0)!r}); stimuli must be present-tense statements that create the shift, not narration"
+                )
+    return errors
+
+
+def check_panel_screening_mechanical(rpanel):
+    """Rule 3 (v0.2.30, backstop): mechanically check company size, role, AI use, and redo-evidence against screening_criteria."""
+    errors = []
+    if not isinstance(rpanel, dict):
+        return errors
+    crit = rpanel.get("screening_criteria")
+    if not isinstance(crit, dict):
+        return errors
+    readers = rpanel.get("personas") if isinstance(rpanel.get("personas"), list) else rpanel.get("readers")
+    if not isinstance(readers, list):
+        return errors
+
+    # Determine numeric company size range if declared or stated in source/icp
+    cmin = crit.get("company_size_min")
+    cmax = crit.get("company_size_max")
+    crange = crit.get("company_size_range")
+    if isinstance(crange, (list, tuple)) and len(crange) == 2:
+        cmin, cmax = crange[0], crange[1]
+    if cmin is None and cmax is None:
+        for k in ("source", "icp"):
+            if isinstance(crit.get(k), str):
+                rm = EMP_RANGE_RE.search(crit[k])
+                if rm:
+                    cmin, cmax = int(rm.group(1)), int(rm.group(2))
+                    break
+
+    allowed_roles = crit.get("allowed_roles") if isinstance(crit.get("allowed_roles"), list) else None
+    excluded_roles = crit.get("excluded_roles") if isinstance(crit.get("excluded_roles"), list) else None
+    allowed_ai_use = crit.get("allowed_ai_use") if isinstance(crit.get("allowed_ai_use"), list) else None
+    redo_keywords = crit.get("redo_keywords") if isinstance(crit.get("redo_keywords"), list) else None
+    req_redo = crit.get("require_redo_evidence", True)
+
+    for r in readers:
+        if not isinstance(r, dict):
+            continue
+        rid = reader_id_of(r) or "unknown"
+        # 1. Company size numeric check
+        if cmin is not None or cmax is not None:
+            size = r.get("company_size")
+            if size is None:
+                ind = str(r.get("industry") or "")
+                em = EMP_COUNT_RE.search(ind)
+                if em:
+                    size = int(em.group(1) or em.group(2))
+            if size is None or isinstance(size, bool) or not isinstance(size, (int, float)):
+                if crit.get("company_size_min") is not None or crit.get("company_size_max") is not None or crit.get("company_size_range") is not None:
+                    errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} is missing numeric company_size for declared range [{cmin}, {cmax}]")
+            else:
+                if (cmin is not None and size < cmin) or (cmax is not None and size > cmax):
+                    errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} company_size {size} is outside declared range [{cmin}, {cmax}]")
+
+        # 2. Role enumeration check
+        role_txt = (str(r.get("role_category") or "") + " " + str(r.get("role") or "")).strip().lower()
+        if allowed_roles:
+            if not any(str(ar).lower() in role_txt for ar in allowed_roles):
+                errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} role {r.get('role')!r} does not match allowed_roles {allowed_roles}")
+        if excluded_roles:
+            for ex in excluded_roles:
+                if str(ex).lower() in role_txt:
+                    errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} role {r.get('role')!r} matches excluded role {ex!r}")
+
+        # 3. AI use enumeration check
+        if allowed_ai_use:
+            ai_txt = (str(r.get("ai_use") or "") + " " + str(r.get("ai_stance") or "")).strip().lower()
+            if not any(str(au).lower() in ai_txt for au in allowed_ai_use):
+                errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} AI use does not match allowed_ai_use {allowed_ai_use}")
+
+        # 4. Redo evidence check
+        redo_txt = str(r.get("redo_evidence") or r.get("problem_evidence") or "").strip()
+        if req_redo and not redo_txt:
+            errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} is missing redo_evidence/problem_evidence")
+        elif redo_keywords and not any(str(kw).lower() in redo_txt.lower() for kw in redo_keywords):
+            errors.append(f"PANEL_SCREEN_FAIL [backstop]: reader {rid} redo_evidence does not match required redo_keywords {redo_keywords}")
+    return errors
+
+
+def check_blind_transitions(blind, transitions_ext=None):
+    """Rule 4 (v0.2.30): blind packet must include from-to transitions for all 7 boxes."""
+    tr = transitions_ext
+    if tr is None and isinstance(blind, dict):
+        tr = blind.get("transitions")
+    if not isinstance(tr, list) or len(tr) != 7:
+        return ["BLIND_TRANSITIONS_MISSING: blind packet must include from-to transitions for boxes 1 to 7 (transitions field or --transitions transitions.md)"]
+    seen = set()
+    errors = []
+    for item in tr:
+        if not isinstance(item, dict):
+            continue
+        bid = next((item.get(k) for k in ("id", "box", "stimulus", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+        if bid not in range(1, 8):
+            continue
+        seen.add(bid)
+        if not filled(item.get("from")) or not filled(item.get("to")):
+            errors.append(f"stimulus {bid}: BLIND_TRANSITIONS_MISSING: transition must record non-empty from and to states")
+    if seen != set(range(1, 8)):
+        errors.append("BLIND_TRANSITIONS_MISSING: blind packet transitions must cover boxes 1 to 7")
+    return errors
+
+
+def check_adjacent_phrase_reuse(texts, jp_min=JP_PHRASE_MIN_CHARS, en_min=EN_PHRASE_MIN_WORDS):
+    """Rule 6 (v0.2.30, backstop): flag shared sentences or shared key phrases across boxes."""
+    errors = []
+    if not texts or len(texts) < 2:
+        return errors
+
+    def box_sentences(t):
+        return {s.strip() for s in sentences(t) if len(s.strip()) >= 6}
+
+    def box_jp_ngrams(t):
+        out = set()
+        for chunk in JP_CHUNK_RE.findall(t):
+            if len(chunk) >= jp_min:
+                for i in range(0, len(chunk) - jp_min + 1):
+                    g = chunk[i:i + jp_min]
+                    if g not in JP_STOPWORDS:
+                        out.add(g)
+        return out
+
+    def box_en_ngrams(t):
+        words = [w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9'-]*", t)]
+        out = set()
+        if len(words) >= en_min:
+            for i in range(0, len(words) - en_min + 1):
+                gram = words[i:i + en_min]
+                if any(w not in EN_STOPWORDS for w in gram):
+                    out.add(" ".join(gram))
+        return out
+
+    sents = [box_sentences(t) if isinstance(t, str) else set() for t in texts]
+    jps = [box_jp_ngrams(t) if isinstance(t, str) else set() for t in texts]
+    ens = [box_en_ngrams(t) if isinstance(t, str) else set() for t in texts]
+
+    for i in range(len(texts)):
+        for j in range(i + 1, len(texts)):
+            shared_s = sorted(sents[i] & sents[j])
+            if shared_s:
+                errors.append(
+                    f"ADJACENT_PHRASE_REUSE [backstop]: boxes {i+1} and {j+1} share sentence {shared_s[0]!r}"
+                )
+                continue
+            shared_jp = sorted(jps[i] & jps[j], key=len, reverse=True)
+            if shared_jp:
+                errors.append(
+                    f"ADJACENT_PHRASE_REUSE [backstop]: boxes {i+1} and {j+1} share key phrase {shared_jp[0]!r} (>= {jp_min} JP chars)"
+                )
+                continue
+            shared_en = sorted(ens[i] & ens[j])
+            if shared_en:
+                errors.append(
+                    f"ADJACENT_PHRASE_REUSE [backstop]: boxes {i+1} and {j+1} share key phrase {shared_en[0]!r} (>= {en_min} EN words)"
+                )
+    return errors
+
+
+def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=None, transitions=None, candidates=None):
+    """Rule 5 (v0.2.30): validate a standalone blind pretest JSON file without requiring the full maker record."""
+    errors, lines = [], []
+    if not isinstance(data, dict):
+        return ["blind file must be a JSON object"], lines
+    blind = data.get("blind_reaction_pretest") if isinstance(data.get("blind_reaction_pretest"), dict) else data
+    role = blind.get("pretester_role")
+    if not filled(role) or not any(w in str(role).lower() for w in BLIND_ROLE_WORDS):
+        errors.append("blind reaction pretest: pretester_role must be a blind or non-maker role, recorded as a role")
+    att = blind.get("blindness_attestation")
+    if not isinstance(att, dict) or att.get("inputs_given") != FINAL_BOXES_ONLY or att.get("maker_intent_seen") is not False or att.get("draft_history_seen") is not False:
+        errors.append("blind reaction pretest: blindness_attestation must state inputs_given \"final boxes only\", maker_intent_seen false and draft_history_seen false")
+
+    rp = reaction_panel or blind.get("reaction_panel") or data.get("reaction_panel")
+    rp_info, rp_errs = load_reaction_panel(rp)
+    errors.extend(rp_errs)
+    errors.extend(check_panel_screening_mechanical(rp))
+
+    # Locked floor
+    floor = REACTION_MIN
+    if isinstance(lock, dict) and isinstance(lock.get("reaction_floor"), (int, float)) and not isinstance(lock.get("reaction_floor"), bool):
+        lf = lock["reaction_floor"]
+        floor = int(round(lf * 10)) if 0 < lf <= 1 else int(lf)
+        sha = lock.get("reaction_panel_sha256")
+        if isinstance(sha, str) and SHA256_RE.match(sha.strip()) and reaction_panel_bytes is not None:
+            actual = hashlib.sha256(reaction_panel_bytes).hexdigest()
+            if actual.lower() != sha.strip().lower():
+                errors.append(f"REACTION_PANEL_SHA256_MISMATCH: reaction panel SHA-256 {actual} does not match lock {sha.strip()}")
+    dec = blind.get("reaction_floor") if blind.get("reaction_floor") is not None else data.get("reaction_floor")
+    if dec is not None and isinstance(dec, (int, float)) and not isinstance(dec, bool):
+        dec_n = int(round(dec * 10)) if 0 < dec <= 1 else int(dec)
+        if dec_n != floor:
+            errors.append(f"REACTION_FLOOR_DRIFT: blind reaction pretest reaction_floor {dec_n}/10 differs from locked floor {floor}/10")
+
+    # Rule 4: transitions in blind packet
+    errors.extend(check_blind_transitions(blind, transitions_ext=transitions))
+
+    # Reaction floor + panel ID match on blind busy_one_read
+    blind_map = _reaction_map(blind.get("busy_one_read"), "blind reaction pretest", errors)
+    if blind_map is not None:
+        for n in range(1, 8):
+            got = sum(1 for (b, _), v in blind_map.items() if b == n and v)
+            if got < floor:
+                errors.append(f"stimulus {n}: blind busy-reader reaction {got}/10, needs at least {floor}/10 (locked 60% screened-panel floor)")
+                lines.append(f"stimulus {n}: blind busy-reader reaction {got}/10 FAIL")
+            else:
+                lines.append(f"stimulus {n}: blind busy-reader reaction {got}/10 PASS")
+        if rp_info is not None:
+            for item in (blind.get("busy_one_read") or []):
+                if isinstance(item, dict) and isinstance(item.get("readers"), list):
+                    bid = next((item.get(k) for k in ("id", "box", "stimulus", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+                    got_ids = {reader_id_of(r) for r in item["readers"] if reader_id_of(r)}
+                    if bid in range(1, 8) and got_ids != rp_info["ids"]:
+                        errors.append(f"stimulus {bid}: REACTION_PANEL_ID_MISMATCH: blind reader IDs {sorted(got_ids)} do not match locked reaction panel")
+
+    # Rule 5/6: standalone_read inside blind_reaction_pretest OR top-level
+    synth = {"blind_reaction_pretest": blind, "standalone_read": data.get("standalone_read")}
+    errors.extend(check_standalone_read(synth, rp_info, floor, lines))
+
+    # Optional Rule 1 check when --candidates is supplied
+    if candidates is not None:
+        errors.extend(check_candidate_tournament({"blind_reaction_pretest": blind}, None, candidates, None, lines))
+    return errors, lines
+
+
+def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None):
     errors, lines = [], []
     if not isinstance(record, dict):
         return ["record must be a JSON object"], lines
     # Rules 1 & 2 (v0.2.29): VOC file >= 30 rows, per-box voc_refs, and customer-language lexicon backstop BEFORE scoring
-    errors.extend(check_voc_and_lexicon(record, sheet, voc, lines, key_terms=key_terms))
+    errors.extend(check_voc_and_lexicon(record, sheet, voc, lines, key_terms=key_terms, brand_terms=brand_terms))
     # Rules 3 & 5 lock checks: locked 10-reader screened reaction panel + SHA-256 + locked reaction floor
     rp_info, locked_floor, rp_errors = check_reaction_panel_lock(record, reaction_panel, reaction_panel_bytes, lock, lines)
     errors.extend(rp_errors)
@@ -690,7 +1230,7 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
                 errors.append(f"stimulus {n}: form: {problem}")
             flag = capability_ending(x["stimulus"])
             if flag:
-                errors.append(f"stimulus {n}: capability-ending backstop: final clause ends with {flag}; write the box as a lived or witnessed moment in the reader's own work")
+                errors.append(f"stimulus {n}: capability-ending backstop: final clause ends with {flag}; write the box as a present-tense statement about the reader's work that the reader can check as true or false")
         if filled(x.get("stimulus")) and causal_connectors(x["stimulus"]) and not marked_as_example(x["stimulus"]):
             support = x.get("causal_support")
             evidence = x.get("causal_evidence")
@@ -861,7 +1401,20 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
         if seen != set(range(1, 8)):
             errors.append("busy-reader one-read test must cover stimuli 1 to 7")
     errors.extend(check_distinctness(record, lines))
-    errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor))
+    # v0.2.30 Rule 1: candidate tournament (pool + blind selection)
+    errors.extend(check_candidate_tournament(record, sheet, candidates, selection, lines))
+    # v0.2.30 Rules 2 & 6: statement-form narration lint + cross-box phrase reuse lint
+    stim_texts = []
+    rec_items_for_lint = record.get("stimuli") if isinstance(record.get("stimuli"), list) else []
+    sheet_items_for_lint = sheet.get("stimuli") if isinstance(sheet, dict) and isinstance(sheet.get("stimuli"), list) else []
+    for n in range(1, 8):
+        ri = next((x for x in rec_items_for_lint if isinstance(x, dict) and x.get("id") == n), None)
+        si = sheet_items_for_lint[n - 1] if len(sheet_items_for_lint) >= n and isinstance(sheet_items_for_lint[n - 1], dict) else None
+        stim_texts.append((ri.get("stimulus") if ri else None) or (si.get("stimulus") if si else None) or "")
+    errors.extend(check_statement_form_narration(stim_texts, narration_patterns=narration_patterns))
+    errors.extend(check_statement_declarations(record, sheet, candidates=candidates))
+    errors.extend(check_adjacent_phrase_reuse(stim_texts, jp_min=jp_phrase_min, en_min=en_phrase_min))
+    errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor, transitions=transitions))
     errors.extend(check_standalone_read(record, rp_info, locked_floor, lines))
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
@@ -1010,7 +1563,7 @@ def _reaction_map(items, label, errors):
     return out
 
 
-def check_blind_reaction(record, lines, reaction_floor=None):
+def check_blind_reaction(record, lines, reaction_floor=None, transitions=None):
     errors = []
     floor = REACTION_MIN if reaction_floor is None else reaction_floor
     blind = record.get("blind_reaction_pretest")
@@ -1022,6 +1575,7 @@ def check_blind_reaction(record, lines, reaction_floor=None):
     att = blind.get("blindness_attestation")
     if not isinstance(att, dict) or att.get("inputs_given") != FINAL_BOXES_ONLY or att.get("maker_intent_seen") is not False or att.get("draft_history_seen") is not False:
         errors.append("blind reaction pretest: blindness_attestation must state inputs_given \"final boxes only\", maker_intent_seen false and draft_history_seen false")
+    errors.extend(check_blind_transitions(blind, transitions_ext=transitions))
     blind_map = _reaction_map(blind.get("busy_one_read"), "blind reaction pretest", errors)
     if blind_map is not None:
         for n in range(1, 8):
@@ -1124,9 +1678,17 @@ def main(argv):
             print("FAIL: expected a stimuli list")
             return 1
         bad = 0
+        if isinstance(data, dict):
+            for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
+                if key in data and data.get(key) != CHECKABLE_STATEMENT:
+                    print(f"STIMULUS_NARRATION [backstop]: {key} declares {data.get(key)!r}; only checkable_statement is accepted")
+                    bad += 1
         for i, item in enumerate(items, 1):
             text = item.get("stimulus") if isinstance(item, dict) else item
             problems = stimulus_form_errors(text)
+            if isinstance(text, str) and text.strip():
+                problems = problems + [x.split(": ", 1)[1] for x in check_statement_form_narration([text])]
+            problems = problems + [x.split(": ", 1)[1] for x in declaration_errors(i, [item])]
             flag = capability_ending(text, patterns) if isinstance(text, str) else None
             if flag:
                 problems = problems + [f"capability-ending backstop: final clause ends with {flag}"]
@@ -1137,8 +1699,12 @@ def main(argv):
         print("FORM RESULT: " + ("FAIL" if bad else "PASS"))
         return 1 if bad else 0
     show = False
-    if args and args[0] == "--show":
-        show = True
+    blind_only = False
+    while args and args[0] in ("--show", "--blind-only"):
+        if args[0] == "--show":
+            show = True
+        elif args[0] == "--blind-only":
+            blind_only = True
         args = args[1:]
     def pop_opt(flag):
         if flag in args:
@@ -1158,6 +1724,13 @@ def main(argv):
         prior_path = pop_opt("--prior-record")
         blind_path = pop_opt("--blind-pretest")
         key_terms_path = pop_opt("--key-terms")
+        candidates_path = pop_opt("--candidates")
+        selection_path = pop_opt("--selection")
+        transitions_path = pop_opt("--transitions")
+        narration_path = pop_opt("--narration-patterns")
+        jp_min_str = pop_opt("--phrase-min-jp")
+        en_min_str = pop_opt("--phrase-min-en")
+        brand_terms_path = pop_opt("--brand-terms")
     except ValueError as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
@@ -1171,8 +1744,32 @@ def main(argv):
         prior = read_json(prior_path) if prior_path else None
         key_terms = read_json(key_terms_path) if key_terms_path else None
         blind_ext = read_json(blind_path) if blind_path else None
-        kw = dict(voc=voc, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes, lock=lock, prior_record=prior, key_terms=key_terms)
-        if args and args[0] == "--pair":
+        candidates = read_json(candidates_path) if candidates_path else None
+        selection = read_json(selection_path) if selection_path else None
+        transitions = load_transitions_file(transitions_path) if transitions_path else None
+        narration_patterns = read_json(narration_path) if narration_path else None
+        jp_phrase_min = int(jp_min_str) if jp_min_str else JP_PHRASE_MIN_CHARS
+        en_phrase_min = int(en_min_str) if en_min_str else EN_PHRASE_MIN_WORDS
+        brand_terms = read_json(brand_terms_path) if brand_terms_path else None
+        if brand_terms_path and not isinstance(brand_terms, (list, dict)):
+            raise ValueError(f"{brand_terms_path}: BRAND_TERM_EXEMPTION_INVALID: brand terms must be a JSON list")
+        kw = dict(
+            brand_terms=brand_terms,
+            voc=voc, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes, lock=lock,
+            prior_record=prior, key_terms=key_terms, candidates=candidates, selection=selection,
+            transitions=transitions, narration_patterns=narration_patterns,
+            jp_phrase_min=jp_phrase_min, en_phrase_min=en_phrase_min,
+        )
+        if blind_only:
+            if len(args) != 1:
+                print("usage: check_stimulus_read_aloud.py --blind-only BLIND.json [--reaction-panel RP.json] [--lock LOCK.json] [--transitions T.md] [--candidates C.json]", file=sys.stderr)
+                return 2
+            blind_data = read_json(args[0])
+            errors, lines = check_blind_only(
+                blind_data, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes,
+                lock=lock, transitions=transitions, candidates=candidates,
+            )
+        elif args and args[0] == "--pair":
             if len(args) not in (3, 4):
                 print(__doc__, file=sys.stderr)
                 return 2

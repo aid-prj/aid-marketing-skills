@@ -223,7 +223,7 @@ The book's standard form （標準型， 図表2-6) as one landscape page: the �
 | `states[].behavior` | 行動 1. to 8., what the person does | 29 |
 | `states[].perception` | パーセプション (a). to (h)., what the person thinks, in words the person would say. Not the seller's explanation, not a stage name, nothing the person cannot know yet | 46 |
 | `states[].mark` | Removed from the sheet data in v0.2.7 (Section T9). The template refuses a `mark` field. In v0.2.6 this field held `実際` measured or observed, `設計` what the plan wants to happen, or `未確認` not known, with state 1 never `設計` (in English `Actual`, `Design`, `Not assessed`). That distinction stays in the F3 working record only |
-| `stimuli[].stimulus` | ① to ⑦, the actual scene, line, sourced figure or artifact the person meets, in the person's own words, tested as in [references/writing-stimuli.md](../references/writing-stimuli.md). A description of a kind of stimulus or a channel name alone is refused | 42 |
+| `stimuli[].stimulus` | ① to ⑦, a present-tense statement about the person's work that the person can check as true or false (supported by a line, sourced figure or artifact where useful), in the person's own words, tested as in [references/writing-stimuli.md](../references/writing-stimuli.md). A description of a kind of stimulus or a channel name alone is refused | 42 |
 | `stimuli[].kpi` | (i). to (vii)., what is counted, with its unit | 26 |
 | `stimuli[].base`, `stimuli[].window` | 分母 （out of whom) and 期間 （over what period) | 12 each |
 | `stimuli[].media` | media／carrier, chosen after the stimulus | 18 |
