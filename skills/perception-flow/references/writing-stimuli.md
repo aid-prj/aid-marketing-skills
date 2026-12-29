@@ -34,7 +34,25 @@ Run this gate before panel scoring. A box that fails form or the busy-reader one
 - Plainness. One idea per sentence, and at most one clause turn. A sentence over 52 characters fails this screen. The 52-character limit is the median sentence length in the owner-tone corpus. This screen is secondary to the outcome test.
 - Causation. Every so/therefore claim, such as ので or だから, must be supported inside the statement, or the statement must mark the claim as an example, such as たとえば. An unsupported causal leap makes a busy reader stop.
 
+The reaction gate extends this gate: reaction, adjacent-box distinctness, the action box result, maker-pretest honesty and reached designed stages. See Reaction gate (v0.2.27) below.
+
 The maker pretest applies each skeptic's moves_when literally. When a skeptic is judged reached or softened, cite that persona's moves_when condition on the response, and record moves_when_met true only when the box meets that condition.
+
+## Reaction gate (v0.2.27)
+
+Objective: each box is a statement that creates the perception shift for its stage in a busy reader on one read. That means the reader reacts, not just understands. A box can pass form, plainness, one-read comprehension and causation and still read like a product specification, accurate but flat. The reaction gate closes that gap, and it runs before panel scoring.
+
+Fix record: in one reviewed set, the pre-panel gate passed boxes that busy readers understood but did not react to. Reactions per box, out of 10 busy readers, were 5, 7, 2, 1, 4, 3 and 1. The same set had an adjacent box that repeated the box before it, with 0 of 10 readers finding something new, and an action box that asked for the action without showing its result. The maker pretest had scored answers that only restated that invitation as reached, and one skeptic's designed stages were designed but not reached.
+
+Each rule below states the objective it serves. The counts are backstops for that objective, not the objective itself.
+
+1. Reaction. Objective: the reader reacts to the box, with surprise, recognition, "that is my work", or a mild sting, instead of reading it as accurate but flat. Use the same 10 fresh busy readers as the one-read test. Record each reader's quoted reaction in reaction_words and reacted true or false. At least 8 of 10 must react on every box. The review that found this gap fixed its bar before reading: 7 of 10 or below fails. Primary means: put one concrete moment or outcome from the reader's own work in each box, so the reader meets something they recognise as theirs. This is an objective for what the box shows, not a wording rule.
+2. Adjacent-box distinctness. Objective: each box moves the reader one stage further, so it must add a shift the box before it did not give. For each box 2 to 7, ask the 10 busy readers what new thing this box told them that the box before it did not. Record the answer and new_shift true or false in adjacent_distinctness. At least 7 of 10 must report something new. A box that only changes the scene, or restates the previous box, fails.
+3. Action box. Objective: box 7 moves the reader from (g) to (h), the final designed stage, so the reader must see why the action is worth taking. The action box shows the result the action causes, for example what changed for a colleague. Record that part of the box as action_result, quoted from the box. Asking without a reason fails.
+4. Maker-pretest honesty. Objective: a reached judgment means the reader reached the next perception, not that the reader repeated the request. On box 7, record reached_basis on every response judged reached: box_result when the answer reaches (h) from the result the box shows, or invitation_only when the answer only restates the invitation. invitation_only does not count as reached. moves_when is applied strictly: a skeptic judged reached or softened records moves_when_evidence, the words from that reader's own answer that meet the cited moves_when. Recognition without the condition moves_when names does not meet it.
+5. Sequence. Objective: the stages designed for each skeptic, under the sequence rule in reader-panel-and-rubric.md, must actually be reached by readers, not only be designed. A reached or softened judgment that fails point 4 does not count toward sequence coverage.
+
+Cross-reference: the panel floors and the sequence rule stay in [reader-panel-and-rubric.md](reader-panel-and-rubric.md). This section does not change them.
 
 ## Write the stimulus itself
 

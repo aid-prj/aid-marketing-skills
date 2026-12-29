@@ -53,6 +53,9 @@ def record(role="maker", judgments=None):
             if j in SKEPTICS and judgment in ("reached", "softened"):
                 responses[-1]["moves_when_met"] = True
                 responses[-1]["moves_when_cited"] = "moves when the box shows the condition that answers this objection"
+                responses[-1]["moves_when_evidence"] = "check the brakes"
+            if n == 7 and judgment == "reached":
+                responses[-1]["reached_basis"] = "box_result"
         items.append({
             "id": n,
             "from": "The brake noise is normal.",
@@ -60,17 +63,41 @@ def record(role="maker", judgments=None):
             "stimulus": f"Bicycle scene {n}",
             "responses": responses,
         })
+        if n == 7:
+            items[-1]["action_result"] = "Bicycle scene 7"
     sheet = {"stimuli": [{"stimulus": x["stimulus"]} for x in items]}
     busy = []
     for n in range(1, 8):
         busy.append({
             "id": n,
             "readers": [
-                {"persona": f"B{k:02d} busy reader", "paraphrase": "The brakes need checking.", "understood": True}
+                {
+                    "persona": f"B{k:02d} busy reader",
+                    "paraphrase": "The brakes need checking.",
+                    "understood": True,
+                    "reaction_words": "That long stop on my own ride surprised me.",
+                    "reacted": True,
+                }
                 for k in range(1, 11)
             ],
         })
-    return {"method": "test fixture", "panel_id": "panel-test-1", "role": role, "stimuli": items, "busy_one_read": busy}, sheet
+    distinct = []
+    for n in range(2, 8):
+        distinct.append({
+            "id": n,
+            "readers": [
+                {"persona": f"B{k:02d} busy reader", "answer": "This box showed me a new result.", "new_shift": True}
+                for k in range(1, 11)
+            ],
+        })
+    return {
+        "method": "test fixture",
+        "panel_id": "panel-test-1",
+        "role": role,
+        "stimuli": items,
+        "busy_one_read": busy,
+        "adjacent_distinctness": distinct,
+    }, sheet
 
 
 class StimulusReadAloudTest(unittest.TestCase):
@@ -234,6 +261,83 @@ class StimulusReadAloudTest(unittest.TestCase):
         m, s = record(role="maker")
         n, _ = record(role="non-maker", judgments=marks)
         self.assertTrue(any("sequence R02" in e for e in mod.check_pair(m, n, s, panel())[0]))
+
+
+class ReactionGateTest(unittest.TestCase):
+    """v0.2.27. Objective: each box creates its stage's shift in a busy reader on one read, so the reader reacts."""
+
+    def test_reaction_gate_passing_case(self):
+        r, s = record()
+        errors, lines = mod.check(r, s, panel())
+        self.assertEqual(errors, [])
+        self.assertIn("stimulus 7: busy-reader reaction 10/10 PASS", lines)
+        self.assertIn("stimulus 4: adjacent-box distinctness 10/10 PASS", lines)
+
+    def test_reaction_at_seven_of_ten_fails_before_panel_scoring(self):
+        # Point 1. Seven reactions is at or below the preregistered bar.
+        r, s = record()
+        for reader in r["busy_one_read"][1]["readers"][:3]:
+            reader["reacted"] = False
+            reader["reaction_words"] = "Accurate, but I read it as a flat report."
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 2: busy-reader reaction 7/10" in e for e in errors), errors)
+
+    def test_reaction_without_quoted_words_fails(self):
+        r, s = record()
+        r["busy_one_read"][0]["readers"][0].pop("reaction_words")
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 1: reaction test is missing" in e for e in errors), errors)
+
+    def test_adjacent_box_that_only_changes_the_scene_fails(self):
+        # Point 2. Box 4 repeats box 3 and changes only the scene.
+        r, s = record()
+        for reader in r["adjacent_distinctness"][2]["readers"]:
+            reader["new_shift"] = False
+            reader["answer"] = "Only the scene changed; it says the same thing as the box before."
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 4: adjacent-box distinctness 0/10" in e for e in errors), errors)
+
+    def test_action_box_asking_without_a_result_fails(self):
+        # Point 3. Box 7 asks for the action and shows no result, so the reader does not reach (h).
+        r, s = record()
+        text = "Colleague still fixing brakes? Why not share the note?"
+        r["stimuli"][6]["stimulus"] = text
+        s["stimuli"][6]["stimulus"] = text
+        r["stimuli"][6].pop("action_result")
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 7: action box must show the result" in e for e in errors), errors)
+
+    def test_answer_that_only_restates_the_invitation_is_not_reached(self):
+        # Point 4. Maker pretest counted invitation restatements as reached.
+        r, s = record(role="maker")
+        resp = r["stimuli"][6]["responses"][0]
+        resp["answer"] = "It invites me to share the note, so I would want to tell them."
+        resp["reached_basis"] = "invitation_only"
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("only restates the invitation" in e for e in errors), errors)
+
+    def test_skeptic_shift_without_moves_when_evidence_fails(self):
+        # Point 4. moves_when is applied strictly: the reader's words must show the condition.
+        r, s = record(role="maker")
+        for resp in r["stimuli"][0]["responses"]:
+            if resp["persona"].startswith("R07"):
+                resp["answer"] = "This could also be about my own work."
+                resp.pop("moves_when_evidence", None)
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 1: R07 is judged reached without moves_when_evidence" in e for e in errors), errors)
+
+    def test_sequence_designed_stage_reached_only_by_invitation_restatement_fails(self):
+        # Point 5. R07 reads a scene as a procedure; designed stages are 1, 4 and 7.
+        # Its only reached box is 7, and that answer only restates the invitation.
+        marks = {n: {7: "reached" if n == 7 else "other"} for n in range(1, 8)}
+        r, s = record(judgments=marks)
+        for resp in r["stimuli"][6]["responses"]:
+            if resp["persona"].startswith("R07"):
+                resp["answer"] = "It invites me to share the note."
+                resp["reached_basis"] = "invitation_only"
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("only restates the invitation" in e for e in errors), errors)
+        self.assertTrue(any(e.startswith("sequence R07:") for e in errors), errors)
 
 
 if __name__ == "__main__":
