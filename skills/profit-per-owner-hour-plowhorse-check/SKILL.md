@@ -12,7 +12,7 @@ Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical 
 
 - ID: profit-per-owner-hour-plowhorse-check
 - Working name: Profit per Owner Hour and Plowhorse Check. Japanese working name: オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し.
-- Author credit: the library only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
+- Author credit: Library maintainers only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
 - Skill version: v0.1.2 DRAFT (2026-12-26).
 - Companion to: profit-per-owner-hour-plowhorse-check Theory of Constraints v0.2.0, addition M. When profit-per-owner-hour-plowhorse-check finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
 - Job of this skill: for one owner who runs several products, menu items or sales channels, compare them by the money left per hour of the owner's own time, find the Plowhorse (busy, many owner hours, low money left per hour), check what would be lost by changing it, and give one recommendation per item with a small test first.
@@ -65,7 +65,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Profi
 8. やらないこと：売上や忙しさだけで決めること。数字を作ること。利益の約束。共通の作業の時間を根拠なく分けること。
 9. 記録の項目：日付、表の数字と出どころ、並び、忙しいのに残らないもの、変えるときの条件、おすすめ、試しの結果、次に見直す日。
 10. 出典行：最後に次の1行をそのまま書く。
-出典：ライブラリ管理者「オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し」作業用の下書き v0.1.0（2026-12-26）。AIDが小さな事業の時間の使い方を見直すために組み立てたもので、特定の著者の方法ではない。
+出典：ライブラリ管理者「オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し」作業用の下書き v0.1.0（2026-12-26）。ライブラリが小さな事業の時間の使い方を見直すために組み立てたもので、特定の著者の方法ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 8. やらないこと：この動画で扱わないものを名前で挙げる（例：全機能の紹介、会社の紹介から始めること、証拠のない効果の約束、次の一歩を2つ以上置くこと）。
 9. 公開前の確かめと、公開後の測り方：公開前に確かめる項目（台本と画面が合っているか、字幕が正しいか、音なしで伝わるか、次の一歩が1つか）を書き、公開後に測るものを書く（どこで見る人が離れたか、次の一歩が押されたか）。直す場合は1度に1つの要素だけを変えると書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：AIDProduct Video Skill。本出力の方法は二次資料の相互確認に基づき、特定の著者の原文ではない。
+出典：ライブラリ管理者、Product Video Skill。本出力の方法は二次資料の相互確認に基づき、特定の著者の原文ではない。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -58,7 +58,7 @@ The ten items are produced in that order inside the framework output, and the cr
 Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
 
 ## F5 Exclusions (named, from the Master section 13.3)
-Feature tour videos (every feature in one video); brand films and company introductions as the opening or the whole; PAS, FAB, and PSDP-C as separate imported frameworks (alternative patterns named inside one source; never mixed, never credited as separate methods); JTBD, positioning, and other the library frameworks as imported method; advertising buying, posting schedules, and channel growth tactics; guaranteed outcomes of any kind (no view count, conversion change, or sales effect is promised); invented demonstrations (staged results, features that do not exist, testimonials or counts not actually held).
+Feature tour videos (every feature in one video); brand films and company introductions as the opening or the whole; PAS, FAB, and PSDP-C as separate imported frameworks (alternative patterns named inside one source; never mixed, never credited as separate methods); JTBD, positioning, and other library frameworks as imported method; advertising buying, posting schedules, and channel growth tactics; guaranteed outcomes of any kind (no view count, conversion change, or sales effect is promised); invented demonstrations (staged results, features that do not exist, testimonials or counts not actually held).
 
 ## F6 No additions rule
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends an advertising buy, sets a posting schedule, or promises that a video will raise sales by any amount.
