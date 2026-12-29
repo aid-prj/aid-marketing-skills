@@ -119,7 +119,7 @@ Field 7. Boss-Ready Opening Line and Immediate Next Action:
 - Pre-meeting sequence for that action: peer nemawashi targets from Field 1, then the alignment or decision meeting, then ringi circulation via `one-page-memo` when a formal decision is required.
 
 Credit line, written exactly as the last line of the framework output:
-出典：corporate-managing-up-and-alignment「社内マネジメント・アラインメント（上司・経営層との合意形成と予算防衛）」は、John J. Gabarro & John P. Kotter (1980 / 2005)、Mary Abbajay (2018)、Melody Wilding (2025) の知見を基盤に、AIDが日本企業インハウスマーケティング向けに再構成したメソッドです。
+出典：corporate-managing-up-and-alignment「社内マネジメント・アラインメント（上司・経営層との合意形成と予算防衛）」は、John J. Gabarro & John P. Kotter (1980 / 2005)、Mary Abbajay (2018)、Melody Wilding (2025) の知見を基盤に、ライブラリが日本企業インハウスマーケティング向けに再構成したメソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
