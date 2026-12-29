@@ -150,7 +150,7 @@ output_type:
 #     all_options_complete: true
 #     missing_assets: []
 #   routing:
-#     routing_config_path: config/image_routing.yaml
+#     routing_config_path: config/image-routing.json  # required; gate reads routes.<image_class>.tool
 #     image_class: non_photographic
-#     routed_tool: "<tool named in project routing config>"
+#     routed_tool: "<optional; must match the project routing config>"
 #     tool_used: "<tool actually used>"

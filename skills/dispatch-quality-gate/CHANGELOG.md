@@ -1,11 +1,19 @@
 # Changelog: dispatch-quality-gate
 
-## v2.2.0 (2026-12-29)
+## v2.3.0 (2026-12-29)
+- Version: main already released v2.2.0 for the marketing brief check, so this change is v2.3.0.
 - Objective: ensure every visual-identity or logo-lockup option set reaching the owner looks professionally stylish, covers a genuinely different range of styles, and is complete with every asset in place, using the project's routed image tool.
 - Fix record (missed objective and stage): a prior banner and lockup run missed this objective at the brief and generation stages (no reference research, unrouted generic image tool producing one typeface hand at different weights, fragment-only prompt omitting real logo and tagline, and no pre-scoring stylistic-range check).
 - Added `visual_identity` deliverable type and `check_visual_identity()` at `--stage show` in `scripts/aid_dispatch_gate.py` with five distinct refusal codes: `VI_MISSING_RESEARCH`, `VI_FRAGMENT_ONLY`, `VI_MISSING_RANGE_CHECK`, `VI_INCOMPLETE_LOCKUP`, and `VI_UNROUTED_TOOL`.
+- The routed-tool check requires and reads the project routing config (JSON `routes.<image_class>.tool`), so tool choice comes from one project configuration rather than values declared by the manifest itself.
 - Updated `references/manifest-format.md`, `assets/aid-run-manifest.template.yaml`, and `evals/evals.md`.
 - Added unit test suite `tests/test_visual_identity_gate.py`.
+
+## v2.2.0 (2026-12-29)
+- Objective: the maker starts from a written brief that states the audience change the work must cause and how it will be judged. Added the marketing brief check. Reader-facing creative deliverables and `deliverable.type: brief` must name `marketing_brief.path`; the gate runs `marketing-brief` v1.0.0's `check_marketing_brief.py` on it and reports `MARKETING_BRIEF_MISSING` or `MARKETING_BRIEF_INCOMPLETE` with each missing decision.
+- Bundled a copy of `check_marketing_brief.py` in `scripts/` so installed copies of the gate can run the check. `--marketing-brief-checker` points to another copy.
+- Existing manifests for reader-facing work that do not name a marketing brief now fail. Add `marketing_brief.path`, or, for internal research and skill changes, `marketing_brief: {na: true, na_reason: not_reader_facing}`.
+- Tests: `tests/test_marketing_brief_gate.py`. Existing pass fixtures now carry a good brief, and existing fail fixtures carry a good brief so each still fails only for its own defect.
 
 ## v2.1.0 (2026-12-29)
 - Added canonical objective cascade schema ([references/objective-cascade.md](references/objective-cascade.md)) covering Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief, and output.

@@ -1,0 +1,90 @@
+---
+name: marketing-brief
+version: "1.0.0"
+description: "Writes and checks an objective-first marketing brief for one piece of creative work: why the work is needed, the strategy it serves, linked business, behaviour and communication objectives, audience and insight, one message with proof, desired response, success criteria locked before drafting, boundaries, brand and previous learning, and sign-off. Use before delegating or drafting an article, post, page, email, slide or visual. Returns a brief that passes scripts/check_marketing_brief.py, or a HOLD naming what is missing."
+---
+
+# Marketing Brief
+
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The request for one piece of work, and the locked upstream strategy record with its version or date.
+- Evidence about the audience: what they currently think, feel and do, with source and date.
+- The business result the work serves, and any later measure or benchmark.
+- The roles that issue, approve and receive the brief.
+
+**Outputs**
+- One written brief in the section order of [assets/brief-template.md](assets/brief-template.md).
+- A checker result from \`scripts/check_marketing_brief.py\`: PASS, or FAIL with each missing decision named.
+
+**Failure behaviour**
+- If the upstream strategy is missing or undated, return \`HOLD: Research Required\` and name the strategy record needed. Do not invent a strategy inside the brief.
+- If the audience's current state is unknown, return \`HOLD: Research Required\`. The communication objective needs a from-state.
+- If the receiver has not accepted the brief, the brief stays at status issued, and drafting does not start.
+
+## Objective of this skill
+
+Every piece of creative work starts from a short, written brief that states the change it must cause in a named audience, links that change to the business result it serves, and fixes before drafting how the work will be judged. Then the maker aims at the right outcome, and reviewers judge the work against the brief rather than taste.
+
+Test: the brief passes \`scripts/check_marketing_brief.py\`, its success criteria were locked before the first draft, and the receiver accepted it before drafting.
+
+Why: industry research finds objectives are "the most critical yet most poorly defined element of every brief", and a good brief "act[s] as a neutral reference point for assessing the work" (IPA and BetterBriefs, 2022). Sources are listed in [references/sources.md](references/sources.md).
+
+## Sections, in order, each with the objective it serves
+
+Write the brief in this reading order. You may think in any order, but the finished brief records every decision.
+
+| # | Section | Objective this section serves | What a passing section contains |
+|---|---|---|---|
+| 1 | Why this brief exists | The maker solves the real problem, not a guessed one. | The background, the problem or opportunity, and why now. |
+| 2 | Upstream strategy this brief serves | The brief inherits direction instead of inventing it. | The strategy record name, its version or date, and the line it serves. |
+| 3 | Objectives, linked | Success is defined at each level, and the levels agree. | Business objective; behaviour objective; communication objective written as a shift from the audience's current state to the intended state. Few, linked, consistent. |
+| 4 | Audience | The work speaks to someone specific. | Who, beyond demographics, with the attitude or behaviour that matters; who it is not for. |
+| 5 | Audience problem or insight | The message has a reason to work for this audience. | The tension or truth that links the audience to the objective. |
+| 6 | Single-minded message and proof | The work has one job. | One message, not a tagline and not an execution; the proof points behind it. |
+| 7 | Desired response | The maker knows what the audience should think, feel and do. | Think, feel, and the one target action. |
+| 8 | Success criteria, locked before drafting | The work is judged by a yardstick agreed before drafting. | Criteria derived from the communication objective, the lock time, and a later measure or benchmark where one exists. |
+| 9 | Boundaries and mandatories | Constraints are known without dictating the solution. | Deliverables, channels, tone, mandatories, timing, budget. Keep production rules apart from direction. |
+| 10 | Brand and previous learning | The work fits the brand and learns from earlier work. | The brand reference; what worked or failed before. |
+| 11 | Sign-off and acceptance | The brief is agreed before work starts, and the receiver owns the outcome. | Issued by, approved by, accepted by the receiver, accepted at. |
+| 12 | Change log | Changes after issue are visible and trigger a re-brief. | Each change, its date and reason, and whether drafts were rebuilt. |
+
+Put extra background in an appendix, so the brief itself stays short.
+
+## Procedure
+
+1. Confirm the upstream strategy record exists and is current. If not, hold.
+2. Write section 1 and section 2 first, so the brief starts from the problem and the strategy.
+3. Write the three objectives in section 3, and check that each lower level serves the one above it.
+4. Write sections 4 to 7: audience, insight, one message with proof, desired response.
+5. Derive the success criteria from the communication objective and lock them before any drafting. Record the lock time.
+6. Write sections 9 and 10.
+7. Issue the brief. The receiver reads it, asks until it is clear, and accepts it. Record section 11.
+8. Run the checker:
+
+       python3 skills/marketing-brief/scripts/check_marketing_brief.py <brief.md> --first-draft-at "<YYYY-MM-DD HH:MM>"
+
+9. If the brief changes after acceptance, add a change log entry, re-lock the criteria if the objective changed, and rebuild any draft made on the old brief.
+
+## Judging the work against the brief
+
+When the work comes back, judge it against section 3 (did it serve the objectives), section 7 (did the audience respond as intended) and section 8 (the locked criteria). A disagreement about taste goes back to the brief.
+
+## Checks and tests
+
+- Structural check: \`scripts/check_marketing_brief.py\`. Exit 0 PASS, exit 1 FAIL with each problem named, exit 2 unreadable file. It checks that each decision is recorded; judgement of content stays with the reviewer.
+- Tests: \`python3 -m unittest discover -s skills/marketing-brief/tests -v\`. Fixtures include a good brief that passes and a known-bad brief that must fail.
+- Behaviour evals: [evals/evals.md](evals/evals.md).
+- The dispatch gate (\`dispatch-quality-gate\`) runs this checker when a run manifest names \`marketing_brief.path\`.
+
+## Backstop rules
+
+These checks are backstops for the objective above. Each one protects a decision the brief must record.
+- Backstop: one key message. Protects "the work has one job".
+- Backstop: audience not "everyone". Protects "the work speaks to someone specific".
+- Backstop: criteria lock time before the first draft. Protects "judged by a yardstick agreed before drafting".
+
+## Changelog
+
+See [references/HISTORY.md](references/HISTORY.md).

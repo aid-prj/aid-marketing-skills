@@ -51,3 +51,6 @@ output_type:
   name: short-video
   registry: ../pass_show_article/output_type_registry.json
 owner_questions: []
+
+marketing_brief:
+  path: marketing_brief.md

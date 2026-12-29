@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.1.0)
+# Run manifest format (dispatch-quality-gate v2.3.0)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -102,8 +102,18 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
+## Marketing brief (v2.2.0)
 
-## Visual-Identity Option-Generation Show Packet (v2.2.0)
+| Field | Content | dispatch | show |
+|---|---|---|---|
+| `marketing_brief.path` | The marketing brief written with `marketing-brief`, checked by `check_marketing_brief.py` | required for creative types and `brief` | required for creative types and `brief` |
+| `marketing_brief.require_cascade` | `true` to also require the objective cascade section in the brief (project overlays) | optional | optional |
+
+N/A: `marketing_brief: {na: true, na_reason: not_reader_facing}` is allowed only for `internal_research` and `skill_change`.
+
+Refusal codes: `MARKETING_BRIEF_MISSING` (no brief named or file missing), `MARKETING_BRIEF_INCOMPLETE` (a required decision is missing; each problem is listed), `MARKETING_BRIEF_CHECKER_MISSING` (the checker is not installed), `MARKETING_BRIEF_UNREADABLE`.
+
+## Visual-Identity Option-Generation Show Packet (v2.3.0)
 
 Deliverables of type `visual_identity` (or any visual manifest declaring a `visual_identity` section) are checked at `--stage show` for five mandatory records:
 
@@ -111,4 +121,29 @@ Deliverables of type `visual_identity` (or any visual manifest declaring a `visu
 - `visual_identity.full_brief_record`: `path` (non-empty file on disk), `fragment_only: false`, `includes_full_wordmark: true`, `includes_logo_asset: true`, and `includes_tagline: true` (or `no_tagline_confirmed: true`) (refusal code `VI_FRAGMENT_ONLY`).
 - `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, `distinct_directions_count >= 3`, `distinct_axes` with at least 2 axes, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`).
 - `visual_identity.complete_lockup_evidence`: `path` (non-empty file on disk), `all_options_complete: true`, and empty `missing_assets` (refusal code `VI_INCOMPLETE_LOCKUP`).
-- `visual_identity.routing`: `image_class`, `routed_tool`, `tool_used` (must match `routed_tool`), and optional `routing_config_path` (existing non-empty file) (refusal code `VI_UNROUTED_TOOL`).
+- `visual_identity.routing`: required `routing_config_path`, `image_class`, and `tool_used`; optional `routed_tool` (refusal code `VI_UNROUTED_TOOL`).
+
+### Project image routing config
+
+Objective: tool choice comes from one project configuration, so a manifest cannot approve its own tool choice. `routing_config_path` is absolute or relative to the run root and names a JSON file:
+
+```json
+{
+  "routes": {
+    "non_photographic": {
+      "tool": "<routed tool>",
+      "research_mode": "<how this image class researches references>"
+    },
+    "photographic": {
+      "tool": "<routed tool>",
+      "research_mode": "<how this image class researches references>"
+    },
+    "framework_sheet": {
+      "tool": "<routed tool>",
+      "research_mode": "<how this image class researches references>"
+    }
+  }
+}
+```
+
+The gate reads `routes[<visual_identity.routing.image_class>].tool` and compares it with `visual_identity.routing.tool_used`, ignoring surrounding whitespace and letter case. If the manifest also records `routed_tool`, it must match the config too. Other entry fields, such as `research_mode`, guide the maker. A missing config, invalid JSON, duplicate JSON keys, an unknown image class, or an empty tool is refused with `VI_UNROUTED_TOOL`.

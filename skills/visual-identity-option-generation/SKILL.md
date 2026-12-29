@@ -60,7 +60,7 @@ Every step below states the objective it serves. Mechanical constraints are labe
 
 ### Step 1. Confirm inputs and routed tool
 - **Objective:** ensure generation starts from verified brand assets and the project's approved image tool for this image class, so the team never wastes a run on the wrong tool or invented assets.
-- Read the `Project image routing config`. Record `image_class`, `routed_tool`, and `generator_web_search_capable`.
+- Read the `Project image routing config`, a JSON file whose `routes` mapping gives each image class a `tool` and a `research_mode`. Record `routing_config_path`, `image_class`, the `routed_tool` read from `routes.<image_class>.tool`, and the research mode. The gate reads this same file; see [manifest format](../dispatch-quality-gate/references/manifest-format.md).
 - If any required input or routing entry is missing, return `HOLD: Research Required`.
 - *Labelled backstop:* the `tool_used` recorded at show must equal `routed_tool` from the config.
 
@@ -128,4 +128,5 @@ See [evals/evals.md](evals/evals.md).
 ## Changelog
 - v1.0.0 (2026-12-29): Initial release of Layer 1 `visual-identity-option-generation`.
   - Objective: ensure every visual-identity or logo-lockup option set reaching the owner looks professionally stylish, covers a genuinely different range of styles, and is complete with every asset in place, so the owner never has to steer generation himself.
+  - Routing: the project's image routing config is the single source of tool choice, and the dispatch gate reads that config.
   - Fix record (missed objective and stage): a prior banner and lockup run missed this objective at the brief and generation stages due to (1) no reference research into current stylish craft (hand-picked free fonts looked basic), (2) using an unrouted generic image tool that produced one typeface hand at different weights, (3) fragment-only prompts omitting the real logo and tagline, and (4) no pre-scoring stylistic-range check.

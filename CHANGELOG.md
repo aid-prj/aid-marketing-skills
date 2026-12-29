@@ -4,8 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
-- [visual-identity-option-generation](./skills/visual-identity-option-generation/SKILL.md) v1.0.0 adds a Layer 1 brand-agnostic skill for generating and screening professionally stylish, stylistically distinct, complete visual-identity and logo-lockup option sets using the project's image routing config.
-- [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.2.0 enforces five visual-identity show-packet checks (research record, full-brief record, pre-scoring range check, complete-lockup evidence, and routed tool) with explicit refusal codes and unit tests.
+- New skill: Marketing Brief ([marketing-brief](./skills/marketing-brief/SKILL.md), v1.0.0). An objective-first brief for one piece of creative work, with twelve sections that each state the objective they serve, a template, a checker, tests with a known-bad brief, and evals. [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.2.0 requires reader-facing work to name `marketing_brief.path` and checks the brief's required sections.
+
 - [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.0.3 lets a reviewed first piece of a new output type be shown before it becomes the approved example, and requires private skills to be verified before showing.
 - Restored the Inputs / Outputs / Failure behaviour sections on the next 20 chain skills. A later progressive-disclosure pull request had been built from the previous main and dropped those sections.
 - Split the next 20 largest oversized public skills with progressive disclosure. Each SKILL.md is now within the 20,000-byte budget, and the moved text stays in references/. Skills that are no longer over budget were removed from the size baseline.

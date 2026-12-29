@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.2.0"
+VERSION = "2.3.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -300,6 +300,7 @@ FIELD_LABEL = {
     "owner_questions": "questions planned for the owner",
     "output_type": "registered output-type template and exemplar",
     "objective_cascade": "objective cascade and parent links",
+    "marketing_brief": "marketing brief with its required sections",
     "fix_record": "fix record objective and missed stage",
     "visual_identity": "visual-identity option-generation packet",
 }
@@ -1086,7 +1087,7 @@ def check_objective_cascade(rep, m, dtype, root, stage, resolve_fn):
 
 
 def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
-    """Enforce visual-identity option-generation show-packet checks (v2.2.0).
+    """Enforce visual-identity option-generation show-packet checks (v2.3.0).
 
     Objective: every visual-identity or logo-lockup option set reaching the owner
     looks professionally stylish, covers a genuinely different range of styles,
@@ -1192,21 +1193,49 @@ def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
         if isinstance(ma, list) and len(ma) > 0:
             rep.fail("visual_identity", "[VI_INCOMPLETE_LOCKUP] Complete-lockup evidence reports missing assets: %s." % ", ".join(str(x) for x in ma))
 
-    # 5. Routed tool check
+    # 5. Routed tool check: the project routing config is the source of truth.
     rt = vi.get("routing")
     if not isinstance(rt, dict):
-        rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Visual-identity show packet is missing visual_identity.routing naming image_class, routed_tool, and tool_used.")
+        rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Visual-identity show packet is missing visual_identity.routing naming routing_config_path, image_class, and tool_used.")
     else:
+        def _text(v):
+            return v.strip() if isinstance(v, str) else ""
+
+        def _unique(pairs):
+            d = {}
+            for k, v in pairs:
+                if k in d:
+                    raise ValueError("duplicate key %r" % k)
+                d[k] = v
+            return d
+
         cfg_path = rt.get("routing_config_path")
-        if cfg_path and not _file_ok(cfg_path):
-            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] visual_identity.routing.routing_config_path does not exist or is empty: %s." % cfg_path)
-        img_cls = str(rt.get("image_class") or "").strip()
-        routed = str(rt.get("routed_tool") or "").strip()
-        used = str(rt.get("tool_used") or "").strip()
-        if not img_cls or not routed or not used:
-            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] visual_identity.routing must declare non-empty image_class, routed_tool, and tool_used.")
-        elif used.lower() != routed.lower():
-            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Tool used (%s) does not match the project routing config tool (%s) for image class '%s'." % (used, routed, img_cls))
+        img_cls = _text(rt.get("image_class"))
+        used = _text(rt.get("tool_used"))
+        routed = ""
+        if not _file_ok(cfg_path):
+            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] visual_identity.routing.routing_config_path must name an existing non-empty JSON routing config: %s." % cfg_path)
+        else:
+            try:
+                with open(resolve_fn(cfg_path, root), encoding="utf-8") as fh:
+                    cfg = json.load(fh, object_pairs_hook=_unique)
+                routes = cfg.get("routes") if isinstance(cfg, dict) else None
+                if not isinstance(routes, dict):
+                    raise ValueError("top-level 'routes' mapping is missing")
+                if img_cls:
+                    entry = routes.get(img_cls)
+                    if not isinstance(entry, dict) or not _text(entry.get("tool")):
+                        raise ValueError("routes.%s.tool is missing or empty" % img_cls)
+                    routed = _text(entry.get("tool"))
+            except (OSError, UnicodeError, ValueError) as e:
+                rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Cannot read the routed tool from %s: %s." % (cfg_path, e))
+        if not img_cls or not used:
+            rep.fail("visual_identity", "[VI_UNROUTED_TOOL] visual_identity.routing must declare non-empty image_class and tool_used.")
+        if routed:
+            if used and used.lower() != routed.lower():
+                rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Tool used (%s) does not match the project routing config tool (%s) for image class '%s'." % (used, routed, img_cls))
+            if rt.get("routed_tool") is not None and _text(rt.get("routed_tool")).lower() != routed.lower():
+                rep.fail("visual_identity", "[VI_UNROUTED_TOOL] Manifest routed_tool (%s) does not match the project routing config tool (%s) for image class '%s'." % (rt.get("routed_tool"), routed, img_cls))
 
 
 def check_owner_questions(rep, m, root, packets=()):
@@ -2185,6 +2214,7 @@ class Gate:
         if getattr(self.o, "require_objective_cascade", False) and m.get("objective_cascade") is None and m.get("fix_record") is None:
             rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] --require-objective-cascade is set, but manifest has no objective_cascade or fix_record block.")
         check_objective_cascade(rep, m, dtype, root, stage, self.resolve)
+        check_marketing_brief(rep, m, dtype, root, stage, self.resolve, getattr(self.o, "require_marketing_brief", False), getattr(self.o, "marketing_brief_checker", None))
         if getattr(self.o, "require_visual_identity", False) and stage == "show" and m.get("visual_identity") is None:
             rep.fail("visual_identity", "[VI_MISSING_RESEARCH] --require-visual-identity is set, but manifest has no visual_identity block.")
         check_visual_identity(rep, m, dtype, root, stage, self.resolve)
@@ -2193,6 +2223,97 @@ class Gate:
         if log_path and rep.missing:
             append_failure_log(log_path, m.get("run_id"), manifest_path, dtype, stage, rep)
         return rep, m
+
+
+# ---------------------------------------------------------------- marketing brief (v2.2.0)
+
+MARKETING_BRIEF_CHECKER_CANDIDATES = [
+    # Beside this script, for installed copies of the gate.
+    Path(__file__).resolve().parent / "check_marketing_brief.py",
+    # In the repository layout, next to this skill.
+    Path(__file__).resolve().parent.parent.parent / "marketing-brief" / "scripts" / "check_marketing_brief.py",
+]
+
+
+def _find_marketing_brief_checker(checker_path=None):
+    if checker_path:
+        return Path(checker_path)
+    for c in MARKETING_BRIEF_CHECKER_CANDIDATES:
+        if c.is_file():
+            return c
+    return MARKETING_BRIEF_CHECKER_CANDIDATES[0]
+
+
+def _mb_version_at_least(mver, major, minor):
+    try:
+        parts = str(mver).split(".")
+        return (int(parts[0]), int(parts[1])) >= (major, minor)
+    except (ValueError, IndexError):
+        return False
+
+
+def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=False, checker_path=None):
+    """Check the marketing brief's required sections (dispatch-quality-gate v2.2.0).
+
+    Objective: the maker starts from a brief that states the audience change the work
+    must cause and how it will be judged, so the work aims at the right outcome and is
+    judged against the brief. The gate runs marketing-brief's checker on the brief named
+    in marketing_brief.path. The brief is required for reader-facing creative work and
+    for deliverable type brief, unless the manifest records marketing_brief as
+    N/A, which is allowed only for internal_research and skill_change.
+    """
+    mb = m.get("marketing_brief")
+    mver = str(m.get("manifest_version") or "1.0").strip()
+    creative = bool(dtype in TYPES and TYPES[dtype]["creative"]) or dtype == "brief"
+    required = bool(required_flag) or creative
+    if mb is None:
+        if required:
+            rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] No marketing brief is named (marketing_brief.path). Reader-facing work needs a brief that states the audience change and the success criteria before drafting.")
+        return
+    if is_na(mb):
+        reason = mb.get("na_reason") if isinstance(mb, dict) else None
+        if creative or reason != "not_reader_facing" or dtype not in ("internal_research", "skill_change"):
+            rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] marketing_brief cannot be N/A for this deliverable.")
+        return
+    if isinstance(mb, str):
+        mb = {"path": mb}
+    if not isinstance(mb, dict) or not mb.get("path"):
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] marketing_brief must name the brief file in path.")
+        return
+    p = resolve_fn(mb.get("path"), root)
+    if not os.path.isfile(p):
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] The marketing brief file does not exist: %s" % mb.get("path"))
+        return
+    checker = _find_marketing_brief_checker(checker_path)
+    if not checker.is_file():
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_CHECKER_MISSING] The brief checker is not installed: %s" % checker)
+        return
+    import subprocess
+    cmd = [sys.executable, str(checker), p]
+    first = None
+    for item in (m.get("drafts") or []):
+        if isinstance(item, dict) and item.get("created_at"):
+            t = parse_ts(item.get("created_at"))
+            if t is not None and (first is None or t < first[0]):
+                first = (t, item.get("created_at"))
+    if first is not None:
+        cmd += ["--first-draft-at", str(first[1])]
+    if mb.get("require_cascade") is True:
+        cmd.append("--require-cascade")
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode == 0:
+        for ln in r.stdout.splitlines():
+            if ln.strip().startswith("warning:"):
+                rep.warn("marketing brief: " + ln.strip()[len("warning:"):].strip())
+        return
+    if r.returncode == 2:
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_UNREADABLE] The marketing brief could not be read: %s" % (r.stderr.strip() or p))
+        return
+    probs = [ln.strip() for ln in r.stdout.splitlines() if re.match(r"^\d+\.\s", ln.strip())]
+    if not probs:
+        probs = [r.stdout.strip() or r.stderr.strip()]
+    for pr in probs:
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_INCOMPLETE] " + re.sub(r"^\d+\.\s*", "", pr))
 
 
 def format_text(path, stage, rep):
@@ -2237,6 +2358,8 @@ def main(argv=None):
     ap.add_argument("--packet", action="append", help="Also check an approval packet (YAML, JSON, or Markdown) for owner questions")
     ap.add_argument("--owner-packet", action="store_true", help="Check the listed files as standalone approval packets and exit")
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--require-marketing-brief", action="store_true", help="Require a passing marketing brief for reader-facing work, whatever the manifest version")
+    ap.add_argument("--marketing-brief-checker", help="Path to marketing-brief/scripts/check_marketing_brief.py if it is not beside this skill")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)

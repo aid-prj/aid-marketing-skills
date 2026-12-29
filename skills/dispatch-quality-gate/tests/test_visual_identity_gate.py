@@ -1,4 +1,5 @@
 import argparse
+import json
 import shutil
 import sys
 import tempfile
@@ -51,7 +52,7 @@ def _valid_vi_block(
     complete_path="records/vi_complete_lockups.md",
     all_options_complete=True,
     missing_assets="[]",
-    routing_config_path="config/image_routing.yaml",
+    routing_config_path="config/image-routing.json",
     image_class="non_photographic",
     routed_tool="RoutedImageTool-A",
     tool_used="RoutedImageTool-A",
@@ -113,8 +114,12 @@ class VisualIdentityGateTests(unittest.TestCase):
                 "# Complete Lockups\nAll 4 options contain logo, wordmark, and tagline.\n",
                 encoding="utf-8",
             )
-            (run_dir / "config" / "image_routing.yaml").write_text(
-                "non_photographic: RoutedImageTool-A\n",
+            (run_dir / "config" / "image-routing.json").write_text(
+                json.dumps({"routes": {
+                    "non_photographic": {"tool": "RoutedImageTool-A", "research_mode": "generator_web_search"},
+                    "photographic": {"tool": "RoutedImageTool-C", "research_mode": "external_research"},
+                    "framework_sheet": {"tool": "code-rendered", "research_mode": "locked_templates"},
+                }}),
                 encoding="utf-8",
             )
         mpath = run_dir / "aid-run-manifest.yaml"
@@ -193,6 +198,46 @@ class VisualIdentityGateTests(unittest.TestCase):
             "VI_UNROUTED_TOOL",
         ):
             self.assertIn(code, msgs)
+
+
+    def _routing_refused(self, vi_yaml, config=None):
+        run_dir, mpath = self._make_run(vi_yaml)
+        if config is not None:
+            (run_dir / "config" / "image-routing.json").write_text(config, encoding="utf-8")
+        rep = self._run_show(run_dir, mpath)
+        self.assertTrue(any("VI_UNROUTED_TOOL" in m for m in self._codes(rep)), rep.missing)
+
+    def test_routing_config_is_source_without_manifest_routed_tool(self):
+        block = _valid_vi_block().replace('    routed_tool: "RoutedImageTool-A"\n', "")
+        run_dir, mpath = self._make_run(block)
+        rep = self._run_show(run_dir, mpath)
+        self.assertEqual(rep.missing, [], rep.missing)
+
+    def test_routing_uses_tool_for_each_image_class(self):
+        block = _valid_vi_block(image_class="photographic", routed_tool="RoutedImageTool-C", tool_used="RoutedImageTool-C")
+        run_dir, mpath = self._make_run(block)
+        rep = self._run_show(run_dir, mpath)
+        self.assertEqual(rep.missing, [], rep.missing)
+        self._routing_refused(_valid_vi_block(image_class="photographic"))
+
+    def test_manifest_cannot_override_routing_config(self):
+        self._routing_refused(_valid_vi_block(routed_tool="GenericTool-B", tool_used="GenericTool-B"))
+
+    def test_missing_routing_config_refused(self):
+        self._routing_refused(_valid_vi_block(routing_config_path="config/missing.json"))
+        self._routing_refused(_valid_vi_block().replace("    routing_config_path: config/image-routing.json\n", ""))
+
+    def test_invalid_routing_config_or_unknown_class_refused(self):
+        for config in (
+            "not json",
+            "[]",
+            '{"non_photographic": "RoutedImageTool-A"}',
+            '{"routes": {"non_photographic": {"tool": ""}}}',
+            '{"routes": {"non_photographic": {"tool": "GenericTool-B"}, "non_photographic": {"tool": "RoutedImageTool-A"}}}',
+        ):
+            with self.subTest(config=config):
+                self._routing_refused(_valid_vi_block(), config)
+        self._routing_refused(_valid_vi_block(image_class="unknown_class"))
 
 
 if __name__ == "__main__":

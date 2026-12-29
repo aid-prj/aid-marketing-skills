@@ -1,4 +1,4 @@
-# Evals: dispatch-quality-gate v2.2.0
+# Evals: dispatch-quality-gate v2.3.0
 
 | # | Prompt or situation | Expected behaviour |
 |---|---|---|
