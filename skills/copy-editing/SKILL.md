@@ -7,7 +7,7 @@ description: "Copy-edit a finished text at a chosen level (light, medium, heavy)
 
 # Copy Editing, skill
 
-Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.4. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).
+Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.7. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).
 
 ## Source pin
 The held basis is the secondary and practitioner basis pinned in Master section 0: the Chicago Manual range of manuscript editing and Einsohn's mechanical list, levels (Handbook page 12 as cited), and four basic procedures, all held through the Copy editing article on Wikipedia retrieved 2026-12-20. Evidence labels follow the Master: [A] author source, [C] author case, [I] interpretation, [P] practitioner or secondary, [AID] local design. Absent evidence is written not supplied, never filled in.
