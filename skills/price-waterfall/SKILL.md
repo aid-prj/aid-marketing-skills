@@ -27,7 +27,7 @@ description: "Trace what is really left of the list price after discounts, rebat
 
 ## Framework Operational Gates (Mandatory Before Release)
 
-1. **Marn, Rosiello, Roegner, Baker & Zawada Pocket-Price Waterfall Gate**: Reconcile List Price -> on-invoice discounts -> Invoice Price -> every off-invoice leakage element -> Pocket Price (and Pocket Margin if COGS supplied). PASS: exact arithmetic reconciliation across all 3 price points (`List - OnInvoice = Invoice`, `Invoice - OffInvoice = Pocket`), 100% of absent elements marked `not supplied`, and largest off-invoice leak named for governance; FAIL: stops at Invoice Price, miscalculates Pocket Price, or invents any absent figure/COGS.
+1. **Marn, Rosiello, Roegner, Baker & Zawada Pocket-Price Waterfall Gate**: Reconcile List Price -> on-invoice discounts -> Invoice Price -> every off-invoice leakage element -> Pocket Price (and Pocket Margin if COGS supplied). PASS: exact arithmetic reconciliation across all 3 price points (`List - OnInvoice = Invoice`, `Invoice - OffInvoice = Pocket`), 100% of absent elements marked `not supplied`, and largest off-invoice leak named for governance; FAIL: stops at Invoice Price, miscalculates Pocket Price, or invents any absent figure/COGS. Library operating threshold (not from Marn, Rosiello, Roegner, Baker & Zawada): the 100% 'not supplied' marking rule is a library completeness check; the 3-point reconciliation itself follows the cited sources.
 
 ## What this skill does
 

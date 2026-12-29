@@ -23,7 +23,7 @@ description: "Work out cost per new customer, churn and lifetime value and read 
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Skok SaaS Metrics 2.0 Viability Gate**: Compute gross-margin LTV (`ARPA * Gross_Margin_pct / Monthly_Churn_pct`), LTV:CAC ratio, and CAC Payback months (`CAC / (ARPA * Gross_Margin_pct)`). PASS: LTV:CAC >= 3.0x AND CAC Payback <= 12 months (or explicit `DO NOT SCALE YET` warning naming the exact shortfall); FAIL: computing LTV on top-line revenue (ignoring gross margin) or approving paid scale when LTV:CAC < 3.0x or payback > 12 months.
-2. **Gupta & Lehmann / Fader Retention-Sensitivity & Heterogeneity Gate**: Stress-test LTV at +1pp monthly churn (retention sensitivity) and verify segment scope. PASS: shows retention-sensitivity LTV impact AND flags any blended cohort where segment ARPA/churn differs by >= 2x; FAIL: single-point naive LTV without margin/churn sensitivity or unflagged multi-segment blending.
+2. **Gupta & Lehmann / Fader Retention-Sensitivity & Heterogeneity Gate**: Stress-test LTV at +1pp monthly churn (retention sensitivity) and verify segment scope. PASS: shows retention-sensitivity LTV impact AND flags any blended cohort where segment ARPA/churn differs by >= 2x; FAIL: single-point naive LTV without margin/churn sensitivity or unflagged multi-segment blending. Library operating threshold (not from Gupta & Lehmann / Fader): the +1pp churn stress and >= 2x segment cutoff are library sensitivity settings, not figures stated by Gupta & Lehmann or Fader.
 
 ## Required Evidence Inputs
 
