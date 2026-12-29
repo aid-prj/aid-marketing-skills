@@ -6,15 +6,6 @@ description: "Layer 1 brand-agnostic Japanese-first copy craft for short lines a
 
 # Copywriting Craft (Japanese-first short lines)
 
-## F1 Header block
-Skill slug: copywriting-craft-ja | Skill: Copywriting Craft (Japanese-first short lines) | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic copy craft for any brand, audience, language, and platform) | Scope: writing and choosing short reader-facing lines that must be understood, felt, and remembered in a glance.
-
-Scope statement: this skill produces only the Copy Craft Record at F3: an evidence gate, the one promise, the reader insight, a wide candidate set across distinct angles, a cold reader test, a sound and rhythm check, and a ranked shortlist with paired sub-lines. It owns the craft of the line. It does not decide strategy, positioning, or the brand definition; those arrive as inputs. It does not write page bodies, long-form articles, or post bodies, and it does not replace editing, fact checking, disclosure review, or owner approval. It never publishes and never declares a final winner; the owner chooses.
-
-Why a separate skill: the existing page copy skill improves copy unit by unit and drafts two or three candidates per unit, and the tagline skill reads lines off an upstream benefit proposal. Neither owns the craft steps that turn a strategy statement into a line a cold reader feels: finding the discovery, writing in volume across angles, separating writing from choosing, checking sound, and checking misreads. This skill supplies those steps and hands its shortlist back to the calling skill or stage.
-
-Every brand, audience, language, platform, and voice specific enters only through explicit generic input slots: Line Job, Brand Context, Audience, Target CTA, Core Promise, Reader Language Evidence, Placement, Competitor Lines, Incumbent Line, Reference Lines, Brand Voice / House Style, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal path.
-
 ## Required Evidence Inputs
 Before any writing, verify that all required inputs are supplied, specific, and current (gated by `decision-research-readiness-gate`):
 
@@ -31,19 +22,6 @@ Before any writing, verify that all required inputs are supplied, specific, and 
 11. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 If input 1, 2, 3, 4, 5, or 6 is missing, stale, or too vague to use, stop and return **`HOLD: Research Required`**, naming each missing input and where it should come from. Never invent reader language, a core promise, or a brand decision.
-
-## F2 Source pin and evidence discipline
-- Basis: copywriting skill research (2026-12-29), covering open-source AI agent copywriting skills, classic copy craft, and Japanese copywriting craft. The research report is kept with the build records.
-- Core finding: a short line works when it gives the reader a discovery, a new way of seeing the thing, rather than restating what the reader already knows or summarizing the strategy. Discovery comes from the reader's own situation and words, and it is found by writing many lines across different angles and choosing afterwards.
-- Evidence labels (working record only): `[INPUT]` a supplied input; `[READER]` reader language evidence with source; `[INSIGHT]` the chosen discovery; `[CANDIDATE]` a generated line; `[SIMULATED]` a cold reader verdict; `[SOUND]` a sound and rhythm note; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Reader first.** Start from what the reader lives and says, not from the brand's strategy wording.
-  2. **Discovery over description.** A line that only describes the offer in nicer words is a summary, even when it is accurate.
-  3. **Write wide, then choose.** Generate without judging; judge in a separate stage.
-  4. **One promise per line.** Supporting ideas move to the sub-line.
-  5. **Test cold.** Judge by what a cold reader understands, not by what the writer meant.
-  6. **Objective over quota.** Counts in this skill are working defaults that serve an objective, not pass or fail quotas.
-  7. **Model-agnostic and tool-agnostic.** Never name or require a specific AI model, vendor, or tool.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -173,55 +151,6 @@ Owner decision: pending
 - **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
 - **Requires STAC objective (v1.0.2):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-1. Evidence gate ran, and every required input has a source and date.
-2. One core promise was fixed before writing, and supporting ideas were moved to the sub-line.
-3. A reader insight or discovery was written before any line.
-4. Candidates were written across distinct angles, with judgement held until the first cut.
-5. The Incumbent Line and Reference Lines were tested unchanged on the same grid.
-6. Ten simulated target readers scored got it, drawn, one idea, and misreads for every tested line.
-7. Every loanword and trade word in the shortlist was checked for misreads.
-8. The sound and rhythm check ran on every shortlisted line.
-9. Every shortlisted line has a paired sub-line, and the record says where the line stands alone.
-10. No failed line was trimmed or patched; a failed set was regenerated from a new discovery.
-11. Reader-facing lines follow the supplied Brand Voice / House Style.
-12. The record names no brand-specific rule that was not supplied as an input.
-
-## F5 Exclusions
-- Strategy, positioning, and brand definition: upstream inputs.
-- Page bodies, long-form articles, post bodies, and email sequences: other writing skills.
-- Editing and proofreading of finished text: editing skills.
-- Live A/B tests with real readers: testing skills. This skill prepares the candidates for such tests.
-- Publishing, posting, and final approval: owner decisions.
-
-## F6 No additions rule
-The skill produces only the Copy Craft Record. It does not add campaign plans, visual designs, or posting schedules.
-
-## F7 Deviation classes
-- Invented reader language or evidence.
-- Lines written before the discovery stage.
-- Judging while writing, so that only a few near-identical lines are produced.
-- Skipping the misread check for loanwords.
-- Declaring a winner instead of giving the owner a shortlist.
-- Trimming a failed line instead of regenerating.
-
-## F8 Reader layers
-The record is a working document for the requester and the owner. Only the shortlisted lines and sub-lines are reader-facing, and they follow the supplied Brand Voice / House Style.
-
-## F9 Internal self-check gate
-Run F4 before handing the record on. Any failed item returns the run to the stage that owns it.
-
-## F10 Test hooks
-- A run with no Reader Language Evidence must return `HOLD: Research Required`.
-- A run whose candidates are all restatements of the Core Promise must return to Stage 2.
-- A Reference Line that cold readers misread must be reported with the misreading, not edited.
-
-## F11 No leakage
-No internal codes, file paths, or project-only rules appear in reader-facing lines. Working labels stay in the working record.
-
-## F12 Custody
-Every change is a new version. Record the version and date in the changelog.
-
 ## Procedure
 1. Stage 0 evidence gate.
 2. Stage 1 one promise and job.
@@ -241,18 +170,16 @@ Every change is a new version. Record the version and date in the changelog.
 - To page, post, and headline stages: the chosen line and sub-line, for placement and formatting.
 - To reader simulation and CTA tests: the shortlist, for deeper testing before approval.
 
-## Reference Profile 1: Japanese in-house corporate marketers
-- Readers: marketers inside Japanese companies, often in small teams, who already use AI tools and read on phones and desktops.
-- Language notes: katakana loanwords often carry an everyday trade meaning that differs from the intended one, so the misread check is essential. Rhythm in beats of five and seven sounds is often pleasant, and reading aloud is the practical test.
-- Reader language sources: replies and comments on posts, article comments, survey answers, and feedback forms.
-
-## Changelog
-- v1.0.2 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before scoring: the objective in STAC form and the rubric derived from it and locked before drafting; every score cites reader evidence, and no evidence means 0. Release floor unchanged.
-- v1.0.1 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
-- v1.0.0 (2026-12-29): Initial release. Evidence gate with HOLD: Research Required, one promise and job, reader insight or discovery stage, wide generation across distinct angles, first cut, cold reader test with 10 simulated target readers (got it, drawn, one idea, misread check), sound and rhythm check, and shortlist with paired sub-lines.
-
 ## Skills Executed
 - `pre-flight-skill-discovery`: PASS: public and internal skill repositories scanned; existing copy skills reviewed; none owns the insight, volume, sound, and misread craft for short lines.
 - `meta-layer-skill-abstraction`: PASS: Layer 1, brand-agnostic, generic input slots.
 - `objective-first-rule-refactoring`: PASS: each stage states the reader objective it serves; counts are working defaults.
 - `decision-research-readiness-gate`: PASS: Required Evidence Inputs declared, HOLD rule set.
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Reference Profile 1: Japanese in-house corporate marketers.
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.

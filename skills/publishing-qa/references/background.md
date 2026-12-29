@@ -1,0 +1,2 @@
+## F2 Source pin
+Pin: Skills Map v0.3, Part A skill 16 (local file, item 16). Labels: [A] held source, [Local] local design and standing project rules from the build brief. Absent evidence: "not supplied". Not held, no rule rests on them: the library's own rules, external unheld QA checklists Checklist method, and the internal checklists of 出典・権利確認（`fact-checking-ja` 出典・権利欄） and 数値・比較の事実確認（`fact-checking-ja` 数値・比較検証欄）. Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone for subject matter.
