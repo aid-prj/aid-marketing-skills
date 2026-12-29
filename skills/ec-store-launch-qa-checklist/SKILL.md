@@ -1,5 +1,6 @@
 ---
 name: ec-store-launch-qa-checklist
+version: "0.1.0"
 legacy_id: SK-EX-EC-LAUNCH
 description: "Take one product through seven stages to an online launch: scouting, saturation, supplier, shop set-up, copy, full-cost price and test order. Use when opening an online shop. Draft."
 ---
