@@ -8,11 +8,11 @@ description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adve
 # Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター)
 
 ## F1 Header block
-Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-feed-skepticism-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
+Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-feed-skepticism-simulator-ja | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
 Scope statement: this skill simulates four realistic Japanese corporate marketing readers scrolling X and Threads on mobile to expose scroll-past friction, cynical quote-post (引用リポスト) dunk vectors, AI-slop or thread-bro tells, platform tone mismatch, and weak trial intent before a post goes live. It is strictly model-agnostic and tool-agnostic: it works inside whatever AI runtime the marketer already uses and evaluates text drafts for X or Threads without coupling to any vendor tool. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point scorecard, exact simulated cynical quote-posts/replies, explicit per-persona `試す (Yes)` / `保留 (Maybe)` / `試さない (No)` trial-intent verdicts, and concrete rewrites that neutralize dunk vectors and flip hesitant readers to `試す`. It does not impersonate any living individual, does not publish or schedule posts, and does not replace legal/disclosure sign-off (`platform-disclosure-rules`) or final pre-publish verification (`publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] Japanese Corporate Marketing X & Threads Adversarial Feed-Skepticism Rubric (2026-12-28), synthesized from recurring real-world Japanese marketing SNS failure modes (1.5-second mobile scroll-past, cynical quote-post roasting of unverified AI claims, thread-bro hype rejection, executive credibility risk on reposts, and X-to-Threads tone mismatch).
+- Basis: [Local] Japanese Corporate Marketing X & Threads Adversarial Feed-Skepticism Rubric (2026-12-28), synthesized from recurring real-world Japanese marketing SNS failure modes (1.5-second mobile scroll-past, cynical quote-post roasting of unverified AI claims, thread-bro hype rejection, executive credibility risk on reposts, and X-to-Threads tone mismatch).
 - Evidence discipline:
   1. **Trial intent is the primary bar**: a post that reads cleanly or sounds clever but fails to make real corporate marketers want to try the described procedure or framework (`試す`) fails the gate.
   2. **Observable dunk vectors over vague critique**: never output generic feedback ("もっとキャッチーに", "少し硬い"). Every critique must quote the exact offending line, write the exact cynical quote-post or reply a skeptical marketer would post, identify the blocker, and supply a concrete Before -> After rewrite.
@@ -46,7 +46,7 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
 6. **Top 3 Concrete Before -> After Fixes (優先修正トップ3：Before -> After)**
    - Rank the 3 highest-leverage rewrites that eliminate fatal dunk vectors, sharpen the 1.5-second hook, and lift trial intent to `試す`, with exact paste-ready Japanese replacement copy respecting platform character limits.
 7. **Credit Line (exact last line of framework output)**
-   - `出典・設計: AID (social-feed-skepticism-simulator-ja v1.0.0)`
+   - `出典・設計: the library (social-feed-skepticism-simulator-ja v1.0.0)`
 
 ### 6-Dimension, 30-Point Rubric (0-5 each)
 
@@ -82,7 +82,7 @@ Run internally at the end of every simulation, never printed as raw debug noise 
 - Does not impersonate real named X/Threads accounts or living individuals.
 - Does not publish, schedule, or interact with live SNS platforms.
 - Does not replace factual verification (`fact-checking-ja`), disclosure review (`platform-disclosure-rules`), or final publishing operations (`publishing-qa`).
-- Does not simulate non-corporate local shop or hobbyist audiences for AID launch copy.
+- Does not simulate non-corporate local shop or hobbyist audiences for the library launch copy.
 - Does not evaluate long-form Note articles as a whole (use `output-quality-reader-simulator-ja` for Note articles and run this skill on the X/Threads distribution cuts).
 
 ## F6 No additions rule
@@ -112,7 +112,7 @@ Before finalizing output, verify: (1) arithmetic sum of F1-F6 equals reported `X
 Zero internal framework codes, zero private file paths, zero client names, zero personal names, zero AI vendor/model names, and zero em dashes (U+2014/U+2015) in any reader-facing output or rewrite suggestion.
 
 ## F12 Custody
-- **Maintainer:** AID Skills Architecture
+- **Maintainer:** the library Skills Architecture
 - **Target Repo:** `aid-prj/aid-marketing-skills`
 - **Path:** `skills/social-feed-skepticism-simulator-ja/SKILL.md`
 - **Legacy Map Registration:** registered in `LEGACY_ID_MAP.csv`
