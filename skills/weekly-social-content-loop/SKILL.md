@@ -1,7 +1,7 @@
 ---
 name: weekly-social-content-loop
 legacy_id: SK-SOCIAL-WEEKLY-LOOP
-version: "0.2.1"
+version: "0.2.2"
 description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs."
 ---
 
@@ -14,7 +14,7 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 - Skill ID: this skill
 - Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v0.2.1 (2026-12-28).
+- Skill version: v0.2.2 (2026-12-29).
 - Master equivalent: the held practitioner source pinned at F2, extended with [Local] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given an in-house corporate marketing team (managing internal channels and/or external agency partners) or a small business that publishes on social platforms (X, LinkedIn, TikTok, Instagram, Threads) to drive awareness and long-form conversion (note, blog, hub page, or offer asset), run the four steps as a weekly closed loop and produce the run record of F3: the locked brand voice carried forward, this week's niche outliers, 5 hooks with the one picked and its long-form bridge, and the comparison of published pieces against both the account's own social baseline and downstream long-form conversion signals.
@@ -67,6 +67,8 @@ Field 3. Five hooks, selection, and long-form bridge record (Step 3). The 5 hook
 
 Field 4. Baseline and conversion review record (Step 4). Performance of the prior week's published pieces compared against the account's own rolling baseline (impressions, saves/bookmarks, replies, engagement rate) plus downstream long-form conversion signals (hub visits, read-throughs, or inquiries where tracked, or marked "not instrumented"). Clear classification per piece (ABOVE BASELINE / AT BASELINE / BELOW BASELINE) with one concrete takeaway carried into next week's Step 2 and Step 3, plus any recurring voice or guardrail fix queued for the 2 to 4 week voice-system-builder upgrade cycle. If this is week 1, record "Week 1: baseline establishment run, no prior week to compare."
 
+**Brand-name masking test (v0.2.2).** Objective: see which recent posts give people who do not know the brand a reason to read, and which only serve readers who already know it, so next week's hooks are not all written for existing readers. Take the last 10 published posts. For each, record who it is meant for and label it a discovery post (meant to reach people who do not know the brand) or a decision post (meant to help people who are already interested decide). Then hide the brand name, product names, and logo in each post, and record whether a reason to keep reading remains. A discovery post that loses its reason to read when the names are hidden is flagged for a rewrite from the reader's side, for example turning an internal announcement into the reader's own problem. A decision post that loses its reason is not a failure; label it as content for existing readers, since such posts still have a role. If fewer than 10 posts exist, test all of them and record the count. Record the result as a table: post, intended reader, discovery or decision, reason to read remains after masking (yes / no), action.
+
 Field 5. QC handoff, open items, and hold line. Confirmation that drafted pieces are routed through downstream editorial checks before release (stop-ai-slop-jp, line-editing-ja, and fact-checking-ja for Japanese; line-editing-en and fact-checking-en for English), every missing baseline or unverified outlier listed with its owner, and an explicit hold note confirming this skill does not publish, schedule, or post anything.
 
 出典行：最後に次の1行をそのまま書く。
@@ -79,6 +81,7 @@ Field 5. QC handoff, open items, and hold line. Confirmation that drafted pieces
 - CL2. Does Field 2 record only sourced outliers with URLs/locators, structural mechanics, and CEP mapping?
 - CL3. Does Field 3 list 5 voice-compliant hooks without copying outlier text, record the marketing lead's pick, name the long-form conversion bridge (or native awareness), and assign the production owner?
 - CL4. Does Field 4 compare published pieces strictly against the account's own rolling baseline plus long-form conversion signals (or mark Week 1 baseline run), and queue recurring voice fixes for voice-system-builder?
+- CL4a. Does Field 4 record the brand-name masking test on the last 10 published posts, with each post labeled discovery or decision and the masking result and action recorded?
 - CL5. Does Field 5 confirm downstream editorial QC handoff, list all open items, and keep the publication hold intact?
 - CL6. Does the record contain zero fabricated metrics, zero AI seat names, zero em dashes (U+2014) and zero horizontal bars (U+2015), and is the credit line exact and last?
 
@@ -121,3 +124,6 @@ This skill sits on social platforms (X, LinkedIn, TikTok, Instagram) and AI assi
 ## Procedure
 
 Lock or carry forward the brand voice contract and target CEPs (Field 1); collect this week's sourced category outliers and extract their structural mechanics (Field 2); draft 5 voice-compliant hooks with an AI assistant, record the lead's selection, and assign the long-form conversion bridge and owner (Field 3); after human-approved publishing, compare performance against the account's own rolling baseline and long-form conversion signals and feed recurring fixes back to voice-system-builder (Field 4); close with downstream editorial QC handoff and hold line (Field 5); run the F4 self-check.
+
+## Changelog
+- v0.2.2 (2026-12-29): Added the brand-name masking test to Field 4. The last 10 published posts are labeled discovery or decision, brand and product names and the logo are hidden, and each post is checked for a remaining reason to read.
