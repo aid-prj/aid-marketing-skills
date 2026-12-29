@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Added tests for the three shared visual helper scripts (token_lint.py, visual_gate.py, template_render.py), including failure and usage-error cases and a real render. CI installs Pillow so the render tests run there.
 - Router v6.0.23 requires a passing read-aloud record from [perception-flow](./skills/perception-flow/SKILL.md) v0.2.19, at least 8 of 10 target readers for each of the seven stimuli, before any downstream stage uses the Perception Flow ([wiring note](./docs/Chain_Router_v6_0_23_PFM_Read_Aloud_Wiring.md)).
 - Fixed 21 skill descriptions whose pointer to a neighbouring skill named the skill itself or an old code ID. Each now names the right neighbouring skill, so the description routes to the intended skill.
 - [perception-flow](./skills/perception-flow/SKILL.md) v0.2.20 locks a fixed reader panel and a judging rubric before stimuli are drafted, requires the maker pretest and the non-maker review to use the same panel and rubric, and makes the read-aloud checker enforce the same panel_id in both records.
