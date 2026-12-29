@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.1.0)
+# Run manifest format (dispatch-quality-gate v2.2.0)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -101,3 +101,14 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `objective_cascade.chain`: ordered stage blocks (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`, `brief`, `output`), each with `objective_id`, `stac_objective`, `observable_test`, `locked_at`, and (after `strategy`) `parent_objective_ref` (`objective_id` plus `version` or `sha256`) and `serves_parent`.
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
+
+## Marketing brief (v2.2.0)
+
+| Field | Content | dispatch | show |
+|---|---|---|---|
+| `marketing_brief.path` | The marketing brief written with `marketing-brief`, checked by `check_marketing_brief.py` | required for creative types and `brief` | required for creative types and `brief` |
+| `marketing_brief.require_cascade` | `true` to also require the objective cascade section in the brief (project overlays) | optional | optional |
+
+N/A: `marketing_brief: {na: true, na_reason: not_reader_facing}` is allowed only for `internal_research` and `skill_change`.
+
+Refusal codes: `MARKETING_BRIEF_MISSING` (no brief named or file missing), `MARKETING_BRIEF_INCOMPLETE` (a required decision is missing; each problem is listed), `MARKETING_BRIEF_CHECKER_MISSING` (the checker is not installed), `MARKETING_BRIEF_UNREADABLE`.

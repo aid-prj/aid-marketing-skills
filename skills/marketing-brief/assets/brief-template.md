@@ -1,0 +1,74 @@
+# Marketing brief template (marketing-brief v1.0.0)
+
+Copy this file for each brief. Replace every prompt in angle brackets with a decision. Keep each section's objective line, so every section says why it is there.
+
+# Marketing brief: <name of the piece>
+
+Status: <draft | issued | accepted>
+Version: <n>
+Date: <YYYY-MM-DD>
+
+## 1. Why this brief exists
+Objective of this section: the maker knows the problem the work must solve.
+<Background, the problem or opportunity, and why now.>
+
+## 2. Upstream strategy this brief serves
+Objective of this section: the brief inherits direction instead of inventing it.
+Strategy record: <name, version or date>
+Serves: <the strategy line this brief serves>
+
+## 3. Objectives, linked
+Objective of this section: success is defined at each level, and the levels agree.
+Business objective: <the business result>
+Behaviour objective: <the change in what the audience does>
+Communication objective: <the change in what the audience thinks or feels>
+From: <current state, in the audience's words>
+To: <intended state, in the audience's words>
+
+## 4. Audience
+Objective of this section: the work speaks to someone specific.
+Who: <who, with the attitude, need or behaviour that matters>
+Not for: <who it is not for>
+
+## 5. Audience problem or insight
+Objective of this section: the message has a reason to work.
+<The tension or truth that links the audience to the objective.>
+
+## 6. Single-minded message and proof
+Objective of this section: the work has one job.
+Message: <one message, not a tagline, not an execution>
+Proof: <the proof points behind it>
+
+## 7. Desired response
+Objective of this section: the maker knows what the audience should think, feel and do.
+Think: <...>
+Feel: <...>
+Do: <the one target action>
+
+## 8. Success criteria, locked before drafting
+Objective of this section: the work is judged by a yardstick agreed before drafting.
+Locked at: <YYYY-MM-DD HH:MM>
+Criteria: <reader evidence and pass bar, derived from the communication objective>
+Later measure: <in-market measure or benchmark, or "none yet, reason">
+
+## 9. Boundaries and mandatories
+Objective of this section: constraints are known without dictating the solution.
+<Deliverables, channels, tone, mandatories, timing, budget.>
+
+## 10. Brand and previous learning
+Objective of this section: the work fits the brand and learns from earlier work.
+Brand: <brand reference>
+Previous learning: <what worked or failed before>
+
+## 11. Sign-off and acceptance
+Objective of this section: the brief is agreed before work starts.
+Issued by: <role>
+Approved by: <role>
+Accepted by: <receiver role>
+Accepted at: <YYYY-MM-DD HH:MM>
+
+## Change log
+<Each change after issue: date, reason, and whether drafts were rebuilt.>
+
+## Appendix
+<Extra background.>

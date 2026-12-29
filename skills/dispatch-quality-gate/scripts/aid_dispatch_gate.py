@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.1.0"
+VERSION = "2.2.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -299,6 +299,7 @@ FIELD_LABEL = {
     "owner_questions": "questions planned for the owner",
     "output_type": "registered output-type template and exemplar",
     "objective_cascade": "objective cascade and parent links",
+    "marketing_brief": "marketing brief with its required sections",
     "fix_record": "fix record objective and missed stage",
 }
 
@@ -2055,11 +2056,103 @@ class Gate:
         if getattr(self.o, "require_objective_cascade", False) and m.get("objective_cascade") is None and m.get("fix_record") is None:
             rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] --require-objective-cascade is set, but manifest has no objective_cascade or fix_record block.")
         check_objective_cascade(rep, m, dtype, root, stage, self.resolve)
+        check_marketing_brief(rep, m, dtype, root, stage, self.resolve, getattr(self.o, "require_marketing_brief", False), getattr(self.o, "marketing_brief_checker", None))
 
         log_path = getattr(self.o, "failure_log", None) or os.environ.get("DISPATCH_GATE_FAILURE_LOG")
         if log_path and rep.missing:
             append_failure_log(log_path, m.get("run_id"), manifest_path, dtype, stage, rep)
         return rep, m
+
+
+# ---------------------------------------------------------------- marketing brief (v2.2.0)
+
+MARKETING_BRIEF_CHECKER_CANDIDATES = [
+    # Beside this script, for installed copies of the gate.
+    Path(__file__).resolve().parent / "check_marketing_brief.py",
+    # In the repository layout, next to this skill.
+    Path(__file__).resolve().parent.parent.parent / "marketing-brief" / "scripts" / "check_marketing_brief.py",
+]
+
+
+def _find_marketing_brief_checker(checker_path=None):
+    if checker_path:
+        return Path(checker_path)
+    for c in MARKETING_BRIEF_CHECKER_CANDIDATES:
+        if c.is_file():
+            return c
+    return MARKETING_BRIEF_CHECKER_CANDIDATES[0]
+
+
+def _mb_version_at_least(mver, major, minor):
+    try:
+        parts = str(mver).split(".")
+        return (int(parts[0]), int(parts[1])) >= (major, minor)
+    except (ValueError, IndexError):
+        return False
+
+
+def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=False, checker_path=None):
+    """Check the marketing brief's required sections (dispatch-quality-gate v2.2.0).
+
+    Objective: the maker starts from a brief that states the audience change the work
+    must cause and how it will be judged, so the work aims at the right outcome and is
+    judged against the brief. The gate runs marketing-brief's checker on the brief named
+    in marketing_brief.path. The brief is required for reader-facing creative work and
+    for deliverable type brief, unless the manifest records marketing_brief as
+    N/A, which is allowed only for internal_research and skill_change.
+    """
+    mb = m.get("marketing_brief")
+    mver = str(m.get("manifest_version") or "1.0").strip()
+    creative = bool(dtype in TYPES and TYPES[dtype]["creative"]) or dtype == "brief"
+    required = bool(required_flag) or creative
+    if mb is None:
+        if required:
+            rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] No marketing brief is named (marketing_brief.path). Reader-facing work needs a brief that states the audience change and the success criteria before drafting.")
+        return
+    if is_na(mb):
+        reason = mb.get("na_reason") if isinstance(mb, dict) else None
+        if creative or reason != "not_reader_facing" or dtype not in ("internal_research", "skill_change"):
+            rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] marketing_brief cannot be N/A for this deliverable.")
+        return
+    if isinstance(mb, str):
+        mb = {"path": mb}
+    if not isinstance(mb, dict) or not mb.get("path"):
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] marketing_brief must name the brief file in path.")
+        return
+    p = resolve_fn(mb.get("path"), root)
+    if not os.path.isfile(p):
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_MISSING] The marketing brief file does not exist: %s" % mb.get("path"))
+        return
+    checker = _find_marketing_brief_checker(checker_path)
+    if not checker.is_file():
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_CHECKER_MISSING] The brief checker is not installed: %s" % checker)
+        return
+    import subprocess
+    cmd = [sys.executable, str(checker), p]
+    first = None
+    for item in (m.get("drafts") or []):
+        if isinstance(item, dict) and item.get("created_at"):
+            t = parse_ts(item.get("created_at"))
+            if t is not None and (first is None or t < first[0]):
+                first = (t, item.get("created_at"))
+    if first is not None:
+        cmd += ["--first-draft-at", str(first[1])]
+    if mb.get("require_cascade") is True:
+        cmd.append("--require-cascade")
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode == 0:
+        for ln in r.stdout.splitlines():
+            if ln.strip().startswith("warning:"):
+                rep.warn("marketing brief: " + ln.strip()[len("warning:"):].strip())
+        return
+    if r.returncode == 2:
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_UNREADABLE] The marketing brief could not be read: %s" % (r.stderr.strip() or p))
+        return
+    probs = [ln.strip() for ln in r.stdout.splitlines() if re.match(r"^\d+\.\s", ln.strip())]
+    if not probs:
+        probs = [r.stdout.strip() or r.stderr.strip()]
+    for pr in probs:
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_INCOMPLETE] " + re.sub(r"^\d+\.\s*", "", pr))
 
 
 def format_text(path, stage, rep):
@@ -2103,6 +2196,8 @@ def main(argv=None):
     ap.add_argument("--packet", action="append", help="Also check an approval packet (YAML, JSON, or Markdown) for owner questions")
     ap.add_argument("--owner-packet", action="store_true", help="Check the listed files as standalone approval packets and exit")
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--require-marketing-brief", action="store_true", help="Require a passing marketing brief for reader-facing work, whatever the manifest version")
+    ap.add_argument("--marketing-brief-checker", help="Path to marketing-brief/scripts/check_marketing_brief.py if it is not beside this skill")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)

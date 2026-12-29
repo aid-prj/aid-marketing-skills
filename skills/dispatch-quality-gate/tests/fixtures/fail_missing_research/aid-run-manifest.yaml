@@ -46,3 +46,6 @@ output_type:
   registry: ../pass_show_article/output_type_registry.json
   template_id: article-v1
 owner_questions: []
+
+marketing_brief:
+  path: marketing_brief.md
