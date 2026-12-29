@@ -76,6 +76,7 @@ TEXT_NAMES = {"LICENSE", "NOTICE"}
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv"}
 # Files that record history or map old names; changing them rewrites the record.
 SKIP_FILES = {"LEGACY_ID_MAP.csv"}
+# The root LICENSE names the copyright holder and is never rewritten.
 
 
 def neutralize(text):
@@ -93,7 +94,7 @@ def iter_files(root):
         for f in fn:
             p = os.path.join(dp, f)
             rp = os.path.relpath(p, root).replace(os.sep, "/")
-            if rp in SKIP_FILES or not (f.endswith(TEXT_EXT) or f in TEXT_NAMES):
+            if rp == "LICENSE" or rp in SKIP_FILES or not (f.endswith(TEXT_EXT) or f in TEXT_NAMES):
                 continue
             yield p, rp
 
