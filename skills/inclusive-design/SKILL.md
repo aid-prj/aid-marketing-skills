@@ -12,7 +12,7 @@ Canonical slug: inclusive-design. Framework name: Inclusive Design. Author credi
 
 ## F2 Source pin
 
-Exact source: Microsoft Design, "Inclusive" (the Inclusive 101 Guidebook), part of Inclusive: A Microsoft Design Toolkit, © Microsoft 2016, CC BY-NC-ND, read in full in the lane. Evidence labels: [A] the pinned guidebook; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] local design choice. Every sourced rule in the Master carries a page locator. Absent evidence is written "not supplied", never filled in.
+Exact source: Microsoft Design, "Inclusive" (the Inclusive 101 Guidebook), part of Inclusive: A Microsoft Design Toolkit, © Microsoft 2016, CC BY-NC-ND, read in full in the lane. Evidence labels: [A] the pinned guidebook; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] local design choice. Every sourced rule in the Master carries a page locator. Absent evidence is written "not supplied", never filled in.
 
 ## Required Evidence Inputs
 
@@ -29,16 +29,16 @@ Before producing any final recommendation, diagnosis, or commitment with **Inclu
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Table=Output specification | Field=Offering and interaction point | Type=the offering named, and the one interaction point this record reviews (opening, booking, watching, paying, asking, entering) | Allowed unknowns=none: a record without a named interaction point is not a record | Dependencies=the brief | Next decision=fixes what the whole record is about
-[AID] Table=Output specification | Field=Exclusion points found | Type=each mismatch stated as an interaction that does not fit a person or group: who is excluded, at which interaction, and what happens instead (they struggle, they use a workaround, they rely on another person, they give up) | Allowed unknowns=not supplied, and then no further field may be filled | Dependencies=the offering as it actually is, not as intended | Next decision=sets the candidates for solving
-[AID] Table=Output specification | Field=Evidence state per exclusion point | Type=one of: observed with the person; reported by the person; reported secondhand; not supplied | Allowed unknowns=not supplied is allowed and keeps the record provisional | Dependencies=what the brief actually contains; imagination is not evidence | Next decision=decides whether the record can settle or stays HOLD
-[AID] Table=Output specification | Field=Adaptation insight | Type=what the excluded person's own workaround or adaptation teaches about what the offering should have done | Allowed unknowns=not supplied, and the record is marked HOLD | Dependencies=evidence state of at least observed with the person or reported by the person for the chosen mismatch | Next decision=the insight is what the redesign must answer
-[AID] Table=Output specification | Field=Persona Spectrum row | Type=the ability area (touch, see, hear, speak) and its three entries in the guidebook's order: permanent, temporary, situational. Build your own row on the guidebook's pattern, with people this business really meets, and mark it constructed; the rows under EL6 show how. Never copy the guidebook's own entries | Allowed unknowns=none for the chosen mismatch | Dependencies=the chosen mismatch | Next decision=shows who else the solution can reach
-[AID] Table=Output specification | Field=Solve for one, extend to many | Type=the one person or group solved for first (the permanent case in the row, or the brief's own most excluded person), then the temporary and situational people the same solution reaches | Allowed unknowns=extension entries may read not supplied only where the row itself is not supplied | Dependencies=Persona Spectrum row and adaptation insight | Next decision=this is the design decision production carries out
-[AID] Table=Output specification | Field=Exclusions refused | Type=every excluded move this record refuses, named one by one from the Master's exclusions list (section 9 and the skill's F5), where it was tempting in this case | Allowed unknowns=none: at minimum the refusal to take the maker's own body and senses as the norm is always named | Dependencies=the case facts | Next decision=stops a neat record that quietly suits only people like its maker
-[AID] Table=Output specification | Field=Benefit check | Type=the guidebook's three benefits, one line each: increased access; reduced friction; more emotional context. Each marked: supported by the brief (with the fact), aim only, or not supplied | Allowed unknowns=not supplied | Dependencies=solve-for-one choice and case facts | Next decision=an aim-only benefit is never reported as a result
-[AID] Table=Output specification | Field=Status and next evidence step | Type=deliverable or HOLD; if HOLD, the one observation or conversation that would settle it, named as who, what, and what it would decide | Allowed unknowns=none | Dependencies=evidence state and adaptation insight | Next decision=HOLD records go to evidence gathering, never to production
-[AID] Item=Decision trail | Value=Every mismatch traces to the offering as it is; every insight traces to an evidence state; every extension traces to the spectrum row. A change to the offering or the interaction point reopens the whole record; a change to the evidence state of the chosen mismatch reopens the insight, the solve-for-one choice, and the status.
+[Local] Table=Output specification | Field=Offering and interaction point | Type=the offering named, and the one interaction point this record reviews (opening, booking, watching, paying, asking, entering) | Allowed unknowns=none: a record without a named interaction point is not a record | Dependencies=the brief | Next decision=fixes what the whole record is about
+[Local] Table=Output specification | Field=Exclusion points found | Type=each mismatch stated as an interaction that does not fit a person or group: who is excluded, at which interaction, and what happens instead (they struggle, they use a workaround, they rely on another person, they give up) | Allowed unknowns=not supplied, and then no further field may be filled | Dependencies=the offering as it actually is, not as intended | Next decision=sets the candidates for solving
+[Local] Table=Output specification | Field=Evidence state per exclusion point | Type=one of: observed with the person; reported by the person; reported secondhand; not supplied | Allowed unknowns=not supplied is allowed and keeps the record provisional | Dependencies=what the brief actually contains; imagination is not evidence | Next decision=decides whether the record can settle or stays HOLD
+[Local] Table=Output specification | Field=Adaptation insight | Type=what the excluded person's own workaround or adaptation teaches about what the offering should have done | Allowed unknowns=not supplied, and the record is marked HOLD | Dependencies=evidence state of at least observed with the person or reported by the person for the chosen mismatch | Next decision=the insight is what the redesign must answer
+[Local] Table=Output specification | Field=Persona Spectrum row | Type=the ability area (touch, see, hear, speak) and its three entries in the guidebook's order: permanent, temporary, situational. Build your own row on the guidebook's pattern, with people this business really meets, and mark it constructed; the rows under EL6 show how. Never copy the guidebook's own entries | Allowed unknowns=none for the chosen mismatch | Dependencies=the chosen mismatch | Next decision=shows who else the solution can reach
+[Local] Table=Output specification | Field=Solve for one, extend to many | Type=the one person or group solved for first (the permanent case in the row, or the brief's own most excluded person), then the temporary and situational people the same solution reaches | Allowed unknowns=extension entries may read not supplied only where the row itself is not supplied | Dependencies=Persona Spectrum row and adaptation insight | Next decision=this is the design decision production carries out
+[Local] Table=Output specification | Field=Exclusions refused | Type=every excluded move this record refuses, named one by one from the Master's exclusions list (section 9 and the skill's F5), where it was tempting in this case | Allowed unknowns=none: at minimum the refusal to take the maker's own body and senses as the norm is always named | Dependencies=the case facts | Next decision=stops a neat record that quietly suits only people like its maker
+[Local] Table=Output specification | Field=Benefit check | Type=the guidebook's three benefits, one line each: increased access; reduced friction; more emotional context. Each marked: supported by the brief (with the fact), aim only, or not supplied | Allowed unknowns=not supplied | Dependencies=solve-for-one choice and case facts | Next decision=an aim-only benefit is never reported as a result
+[Local] Table=Output specification | Field=Status and next evidence step | Type=deliverable or HOLD; if HOLD, the one observation or conversation that would settle it, named as who, what, and what it would decide | Allowed unknowns=none | Dependencies=evidence state and adaptation insight | Next decision=HOLD records go to evidence gathering, never to production
+[Local] Item=Decision trail | Value=Every mismatch traces to the offering as it is; every insight traces to an evidence state; every extension traces to the spectrum row. A change to the offering or the interaction point reopens the whole record; a change to the evidence state of the chosen mismatch reopens the insight, the solve-for-one choice, and the status.
 出典行：最後に次の1行をそのまま書く。
 出典：Microsoft Design「Inclusive 101 Guidebook」（『Inclusive: A Microsoft Design Toolkit』の一部、© Microsoft 2016、CC BY-NC-ND）に基づく。本スキルはその方法の運用であり、Microsoft の公式手順ではない。
 <!-- END OUTPUT SPEC -->
@@ -95,9 +95,9 @@ Internal tags, rule numbers, other skills' framework IDs, and builder commentary
 
 ## Elements (from the Master, section 3)
 
-EL1 Mismatch at the interaction. EL2 The maker's own body and senses taken as the norm. EL3 Recognize exclusion. EL4 Learn from diversity (what a person does to get by shows what the design left out). EL5 Solve for one, extend to many. EL6 Persona Spectrum (four abilities, each with a permanent, a temporary and a situational case; AID's own example rows stand under the elements). EL7 Persona Network and the three-benefit check (increased access, reduced friction, more emotional context).
+EL1 Mismatch at the interaction. EL2 The maker's own body and senses taken as the norm. EL3 Recognize exclusion. EL4 Learn from diversity (what a person does to get by shows what the design left out). EL5 Solve for one, extend to many. EL6 Persona Spectrum (four abilities, each with a permanent, a temporary and a situational case; the library's own example rows stand under the elements). EL7 Persona Network and the three-benefit check (increased access, reduced friction, more emotional context).
 
-[AID] Example rows for EL6. These twelve are AID's own, from small businesses, and not the guidebook's. They show the pattern: the same step gets stuck for good, for a while, or only right now. Write new ones for the business in hand.
+[Local] Example rows for EL6. These twelve are the library's own, from small businesses, and not the guidebook's. They show the pattern: the same step gets stuck for good, for a while, or only right now. Write new ones for the business in hand.
 
 | Ability | Permanent | Temporary | Situational |
 |---|---|---|---|
@@ -112,7 +112,7 @@ v0.1.0, 2026-12-20, another reader: first build from inclusive-design Master v1.
 
 ## Version v0.1.3, 2026-12-24 (the guidebook's own words taken out)
 
-What changed: the twelve entries of the guidebook's Persona Spectrum table (EL6) are replaced by twelve examples of AID's own, from small businesses that sell products, services or run a place. The output rule for the row now asks for a row built for the business in hand, instead of one copied from the guidebook. Eight other sentences that stood close to the guidebook's wording are said in AID's own words (F3 exclusions refused, INV5, four lines of F5, EL2 and EL4), and its counts of people in the US are no longer repeated.
+What changed: the twelve entries of the guidebook's Persona Spectrum table (EL6) are replaced by twelve examples of the library's own, from small businesses that sell products, services or run a place. The output rule for the row now asks for a row built for the business in hand, instead of one copied from the guidebook. Eight other sentences that stood close to the guidebook's wording are said in the library's own words (F3 exclusions refused, INV5, four lines of F5, EL2 and EL4), and its counts of people in the US are no longer repeated.
 
 Why: the guidebook is published under CC BY-NC-ND, a licence that doesn't let others share changed versions of its text. A method can be used and credited, but its table shouldn't be copied into a skill.
 
@@ -120,14 +120,14 @@ What stayed: the method, its three principles and the names of its parts, every 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `inclusive-design` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Inclusive design / インクルーシブデザイン
 - **Subject:** Offer and price
 - **Core question:** Where does our product shut people out, and whom?
@@ -136,7 +136,7 @@ A run of `inclusive-design` is **NOT complete** until the filled framework templ
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -144,7 +144,7 @@ A run of `inclusive-design` is **NOT complete** until the filled framework templ
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

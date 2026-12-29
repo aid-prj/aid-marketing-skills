@@ -11,9 +11,9 @@ description: "Build a live corporate incident fact sheet separating confirmed op
 
 - Skill ID: SK-CR-002
 - Skill name: Incident Fact Base (Live Operational Verification Sheet). Japanese working name: インシデント事実基盤シート（確認済事実・未確認情報・時系列の分離）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28).
-- Master equivalent: AID original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-je`, which verifies marketing articles rather than live operational records).
+- Master equivalent: library original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-je`, which verifies marketing articles rather than live operational records).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a live corporate incident (product defect, recall trigger, data/security breach, service outage, executive/employee misconduct, regulatory inquiry, or viral reputational allegation), produce a timestamped, auditable fact sheet separating what is operationally confirmed from what is unconfirmed, disputed, or legally held, strictly BEFORE `corporate-crisis-communication` drafts any statement or `error-recovery-and-apology` drafts any apology.
 - Scope statement: mandatory Stage 1/2 verification gate in Chain 10 (Incident and Crisis Response). Does NOT draft public statements, apologies, or social replies (that is `corporate-crisis-communication` or `moderation-and-crisis`). Does NOT handle routine marketing article verification (that is `fact-checking-je`).
@@ -33,7 +33,7 @@ Evidence discipline:
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero speculation presented as fact. Credit line at the end of the sheet: `AID | Incident Fact Base (SK-CR-002)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero speculation presented as fact. Credit line at the end of the sheet: `the library | Incident Fact Base (SK-CR-002)`.
 
 Field 1. Incident header and classification:
 - Incident ID / working title, report timestamp (JST), response deadline (JST), and next scheduled fact-refresh time (JST).
@@ -115,7 +115,7 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-12-28 to replace misuse of `fact-checking-je` in Chain 10 and enforce verified operational fact separation before corporate crisis communications. New version beside old, never shorter.
+Canonical the library standalone skill `SK-CR-002` (`incident-fact-base`), created 2026-12-28 to replace misuse of `fact-checking-je` in Chain 10 and enforce verified operational fact separation before corporate crisis communications. New version beside old, never shorter.
 
 ## Procedure
 
