@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Added tests for the three shared visual helper scripts (token_lint.py, visual_gate.py, template_render.py), including failure and usage-error cases and a real render. CI installs Pillow so the render tests run there.
 - Added a top-level version field (1.3.12) to ficc-strategy-quadrant, which kept its version only under metadata.
 - Added a "Use when" sentence to the 73 descriptions that did not say when to use the skill. Long descriptions were shortened so they stay within the size budget.
 - Router v6.0.23 requires a passing read-aloud record from [perception-flow](./skills/perception-flow/SKILL.md) v0.2.19, at least 8 of 10 target readers for each of the seven stimuli, before any downstream stage uses the Perception Flow ([wiring note](./docs/Chain_Router_v6_0_23_PFM_Read_Aloud_Wiring.md)).

@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install Pillow (used by the visual render script)
+        run: python3 -m pip install --quiet pillow
+
       - name: Run validator tests
         run: python3 -m unittest discover -s tests -v
 
