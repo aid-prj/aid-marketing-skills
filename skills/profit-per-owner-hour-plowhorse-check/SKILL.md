@@ -12,7 +12,7 @@ Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical 
 
 - ID: profit-per-owner-hour-plowhorse-check
 - Working name: Profit per Owner Hour and Plowhorse Check. Japanese working name: オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し.
-- Author credit: AID only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
+- Author credit: the library only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
 - Skill version: v0.1.2 DRAFT (2026-12-26).
 - Companion to: profit-per-owner-hour-plowhorse-check Theory of Constraints v0.2.0, addition M. When profit-per-owner-hour-plowhorse-check finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
 - Job of this skill: for one owner who runs several products, menu items or sales channels, compare them by the money left per hour of the owner's own time, find the Plowhorse (busy, many owner hours, low money left per hour), check what would be lost by changing it, and give one recommendation per item with a small test first.
@@ -65,7 +65,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Profi
 8. やらないこと：売上や忙しさだけで決めること。数字を作ること。利益の約束。共通の作業の時間を根拠なく分けること。
 9. 記録の項目：日付、表の数字と出どころ、並び、忙しいのに残らないもの、変えるときの条件、おすすめ、試しの結果、次に見直す日。
 10. 出典行：最後に次の1行をそのまま書く。
-出典：AID「オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し」作業用の下書き v0.1.0（2026-12-26）。AIDが小さな事業の時間の使い方を見直すために組み立てたもので、特定の著者の方法ではない。
+出典：ライブラリ管理者「オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し」作業用の下書き v0.1.0（2026-12-26）。AIDが小さな事業の時間の使い方を見直すために組み立てたもので、特定の著者の方法ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -134,10 +134,10 @@ Every change is a new version saved as a new file beside the old. This draft wai
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `profit-per-owner-hour-plowhorse-check` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `profit-per-owner-hour-plowhorse-check` in the AID 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `profit-per-owner-hour-plowhorse-check` in the 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -145,7 +145,7 @@ A run of `profit-per-owner-hour-plowhorse-check` is **NOT complete** until a cle
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
