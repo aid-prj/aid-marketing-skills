@@ -10,7 +10,7 @@ description: "Sort several worries and handle each with the Kepner-Tregoe proces
 
 - Canonical slug: kepner-tregoe-rational-processes
 - Framework: Rational Manager, the Kepner-Tregoe Rational Processes (Situation Appraisal, Problem Analysis, Decision Analysis, Potential Problem Analysis), Charles H. Kepner and Benjamin B. Tregoe, The Rational Manager (1965) and The New Rational Manager (1981), with Kepner-Tregoe, Inc.'s published process descriptions.
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: kepner-tregoe-rational-processes Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
