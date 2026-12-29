@@ -150,6 +150,29 @@ CANDIDATE_MIN_MECHANISMS = 3
 JP_PHRASE_MIN_CHARS = 8
 EN_PHRASE_MIN_WORDS = 4
 
+# v0.2.32 REQUIRED_EVIDENCE_RESTATES_TARGET backstop.
+# Objective: required_evidence names the observable cause that produces the
+# 'to' perception. When the evidence restates the act or end state in 'to',
+# every candidate reads as a report of that end state, and readers it does
+# not apply to have nothing to react to.
+DEFAULT_RESTATE_THRESHOLD = 0.5
+DEFAULT_RESTATE_JP_NGRAM = 2
+EN_RESTATE_STOPWORDS = EN_STOPWORDS | {
+    "the", "and", "for", "are", "was", "not", "but", "you", "your", "our",
+    "reader", "want", "wants", "need", "needs", "this", "that",
+}
+JP_RESTATE_STOPWORDS = JP_STOPWORDS | {
+    "これ", "それ", "あれ", "この", "その", "ここ", "そこ",
+}
+JP_PARTICLES = set("はがをにのへとでもや")
+EN_VERBISH = re.compile(
+    r"(?:ing|ed|es|s|en)$|^(?:teach|taught|pass|passed|hand|handed|show|shown|check|checked)$"
+)
+JP_VERB_ENDINGS = (
+    "たい", "ます", "ました", "ません", "ない", "った", "って", "んで",
+    "いて", "して", "て", "た", "る", "う", "く", "ぐ", "す", "つ", "ぬ", "ぶ", "む",
+)
+
 DEFAULT_NARRATION_PATTERNS = [
     ("past_tense_anecdote_tara_ta", r"(?:したら|んだら|ったら|いたら|せたら|見たら|頼んだら|見せたら).{1,60}(?:した|んだ|った|いた|きた|済んだ|使った|進んだ|戻った|変わった)(?:。|$)"),
     ("this_time_anecdote", r"今回は"),
@@ -819,11 +842,144 @@ def _collect_judgements(container, n):
     return out
 
 
+EN_IRREGULAR_STEMS = {
+    "taught": "teach", "shown": "show", "passed": "pass", "handed": "hand",
+    "made": "make", "done": "do", "gone": "go", "seen": "see",
+}
+
+
+def _en_stem(word):
+    w = word.lower()
+    if w in EN_IRREGULAR_STEMS:
+        return EN_IRREGULAR_STEMS[w]
+    for suf in ("ingly", "edly", "ing", "ies", "ied", "es", "ed", "s"):
+        if len(w) > len(suf) + 2 and w.endswith(suf):
+            return w[: -len(suf)]
+    return w
+
+
+def _has_japanese(text):
+    return bool(re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", text or ""))
+
+
+def _en_tokens(text, stopwords):
+    out = []
+    seen = set()
+    for m in re.finditer(r"[A-Za-z][A-Za-z0-9_-]*", text or ""):
+        raw = m.group(0).lower()
+        if raw in stopwords or len(raw) < 3:
+            continue
+        stem = _en_stem(raw)
+        if stem in stopwords or stem in seen:
+            continue
+        seen.add(stem)
+        out.append((raw, stem))
+    return out
+
+
+def _jp_chunks(text, stopwords):
+    cleaned = text or ""
+    for sw in sorted(stopwords, key=len, reverse=True):
+        cleaned = cleaned.replace(sw, " ")
+    parts = re.split(r"[はがをにのへとでもや\s。、．，・「」『』（）()\[\]]+", cleaned)
+    return [p for p in parts if p and p not in stopwords]
+
+
+def _jp_stem_chunk(tok):
+    stem = tok
+    for end in JP_VERB_ENDINGS:
+        if stem.endswith(end) and len(stem) - len(end) >= 1:
+            stem = stem[: -len(end)]
+            break
+    if len(stem) >= 2 and stem[-1] in "しきぎちにびみりい":
+        stem = stem[:-1]
+    return stem or tok
+
+
+def _jp_strip_stops(text, stopwords):
+    return "".join(_jp_stem_chunk(p) for p in _jp_chunks(text, stopwords))
+
+
+def _jp_verb_stems(text, stopwords):
+    stems = set()
+    for tok in _jp_chunks(text, stopwords):
+        pieces = re.findall(r"[一-龥]+[ぁ-ん]*|[ァ-ヶー]+|[ぁ-ん]{2,}", tok) or [tok]
+        for piece in pieces:
+            stem = _jp_stem_chunk(piece)
+            if stem and stem not in stopwords:
+                stems.add(stem)
+    return stems
+
+
+def _jp_ngrams(text, n, stopwords):
+    chars = _jp_strip_stops(text, stopwords)
+    if len(chars) < n:
+        return {chars} if chars else set()
+    return {chars[i:i + n] for i in range(len(chars) - n + 1)}
+
+
+def evidence_restates_target(description, to_text, threshold=None, stopwords=None, jp_ngram=None):
+    """Backstop: return a short reason if description mirrors the to clause, else None.
+
+    English uses normalized token or stem overlap. Japanese uses character
+    n-gram or verb-stem overlap. Threshold and stopwords are configurable.
+    """
+    if not isinstance(description, str) or not isinstance(to_text, str):
+        return None
+    if not description.strip() or not to_text.strip():
+        return None
+    threshold = DEFAULT_RESTATE_THRESHOLD if threshold is None else float(threshold)
+    jp_ngram = DEFAULT_RESTATE_JP_NGRAM if jp_ngram is None else int(jp_ngram)
+    extra = set()
+    if isinstance(stopwords, dict):
+        extra.update(str(x).lower() for x in (stopwords.get("en") or []) if x)
+        extra.update(str(x) for x in (stopwords.get("jp") or stopwords.get("ja") or []) if x)
+    elif isinstance(stopwords, (list, tuple, set)):
+        extra.update(str(x) for x in stopwords if x)
+        extra.update(str(x).lower() for x in stopwords if x)
+    en_stops = EN_RESTATE_STOPWORDS | {s.lower() for s in extra}
+    jp_stops = JP_RESTATE_STOPWORDS | extra
+
+    reasons = []
+    to_en = _en_tokens(to_text, en_stops)
+    ev_en = _en_tokens(description, en_stops)
+    if to_en and ev_en:
+        to_stems = {s for _, s in to_en}
+        ev_stems = {s for _, s in ev_en}
+        shared = to_stems & ev_stems
+        verbs = {s for raw, s in to_en if EN_VERBISH.search(raw) or EN_VERBISH.search(s)}
+        if shared & verbs:
+            reasons.append("English verb stem " + ", ".join(sorted(shared & verbs)))
+        elif to_stems:
+            ratio = len(shared) / len(to_stems)
+            if shared and ratio >= threshold:
+                reasons.append(f"English token overlap {ratio:.2f}")
+
+    if _has_japanese(to_text) or _has_japanese(description):
+        to_stems = _jp_verb_stems(to_text, jp_stops)
+        ev_stems = _jp_verb_stems(description, jp_stops)
+        shared_stems = {s for s in (to_stems & ev_stems) if len(s) >= 1}
+        # Prefer stems of length >= 2, but a one-kanji verb stem still counts
+        # when it came from a longer conjugated form.
+        if shared_stems:
+            reasons.append("Japanese verb stem " + ", ".join(sorted(shared_stems)))
+        to_grams = _jp_ngrams(to_text, jp_ngram, jp_stops)
+        ev_grams = _jp_ngrams(description, jp_ngram, jp_stops)
+        if to_grams and ev_grams:
+            shared_g = to_grams & ev_grams
+            ratio = len(shared_g) / len(to_grams)
+            if shared_g and ratio >= threshold:
+                reasons.append(f"Japanese n-gram overlap {ratio:.2f}")
+    return "; ".join(reasons) if reasons else None
+
+
 def check_required_evidence(record, sheet, transitions, lines, pair_boxes=None, pair_parts=None, solo_patterns=None,
-                            candidates=None, selection=None, lock=None, blind_only=False):
+                            candidates=None, selection=None, lock=None, blind_only=False,
+                            restate_threshold=None, restate_stopwords=None, restate_jp_ngram=None):
     """v0.2.32. Objective: prove each event box shows its required evidence.
 
     The checker verifies literal spans and stable ids only. The blind verifier judges meaning.
+    REQUIRED_EVIDENCE_RESTATES_TARGET is a backstop traced to the cause-naming objective.
     """
     errors = []
     tr = _transitions_list(record, sheet, transitions)
@@ -874,6 +1030,16 @@ def check_required_evidence(record, sheet, transitions, lines, pair_boxes=None, 
             if e["id"] in ids:
                 errors.append(f"stimulus {n}: EVIDENCE_ID_DUPLICATE: required_evidence id {e['id']!r} appears more than once")
             ids.add(e["id"])
+            hit = evidence_restates_target(
+                e.get("description"), item.get("to"),
+                threshold=restate_threshold, stopwords=restate_stopwords, jp_ngram=restate_jp_ngram,
+            )
+            if hit:
+                errors.append(
+                    f"stimulus {n}: REQUIRED_EVIDENCE_RESTATES_TARGET [backstop]: "
+                    f"required_evidence {e['id']!r} mirrors the to clause ({hit}); "
+                    f"name the observable cause that produces the to perception, not the act or end state"
+                )
 
         box_cands = pools.get(n, [])
         for ci, c in enumerate(box_cands, 1):
@@ -1762,7 +1928,7 @@ def check_adjacent_phrase_reuse(texts, jp_min=JP_PHRASE_MIN_CHARS, en_min=EN_PHR
     return errors
 
 
-def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=None, transitions=None, candidates=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None):
+def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=None, transitions=None, candidates=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None, restate_threshold=None, restate_stopwords=None, restate_jp_ngram=None):
     """Rule 5 (v0.2.30): validate a standalone blind pretest JSON file without requiring the full maker record."""
     errors, lines = [], []
     if not isinstance(data, dict):
@@ -1844,11 +2010,11 @@ def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=
         forms = box_forms(synth_record, None, policy)
         errors.extend(narration_for_forms(texts, forms))
         errors.extend(check_event_forms(synth_record, None, lines, policy=policy, claim_patterns=claim_patterns, company_patterns=company_patterns))
-    errors.extend(check_required_evidence(synth_record, None, transitions, lines, solo_patterns=solo_patterns, candidates=candidates, selection=blind.get("candidate_selection") or blind.get("selected_candidates") or data.get("candidate_selection"), lock=lock, blind_only=True))
+    errors.extend(check_required_evidence(synth_record, None, transitions, lines, solo_patterns=solo_patterns, candidates=candidates, selection=blind.get("candidate_selection") or blind.get("selected_candidates") or data.get("candidate_selection"), lock=lock, blind_only=True, restate_threshold=restate_threshold, restate_stopwords=restate_stopwords, restate_jp_ngram=restate_jp_ngram))
     return errors, lines
 
 
-def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None):
+def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None, restate_threshold=None, restate_stopwords=None, restate_jp_ngram=None):
     errors, lines = [], []
     if not isinstance(record, dict):
         return ["record must be a JSON object"], lines
@@ -2091,7 +2257,7 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
     errors.extend(narration_for_forms(stim_texts, forms, narration_patterns=narration_patterns))
     errors.extend(check_statement_declarations(record, sheet, candidates=candidates))
     errors.extend(check_event_forms(record, sheet, lines, policy=policy, claim_patterns=claim_patterns, company_patterns=company_patterns, candidates=candidates))
-    errors.extend(check_required_evidence(record, sheet, transitions, lines, solo_patterns=solo_patterns, candidates=candidates, selection=selection, lock=lock))
+    errors.extend(check_required_evidence(record, sheet, transitions, lines, solo_patterns=solo_patterns, candidates=candidates, selection=selection, lock=lock, restate_threshold=restate_threshold, restate_stopwords=restate_stopwords, restate_jp_ngram=restate_jp_ngram))
     errors.extend(check_intended_shift(record, lines, locked_floor))
     errors.extend(check_adjacent_phrase_reuse(stim_texts, jp_min=jp_phrase_min, en_min=en_phrase_min))
     errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor, transitions=transitions))
@@ -2942,6 +3108,9 @@ def main(argv):
         claim_patterns_path = pop_opt("--claim-patterns")
         company_patterns_path = pop_opt("--company-hiding-patterns")
         solo_patterns_path = pop_opt("--solo-actor-patterns")
+        restate_threshold_str = pop_opt("--restate-threshold")
+        restate_stopwords_path = pop_opt("--restate-stopwords")
+        restate_jp_ngram_str = pop_opt("--restate-jp-ngram")
     except ValueError as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
@@ -2968,12 +3137,17 @@ def main(argv):
         solo_patterns = read_json(solo_patterns_path) if solo_patterns_path else None
         if solo_patterns is not None and isinstance(solo_patterns, dict):
             solo_patterns = solo_patterns.get("solo_actor_patterns")
+        restate_threshold = float(restate_threshold_str) if restate_threshold_str else None
+        restate_stopwords = read_json(restate_stopwords_path) if restate_stopwords_path else None
+        restate_jp_ngram = int(restate_jp_ngram_str) if restate_jp_ngram_str else None
         if brand_terms_path and not isinstance(brand_terms, (list, dict)):
             raise ValueError(f"{brand_terms_path}: BRAND_TERM_EXEMPTION_INVALID: brand terms must be a JSON list")
         kw = dict(
             brand_terms=brand_terms,
             form_policy=form_policy, claim_patterns=claim_patterns,
             company_patterns=company_patterns, solo_patterns=solo_patterns,
+            restate_threshold=restate_threshold, restate_stopwords=restate_stopwords,
+            restate_jp_ngram=restate_jp_ngram,
             voc=voc, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes, lock=lock,
             prior_record=prior, key_terms=key_terms, candidates=candidates, selection=selection,
             transitions=transitions, narration_patterns=narration_patterns,
@@ -2989,6 +3163,8 @@ def main(argv):
                 lock=lock, transitions=transitions, candidates=candidates,
                 form_policy=form_policy, claim_patterns=claim_patterns,
                 company_patterns=company_patterns, solo_patterns=solo_patterns,
+                restate_threshold=restate_threshold, restate_stopwords=restate_stopwords,
+                restate_jp_ngram=restate_jp_ngram,
             )
         elif args and args[0] == "--pair":
             if len(args) not in (3, 4):

@@ -315,6 +315,34 @@ A discovery can still be part of the message, but only as something the message 
 - The blind selection record carries `evidence_judgement` on each winner, or a list for the whole selection with one entry per box: `{"evidence_id": "box-3-e1", "verdict": "PASS", "verifier_role": "blind non-maker verifier"}`. A lock may record the same judgement. Every selected or locked candidate needs a PASS judgement.
 - Refusal codes: `REQUIRED_EVIDENCE_MISSING`, `EVIDENCE_ID_DUPLICATE`, `EVIDENCE_SPAN_MISSING`, `EVIDENCE_SPAN_NOT_FOUND`, `EVIDENCE_ID_MISSING`, `EVIDENCE_ID_UNKNOWN`, `EVIDENCE_SELECTION_MISMATCH`, `EVIDENCE_JUDGEMENT_MISSING`, `EVIDENCE_JUDGEMENT_NEGATIVE`, `EVIDENCE_JUDGEMENT_MISMATCH`.
 
+## Cause-naming required evidence (v0.2.32)
+
+**Objective:** A transition's `required_evidence` names the observable cause that produces the `to` perception. When the evidence describes the end state, every candidate reads as a report of that end state, and readers it does not apply to have nothing to react to.
+
+Fix record: in a real blind test, a final box failed (best 5/10) because the evidence was the procedure being passed on. Every candidate read as a handover report, and solo readers had no one to hand it to.
+
+Write the evidence as a witnessed cause, not as the `to` act or end state.
+
+- Name what a reader can watch happen that would produce the next perception.
+- Do not restate the literal act or end state in the `to` clause.
+- Prefer a payoff that still works for a solo reader, such as time moving from fixing work to judgement.
+
+Generic example, `to` state 「これは教えたい」:
+
+| | required_evidence |
+| --- | --- |
+| Non-example | 手順を渡す場面が見えた。 Passing the procedure on. Every candidate becomes a handover report. A solo reader has no one to hand it to. |
+| Example | 直し作業の時間が判断に移った。 Time moved from fixing work to judgement. A solo reader can witness that payoff. |
+
+English pair for the same rule, `to` state "I want to teach this":
+
+| | required_evidence |
+| --- | --- |
+| Non-example | The procedure is taught to a colleague. |
+| Example | Time moved from fixing work to judgement. |
+
+**Backstop traced to the objective:** `REQUIRED_EVIDENCE_RESTATES_TARGET` flags a `required_evidence` description whose key verb or noun mirrors the transition's `to` clause. English uses normalized token or stem overlap. Japanese uses character n-gram or verb-stem overlap. The default overlap threshold is 0.5. Override it with `--restate-threshold`, replace the stopword list with `--restate-stopwords FILE` (`{"en": [...], "jp": [...]}` or a JSON list), and set the Japanese n-gram size with `--restate-jp-ngram`. Passing the backstop does not show that the evidence names a cause; the writer still names the cause.
+
 A `transitions.md` file passed with `--transitions` may hold the transitions in a fenced json block:
 
 ```json
