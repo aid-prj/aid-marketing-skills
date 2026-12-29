@@ -7,11 +7,11 @@ description: "Check and rewrite sentences with statistics so that size, source a
 # Writing with Numbers (Stats in Prose)
 
 ## F1 Header block
-FW ID: SK-W24 | Framework: Writing with numbers (stats in prose) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W24 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W24 | Framework: Writing with numbers (stats in prose) | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W24 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field numbers check at F3 (draft intake, per-number record, verdict per number, rewritten passage, uncertainty and ties, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence-gathering steps. This skill checks numbers inside prose; it does not design charts, write captions or alt text (SK-W25), run counts, or compute new statistics.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3, Part C W-24 entry, plus the lane charter for this line (a number in prose keeps its source, its base, and its comparison; a number whose base or source is missing is flagged, never smoothed over). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: How Charts Lie (Cairo); The Art of Statistics (Spiegelhalter); Winton Centre communication guidance. No rule rests on any of them. Labels: [AID] AID-original. Absent evidence: "no source supplied", "no base supplied", "no comparison supplied", "no window supplied".
+Pin: Skills Map v0.3, Part C W-24 entry, plus the lane charter for this line (a number in prose keeps its source, its base, and its comparison; a number whose base or source is missing is flagged, never smoothed over). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: How Charts Lie (Cairo); The Art of Statistics (Spiegelhalter); Winton Centre communication guidance. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "no source supplied", "no base supplied", "no comparison supplied", "no window supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

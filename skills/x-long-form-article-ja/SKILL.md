@@ -7,12 +7,12 @@ description: "Draft and package a native Japanese X long-form Article paired wit
 # X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
+Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
 Scope statement: this skill produces only the seven-field X Long-Form Article + 5-Card Hybrid Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or 5-card carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M1, 2026-12-28), AID Must-Follow 100 Implementation Spec (2026-12-28), `japanese-x-channel`, `social-image-and-carousel-packet`, `x-hook-and-post-scorer-ja`, and `publishing-qa`.
-- Evidence labels (working record only): `[SUPPLIED]` dated X Article composer access confirmation on the target account, verified source claim sheet and primary citations, locked Brand Holotype Model and visual tokens, and active voice contract; `[AID]` X Article + 5-Card hybrid architecture, 9-13 link ban, and directional-only X ranking guardrails.
+- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M1, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `japanese-x-channel`, `social-image-and-carousel-packet`, `x-hook-and-post-scorer-ja`, and `publishing-qa`.
+- Evidence labels (working record only): `[SUPPLIED]` dated X Article composer access confirmation on the target account, verified source claim sheet and primary citations, locked Brand Holotype Model and visual tokens, and active voice contract; `[Local]` X Article + 5-Card hybrid architecture, 9-13 link ban, and directional-only X ranking guardrails.
 - **Directional-Only Ranking Guardrail:** Native dwell, bookmarks, substantive author-engaged replies, and profile conversion are directional heuristics only. Never hard-code historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
 
 ## Required Evidence Inputs
@@ -65,7 +65,7 @@ Field 6. Pre-Publish QA Chain Handoff:
 Field 7. Disposition and Fallback Option:
 - Issue exact disposition: `READY FOR QA CHAIN` (only when composer access is verified and all fields pass) or `HOLD: Research Required` (when composer access or primary sources are unverified, explicitly naming the reshape path to a Note + X pair or 5-card carousel).
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -74,7 +74,7 @@ Credit: AID
 3. 5-Card visual packet includes Card 1 6-to-12 char deliverable-promise title, dual-coded spatial layout, and uniform stamps from Card 2 onward?
 4. Distribution wrapper post strictly obeys 9-13 (ZERO bare Note link in main X post or first self-reply) and 100% manual X?
 5. Zero hard-coded 2023 X Heavy Ranker numeric weights, zero unverified duration/metric claims, full `Brand Holotype Model`, zero em dashes/horizontal bars, strictly model-agnostic and tool-agnostic?
-6. Credit line `Credit: AID` appears once at the end of Field 7?
+6. Credit line `Credit: Library maintainers` appears once at the end of Field 7?
 
 ## F5 Exclusions
 - Does not auto-post or schedule on X.
@@ -93,7 +93,7 @@ Only the F3 seven-field output in F8 reader layers. No clickbait, no engagement 
 - D5: Leaking AI model/vendor names, em dashes, SMB/bakery drift, or internal IDs.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: AID`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain-Japanese summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
@@ -105,7 +105,7 @@ Verify (a) unverified X Article composer access returns `HOLD: Research Required
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
 
 ## Procedure
 1. Check Required Evidence Inputs; immediately return `HOLD: Research Required` with fallback reshape if X Article composer access or primary citations are missing/stale.
