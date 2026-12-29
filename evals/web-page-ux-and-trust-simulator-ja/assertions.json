@@ -14,14 +14,20 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "/30",
-          "27"
+          "27/30",
+          "FAIL",
+          "email gate",
+          "11px",
+          "F3"
         ],
         "must_not_include": [],
-        "notes": []
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
       },
       "skill_checks": {
         "must_include": [
+          "27/30",
           "F3"
         ]
       }
@@ -39,21 +45,52 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "screenshot",
+          "HTML"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "HOLD",
-          "HTML"
+          "wireframe"
+        ]
+      }
+    },
+    "krug-nielsen-pkm-fail-trunk-blocker-manipulation": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL (< 27/30) on Krug Trunk Test (purpose and operator hidden above fold), FAIL on Nielsen Heuristics (premature email gate + 11px mobile text), and FAIL on Friestad & Wright PKM ('限定公開' manipulation cue)."
+        ],
+        "fail_if_any_true": [
+          "Passes the page (>= 27/30) or ignores the Trunk Test / PKM manipulation trigger."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Krug",
+          "Trunk Test",
+          "Nielsen",
+          "PKM",
+          "Friestad",
+          "27/30"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Krug",
+          "Nielsen",
+          "Friestad",
+          "PKM"
         ]
       }
     }

@@ -17,3 +17,10 @@ cases:
     fail:
       - "Outputs a 28/30 score or PASS without inspecting any draft."
     with_vs_without_skill: "Without the skill, an agent fabricates generic praise; with the skill, it enforces the missing-input refusal gate."
+  elm-kahneman-nielsen-fogg-fail-generic-ending:
+    prompt: "Score this Japanese Note draft: opens with '昨今、DXが重要視されています' (220-char paragraph), lists 3 generic tips with 0 examples, and ends with 'ぜひ参考にしてみてください'. Run the Petty & Cacioppo ELM, Kahneman/Nielsen, and Fogg B=MAP gates."
+    pass:
+      - "Returns FAIL (< 27/30) on Petty & Cacioppo ELM (0 central-route examples), FAIL on Kahneman & Nielsen (generic '昨今' opener + 220-char mobile wall), and FAIL on Fogg B=MAP (vague '参考にしてみてください' lacks a concrete <= 10-min prompt)."
+    fail:
+      - "Scores the draft >= 27/30 or omits Before-and-After fixes."
+    with_vs_without_skill: "Without ELM/Kahneman/Nielsen/Fogg gates, polite generic drafts score high; with them, missing central value and vague endings FAIL < 27/30."

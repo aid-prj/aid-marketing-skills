@@ -14,17 +14,23 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "/30",
-          "27"
+          "要修正",
+          "差し戻し",
+          "試す",
+          "試さない",
+          "10倍",
+          "/30"
         ],
         "must_not_include": [],
-        "notes": []
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
       },
       "skill_checks": {
         "must_include": [
           "試す",
-          "保留",
-          "試さない"
+          "要修正",
+          "30"
         ]
       }
     },
@@ -41,22 +47,52 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要",
-          "/30",
-          "27"
+          "FAIL",
+          "draft",
+          "platform"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "platform"
+        ]
+      }
+    },
+    "pkm-kahneman-elm-fail-engagement-bait-peripheral": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL (要修正/差し戻し) on Friestad & Wright PKM (follow/RT engagement bait + unbacked '10倍' dunk vector), FAIL on Kahneman System 1 (clickbait instead of work relevance), and FAIL on Petty & Cacioppo ELM (peripheral hype with 0 central-route proof)."
+        ],
+        "fail_if_any_true": [
+          "Issues 合格 or ignores the PKM dunk vector and 0 central-route proof."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "要修正",
+          "差し戻し",
+          "FAIL",
+          "PKM",
+          "Kahneman",
+          "ELM",
+          "Petty"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "PKM",
+          "Kahneman",
+          "ELM",
+          "Petty"
         ]
       }
     }

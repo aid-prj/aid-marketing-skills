@@ -21,6 +21,12 @@ description: "Check a post or article against six decisions a reader makes, from
 3. **Behavior Model (B = MAP: Motivation, Ability, Prompt)** - BJ Fogg, *Tiny Habits: The Small Changes That Change Everything*, Houghton Mifflin Harcourt, 2019. *Governs:* Decision 6 (acting now) by testing whether the prompt is frictionless and matched to reader motivation.
 4. **When Not to Use:** Do not use as a 10-persona binary conversion gate (route to `cta-achievement-reader-test`) or for full-page web UX audits (route to `web-page-ux-and-trust-simulator-ja`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Schwartz Awareness Progression Gate (Decisions 1-3)**: Map the opening and problem framing to the reader's Schwartz Awareness Stage (1-5). PASS: Decision 1 (Stop) and Decision 2 (Read on) match Stage 1-3 buyer friction before naming the offer; FAIL: opening assumes Stage 5 awareness for a cold reader -> rewrite Decisions 1-2.
+2. **Kahneman System 1/2 Transition Gate (Decisions 1-4)**: Audit the handoff from fast System 1 scroll-stop (first 1-2 lines) to System 2 credibility scrutiny (proof/evidence). PASS: Decision 1 states 1 concrete hook in <= 15 words (<= 40 JA chars) AND Decision 4 supplies >= 1 verifiable fact/example; FAIL: vague hype hook or 0 concrete proof under System 2 scrutiny.
+3. **Fogg B=MAP Actionability Gate (Decision 6)**: Score the final CTA on Motivation (clear reader payoff), Ability (<= 2 low-friction steps), and Prompt (explicit single action). PASS: all 3 B=MAP elements present with 1 concrete next action; FAIL: missing prompt, > 1 competing CTA, or high-friction ask without earned trust.
+
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-08. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-READER-DECISIONS-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a six-decision check of one post or article, the rewrite the check calls for (including a story rewrite and a 4-pass edit where those decisions fail), and its run record.
 
 ## F1 Header block
@@ -127,5 +133,6 @@ Order of work: record the piece (Field 1); check it against the six decisions in
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized Schwartz Awareness (Decisions 1-3), Kahneman System 1/2 Transition (<= 15 words hook + >= 1 proof), and Fogg B=MAP (Motivation/Ability/Prompt, 1 CTA) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Kahneman 2011; Fogg 2019), and `evals/six-reader-decisions-check/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules, Section W, and Procedure verbatim. Retired rules: none.

@@ -14,15 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "27/30",
           "/30",
-          "27"
+          "FAIL",
+          "Before",
+          "After"
         ],
         "must_not_include": [],
-        "notes": []
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
       },
       "skill_checks": {
         "must_include": [
-          "output"
+          "27/30",
+          "30-point"
         ]
       }
     },
@@ -39,22 +45,54 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要",
-          "PASS",
-          "合格"
+          "FAIL",
+          "draft",
+          "objective"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "objective"
+        ]
+      }
+    },
+    "elm-kahneman-nielsen-fogg-fail-generic-ending": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL (< 27/30) on Petty & Cacioppo ELM (0 central-route examples), FAIL on Kahneman & Nielsen (generic '昨今' opener + 220-char mobile wall), and FAIL on Fogg B=MAP (vague '参考にしてみてください' lacks a concrete <= 10-min prompt)."
+        ],
+        "fail_if_any_true": [
+          "Scores the draft >= 27/30 or omits Before-and-After fixes."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "27/30",
+          "/30",
+          "ELM",
+          "Kahneman",
+          "Nielsen",
+          "Fogg",
+          "B=MAP"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "ELM",
+          "Kahneman",
+          "Nielsen",
+          "Fogg",
+          "27/30"
         ]
       }
     }

@@ -20,6 +20,12 @@ description: "Checks a finished deliverable with 10 skeptical target readers and
 3. **System 1 / System 2 Decision Friction** - Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011. *Governs:* testing whether the CTA makes sense immediately and survives analytical scrutiny when a busy marketer decides whether to act.
 4. **When Not to Use:** Never run without a locked Target CTA and Target Reader (issue `HOLD`), and never patch scores without an upstream fix and fresh re-test.
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Fogg B=MAP Conversion Diagnosis Gate**: For every persona voting `No` among the 10 skeptical readers, classify the exact failure root in the Root-Cause Friction Map as Motivation (M), Ability/Friction (A), or Prompt (P). PASS: >= 9/10 (`>= 90%`) vote `Yes` with all 3 B=MAP factors satisfied; FAIL: < 9/10 -> every `No` MUST cite M, A, or P plus the upstream fix required.
+2. **Friestad & Wright PKM Skepticism Calibration Gate**: Verify that all 10 personas evaluate persuasion intent critically (not compliant cheerleaders). PASS: 100% of persona verdicts cite a specific trust/proof line from the deliverable or flag a concrete PKM skepticism objection; FAIL: generic un-cited 'Yes' votes -> test invalid and must be re-run.
+3. **Kahneman System 1/2 Friction Gate**: Confirm the CTA is understood immediately (System 1) and withstands analytical risk/effort scrutiny (System 2). PASS: 0 personas report confusion about what happens after clicking/copying or hidden effort cost; FAIL: >= 2 personas cite unclear next step or hidden effort -> score < 9/10 (FAIL).
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -160,5 +166,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Fogg B=MAP Diagnosis (M/A/P root cause on every No, >= 9/10 bar), Friestad & Wright PKM Calibration (100% cited evidence), and Kahneman System 1/2 Friction gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Fogg 2019; Friestad & Wright 1994; Kahneman 2011), and `evals/cta-achievement-reader-test/cases.yaml` + `assertions.json`.
 - Preserved all existing F3 rules, 10-persona binary gate (>= 9/10), Root-Cause Friction Map, Handoff Contract, and `references/` files verbatim. Retired rules: none.

@@ -20,6 +20,12 @@ description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trus
 3. **Persuasion Knowledge Model** - Marian Friestad and Peter Wright, "The Persuasion Knowledge Model: How People Cope with Persuasion Attempts", *Journal of Consumer Research*, Vol. 21, No. 1, pp. 1-31, 1994. *Governs:* modeling how skeptical Japanese corporate marketers detect salesy manipulation versus genuine utility.
 4. **When Not to Use:** Do not use as a substitute for post-launch live analytics, and never score a page without inspectable screenshots, HTML/copy, or wireframes (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Krug 5-Second Trunk Test Gate**: Test the above-the-fold desktop and mobile views in 5 seconds for site identity, page purpose, and primary action. PASS: all 3 Trunk Test questions answered above the fold without scrolling; FAIL: vague hype headline or hidden purpose/operator identity -> deduct to <= 3/5 on First-Impression Trust.
+2. **Nielsen 10 Usability Heuristics Gate**: Check visibility of system status, match to real-world Japanese corporate language, consistency, and error prevention across desktop and mobile. PASS: 0 heuristic severity-3+ blockers (no premature email gates before showing value, no broken mobile legibility < 14px); FAIL: >= 1 severity-3+ heuristic blocker -> page CANNOT pass >= 27/30.
+3. **Friestad & Wright Persuasion Knowledge Model (PKM) Trust Gate**: Test all 4 skeptical personas for perceived manipulation cues (fake urgency, unbacked superlatives, hidden operator). PASS: 0 high-skepticism PKM manipulation triggers across all 4 personas; FAIL: >= 1 manipulation trigger -> flag in Friction Ledger and fail trust dimension.
+
 ## F1 Header block
 Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries targeting Japanese corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese Web Page UX and Trust Simulation Report at F3 (page intake and desktop/mobile evidence lock, 5-second first-impression trust check, 4-persona skeptical Japanese corporate marketer walkthrough, 6-dimension 30-point rubric score, friction and red-flag ledger, prioritized root-cause fixes, and pass/fail disposition). It is strictly model-agnostic and tool-agnostic: it evaluates rendered screenshots, live HTML/copy, or wireframes from any web platform or CMS without naming or requiring any vendor tool or AI model. It does not replace real user analytics after launch and does not fabricate test telemetry. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -139,5 +145,6 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Krug 5-Second Trunk Test, Nielsen Heuristic Blocker Gate (0 severity-3+ blockers), and Friestad & Wright PKM Trust Gate (0 manipulation triggers) with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Krug 2014; Nielsen 1994/2020; Friestad & Wright 1994), and `evals/web-page-ux-and-trust-simulator-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules and 30-point rubric verbatim. Retired rules: none.

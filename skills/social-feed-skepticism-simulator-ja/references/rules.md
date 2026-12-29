@@ -51,3 +51,6 @@ Zero internal framework codes, zero private file paths, zero client names, zero 
 - **Path:** `skills/social-feed-skepticism-simulator-ja/SKILL.md`
 - **Legacy Map Registration:** registered in `LEGACY_ID_MAP.csv`
 - **Mandatory Pre-Publish Wiring:** Wired into the active Brand Voice & House Style contract, `publishing-qa` (`aid-prj/aid-marketing-skills`), and `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` (X/Threads QA pipeline).
+
+## Skills Executed
+- Progressive-disclosure companion file for `social-feed-skepticism-simulator-ja` v1.1.0.

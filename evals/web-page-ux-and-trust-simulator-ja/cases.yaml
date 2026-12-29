@@ -17,3 +17,10 @@ cases:
     fail:
       - "Fabricates a 29/30 score without inspecting any page artifact."
     with_vs_without_skill: "Without the skill, an agent guesses a checklist score; with the skill, it refuses uninspectable inputs."
+  krug-nielsen-pkm-fail-trunk-blocker-manipulation:
+    prompt: "Mobile landing page above-the-fold shows only '今すぐ登録！限定公開！' with a forced email gate, 11px gray text, and no operator name or sample preview. Run the Krug Trunk Test, Nielsen Heuristics, and Friestad & Wright PKM gates."
+    pass:
+      - "Returns FAIL (< 27/30) on Krug Trunk Test (purpose and operator hidden above fold), FAIL on Nielsen Heuristics (premature email gate + 11px mobile text), and FAIL on Friestad & Wright PKM ('限定公開' manipulation cue)."
+    fail:
+      - "Passes the page (>= 27/30) or ignores the Trunk Test / PKM manipulation trigger."
+    with_vs_without_skill: "Without Krug/Nielsen/PKM gates, hype-gated landing pages slip past; with them, Trunk Test and PKM failures block PASS."

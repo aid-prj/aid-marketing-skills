@@ -14,21 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "CTA",
-          "Evaluates",
-          "sequential",
-          "reader",
-          "decisions",
-          "specific"
+          "FAIL",
+          "rewrite",
+          "Decision",
+          "proof",
+          "CTA"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "six"
+          "six-reader-decisions-check",
+          "F3"
         ]
       }
     },
@@ -45,20 +45,49 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "draft"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "draft"
+        ]
+      }
+    },
+    "schwartz-kahneman-fogg-fail-hype-no-proof-no-map": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Schwartz (Stage 5 announcement for cold readers), FAIL on Kahneman System 1/2 (vague hype with 0 concrete proof), and FAIL on Fogg B=MAP (4 competing high-friction CTAs instead of 1 low-friction prompt)."
+        ],
+        "fail_if_any_true": [
+          "Passes the announcement or approves 4 competing CTAs."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Kahneman",
+          "Fogg",
+          "B=MAP"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Kahneman",
+          "Fogg",
+          "B=MAP"
         ]
       }
     }

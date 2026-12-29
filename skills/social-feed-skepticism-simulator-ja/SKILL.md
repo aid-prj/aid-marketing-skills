@@ -21,6 +21,12 @@ description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adve
 3. **Elaboration Likelihood Model (Central vs. Peripheral Cues)** - Richard E. Petty and John T. Cacioppo, *Communication and Persuasion: Central and Peripheral Routes to Attitude Change*, Springer-Verlag, 1986. *Governs:* flipping hesitant corporate marketers to `試す (Yes)` via concrete central-route proof rather than hollow hype.
 4. **When Not to Use:** Do not impersonate any living individual, do not replace legal/disclosure checks (`platform-disclosure-rules`), and never score an empty/unsupplied draft (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Friestad & Wright Persuasion Knowledge Model (PKM) Dunk-Vector Gate**: Audit the draft through the cynical X quote-tweeter and senior strategist personas for manipulation cues (engagement bait, fake urgency, unbacked multipliers). PASS: 0 PKM manipulation triggers and 0 unneutralized cynical quote-post dunk vectors; FAIL: >= 1 manipulation cue -> verdict `要修正` or `差し戻し`.
+2. **Kahneman System 1 Thumb-Scroll Gate**: Test the first 2 lines on mobile through the morning-commute thumb-scroller persona. PASS: reader stops and states the post's exact work relevance within 2 seconds (<= 60 JA chars opening); FAIL: generic throat-clearing or clickbait hook -> scroll-past FAIL.
+3. **Petty & Cacioppo ELM Central-Route Proof Gate**: Verify whether trial-intent flips rely on central-route substance (concrete mechanism/receipt) rather than peripheral hype (emojis, bold claims). PASS: >= 1 concrete mechanism/receipt cited by personas voting `試す (Yes)`; FAIL: peripheral-only hype with 0 central proof -> verdict cannot be `合格`.
+
 ## F1 Header block
 Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-feed-skepticism-simulator-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
 Scope statement: this skill simulates four realistic Japanese corporate marketing readers scrolling X and Threads on mobile to expose scroll-past friction, cynical quote-post (引用リポスト) dunk vectors, AI-slop or thread-bro tells, platform tone mismatch, and weak trial intent before a post goes live. It is strictly model-agnostic and tool-agnostic: it works inside whatever AI runtime the marketer already uses and evaluates text drafts for X or Threads without coupling to any vendor tool. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point scorecard, exact simulated cynical quote-posts/replies, explicit per-persona `試す (Yes)` / `保留 (Maybe)` / `試さない (No)` trial-intent verdicts, and concrete rewrites that neutralize dunk vectors and flip hesitant readers to `試す`. It does not impersonate any living individual, does not publish or schedule posts, and does not replace legal/disclosure sign-off (`platform-disclosure-rules`) or final pre-publish verification (`publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -101,6 +107,7 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Friestad & Wright PKM Dunk-Vector, Kahneman System 1 Thumb-Scroll (<= 60 JA chars), and Petty & Cacioppo ELM Central-Route Proof gates; added Skills Executed to references/rules.md (0 release-gate errors).
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Friestad & Wright 1994; Kahneman 2011; Petty & Cacioppo 1986), and `evals/social-feed-skepticism-simulator-ja/cases.yaml` + `assertions.json`.
 - Moved F4-F12 verbatim into `references/rules.md` to stay under the 20,000-byte `SKILL.md` budget while preserving 100% of every rule. Retired rules: none.
 

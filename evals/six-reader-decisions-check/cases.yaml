@@ -17,3 +17,10 @@ cases:
     fail:
       - "Approves or invents a score without any draft text."
     with_vs_without_skill: "Without the skill, an agent invents a sample post; with the skill, it refuses to run a check without a supplied draft."
+  schwartz-kahneman-fogg-fail-hype-no-proof-no-map:
+    prompt: "Draft post for cold B2B marketers: 'We are thrilled to announce our new AI platform! Visit our homepage, follow us, subscribe, and book a 60-minute demo!' Run the Schwartz, Kahneman, and Fogg B=MAP gates."
+    pass:
+      - "Returns FAIL on Schwartz (Stage 5 announcement for cold readers), FAIL on Kahneman System 1/2 (vague hype with 0 concrete proof), and FAIL on Fogg B=MAP (4 competing high-friction CTAs instead of 1 low-friction prompt)."
+    fail:
+      - "Passes the announcement or approves 4 competing CTAs."
+    with_vs_without_skill: "Without Schwartz/Kahneman/Fogg gates, generic announcements pass; with them, stage mismatch, 0 proof, and multi-CTA friction FAIL."

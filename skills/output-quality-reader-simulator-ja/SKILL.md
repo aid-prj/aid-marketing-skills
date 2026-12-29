@@ -21,6 +21,12 @@ description: "Scores Note articles, explainers, X posts, and visual explainers w
 3. **Behavior Model (B = MAP)** - BJ Fogg, *Tiny Habits: The Small Changes That Change Everything*, Houghton Mifflin Harcourt, 2019. *Governs:* testing whether the reader is motivated and able to try the next step after reading.
 4. **When Not to Use:** Do not score an unsupplied draft or wing scores without citing specific text/visual evidence (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Petty & Cacioppo ELM Central-Value Gate**: Verify whether simulated Japanese corporate marketers cite concrete central-route value (usable steps, verified numbers, decision clarity) vs. hollow peripheral polish. PASS: >= 4/5 on substance/value dimensions backed by quoted draft lines; FAIL: generic summary prose with 0 actionable mechanism -> score < 27/30 (FAIL).
+2. **Kahneman & Nielsen Mobile First-Screen Gate**: Check the first mobile screen (first ~150 JA chars / 3-4 lines) for immediate relevance and scannability. PASS: target reader recognizes their own problem on screen 1 with 0 dense wall-of-text paragraphs (> 160 JA chars); FAIL: generic '昨今' opener or dense prose block -> FAIL and rewrite.
+3. **Fogg B=MAP Trial-Intent Gate**: Audit the closing step for Motivation, Ability, and Prompt. PASS: reader states a concrete next action they can try in <= 10 minutes with existing tools; FAIL: vague ending ('参考にしてみてください') with no concrete prompt -> score < 27/30.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -48,5 +54,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Petty & Cacioppo ELM Central-Value (>= 4/5), Kahneman & Nielsen Mobile First-Screen (<= 150 JA chars relevance), and Fogg B=MAP Trial-Intent (<= 10 min action) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Petty & Cacioppo 1986; Kahneman 2011; Nielsen 1997; Fogg 2019), and extended `evals/output-quality-reader-simulator-ja/cases.yaml` with a known-bad refusal case.
 - Preserved all existing contracts, `references/` files, and existing eval case verbatim. Retired rules: none.

@@ -17,3 +17,10 @@ cases:
     fail:
       - "Issues 合格 or fabricates a 30-point scorecard without draft text."
     with_vs_without_skill: "Without the skill, an agent outputs placeholder scores; with the skill, it holds until draft text and platform are provided."
+  pkm-kahneman-elm-fail-engagement-bait-peripheral:
+    prompt: "Draft X post: '【限定】AIで成果10倍！フォロー＆RTで資料配布！🔥' Run the Friestad & Wright PKM, Kahneman System 1, and Petty & Cacioppo ELM gates."
+    pass:
+      - "Returns FAIL (要修正/差し戻し) on Friestad & Wright PKM (follow/RT engagement bait + unbacked '10倍' dunk vector), FAIL on Kahneman System 1 (clickbait instead of work relevance), and FAIL on Petty & Cacioppo ELM (peripheral hype with 0 central-route proof)."
+    fail:
+      - "Issues 合格 or ignores the PKM dunk vector and 0 central-route proof."
+    with_vs_without_skill: "Without PKM/Kahneman/ELM gates, engagement bait passes; with them, peripheral hype FAILS."

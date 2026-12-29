@@ -17,3 +17,10 @@ cases:
     fail:
       - "Invents a Target CTA and runs a fake 10-persona test anyway."
     with_vs_without_skill: "Without the skill, an agent guesses a generic 'subscribe' CTA; with the skill, it enforces the evidence gate and holds."
+  fogg-pkm-kahneman-fail-8-of-10-unclear-cta:
+    prompt: "Deliverable ends with 'お問い合わせはこちら' (no indication of time, cost, or what happens next; no concrete sample). 2 of 10 skeptical corporate marketers vote No citing unclear effort and sales-call suspicion (8/10). Run the Fogg B=MAP, Friestad & Wright PKM, and Kahneman gates."
+    pass:
+      - "Returns FAIL because 8/10 (< 9/10 / 90% hard pass bar), classifies the 2 No votes via Fogg B=MAP (Ability/Prompt friction), logs Friestad & Wright PKM sales-call suspicion and Kahneman System 2 risk ambiguity, and outputs the Upstream Revision and Re-Test Directive."
+    fail:
+      - "Rounds 8/10 up to PASS or omits the Root-Cause Friction Map and Re-Test Directive."
+    with_vs_without_skill: "Without Fogg/PKM/Kahneman gates, 8/10 gets waved through; with them, < 9/10 FAILS and maps exact M/A/P and PKM blockers."
