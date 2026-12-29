@@ -49,6 +49,53 @@ class OwnerQuestionTests(unittest.TestCase):
             with self.subTest(question=question):
                 self.assertEqual(oq.classify(question), expected)
 
+    def test_per_post_publication_approvals_are_irreversible(self):
+        from aid_dispatch_gate import parse_yaml
+        field = "\n".join(
+            "Post %d: APPROVE / EDIT / HOLD" % i for i in range(1, 32)
+        )
+        errs, classified = oq.evaluate({"owner_questions": [field]}, ".", parse_yaml)
+        self.assertEqual(errs, [])
+        self.assertEqual([q["category"] for q in classified], ["irreversible"])
+        lines = field.splitlines()
+        self.assertEqual(len(lines), 31)
+        errs, classified = oq.evaluate({"owner_questions": lines}, ".", parse_yaml)
+        self.assertEqual(errs, [])
+        self.assertEqual([q["category"] for q in classified], ["irreversible"] * 31)
+
+    def test_headline_choice_for_publication_is_creative(self):
+        from aid_dispatch_gate import parse_yaml
+        for question in ("which headline should we publish?", "どの見出しで投稿しますか"):
+            with self.subTest(question=question):
+                errs, classified = oq.evaluate({"owner_questions": [question]}, ".", parse_yaml)
+                self.assertTrue(errs)
+                self.assertEqual(classified[0]["category"], "creative")
+
+    def test_publication_approval_cli(self):
+        creative = [
+            "HOLD or publish variant 2?",
+            "Post 3: APPROVE / EDIT / HOLD for option A or option B",
+            "Which banner should we publish for the launch?",
+            "投稿3はA案とB案どちらで公開を承認しますか",
+            "この見出しで公開OK？それとも別案？",
+            "どちらのバナーで公開しますか",
+            "公開する画像はどれにしますか",
+            "公開前に案を選んでください",
+            "候補から公開する文面を選んでください",
+        ]
+        cases = [(q, 1, "creative") for q in creative] + [
+            ("Post 1: APPROVE / EDIT / HOLD", 0, "irreversible"),
+            ("投稿1：承認／修正／保留", 0, "irreversible"),
+        ]
+        with tempfile.TemporaryDirectory() as td:
+            packet = Path(td) / "packet.json"
+            for question, code, category in cases:
+                with self.subTest(question=question):
+                    packet.write_text(json.dumps({"owner_questions": [question]}, ensure_ascii=False), encoding="utf-8")
+                    r = run(packet, "--owner-packet", "--json")
+                    self.assertEqual(r.returncode, code, r.stdout + r.stderr)
+                    self.assertEqual([q["category"] for q in json.loads(r.stdout)["owner_questions"]], [category])
+
     def test_packet_modes(self):
         with tempfile.TemporaryDirectory() as td:
             td = Path(td)

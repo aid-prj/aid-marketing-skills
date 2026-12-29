@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.8"
+VERSION = "2.5.9"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 

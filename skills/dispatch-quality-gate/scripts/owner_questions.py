@@ -64,12 +64,22 @@ def has(text, patterns):
     return any(re.search(p, text, re.I) for p in patterns)
 
 
+# Objective: only an exact per-post publication approval passes as irreversible.
+PUBLICATION_APPROVAL = [
+    re.compile(r"^Post\s+\d+\s*[:：]\s*APPROVE\s*/\s*EDIT\s*/\s*HOLD$"),
+    re.compile(r"^投稿\d+\s*[:：]\s*承認\s*[／/]\s*修正\s*[／/]\s*保留$"),
+]
+
+
 def classify(question, declared=None):
     """Classify by the question itself, so a wrong label cannot let a creative choice through."""
     text = str(question or "").strip()
     declared = str(declared or "").strip().lower()
     if declared == "creative":
         return "creative"
+    lines = [" ".join(line.split()) for line in text.splitlines()]
+    if lines and all(any(p.fullmatch(line) for p in PUBLICATION_APPROVAL) for line in lines):
+        return "irreversible"
     if has(text, CREATIVE):
         # A rights, spending, or irreversible decision about an existing asset remains the owner's.
         # A choice between creative options does not become the owner's because it mentions strategy or cost.
@@ -85,6 +95,9 @@ def classify(question, declared=None):
         creative_selection = creative_selection or re.search(
             r"\b(?:tag[ -]?lines?|slogans?|sub[ -]?lines?|subtitles?|headlines?|layouts?|colou?rs?|fonts?|banner content)\b.{0,100}\b(?:or|prefer|choose|drop|remove|keep|use)\b",
             text, re.I)
+        creative_selection = creative_selection or re.search(
+            r"(?:どの|どちらの|どれの).{0,20}(?:見出し|タグライン|キャッチコピー|スローガン|サブコピー|サブタイトル|レイアウト|配色|フォント|デザイン案)",
+            text)
         if creative_selection and not substantive_rights:
             return "creative"
         if substantive_rights and not (choice and re.search(r"\b(?:prefer|looks better|do you like)\b", text, re.I)):

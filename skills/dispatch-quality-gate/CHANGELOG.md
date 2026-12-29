@@ -1,5 +1,10 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.9 (2026-12-29)
+- Objective: only exact per-post publication approvals pass to the owner as irreversible decisions; every creative choice still fails.
+- Fix record: at the approval packet check, the classifier blocked a 31-slot per-post publication approval field. The first fix added broad publication patterns, which let creative choices through in review.
+- Only a whole line matching "Post N: APPROVE / EDIT / HOLD" or 「投稿N：承認／修正／保留」 is a publication approval; a field of several such lines passes only when every line matches. All other questions use the existing classifier unchanged.
+
 ## v2.5.8 (2026-12-29)
 - Objective: Note checks fail closed, so a Japanese Note cannot skip the SEO and title checks through a missing platform or an unknown language value, and Japanese output-type names receive the same skills check.
 - Fix record: at the brief dispatch and show stages, any language value other than a few Japanese forms skipped the Japanese Note checks, a missing platform was accepted, and Japanese output-type names did not require `SKILLS_USED`.

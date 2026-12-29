@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.8)
+# Run manifest format (dispatch-quality-gate v2.5.9)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
