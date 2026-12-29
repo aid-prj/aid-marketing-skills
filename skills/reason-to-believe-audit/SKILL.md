@@ -11,7 +11,7 @@ description: "Check whether the reasons a brand gives really support its promise
 - Canonical slug: reason-to-believe-audit
 - Framework name: Reason to Believe (RTB)
 - Author credit, in the exact form the Master prescribes: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005)
-- Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists)
+- Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists)
 - Master: reason-to-believe-audit Master v1.1, settled 2026-12-20
 - What this skill is: an audit of the support (reason to believe) behind one defined brand claim. RTB is element 4 of the four positioning components in the pinned chapter (1 target, 2 frame of reference, 3 point of difference, 4 supporting evidence, "referred to as reasons to believe", printed pp. 12-13). It is not a standalone theory, and this skill never presents it as one.
 
