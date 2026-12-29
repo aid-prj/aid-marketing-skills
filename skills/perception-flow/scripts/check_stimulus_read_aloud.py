@@ -735,8 +735,93 @@ def _transitions_list(record, sheet, transitions):
     return tr
 
 
-def check_required_evidence(record, sheet, transitions, lines, pair_boxes=None, pair_parts=None, solo_patterns=None):
-    """v0.2.31. Objective: each box shows the observable evidence its transition promises."""
+def _box_id(item):
+    if not isinstance(item, dict):
+        return None
+    for k in ("id", "box", "stimulus_id"):
+        v = item.get(k)
+        if isinstance(v, int) and not isinstance(v, bool):
+            return v
+    return None
+
+
+def _pool_boxes(pool):
+    if isinstance(pool, dict):
+        pool = pool.get("boxes") or pool.get("stimuli") or pool.get("candidates")
+    out = {}
+    if isinstance(pool, list):
+        for i, box in enumerate(pool, 1):
+            if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                n = _box_id(box)
+                out[n if n is not None else i] = box["candidates"]
+    return out
+
+
+def _item_text(item):
+    if not isinstance(item, dict):
+        return ""
+    for k in ("text", "stimulus", "selected_text"):
+        v = item.get(k)
+        if isinstance(v, str) and v.strip():
+            return v
+    return ""
+
+
+def _verify_span(label, decl, text, ids):
+    errors = []
+    span = decl.get("evidence_span") if isinstance(decl, dict) else None
+    eid = decl.get("evidence_id") if isinstance(decl, dict) else None
+    if not isinstance(span, str) or not span.strip():
+        errors.append(f"{label}EVIDENCE_SPAN_MISSING: declare evidence_span, the exact substring of this item's own text that shows the required evidence")
+    elif not isinstance(text, str) or span not in text:
+        errors.append(f"{label}EVIDENCE_SPAN_NOT_FOUND: evidence_span {span!r} does not occur literally in this item's text")
+    if not isinstance(eid, str) or not eid.strip():
+        errors.append(f"{label}EVIDENCE_ID_MISSING: declare evidence_id matching a required_evidence id of this box's transition")
+    elif eid not in ids:
+        errors.append(f"{label}EVIDENCE_ID_UNKNOWN: evidence_id {eid!r} is not a required_evidence id of this box's transition")
+    return errors
+
+
+def _judgement_errors(n, judgements, eid, span):
+    if not judgements:
+        return [f"stimulus {n}: EVIDENCE_JUDGEMENT_MISSING: selected or locked box needs evidence_judgement from the blind verifier in the blind selection record or the lock"]
+    errors = []
+    for j in judgements:
+        if not isinstance(j, dict):
+            errors.append(f"stimulus {n}: EVIDENCE_JUDGEMENT_MISSING: evidence_judgement must be an object with evidence_id, verdict and verifier_role")
+            continue
+        verdict = j.get("verdict")
+        if not isinstance(verdict, str) or verdict.strip().upper() != "PASS":
+            errors.append(f"stimulus {n}: EVIDENCE_JUDGEMENT_NEGATIVE: blind verifier verdict is {verdict!r}; only PASS allows this box to be selected or locked")
+        r = str(j.get("verifier_role") or "").strip().lower()
+        if not r or r == "maker" or not any(w in r for w in ("blind", "non-maker", "nonmaker", "verifier")):
+            errors.append(f"stimulus {n}: EVIDENCE_JUDGEMENT_MISSING: evidence_judgement needs a blind or non-maker verifier_role")
+        if j.get("evidence_id") != eid:
+            errors.append(f"stimulus {n}: EVIDENCE_JUDGEMENT_MISMATCH: evidence_judgement evidence_id {j.get('evidence_id')!r} differs from the selected evidence_id {eid!r}")
+        if "evidence_span" in j and j.get("evidence_span") != span:
+            errors.append(f"stimulus {n}: EVIDENCE_JUDGEMENT_MISMATCH: evidence_judgement refers to a different evidence_span")
+    return errors
+
+
+def _collect_judgements(container, n):
+    out = []
+    if not isinstance(container, dict):
+        return out
+    for key in ("evidence_judgement", "evidence_judgment", "evidence_judgements"):
+        val = container.get(key)
+        if isinstance(val, list):
+            out.extend(j for j in val if isinstance(j, dict) and _box_id(j) == n)
+        elif isinstance(val, dict) and str(n) in val:
+            out.append(val[str(n)])
+    return out
+
+
+def check_required_evidence(record, sheet, transitions, lines, pair_boxes=None, pair_parts=None, solo_patterns=None,
+                            candidates=None, selection=None, lock=None, blind_only=False):
+    """v0.2.32. Objective: prove each event box shows its required evidence.
+
+    The checker verifies literal spans and stable ids only. The blind verifier judges meaning.
+    """
     errors = []
     tr = _transitions_list(record, sheet, transitions)
     if not isinstance(tr, list):
@@ -745,32 +830,96 @@ def check_required_evidence(record, sheet, transitions, lines, pair_boxes=None, 
     by_box = {}
     for item in tr:
         if isinstance(item, dict):
-            bid = next((item.get(k) for k in ("id", "box", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+            bid = _box_id(item)
             if bid in range(1, 8):
                 by_box[bid] = item
-    forms = box_forms(record, sheet, DEFAULT_FORM_POLICY)
+    recd = record if isinstance(record, dict) else {}
+    blind = recd.get("blind_reaction_pretest") if isinstance(recd.get("blind_reaction_pretest"), dict) else {}
+    if candidates is None:
+        candidates = recd.get("candidates") or recd.get("candidate_pool")
+    pools = _pool_boxes(candidates)
+    sel = selection
+    if sel is None:
+        sel = blind.get("candidate_selection") or blind.get("selected_candidates") or recd.get("candidate_selection")
+    winners = {}
+    if isinstance(sel, dict):
+        ws = sel.get("winners") or sel.get("selected") or sel.get("selections")
+        if isinstance(ws, list):
+            for w in ws:
+                if isinstance(w, dict):
+                    n = _box_id(w)
+                    if n is None and isinstance(w.get("stimulus"), int):
+                        n = w.get("stimulus")
+                    if n in range(1, 8):
+                        winners[n] = w
+
     for n in range(1, 8):
         item = by_box.get(n)
         if item is None:
             continue
-        req = item.get("required_evidence")
-        if not _documented(req):
-            errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISSING: transition must name the observable evidence the box must show (required_evidence)")
+        entries = item.get("required_evidence")
+        if isinstance(entries, dict):
+            entries = [entries]
+        if not isinstance(entries, list) or not entries:
+            errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISSING: transition must list required_evidence entries, each with a stable id and a description")
             continue
-        if forms.get(n) == WITNESSED_EVENT:
-            ev = _field(n, "observed_event", rec.get(n), sh.get(n))
-            if _documented(ev) and _norm(req) not in _norm(ev) and _norm(ev) not in _norm(req):
-                errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISMATCH: observed_event {ev!r} does not match required_evidence {req!r}")
-        elif _documented(req):
-            text = _field(n, "stimulus", rec.get(n), sh.get(n)) or ""
-            ev = _field(n, "observed_event", rec.get(n), sh.get(n))
-            if not str(text).strip() and not _documented(ev):
-                continue  # a blind file without box texts cannot show evidence; the full check covers it
-            if _documented(ev):
-                if _norm(req) not in _norm(ev) and _norm(ev) not in _norm(req):
-                    errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISMATCH: observed_event {ev!r} does not match required_evidence {req!r}")
-            elif _norm(req) not in _norm(text):
-                errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISMATCH: box text does not show required_evidence {req!r}")
+        ids = set()
+        for e in entries:
+            if not isinstance(e, dict) or not _documented(e.get("id")) or not _documented(e.get("description")):
+                errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISSING: each required_evidence entry needs a stable string id and a description")
+                continue
+            if e["id"] in ids:
+                errors.append(f"stimulus {n}: EVIDENCE_ID_DUPLICATE: required_evidence id {e['id']!r} appears more than once")
+            ids.add(e["id"])
+
+        box_cands = pools.get(n, [])
+        for ci, c in enumerate(box_cands, 1):
+            if isinstance(c, dict) and c.get("control") is not True:
+                errors.extend(_verify_span(f"stimulus {n} candidate {ci}: ", c, _item_text(c), ids))
+
+        ri, si, w = rec.get(n), sh.get(n), winners.get(n)
+        text = _field(n, "stimulus", ri, si)
+        if not (isinstance(text, str) and text.strip()) and w is not None:
+            text = _item_text(w)
+        if blind_only and not (isinstance(text, str) and text.strip()):
+            continue
+
+        decl = None
+        for src in (ri, si, w):
+            if isinstance(src, dict) and ("evidence_id" in src or "evidence_span" in src):
+                decl = src
+                break
+        matching = [c for c in box_cands if isinstance(c, dict) and c.get("control") is not True
+                    and _item_text(c).strip() == str(text or "").strip()]
+        if decl is None and matching:
+            decl = matching[0]
+        errors.extend(_verify_span(f"stimulus {n}: ", decl, text, ids))
+
+        if w is not None and w is not decl and ("evidence_id" in w or "evidence_span" in w):
+            errors.extend(_verify_span(f"stimulus {n} winner: ", w, _item_text(w) or text, ids))
+        if decl is not None and matching:
+            if not any(c.get("evidence_id") == decl.get("evidence_id") and c.get("evidence_span") == decl.get("evidence_span") for c in matching):
+                errors.append(f"stimulus {n}: EVIDENCE_SELECTION_MISMATCH: selected box evidence differs from the evidence declared by its candidate")
+
+        eid = decl.get("evidence_id") if isinstance(decl, dict) else None
+        span = decl.get("evidence_span") if isinstance(decl, dict) else None
+        judgements = []
+        if isinstance(w, dict):
+            for key in ("evidence_judgement", "evidence_judgment"):
+                if key in w:
+                    judgements.append(w[key])
+        judgements.extend(_collect_judgements(sel, n))
+        judgements.extend(_collect_judgements(lock, n))
+        if isinstance(lock, dict):
+            for key in ("stimuli", "locked_stimuli", "boxes"):
+                if isinstance(lock.get(key), list):
+                    for li in lock[key]:
+                        if isinstance(li, dict) and _box_id(li) == n:
+                            for jk in ("evidence_judgement", "evidence_judgment"):
+                                if jk in li:
+                                    judgements.append(li[jk])
+        errors.extend(_judgement_errors(n, judgements, eid, span))
+
     # Request-and-verify pair
     boxes = tuple(pair_boxes or DEFAULT_PAIR_BOXES)
     parts = pair_parts or DEFAULT_PAIR_PARTS
@@ -1294,16 +1443,43 @@ def check_standalone_read(record, rp_info, locked_floor, lines):
 
 
 def load_transitions_file(path):
-    """Parse transitions from JSON or Markdown (transitions.md) into a list of {id, from, to}."""
+    """Parse transitions from JSON or Markdown (transitions.md).
+
+    Markdown may contain a fenced json block holding {"transitions": [...]} or a list,
+    numbered lines "1. from -> to", or table rows "| 1 | from | to |".
+    """
     p = Path(path)
     txt = p.read_text(encoding="utf-8")
-    if p.suffix.lower() == ".json":
-        data = json.loads(txt)
-        return data.get("transitions", data) if isinstance(data, dict) else data
+
+    def from_json(data, where):
+        val = data.get("transitions") if isinstance(data, dict) else data
+        if not isinstance(val, list):
+            raise ValueError(f"TRANSITIONS_UNPARSED: {where} must hold a transitions list or a JSON list")
+        return val
+
     out = []
-    # Match lines like "1. from -> to" or "| 1 | from | to |"
-    for m in re.finditer(r"(?m)^\s*(?:\|\s*)?(?:box\s*|stimulus\s*)?([1-7])(?:\.|\s*\|)\s*([^|\n]+?)(?:\s*(?:->|→|\|)\s*)([^|\n]+?)(?:\s*\|)?\s*$", txt, re.I):
-        out.append({"id": int(m.group(1)), "from": m.group(2).strip(), "to": m.group(3).strip()})
+    if p.suffix.lower() == ".json":
+        try:
+            data = json.loads(txt)
+        except ValueError as e:
+            raise ValueError(f"TRANSITIONS_UNPARSED: {p.name} is not valid JSON: {e}")
+        out = from_json(data, p.name)
+    else:
+        fence = re.compile(r"(?ms)^[ \t]*([`]{3,}|~{3,})[ \t]*json[ \t]*\r?\n(.*?)^[ \t]*\1[ \t]*$")
+        blocks = list(fence.finditer(txt))
+        for i, m in enumerate(blocks, 1):
+            try:
+                data = json.loads(m.group(2))
+            except ValueError as e:
+                raise ValueError(f"TRANSITIONS_UNPARSED: {p.name} fenced json block {i} is not valid JSON: {e}")
+            out.extend(from_json(data, f"{p.name} fenced json block {i}"))
+        if not blocks:
+            plain = re.sub(r"(?ms)^[ \t]*([`]{3,}|~{3,}).*?^[ \t]*\1[ \t]*$", "", txt)
+            # Match lines like "1. from -> to" or "| 1 | from | to |"
+            for m in re.finditer(r"(?m)^\s*(?:\|\s*)?(?:box\s*|stimulus\s*)?([1-7])(?:\.|\s*\|)\s*([^|\n]+?)(?:\s*(?:->|→|\|)\s*)([^|\n]+?)(?:\s*\|)?\s*$", plain, re.I):
+                out.append({"id": int(m.group(1)), "from": m.group(2).strip(), "to": m.group(3).strip()})
+    if not out or any(not isinstance(x, dict) for x in out):
+        raise ValueError(f"TRANSITIONS_UNPARSED: {p.name} exists but no usable transitions were parsed; use a fenced json block, numbered lines, or a table")
     return out
 
 
@@ -1656,7 +1832,7 @@ def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=
         forms = box_forms(synth_record, None, policy)
         errors.extend(narration_for_forms(texts, forms))
         errors.extend(check_event_forms(synth_record, None, lines, policy=policy, claim_patterns=claim_patterns, company_patterns=company_patterns))
-    errors.extend(check_required_evidence(synth_record, None, transitions, lines, solo_patterns=solo_patterns))
+    errors.extend(check_required_evidence(synth_record, None, transitions, lines, solo_patterns=solo_patterns, candidates=candidates, selection=blind.get("candidate_selection") or blind.get("selected_candidates") or data.get("candidate_selection"), lock=lock, blind_only=True))
     return errors, lines
 
 
@@ -1903,7 +2079,7 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
     errors.extend(narration_for_forms(stim_texts, forms, narration_patterns=narration_patterns))
     errors.extend(check_statement_declarations(record, sheet, candidates=candidates))
     errors.extend(check_event_forms(record, sheet, lines, policy=policy, claim_patterns=claim_patterns, company_patterns=company_patterns, candidates=candidates))
-    errors.extend(check_required_evidence(record, sheet, transitions, lines, solo_patterns=solo_patterns))
+    errors.extend(check_required_evidence(record, sheet, transitions, lines, solo_patterns=solo_patterns, candidates=candidates, selection=selection, lock=lock))
     errors.extend(check_intended_shift(record, lines, locked_floor))
     errors.extend(check_adjacent_phrase_reuse(stim_texts, jp_min=jp_phrase_min, en_min=en_phrase_min))
     errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor, transitions=transitions))

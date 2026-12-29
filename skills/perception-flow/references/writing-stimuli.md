@@ -301,7 +301,35 @@ A discovery can still be part of the message, but only as something the message 
 - **Claims in event boxes:** A later box that is a general claim, a capability statement or a comparison fails `GENERAL_CLAIM_IN_EVENT_BOX`. The pattern list is a mechanical backstop, configurable with `--claim-patterns`.
 - **Endings:** A past or completed witnessed ending is allowed in an event box, for example 〜と返ってくる or 返ってきた. The sentence-final past-tense check is relaxed for `witnessed_event` only. Still refused: inner-state narration, quoted inner thoughts, ad-style before/after wording (なくなった), 今回は anecdotes, and hook questions.
 - **Hidden company name:** No earlier checker rule covered this. `COMPANY_NAME_HIDDEN` is a configurable backstop (`--company-hiding-patterns`). A generic placeholder such as 某社 or A社, or wording that hides the company name, fails. The event must stand on what is shown.
-- **Required evidence:** Each transition record names the observable evidence its box must show (`required_evidence`). The box `observed_event` must match it (`REQUIRED_EVIDENCE_MISSING`, `REQUIRED_EVIDENCE_MISMATCH`).
+- **Required evidence (v0.2.32):** Each transition record lists `required_evidence` entries with stable ids. Candidates and final boxes declare `evidence_id` and `evidence_span`, and the blind verifier judges whether the span shows the required evidence. See Required evidence ids and transitions files below.
 - **Request-and-verify pair:** Boxes 6 and 7 together must cover both requesting work and verifying output. The pair is configurable per brief.
 - **Solo practitioner:** Box 7 declares `solo_viable: true` and a `solo_rationale`. A boss, team or reviewer named as a required actor fails `SOLO_NOT_VIABLE`.
 - **Upstream terms:** In any box, a term from a locked upstream record is accepted only as a documented deliberate paraphrase with the source record ID or file, its lock version or date, and the source text cited. A bare or undocumented entry fails `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. Other terms absent from the voice-of-customer file stay under the CTA-only `--brand-terms` rule.
+
+## Required evidence ids and transitions files (v0.2.32)
+
+**Objective:** Prove each event box shows its required evidence. The checker verifies literal text and ids only; the blind verifier judges meaning.
+
+- Each transition lists `required_evidence` as a list of objects: `{"id": "box-3-e1", "description": "A planning discussion took place."}`. Ids are stable and unique within the box.
+- Each candidate declares `evidence_id`, naming an id in its own box's transition, and `evidence_span`, the exact substring of its own text that shows that evidence. The final record, sheet or selected winner may carry the same two fields; if none does, the checker uses the candidate with the same text.
+- The blind selection record carries `evidence_judgement` on each winner, or a list for the whole selection with one entry per box: `{"evidence_id": "box-3-e1", "verdict": "PASS", "verifier_role": "blind non-maker verifier"}`. A lock may record the same judgement. Every selected or locked candidate needs a PASS judgement.
+- Refusal codes: `REQUIRED_EVIDENCE_MISSING`, `EVIDENCE_ID_DUPLICATE`, `EVIDENCE_SPAN_MISSING`, `EVIDENCE_SPAN_NOT_FOUND`, `EVIDENCE_ID_MISSING`, `EVIDENCE_ID_UNKNOWN`, `EVIDENCE_SELECTION_MISMATCH`, `EVIDENCE_JUDGEMENT_MISSING`, `EVIDENCE_JUDGEMENT_NEGATIVE`, `EVIDENCE_JUDGEMENT_MISMATCH`.
+
+A `transitions.md` file passed with `--transitions` may hold the transitions in a fenced json block:
+
+```json
+{
+  "transitions": [
+    {
+      "id": 1,
+      "from": "Starting perception",
+      "to": "Next perception",
+      "required_evidence": [
+        {"id": "box-1-e1", "description": "The observable evidence this box must show."}
+      ]
+    }
+  ]
+}
+```
+
+The block may also be a JSON list. Optional transition fields are `evidence_parts`, `solo_viable` and `solo_rationale`. Numbered lines (`1. from -> to`) and tables remain readable, but a transition without `required_evidence` ids fails `REQUIRED_EVIDENCE_MISSING`. If the file exists and no transitions parse, the checker fails `TRANSITIONS_UNPARSED`.

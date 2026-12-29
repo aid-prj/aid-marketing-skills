@@ -1,5 +1,11 @@
 ## Changelog
 
+- **v0.2.32 (2026-12-29):**
+  - **Objective:** Prove each event box shows its required evidence, independent of the language used to describe that evidence, and read every transitions file that exists or fail loudly.
+  - **Fix record:** Under v0.2.31, at the evidence-checking stage, REQUIRED_EVIDENCE_MISMATCH compared the transition required_evidence, often an English description, with the Japanese observed_event by substring, so valid witnessed-event candidates failed. At the transitions-loading stage, a transitions.md file holding a fenced json block yielded zero transitions without an error.
+  - **Required evidence:** Each required_evidence entry now has a stable id and a description. Each candidate declares evidence_id and evidence_span, the exact substring of its own text. The checker verifies the literal span and the id. The blind or non-maker verifier records the semantic verdict as evidence_judgement; a selected or locked candidate fails when that judgement is missing or negative. Description-to-text substring matching is removed.
+  - **Transitions file:** --transitions also reads a fenced json block in Markdown. An existing file from which no transitions parse fails TRANSITIONS_UNPARSED.
+
 - **v0.2.31 (2026-12-29):**
   - **Objective:** Every box causes its intended perception shift in at least 6 of 10 blind readers.
   - **Fix record:** v0.2.30 missed that objective at two stages. At the stimulus-form stage, `checkable_statement` allowed general claims, capability statements and comparisons in the later boxes; blind readers understood those claims and read them as explanations, so they did not move. At the scoring stage, recognition ("that is me") was counted as a shift, so a reader who only recognised the current situation could fill the 6/10 floor. The only later box that had passed a blind pretest showed an observable event. The owner constraint stays: stimuli are statements that create the shift, not first-person narration.

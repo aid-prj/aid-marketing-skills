@@ -2,14 +2,14 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.31"
+version: "0.2.32"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.31
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.32
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.31** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.32** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
@@ -51,11 +51,11 @@ The files below are part of this skill, not optional background. Read each one a
 - If the blind packet omits from-to transitions (`BLIND_TRANSITIONS_MISSING`), if a reaction reader fails mechanical screening criteria (`PANEL_SCREEN_FAIL` backstop), if a box uses narration/question form, declares a form the box policy does not allow (`GENERAL_CLAIM_IN_EVENT_BOX` or `STIMULUS_NARRATION` backstop), or if boxes reuse a sentence or key phrase (`ADJACENT_PHRASE_REUSE` backstop), return to drafting or panel screening before locking.
 - Use `--blind-only BLIND.json` to validate a standalone blind pretest file without a full maker record (`standalone_read` may live inside `blind_reaction_pretest` or at top level).
 
-## Witnessed-event form and intended-shift scoring (v0.2.31)
+## Witnessed-event form and intended-shift scoring (v0.2.31, evidence checks v0.2.32)
 
 - Objective: every box causes its intended perception shift in at least 6 of 10 blind readers.
 - Boxes 3 to 7 require `statement_form: "witnessed_event"` and a declared `observed_event`. A general claim, capability statement or comparison in those boxes fails `GENERAL_CLAIM_IN_EVENT_BOX`. The per-box form policy is configurable data (`form_policy` or `--form-policy`).
 - Past or completed witnessed endings are allowed in event boxes only. Inner-state narration, quoted inner thoughts, ad-style before/after wording, 今回は anecdotes, hook questions, and an anonymised or hidden company name (`COMPANY_NAME_HIDDEN` backstop) stay refused.
 - Each blind reaction records `reaction_type`: `intended_shift`, `recognition_only` or `none`. Only `intended_shift` counts toward the 6/10 floor. `recognition_only` is logged separately and cannot pass boxes 2 to 7 (`RECOGNITION_ONLY_NOT_SHIFT`). Agreement is computed on `intended_shift`.
 - A term from a locked upstream record is accepted in any box only as a documented deliberate paraphrase: source record ID or file, lock version or date, and the source text cited. Undocumented entries fail `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. The CTA-only `--brand-terms` mechanism stays for everything else.
-- Each transition names `required_evidence`, and the box's `observed_event` must match it. Boxes 6 and 7 together cover the request-and-verify pair. Box 7 declares `solo_viable: true` and a rationale, and must work for a solo practitioner.
+- Each transition lists `required_evidence` entries with stable ids; each candidate declares `evidence_id` and a literal `evidence_span`, and a blind verifier records `evidence_judgement` for the selected candidate. Boxes 6 and 7 together cover the request-and-verify pair. Box 7 declares `solo_viable: true` and a rationale, and must work for a solo practitioner.
