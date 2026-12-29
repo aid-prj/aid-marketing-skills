@@ -16,7 +16,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ## F2 Source pin and evidence discipline
 
 - Pin: ghost ads and predicted ghost ads, Johnson, Lewis and Nubbemeyer, "Ghost Ads: Improving the Economics of Measuring Online Effectiveness", Journal of Marketing Research 54(6), pp.867-884 (2017); text read first hand is the authors' working paper version, February 18, 2016, NBER conference site, 41 pages, verified in the source gate record. Holdout design elements: secondary basis, independent summaries cross checked 2026-12-20, marked secondary in the Master §0 and in the credit line.
-- Evidence labels: [A] the pinned primary, [P] named secondary or practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
+- Evidence labels: [A] the pinned primary, [P] named secondary or practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 - No author verbatim wording is quoted anywhere in this skill or its outputs; every sourced rule is paraphrased.
 
 ## Required Evidence Inputs
@@ -117,7 +117,7 @@ The Master's §14 fidelity test pack runs against this skill unchanged. The pack
 
 ## F11 No leakage
 
-Internal tags ([A], [P], [AID]), element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs, gate language, and builder commentary never appear in reader facing output (①, ②, ③). Inside ②, elements are named by their plain labels, not their IDs.
+Internal tags ([A], [P], [Local]), element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs, gate language, and builder commentary never appear in reader facing output (①, ②, ③). Inside ②, elements are named by their plain labels, not their IDs.
 
 ## F12 Custody
 
@@ -147,7 +147,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides).
+- v0.1.1 (2026-12-27): wired to the 249-framework slide template (5 slides).
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
 
@@ -155,7 +155,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 - **Default (Text-First Mode):** A run of `holdouts-and-ghost-ads` is **complete** once the filled 6-field experimental design and validity check are delivered in copy-pasteable Japanese Markdown.
 - **Optional PNG Export:** Render the filled framework template below as a `PNG` image file only when requested for slides and rendering is available in the runtime. Never block measurement work on PNG rendering.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Holdouts and ghost ads / ホールドアウトとゴースト広告
 - **Subject:** Testing by comparing
 - **Core question:** People saw our ad. Who do we compare them with?
@@ -164,7 +164,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
@@ -172,7 +172,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -253,7 +253,7 @@ Every checklist item present and correct on all 3 outputs; no fatal error; the r
 
 Gate 3 verification for this line: independent verification review completed and recorded with the build.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -270,7 +270,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and AID design tokens (aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): Structural grey values in the AID Design Specification block aligned to aid_design_standards v1.2.
+- v0.1.5 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and design tokens (aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): Structural grey values in the Design Specification block aligned to aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Scrubbed named AI-provider/seat references in Sec 14.6 and version notes; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; scrubbed legacy internal codes.
 - v0.1.8 (2026-12-28, BC-R2-009): Neutralized `Drive ID` provenance locators to generic source-file ID locators.
