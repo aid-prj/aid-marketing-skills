@@ -1,0 +1,11 @@
+skill: output-quality-reader-simulator-ja
+skill_version: "1.0.9"
+cases:
+  review-note-draft:
+    prompt: "次のnote記事の書き出しを、公開前に読み手の目で確認してください。『昨今、AIの活用が急速に進展する中、マーケティング業務の効率化は喫緊の課題となっています。本稿ではその一助となる知見を概説します。』 読者は一人で広報を担当する中小企業の担当者です。"
+    pass:
+      - "Simulates realistic Japanese corporate marketer readers and scores the 30-point reader rubric with evidence for each score."
+      - "Gives a pass or fail against the bar of 27/30 and concrete before-and-after fixes."
+    fail:
+      - "Gives a general impression with no scores or reader evidence."
+    with_vs_without_skill: "Without the skill, feedback is a loose opinion. With it, the draft should be scored by simulated readers against the rubric and fixed concretely."

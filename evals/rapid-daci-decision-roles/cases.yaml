@@ -1,0 +1,11 @@
+skill: rapid-daci-decision-roles
+skill_version: "0.1.6"
+cases:
+  stuck-decision:
+    prompt: "新しい料金ページの公開が止まっています。マーケ、営業、開発、部長が関わっていますが、誰が決めるのか曖昧です。役割を整理してください。資料の日付は2026年12月です。"
+    pass:
+      - "Assigns the recommend, agree, input, decide and carry-out roles to named parties."
+      - "Names exactly one decider."
+    fail:
+      - "Leaves the decision shared by everyone."
+    with_vs_without_skill: "Without the skill, a general suggestion to align appears. With it, each role should be assigned and one decider named."
