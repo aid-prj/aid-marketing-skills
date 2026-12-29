@@ -1,3 +1,6 @@
+# Version note (2026-12-29)
+- v0.3.5 (2026-12-29): Objective: the consumer must be able to perceive the benefit. Added the rule that any "<modifier>価値" phrase is rewritten as a consumer-viewpoint benefit before it enters the Brand Holotype Model or the Perception Flow Model, with the lint `check_value_language.py` as a mechanical backstop. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 115-116. The framework itself is unchanged.
+
 ## Changelog
 
 - v0.1 (2026-12-20): first compiled skill for resonating-focus-value-proposition, built fresh from Master v1.0 in the settlement run; no prior skill existed. F3 is the Master's section 2S output specification carried verbatim; F4 is the Master's section 13.1S self-check list carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.

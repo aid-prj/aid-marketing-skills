@@ -1,6 +1,6 @@
 ---
 name: foundation-order-gate
-version: "1.1.0"
+version: "1.2.0"
 description: "Checks, before any brief, outline, or draft, that the foundation exists in order: Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, then the brief. Use before starting a brief or draft. Also checks that the brief has one STAC objective tied to a Perception Flow stage and one target action. Returns GO, GO with an inferred objective, or HOLD."
 ---
 
@@ -19,7 +19,7 @@ description: "Checks, before any brief, outline, or draft, that the foundation e
 - If the objective is missing or not testable, fail the gate and name the missing part.
 
 ## F1 Header block
-Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every brief, locked deliverable objective, outline, or first draft of a reader-facing deliverable, including one-off and visual deliverables outside any numbered chain, in any project.
+Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.2.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every brief, locked deliverable objective, outline, or first draft of a reader-facing deliverable, including one-off and visual deliverables outside any numbered chain, in any project.
 Core objective: every brief and draft rests on the decisions that come before it, and carries an objective that can be tested on every draft before it ships. A draft made without its foundation invents strategy, audience, or intended perception change on the spot, and a score made without a locked objective can be argued after the fact.
 Scope statement: this skill checks order, presence, and objective quality. It does not build strategy, the Canonical Quadrant, the Brand Holotype Model, the Perception Flow Model, or the brief; it sends the work back to the stage that does. It does not define the STAC objective format; that format is defined by `stac-objective-setting` v1.0.0. Every project specific enters only through generic input slots: Foundation Records, Brief or Deliverable Request, Objective Record, Scoring Plan, and Owner for confirmation.
 
@@ -31,6 +31,12 @@ Scope statement: this skill checks order, presence, and objective quality. It do
 | 3 | Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) | Fixes the brand as one definition that every later expression is judged against, including who the Target Reader is. The Perception Flow Model needs a defined brand and reader before it can design how that reader's perception should change. |
 | 4 | Perception Flow Model (パーセプションフロー・モデル, 音部大輔) | Designs the perception the reader should hold at each stage, from the current state through to advocacy. A brief needs this, because a deliverable's objective is one perception change at one stage of this flow. |
 | 5 | Brief | Tells the maker of one deliverable which reader, which Perception Flow Model stage, which perception change, and which one Target CTA. Drafting starts only after the brief is locked. |
+
+
+
+## Foundation modes (v1.2.0)
+
+The linear order stays the default for new brands and strategy-change cascades. Two further modes, Annual Plan Mode and Upward Discovery Mode, each with an entry condition, a required record, a mode check script and test hooks T-F to T-J, are defined in [references/modes.md](references/modes.md). Read it before Step 1 whenever the brand already exists or a 4P breakthrough is reported.
 
 ## Required Evidence Inputs
 1. **Foundation Records (required):** the current saved records for each layer, each with its version or date and its status (locked, provisional, or marked stale): the Strategy record, the Canonical Quadrant, the Brand Holotype Model sheet and its check result, and the Perception Flow Model sheet.
@@ -166,6 +172,7 @@ No internal framework IDs, private file paths, client names, personal names, or 
 - The stage that produces a missing layer, when held.
 
 ## Changelog
+- v1.2.0 (2026-12-29): Objective: keep the linear foundation order for new brands and strategy-change cascades, while an existing brand can reuse its locked Brand Holotype Model DNA in an annual plan and a 4P breakthrough can trigger an upstream review. Added Annual Plan Mode and Upward Discovery Mode, each with an entry condition, a required record and test hooks T-F to T-J, plus the mode check script. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 141-143, 153.
 - v1.1.0 (2026-12-29): Extended scope and Input 2 to cover one-off and visual deliverables outside numbered chains. Clarified that an inferred Perception Flow Model stage never substitutes for a locked Perception Flow Model record; a missing, partial, provisional, or stale Layer 4 record always returns `HOLD: Foundation Missing`.
 - v1.0.1 (2026-12-29): Points to `stac-objective-setting` v1.0.0 by slug now that it is in the library, replacing the "planned slug" wording. No change to the gate's checks.
 - v1.0.0 (2026-12-29): Initial release of the bottom-up foundation order gate with minimum valid artifacts per layer, the objective check in the STAC format defined by stac-objective-setting, declared or inferred marking, objective-derived scoring checks, and HOLD behavior for missing layers.

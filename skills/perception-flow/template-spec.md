@@ -1,11 +1,12 @@
-# Perception Flow sheet: locked template specification v1.4
+# Perception Flow sheet: locked template specification v1.5
 
-For FW-JO-001 Perception Flow® Model （パーセプションフロー・モデル), skill v0.2.9. Date: 2026-12-27.
-Template v1.4 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Pending verification against the official Perception Flow template from 『The Art of Branding』 (released 2026-12-25). Template v1.2 (skill v0.2.8, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`) is kept unchanged beside it.
+For Perception Flow® Model （パーセプションフロー・モデル), skill v0.3.0. Date: 2026-12-29.
+Template v1.5 (skill v0.3.0, 2026-12-29): **verified against the official Perception Flow Model v5.0 template** in 『The Art of Branding : beyond Marketing ブランディングの文法』 (chart 4-1, book pp. 166-167, 177-178; see [references/sources.md](references/sources.md)). Closed the pending verification note. Confirmed: 8 states (`現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信`), 7 stimuli (`①` to `⑦`) plus the terminal advocacy feedback loop (`h -> ①-⑦へ`), the `paid` / `owned` / `earned` / `その他` media grid, and the frame fields (`ブランド名 (ID/ver.)`, `キャンペーン名 (期間)`, `戦略`, plus the top-right box `目的`, `エリア`, `ターゲット人口`, `ラーニング目的`). Updated the locked sheet's 8 state labels from the superseded 2021 names (`認知/試用/満足/再購入`) to v5.0 (`課題認知/第一印象/使用体験/愛着`) and updated the footer source credit while preserving the 59-field schema and A4 landscape layout.
+Template v1.4 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Template v1.2 (skill v0.2.8, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`) is kept unchanged beside it.
 Template v1.2 (skill v0.2.8, 2026-12-27): foreground near-black updated to #111111 per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF across all framework sheets). Template v1.1 (skill v0.2.7, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`) is kept unchanged beside it.
 Template v1.1 (skill v0.2.7, 2026-12-27): the 実際／設計／未確認 mark system and its top-left legend are removed from the sheet. The delivered sheet carries finished values only. Template v1.0 (skill v0.2.6, SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f`) is kept unchanged beside it.
 Author of the framework: 音部大輔 (Daisuke Otobe), Coup Marketing Company.
-Template file: `template/perception-flow-sheet.html`, SHA-256 `30b8ed57a9a46993438adf1cccf85d56254bb10ccefd7a2ac90b4209cf7f5a59`.
+Template file: `template/perception-flow-sheet.html`, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2` (template v1.5, skill v0.3.0).
 
 This page describes the template. It does not replace it. A sheet is drawn by the file, never from this description.
 
@@ -16,7 +17,7 @@ A4 landscape, 842 x 595 pt, saved as a PNG of 3508 x 2480 pixels (300 dpi). Whit
 | Part | Place (x, y, width, height in pt) | What stands there |
 | --- | --- | --- |
 | Head, left | 28, 20, 250, 95 | name of the model and date. No legend of marks (removed v1.1) and no colour key (removed v1.3, AQ2) |
-| 枠外 block, top right | 346, 18, 468, 90.5 | heading bar (10.5 pt, 7.0 pt bold) and eight fields (four 20.0 pt rows per column; values 8.5 pt, sub-labels 7.0 pt, AQ8d A4 floor) |
+| 枠外 block, top right | 346, 18, 468, 90.5 | heading bar (10.5 pt, 7.0 pt bold) and eight fields (four 20.0 pt rows per column; values 8.5 pt, sub-labels 7.0 pt, A4 floor) |
 | Column heads | y 117 to 126 | 状態, 行動, パーセプション（認識）, 知覚刺激, KPI（確認指標）, メディア／媒体 |
 | Eight state rows | from y 128, each 51.25 high, 4 apart | one row for each state |
 | Seven stimulus rows | half a row lower, same height | ① stands between rows 1 and 2, ⑦ between rows 7 and 8 |
@@ -48,7 +49,7 @@ Red has one meaning on this page: what the brand does to move the person on. The
 
 ## 3. Type
 
-Noto Sans JP (Noto Sans CJK JP, Hiragino Sans or Yu Gothic where it is missing). Field text 9.0 pt (AQ8d A4 minimum 8.5 pt); KPI 8.5 pt (minimum 8.0 pt); 分母 and 期間 7.4 pt (minimum 7.0 pt); printed names 6.8 to 7.4 pt; foot 6.8 pt (minimum 6.5 pt); title 15.5 pt. Bold only for the title, column heads, state names, numerals and marks. The type never shrinks to fit.
+Noto Sans JP (Noto Sans CJK JP, Hiragino Sans or Yu Gothic where it is missing). Field text 9.0 pt (A4 minimum 8.5 pt); KPI 8.5 pt (minimum 8.0 pt); 分母 and 期間 7.4 pt (minimum 7.0 pt); printed names 6.8 to 7.4 pt; foot 6.8 pt (minimum 6.5 pt); title 15.5 pt. Bold only for the title, column heads, state names, numerals and marks. The type never shrinks to fit.
 
 ## 4. Fields
 

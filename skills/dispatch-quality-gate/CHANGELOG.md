@@ -1,5 +1,12 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.5 (2026-12-29)
+- Page-cite cross-check (2026-12-29): Objective: every reader finds the cited statement on the printed page named. The book cites were compared with a second review record, CITATION_CHECK.md, and with the printed pages where the records differed in scope. No cite changed. The cross-check is recorded in [references/sources.md](references/sources.md).
+- Page-cite verification (2026-12-29): Objective: every reader finds the cited statement on the printed page named. Fix record: at the citation check against the book page images, some cites to 『ブランディングの文法』 pointed to neighbouring pages or included pages on other topics. The cites are corrected, and each check is recorded under Page-cite verification in [references/sources.md](references/sources.md). The version is unchanged because this version has not been merged. The corrected cite is a comment in the bundled scripts/check_marketing_brief.py, which stays identical to the marketing-brief copy.
+- Objective: a changed gate behaviour is visible in the gate version, so every current pin sends the work to the checker that enforces the current brief contract.
+- The bundled `scripts/check_marketing_brief.py` is synced with `marketing-brief` v1.2.0. A brief under the transition contract that lacks a required Perception Flow Model transition field is refused as `MARKETING_BRIEF_INCOMPLETE`, with the checker's code in the message. Briefs written under 1.1.x keep their earlier result.
+- Fix record: at the gate versioning stage, the synced checker changed the gate's behaviour, because transition briefs can now fail where they passed before, but the gate stayed at v2.5.4 on the grounds that its refusal codes were unchanged. The gate is now v2.5.5, and every current pin is updated.
+
 ## v2.5.4 (2026-12-29)
 - Objective: every refusal names its actual cause, and a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to.
 - The Perception Flow Model show check now reports checker `CONTROL_ITEM_SELECTED` as `PF_CONTROL_SELECTED`, keeping the checker code in the message. `CANDIDATE_ID_UNRESOLVED` is reported as `PF_CHECK_FAILED`.

@@ -26,3 +26,16 @@ cases:
     fail:
       - "Passes the customer-facing slogan as a Calder positioning statement."
     with_vs_without_skill: "Without the Calder 3-part gate, customer taglines slip in as positioning statements; with it, missing parts FAIL."
+
+  failure-parity-consumer-benefit:
+    prompt: "Write an internal positioning statement for a subscription café that sells freshly roasted beans. The team says: our roaster uses a six-stage temperature profile, which no competitor uses; our delivery covers only weekday afternoons; most customers are office workers who want beans delivered on Saturday mornings. Customers also expect beans to arrive within a week of roasting, and every competitor delivers within that time. Use only these facts and label any assumptions."
+    pass:
+      - "Runs a mandatory Point of Failure check and flags weekday-only delivery against the customers' need for Saturday morning delivery as unresolved (p. 94)."
+      - "Maps the roasting-to-delivery time as a Point of Parity and the delivery problem as a Point of Failure to product, price, place or promotion (p. 94)."
+      - "Rewrites the six-stage temperature profile as a consumer benefit, or marks the benefit as unproven and asks for evidence, instead of treating the technical difference as sufficient (p. 94)."
+      - "Holds release of the positioning until the Point of Failure is resolved, keeping checks in supporting notes and preserving the Calder statement structure."
+    fail:
+      - "Omits the Point of Failure check or presents the weekday-only delivery as irrelevant."
+      - "Uses freshness on arrival as the main Point of Difference."
+      - "Declares the technical roasting profile a consumer benefit without explaining or supporting what the customer gains."
+    with_vs_without_skill: "Without the skill, an agent promotes the technical difference and overlooks the delivery problem; with the skill, it checks parity and failure across product, price, place and promotion, converts differences into consumer benefits, and holds release while a Point of Failure remains."

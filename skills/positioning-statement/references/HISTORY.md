@@ -8,6 +8,10 @@
 ## Version note (2026-12-28)
 - v1.5.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 
+## Version note (2026-12-29)
+- v1.7.0 (2026-12-29): Objective: avoid becoming a well-made second place. Added the mature category leader check. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162.
+- v1.7.0 (2026-12-29): Objective: make sure customers will consider the offer and value its difference. Added the mandatory Point of Failure check, parity and failure checks across product, price, place and promotion, and consumer-benefit conversion for every Point of Difference. Page citations for this version were verified against the printed pages. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 93-95.
+
 =================== CHANGELOG.md ===================
 Changelog - fw-pos-003-positioning-statement
 1.5.0 - 2026-12-19

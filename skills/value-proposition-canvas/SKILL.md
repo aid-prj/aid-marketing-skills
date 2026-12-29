@@ -1,6 +1,6 @@
 ---
 name: value-proposition-canvas
-version: "0.1.7"
+version: "0.1.8"
 description: "Match one customer group's jobs, pains and gains with what an offer does for them, after Osterwalder, Pigneur, Bernarda and Smith. Use to check whether an offer fits before writing about it."
 ---
 
@@ -45,4 +45,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output); F5 Exclusions (named, from the Master section 13.3); F6 No additions rule; F7 Deviation classes (checked on every build and every output); F8 Reader layers (fixed shape, Master sections 15 and 16); F9 Internal self check gate; F10 Test hooks; F11 No leakage; F12 Custody; Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override); Working Verification Material (Self-Contained; Never Printed in Reader Output); Design Specification (Self-Contained; Certification Gate).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
+- Value-label language before handoff, at the end of [references/rules.md](references/rules.md): read before any phrase is handed to the Brand Holotype Model or the Perception Flow Model.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28).

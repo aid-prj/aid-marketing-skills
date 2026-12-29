@@ -1,6 +1,6 @@
 ---
 name: marketing-brief
-version: "1.1.2"
+version: "1.2.0"
 description: "Write and check a single-minded, objective-first marketing brief for one reader-facing piece before drafting. Links business, behaviour, and communication objectives to locked upstream strategy and Perception Flow Model records, requires dated audience evidence (HOLD: Research Required if missing), locks success criteria before drafting, and requires receiver acceptance."
 ---
 
@@ -16,9 +16,11 @@ description: "Write and check a single-minded, objective-first marketing brief f
 - Evidence about the audience: what they currently think, feel and do, with source and date (recorded in `Audience evidence:` in section 4 or section 3).
 - The business result the work serves, and any later measure or benchmark.
 - The roles that issue, approve and receive the brief.
+- For a brief under the transition contract: the Perception Flow Model transition row the piece serves, the audience perception before and after contact, the Brand Holotype Model personality, the action standard agreed for judging the work, and the client and agency leads who sign.
 
 **Outputs**
 - One written brief in the section order of [assets/brief-template.md](assets/brief-template.md).
+- When a client team briefs an agency or another creative specialist on one stimulus, the companion layout [assets/creative-brief-template.md](assets/creative-brief-template.md).
 - A checker result from `scripts/check_marketing_brief.py`: PASS (exit 0), FAIL with each missing decision named (exit 1), unreadable/usage error (exit 2), or `HOLD: Research Required` with `HOLD_RESEARCH_REQUIRED` (exit 3) when audience evidence with source and date is missing.
 
 **Failure behaviour**
@@ -53,7 +55,35 @@ Write the brief in this reading order. You may think in any order, but the finis
 | 11 | Sign-off and acceptance | The brief is agreed before work starts, and the receiver owns the outcome. | Issued by, approved by, accepted by the receiver, accepted at. |
 | 12 | Change log | Changes after issue are visible and trigger a re-brief. | Each change, its date and reason, and whether drafts were rebuilt. |
 
+| 13 | Perception Flow Model transition | The maker knows the one perception change this piece must cause, the tone it keeps, and the standard it will be judged by. | Under the transition contract: the transition row, before and after perception, personality tone, action standards, and the no-unbriefed-rework rule. Section 11 then also records the client and agency sign-offs with dates. |
+
 Put extra background in an appendix, so the brief itself stays short.
+
+## Perception Flow Model transition fields (brief contract 1.2)
+
+Objective: a brief for one stimulus states the one perception change it must cause, from the perception before contact to the perception after it, keeps the tone tied to the Brand Holotype Model personality, fixes the go or no-go standard before anyone judges the work, and is signed by both the client and the agency, so a request that was never briefed cannot restart the work after the proposal (『ブランディングの文法』, figure 6-2 and its notes, pp. 289 to 293).
+
+A brief enters this contract when its header says `Brief contract: transition 1.2`, or when it records any of the fields below. The template writes the header line, so every brief written from marketing-brief 1.2.0 onward is under this contract. Once a brief is under it, every field below is required, and `scripts/check_marketing_brief.py` fails each missing field with the code named here.
+
+| Field | Where | Objective this field serves | Checker code when missing |
+|---|---|---|---|
+| Perception Flow Model transition | section 13 | The maker knows which one transition row the piece serves. | `TRANSITION_MISSING` |
+| Before perception | section 13 | The audience's perception and behaviour before contact is the written starting point (pp. 290 to 291). | `BEFORE_PERCEPTION_MISSING` |
+| After perception | section 13 | The perception and behaviour the stimulus must produce is written, so the work is judged by the change it causes (pp. 290 to 291). | `AFTER_PERCEPTION_MISSING` |
+| Personality tone | section 13 | The tone comes from the Brand Holotype Model personality, written as a person, so expression stays consistent across touchpoints (pp. 291 to 293). | `PERSONALITY_TONE_MISSING` |
+| Action standards | section 13 | The go or no-go standard is agreed before the work is judged, so the decision after presentation follows the brief (pp. 291, 293). | `ACTION_STANDARDS_MISSING` |
+| Client sign-off and Agency sign-off, each with its date | section 11 | The brief takes effect only when both the client lead and the agency lead have signed it (p. 293). | `DUAL_SIGNOFF_MISSING`, `DUAL_SIGNOFF_UNDATED` |
+| Unbriefed rework | section 13 | Requests not written in the brief are not added after the proposal; a real change goes through a revised brief that both leads sign again (p. 290). | `UNBRIEFED_REWORK_RULE_MISSING`, `UNBRIEFED_REWORK_RULE_WEAK` |
+
+If Before perception and After perception say the same thing, the checker fails `PERCEPTION_NO_SHIFT`.
+
+**Briefs written under marketing-brief 1.1.x:** they carry none of these fields and no contract line, so they stay under the 1.1 contract. They **pass** when they meet every 1.1 requirement, and fail only for a 1.1 problem. They are not put on HOLD for lacking the transition fields. Add the fields and the contract line when the brief is next reissued.
+
+**Insight in a brief (section 5):** in a brief, the insight is the dominant motive that drives the audience's action. Marketers develop it; audiences rarely state it themselves. Do not paste a survey quote in its place (pp. 291, 292).
+
+**Action standards and KPI types:** when the action standard uses a Perception Flow Model KPI, tag it as one of three types: the audience's perception or behaviour shift (the most important), the quality of the stimulus, or the volume, frequency or reach of the stimulus. Check that meeting the KPIs would mean meeting the objective, and that the KPIs can show which stage failed (pp. 284, 288).
+
+Layer note: these fields are Layer 1 and brand-agnostic. The personality text, the client and agency names, and any house brief format come from the project's Brand Holotype Model and project overlay (Layer 2).
 
 ## Procedure
 

@@ -29,7 +29,7 @@ import re
 from pathlib import Path
 import sys
 
-VERSION = "1.1.2"
+VERSION = "1.2.0"
 
 # key, English heading, accepted heading patterns, objective the section serves
 SECTIONS = [
@@ -107,6 +107,17 @@ FIELD_LABELS = {
     "accepted_at": [r"accepted at", r"acceptance time", r"合意日時"],
     "serves": [r"serves", r"strategy record", r"upstream", r"上位", r"参照"],
     "pfm_lock": [r"perception flow model lock", r"perception flow lock", r"パーセプションフロー(?:・モデル)?(?:の)?ロック"],
+    "transition": [r"perception flow model transition", r"transition", r"transition row", r"パーセプションフロー(?:・モデル)?(?:の)?遷移", r"遷移"],
+    "before_perception": [r"before perception", r"perception before", r"事前のパーセプション", r"接触前のパーセプション"],
+    "after_perception": [r"after perception", r"perception after", r"事後のパーセプション", r"接触後のパーセプション"],
+    "personality_tone": [r"personality tone", r"brand holotype model personality tone", r"tone and manner", r"トーン(?:＆|&|と)マナー", r"パーソナリティ(?:の)?トーン"],
+    "action_standards": [r"action standards?", r"action standards? ?/ ?kpis?", r"アクション(?:・)?スタンダード(?:[/／]kpi)?"],
+    "client_signoff": [r"client sign-?off", r"client lead", r"クライアント責任者", r"クライアント承認"],
+    "client_signed_at": [r"client signed at", r"client sign-?off date", r"クライアント承認日", r"クライアント署名日"],
+    "agency_signoff": [r"agency sign-?off", r"agency lead", r"代理店責任者", r"広告会社責任者", r"代理店承認"],
+    "agency_signed_at": [r"agency signed at", r"agency sign-?off date", r"代理店承認日", r"代理店署名日"],
+    "unbriefed_rework": [r"unbriefed rework", r"no[- ]unbriefed[- ]rework rule", r"ブリーフ外の(?:追加)?要求", r"ブリーフにない要求"],
+    "brief_contract": [r"brief contract", r"ブリーフ契約"],
     "audience_evidence": [r"audience evidence", r"starting[- ]point evidence", r"evidence", r"読者根拠", r"顧客根拠", r"ターゲット根拠", r"根拠データ"],
 }
 
@@ -294,6 +305,95 @@ def waiver_problem(waiver_text, run_date=None):
     return None
 
 
+
+# ---------------------------------------------------------------- transition contract (v1.2.0)
+#
+# Objective: a brief for one Perception Flow Model transition tells the maker which
+# perception the audience holds before the stimulus and which it should hold after it,
+# keeps the tone tied to the Brand Holotype Model personality, fixes the go or no-go
+# standard before the work is judged, and is signed by both the client and the agency,
+# so later requests that were never briefed cannot quietly restart the work
+# (book figure 6-2 and its notes, pp. 289 to 293).
+#
+# Compatibility: a brief written under marketing-brief 1.1.x carries none of these
+# fields and no contract declaration. It stays under the 1.1 contract and passes or
+# fails exactly as before. A brief enters the transition contract when its header
+# declares "Brief contract: transition 1.2" (or 1.2), or when it records
+# any transition field. Once it enters, every transition field is required.
+
+TRANSITION_SECTION_PATTERNS = [r"perception flow model transition", r"transition row", r"パーセプションフロー(?:・モデル)?(?:の)?遷移"]
+
+TRANSITION_FIELDS = [
+    ("transition", "Perception Flow Model transition", "TRANSITION_MISSING",
+     "the brief must name the one transition row it serves, so the maker knows which step of the flow the work moves."),
+    ("before_perception", "Before perception", "BEFORE_PERCEPTION_MISSING",
+     "the maker needs the audience's perception and behaviour before contact as the starting point of the change."),
+    ("after_perception", "After perception", "AFTER_PERCEPTION_MISSING",
+     "the maker needs the perception and behaviour the stimulus must produce, so the work is judged by the change it causes."),
+    ("personality_tone", "Personality tone", "PERSONALITY_TONE_MISSING",
+     "the tone must come from the Brand Holotype Model personality, so expression stays consistent across touchpoints."),
+    ("action_standards", "Action standards", "ACTION_STANDARDS_MISSING",
+     "the go or no-go standard must be agreed before the work is judged, so the decision after presentation follows the brief."),
+    ("client_signoff", "Client sign-off", "DUAL_SIGNOFF_MISSING",
+     "the brief takes effect only when the client lead has signed it."),
+    ("agency_signoff", "Agency sign-off", "DUAL_SIGNOFF_MISSING",
+     "the brief takes effect only when the agency lead has signed it."),
+    ("unbriefed_rework", "Unbriefed rework", "UNBRIEFED_REWORK_RULE_MISSING",
+     "the brief must state that requests not written in it are not added after the proposal, so the agreed brief stays the reference."),
+]
+
+CONTRACT_DECLARED_RE = re.compile(r"perception[- ]flow[- ]transition|\b1\.2(?:\.\d+)?\b|遷移", re.I)
+REWORK_ALLOWED_RE = re.compile(r"^\s*(?:allowed|permitted|yes|ok|可|許可)\b", re.I)
+REWORK_RULE_RE = re.compile(r"not added|no unbriefed|not accepted|not required|refus|reject|re-?brief|only (?:through|by|after) (?:a )?(?:revised|new|updated) brief|追加しない|反映する必要は(?:ない|ありません)|再ブリーフ|差し戻", re.I)
+
+
+def _transition_section(secs):
+    for h, b in secs:
+        hh = norm(re.sub(r"^\d+[a-z]?[.)、:：]?\s*", "", h))
+        if any(re.search(p, hh) for p in TRANSITION_SECTION_PATTERNS):
+            return b
+    return None
+
+
+def _find_anywhere(name, bodies):
+    for body in bodies:
+        if body is None:
+            continue
+        v = get_field(body, name)
+        if v is not None:
+            return v
+    return None
+
+
+def transition_contract_problems(preamble, secs, found):
+    """Return (in_contract, problems) for the Perception Flow Model transition fields."""
+    tsec = _transition_section(secs)
+    bodies = [tsec, preamble] + [b for _h, b in secs if b is not tsec]
+    declared = _find_anywhere("brief_contract", [preamble] + [b for _h, b in secs])
+    present = [name for name, _l, _c, _w in TRANSITION_FIELDS if _find_anywhere(name, bodies) is not None]
+    present += [n for n in ("client_signed_at", "agency_signed_at") if _find_anywhere(n, bodies) is not None]
+    in_contract = tsec is not None or bool(present) or (declared is not None and bool(CONTRACT_DECLARED_RE.search(declared)))
+    if not in_contract:
+        return False, []
+    problems = []
+    for name, label, code, why in TRANSITION_FIELDS:
+        v = _find_anywhere(name, bodies)
+        if not filled(v):
+            problems.append("%s: '%s' is missing or empty. Objective: %s" % (code, label, why))
+    before = _find_anywhere("before_perception", bodies)
+    after = _find_anywhere("after_perception", bodies)
+    if filled(before) and filled(after) and norm(before) == norm(after):
+        problems.append("PERCEPTION_NO_SHIFT: 'Before perception' and 'After perception' are the same, so the transition asks for no change.")
+    for who, sign, date in (("Client", "client_signoff", "client_signed_at"), ("Agency", "agency_signoff", "agency_signed_at")):
+        sv = _find_anywhere(sign, bodies)
+        dv = _find_anywhere(date, bodies)
+        if filled(sv) and parse_ts(dv) is None and parse_ts(sv) is None:
+            problems.append("DUAL_SIGNOFF_UNDATED: the %s sign-off has no date ('%s signed at: YYYY-MM-DD')." % (who, who))
+    rule = _find_anywhere("unbriefed_rework", bodies)
+    if filled(rule) and (REWORK_ALLOWED_RE.match(rule) or not REWORK_RULE_RE.search(rule)):
+        problems.append("UNBRIEFED_REWORK_RULE_WEAK: 'Unbriefed rework' must state that requests not written in the brief are not added after the proposal, and that a real change goes through a revised, re-signed brief.")
+    return True, problems
+
 def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, pfm_lock=None,
           cascade_waiver=None, cascade_waiver_given=False, run_date=None):
     problems, warnings = [], []
@@ -455,6 +555,10 @@ def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, 
         problems.append("STATUS_MISSING: the brief has no 'Status: accepted' line in the header. Work starts only after the receiver accepts the brief.")
     elif status not in ("accepted", "合意済み", "受領済み"):
         problems.append("NOT_ACCEPTED: the brief status is '%s'. Work starts only after the receiver accepts the brief." % status)
+
+    # transition contract (v1.2.0): enforced only for briefs that declare it or use its fields
+    _in_transition, tprobs = transition_contract_problems(preamble, secs, found)
+    problems.extend(tprobs)
 
     # cascade opt-out: valid only with a dated, documented overlay waiver that cites its objective
     if cascade_waiver_given:

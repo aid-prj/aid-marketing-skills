@@ -1,13 +1,13 @@
 ---
 name: benefit-segmentation
-version: "0.1.6"
+version: "0.1.7"
 description: "Group buyers by the benefits they seek, after Russell I. Haley, and describe the groups afterwards. Use when age and income do not explain what people choose."
 ---
 
 # Benefit Segmentation
 
 ## F1 Header block
-Canonical slug: benefit-segmentation | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: benefit-segmentation Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: benefit-segmentation | Framework: Benefit Segmentation | Author credit: Russell I. Haley, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: benefit-segmentation Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Russell I. Haley, "Benefit Segmentation: A Decision-Oriented Research Tool", Journal of Marketing, Vol. 32, No. 3 (July 1968), pp. 30 to 35, read first hand in full on 2026-12-20 through the article's JSTOR scan text layer; a MarketingProfs reproduction of the article's Table 1 used as a labelled cross-check [P]. No element of this skill rests on an unread source, and no segment, size, or score is supplied by the skill itself.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a benefit segment map for one named product category, specified at F3. It lists the benefits buyers seek with their evidence, measures relative importance, groups buyers by the configuration of benefits sought, profiles each segment with descriptors afterwards, states fit per segment, names the decider's target choice, and gives per target directions for copy, media, packaging and product change. It does not segment by age, income, geography, or purchase volume; it does not write the advertisement, design the package, set the price, or develop the product; it never promises a sales effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the benefit evidence gathering, re-measurement, descriptor and fit checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -91,9 +91,6 @@ Name the category and the market scope. List the benefits buyers seek in it, eac
 v1.1 mode, the Counter-record mode (no survey yet) (Master v1.1 amendment, a library extension [Local], not the author's text): the mode applies when no survey with benefit importance ratings exists, so the full run's measuring step cannot be run on survey data. The mode is declared in the target line of the output, and the full run's order is unchanged: the benefit list first with its evidence, grouping by similarity of importance patterns, descriptors only afterwards, fit per segment, cannibalisation and competitor-aim checks, and the target choice; nothing is dropped, and no segment is ever formed from demographics, usage, or attitudes. Importance is read from what the reader already holds: order and receipt records, inquiry and complaint logs, and a short counter tally the reader runs over a named period, asking buyers at the point of purchase to name or rank the benefit that decided them; every importance reading carries its source and the count it rests on, and a reading with no record behind it is written as unmeasured, never estimated. Groups formed on counter-record importance are labelled provisional in the output, with the label carried into the fit judgments and the target choice; decisions that provisional groups can carry (what to ask, display, test, and say first) are made, and decisions that rest on segment size or share (price changes, product changes, dropping a line) are held, named as held, until a survey confirms or replaces the groups. The output names the confirming survey step as a dated next check with an owner: the benefit list and the ranking task the counter tally used, put to a stated set of buyers, so the provisional map is replaced by a measured one rather than hardening into fact. The mode changes no F3 item, no F4 check, and no F5 exclusion.
 ---
 
-## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
-
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
@@ -120,3 +117,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Benefit archetype audit lens (v0.1.7)
+See [references/benefit-archetypes.md](references/benefit-archetypes.md).
