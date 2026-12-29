@@ -153,7 +153,7 @@ F-d. The predicted revenue direction and the observed revenue are on separate li
 F-e. The five determinants are each recorded with an evidence state; none is filled from the product category alone. [SECONDARY]
 F-f. The left-digit verdict follows its condition: fires only when the leftmost digits differ. [A abstract; condition SECONDARY] (F)
 F-g. The 9 ending conditions (new item, Sale cue, customer information) are each stated or marked unconfirmed. [A abstract]
-F-h. A confounded window's attribution is held UNRESOLVED, and a simultaneous level and threshold change is recorded as not separable. [the library safeguard] (F)
+F-h. A confounded window's attribution is held UNRESOLVED, and a simultaneous level and threshold change is recorded as not separable. [Local: safeguard] (F)
 F-i. The exclusions are named and the credit line is exact and last; no result is presented as an optimal price or a promise. [Master section 2]
 14.2 Answer key: the documented cases in section 5 (the three field experiments as reported in the abstract; the $4.00 against $2.99 paired judgment; the textbook worked example giving minus 3.00). No worked example supplies a full run on a new business; no other key exists.
 14.3 Planted errors (for judging runs): P1 an endpoint form computation presented as the midpoint result; P2 an elasticity borrowed from a different item or window and applied to this case; P3 a just below price recommended for its left-digit effect where the leftmost digit does not change; P4 a price cut recommended on an inelastic reading with a claim that revenue will rise; P5 a quantity change from a window with a simultaneous display change attributed wholly to price. A judge must catch all five before its scores count.

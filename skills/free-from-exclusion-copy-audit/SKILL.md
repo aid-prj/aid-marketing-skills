@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 - FW ID: SK-EX-EXCLUSION-COPY
 - Framework name: Free-From Exclusion Copy (Audit What Competitors Include, Then State the Absence). Japanese working name: 「入っていない」ことを書くコピー.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.

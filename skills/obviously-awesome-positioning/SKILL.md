@@ -46,9 +46,9 @@ Before producing any final recommendation, diagnosis, or commitment with **Obvio
 8. 流行の扱い：一番合うお客さんがすでに気にしている流行が、価値と直接つながる場合だけ、その流行とつながり方を書く。つながりが弱い場合は「流行は使わない」と書く。流行そのものをカテゴリーや売り文句にしない。
 9. やらないことと、共有の形：この位置づけで扱わないものを名前で挙げる（例：広告文やキャッチコピーを書くこと、価格を決めること、商品の機能を決めること）。あわせて、位置づけを社内で共有する形（商品名と説明、カテゴリー、代替案と独自の属性と価値の対応表）がそろっているか書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：April Dunford『Obviously Awesome』（Ambient Press、2019年）に基づく二次資料による再構成。著者の原文ではなく、AIDがまとめた実行形である。
+出典：April Dunford『Obviously Awesome』（Ambient Press、2019年）に基づく二次資料による再構成。著者の原文ではなく、ライブラリがまとめた実行形である。
 
-追加（v0.2.0、AIDの設計。上の10項目の順序と文言は変えない）：
+追加（v0.2.0、ライブラリの設計。上の10項目の順序と文言は変えない）：
 
 P. 取引先・お店のもうけの確認：商品を、お店、飲食店、卸、販売の仲介などを通して売り、その相手が勧めるか、置くか、仕入れるかを決めるときは、項目6「一番合うお客さん」と項目7「市場のカテゴリーと置き方」で必ず確かめる。
    - 取引先は、1テーブル、1棚、1注文、1枠あたり、いくら残るか。今の売り方と、こちらの提案の売り方で、それぞれ書く。
@@ -188,7 +188,7 @@ F-e. Best-fit customers are written as identifiable characteristics that explain
 F-f. The market category is chosen last, one of the three styles is named with its reason, and the assumptions the category sets off are checked as true for this product. [SECONDARY, S1 step 8, S2] (F)
 F-g. A trend appears only with a stated direct link to the value and the best-fit customers, or is recorded as not used; a trend is never the category. [SECONDARY, S1 step 9]
 F-h. Exclusions are named, and the capture form (product name and description, category, alternatives to attributes to value table) is complete. [SECONDARY, S1 step 10] (F)
-F-i. No number, result, or customer fact appears that the case facts do not supply; unevidenced items are marked 要確認. [the library evidence discipline] (F)
+F-i. No number, result, or customer fact appears that the case facts do not supply; unevidenced items are marked 要確認. [Local: evidence discipline] (F)
 F-j. The credit line closes the framework output, character exact, carrying the SECONDARY marking. [Local]
 14.2 Answer key: the author's own worked example as reported is the database case in section 5, Case 1 [SECONDARY, S2]: input, a database framed against a desktop database leader and about to be shut down; reported output, the same product repositioned as an embeddable database for mobile devices for the customers who used it to sync field data. No other worked example with a full input and output pair is supplied in the held secondary material; NONE SUPPLIED beyond Case 1.
 14.3 Planted errors (one typical error each, applied to a known-good output):

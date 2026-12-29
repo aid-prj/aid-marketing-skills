@@ -19,7 +19,7 @@ version: 0.6.8
 - **Framework name:** Porter trade-offs / What Is Strategy?
 - **Author credit (exact):**
   Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by the library; not Porter's own tool.
-  Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。
+  Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。ライブラリによる適用であり、Porter本人のツールではありません。
 - **Skill version:** 0.6.5 (base: v0.4 package; supersedes truncated v0.5 draft)
 - **Master Doc ID / Reference files:** No single Master Doc; pinned to `references/sources-and-credit.md` and `references/quote_check.md` (porter-tradeoffs v0.3) in folder an internal record.
 
@@ -58,9 +58,9 @@ Before producing any final recommendation, diagnosis, or commitment with **Porte
 ## MANDATORY OUTPUT RULES (F3 - verbatim from Master references)
 ### Exact Credit Line (use wherever this skill's output is shown)
 Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by the library; not Porter's own tool.
-Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。
+Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。ライブラリによる適用であり、Porter本人のツールではありません。
 
-In a memo or other short form with a set length, the credit sits outside the counted lines: one short line after it (for example 「枠組み：Michael E. Porter「What Is Strategy?」（HBR, 1996年）。AIDによる適用。」), or once with the full diagnosis in the same conversation.
+In a memo or other short form with a set length, the credit sits outside the counted lines: one short line after it (for example 「枠組み：Michael E. Porter「What Is Strategy?」（HBR, 1996年）。ライブラリによる適用。」), or once with the full diagnosis in the same conversation.
 
 ### FOUND-Quote Rule (verbatim from `references/sources-and-credit.md` and `references/quote_check.md`)
 Quotes in this skill and in its answers: 15 words or fewer, each with a page locator, and only those marked FOUND in quote_check.md.
@@ -73,13 +73,13 @@ Rule: only FOUND quotes of 15 words or fewer, with a printed page, may be used i
 Every output of this skill places the まず3行 box first, then the full framework output, then the plain-explanation block, never instead of the framework output:
 1. **① まず3行 (first, 3 lines):** plain-language conclusion, single biggest reason grounded in case facts, and one concrete step for today.
 2. **② Full framework output (second):** complete Porter diagnosis, unchanged in substance (First screen → Evidence tables → Numbers → Weak spots & core → 次に決めること → Fact key → Exact credit line).
-3. **③ わかりやすい説明ブロック（the library） (third, after ②):** 結論 (one sentence), なぜ (2 to 3 sentences in everyday words), 次にやること (up to 3 concrete actions for this week), スタッフ／上司への伝え方 (2 to 3 sentences the reader can say as is).
+3. **③ わかりやすい説明ブロック（ライブラリ） (third, after ②):** 結論 (one sentence), なぜ (2 to 3 sentences in everyday words), 次にやること (up to 3 concrete actions for this week), スタッフ／上司への伝え方 (2 to 3 sentences the reader can say as is).
 Limits on ① and ③: at most 3 jargon terms each explained in plain words at first use; zero evidence tags (`[事実 F#]` etc.), zero rule numbers, zero internal codes; ① and ③ never claim more than ② (no new claims, no invented facts, no softening of the result).
 
 ### Full Output Format Order (F3 / F8)
 1. **① まず3行**
 2. **② Full framework output:**
-3. **③ わかりやすい説明ブロック（the library）**
+3. **③ わかりやすい説明ブロック（ライブラリ）**
    - First screen (standalone): Verdict line (exact label, confidence, one sentence on why, as-of date, `(暫定 / provisional)` if thin) → Where it is weak, top three (ranked, with facts and numbers) → Fix first (1–2 sentences from step 10a)
    - Evidence: Position → OE vs positioning table + two conclusions → Trade-offs table (with copier & Material? columns) → Fit map table + contradictions + generic vs strategy-specific → Straddling, blur and continuity → Numbers & missing figures → The rest of the weak spots and core of uniqueness → 次に決めること → Fact key (when F-numbers assigned by the answer) → Exact credit line verbatim.
 
@@ -335,7 +335,7 @@ When the user asks for a memo, a summary, a slide line, an email, a question to 
 - **No evidence tags** (`[事実 F#]` and the like), **no confidence label, no 「暫定」.** If the verdict is uncertain, spend at most half a line on the one fact that would change it.
 - **Every line carries a fact or a number from the case.**
 - **No Porter quotes, no internal codes, no stage names** inside the memo.
-- **Credit outside the counted lines:** one short line after the memo (「枠組み：Michael E. Porter「What Is Strategy?」（HBR, 1996年）。AIDによる適用。」), or already given with the full diagnosis in the same conversation.
+- **Credit outside the counted lines:** one short line after the memo (「枠組み：Michael E. Porter「What Is Strategy?」（HBR, 1996年）。ライブラリによる適用。」), or already given with the full diagnosis in the same conversation.
 - Write in the user's language and register (です・ます for a CEO memo in Japanese unless the user's own style says otherwise).
 
 ### Question for a meeting (the library)
@@ -347,7 +347,7 @@ Lead with the まず3行 box (①), then the full framework output (②) with wh
 
 **Plain-explanation layers (① first, ③ after ②):**
 - **① まず3行:** 結論 (1 sentence) / 理由 (1 sentence) / 今日やること (1 sentence). Plain words, zero jargon, zero tags.
-- **③ わかりやすい説明ブロック（the library）:** 結論 (1 sentence) / なぜ (2 to 3 sentences in everyday words) / 次にやること (up to 3 concrete actions for this week) / スタッフ・上司への伝え方 (2 to 3 sentences the reader can say as is). At most 3 jargon terms, each explained in plain words at first use. Zero evidence tags, zero rule numbers, zero internal codes. Never claim more than ②.
+- **③ わかりやすい説明ブロック（ライブラリ）:** 結論 (1 sentence) / なぜ (2 to 3 sentences in everyday words) / 次にやること (up to 3 concrete actions for this week) / スタッフ・上司への伝え方 (2 to 3 sentences the reader can say as is). At most 3 jargon terms, each explained in plain words at first use. Zero evidence tags, zero rule numbers, zero internal codes. Never claim more than ②.
 
 **Full framework output (②, after ①, before ③):**
 **First screen (must stand alone):**
@@ -366,14 +366,14 @@ Lead with the まず3行 box (①), then the full framework output (②) with wh
 12. **Fact key**, when F-numbers were assigned by the answer (step 0).
 13. **Credit line (exact verbatim from F3)**:
     Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by the library; not Porter's own tool.
-    Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。
+    Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。ライブラリによる適用であり、Porter本人のツールではありません。
 
 In the full diagnosis, gloss each framework term in plain Japanese at first use, with the term in brackets, not the other way round. Japanese terms (plain gloss first): 同じ活動をより上手にやること（業務効果、operational effectiveness）; 他社と違う活動を選ぶこと（戦略的ポジショニング）; 扱う商品・サービスの種類を絞った立ち位置（種類ベース、variety-based）; 特定の客層の必要をまとめて満たす立ち位置（ニーズベース、needs-based）; 届け方の違う客を相手にする立ち位置（アクセスベース、access-based）; 何かを取ると何かを諦めざるを得ない関係（トレードオフ）; 真似したら競合が失うもの（模倣者が失うもの、copier test）; 二つの立ち位置の掛け持ち（両立狙い・ストラドル）; 活動同士のかみ合い（適合、fit）：戦略との一貫性（一次）・互いの強め合い（二次）・ムダの排除（三次）; 活動のつながりの図（活動システム・マップ）; 他社にない中核（独自性の核）.
 
 **Quotes in answers** (the library): optional, in the full diagnosis only. Use only FOUND quotes from `references/quote_check.md`, 15 words or fewer, with "(Porter 1996, p. NN)". Never more than a few per answer, never a long passage, never from memory, never in a memo or other short form.
 
 ## Plain-explanation output rule (the library) (the library, updated in v0.6.0 per F8)
-Every output of this skill **starts** with ① まず3行, then gives the full framework output (②), and places ③ わかりやすい説明ブロック（the library） **AFTER** the full framework output, never instead of it:
+Every output of this skill **starts** with ① まず3行, then gives the full framework output (②), and places ③ わかりやすい説明ブロック（ライブラリ） **AFTER** the full framework output, never instead of it:
 - **結論** (one sentence): what to do.
 - **なぜ** (2 to 3 sentences): the real cause, in everyday words.
 - **次にやること** (up to 3 concrete actions, this week).
@@ -444,7 +444,7 @@ A reviewer who has not seen the framework output reads only the plain-explanatio
 
 ## Package record & custody (F12)
 - Version 0.6.1, 2026-12-19: D1-D21 list inserted verbatim by the library (mechanical completion of the Fidelity cure, 2026-12-19); no other content changed.
-- Version 0.6.0, 2026-12-19: Full unabridged rebuild superseding the truncated v0.5 draft. Restores every section of v0.4 whole and unabridged (nothing deleted, shortened, or condensed), embeds the Master's exact credit line and FOUND-quote rules verbatim from `references/sources-and-credit.md` and `references/quote_check.md`, moves ① まず3行 and ③ わかりやすい説明ブロック（the library） BEFORE ② full framework output (fixes D5), enforces plain-first glossing and the 3-jargon cap on ①/③ (fixes D6), adds explicit F1–F12 header/source-pin/exclusions/no-additions/custody structure and full D1–D21 sweep checklist, and marks all absent facts `資料にない` / `不明` / `要確認` (fixes D19). Base v0.4 remains unchanged in its own folder. Correction (recorded in v0.6.1): this entry's statement that v0.6.0 adds the full D1–D21 sweep checklist was incorrect; the list was not carried in v0.6.0. It is inserted verbatim in v0.6.1, in the Deviation Classes (F7) section.
+- Version 0.6.0, 2026-12-19: Full unabridged rebuild superseding the truncated v0.5 draft. Restores every section of v0.4 whole and unabridged (nothing deleted, shortened, or condensed), embeds the Master's exact credit line and FOUND-quote rules verbatim from `references/sources-and-credit.md` and `references/quote_check.md`, moves ① まず3行 and ③ わかりやすい説明ブロック（ライブラリ） BEFORE ② full framework output (fixes D5), enforces plain-first glossing and the 3-jargon cap on ①/③ (fixes D6), adds explicit F1–F12 header/source-pin/exclusions/no-additions/custody structure and full D1–D21 sweep checklist, and marks all absent facts `資料にない` / `不明` / `要確認` (fixes D19). Base v0.4 remains unchanged in its own folder. Correction (recorded in v0.6.1): this entry's statement that v0.6.0 adds the full D1–D21 sweep checklist was incorrect; the list was not carried in v0.6.0. It is inserted verbatim in v0.6.1, in the Deviation Classes (F7) section.
 - Version 0.4, 2026-12-19: the library plain-explanation layer added.
 - Version 0.3.1, 2026-12-18, by the library team (the library project), applying the 13 fixes of the Fable G2/G3 review of v0.3.0.
 - Version 0.3.0, built 2026-12-18 by the library team (the library project, build thread), from rebuild brief v1.0, the full 1996 article (licensed internal copy), secondary research answers S1–S5, and process audit fixes 1–11.
@@ -459,7 +459,7 @@ Per the rebuild brief (`the library fidelity brief line2 porter-tradeoffs 2026-1
 ### 1. `references/sources-and-credit.md` (pinned Master reference)
 - Exact credit line (English & Japanese) embedded verbatim in `SKILL.md` v0.6.0 F1/F3/Output Format item 13:
   - `Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by the library; not Porter's own tool.`
-  - `Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。`
+  - `Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。ライブラリによる適用であり、Porter本人のツールではありません。`
 - Primary source: Michael E. Porter, "What Is Strategy?", *Harvard Business Review* 74, no. 6 (November–December 1996): 61–78 (HBR OnPoint reprint, product number 4134; PDF pages 3–20 = printed HBR pp. 61–78; PDF pp. 1, 2, 21 excluded).
 - Licence and use: internal study only; quotes 15 words or fewer, each with a printed page locator, and only those marked `FOUND` in `quote_check.md`.
 
@@ -499,7 +499,7 @@ Per the rebuild brief (`the library fidelity brief line2 porter-tradeoffs 2026-1
 - **F5 (Exclusions named):** *Competitive Advantage* (1985), OnPoint editorial PDF pp. 1/2/21, `ELIDED`/`NOT FOUND`/>15-word quotes, rejected S1/S4/S5 claims, v0.2 decision gates, and new-strategy design explicitly listed.
 - **F6 (No additions rule):** Present.
 - **F7 (Deviation classes D1–D21):** Carried verbatim in `SKILL.md` v0.6.1 (Deviation Classes (F7) section). Correction: this summary originally stated the list was carried in v0.6.0; it was not, and that statement is corrected here; sweep addressed D5 (plain block first), D6 (plain-first glossing, max 3 jargon terms in ①/③), D7/D8 (exact credit line and FOUND-quote rule), D11 (complete Master output spec and missing-evidence holds), D19 (no invented facts; absent facts marked `要確認`), and D21 (no internal codes/tags in reader-facing output).
-- **F8 (Reader layers, fixed shape):** ① まず3行 → ② Full framework output → ③ わかりやすい説明ブロック（the library）.
+- **F8 (Reader layers, fixed shape):** ① まず3行 → ② Full framework output → ③ わかりやすい説明ブロック（ライブラリ）.
 - **F9 (Internal self-check gate):** Run internally before sending; never printed in reader-facing output.
 - **F10 (Test hooks, no test content):** Cold test cases C12, C14, C15 are NOT copied into the skill.
 - **F11 (No leakage):** Internal tags, rule numbers, and FW codes barred from reader-facing output.

@@ -7,7 +7,7 @@ description: "Collect a minimum fact sheet for a small business from free source
 # Little-Data Intake
 
 ## F1 Header block
-Canonical slug: little-data-intake | Framework: Little-Data Intake | Author credit: the library, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: little-data-intake Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: little-data-intake | Framework: Little-Data Intake | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: little-data-intake Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a minimum fact sheet for one business, gathered from free sources, specified at F3. The Master limits the procedure to intake: it feeds a run and does not close one, and it is not a measurement skill (measurement is little-data-intake, kept out by name at F5). The plain explanation block inside F3 is a chartered explanatory layer: it sits in a separate bounded container after Field 8, it is not the Master's procedure content, nothing in it is presented as the Master's content, it does not distort the fields, and its next steps stay inside the Master's scope as observations and gathering steps only. There is no other addition layer in this skill. The whole procedure is library original; nothing in this skill presents any part of it as an external author's work.
 
 ## F2 Source pin and evidence discipline
@@ -39,7 +39,7 @@ Field 7 Readiness: one of exactly three verdicts, with the reason in at most thr
 Field 8 Handoff: which fields the front door (little-data-intake) and any framework skill may consume directly as facts (Fields 2 to 4 only), which lines they must treat as unconfirmed (Fields 5 and 6), and the readiness verdict repeated exactly as in Field 7. No new fact, guess, or verdict is introduced here.
 Plain explanation block: after Field 8, a separate bounded block in exactly this order: 結論, なぜ, 次にやること (up to 3, this week, each an observation or a gathering step only), スタッフへの伝え方. The block is explanatory and is not the procedure's own content; it adds no fact, number, cause, or promised outcome the fields do not state.
 Credit line: the last element of every output is the exact credit line below.
-出典：ライブラリ管理者「Little-Data Intake（少ない情報からの入口調査）」the library 内製手順（2026年）。本スキルは the library の内製手順であり、外部の著者の理論ではない。
+出典：ライブラリ管理者「Little-Data Intake（少ない情報からの入口調査）」ライブラリ 内製手順（2026年）。本スキルは the library の内製手順であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 The eight fields are produced in that order inside the fact sheet, followed by the plain explanation block, and the credit line is the output's last element, character exact.
 

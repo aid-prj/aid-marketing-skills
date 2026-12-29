@@ -110,7 +110,7 @@ The following are strictly FORBIDDEN in every output of this skill:
 * [Local] Generic strategy narratives that skip the Master's output specification: Any output omitting the E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, required verdict block, or final summary table is an automatic fail.
 * [Local] Bare unresolved labels without usable answers: Writing "unresolved", "needs research", "cannot determine", or "pending" by itself without the best-supported conditional choice, its exact condition, and the smallest settling observation (except where the Master explicitly permits a hold on an owner-purpose conflict or absent evidence).
 * [Local] Hedging instead of deciding: Using "the brand could", "might consider", or listing options without committing to the strategy supported by the evidence (unless there is zero basis to prefer one option, in which case branch explicitly as "if A then loop 1, if B then loop 2").
-* [Local] Unexplained jargon in the the library plain-explanation block: Leaving パーパス／大義, 競合・収益源, 独自機能・資源, ベネフィット, ターゲット, 欲求, 模倣できない, リンク監査, or ポートフォリオ untranslated or unexplained in the closing plain-explanation block.
+* [Local] Unexplained jargon in the library plain-explanation block: Leaving パーパス／大義, 競合・収益源, 独自機能・資源, ベネフィット, ターゲット, 欲求, 模倣できない, リンク監査, or ポートフォリオ untranslated or unexplained in the closing plain-explanation block.
 * [Local] Process-code leaks in the strategic narrative: Placing internal builder IDs, raw database/native revision strings, or status codes (such as DRAFT_UNRESOLVED, BLOCKED_CONTRADICTION, READY_FOR_SOURCE_REVIEW) inside the strategic narrative choices themselves. Put evidence in plain words next to each choice (fact, date, figure), and keep the required Master audit labels (E1–E7, V1–V5, A/C/I/the library) strictly inside their designated audit tables/sections.
 * [Local] Demographic-only targets: Defining ターゲット purely by age, gender, job title, or income without 欲求 (desire) and a use situation (NM-T).
 * [Local] Function written as benefit: Restating what the product has/does inside ベネフィット instead of what the customer gets (NM-B, BR-E2).
@@ -342,7 +342,7 @@ Before returning any output, run this gate internally on your draft:
 * [I] F5. Competitor is read only inside the category. (Q-s2; E/SB-3)
 * [I] F6. Purpose stays as words, apart from management and brand activity, or reads as an outward slogan. (P6-intro, P6-r3)
 
-### the library's (seen in earlier builds and tests)
+### The library's (seen in earlier builds and tests)
 
 * [Local] F7. Unlinked boxes.
 * [Local] F8. Everything unresolved.

@@ -7,7 +7,7 @@ description: "Write an opinion piece from a position the author really holds, wi
 # Opinion and Point-of-View Essays
 
 ## F1 Header block
-FW ID: SK-W32 | Framework: Opinion and point-of-view essays | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W32 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W32 | Framework: Opinion and point-of-view essays | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W32 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field opinion essay run at F3 (request and position record, evidence ledger, position as held, counter-position record, the essay, claim check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps. This skill argues a stated position from held evidence; it does not report what happened in a case (SK-W23), does not run the plain-usefulness audit (FW-CN-029), and never imitates a named writer's voice.
 
 ## F2 Source pin
@@ -22,7 +22,7 @@ Field 4. Counter-position record: the strongest honest form of the position agai
 Field 5. The essay: present only where Field 3 reads as requested or narrower. The essay states its position early and labels it as opinion in plain words; argues only from claims Field 2 marks held, each with its record named in the essay or the sentence immediately after; marks any unconfirmed claim it uses as unconfirmed in the text; states the Field 4 counter-position fairly inside the essay and answers it there, conceding what Field 4 concedes; and closes with what the reader is asked to think or do, at no greater strength than Field 3. Where Field 3 reads refused, this field records: no essay written, the refusal reason from Field 3, and the evidence that would change the verdict.
 Field 6. Claim check: every factual claim in the Field 5 essay listed in order, each traced to its Field 2 entry and its state; any claim in the essay that is not in Field 2, or that states a Field 2 unconfirmed or not supplied claim as fact, is named here as a failure and the essay is corrected before the run closes; a confirmation, in one line each, that the essay contains no invented statistic, no quotation not supplied, no view attributed to a named person without a held text, and no presentation of the library's position as a person's position.
 Field 7. Decision and limits: the Field 3 verdict and its reason, in one line; what remains unknown, unconfirmed, or not supplied; the parts of the request not performed, from Field 1; and one sentence on what this run does not do (it does not present opinion as a finding; it does not report what happened in a case; it does not imitate a named writer; it does not publish, post, or schedule anything).
-Credit line, written exactly as the last line of every output: 出典：AIDOpinion and point-of-view essays, 2026-12-20. AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Opinion and point-of-view essays, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

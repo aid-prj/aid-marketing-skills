@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Causa
 8. やらないこと：この方法で扱わないものを名前で挙げる（例：途切れを推測で埋めること、推奨を確定事項として扱うこと、施策や予算の決定）。
 9. 記録の項目：計画と成果、10のつながりと材料の状態、途切れ、仮説・成立条件・必要データ、測定の置き方。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：MT-007「因果チェーン（Causal chain）」はAIDの独自メソッドです。
+出典：MT-007「因果チェーン（Causal chain）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 

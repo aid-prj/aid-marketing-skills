@@ -7,7 +7,7 @@ description: "Write public update notes that say what changed, for whom, and wha
 # Public Changelogs and Update Notes
 
 ## F1 Header block
-FW ID: SK-W34 | Framework: Public changelogs and update notes | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W34 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W34 | Framework: Public changelogs and update notes | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W34 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field changelog check at F3 (draft intake, per-change record, verdict per item, the finished note, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. This skill announces recorded changes, versions, and results; it does not decide what changes, run tests, fix defects, or publish anything.
 
 ## F2 Source pin
@@ -21,7 +21,7 @@ Field 3. Verdict per change: exactly one verdict per item in Field 2, in Field 2
 Field 4. The finished note: the public note itself, short and clear, carrying only items that passed Field 3, in the order the changes happened as the records state it; each entry states what changed and the version exactly as the record states it; each test or result entry states its recorded status, including failed, reversed, and removed, in the same plain form as the passes; the note displays as the library and carries no personal name as its author or sign-off; no internal-only wording of any kind appears in the note, including any internal statement of purpose or motto the records mark internal; no claim appears in the note that was not in Field 2 or in the supplied records.
 Field 5. Honesty check: every recorded failure, reversal, and removal inside the note's stated period appears in the finished note as recorded; no recorded item inside the period is silently dropped, and any recorded item left out is named here with the reason (outside the stated period, or a duplicate record of the same change); no result is stated stronger than its record, no pass is stated for a retest the record marks failed, and no earlier result is left standing after its record marks it reversed.
 Field 6. Decision and limits: what was announced, what was corrected and how, what was added and why, and what was withheld and why, each in one line; what remains unknown or unsupplied; and one sentence on what this run does not do (it does not invent a change, a version, or a result; it does not decide what should change or what a result should have been; it does not publish, post, or schedule the note).
-Credit line, written exactly as the last line of every output: 出典：AIDPublic changelogs and update notes, 2026-12-20. AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Public changelogs and update notes, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

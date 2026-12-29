@@ -10,7 +10,7 @@ description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade
 
 - Skill ID: churn-cause-diagnosis
 - Skill name: Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation). Japanese working name: 解約・離脱原因の特定診断.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28).
 - Master equivalent: library original corporate synthesis combining Bob Moesta and Chris Spiek's Switch Interview Four Forces (`switch-interview-four-forces`), Rob Fitzpatrick's Mom Test evidence discipline (`the-mom-test`), operational complaint records (`complaint-handling`), and CRM/renewal cohort evidence (`evidence-inference-hypothesis-rules`).
 - Last checked against sources: 2026-12-28.
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Churn
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero fabricated numbers. Credit line at the end of the sheet: `the library | Churn-Cause Diagnosis (churn-cause-diagnosis)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero fabricated numbers. Credit line at the end of the sheet: `Library maintainers | Churn-Cause Diagnosis (churn-cause-diagnosis)`.
 
 Field 1. Churn scope and decomposition (`kpi-tree` split):
 - Period, segment, and contract model (B2B annual contract, multi-year enterprise, monthly SaaS, distributor account, or repeat B2C).

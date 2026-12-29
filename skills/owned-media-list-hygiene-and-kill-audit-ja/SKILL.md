@@ -7,7 +7,7 @@ description: "Run a monthly operational health, list hygiene, and rollback/kill 
 # Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)
 
 ## F1 Header block
-Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: the library | Skill version: v1.0.2 (2026-12-29) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
+Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-29) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
 Scope statement: this skill produces only the seven-field Monthly Owned-Media Health and Kill Audit Report defined at F3. It prevents sunk-cost drift by measuring real reader behavior (verified clicks, replies, and starter-kit trials rather than vanity subscriber counts or inflated proxy opens), pruning dead addresses to protect Japanese corporate deliverability, enforcing a strict `<= 90 min/week` operational upkeep ceiling, and executing an automatic `CONTINUE / SIMPLIFY / PAUSE / ROLLBACK` verdict when quantitative triggers fail. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never invents analytics or smooths over failing metrics.
 
 ## F2 Source pin and evidence discipline
@@ -114,7 +114,7 @@ Gate rule:
 - **HOLD** if metrics are guessed, if vanity open rate is used as sole health proof, or if weekly upkeep time was not audited.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: the library
+- Author credit: Library maintainers
 - Handoff targets: `owned-media-platform-selection-ja` (if `ROLLBACK` triggered), `b2b-newsletter-deliverability-and-compliance-ja` (if `PAUSE` triggered), `b2b-newsletter-writing-and-subject-line-ja` (if click-to-trial needs copy tightening).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->

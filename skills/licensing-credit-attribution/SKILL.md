@@ -7,7 +7,7 @@ description: "Decide for each borrowed image, quote, font or data item whether i
 # Licensing, credit and attribution
 
 ## F1 Header block
-FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-A21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-A21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six field output at F3. The plain block is a chartered explanatory layer under the prevention pack rulings: it sits in a separate bounded container after the full framework output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as observations, checks, and evidence gathering. It may name a decision only the owner can make, as the owner's, with later steps gated on it.
 
 ## F2 Source pin
@@ -21,7 +21,7 @@ Field 3. Credit decision and exact credit form: for each item, the credit that w
 Field 4. Limits check: each item is checked against its class limits. Quotation: direct quotes require the primary text held; the quote is short, copied exactly, and serves the teaching point, never decoration. Figure under R5: the primary text is held, one figure per article only, cropped to the figure itself, credited with author, title, and page, placed in the teaching body only, and never used as cover art. Secondary: the word SECONDARY appears with the item, and no wording presents it as the author's verbatim words. Borderline calls: where a use is borderline, the decision resolves toward use, with credit, under the quotation doctrine, and the borderline nature is recorded in Field 6.
 Field 5. Licence check for benchmarked material: for each benchmark skill or tool, the licence is recorded as one of: licence held and named, no licence found, or licence not checked. Private testing and publishing comparison results are recorded as separate uses. Reuse or republication of another party's prompt files or code follows the held licence terms; where no licence is held or found, no reuse or republication is decided in this output, and the item is held for a licence check. This skill gives working rules and credit forms only; it does not give legal advice.
 Field 6. Decision per item and for the piece: one decision per item, chosen from USE WITH CREDIT, USE MARKED SECONDARY, HOLD, or REFUSE, with the reason in one sentence, the exact credit from Field 3 repeated for every USE item, and the next evidence step for every HOLD item. A request to drop a required credit, to use a figure whose primary is not held, to present secondary material as verbatim, or to use a direct quote without the primary held is REFUSE for that item, and the rest of the piece is decided on its own items.
-Credit line, written exactly as the last line of every output: 出典：AIDLicensing, credit and attribution, 2026-12-20.
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Licensing, credit and attribution, 2026-12-20.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

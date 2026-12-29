@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Meta Ads Small-Test Playbook (one campaign per market, broad targeting, purchase-only judgement, single budget owner). Japanese working name: Meta広告 小さく試す7つの決めごと.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are practitioners' X posts, held in full in the discovery Doc export, and every rule below carries that pin.
 - Last checked against sources: 2026-12-21.

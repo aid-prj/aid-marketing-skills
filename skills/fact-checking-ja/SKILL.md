@@ -8,7 +8,7 @@ description: "Fact-check native Japanese articles, social posts, and marketing m
 # Fact-Checking and Citations (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W14-JA | Skill: Fact-Checking and Citations for Native Japanese Content | Author credit: the library only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: claim-by-claim factual, numeric, quotation, and Japan regulatory awareness verification for Japanese articles, short-form social posts, and marketing materials.
+Skill ID: SK-W14-JA | Skill: Fact-Checking and Citations for Native Japanese Content | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: claim-by-claim factual, numeric, quotation, and Japan regulatory awareness verification for Japanese articles, short-form social posts, and marketing materials.
 Scope statement: this skill produces only the six-field Japanese fact-checking output at F3. It verifies Japanese drafts for Japanese readers and is explicitly distinct from fact-checking-je (which checks English text written from Japanese for translation drift) and fact-checking-en (which checks native English drafts). This skill never invents a missing source, never guesses an unheld quotation, and never provides formal legal advice; regulatory flags route to legal or compliance review as explicit holds.
 
 ## F2 Source pin and evidence discipline
@@ -54,7 +54,7 @@ Field 6. Final Cuts/Restorations Log and Release Decision:
 - One clear decision: RELEASE (zero UNVERIFIED claims and zero unresolved regulatory flags), RELEASE AFTER CORRECTIONS (specific cuts, citations, or restorations listed in Fields 2 to 5 must be applied first), or HOLD (unverified core claims or unresolved regulatory/legal holds block release).
 - One explicit sentence stating what this check did NOT verify (for example, unheld paywalled sources or formal legal sign-off).
 
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「fact-checking-ja Fact-Checking and Citations (Native Japanese)」v1.0.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「fact-checking-ja Fact-Checking and Citations (Native Japanese)」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

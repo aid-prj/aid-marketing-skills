@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 17, print
 
 - FW ID: SK-EX-PRINT-PREFLIGHT
 - Framework name: 5+1 Print-Submission Mistake-Prevention Checklist for Flyers & Business Cards. Japanese working name: 入稿ミス防止チェックリスト（チラシ・名刺、5項目＋おまけ1項目）.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.

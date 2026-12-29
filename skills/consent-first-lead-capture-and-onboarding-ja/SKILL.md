@@ -7,7 +7,7 @@ description: "Design non-spammy, consent-first lead capture forms and a Day 0 / 
 # Consent-First Lead Capture and Onboarding (Japanese B2B)
 
 ## F1 Header block
-Skill: Consent-First Lead Capture and Onboarding (Japanese B2B) | Canonical slug: consent-first-lead-capture-and-onboarding-ja | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: opt-in form design, consent microcopy, APPI/Specified Electronic Mail Act transparency, NDA/confidentiality anonymization guardrails, and Day 0 / Day 3 / Day 7 new-subscriber onboarding for Japanese corporate marketers.
+Skill: Consent-First Lead Capture and Onboarding (Japanese B2B) | Canonical slug: consent-first-lead-capture-and-onboarding-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: opt-in form design, consent microcopy, APPI/Specified Electronic Mail Act transparency, NDA/confidentiality anonymization guardrails, and Day 0 / Day 3 / Day 7 new-subscriber onboarding for Japanese corporate marketers.
 Scope statement: this skill produces only the seven-field Consent-First Lead Capture and Onboarding Blueprint defined at F3. It governs how a skeptical corporate marketer chooses to opt in (zero pop-up spam, zero gated-PDF bait-and-switch, explicit frequency and unsubscribe promise) and what happens in their first 7 days (Day 0 starter kit -> Day 3 verified receipt -> Day 7 30-second feedback ask), always carrying an explicit NDA/anonymization reminder before any reader applies a template to company data. It complements `b2b-newsletter-sequence-ja` (which governs broader multi-stage lifecycle sequence architecture) by locking the opt-in boundary, legal consent UX, and Day 0-7 first-trial onboarding experience. Strictly model-agnostic, platform-agnostic, and tool-agnostic.
 
 ## F2 Source pin and evidence discipline
@@ -75,7 +75,7 @@ Gate rule:
 - **HOLD** if any dark pattern, pre-checked box, > 1 required form field without justification, or missing NDA reminder is found.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: the library
+- Author credit: Library maintainers
 - Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (DNS & 3-inbox test before live signup), `b2b-newsletter-sequence-ja` (post-Day-7 nurture architecture), `b2b-newsletter-writing-and-subject-line-ja` (full issue copywriting).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->

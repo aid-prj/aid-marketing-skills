@@ -96,35 +96,35 @@ Field / type
         Decision / enum
         Proceed, bounded test, reframe, do not proceed as proposed; depends on G.
         Commit, test, change bet, or stop.
-        the library
+        The library
         Bet / scoped record
         Missing original means provisional, not reconstructed fact; B.
         Know exactly which transaction is assessed.
-        the library
+        The library
         Role grid / records
         Each role has authority, alternatives, value and switch evidence; unknown preserved; R,A,V,S.
         Identify necessary unresolved consent.
-        the library
+        The library
         Access / two paths
         Discovery and purchase separated; controller and commitment status; D.
         Determine whether a route can operate repeatedly.
-        the library
+        The library
         Economics / dated comparable units
         Unknown costs or waste block a scale claim; E.
         Set viable pilot limits or collect missing cost.
-        the library
+        The library
         Counterevidence and reversal / statements
         Specific observation, no invented threshold; G.
         Know when to reopen.
-        the library
+        The library
         Test and stop / design
         Frozen before results; no execution authority implied; G/E7.
         Authorize separately or hold.
-        the library
+        The library
         Evidence trail / references
         Provenance, uncertainty, unit and date travel with each field.
         Permit checking and downstream reuse within scope.
-        the library
+        The library
         [Local] Blank template: Decision=unknown; Bet=unknown; necessary-role grid=unknown; discovery path=unknown; buying path=unknown; net-contribution basis=unknown; decisive gap=unknown; contrary evidence=unknown; reversal observation=unknown; next bounded test/stop=unknown; source/uncertainty/date=unknown. Unknown is a permitted value, not permission to fill guesses.
 [Local] Canonical author full worked example: author does not say; the pinned source supplies illustrations but no complete outcome-verified case grid. Minimal valid output: C2’s scale decision is held for the necessary payer veto, with the veto evidence and a request to resolve it. Full constructed output: C1 grid in Part5 plus the test fields here; remains a bounded-test proposal. Polished invalid output: C3 called ready to scale from one media mention while partner fee and ordinary ordering are unknown; violates E5/E6.
 [Local] Reasoning notes remain separate from the compact recipient verdict. Field evidence locators identify exactly what supports the field, not merely a bibliography.
@@ -279,16 +279,6 @@ The brief requires the Master's Part 13 runtime specification to be compiled aga
 
 ## Unverified & Honesty Gate（未確認データの扱い）
 [Local] 切替の根拠（Switch evidence）や反復経路（Repeatable access）の裏づけがまだない場合、希望的観測を根拠扱いしない。未確認の項目は「未確認（not supplied）」と明記し、大きな投資の前に1週間以内で試せる最小の現実テスト（例：実際の価格で5人に提案して反応を記録する）で締める。
-## Amendment 2026-12-21 (name amendment: the library to MRKTR)
-
-This version (v0.12) differs from the settled version it amends (v0.11, file skill_v011_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named the library when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name the library was dropped the same day. Under the amendment, the library becomes MRKTR wherever it names the project in this text (the [Local] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 30 (the library 25, of which 13 are [Local] labels; Japanese name 5). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/marketing-reality-check-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to the library)
-
-This version (v0.13) differs from the version it reverts (v0.12, file skill_v012_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is the library, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say the library. Under the revert, MRKTR becomes the library wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads the library. Name tokens replaced in this file: 30 (MRKTR 30, of which 13 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
 ## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.13.1)
 Aligned title and F1 header monotonically to semver v0.13.1 (following settled v0.13 from the 2026-12-21 credit revert, correcting the earlier v0.11.1 title mismatch), replaced all em dashes (U+2014) across both Japanese and English lines with clean punctuation, and added a 4-question Solo-Owner Minimum Intake plus an Unverified & Honesty Gate. All Master rules, exclusions, and earlier amendment notes are preserved untouched.
 ---

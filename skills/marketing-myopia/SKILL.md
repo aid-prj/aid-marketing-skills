@@ -11,7 +11,7 @@ description: "Redefine a business by the customer need it serves rather than the
 - **Framework Name**: Marketing Myopia
 - **Author Credit (exact prescribed form)**: Theodore Levitt
 - **Skill Version**: v0.6.3 (rebuilt 2026-12-20; Quality cure rebuild by the library after the second checker's FAIL on v0.6.0; supersedes v0.6.0; the operative outputs now carry ONLY the Master's output contract (D0–D6 plus the Section 8 audit of exactly CL1–CL8 and INV1–INV7); the F1–F5 failure-mode audit and the R1.1–R1.3 / Boundary probes are internal procedure that never prints - see the v0.6.1 Change Note below. Custody: never shorter than v0.6.0 except for the removed print blocks, accounted in the Change Note.)
-- **Master Doc ID & Master Version**: `an internal record` - marketing-myopia Marketing Myopia - Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16; Plain explanation （the library） layer added 2026-12-19 as Master v1.4).
+- **Master Doc ID & Master Version**: `an internal record` - marketing-myopia Marketing Myopia - Research Master v1.4 (diagnostic candidate 0.2.0-dev.1, 2026-12-16; Plain explanation （ライブラリ） layer added 2026-12-19 as Master v1.4).
 - **Status**: BUILT; Fidelity self-check run at build and recorded with this build (see the v0.6.1 Change Note). NOT JUDGED (v0.6.1 awaits Gate 3 re-judging; v0.6.0 was judged: internal leg PASS, outside leg FAIL on the print-contract points cured here). The Master's open gaps G1–G5 (independent quote/locator audit, author-edge extraction and cold build, full case grids, comparative/smoke runs, inline worked-pair variance CF1) remain open / NOT RUN exactly as the Master records them; nothing in this skill claims them closed.
 - **Framework job (rule 27), one sentence**: Test whether a business defines itself by its product or by the customer need it serves, and state the need-based definition and the substitutes and threats that definition reveals. Diagnosis of business definition.
 
@@ -112,7 +112,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Marke
 Every reader-facing output produced by this skill obeys the Master template §16 order:
 1. **① まず3行** (first, at the very top): exactly 3 short plain-Japanese sentences - the situation, the main finding, the one concrete action for this week. Zero evidence tags, zero rule numbers, zero jargon; never claims more than ②.
 2. **② Full framework output** (the runtime's Locked Output Template, Sections 1–9, unchanged in substance): D0–D6 with the claim ledger and the Pre-Answer Audit, exactly as F3 prescribes.
-3. **③ Plain-explanation block （the library）**: the labeled final section (Section 9 of the locked template), sourced from the Master's plain-explanation section (Master v1.4, the template's §15; preserved in full in the reference layer below), in the four required sub-parts - 結論 (one sentence), なぜ (2–3 sentences), 次にやること (up to 3 concrete actions this week), スタッフへの伝え方 (2–3 sentences that can be said as-is). Limits: at most 3 jargon terms, each explained at first use; one running example; one analogy at most; no evidence tags or rule numbers in ① and ③; ① and ③ never claim more than ②.
+3. **③ Plain-explanation block （ライブラリ）**: the labeled final section (Section 9 of the locked template), sourced from the Master's plain-explanation section (Master v1.4, the template's §15; preserved in full in the reference layer below), in the four required sub-parts - 結論 (one sentence), なぜ (2–3 sentences), 次にやること (up to 3 concrete actions this week), スタッフへの伝え方 (2–3 sentences that can be said as-is). Limits: at most 3 jargon terms, each explained at first use; one running example; one analogy at most; no evidence tags or rule numbers in ① and ③; ① and ③ never claim more than ②.
 
 ---
 
@@ -456,7 +456,7 @@ Checked in full on every build and every output of this skill:
 ## Test Hooks (F10) & No Leakage (F11) & Custody (F12)
 - **Test Hooks (F10)**: The Master's test pack (Master Parts 12–13) runs against this skill unchanged; the pack itself is never copied into the skill. The preserved neutral packets RP-01–RP-03 are referenced by ID only in the Master's custody record and are not imported.
 - **No Leakage (F11)**: Internal tags, rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output (① and ③ carry none at all; ② carries only what the Master's contract requires).
-- **Custody (F12)**: This build is saved as a new Doc (v0.6.0) beside v0.5.0 in the the library folder; it is never shorter than v0.5.0; the Master Index is not edited. Prior versions remain untouched in Drive.
+- **Custody (F12)**: This build is saved as a new Doc (v0.6.0) beside v0.5.0 in the library folder; it is never shorter than v0.5.0; the Master Index is not edited. Prior versions remain untouched in Drive.
 
 ---
 
@@ -578,19 +578,19 @@ ID
 	[I] L1
 	Product-limited framing can obscure customer-serving alternatives.
 	S60 pp.3–4; S60U pp.45–46.
-	the library checks evidence of inquiry/boundary, not product nouns alone.
+	The library checks evidence of inquiry/boundary, not product nouns alone.
 	[I] L2
 	Seller-selected preference research can miss customer wants.
 	S60 pp.11–12; S60U pp.51–52.
-	the library separates offered-product preference from scoped need evidence.
+	The library separates offered-product preference from scoped need evidence.
 	[I] L3
 	Delivery and use conditions belong in customer orientation.
 	S60 pp.10, 16–18; S60U pp.50, 55–56.
-	the library preserves occasion, access and transaction constraints.
+	The library preserves occasion, access and transaction constraints.
 	[I] L4
 	Relabeling alone can preserve product orientation.
 	S60 p.13; S60U p.53.
-	the library requires a changed evidenced comparison or reasoned retention.
+	The library requires a changed evidenced comparison or reasoned retention.
 	[I] L5
 	The original includes forceful prescriptions and optimistic claims.
 	S60 pp.13–14; S60U p.53.
@@ -598,15 +598,15 @@ ID
 	[I] L6
 	Technological specialization may coexist with customer sensitivity.
 	S75 p.19.
-	the library permits mixed or supported product-named definitions.
+	The library permits mixed or supported product-named definitions.
 	[I] L7
 	Expansion can fail economically, organizationally or at adoption.
 	S75 pp.20–21.
-	the library keeps response feasibility and economics independent.
+	The library keeps response feasibility and economics independent.
 	[I] L8
 	Retrospectively, the author frames the original as provocative advocacy.
 	S75 p.21.
-	the library labels the compiled diagnostic as an adaptation, not Levitt's formal algorithm.
+	The library labels the compiled diagnostic as an adaptation, not Levitt's formal algorithm.
 	Unverified (kept, not used as Levitt's words):
          * The 1975 Retrospective Commentary claim warning against overly broad definitions is not verified in the owner's PDF; F1 stands as the library design ([Local]).
          * L5/L6 from the earlier 0.2.0-dev.2-RETEST-1 ledger (anthology 1975 pp.19–21) remain unverified by the v0.3.0 PDF fetch.
@@ -622,7 +622,7 @@ Test plan (rule 27)
          * Cases: three real cases (packaged good, service or retail, B2B or tech) with a business definition on record and a known later outcome. Results reported per industry.
          * Credit: Theodore Levitt for the framework. No FICC or 音部大輔 credit applies. the library stays anonymous.
 
-### Master plain-explanation section （the library), preserved verbatim from Master v1.4 (the ③ source)
+### Master plain-explanation section （ライブラリ), preserved verbatim from Master v1.4 (the ③ source)
 
 Plain explanation (the library)
 [Local] Added 2026-12-19 in Master v1.4. This section explains the framework above in everyday words. It adds no new claims, softens nothing, and changes nothing above.
