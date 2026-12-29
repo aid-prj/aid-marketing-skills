@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.3.0"
+version: "2.4.0"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.3.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.4.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `visual-identity-option-generation`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
@@ -51,6 +51,8 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 
 11. **Marketing brief (v2.2.0)**: objective: the maker starts from a written brief that states the audience change the work must cause and how it will be judged, so the work aims at the right outcome and reviewers judge it against the brief. For reader-facing creative deliverables and for `deliverable.type: brief`, the manifest must name `marketing_brief.path`. The gate runs `marketing-brief`'s checker (` scripts/check_marketing_brief.py `, also bundled beside the gate script for installed copies) on that file. A missing brief fails with `MARKETING_BRIEF_MISSING`; a brief that lacks a required decision fails with `MARKETING_BRIEF_INCOMPLETE` and each problem named. The checker uses the earliest draft time to confirm the success criteria were locked and the brief accepted before drafting. `marketing_brief.require_cascade: true` also requires the objective cascade section, which project overlays use. `internal_research` and `skill_change` may set `marketing_brief: {na: true, na_reason: not_reader_facing}`.
 12. **Visual-identity option-generation show packet (v2.3.0)**: at `--stage show`, any `visual_identity` deliverable or manifest declaring `visual_identity` is refused if it lacks a dated reference research record (`VI_MISSING_RESEARCH`), a full-brief record with real assets and `fragment_only: false` (`VI_FRAGMENT_ONLY`), a pre-scoring stylistic-range check across distinct visual axes (`VI_MISSING_RANGE_CHECK`), complete-lockup evidence (`VI_INCOMPLETE_LOCKUP`), or routed-tool verification matching the project's image routing config (`VI_UNROUTED_TOOL`). The gate reads the routed tool from the JSON config at `visual_identity.routing.routing_config_path`; see [references/manifest-format.md](references/manifest-format.md).
+
+13. **Perception Flow Model show packet (v2.4.0)**: objective: no Perception Flow Model lock reaches the owner without a recorded real-reader reaction read by a non-maker. At `--stage show`, a manifest with `perception_flow_packet` is checked by the perception-flow checker, imported directly. The gate refuses a missing or invalid real-reader read with `PF_MISSING_REAL_READER_READ`, a missing blind reaction pretest with `PF_MISSING_BLIND_PRETEST`, a failed one with `PF_FAILED_BLIND_PRETEST`, and any other checker failure with `PF_CHECK_FAILED`. See [references/manifest-format.md](references/manifest-format.md).
 
 ## Failure Handling
 

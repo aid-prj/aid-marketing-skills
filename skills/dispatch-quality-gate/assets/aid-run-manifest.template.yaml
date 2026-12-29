@@ -154,3 +154,11 @@ output_type:
 #     image_class: non_photographic
 #     routed_tool: "<optional; must match the project routing config>"
 #     tool_used: "<tool actually used>"
+
+# Required at --stage show when the packet shows a Perception Flow Model lock, sheet, or stimulus record.
+# The gate also detects such a packet when drafts or approval_packet contain that lock, sheet, or record.
+# Citing foundation.layers.perception_flow as an upstream input alone does not require this block.
+# perception_flow_packet:
+#   record_path: records/read-aloud.json    # read-aloud record with blind_reaction_pretest and real_reader_reaction (real reader, non-maker, quotes)
+#   sheet_path: records/sheet-data.json     # sheet data for the same seven boxes
+#   panel_path: records/reader-panel.json   # locked schema v2 reader panel
