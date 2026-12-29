@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Google Ads Quality Score 30-Point Audit Checklist (expected CTR, ad relevance, LP usability). Japanese working name: Google広告 品質スコア30項目点検.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post (with the same author's later repost merged), held in the discovery Doc export, and every check below carries that pin.
 - Last checked against sources: 2026-12-21.

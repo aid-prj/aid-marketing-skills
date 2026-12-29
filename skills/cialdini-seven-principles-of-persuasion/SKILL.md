@@ -91,16 +91,6 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows cialdin
 4. 実際に手元にある「嘘のない根拠」（実在するお客様の声、実績件数、本当の定員・締切など。ないものは絶対に作らない）。
 Honesty boundary: never suggest fake scarcity, fake countdowns, or unverified social proof; if real proof is missing, list how to collect honest proof this week.
 
-## Amendment 2026-12-21 (name amendment: the library to MRKTR)
-
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill-v0.1.1.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named the library when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name the library was dropped the same day. Under the amendment, the library becomes MRKTR wherever it names the project in this text (the [Local] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 1 (the library 0, of which 0 are [Local] labels; Japanese name 1). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/cialdini-seven-principles-of-persuasion-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to the library)
-
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill-v0.1.2.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is the library, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say the library. Under the revert, MRKTR becomes the library wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads the library. Name tokens replaced in this file: 1 (MRKTR 1, of which 0 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Bumped version to v0.1.4 and added a 4-item Solo-Owner Minimum Intake plus an explicit honesty boundary forbidding fake scarcity or unverified social proof before running the seven-principle audit. All original framework rules and prior amendments are preserved untouched.
 ---

@@ -252,7 +252,7 @@ Run **every** item below in exact order at the end of every output. Nothing adde
 - **v0.8.0 (2026-12-20, the library rebuild, Quality fixes only)**: (1) C14 job statement rewritten in the case outputs to remove the category name and the provider reference, with a Section 4 pre-finish check added to enforce the ban; (2) F9 self-check declared internal-only, its result never printed in a delivered output (Faithful fix); (3) delivered outputs end exactly at the Master's finished-output specification, Section 12 (Client-ready fix). No other substance changed; the F3 verbatim block and the F4 self-check list are carried character-identical from v0.7.0.
 - **v0.7.0 (2026-12-19, Full-Sweep Master-Aligned Rebuild)**: Applied Prevention Pack F1–F12 and full D1–D21 sweep against `jobs-to-be-done-demand Rank 12 JTBD - additive v1.3 Working Master patch` (`v1.3-patch.1`). Copied Master `# 2. Finished output` word for word; explicitly banned `Push`, `Pull`, `Holding back`, `Source of business`, `Switch/Four Forces` in F5 and F9 scan; enforced strict `functional / social / emotional` dimensions table with per-dimension evidence states; enforced F8 reader-layer order (`① まず3行` first); prevented D17/D18/D19 errors.
 - **v0.6.0 (2026-12-19, Master-Aligned Rebuild & Deviations Fixed)**: Integrated `v1.3-patch.1` into runtime structure; removed Push/Pull/Holding back and Source of business; added Canonical Master Grid and Anti-Force-Fit Gate.
-- **v0.5.0 (2026-12-19)**: Added the the library plain-explanation layer.
+- **v0.5.0 (2026-12-19)**: Added the library plain-explanation layer.
 - **v0.4.0 (2026-12-17)**: Added the library v0.3.0 rules as Part A+, corrected A+6 attribution, recorded open points.
 
 ### Earlier versions (unchanged, in working folder)

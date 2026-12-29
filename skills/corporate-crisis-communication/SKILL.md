@@ -11,7 +11,7 @@ description: "Draft and govern company-wide corporate crisis communications: hol
 
 - Skill ID: this skill
 - Skill name: Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance). Japanese working name: 企業クライシス・コミュニケーション設計（声明・チャネル順序・承認統制）.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v1.0.1 (2026-12-28).
 - Master equivalent: library original corporate crisis-communication operating standard synthesising Situational Crisis Communication Theory (W. Timothy Coombs), Japanese corporate crisis PR sequencing (holding statement -> verified update -> closure), `rapid-daci-decision-roles`, and `difficult-conversations`.
 - Last checked against sources: 2026-12-28.
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero unverified claims. Credit line at the end of the sheet: `the library | Corporate Crisis Communication (this skill)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero unverified claims. Credit line at the end of the sheet: `Library maintainers | Corporate Crisis Communication (this skill)`.
 
 Field 1. Governance lock and statement tier:
 - Reference to `incident-fact-base` ID and JST verification timestamp.

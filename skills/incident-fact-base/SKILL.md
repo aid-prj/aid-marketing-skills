@@ -11,7 +11,7 @@ description: "Build a live corporate incident fact sheet separating confirmed op
 
 - Skill ID: SK-CR-002
 - Skill name: Incident Fact Base (Live Operational Verification Sheet). Japanese working name: インシデント事実基盤シート（確認済事実・未確認情報・時系列の分離）.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28).
 - Master equivalent: library original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-je`, which verifies marketing articles rather than live operational records).
 - Last checked against sources: 2026-12-28.
@@ -33,7 +33,7 @@ Evidence discipline:
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero speculation presented as fact. Credit line at the end of the sheet: `the library | Incident Fact Base (SK-CR-002)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero speculation presented as fact. Credit line at the end of the sheet: `Library maintainers | Incident Fact Base (SK-CR-002)`.
 
 Field 1. Incident header and classification:
 - Incident ID / working title, report timestamp (JST), response deadline (JST), and next scheduled fact-refresh time (JST).

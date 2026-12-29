@@ -152,7 +152,7 @@ F-b. The attribute set is stated, at least two attributes, each with its good di
 F-c. The target dominance check is run attribute by attribute: target at least as good on every attribute, better on at least one. [A in item form; SECONDARY, S1, in attribute form] (F)
 F-d. The asymmetry check is run attribute by attribute: the competitor does not dominate the decoy. [A in item form; SECONDARY, S1, in attribute form] (F)
 F-e. The verdict follows both checks, and a candidate failing either check is stopped and never called a decoy. [Master sections 2 and 3] (F)
-F-f. The decoy is a real, choosable offer. [the library safeguard, Master section 13.3]
+F-f. The decoy is a real, choosable offer. [Local: safeguard, Master section 13.3]
 F-g. Measurement fields are present and separate (before, after, decoy share, window, denominator), unmeasured fields marked, and no expected lift is stated. [Master section 2]
 F-h. The exclusions are named, including unavailable options and both dominated options called decoys. [Master section 13.3]
 F-i. The credit line is exact and last, and no effect is presented as a measured result that was not measured. [Master section 2]
