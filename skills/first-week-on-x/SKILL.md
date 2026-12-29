@@ -1,19 +1,19 @@
 ---
 name: first-week-on-x
 legacy_id: SK-GROWTH-X
-version: "0.4.0"
+version: "0.4.1"
 description: "Finish the first week on X for an in-house corporate marketing team or any business: an honest word on whether it fits, the profile, one pinned post, three posts, whom to answer and how, and an amount one person can keep. Starts from the business's own strategy and voice. Use for 'should we be on X?', 'start our X' or 'what do I post on X?'. Xの最初の1週間を、その商売の言葉で仕上げる。"
 ---
 
 # The first week on X, finished / Xの最初の1週間を仕上げる
 
-SK-GROWTH-X v0.4.0, 28 December 2026. Skill version: v0.4.0. Made by AID (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
+SK-GROWTH-X v0.4.1, 29 December 2026. Skill version: v0.4.1. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, town, what they sell). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
 
 **What this is not:** a promise of followers, a machine that replies, or a plan of nine posts a day.
 
-**There are two pages with this name.** This one is for every business, and it is enough for the work. The other, `SK-GROWTH-X-AID`, is the older plan, made for one account only: AID's own. It may not be in your folder, and nothing here needs it. Open it only when somebody works on that account, or wants to know where a method comes from. Section 9 says how to read it for another business. The two say different things? For any business but AID, this page goes first.
+**Which page to use.** This page is for every business, and it is enough for the work. Section 9 shows a fictional worked example. Use it to see how methods and settings differ; never copy its settings into another business's plan.
 
 **Who this page is for (v0.4.0).** In-house corporate marketing teams that run a company or brand account on X, including teams that manage external agencies, and any other business that wants its first week on X finished. Where this page says shop, town, till, or counter, an in-house corporate team reads company, market, inquiry log, and the reader's own work moment. The reader of the posts is the person named in section 0b, often an in-house marketer or a business buyer, not only a walk-in customer. Small-business examples below are illustrations of the method, not the only audience.
 
@@ -179,7 +179,7 @@ Search X for three phrases such a person would write at that moment, newest firs
 
 **Short posts for the day** can't be written before the day. Hand over one or two patterns with their gaps, apart from the posts: "〔time〕 has just come free today. 〔what〕, 〔price〕. First to write gets it." The rule on blanks doesn't count for a pattern.
 
-"Three" is AID's own judgment. The owner said that customers come from X, or that they like being there? That counts more than this table.
+"Three" is the Library maintainers' own judgment. The owner said that customers come from X, or that they like being there? That counts more than this table.
 
 ### 3.2 How much
 
@@ -387,7 +387,7 @@ Answer each with words copied from your output. No words, no yes.
 9. The five phrases: would the **customer** type them, or somebody who runs such a business?
 10. Do I ask for a like, reply, follow, repost or click anywhere? Take it out.
 11. The minutes of the week, added up: how many? Inside their hours?
-12. Is there anything here that comes from AID's own account (its voice, its look, its number of posts, its readers, its news)? Take it out.
+12. Is there anything here that comes from the fictional example account in section 9, or from any other account (its voice, its look, its number of posts, its readers, its news)? Take it out.
 13. Read only the texts that go out. Which sentence covers the writer instead of helping the reader (perhaps, only an example, our opinion, may vary, AI helped)? Copy it. Then mend the claim before it: check it, say the sure part, or take it out. Not one? Copy the sentence that comes nearest to it, and say what the reader gets from it.
 
 ## 7. Where it joins
@@ -414,35 +414,56 @@ Read on 24 December 2026, some of them in a stored copy up to three days old (No
 | 10 | Paid partnerships: label, UK, goods not allowed | Help /rules-and-policies/paid-partnerships-policy |
 | 11 | Articles open to free accounts, announced 24 December 2026 (US date); reported by SiliconANGLE on 27 December 2026. Earning still needs a paid plan | SiliconANGLE, 27 December 2026 |
 
-**From Maxim Levoshin** (paper of 19 December 2026 and article on X, as told in SK-GROWTH-X-AID): the four lines, the sentence "somebody sends this to…", the kinds of reply, the second better version, thirty posts looked at together, the link in the first reply (recorded as his practice; v0.4.0 does not carry it: no bare external link in the main post or the first self-reply). It's his record of his own account, not a promise.
+**From Maxim Levoshin** (paper of 19 December 2026 and article on X, as applied in the worked example in section 9): the four lines, the sentence "somebody sends this to…", the kinds of reply, the second better version, thirty posts looked at together, the link in the first reply (recorded as his practice; v0.4.1 does not carry it: no bare external link in the main post or the first self-reply). It's his record of his own account, not a promise.
 
-**AID's own judgment:** the table in 3.1, the amounts and minutes in 3.2, the forms in 3.4, five phrases, seven days.
+**The Library maintainers' own judgment:** the table in 3.1, the amounts and minutes in 3.2, the forms in 3.4, five phrases, seven days.
 
-## 9. How to read SK-GROWTH-X-AID for a business that isn't AID
+## 9. Worked example: a fictional in-house marketing team account
 
-It is AID's own case, kept whole. Its methods come from named sources and are good. Its **settings** were decided for one account, by its owner. A setting never travels. Take it from section 0b and from the owner's hours.
+Everything in this section is made up to show the method. Northfield Office Supplies is a fictional company that sells office stationery and meeting supplies to other companies. Its in-house marketing team starts an X account for office managers and procurement staff. None of these names, numbers or choices belong to another business.
 
-| It says | For this business |
-|---|---|
-| "the account", "this account", "AID" | this business |
-| "the owner's words", "the owner's ruling", "his target" | AID's owner, on AID's account. Not a wish of this owner |
-| AID's recorded account voice, "the voice record carried forward" (F2, step 4, labelled application b) | row 16, or section 0b. **AID's own voice is no model: it wasn't settled yet when this was written.** It shows only that a voice has to be written down before the posts are |
-| The four lines "from AID's own facts" | from this business's facts (3.3) |
-| Displaying as the project, never a personal name | AID's choice. This owner's name and face may stand there, if they want that |
-| 3, 6 or 9 posts a day, an Article and a carousel every day, levels A to D | AID's amount. Here the hours decide (3.2) |
-| "No post is words alone" | AID's owner's taste for AID. Here see 3.4 |
-| A third products, a third services, a third shops | for an account read by many kinds of business. Here all examples are from this one |
-| Announcing note articles, SK-GROWTH-NOTE | an article this business has, if it has one |
-| Completed skill runs as the headline | enquiries, bookings, orders |
-| The workbook, the sheets, the seats that read X | not supplied. Nothing is missing for this page |
-| "Publishing is held until the owner's word" | the owner posts when they like |
-| F3's nine fields and its credit line | AID's own weekly record. A business gets section 5 |
+**The account's settings (fictional).** The team has 90 minutes a week. Three people rotate through the account. The readers are office managers who prepare for a new fiscal year or a new office. The voice is plain, practical and calm: write down the voice before writing the posts. The team displays the company name, and uses words alone when the words carry the answer.
 
-**What travels as it is:** the four lines, the sentence "who sends it to whom", the kinds of reply, a second better version after a post that did well, thirty posts looked at together, keep a form that works and change only the subject, a source and a last day for news.
+**Profile and pinned post**
+
+> Name: Northfield Office Supplies | Office supplies for companies
+> Bio: Stationery and meeting supplies for office teams. We explain which items are worth keeping in stock and which are not. Enquiries are in the profile link.
+
+> We started writing here with three people on one marketing team.
+> We are Northfield Office Supplies.
+> Before recommending an item, we check if a smaller pack will do.
+> For office managers whose storeroom just ran out of printer paper.
+
+**Three posts**
+
+> Monday: Do you need a new stock list for every department? Start with one shared list of the ten items each department uses every week. Make a separate list only when a department orders items nobody else uses.
+
+> Wednesday: Buying in bulk is cheaper only if the whole box gets used. Count the packs, then divide by the packs your team uses in a month. If the box will last longer than a year, compare the price with a smaller pack before ordering.
+
+> Friday: When a colleague asks for "more notebooks", what do you ask back? Try this: "Which meeting are they for, and how many people will use them?" Their answer tells you the size and the quantity.
+
+**Replies.** Search for phrases such as "office supplies ordering", "storeroom inventory", "prepare meeting room", "new office checklist" and "procurement request". Answer a question with one useful detail. Leave unrelated arguments alone.
+
+| What the example decides | Is it a method or a setting? | For this business |
+|---|---|---|
+| Northfield Office Supplies | setting | this business |
+| Office managers and procurement staff | setting | the reader named in section 0b |
+| Plain, practical and calm voice | setting: **only the requirement to write a voice down travels** | row 16, or section 0b |
+| The four lines of the pinned post | method; the facts are this company's | write the four lines from this business's facts (3.3) |
+| Displaying the company name | setting | this owner's name and face may stand there, if they want that |
+| Three posts in 90 minutes a week | setting | the hours decide (3.2) |
+| Posts of words alone | setting | see 3.4 |
+| All examples are about office supplies | setting | use examples from this one business |
+| Monthly stock list as the headline | setting | this business's own result, such as enquiries, bookings or orders |
+| A person on the team approves and posts | method | the owner posts when they like |
+
+**What travels as it is:** the four lines, the sentence "who sends it to whom", the kinds of reply, a second better version after a post that did well, thirty posts looked at together, keep a form that works and change only the subject, a source and a last day for news. A setting never travels. Take it from section 0b and from the owner's hours.
 
 END OF FILE. Word: こえのとどくところ
 
 ## Version note
+
+v0.4.1, 29 December 2026. Changed from v0.4.0: section 9 and its references now use a fictional in-house marketing team account, so this page does not depend on any existing account. Frontmatter version and Skill version both v0.4.1.
 
 v0.4.0, 28 December 2026. Changed from v0.3.5: audience scope generalized from small-business-only framing to in-house corporate marketing teams and any other business; bare external links banned in the main post and in the first self-reply; Day 1 to 7 follow discipline added (at most 1 to 2 new follows per day, no bulk-follow); the Japanese dash ban rewritten so the banned characters themselves do not appear in this file. Frontmatter version and Skill version both v0.4.0. Earlier source rules otherwise kept.
 
