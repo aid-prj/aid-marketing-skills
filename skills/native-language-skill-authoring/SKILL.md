@@ -6,10 +6,6 @@ description: "Layer 0 universal meta-process for choosing and validating the lan
 
 # Native-Language Skill Authoring
 
-## F1 Header block
-Skill slug: native-language-skill-authoring | Skill: Native-Language Skill Authoring | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, writing, and validating the authoring language of any reusable skill, procedure, playbook, checklist, or instruction document, in any domain and any operator language.
-Scope statement: this skill produces only the Native-Language Skill Authoring Decision Record at F3. It solves one problem: teams often default to English when authoring reusable skill files, even when the operators who read, maintain, and correct those files work in another language. Authoring in the operators' native language can remove comprehension and translation effort, preserve local domain nuance, and, for high-density writing systems, express the same rules in fewer written characters. Whether any of these advantages holds for a given team, skill, and execution environment is a measured question, not an assumption. This skill chooses a candidate language with a decision matrix, sets rules for writing a clean native-language contract, requires a logged head-to-head native vs. English validation run before the language is locked, and checks quality and portability. It does not translate deliverables for end readers, does not publish or approve a skill version, and does not choose AI models or tools. Every project, brand, or domain specific enters only through explicit generic input slots: Target Operators & Native Language, Distribution Scope, Execution Environment, Existing Skill Library Conventions, Candidate Skill, Real Briefs, Scoring Rubric, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Target Operators & Native Language (required):** who reads, maintains, and corrects the skill, and the language they work in natively, with their working proficiency in any other candidate language. If the target operator language is missing or unconfirmed, stop.
@@ -22,18 +18,6 @@ Before any decision output, verify that all required inputs are supplied, specif
 8. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 If input 1 (Target Operators & Native Language) or input 2 (Distribution Scope) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 6 or input 7 is missing when a language is about to be locked, or whenever a language-performance advantage is claimed without a logged head-to-head run, return **`HOLD: Research Required`** for the lock decision; a provisional candidate outcome may still be recorded, clearly marked provisional. Never invent operator languages, scopes, briefs, or measurements.
-
-## F2 Source pin and evidence discipline
-- Basis: native-language skill authoring standard (2026-12-29): the authoring language of a skill is chosen for the operators who maintain it and the scope it must serve, and any claimed performance advantage of one language over another is accepted only after a logged head-to-head run in the operator's own execution environment.
-- Evidence labels (working record only): `[SUPPLIED]` a dated document or record the requester provides; `[MEASURED]` a result from a recorded run; `[CITED]` a published source listed in Sources; `[PROVISIONAL]` a candidate decision not yet validated; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Operator comprehension first.** A skill is maintained by people. If operators cannot read, question, and correct a rule in the language it is written in without translation effort, defects survive longer.
-  2. **Written density is not spoken density.** Claims about compactness must name the unit. Information per written character, per model token, and per spoken syllable are different measures and can point in different directions. Never support a written-compactness claim with a spoken-syllable figure, and never claim that any language is highest per spoken syllable.
-  3. **Characters are not tokens.** Model tokenization cost per character differs by language and by tokenizer. Fewer characters does not imply fewer tokens, lower cost, or a larger effective context. Measure both in the operator's own environment.
-  4. **Corpus dependence.** Published written-density ratios vary by corpus, genre, and measure. Cite them as approximate and corpus-dependent, never as a fixed property of a language.
-  5. **No advantage without a head-to-head run.** A statement that the native-language version or the English version performs better, costs less, or is understood better is accepted only with a logged head-to-head run on identical real briefs. Otherwise the claim is marked unvalidated and the lock decision returns `HOLD: Research Required`.
-  6. **Machine-parsed text stays stable.** Keys, slugs, file names, and status tokens are parsed by scripts and registries; they stay ASCII regardless of the authoring language.
-  7. **Model-agnostic and tool-agnostic.** Any execution environment, tokenizer, and grader the requester chooses may be used; the record never names or requires a specific AI model, vendor, or tool.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -141,61 +125,6 @@ Locked outcome: <outcome> | Basis: <matrix plus trade-off table> | Unvalidated l
 Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-| # | Check | Pass condition |
-|---|---|---|
-| 1 | Evidence gate | Target Operators & Native Language and Distribution Scope supplied and confirmed; otherwise `HOLD: Research Required` with each gap named |
-| 2 | Decision matrix | All six criteria scored with a reason and evidence label |
-| 3 | Outcome | Exactly one of `NATIVE_ONLY`, `NATIVE_PLUS_BILINGUAL_INDEX`, `NATIVE_PLUS_TRANSLATED_TWIN`, `ENGLISH_FIRST` chosen |
-| 4 | Contract rules | ASCII machine-parsed text, native-language human-read text, explicit slots, no calques, one term per concept, consistent register checked |
-| 5 | Head-to-head versions | Same contract in native language and English, same slots and ASCII keys and status tokens |
-| 6 | Head-to-head conditions | Identical workflow, identical real briefs, same environment, isolated runs, blind grading recorded |
-| 7 | Trade-off table | Character count AND token count measured in the operator's environment, execution fidelity, and downstream CTA or rubric pass rate logged before locking |
-| 8 | Unvalidated claims | Any language-performance advantage claimed without a logged head-to-head run returns `HOLD: Research Required` for the lock |
-| 9 | Density discipline | Written-character, token, and spoken-syllable measures kept separate; no claim that any language is highest per spoken syllable; density ratios stated as approximate and corpus-dependent |
-| 10 | Portability | Operator read-back test, terminology consistency scan, and bilingual index or translated twin triggers and sync rule applied |
-| 11 | Boundary and hygiene | Zero brand names not supplied by the requester, zero vendor or model names, zero internal script paths, Brand Holotype Model written in full if mentioned, zero em dashes (U+2014) or horizontal bars (U+2015) |
-
-## F5 Exclusions
-- Does not translate deliverables for end readers; it decides and validates the authoring language of skill files.
-- Does not publish, version, or approve a skill; it proposes a decision and authored text for the maintainer and owner.
-- Does not choose or recommend AI models, vendors, tokenizers, or tools.
-- Does not lock an authoring language on the decision matrix alone when a language-performance advantage is claimed.
-- Does not invent operator languages, scopes, briefs, or measurements.
-
-## F6 No additions rule
-Only the Native-Language Skill Authoring Decision Record at F3, in its section order. No published skill as final, no tool recommendations, and no extra commentary sections.
-
-## F7 Deviation classes
-- D1: Producing a decision while Target Operators & Native Language or Distribution Scope is missing or unconfirmed (must return `HOLD: Research Required`).
-- D2: Locking an authoring language, or accepting a language-performance advantage claim, without a logged head-to-head run and measured trade-off table.
-- D3: Comparing versions on different briefs, different workflows, different environments, non-isolated runs, or non-blind grading.
-- D4: Reporting character counts without token counts, or assuming fewer characters means fewer tokens.
-- D5: Using a spoken-syllable figure to support a written-compactness claim, or claiming a language is highest per spoken syllable.
-- D6: Translating machine-parsed keys, slugs, file names, or status tokens out of ASCII.
-- D7: Letting a translated twin or bilingual index drift out of version sync with the source skill.
-- D8: Embedding a brand name, tagline, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
-
-## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Native-Language Skill Authoring Decision Record with its six sections and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the skill maintainer. At most 3 specialist terms in (1) and (3), explained at first use.
-
-## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
-
-## F10 Test hooks
-- T1: Target operator language missing: returns `HOLD: Research Required` and produces no outcome.
-- T2: Distribution scope missing: returns `HOLD: Research Required` naming Distribution Scope.
-- T3: Matrix favors `NATIVE_ONLY`, and the requester states the native version "uses fewer tokens", with no head-to-head run: the claim is marked unvalidated and the lock returns `HOLD: Research Required`.
-- T4: Head-to-head run shows fewer native-language characters but more tokens, with fidelity within tolerance: the record logs both counts, locks the outcome on fidelity and downstream measures, and notes the token cost.
-- T5: A native-language draft translates a status token into the native language: Stage 2 check fails and the token is restored to ASCII.
-- T6: Public boundary and hygiene check on this file passes with zero boundary hits. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the outcome tokens, and the `HOLD: Research Required` verdict.
-
-## F12 Custody
-Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/native-language-skill-authoring/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
-
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop.
 2. Stage 1: score the six-criterion decision matrix and choose one provisional outcome.
@@ -217,24 +146,14 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at 
 - Owner approval: human-gate decisions stay with the owner.
 - `publishing-qa`: may confirm that a released skill carries its decision record and that any twin or index is in version sync.
 
-## Worked Example (brand-agnostic)
-Input: a Japanese-operator customer support team wants to convert a generic English "support reply drafting" skill, v0.3.0, to Japanese. Target Operators & Native Language: six support leads, native Japanese, working English reading proficiency. Distribution Scope: the support team only, plus one regional reviewer who reads English. Candidate Skill: the English v0.3.0 skill. Execution Environment: the team's current runtime, token count measured with that runtime's own token counter. Existing Skill Library Conventions: ASCII slugs, ASCII frontmatter keys, ASCII status tokens. Real Briefs: two real support tickets from last month. Scoring Rubric and Pass Bars: required fields, tone fit, and resolution clarity; downstream pass bar at least 90% on a reader test; equivalence tolerance of 5 percentage points. Pre-registered before runs.
-
-Illustrative result (abridged, numbers invented for illustration only):
-- Stage 1: comprehension favors native; terminology fidelity favors native (local politeness levels); compactness favors native on characters, unknown on tokens; distribution neutral (one reviewer needs navigation only); contributors favor native; mixed script neutral. Candidate outcome: `NATIVE_PLUS_BILINGUAL_INDEX`, `[PROVISIONAL]`.
-- Stage 2: status tokens `PASS`, `FAIL`, and `HOLD: Research Required` kept ASCII; one Japanese term fixed for "resolution"; register unified.
-- Stage 3: character count lower in Japanese; token count measured in the team's environment and slightly higher in Japanese; deterministic check pass rate equal; downstream reader pass rate 9 of 10 for both. Within tolerance, so the provisional outcome is locked. The record states that fewer characters did not mean fewer tokens.
-- Stage 4: read-back test found one rule restated only after translating it; rewritten. English bilingual index added for the regional reviewer, same version number.
-
-## Sources
-- Liao, H.-T., Fu, K.-w., and Hale, S. A. (2015). How much is said in a microblog? A multilingual inquiry based on Weibo and Twitter. arXiv:1506.00572. Using parallel UDHR and TED talk corpora, the authors report that 140 English characters of content correspond to about 55.71 Japanese characters (UDHR) and about 56.70 Japanese characters (TED), that is, approximately 2.5 English characters per Japanese character; the ratio differs by corpus. This is a written-character measure.
-- Hale, S. A. (2017). Twitter trials 280 characters, but its success in Japan is more than a character difference. Oxford Internet Institute blog, 1 October 2017. Summarizes the TED-based result as one Japanese character approximating 2.5 English characters.
-- Neubig, G., and Duh, K. (2013). How much is said in a tweet? A multilingual, information-theoretic perspective. AAAI Publications. Finds that languages with large character sets, such as Chinese and Japanese, carry more information per character in tweets.
-- Coupé, C., Oh, Y. M., Dediu, D., and Pellegrino, F. (2019). Different languages, similar encoding efficiency: Comparable information rates across the human communicative niche. Science Advances 5(9): eaaw2594. Information per spoken syllable varies across 17 languages (about 4.8 to 8.0 bits per syllable) and is offset by speech rate, so information rates converge near 39 bits per second. Spoken-syllable density is a different measure from written-character density.
-
-## Changelog
-- v1.0.0 (2026-12-29): Initial release of the Layer 0 authoring language decision matrix, native-language contract rules, head-to-head native vs. English validation protocol with a measured trade-off table, and quality and portability checklist.
-
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic); Sources.
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.

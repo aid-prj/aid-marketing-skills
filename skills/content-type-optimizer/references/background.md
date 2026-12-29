@@ -1,0 +1,4 @@
+## F2 Source pin and evidence discipline
+- Basis: [Local] the library 7-Step Mission-to-Asset Content-Type Optimizer workflow, promoted into the canonical `aid-marketing-skills` repository as `content-type-optimizer` to close the Chain 6 Stage 1 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit.
+- Evidence labels: [SUPPLIED] approved brand strategy, audience/CEP records, asset inventory, and baseline analytics; [LIVE-RESEARCH] current-year platform mechanics verified from primary documentation or empirical studies with date and URL; [Local] local scoring rubric, verdict taxonomy, and portfolio rules.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Never cite stale platform folklore without a verified current-year source, and never score a topic whose underlying asset is unready above 0 on asset readiness.
