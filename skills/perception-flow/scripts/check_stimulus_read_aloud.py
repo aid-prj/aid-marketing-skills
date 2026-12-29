@@ -14,8 +14,9 @@ Per box, all three must hold:
   whole panel: at least 6 of 10 reached, and at least 7 of 10 reached or softened
   named skeptics: at least 2 of 5 reached or softened
 
-Sequence: every named skeptic reaches at least 1 box, or reaches or softens at
-least 3 boxes including a stage designed to answer that objection.
+Sequence: every named skeptic either reaches at least 1 box designed to answer
+that objection, or reaches or softens at least 3 boxes including a stage designed
+to answer that objection.
 
 The record is the free-text format documented in references/writing-stimuli.md,
 with the locked panel and rubric in references/reader-panel-and-rubric.md:
@@ -262,7 +263,8 @@ def check(record, sheet=None, panel=None):
             shift_boxes = [n for n, j in judgments.items() if j in ("reached", "softened")]
             designed = panel_info["designed"].get(pid, set())
             designed_hit = any(n in designed for n in shift_boxes)
-            ok = len(reached_boxes) >= 1 or (len(shift_boxes) >= 3 and designed_hit)
+            designed_reached = any(n in designed for n in reached_boxes)
+            ok = (len(reached_boxes) >= 1 and designed_reached) or (len(shift_boxes) >= 3 and designed_hit)
             mark = "PASS" if ok else "FAIL"
             lines.append(
                 f"sequence {pid} ({stype}): reached {len(reached_boxes)}, reached or softened {len(shift_boxes)}, "
@@ -270,7 +272,7 @@ def check(record, sheet=None, panel=None):
             )
             if not ok:
                 errors.append(
-                    f"sequence {pid}: needs at least 1 reached box, or at least 3 reached or softened boxes including a stage designed for this objection"
+                    f"sequence {pid}: needs at least 1 reached box designed for this objection, or at least 3 reached or softened boxes including a stage designed for this objection"
                 )
         if len(errors) == seq_before:
             lines.append("sequence: PASS")
