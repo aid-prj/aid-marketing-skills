@@ -10,7 +10,7 @@ description: "Draw a map of the parts a service depends on, how visible each is 
 
 - Canonical slug: wardley-mapping
 - Framework: Wardley Mapping, Simon Wardley, "Wardley Maps: Topographical Intelligence in Business" (author published, CC BY-SA 4.0).
-- Skill version: v0.1.5 (2026-12-20)
+- Skill version: v0.1.6 (2026-12-20)
 - Master: wardley-mapping Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

@@ -14,7 +14,7 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 - Skill ID: this skill
 - Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.2.0 (2026-12-28).
+- Skill version: v0.2.1 (2026-12-28).
 - Master equivalent: the held practitioner source pinned at F2, extended with [AID] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [AID]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given an in-house corporate marketing team (managing internal channels and/or external agency partners) or a small business that publishes on social platforms (X, LinkedIn, TikTok, Instagram, Threads) to drive awareness and long-form conversion (note, blog, hub page, or offer asset), run the four steps as a weekly closed loop and produce the run record of F3: the locked brand voice carried forward, this week's niche outliers, 5 hooks with the one picked and its long-form bridge, and the comparison of published pieces against both the account's own social baseline and downstream long-form conversion signals.
