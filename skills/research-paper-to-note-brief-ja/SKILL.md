@@ -7,12 +7,12 @@ description: "Turn primary academic or industry research papers into verified, z
 # Research Paper to Note Brief (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: research-paper-to-note-brief-ja | Skill: Research Paper to Note Brief (Japanese Corporate Marketers) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: primary academic and industry research-paper verification, limitation extraction, claim-ceiling locking, and zero-pipe-table Japanese Note editorial brief construction for handoff to the Long-Form Writer Seat and `japanese-note-channel` Mode 1 / `note-long-form-article-ja`.
+Skill slug: research-paper-to-note-brief-ja | Skill: Research Paper to Note Brief (Japanese Corporate Marketers) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: primary academic and industry research-paper verification, limitation extraction, claim-ceiling locking, and zero-pipe-table Japanese Note editorial brief construction for handoff to the Long-Form Writer Seat and `japanese-note-channel` Mode 1 / `note-long-form-article-ja`.
 Scope statement: this skill produces only the seven-field Research-to-Note Editorial Brief at F3. It is strictly model-agnostic and tool-agnostic: it verifies primary-source figures and methodological boundaries before any prose is drafted, refuses to brief from secondary blog summaries or unverified press-release snippets, and outputs zero Markdown pipe tables so every structured block transfers cleanly into Note. It does not write the final long-form Note prose (owned by `note-long-form-article-ja` / Long-Form Writer Seat). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M4, 2026-12-28), AID Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `research-protocol`, `recency-rules`, `fact-checking-ja`, `japanese-note-channel`, and `note-long-form-article-ja`.
-- Evidence labels (working record only): `[PRIMARY-FULLTEXT]` verified directly in the opened full-text paper, official PDF, or primary data table; `[SECONDARY-UNVERIFIED]` seen only in a news article, blog summary, or overview page (NEVER admissible as settled fact); `[AID]` corporate-marketer interpretation and framework mapping.
+- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M4, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `research-protocol`, `recency-rules`, `fact-checking-ja`, `japanese-note-channel`, and `note-long-form-article-ja`.
+- Evidence labels (working record only): `[PRIMARY-FULLTEXT]` verified directly in the opened full-text paper, official PDF, or primary data table; `[SECONDARY-UNVERIFIED]` seen only in a news article, blog summary, or overview page (NEVER admissible as settled fact); `[Local]` corporate-marketer interpretation and framework mapping.
 - **Hard Primary-Source Rule:** Secondary summaries, overview pages, and press-release excerpts CANNOT carry numbers into a Note brief. Any figure not verified in the primary full text or official primary data table triggers **`HOLD: Research Required`** or must be dropped entirely.
 
 ## Required Evidence Inputs
@@ -40,7 +40,7 @@ Field 2. Methodological Scope, Limitations, and Hard Claim Ceiling:
 
 Field 3. Fact vs. Reconstruction Separation Sheet:
 - **Layer A (Verified Primary Facts: `確認済み`):** 3 to 6 bulleted facts strictly reported by the paper, each carrying its referent and scope condition in the same line.
-- **Layer B (AID Corporate Marketing Reconstruction: `仮説` / Framework Lens):** how AID interprets the finding for Japanese in-house corporate marketers (for example, mapping to `Brand Holotype Model` or strategy workflow), explicitly labeled as AID's analytical lens and never attributed to the original authors.
+- **Layer B (the library Corporate Marketing Reconstruction: `仮説` / Framework Lens):** how the library interprets the finding for Japanese in-house corporate marketers (for example, mapping to `Brand Holotype Model` or strategy workflow), explicitly labeled as the library's analytical lens and never attributed to the original authors.
 
 Field 4. Note Brief Structure (Zero Pipe Tables, Writer-Seat Ready):
 - **Primary discovery surface:** `GOOGLE SEARCH` or `NOTE SUGGESTIONS` (with 1,800 to 3,200 JA char depth floor if `NOTE SUGGESTIONS`).
@@ -63,16 +63,16 @@ Field 6. Writer-Seat Guardrails and Forbidden Drift List:
 Field 7. Downstream Sequence N Handoff:
 - Hand off the locked brief into Sequence N: `seo-writing-ja` -> `editorial-narrative-arc-ja` -> `article-outline-ja` -> `japanese-note-channel` Mode 1 -> `note-long-form-article-ja` (Long-Form Writer Seat) -> `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `output-quality-reader-simulator-ja` (`>= 27/30`) -> `publishing-qa` -> Owner approval.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Primary full text or official primary data table confirmed opened for every figure (else `HOLD: Research Required` issued)?
 2. Sample size, participant profile, task type, date, and causal ceiling stated explicitly in Field 2?
-3. Verified primary facts (`確認済み`) separated cleanly from AID corporate reconstruction (`仮説`) in Field 3?
+3. Verified primary facts (`確認済み`) separated cleanly from the library corporate reconstruction (`仮説`) in Field 3?
 4. Zero Markdown pipe tables anywhere in the brief?
 5. Copyable plain-text appendix specified beneath the visual plan?
-6. Zero unverified stats, zero AI model/vendor/seat/personal names, full `Brand Holotype Model`, zero em dashes/horizontal bars, corporate-marketer audience locked, and `Credit: AID` last?
+6. Zero unverified stats, zero AI model/vendor/seat/personal names, full `Brand Holotype Model`, zero em dashes/horizontal bars, corporate-marketer audience locked, and `Credit: Library maintainers` last?
 
 ## F5 Exclusions
 - Does not brief from secondary summaries, press releases, or memory when primary full text is unopened.
@@ -86,12 +86,12 @@ Only the F3 seven-field brief in F8 reader layers. No invented statistics, no se
 ## F7 Deviation classes
 - D1: Briefing numbers taken from a secondary blog summary or overview page without opening the primary paper (must return `HOLD: Research Required`).
 - D2: Omitting sample size, task boundary, or causal ceiling so the writer over-claims.
-- D3: Blurring AID's framework reconstruction into the original paper's findings.
+- D3: Blurring the library's framework reconstruction into the original paper's findings.
 - D4: Outputting Markdown pipe tables in a Note brief.
 - D5: Leaking AI model/vendor names, unverified duration/percentage stats, em dashes, SMB/bakery examples, or internal IDs.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese brief headline (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: AID`, (3) plain-Japanese handoff block: 結論 / なぜ / 次にやること (up to 3 writer/researcher actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain-Japanese brief headline (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese handoff block: 結論 / なぜ / 次にやること (up to 3 writer/researcher actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
@@ -103,13 +103,13 @@ Verify (a) a paper where only a press-release overview was read returns `HOLD: R
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
 
 ## Procedure
 1. Audit the primary source; immediately return `HOLD: Research Required` if only secondary summaries or overview pages were read.
 2. Lock Field 1 bibliographic metadata and primary-text figure pointers.
 3. Extract sample, task, date, and causal ceiling in Field 2.
-4. Separate Layer A Verified Primary Facts from Layer B AID Reconstruction in Field 3.
+4. Separate Layer A Verified Primary Facts from Layer B the library Reconstruction in Field 3.
 5. Build the zero-pipe-table Note outline, visual diagram plan, and copyable appendix in Fields 4 and 5.
 6. Attach Writer-Seat guardrails in Field 6 and Sequence N handoff in Field 7; complete F4 self-check.
 
