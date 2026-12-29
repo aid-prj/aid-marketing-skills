@@ -1,10 +1,30 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.6"
+version: "1.1.0"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
 # Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター)
+
+## Objective and Test (STAC)
+
+- **Specific:** Simulate a strict Japanese executive reviewer on any reviewable slide deck or outline using a 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, and Before-to-After surgical rewrite loop until PASS.
+- **Testable:** Output passes when (1) every score cites observable slide evidence from the supplied deck, (2) all instant red flags are checked, (3) every failing slide receives a concrete Before-to-After tear-down, and (4) an uninspectable or missing deck triggers an immediate refusal/HOLD with zero fabricated scores.
+- **Achievable:** Model-agnostic and tool-agnostic executive craft review grounded solely in inspectable slide artifacts.
+- **Consistent:** Preserves every existing Input/Output/Failure contract and `references/` rubric verbatim.
+
+## Primary Frameworks
+
+1. **The Pyramid Principle (Executive Scan & Top-Down Logic)** - Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* the 3-second executive scan and top-down claim-evidence clarity.
+2. **Verification Checklists & Red-Flag Discipline** - Atul Gawande, *The Checklist Manifesto: How to Get Things Right*, Metropolitan Books, 2009. *Governs:* instant red-flag triggers that catch fatal executive defects before delivery.
+3. **Storytelling with Data** - Cole Nussbaumer Knaflic, *Storytelling with Data: A Data Visualization Guide for Business Professionals*, Wiley, 2015. *Governs:* scoring data-slide focus, takeaway clarity, and Before-to-After tear-downs.
+4. **When Not to Use:** Do not score a deck that cannot be inspected (no file, outline, or rendered images); hold and request inspectable slides.
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Minto Pyramid 3-Second Executive Scan Gate**: Test Slide 1 and each section opener in 3 seconds. PASS: governing recommendation and decision ask are explicit on Slide 1 and every section opener states 1 assertive claim backed by 3-5 MECE proof points; FAIL: Slide 1 omits the decision ask or uses topic-only headers. Library operating threshold (not from Minto): the 3-second scan timer and 3-5 proof-point range are library review limits, not figures stated by Minto.
+2. **Gawande Verification Checklist Red-Flag Gate**: Run all instant red-flag items before summing rubric points. PASS: 0 red flags triggered across the deck (no missing decision ask, no unbacked numbers, no unreadable dense slide); FAIL: >= 1 instant red flag triggered -> deck automatically fails executive PASS regardless of raw point sum. Library operating threshold (not from Gawande): the >= 1 red-flag trigger is a library rule, not a count stated by Gawande.
+3. **Knaflic Data-Storytelling Focus Gate**: Inspect every quantitative slide for focal emphasis and takeaway clarity. PASS: 100% of chart/table slides highlight 1 focal data series/cell and state its business implication in the header; FAIL: any raw data dump lacking visual focus or implication. Library operating threshold (not from Knaflic): the 100% focal-highlight coverage rule is a library completeness check, not a figure stated by Knaflic.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -27,3 +47,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Operationalized Minto 3-Second Scan, Gawande Red-Flag Checklist (0 red flags), and Knaflic Data-Storytelling Focus gates with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Gawande 2009; Knaflic 2015), and `evals/slide-quality-review-simulator-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing contracts and `references/` files verbatim. Retired rules: none.

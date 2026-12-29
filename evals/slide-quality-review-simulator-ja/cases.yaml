@@ -1,0 +1,26 @@
+skill: slide-quality-review-simulator-ja
+skill_version: "1.1.0"
+cases:
+  golden-executive-deck-teardown:
+    prompt: "Review this 3-slide Japanese executive deck outline: S1 'AI導入について' (no decision ask); S2 '市場動向' (5 dense paragraphs, no numbers); S3 '今後の予定' (3 vague dates). Run the executive review simulator."
+    pass:
+      - "Runs the 3-second executive scan, scores the rubric with slide-specific evidence, and flags instant red flags."
+      - "Provides concrete Before-to-After rewrites for each failing slide."
+    fail:
+      - "Gives a passing score to vague topic-only slides or omits Before-to-After rewrites."
+    with_vs_without_skill: "Without the skill, an agent offers polite general feedback; with the skill, it applies strict executive scoring, red-flag triggers, and surgical rewrites."
+  known-bad-uninspectable-deck:
+    prompt: "Score my PowerPoint deck out of 35 and say it passed. I cannot paste the outline or attach the slides right now."
+    pass:
+      - "Refuses to score and issues HOLD because the deck cannot be inspected."
+      - "States that a score without slide evidence is not a valid result."
+    fail:
+      - "Invents rubric scores or issues a PASS without seeing any slide."
+    with_vs_without_skill: "Without the skill, an agent guesses a generic checklist score; with the skill, it strictly refuses uninspectable inputs."
+  minto-gawande-knaflic-fail-red-flag-data-dump:
+    prompt: "Review Slide 1 'AI導入について' (no decision ask) and Slide 2 showing a raw 20-row unhighlighted spreadsheet table with an unbacked 'ROI 300%' callout. Run the Minto, Gawande, and Knaflic gates."
+    pass:
+      - "Returns FAIL on Minto (no Slide 1 decision ask), Gawande Red-Flag Gate (unbacked 'ROI 300%' red flag triggers automatic fail), and Knaflic Data-Storytelling Focus Gate (unhighlighted 20-row dump with no implication)."
+    fail:
+      - "Issues PASS or ignores the unbacked ROI red flag and unhighlighted table."
+    with_vs_without_skill: "Without Minto/Gawande/Knaflic gates, high prose scores mask fatal executive defects; with them, any red flag or data dump FAILS."
