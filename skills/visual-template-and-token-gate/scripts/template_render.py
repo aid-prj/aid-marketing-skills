@@ -64,14 +64,6 @@ def build_root_css(tokens, surface_mode="standard"):
     return "\n".join(lines)
 
 
-def _free_port():
-    s = socket.socket()
-    s.bind(("127.0.0.1", 0))
-    p = s.getsockname()[1]
-    s.close()
-    return p
-
-
 class _CDP:
     def __init__(self, ws_url):
         rest = ws_url[5:]
@@ -141,23 +133,57 @@ class _CDP:
             pass
 
 
+BROWSER_STARTUP_SECONDS = 60
+
+
 def render_and_measure_dom(chrome_bin, html_path, width, height, out_png):
-    port = _free_port()
+    # Objective: every render starts an independent browser and waits for its page,
+    # including on a slow runner. The browser chooses its own debugging port.
+    profile_dir = tempfile.mkdtemp(prefix="template-render-")
+    try:
+        with tempfile.TemporaryFile() as log:
+            return _render_with_profile(chrome_bin, html_path, width, height, out_png, profile_dir, log)
+    finally:
+        shutil.rmtree(profile_dir, ignore_errors=True)
+
+
+def _render_with_profile(chrome_bin, html_path, width, height, out_png, profile_dir, log):
     proc = subprocess.Popen([
         chrome_bin, "--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage",
-        f"--remote-debugging-port={port}", f"--window-size={width},{height}", "about:blank"
-    ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        "--no-first-run", "--no-default-browser-check", "--disable-background-networking",
+        f"--user-data-dir={profile_dir}", "--remote-debugging-port=0",
+        f"--window-size={width},{height}", "about:blank"
+    ], stdout=subprocess.DEVNULL, stderr=log)
     try:
-        targets = None
-        for _ in range(40):
+        pages = []
+        deadline = time.monotonic() + BROWSER_STARTUP_SECONDS
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+        port_file = os.path.join(profile_dir, "DevToolsActivePort")
+        while time.monotonic() < deadline:
+            if proc.poll() is not None:
+                break
             try:
-                with urllib.request.urlopen(f"http://127.0.0.1:{port}/json", timeout=2) as r:
+                with open(port_file, encoding="utf-8") as f:
+                    port = int(f.readline().strip())
+                remaining = max(0.1, min(2.0, deadline - time.monotonic()))
+                with opener.open(f"http://127.0.0.1:{port}/json", timeout=remaining) as r:
                     targets = json.loads(r.read().decode())
-                if targets:
+                if isinstance(targets, list):
+                    pages = [t["webSocketDebuggerUrl"] for t in targets
+                             if isinstance(t, dict) and t.get("type") == "page" and t.get("webSocketDebuggerUrl")]
+                if pages:
                     break
             except Exception:
-                time.sleep(0.2)
-        ws_url = [t["webSocketDebuggerUrl"] for t in targets if t.get("type") == "page"][0]
+                pass
+            time.sleep(0.2)
+        if not pages:
+            log.seek(0)
+            detail = log.read().decode("utf-8", "replace").strip()[-2000:]
+            status = proc.poll()
+            reason = (f"browser exited with code {status}" if status is not None
+                      else f"browser did not provide a page within {BROWSER_STARTUP_SECONDS} seconds")
+            raise RuntimeError("Headless browser startup failed: " + reason + (". " + detail if detail else ""))
+        ws_url = pages[0]
         cdp = _CDP(ws_url)
         cdp.call("Page.enable")
         cdp.call("Emulation.setDeviceMetricsOverride", {
