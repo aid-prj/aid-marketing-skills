@@ -7,7 +7,7 @@ description: "Estimate an effect by comparing before and after in a changed grou
 # Difference-in-Differences
 
 ## F1 Header block
-Canonical slug: difference-in-differences | Framework: Difference-in-Differences, including staggered DiD | Author credit: Card and Krueger; Goodman-Bacon; Callaway and Sant'Anna; Sun and Abraham, in the exact credit line at F3 | Skill version: v0.1.4 | Master: difference-in-differences Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: difference-in-differences | Framework: Difference-in-Differences, including staggered DiD | Author credit: Card and Krueger; Goodman-Bacon; Callaway and Sant'Anna; Sun and Abraham, in the exact credit line at F3 | Skill version: v0.1.8 | Master: difference-in-differences Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field DiD design, estimator selection, and claim, hold, or reject decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence steps.
 
 ## F2 Source pin
