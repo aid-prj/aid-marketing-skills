@@ -1,6 +1,6 @@
 # Changelog: brand-holotype
 
-Current version: 1.21.5 (frontmatter).
+Current version: 1.21.6 (frontmatter).
 
 ## Version history moved from the description (2026-12-29)
 
