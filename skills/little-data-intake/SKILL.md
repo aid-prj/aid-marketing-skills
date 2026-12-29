@@ -7,7 +7,7 @@ description: "Collect a minimum fact sheet for a small business from free source
 # Little-Data Intake
 
 ## F1 Header block
-Canonical slug: little-data-intake | Framework: Little-Data Intake | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: little-data-intake Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: little-data-intake | Framework: Little-Data Intake | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: little-data-intake Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a minimum fact sheet for one business, gathered from free sources, specified at F3. The Master limits the procedure to intake: it feeds a run and does not close one, and it is not a measurement skill (measurement is little-data-intake, kept out by name at F5). The plain explanation block inside F3 is a chartered explanatory layer: it sits in a separate bounded container after Field 8, it is not the Master's procedure content, nothing in it is presented as the Master's content, it does not distort the fields, and its next steps stay inside the Master's scope as observations and gathering steps only. There is no other addition layer in this skill. The whole procedure is AID original; nothing in this skill presents any part of it as an external author's work.
 
 ## F2 Source pin and evidence discipline
