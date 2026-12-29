@@ -2649,6 +2649,60 @@ def _calibration_lines(entries):
     return lines
 
 
+def _looks_like_control_flag(key):
+    k = unicodedata.normalize("NFKC", str(key))
+    k = "".join(ch for ch in k if unicodedata.category(ch) != "Cf")
+    folded = k.casefold()
+    compact = "".join(ch for ch in folded if ch.isalnum())
+    if any(t in compact for t in ("control", "ctrl", "contrl", "kontol", "kontrol", "calibrat", "対照", "コントロール", "校正")):
+        return True
+    return bool(re.search(r"(^|[^a-z])ctl", folded) or re.fullmatch(r"(is|as|use|has)?ctl(item|flag)?", compact))
+
+
+def control_flag_errors(data):
+    """Reject every control declaration outside the documented schema.
+
+    Objective: a control item can never be laundered through a misspelt flag key or a non-boolean flag.
+    Shared by the checker and the renderer.
+    """
+    errors = []
+
+    def add(where):
+        msg = (f"CONTROL_FLAG_INVALID: {where}; declare a control only with the key control "
+               f"and the boolean value true or false")
+        if msg not in errors:
+            errors.append(msg)
+
+    def walk(v, where):
+        if isinstance(v, list):
+            for i, child in enumerate(v):
+                walk(child, f"{where}[{i}]")
+        elif isinstance(v, dict):
+            for key, child in v.items():
+                here = f"{where}.{key}"
+                if key == "control":
+                    if not isinstance(child, bool):
+                        add(f"{here} has a non-boolean value {child!r}")
+                elif key in CONTROL_DEDICATED_LISTS:
+                    if not isinstance(child, list):
+                        add(f"{here} must be a list of items marked control: true")
+                    else:
+                        for i, item in enumerate(child):
+                            if not (isinstance(item, dict) and item.get("control") is True):
+                                add(f"{here}[{i}] is not an item marked control: true")
+                elif key in ("control_id", "control_ref", "source_control_id"):
+                    pass  # Existing references to a control item, not flag declarations.
+                elif key == "_control_final_box" and _CONTROL_CONTEXT.get():
+                    pass  # Internal marker written by the outer check for nested checks.
+                elif _looks_like_control_flag(key):
+                    add(f"{here} is not an accepted control key")
+                walk(child, here)
+
+    for name, value in data.items():
+        walk(value, name)
+    return errors
+
+
 def prepare_controls(data):
     """Separate control items from active items.
 
@@ -2914,8 +2968,9 @@ def prepare_controls(data):
                     if hit:
                         final_reference_hits.append((label, i - 1, n, hit))
 
+    flag_errors = control_flag_errors(data)
     if not controls and not nested and not lock_controls:
-        return data, resolution_errors, [], set()
+        return data, flag_errors + resolution_errors, [], set()
 
     errors = []
 
@@ -3180,6 +3235,7 @@ def prepare_controls(data):
     for e in resolution_errors:
         if e not in errors:
             errors.append(e)
+    errors = flag_errors + [e for e in errors if e not in flag_errors]
     return bundle, errors, _calibration_lines(reports), final_boxes
 
 
@@ -3278,6 +3334,9 @@ def main(argv):
             print("FAIL: expected a stimuli list")
             return 1
         bad = 0
+        for e in control_flag_errors({"sheet": data}):
+            print("FAIL: " + e)
+            bad += 1
         if isinstance(data, dict):
             for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
                 if key in data and data.get(key) not in KNOWN_FORMS:

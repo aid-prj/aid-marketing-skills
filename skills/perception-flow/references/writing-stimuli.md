@@ -370,7 +370,20 @@ The block may also be a JSON list. Optional transition fields are `evidence_part
 - Record the control's blind reactions in the blind pretest, as an extra item referring to its `control_id`, or in the control item's `blind_reactions`. An individual reaction to a control can also carry `control: true` or `control_id`.
 - A control skips the form and lexicon lints, including `STIMULUS_NARRATION`, `GENERAL_CLAIM_IN_EVENT_BOX`, `COMPANY_NAME_HIDDEN`, `LEXICON_BACKSTOP`, `ADJACENT_PHRASE_REUSE` and the evidence declaration checks. It does not count toward the minimum number of candidates or mechanisms.
 - A control can never be selected or locked. Objective: a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to. Any winner, selection, lock or final box that refers to a control by id or by its text fails `CONTROL_ITEM_SELECTED`.
-- The checker and `template/render_sheet.py` share `normalise_control_text`. It applies NFKC width normalisation, normalises quotes and brackets, collapses internal whitespace, and strips leading and trailing whitespace and punctuation. Any non-control item whose normalised text equals a control's normalised text is treated as that control, as is an item whose `derived_from`, `copied_from`, `source_control_id`, `derived_from_id` or `control_ref` names a control. Matching is exact after normalisation; a genuinely different text is not a match.
+- The checker and `template/render_sheet.py` share `normalise_control_text`. It applies NFKC width normalisation, normalises quotes and brackets, collapses internal whitespace, and strips leading and trailing whitespace and punctuation. Any non-control item whose normalised text equals a control's normalised text is treated as that control, as is an item whose `derived_from`, `copied_from`, `source_control_id`, `derived_from_id` or `control_ref` names a control. Matching is exact after normalisation. Reworded text is a new candidate, not a control copy, unless it declares that it is derived from a control.
 - Every winner, selection, lock and final-box candidate id is resolved through the candidate pool to the candidate's text. If that text matches a control, the check fails `CONTROL_ITEM_SELECTED`. If the id does not resolve, the check fails `CANDIDATE_ID_UNRESOLVED`.
 - The renderer reads controls embedded in the sheet (`controls`, `control_items`, `candidates`) and reads `candidates.json`, `record.json` and `lock.json` beside the sheet when they exist. Pass `--candidates`, `--record` or `--lock` after the output path for other file names.
+
+**Accepted control schema**
+
+**Objective:** A control item can never be laundered through another flag key or a non-boolean value.
+
+| Field | Accepted value |
+|---|---|
+| `control` | The only control flag. JSON boolean `true` marks a control; `false` marks an ordinary item. Omitting it also marks an ordinary item, unless its text matches a control. |
+| `controls`, `control_items` | Lists of separate control items. Every entry must be an object with `"control": true`. |
+| `control_id`, `control_ref`, `source_control_id` | References to a control item, not flags. |
+
+Any other key that looks like a control flag, such as `is_control`, `isControl`, `control_item` or `Control`, and any `control` value that is not a boolean, such as `"True"`, `1`, `null`, a list or an object, fails `CONTROL_FLAG_INVALID` in both the checker and `template/render_sheet.py`. The check applies to candidates, winners, selections, locks, final boxes and reactions. The checker also uses the internal marker `_control_final_box` between its own stages; input files must not supply it.
+
 - Control reactions never count toward box floors or agreement. Its blind reactions are reported in a separate `panel calibration:` section.
