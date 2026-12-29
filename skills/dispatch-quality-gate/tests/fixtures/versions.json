@@ -1,0 +1,13 @@
+{
+  "aid-marketing-skills": {
+    "foundation-order-gate": "1.0.1",
+    "stac-objective-setting": "1.0.0",
+    "research-skills-before-iterating-output": "1.0.1",
+    "reuse-freshness-gate": "1.0.0",
+    "output-score-ledger": "1.0.2",
+    "headers-thumbnails-social-cards": null
+  },
+  "project-overlay-skills": {
+    "example-voice-overlay": "0.8.1"
+  }
+}

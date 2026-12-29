@@ -8,12 +8,12 @@ description: "Plan and shape native Japanese SEO articles around verified Japane
 # SEO Writing, Search Intent and On-Page (Native Japanese)
 
 ## F1 Header block
-Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `seo-writing-je` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID native Japanese SEO writing and search-intent method built to close the Chain 6 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit, grounded in Google Search Central's helpful-content / E-E-A-T principles [A] and AID's held-demand-record discipline [AID].
-- Evidence labels: [A] Google Search Central people-first content and E-E-A-T guidance; [SUPPLIED] held Japanese search-demand records (e.g., any held keyword-demand export, search-console export, or corporate keyword pass with exact date), observed Japanese SERP snapshots, and verified article facts; [AID] door-routing and C6 handoff rules.
+- Basis: [Local] the library native Japanese SEO writing and search-intent method built to close the Chain 6 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit, grounded in Google Search Central's helpful-content / E-E-A-T principles [A] and the library's held-demand-record discipline [Local].
+- Evidence labels: [A] Google Search Central people-first content and E-E-A-T guidance; [SUPPLIED] held Japanese search-demand records (e.g., any held keyword-demand export, search-console export, or corporate keyword pass with exact date), observed Japanese SERP snapshots, and verified article facts; [Local] door-routing and C6 handoff rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. No monthly search volume, difficulty score, competition metric, or ranking forecast may ever be estimated from memory or fabricated. A volume of `0` is written only when a held record explicitly measured that exact Japanese query at zero.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -60,7 +60,7 @@ Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
   5. **`publishing-qa`** (release decision)
 
 Credit line, written exactly as the last line of the framework output:
-出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はAIDの独自メソッドです。
+出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -101,7 +101,7 @@ Verify F3, F4 (SJ1 to SJ7), F5, F6, F8, and D1 to D6 before release. Record gate
 - T3 (Unmeasured query): writer supplies a Japanese term absent from the held ledger -> Field 1 writes `not supplied`, zero volume guessed.
 
 ## F11 No leakage
-Internal tags (`[A]`, `[SUPPLIED]`, `[AID]`), skill IDs (`seo-writing-ja`), and check codes (SJ1 to SJ7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
+Internal tags (`[A]`, `[SUPPLIED]`, `[Local]`), skill IDs (`seo-writing-ja`), and check codes (SJ1 to SJ7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
 
 ## F12 Custody
 Every change is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized.
@@ -130,7 +130,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 **Template status:** No pre-built slide template exists for `seo-writing-ja` (native Japanese SEO search-intent and on-page summary card). Optionally, when image rendering is available, render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
 3. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -138,7 +138,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

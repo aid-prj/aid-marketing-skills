@@ -12,7 +12,7 @@ Basis, on the skill's face: SECONDARY, cross-checked. No primary text of the aut
 Scope statement, on the skill's face: this skill produces only the Master's own output, a customer strategy for one brand: an honestly built 9 segment distribution, a focus segment and movement goal read from it, a segment level WHO, N1 records of real named individuals, a WHAT stated as benefit and uniqueness with product and communication idea hypotheses traced to those records, a quantitative check, and a movement measure. It does not design media, copy, price, or product specifications; it never concludes anything about a whole market from one person; it never fills a segment or a person in by imagination. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the measurements, interviews, and checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: secondary basis as recorded in source-gate-v2.md: [P] M-Force株式会社 official 9segs feature page (mforce.jp/feature/), read in full 2026-12-20; [P] publisher descriptions of 『ビジネスの結果が変わるN1分析』 (日本経済新聞出版) including its definition and point list; [Secondary] 日経クロストレンド 2021-06-08 on 9segs and the 9 segment construction; [Secondary] published summaries of 『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』 (翔泳社, 2019, ISBN 9784798160078) including its table of contents; [Secondary] 日経クロストレンド special lecture report on N1 analysis. Evidence labels: [A] a pinned primary (none is held in this line, and the label is never used for framework content), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No split threshold, share target, or effect size is supplied by the sources, and no run states one; figures in a run come only from the case facts.
+Pin: secondary basis as recorded in source-gate-v2.md: [P] M-Force株式会社 official 9segs feature page (mforce.jp/feature/), read in full 2026-12-20; [P] publisher descriptions of 『ビジネスの結果が変わるN1分析』 (日本経済新聞出版) including its definition and point list; [Secondary] 日経クロストレンド 2021-06-08 on 9segs and the 9 segment construction; [Secondary] published summaries of 『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』 (翔泳社, 2019, ISBN 9784798160078) including its table of contents; [Secondary] 日経クロストレンド special lecture report on N1 analysis. Evidence labels: [A] a pinned primary (none is held in this line, and the label is never used for framework content), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No split threshold, share target, or effect size is supplied by the sources, and no run states one; figures in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **M-For
 9. 動きの測り方：狙うセグメント間の移動を測る指標、比べる相手（前回または競合）、次に測る日を書く。販売促進の動き（買う段階の前進）と、ブランドの動き（選好の上昇）とを分けて書く。
 10. やらないこと：この分析で扱わないものを名前で挙げる（例：媒体や広告文の設計、価格の決定、一人の話だけで市場全体を断定すること）。
 11. 出典行：最後に次の行をそのまま置く。
-出典：西口一希『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』（翔泳社、2019年）とM-Force株式会社の9segs公開資料に基づく二次資料の要約。著者の原文そのものではない。AID
+出典：西口一希『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』（翔泳社、2019年）とM-Force株式会社の9segs公開資料に基づく二次資料の要約。著者の原文そのものではない。ライブラリ
 <!-- END OUTPUT SPEC -->
 The eleven items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -91,14 +91,14 @@ Fix the brand, category, market scope, data period, and competitor. Build the 5 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `nine-segments-and-n1-analysis` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Nine segments and N1 analysis / 9セグマップとN1分析
 - **Subject:** Know your customers
 - **Core question:** Which group of customers should we go after next?
@@ -107,7 +107,7 @@ A run of `nine-segments-and-n1-analysis` is **NOT complete** until the filled fr
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -115,7 +115,7 @@ A run of `nine-segments-and-n1-analysis` is **NOT complete** until the filled fr
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -162,15 +162,15 @@ Source: nine-segments-and-n1-analysis Master v1.0.docx (Drive ID `1cU6f2BsF35P5G
 14.0 Author's intended job [P; Secondary]: the method exists so a brand's growth strategy is built from the customer side: see the whole customer set honestly in 9 segments, choose where growth will come from, and find, in one real person's strong moment, the value that would move them, then prove its scale before betting the brand on it. An output fails fatally if its map is guessed, if its N1 is invented, or if a reader could take one person's story as market proof.
 14.1 Fidelity checklist (each item fatal if marked F). All items SECONDARY.
 F-a. The 5 base layers are defined by awareness, purchase experience, and purchase frequency, and the 9 segments arise only by splitting each layer except 未認知 by next purchase intention into 積極 and 消極. [Secondary] (F)
-F-b. All 9 segments are carried in the distribution, each measured with its evidence stated, or honestly marked 未測定. [Secondary; AID evidence discipline] (F)
+F-b. All 9 segments are carried in the distribution, each measured with its evidence stated, or honestly marked 未測定. [Secondary; the library evidence discipline] (F)
 F-c. The focus segment and movement goal are derived from the distribution's problem and opportunity reading, not from size alone and not before the map. [P; Secondary] (F)
 F-d. WHO is written at segment level and is never mixed with the N1 person's own story. [P] (F)
 F-e. Every N1 is a real, named person in a named segment, interviewed with 4W1H digging, with the strong moment and the change recorded, and outliers kept. [P] (F)
 F-f. The WHAT (benefit and uniqueness) and both idea hypotheses trace to named lines of N1 records, and are labelled 仮説. [P] (F)
 F-g. The quantitative check (method, segment, timing) is set, and no idea is presented as settled before it. [Secondary] (F)
 F-h. The movement measure uses the same definitions and split rule as the first map, and separates the purchase direction from the intention direction. [P; Secondary] (F)
-F-i. No figure, threshold, or effect appears that the case data does not supply. [AID evidence discipline] (F)
-F-j. The credit line closes the framework output, character exact, carrying the secondary basis statement. [AID]
+F-i. No figure, threshold, or effect appears that the case data does not supply. [Local: evidence discipline] (F)
+F-j. The credit line closes the framework output, character exact, carrying the secondary basis statement. [Local]
 14.2 Answer key: the documented application in the sources is the cotta distribution reading in section 5, Case 1 [C, Secondary]: input, a customer distribution for a baking supplies mail order brand; author's side output as reported, a large ⑦積極認知・未購買顧客 layer identified as the growth opportunity. No worked example with a full input and output pair beyond this is supplied in the sources read; NONE SUPPLIED beyond Case 1.
 14.3 Planted errors (one typical error each, applied to a known-good output):
 P1. The 9 cells are filled with estimated shares so the map looks complete. (Breaks F-b and F-i.)
@@ -182,7 +182,7 @@ P5. The second measurement uses a different intention question, and the differen
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -199,5 +199,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

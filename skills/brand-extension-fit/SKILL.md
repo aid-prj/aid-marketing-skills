@@ -16,7 +16,7 @@ description: "Evaluate one proposed brand extension with Aaker and Keller's fit 
 
 ## F2 Source pin and evidence discipline
 - Pin: Aaker, David A. and Keller, Kevin Lane Keller, "Consumer Evaluations of Brand Extensions", Journal of Marketing, Vol. 54, No. 1 (January 1990), pp. 27-41, held as the JSTOR scan (stable URL https://www.jstor.org/stable/1252171), PDF 818,291 bytes, journal pages 27 to 41 in full, readable text layer read in full on 2026-12-20. Local custody: aaker-keller-1990.pdf and aaker-keller-1990.txt in this lane's work folder.
-- Evidence labels: [A] held primary, with the paper's printed page as locator; [AID] local safeguard or output apparatus. Absent evidence is written "not supplied", never filled in.
+- Evidence labels: [A] held primary, with the paper's printed page as locator; [Local] local safeguard or output apparatus. Absent evidence is written "not supplied", never filled in.
 - HOLD, binding on every run: the Table 4 regression weights are never used to score a case; the extension's effect back on the original brand is never stated as a finding (an open question in the paper); prototypicality is never used as a measure. No author verbatim wording is claimed beyond the short quotes in the Master's section 14.
 
 ## Required Evidence Inputs
@@ -99,28 +99,28 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] Before running F3 on an informal small-business request (e.g. a solo shop owner asking on a phone whether to launch a second product line), collect up to four plain facts in one short turn. If any fact is missing, mark it 「未確認（not supplied）」 and continue without blocking the owner:
+[Local] Before running F3 on an informal small-business request (e.g. a solo shop owner asking on a phone whether to launch a second product line), collect up to four plain facts in one short turn. If any fact is missing, mark it 「未確認（not supplied）」 and continue without blocking the owner:
 1. 元の店・商品（original brand & product class）：いま一番知られている主力商品は何か。
 2. 出したい新商品（proposed extension class）：新しく出したい商品・サービスは何か。
 3. 届けたい相手（target customer）：いまの常連か、別の客層か。
 4. いまのお客さんの印象（current associations & perceived quality）：よく言われる良い点・気になる点（レビューや店頭の声で可。調査データがなければ「未確認」と明記する）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] Solo owners rarely hold formal consumer survey scores for QUALITY, fit, or concrete/abstract associations. Never invent customer perceptions or 1-to-7 ratings. Mark every unmeasured consumer belief as 「未確認（not supplied）」, keep the evaluation provisional, and close the plain-explanation block with a 5-customer quick check (e.g. asking 5 regulars at the counter what feels natural or odd about the new product before ordering stock).
+[Local] Solo owners rarely hold formal consumer survey scores for QUALITY, fit, or concrete/abstract associations. Never invent customer perceptions or 1-to-7 ratings. Mark every unmeasured consumer belief as 「未確認（not supplied）」, keep the evaluation provisional, and close the plain-explanation block with a 5-customer quick check (e.g. asking 5 regulars at the counter what feels natural or odd about the new product before ordering stock).
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) and header version to v0.1.4, added a 4-question Solo-Owner Minimum Intake so informal shop requests do not stall at item 1, and added an explicit Unverified & Honesty Gate forbidding invented consumer survey ratings while routing gaps to a 5-customer check. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `brand-extension-fit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Brand extension fit / ブランド拡張の相性
 - **Subject:** Brand
 - **Core question:** Will people accept a new product with our name on it?
@@ -129,7 +129,7 @@ A run of `brand-extension-fit` is **NOT complete** until the filled framework te
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -137,7 +137,7 @@ A run of `brand-extension-fit` is **NOT complete** until the filled framework te
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

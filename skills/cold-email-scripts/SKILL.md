@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Row 6, writin
 
 - FW ID: SK-EX-COLD-EMAIL
 - Framework name: Cold Email Scripts: Five Questions, Eight Steps, Ten-Point Check, Offer-First Testing. Japanese working name: コールドメール脚本の書き方.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are two practitioners' X publications, held as candidate blocks in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -84,7 +84,7 @@ Field 8. Testing record (the source's testing order). The offers under test, 3 t
 Field 9. Hold and open line. Every question failed or not supplied (Field 1), every gap in the offer or proof (Field 3), the checklist score where the run closed under the pass line (Field 6), the run's email shape and ceiling (Field 5), and every source limit the run touched (F2). The run is marked by its furthest completed stage (for example: run stands at Field 6, script written, checklist 7 of 10, revision owed).
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-COLD-EMAIL コールドメール脚本の書き方」v0.2、2026-12-21。土台はXの実務記事・投稿2件（Will @bretonwill、2026-12-13、保存434件／Eric Nowoslawski @ENowoslawski、2026-11-25、保存272件）であり、外部の著者の理論ではない。手順は出典の順序のままに記し、追加は[AID]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「SK-EX-COLD-EMAIL コールドメール脚本の書き方」v0.2、2026-12-21。土台はXの実務記事・投稿2件（Will @bretonwill、2026-12-13、保存434件／Eric Nowoslawski @ENowoslawski、2026-11-25、保存272件）であり、外部の著者の理論ではない。手順は出典の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

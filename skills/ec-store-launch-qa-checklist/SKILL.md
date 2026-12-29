@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selli
 
 - FW ID: SK-EX-EC-LAUNCH
 - Framework name: 7-Stage EC Store Launch & QA Checklist. Japanese working name: 小さなEC店舗の開店7段階チェック.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -68,7 +68,7 @@ Field 7. Stage 7 record (QA before launch). The real test order placed or not pl
 Field 8. Hold and open line. Every stage or item not performed, and the run's state. No sale, sales timing, or result is promised anywhere in the record; the source's framing figures (about 40 minutes, a first sale) never appear as the reader's expectation.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-EC-LAUNCH 小さなEC店舗の開店7段階チェック」v0.1、2026-12-21。土台はXの実務投稿1件（Frogify @0xFrogify、2026-11-27、保存979件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「SK-EX-EC-LAUNCH 小さなEC店舗の開店7段階チェック」v0.1、2026-12-21。土台はXの実務投稿1件（Frogify @0xFrogify、2026-11-27、保存979件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -85,7 +85,7 @@ Promising a sale, a first sale, a sales timeline, or a launch duration (includin
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no merged step from any other entry. The per-stage performed or not-applicable recording is the discovery record's caution carried as record form, labelled as such at F2; it adds no technique, since the seven stages and their contents are exactly the source's. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field and no merged step from any other entry. The per-stage performed or not-applicable recording is the discovery record's caution carried as record form, labelled as such at F2; it adds no technique, since the seven stages and their contents are exactly the source's. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

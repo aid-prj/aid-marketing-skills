@@ -1,13 +1,13 @@
 ---
 name: cta-achievement-reader-test
-version: "1.0.2"
+version: "1.0.3"
 description: "Universal post-draft conversion gate. Runs 10 distinct, time-poor, skeptical variations of the Target Reader from the brand's Brand Holotype Model through a finished deliverable cold, and records a binary verdict per reader: ACHIEVED (would execute the locked Target CTA right now) or NOT_ACHIEVED (bounces, skims past, saves for later, or postpones). PASS requires at least 9 of 10 ACHIEVED (90% or more). On FAIL it outputs a Root-Cause Friction Map that traces each failure to the upstream process or skill gap and requires revision and a fresh cold re-test. Halts with HOLD: Research Required when the Target Reader or the locked Target CTA is missing. Layer 0 universal meta-process: strictly project-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
 ## F1 Header block
-Skill slug: cta-achievement-reader-test | Skill: CTA Achievement Reader Test (10-Persona Binary Conversion Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, before release or pre-stage, whether a finished deliverable actually moves its Target Reader to execute one locked Target CTA, for any brand, any channel, and any deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other).
+Skill slug: cta-achievement-reader-test | Skill: CTA Achievement Reader Test (10-Persona Binary Conversion Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, before release or pre-stage, whether a finished deliverable actually moves its Target Reader to execute one locked Target CTA, for any brand, any channel, and any deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other).
 Scope statement: this skill produces only the CTA Achievement Test Record at F3: a scorecard header, a 10-persona verdict table, and, on FAIL, a Root-Cause Friction Map with an upstream revision and re-test directive. It tests the finished draft against the locked Target CTA produced upstream by `deliverable-objective-and-cta-definition`. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Deliverable Draft, Target CTA, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. It does not rewrite the draft, and it does not replace fact checking, disclosure review, or owner approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -98,7 +98,7 @@ STOP: FAIL: CTA Achievement Below 90%
 PASS: <next QA gate, for example output-quality-reader-simulator-ja where applicable, then publishing-qa>
 ```
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ### Objective anchor, score ledger, and research refresh (v1.0.1)
@@ -109,6 +109,7 @@ Credit: AID
 - **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record the CTA result as the reader-test result; if no 30-point score exists for the output, leave the dimension columns blank rather than inventing scores.
 - **Objective-derived scoring (v1.0.2):** Objective: the score is derived from the objective locked before drafting, so it cannot be argued after seeing the draft. Use the objective and pass criteria locked before drafting; do not rewrite them after seeing the draft. Read each dimension as observable reader evidence tied to that objective, meaning what the Target Reader would understand, believe, or do, not a vague adjective such as "clear" or "engaging", and use anchored levels, at least for 3, 4, and 5, written for this objective. Quote, for each dimension score, the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence counts as 0 for that dimension.
 - **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+- **Requires STAC objective (v1.0.3):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 | # | Check | Pass condition |
@@ -143,7 +144,7 @@ Only the CTA Achievement Test Record at F3, in the F8 order. No extra personas, 
 - D6: Embedding a brand name, tagline, vendor or model name, internal path, em dash, or horizontal bar.
 
 ## F8 Reader layers
-Order: (1) 3-line plain summary with the scorecard (at most 2 numbers beyond the score), (2) the CTA Achievement Test Record, ending with `Credit: AID`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the reviser. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain summary with the scorecard (at most 2 numbers beyond the score), (2) the CTA Achievement Test Record, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the reviser. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
@@ -159,7 +160,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the verdict labels, the scorecard, and the `HOLD: Research Required` and `STOP: FAIL: CTA Achievement Below 90%` verdicts.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills` at `skills/cta-achievement-reader-test/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/cta-achievement-reader-test/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. If the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed, return `HOLD: Research Required` and stop.
@@ -205,6 +206,7 @@ Directive: `STOP: FAIL: CTA Achievement Below 90%`. Return to the named upstream
 
 ## Changelog
 - v1.0.2 (2026-12-29): Added objective-derived scoring: criteria locked before drafting, dimensions as observable reader evidence with anchored levels, quoted evidence for each score, and a dimension score with no quoted evidence counts as 0.
+- v1.0.3 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before scoring: the objective in STAC form and the rubric derived from it and locked before drafting; every score cites reader evidence, and no evidence means 0. Release floor unchanged.
 - v1.0.1 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
 - v1.0.0 (2026-12-29): Initial release of the 10-persona binary CTA achievement gate with a hard bar of at least 9 of 10 `ACHIEVED` (90% or more), Root-Cause Friction Map, and upstream revision and re-test loop, paired with `deliverable-objective-and-cta-definition`.
 

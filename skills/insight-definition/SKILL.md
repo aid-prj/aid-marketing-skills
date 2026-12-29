@@ -8,12 +8,12 @@ description: "Explain why people keep behaving in a certain way through tension,
 # Insight definition (tension, friction, contradiction)
 
 ## F1 Header block
-FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：AID) | Skill version: v0.1.3 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：ライブラリ管理者) | Skill version: v0.1.3 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A] held primary. The method's name, group, and question are held in Methods Index row TT-08; the definition of insight is held in 08_Marketing_Foundation.md section 2, final paragraph, bounded by its section 1 discipline. Row TT-08 carries no Notes text and names no original file; that gap is recorded in the lane's source-gate.md and on the Master's face, and no rule in this skill rests on text that is not held.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an explanation of one continuing behaviour: the material separated into observed fact, interpretation, and unconfirmed; the seven elements examined in order; the three questions answered; an insight statement or competing hypotheses at their true strength; the rejected readings; and the next material to gather. It does not write empathy copy, does not state how common a motive is, does not invent a pre-purchase problem, and does not decide a strategy, product, price, or campaign; those are later acts outside this skill. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and material gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Methods Index row TT-08, and 08_Marketing_Foundation.md sections 1 and 2 in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [AID] AID design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. A claim whose support cannot be named is not an observed fact. One person's words support that person only. The business's own claim supports only what the business says, never what customers in general feel.
+Pin: Methods Index row TT-08, and 08_Marketing_Foundation.md sections 1 and 2 in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [Local] the library design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. A claim whose support cannot be named is not an observed fact. One person's words support that person only. The business's own claim supports only what the business says, never what customers in general feel.
 
 ## Required Evidence Inputs
 
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Insig
 8. 次に確かめること：インサイト文を確かめる、または崩すために、次に集める材料や観察を書く。施策や商品の決定はここでは書かない。
 9. やらないこと：この方法で扱わないものを名前で挙げる（例：共感文の作成、動機の割合や順位の主張、購入直前の困りごとの発明、施策そのものの決定）。
 10. 出典行：最後に次の行をそのまま置く。
-出典：Methods Index TT-08「インサイトの定義（緊張・摩擦・矛盾）」。定義の本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節による。作成：AID。
+出典：Methods Index TT-08「インサイトの定義（緊張・摩擦・矛盾）」。定義の本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節による。作成：ライブラリ管理者。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -89,20 +89,20 @@ Name the continuing behaviour in one sentence (a repeated choice or a maintained
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `insight-definition` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

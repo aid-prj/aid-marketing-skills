@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Competitor Top-Ad and Customer-Quote Creative Research Prompt. Japanese working name: 競合の勝ち広告とお客様の声 調べプロンプト.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1.1 DRAFT (2026-12-28; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
 - Last checked against sources: 2026-12-21.
@@ -72,7 +72,7 @@ Field 6. Creative ideas record. The 3 creative ideas as returned, each tied to t
 Field 7. Link review record (source step 3). Every source link in Fields 3 and 5, marked reviewed (opened by the reader or the operating seat) or not reviewed. The record never marks a link reviewed that was not opened.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 競合の勝ち広告とお客様の声 調べプロンプト」v0.1、2026-12-21。土台はXの実務投稿1件（Robin Delta @heyrobinai、2026-12-03、保存154件）であり、外部の著者の理論ではない。プロンプトは投稿の文のままに記した。このスキルは調査だけを行い、アカウントの変更も有料の収集もしない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 競合の勝ち広告とお客様の声 調べプロンプト」v0.1、2026-12-21。土台はXの実務投稿1件（Robin Delta @heyrobinai、2026-12-03、保存154件）であり、外部の著者の理論ではない。プロンプトは投稿の文のままに記した。このスキルは調査だけを行い、アカウントの変更も有料の収集もしない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -120,7 +120,7 @@ New version beside old, never shorter. This draft is local only; independent che
 
 ## Added step 2026-12-28 (v0.1.1): look at rivals' ads in free public ad libraries
 
-[AID] One step added after the source's sequence, from the sorted daily research of 28 December 2026 (item U4). It does not change the source's prompt, which stays character for character, and it adds no paid tool.
+[Local] One step added after the source's sequence, from the sorted daily research of 28 December 2026 (item U4). It does not change the source's prompt, which stays character for character, and it adds no paid tool.
 
 For each rival the reader names, look the rival's ads up in the free public ad libraries, and write down what the library itself shows:
 

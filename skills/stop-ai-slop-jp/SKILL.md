@@ -16,18 +16,18 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ## F2 Source pin and evidence discipline
 
 - Pin: Daichi Nagashima, stop-ai-slop-jp, public GitHub repository iKora128/stop-ai-slop-jp, MIT licence, pinned revision e09d32796f253a62693885757cea484c275d06f2 (2026-06-11), held and read in full locally (SKILL.md, README.md, references/structures.md, references/phrases.md, references/examples.md).
-- Evidence labels: [A] verified author statement, [C] source's case, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Every sourced rule carries its file and section locator.
+- Evidence labels: [A] verified author statement, [C] source's case, [I] interpretation, [P] named practitioner or secondary material, [Local] local design choice. Every sourced rule carries its file and section locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in. The writer's stance, experience, and facts are never invented; a gap is marked 【要確認：書き手の判断】.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Table=Output specification | Field=判定 | Type=5軸（立場、リズム、主体性、具体性、削減）の各1から10点、合計、35/50未満は書き直しの判定 | Allowed unknowns=採点できない軸は「材料なし」と書き、合計は出さない | Dependencies=下書き全文とクイックチェックの結果 | Next decision=出す、直す、書き直すのどれかを決める
-[AID] Table=Output specification | Field=指摘リスト | Type=指摘ごとに、問題箇所の引用、分類（立場、主体、構造、語彙、記号のどれか）、なぜ臭いか、直し方。並びは修正の優先順位（立場、主体、構造、語彙、記号）の順 | Allowed unknowns=書き手の立場や体験が下書きにない箇所は、直し方を「書き手が決める」とし、立場を作らない | Dependencies=コアルールAからCとクイックチェック | Next decision=直す順番を決める
-[AID] Table=Output specification | Field=クイックチェック結果 | Type=クイックチェック5群（構造レベル、文・段落レベル、記号レベル、語彙レベル、強度と立場）の群ごとの、引っかかった項目名と件数 | Allowed unknowns=なし（全群を確認する） | Dependencies=SKILL.mdクイックチェック全35項目 | Next decision=指摘リストの抜けを確認する
-[AID] Table=Output specification | Field=書き換え文 | Type=意味を変えずに直した全文。書き手の立場や体験が要るのに下書きにない箇所は、作らずに【要確認：書き手の判断】と置く | Allowed unknowns=【要確認】の箇所は未確定のまま出す | Dependencies=指摘リスト | Next decision=書き手が【要確認】を埋めるか、その文を削るか決める
-[AID] Table=Output specification | Field=主な変更点 | Type=主な変更を短く列挙（3つ程度） | Allowed unknowns=なし | Dependencies=書き換え文 | Next decision=書き手が変更を受け入れるか決める
-[AID] Item=Decision trail | Value=採点と指摘は下書きの実文に結びつける。書き手の立場、体験、事実を新たに作らない。意味を変える直しは書き換え文に入れず、指摘リストの直し方に「意味が変わる直し」として分けて書く。
+[Local] Table=Output specification | Field=判定 | Type=5軸（立場、リズム、主体性、具体性、削減）の各1から10点、合計、35/50未満は書き直しの判定 | Allowed unknowns=採点できない軸は「材料なし」と書き、合計は出さない | Dependencies=下書き全文とクイックチェックの結果 | Next decision=出す、直す、書き直すのどれかを決める
+[Local] Table=Output specification | Field=指摘リスト | Type=指摘ごとに、問題箇所の引用、分類（立場、主体、構造、語彙、記号のどれか）、なぜ臭いか、直し方。並びは修正の優先順位（立場、主体、構造、語彙、記号）の順 | Allowed unknowns=書き手の立場や体験が下書きにない箇所は、直し方を「書き手が決める」とし、立場を作らない | Dependencies=コアルールAからCとクイックチェック | Next decision=直す順番を決める
+[Local] Table=Output specification | Field=クイックチェック結果 | Type=クイックチェック5群（構造レベル、文・段落レベル、記号レベル、語彙レベル、強度と立場）の群ごとの、引っかかった項目名と件数 | Allowed unknowns=なし（全群を確認する） | Dependencies=SKILL.mdクイックチェック全35項目 | Next decision=指摘リストの抜けを確認する
+[Local] Table=Output specification | Field=書き換え文 | Type=意味を変えずに直した全文。書き手の立場や体験が要るのに下書きにない箇所は、作らずに【要確認：書き手の判断】と置く | Allowed unknowns=【要確認】の箇所は未確定のまま出す | Dependencies=指摘リスト | Next decision=書き手が【要確認】を埋めるか、その文を削るか決める
+[Local] Table=Output specification | Field=主な変更点 | Type=主な変更を短く列挙（3つ程度） | Allowed unknowns=なし | Dependencies=書き換え文 | Next decision=書き手が変更を受け入れるか決める
+[Local] Item=Decision trail | Value=採点と指摘は下書きの実文に結びつける。書き手の立場、体験、事実を新たに作らない。意味を変える直しは書き換え文に入れず、指摘リストの直し方に「意味が変わる直し」として分けて書く。
 出典行：最後に次の1行をそのまま書く。
 出典：Daichi Nagashima「stop-ai-slop-jp」（GitHub公開版、MIT、2026年6月11日版）
 <!-- END OUTPUT SPEC -->
@@ -106,7 +106,7 @@ The Master's §14 fidelity test pack runs against this skill unchanged. The pack
 
 ## F11 No leakage
 
-Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, findings are classified by the primary's own five labels （立場、主体、構造、語彙、記号）, which are the framework's reader-facing vocabulary, not internal tags.
+Internal tags ([A]/[C]/[I]/[P]/[Local]), element IDs, edge IDs, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, findings are classified by the primary's own five labels （立場、主体、構造、語彙、記号）, which are the framework's reader-facing vocabulary, not internal tags.
 
 ## F12 Custody
 
@@ -127,7 +127,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] When a solo owner pastes a rough AI-assisted Japanese draft (note article, X post, email, or LP) from their phone, collect three short items before scoring and rewriting (if only raw text is pasted, infer channel/reader cautiously and mark assumptions 「未確認」):
+[Local] When a solo owner pastes a rough AI-assisted Japanese draft (note article, X post, email, or LP) from their phone, collect three short items before scoring and rewriting (if only raw text is pasted, infer channel/reader cautiously and mark assumptions 「未確認」):
 1. 直したい日本語の原稿（そのまま貼り付け）。
 2. 公開する場所（note、X、メルマガ、LP、店頭POPなど）。
 3. 読む相手と普段の話し方（例：丁寧なです・ます、親しみやすい口調、専門語は避けたい）。
@@ -146,10 +146,10 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item
 - **Default (Text-First Editorial Mode):** A run of `stop-ai-slop-jp` is **complete** once the repaired Japanese draft and findings log are delivered in copy-pasteable Japanese Markdown.
 - **Optional PNG Export:** Render a 1-page visual-summary card (`PNG`) only when requested for presentation slides and image rendering is available in the runtime. Never block editorial QA on PNG generation.
 
-**Template status:** No pre-built slide template exists for `stop-ai-slop-jp` in the AID 249-framework slide index (A text tool: the result is the repaired text). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `stop-ai-slop-jp` in the 249-framework slide index (A text tool: the result is the repaired text). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
@@ -157,7 +157,7 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -228,7 +228,7 @@ Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (source-file ID `16N4pjX2qqf
 
 14.6 Who runs it: independent verification review leg and internal QA leg, recorded with the build.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -245,7 +245,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.7 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and AID design tokens (aid_design_standards v1.2).
-- v0.1.8 (2026-12-28): Structural grey values in the AID Design Specification block aligned to aid_design_standards v1.2.
+- v0.1.7 (2026-12-28): Batch 1 class fix applied: verbatim S1-S5, verbatim Sec 14, and design tokens (aid_design_standards v1.2).
+- v0.1.8 (2026-12-28): Structural grey values in the Design Specification block aligned to aid_design_standards v1.2.
 - v0.1.9 (2026-12-28, UX-C12-04): Scrubbed named AI-provider/seat references in Sec 14.6 and version notes; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; scrubbed legacy internal codes.
 - v0.1.10 (2026-12-28, BC-R2-009): Neutralized `Drive ID` provenance locators to generic source-file ID locators.

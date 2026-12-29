@@ -2,7 +2,7 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.16"
+version: "0.2.17"
 ---
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13
@@ -12,7 +12,7 @@ version: "0.2.16"
 - FW ID: perception-flow
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.13 (2026-12-28; carried the self-contained AID Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.2.13 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
@@ -30,10 +30,10 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 ## F2 Source pin and evidence discipline
 
 - Pinned source: the Master above. Its canonical source is S1, Coup Marketing Company, パーセプションフロー・モデル概説, 2020-05-20, the official-company excerpt from 『マーケティングプロフェッショナルの視点』, held as an archived text snapshot; supporting sources are S2 (MarkeZine 39797 public preview only; the continuation is registration-restricted and not retrieved) and S3 (Repro Journal practitioner account, held in full). The author's book B1, 『The Art of Marketing マーケティングの技法』（宣伝会議， 2021), is READ IN PART: the preface, chapter 1 and §2-2 including 図表2-6 were read in full on the Kindle edition on 2026-12-20 (Master section 0; read record kindle-read-2026-12-20.md), and §2-2 and 図表2-6 govern the standard form in F3. The remainder of the book is unread; book-level fidelity beyond §2-2 and 図表2-6 is STILL HOLD, and no output rests on an unread part of the book.
-- Evidence labels: [A] the pinned canonical source; [C] an author's documented case or illustration; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this project.
+- Evidence labels: [A] the pinned canonical source; [C] an author's documented case or illustration; [I] interpretation; [P] named practitioner material; [Local] a local design choice of this project.
 - Every sourced rule carries its locator (Master section, or S1/S3 section). Evidence absent from the Master is written "not supplied", never filled in. No rule, quote, number, or case may be used that is not in the Master.
 - Quote discipline: verbatim quotes come only from the archived S1 and S3 snapshots, each with its section locator, and from the book passages transcribed in the Kindle read (Master section 0, B1), each flagged as transcribed with its locator. The independent all-quote audit (Q-ALL) is PENDING; no quote is presented as independently verified.
-- Attribution discipline: the fixed topology of eight states 1 to 8 and seven stimuli ① to ⑦ is the book's standard form （標準型， B1, §2-2 and 図表2-6), NOT an AID convention and NOT a universal prescription the author imposes on every project; the author's record holds variant counts (the 16-stage early form, the 6-stage simple form) and S1 permits project variation (Master section 0). Every output states the standard form as the book's and keeps variants and S1's 2020 labels （使用， 口コミ） visibly separate from it.
+- Attribution discipline: the fixed topology of eight states 1 to 8 and seven stimuli ① to ⑦ is the book's standard form （標準型， B1, §2-2 and 図表2-6), NOT a library convention and NOT a universal prescription the author imposes on every project; the author's record holds variant counts (the 16-stage early form, the 6-stage simple form) and S1 permits project variation (Master section 0). Every output states the standard form as the book's and keeps variants and S1's 2020 labels （使用， 口コミ） visibly separate from it.
 
 
 ### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C2-03)
@@ -43,6 +43,7 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 
 Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
+0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
 2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
 3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
@@ -58,32 +59,32 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 | [B1] Objective/scope （枠外） | the book's frame-outside fields: brand name (ID/ver.), campaign name (period), strategy; purpose, area, target population, learning purpose; the objective in marketing-role units | missing decisive objective/scope blocks release | business goal and evidence | sets plan |
 | [B1] Eight state records 1 to 8 | state name, behavior （行動 1. to 8.), perception ((a). to (h).), evidence/KPI and owner/uncertainty per state | Not assessed allowed;no invented state fact | consumer understanding | defines change endpoints |
 | [B1] Seven stimulus records ① to ⑦ | from/to states, perception change (letter to letter), between-state stimulus, media/carrier, KPI ((i). to (vii).) and owner | unsupported mechanism remains conditional | adjacent state difference | sets intervention/check |
-| [AID] Terminal State 8 advocacy | what,to whom,why,when/where/opportunity,actual behavior,channel,KPI evidence and owner | no blank terminal fields;unknown explicit | repeat/experience/motivation evidence | defines endpoint |
-| [AID] Claim/revision trail | source/date/scope,uncertainty,reversal and dependent IDs | no unsupported current claim | all records | handoff |
+| [Local] Terminal State 8 advocacy | what,to whom,why,when/where/opportunity,actual behavior,channel,KPI evidence and owner | no blank terminal fields;unknown explicit | repeat/experience/motivation evidence | defines endpoint |
+| [Local] Claim/revision trail | source/date/scope,uncertainty,reversal and dependent IDs | no unsupported current claim | all records | handoff |
 
 
 
 
 | Example | Objective/scope | Eight state records 1 to 8 | Seven stimulus records ① to ⑦ | Terminal State 8 advocacy | Claim/revision trail |
 | --- | --- | --- | --- | --- | --- |
-| [AID] Blank template | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold |
+| [Local] Blank template | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold | author does not say: supply,Not assessed or hold |
 
 
 
 
 | Example | Value |
 | --- | --- |
-| [AID] Author worked output in full | The book's chapter 1 carries the author's own worked history (the Ariel recovery; the Fabreeze launch, with 図表1-1, the early form's sixteen perceptions (a) to (p) and fifteen stimuli ① to ⑮), read in full (B1, chapter 1; read record kindle-read-2026-12-20.md). It is not in this section's record form, and no standard-form output is invented from it. This standardized output remains a project record discipline built on the book's form; source gaps and absent cells are explicit. |
-| [AID] Constructed minimal valid | Constructed Alder refill plan:target uses a competitor and has no reason to change. Objective and current evidence are explicit;purchase/trial/satisfaction/advocacy expectations and all untested fields remain conditional. Investigate the actual benefit/recognition delta before choosing a delivery channel;do not invent conversion. |
-| [AID] Constructed full valid | Constructed same teaching design:pin objective,target,period and learning purpose;map states 1 to 8 behavior and supported/desired perceptions separately. Specify stimulus ① to ⑦ deltas with a concrete message/experience,delivery rationale and measured check. Design purchase,trial and satisfaction anchors before filling the middle;keep actual use performance and expectations consistent. Terminal State 8 must define recommendation content,recipient,motive,occasion/channel,evidence/KPI,owner and uncertainty. No stimulus ⑧ or after-terminal stimulus;recipient effects require a separate journey/version. |
-| [AID] Constructed polished-invalid | Constructed:eight stage names plus an ad-platform column prove change;all exposure metrics are labeled perceptions;append a stimulus ⑧ after 発信 with no recipient/motive/behavior/KPI evidence.; failure: Chosen-media-first reasoning,missing stimulus/change definitions,proxy measurement and undefined terminal endpoint violate E1 to E16 and the standard-form contract. |
+| [Local] Author worked output in full | The book's chapter 1 carries the author's own worked history (the Ariel recovery; the Fabreeze launch, with 図表1-1, the early form's sixteen perceptions (a) to (p) and fifteen stimuli ① to ⑮), read in full (B1, chapter 1; read record kindle-read-2026-12-20.md). It is not in this section's record form, and no standard-form output is invented from it. This standardized output remains a project record discipline built on the book's form; source gaps and absent cells are explicit. |
+| [Local] Constructed minimal valid | Constructed Alder refill plan:target uses a competitor and has no reason to change. Objective and current evidence are explicit;purchase/trial/satisfaction/advocacy expectations and all untested fields remain conditional. Investigate the actual benefit/recognition delta before choosing a delivery channel;do not invent conversion. |
+| [Local] Constructed full valid | Constructed same teaching design:pin objective,target,period and learning purpose;map states 1 to 8 behavior and supported/desired perceptions separately. Specify stimulus ① to ⑦ deltas with a concrete message/experience,delivery rationale and measured check. Design purchase,trial and satisfaction anchors before filling the middle;keep actual use performance and expectations consistent. Terminal State 8 must define recommendation content,recipient,motive,occasion/channel,evidence/KPI,owner and uncertainty. No stimulus ⑧ or after-terminal stimulus;recipient effects require a separate journey/version. |
+| [Local] Constructed polished-invalid | Constructed:eight stage names plus an ad-platform column prove change;all exposure metrics are labeled perceptions;append a stimulus ⑧ after 発信 with no recipient/motive/behavior/KPI evidence.; failure: Chosen-media-first reasoning,missing stimulus/change definitions,proxy measurement and undefined terminal endpoint violate E1 to E16 and the standard-form contract. |
 
 
 
 
 | Item | Value |
 | --- | --- |
-| [AID] Decision trail | Compact output links each claim to source/locator/date/scope/uncertainty;keep reasoning and rejected alternatives separate. Candidate ideas identify what would have to be true. Not assessed fields receive no score. |
+| [Local] Decision trail | Compact output links each claim to source/locator/date/scope/uncertainty;keep reasoning and rejected alternatives separate. Candidate ideas identify what would have to be true. Not assessed fields receive no score. |
 
 
 
@@ -117,7 +118,7 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 
 | Terminal contract ID | Behavior | Content | Recipient | Motive | Opportunity/trigger | Context/time | Channel | KPI | Evidence | Owner | Reversal | Outgoing transition/stimulus | Recipient effect | Attribution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [AID] State 8-END | actual recommendation/dissemination （発信）;define voluntary advocacy;retain negative/absent observed speech | what truthful benefit/experience communicated;observed or desired distinction | to whom/relevant audience;unknown explicit | why actor communicates;actual evidence or labeled hypothesis | what/when makes recommendation possible;not invented event | occasion,window,place/social situation/eligibility | advocate-to-recipient expression channel;not a new after-terminal stimulus | actual advocacy construct/metric,unit/denominator,sample/window,method/source,target if justified;repeat/delivery alone insufficient | claim/source/locator/date/scope/confidence;unknowns Not assessed | responsible endpoint evidence/revision role;assign or Not assessed | observation invalidating claimed advocacy,motive or opportunity | not applicable: terminal,no ⑧,no after-terminal stimulus | separate recipient journey/version if required;not automatically appended. The book records that 発信 (posts and word of mouth by highly satisfied users) becomes other consumers' stimuli (B1,§2-2);those effects are scoped in the recipients' own flow,not appended here | AID endpoint completeness rule applied to the book's terminal state 発信；not claimed verbatim Otobe template |
+| [Local] State 8-END | actual recommendation/dissemination （発信）;define voluntary advocacy;retain negative/absent observed speech | what truthful benefit/experience communicated;observed or desired distinction | to whom/relevant audience;unknown explicit | why actor communicates;actual evidence or labeled hypothesis | what/when makes recommendation possible;not invented event | occasion,window,place/social situation/eligibility | advocate-to-recipient expression channel;not a new after-terminal stimulus | actual advocacy construct/metric,unit/denominator,sample/window,method/source,target if justified;repeat/delivery alone insufficient | claim/source/locator/date/scope/confidence;unknowns Not assessed | responsible endpoint evidence/revision role;assign or Not assessed | observation invalidating claimed advocacy,motive or opportunity | not applicable: terminal,no ⑧,no after-terminal stimulus | separate recipient journey/version if required;not automatically appended. The book records that 発信 (posts and word of mouth by highly satisfied users) becomes other consumers' stimuli (B1,§2-2);those effects are scoped in the recipients' own flow,not appended here | the library endpoint completeness rule applied to the book's terminal state 発信；not claimed verbatim Otobe template |
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
 
@@ -125,15 +126,15 @@ The contrastive worked pair and the five checks below are the Master's runtime s
 
 | Example | Input | Correct application | Plausible incorrect application | Exact broken rule/edge and changed outcome | Exposure boundary |
 | --- | --- | --- | --- | --- | --- |
-| [AID] Constructed comparable input | Constructed museum membership plan adopts eight states ending in a member's recommendation;only target/objective and current evidence are known. | Define 8 state and 7 adjacent stimulus contracts conditionally;terminal recommendation includes content,recipient,motive,occasion/channel,KPI,evidence/owner;outgoing terminal stimulus explicitly N/A. | Add a stimulus ⑧ after 発信 and invent a recipient reaction as a ninth state. | E11/E12/standard form:bad plan changes scope and leaves endpoint contract unsupported;repair to 7 stimuli and keep recipient journey separate. | Teaching/runtime pair only;never use pair or variants as unseen dev smoke/fidelity or scored items. Copy this pair and five checks into eventual compact SKILL.md. |
+| [Local] Constructed comparable input | Constructed museum membership plan adopts eight states ending in a member's recommendation;only target/objective and current evidence are known. | Define 8 state and 7 adjacent stimulus contracts conditionally;terminal recommendation includes content,recipient,motive,occasion/channel,KPI,evidence/owner;outgoing terminal stimulus explicitly N/A. | Add a stimulus ⑧ after 発信 and invent a recipient reaction as a ninth state. | E11/E12/standard form:bad plan changes scope and leaves endpoint contract unsupported;repair to 7 stimuli and keep recipient journey separate. | Teaching/runtime pair only;never use pair or variants as unseen dev smoke/fidelity or scored items. Copy this pair and five checks into eventual compact SKILL.md. |
 
 | Check | Inspect | Yes earns | No/unknown action | Basis | Evidence status |
 | --- | --- | --- | --- | --- | --- |
-| [AID] B1 | Attribution/version | book standard form distinct from variant counts and from S1's 2020 labels | repair false author attribution | Part0,E13 | Safeguard only,not independent fidelity/performance proof. |
-| [AID] B2 | Topology | states 1 to 8 and stimuli ① to ⑦ only,adjacent mappings,no ⑧ | repair or separately scope/version changed graph | E11 | Safeguard only,not independent fidelity/performance proof. |
-| [AID] B3 | Delta/stimulus/carrier | recognition change,experience/message and delivery distinct | ask/rewrite before release | E2,E4,E5 | Safeguard only,not independent fidelity/performance proof. |
-| [AID] B4 | Terminal advocacy | all endpoint fields defined or Not assessed;outgoing stimulus N/A | hold incomplete endpoint;never add stimulus | E10,E12 | Safeguard only,not independent fidelity/performance proof. |
-| [AID] B5 | Evidence/metrics | source/scope and construct-valid checks,no inferred ROI or unassessed score | withdraw unsupported claim/add evidence need | E6,INV7 | Safeguard only,not independent fidelity/performance proof. |
+| [Local] B1 | Attribution/version | book standard form distinct from variant counts and from S1's 2020 labels | repair false author attribution | Part0,E13 | Safeguard only,not independent fidelity/performance proof. |
+| [Local] B2 | Topology | states 1 to 8 and stimuli ① to ⑦ only,adjacent mappings,no ⑧ | repair or separately scope/version changed graph | E11 | Safeguard only,not independent fidelity/performance proof. |
+| [Local] B3 | Delta/stimulus/carrier | recognition change,experience/message and delivery distinct | ask/rewrite before release | E2,E4,E5 | Safeguard only,not independent fidelity/performance proof. |
+| [Local] B4 | Terminal advocacy | all endpoint fields defined or Not assessed;outgoing stimulus N/A | hold incomplete endpoint;never add stimulus | E10,E12 | Safeguard only,not independent fidelity/performance proof. |
+| [Local] B5 | Evidence/metrics | source/scope and construct-valid checks,no inferred ROI or unassessed score | withdraw unsupported claim/add evidence need | E6,INV7 | Safeguard only,not independent fidelity/performance proof. |
 
 ## F5 Exclusions (named)
 
@@ -341,7 +342,7 @@ EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 per
 
 **Where it sits.** After the flow is drafted and its locked sheet is drawn (Procedure steps 1 to 8), and before any downstream step consumes the flow. Downstream steps include Stage 3 of the Brand-to-Copy Chain (`tagline`, this skill), which reads stimulus ① and the benefit proposal, and any plan, content or copy step that takes the state or stimulus records. No downstream step consumes a Perception Flow whose reality check record is missing.
 
-**Why it is here.** Owner's standing conditional, 2026-12-28: "if it works and we get a better result, put it into the skill and chain." The first run (AID Perception Flow reality check, 2026-12-28) worked: 17 claims were extracted verbatim from AID's own Perception Flow run, and the check independently reproduced the flow's own weakest seam. Observed behaviour covered the front end (State 1 friction, State 3 doubts) and stopped at the flow's middle (the three-way comparison, the dry run, judging output against the deliverable it replaces), which stayed assumption throughout. The non-maker check of that run counted 2 claims fully confirmed, 4 partly confirmed, 11 with no signal found and 0 contradicted, and recommended folding the check in with the six changes below. Changes 1 to 3 are conditions: without them the check does not enter the skill, because a gate whose counts flatter is worse than no gate.
+**Why it is here.** Owner's standing conditional, 2026-12-28: "if it works and we get a better result, put it into the skill and chain." The first run (the library Perception Flow reality check, 2026-12-28) worked: 17 claims were extracted verbatim from the library's own Perception Flow run, and the check independently reproduced the flow's own weakest seam. Observed behaviour covered the front end (State 1 friction, State 3 doubts) and stopped at the flow's middle (the three-way comparison, the dry run, judging output against the deliverable it replaces), which stayed assumption throughout. The non-maker check of that run counted 2 claims fully confirmed, 4 partly confirmed, 11 with no signal found and 0 contradicted, and recommended folding the check in with the six changes below. Changes 1 to 3 are conditions: without them the check does not enter the skill, because a gate whose counts flatter is worse than no gate.
 
 **What the step produces.** A reality check record, kept with the run's working record. It is never the deliverable, it never changes the locked sheet, and none of its verdicts or marks appears on the delivered sheet (Section T9).
 
@@ -415,6 +416,7 @@ Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the exis
 
 ## Changelog
 
+- v0.2.17 (2026-12-29): Added the upstream foundation (Brand Holotype Model) to Required Evidence Inputs, so the Perception Flow Model is not designed before the brand definition above it is locked.
 - v0.2.16 (2026-12-29): Added Canonical Living-Doc Exit Save (`pfm-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.2.12 (2026-12-28): named Step 9, Reality check, added on the owner's standing conditional of 2026-12-28 and the non-maker check of the first reality check run. Placed after the flow is drafted and its locked sheet is drawn (Procedure step 8) and before any downstream step consumes the flow; Procedure step 9 and a downstream release line under the completion condition point to it. The step carries the six required changes: part-level verdicts with the summary counting parts; single-source marking of any EXISTS verdict resting on one source; the fourth outcome WEAKENED BY SECONDARY EVIDENCE, counted separately; the aligned sheet as an input, with the gap stated on the record's face when it is not held; the Rakko ledger of record reused and named, never re-measured; and UNTESTABLE AT THIS STAGE for behaviour that cannot exist yet, excluded from the NO SIGNAL FOUND count. It also carries the first run's copy finding: stimulus ① copy is checked against the ledger's short forms. The check record is a working record and puts nothing on the delivered sheet. Locked template v1.4, its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, template-spec.md, the renderer and the renders are unchanged.
 - v0.2.11 (2026-12-28): heading of `template-spec.md` corrected from v1.3 to v1.4 (owner nit, 2026-12-28 04:43 JST). No other change; template v1.4 and its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3` unchanged.
@@ -435,27 +437,15 @@ Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the exis
 - v0.1.0 correction (2026-12-20, same build run): the first upload of this skill (Doc 1_k478nn4f6FA6KSZbuEp4h-M5au9M9dXNLUDn3Q9dRM) is superseded by the corrected upload recorded in the build record; the only change is the Master Doc ID in F1, which now points to the corrected Master upload (one quote bracket in the Master's section 3 was corrected against the S1 source). F3 and F4 are unchanged and were re-verified after the edit.
 - v0.1.0 (2026-12-20): first compiled skill for perception-flow, built from Master v1.0 (settled 2026-12-20) in the settlement run, replacing the candidate runtime v0.1-dev (9,506-byte extract, never compiled) as the runtime of record. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.2.2) differs from the settled version it amends (v0.2.1, file skill_v021_MUSE.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 18 (AID 18, of which 16 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/perception-flow-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.2.3) differs from the version it reverts (v0.2.2, file skill_v022_MUSE.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 18 (MRKTR 18, of which 16 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
----
-
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 個人事業主や小規模店舗から「SNSや広告を出しても来店につながらない」といった口頭相談を受けた場合、8段階の設計に入る前に次の4点だけを短い1往復で集める。欠けている項目は「未確認（not supplied）」と明記して進める：
+[Local] 個人事業主や小規模店舗から「SNSや広告を出しても来店につながらない」といった口頭相談を受けた場合、8段階の設計に入る前に次の4点だけを短い1往復で集める。欠けている項目は「未確認（not supplied）」と明記して進める：
 1. 対象商品・サービスと今回の目的（増やしたい行動を1つ：初回予約、リピート来店など）。
 2. いま狙う相手（具体的な生活場面と今の状態）。
 3. 現状で一番途切れていると感じる場面（知られていない、興味はあるが来ない、1回きりで終わる等）。
 4. 手元にある事実（来店数、レビュー、常連の声など。調査がなければ「未確認」と明記）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 個人オーナーが8段階すべての意識調査や確認指標データを持っていることは稀である。未測定のパーセプションや確認指標の数値を推測で作らず「未確認（not supplied）」と明記し、刺激①〜⑦の設計は仮説として提示したうえで、今週中に常連・新規3〜5人へ聞ける短い確認質問で締める。
+[Local] 個人オーナーが8段階すべての意識調査や確認指標データを持っていることは稀である。未測定のパーセプションや確認指標の数値を推測で作らず「未確認（not supplied）」と明記し、刺激①〜⑦の設計は仮説として提示したうえで、今週中に常連・新規3〜5人へ聞ける短い確認質問で締める。
 
 ---
 
@@ -465,16 +455,16 @@ Bumped title and header to v0.2.4, removed dead cross-reference to a missing met
 ---
 
 ## Version note (2026-12-27)
-- v0.2.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v0.2.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `perception-flow` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -493,4 +483,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.4, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, unchanged).
 
 ## Version note (2026-12-28)
-- v0.2.13 (2026-12-28): Carried the self-contained AID Design Specification block into SKILL.md (locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference) to complete Template Set Group B. Locked template v1.4 and all rendered files are unchanged.
+- v0.2.13 (2026-12-28): Carried the self-contained Design Specification block into SKILL.md (locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference) to complete Template Set Group B. Locked template v1.4 and all rendered files are unchanged.

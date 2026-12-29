@@ -7,7 +7,7 @@ description: "Layer 0 universal meta-process that turns past rejected drafts, fa
 # Regression Guardrail Mining
 
 ## F1 Header block
-Skill slug: regression-guardrail-mining | Skill: Regression Guardrail Mining | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic), with an optional Layer 1 brand-agnostic marketing defect catalog in the appendix | Scope: converting an archive of past rejected drafts, failed quality runs, reader or reviewer findings, and incident notes, in any domain, into verified deterministic guardrails and a tracked coverage ledger.
+Skill slug: regression-guardrail-mining | Skill: Regression Guardrail Mining | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic), with an optional Layer 1 brand-agnostic marketing defect catalog in the appendix | Scope: converting an archive of past rejected drafts, failed quality runs, reader or reviewer findings, and incident notes, in any domain, into verified deterministic guardrails and a tracked coverage ledger.
 Scope statement: this skill produces only the Regression Guardrail Mining Report and Defect-to-Guardrail Ledger at F3. It solves one problem: the same defects return across deliverables because each fix stays on the one draft that was rejected. It clusters repeat defects by root cause, proposes the simplest check for each unguarded cluster, and counts a check as a guardrail only after it has been observed failing on the real defect. It does not fix individual drafts, does not publish checks, and does not decide skill prose pruning (that is `skill-prose-ablation-and-determinism-audit`). Every project, brand, or domain specific enters only through explicit generic input slots: Defect Ledger / Review Archive, Current Guardrail Inventory, Coverage Target Bar, Workflow Stage Map, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Required Evidence Inputs
@@ -94,7 +94,7 @@ Coverage Target Bar: <value> | Verdict: MEETS_TARGET | BELOW_TARGET
 - To publishing-qa or release gate: <coverage verdict and blocking unguarded clusters>
 ```
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## Appendix: Optional Layer 1 Marketing Defect Catalog (brand-agnostic starter taxonomy)
@@ -147,7 +147,7 @@ Only the Regression Guardrail Mining Report and Defect-to-Guardrail Ledger at F3
 - D6: Embedding a brand name, tagline, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
 
 ## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Regression Guardrail Mining Report with its five sections and handoff block, ending with `Credit: AID`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the check owner. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain summary (at most 2 numbers), (2) the Regression Guardrail Mining Report with its five sections and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the check owner. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
@@ -163,7 +163,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the report field names, the ledger column names, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills` at `skills/regression-guardrail-mining/SKILL.md`. Layer 0 universal meta-process, with an optional Layer 1 brand-agnostic marketing defect catalog. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/regression-guardrail-mining/SKILL.md`. Layer 0 universal meta-process, with an optional Layer 1 brand-agnostic marketing defect catalog. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If the Defect Ledger / Review Archive is missing or has no concrete examples, return `HOLD: Research Required` and stop.

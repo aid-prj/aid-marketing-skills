@@ -7,11 +7,11 @@ description: "Design information architecture, Japanese UI localization, and can
 # Owned-Hub Information Architecture and Japanese Localization (B2B)
 
 ## F1 Header block
-Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
+Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
 Scope statement: this skill produces only the seven-field Owned-Hub Architecture and Localization Specification defined at F3. It governs page hierarchy, navigation, archive taxonomy, Japanese UI copy localization, and canonical/indexing rules so an owned hub feels like a credible native Japanese B2B publication and never cannibalizes discovery-platform search equity. It is strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS vendors, or proprietary plugins, and works on any owned-media stack. It never fabricates traffic numbers, search volumes, or live analytics.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese B2B owned-hub architecture and localization standard (2026-12-28).
+- Basis: [Local] the library Japanese B2B owned-hub architecture and localization standard (2026-12-28).
 - Evidence labels: [BRIEF] supplied brand mission, content catalog, and audience context; [SITE] observed live or staging pages, URLs, menus, and UI strings; [RULE] canonical/SEO or Japanese UX convention applied; [MISSING] required asset or decision not yet supplied.
 - Absent evidence is written "not supplied" (材料なし). Never invent search volume, organic traffic projections, or competitor benchmarks.
 
@@ -88,7 +88,7 @@ Gate rule:
 - **HOLD** if any condition fails; list exact blocker items and required fixes before launch.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: Library maintainers
 - Handoff targets: `jp-owned-media-design-system` (typography and visual tokens), `b2b-landing-page-wireframe-and-copy-ja` (front-door wireframe), `responsive-theme-customization-and-a11y-ja` (CSS overrides and a11y), `web-page-ux-and-trust-simulator-ja` (pre-launch trust simulation).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -134,7 +134,7 @@ Never print internal build notes, prompt scaffolding, vendor/model names, or unv
 - v1.0.0 (2026-12-28): Initial release.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/owned-hub-architecture-and-ja-localization/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-hub-architecture-and-ja-localization/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read supplied `[BRIEF]` and `[SITE]` evidence; label any missing inputs `[MISSING]`.

@@ -15,7 +15,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ## F2 Source pin and evidence discipline
 
 - Pin: Methods Index row TT-25; primary text in references/originals/kikaku/06_Output_and_Evidence_Rules.md, held locally in the Marketer skill originals and read in full at settlement. The custody extraction for TT-25 carried the source heading only; the full text was read in the original file it names.
-- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule carries its locator.
+- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)

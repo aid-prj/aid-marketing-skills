@@ -13,9 +13,9 @@ Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize
 
 - Skill ID: monthly-marketing-calendar
 - Framework name: Strategy-First Monthly Marketing Calendar with an AI Assistant (One File per Decision, Separate Planner and Builder Sessions, 7 Steps from Strategy and Offer Lock to a Checked First Week). Japanese working name: AIアシスタントで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画と作成の分離、戦略起点の7ステップ）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.3.2 (2026-12-28).
-- Master equivalent: the held practitioner source pinned at F2, extended with [AID] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [AID]).
+- Master equivalent: the held practitioner source pinned at F2, extended with [Local] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer, product line, or brand initiative (for an in-house corporate marketing team managing external agencies and multi-channel calendars, or for a small business), plan a month of marketing using separate planner and builder AI sessions, one file per decision, strategy-first slotting, and the 7 steps from offer/strategy lock to a checked first week.
 - Scope statement: the monthly planning and strategy-first slotting run only. This skill does not teach a 100-day calendar, daily prompts, or ad-hoc theme lists; it locks strategy, target audience Category Entry Points (CEPs), brand voice contract, channel roles, and external-agency handoff boundaries before slotting weekly pieces.
@@ -26,7 +26,7 @@ Pinned practitioner source, held locally:
 
 1. X Article by Phil (@rentierdigital), 2026-11-25, https://x.com/rentierdigital/status/2125513082738819306 (157 saves, 4 reposts, 1 quote, 50 likes, 24,099 views as read 2026-12-21; held in the shared discovery export beginning at line 2218). The original practitioner article uses a mainstream AI chat assistant and ChatSEO (Step 5 only); its prompt texts appear as images and are not transcribed, so this skill teaches the file setup, core planner/builder split, 7 steps, and weekly routine without inventing prompt text.
 
-[AID] v0.3.0 generalization additions (explicitly labeled [AID]):
+[Local] v0.3.0 generalization additions (explicitly labeled [Local]):
 - Audience scope generalized from single-owner small businesses to in-house corporate marketing teams managing external agencies, internal stakeholders, and multi-channel calendars (owned long-form, social, email, search, and paid/partner briefs), while remaining fully usable by small businesses.
 - Strategy-first slotting added to Steps 1 and 4: before slotting calendar rows, lock the target audience and CEPs, active brand voice contract (built with voice-system-builder), channel role assignments (hub/long-form vs. distribution/social vs. conversion asset), and owner vs. external-agency handoff boundaries.
 - Assistant-agnostic execution: any capable AI assistant supporting separate fresh sessions over a project folder may run the planner and builder split.
@@ -84,7 +84,7 @@ Field 7. Week 1 Draft and Numbered-Fixes Record (Steps 6 and 7). Week 1 draft ou
 Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly routine status against the ~30-minute benchmark; downstream editorial handoff readiness (stop-ai-slop-jp, line-editing-ja, fact-checking-ja for Japanese deliverables; line-editing-en and fact-checking-en for English deliverables); every missing file, unrun step, or failed check; and the run's hold position. No piece count, traffic, inquiry, or sales outcome is promised; the practitioner source's fictional example may be named only as fictional.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「Monthly Marketing Calendar (Plan a Month of Marketing)」v0.3.1、2026-12-28。戦略起点の月間スロット設計、1枚月間コンテンツ計画表、および企業マーケティングチーム・外部パートナー連携対応ルールは[AID]による標準化設計である。
+出典：ライブラリ管理者「Monthly Marketing Calendar (Plan a Month of Marketing)」v0.3.1、2026-12-28。戦略起点の月間スロット設計、1枚月間コンテンツ計画表、および企業マーケティングチーム・外部パートナー連携対応ルールは[Local]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

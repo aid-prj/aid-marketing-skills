@@ -12,9 +12,9 @@ Scope statement: this skill produces only the ten-field One-Page Memo Record spe
 
 ## F2 Source pin and evidence discipline
 - Primary source: [SOURCE] FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/ (published 2016-03-04). Grounded directly in the five attitude-shift stages, the eight-part persuasion sequence, and the text-first pre-slide rule.
-- Corporate Production Layer: [AID] Chain C1 (strategy approval gate) and Chain C9 (agency/budget proposal and internal ringi gate) handoff contracts, coordination with `rapid-daci-decision-roles` and `boss-agreement-kit`, anti-fabrication rules, and the Delivered-Sheet Gate (2026-12-28).
+- Corporate Production Layer: [Local] Chain C1 (strategy approval gate) and Chain C9 (agency/budget proposal and internal ringi gate) handoff contracts, coordination with `rapid-daci-decision-roles` and `boss-agreement-kit`, anti-fabrication rules, and the Delivered-Sheet Gate (2026-12-28).
 - Tool and model neutrality rule: every writing, structuring, and verification rule applies to the persuasion logic and supplied business facts, never to a named AI model or vendor.
-- Evidence labels: [SUPPLIED] verified internal facts, approved strategy records, audited vendor numbers, or prior recipient statements/briefs from `corporate-marketing-intake` or upstream chain outputs with source and date; [SOURCE] FICC (2016) persuasion sequence and rules; [AID] corporate chain wiring and quality gates.
+- Evidence labels: [SUPPLIED] verified internal facts, approved strategy records, audited vendor numbers, or prior recipient statements/briefs from `corporate-marketing-intake` or upstream chain outputs with source and date; [SOURCE] FICC (2016) persuasion sequence and rules; [Local] corporate chain wiring and quality gates.
 - Absent evidence is written "not supplied" (in Japanese working-record text: 材料なし), never invented. Inside the Field 9 memo, a missing figure is omitted or written as a plain business phrase agreed with the requester; 材料なし and other evidence status labels stay in the Field 1 to 8 working record and the HOLD list. Never fabricate WOW Facts, cost-of-inaction projections, ROI simulations, precedents, or prior quotes from the decision-maker.
 
 ## Required Evidence Inputs
@@ -124,7 +124,7 @@ Field 10. Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment
   - `READY FOR BOSS-AGREEMENT-KIT ATTACHMENT`: persuasion flow is locked and a `boss-agreement-kit` A4 paper or implementation appendix may be attached alongside the locked Field 9 memo.
   - `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`: list exact missing facts to return to `corporate-marketing-intake` or upstream Chain C1 / Chain C9 stage. A HOLD for missing facts returns the missing-fact list to `corporate-marketing-intake`; the memo resumes when intake Field 6 is READY FOR ROUTING or READY WITH PROVISIONAL GAPS with no memo-blocking gap. Field 1 recipient draws on intake Field 4 named decision owners and approvers; Fields 4, 6, and 7 draw on intake Field 2 baseline figures.
 
-Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; AID Corporate Production Layer v1.0.3 (2026-12-28).
+Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; the library Corporate Production Layer v1.0.3 (2026-12-28).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Stop-and-ask and escalation gates

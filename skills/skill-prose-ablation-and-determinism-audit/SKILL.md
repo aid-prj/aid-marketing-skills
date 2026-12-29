@@ -7,7 +7,7 @@ description: "Layer 0 universal meta-process that audits any skill document for 
 # Skill Prose Ablation and Determinism Audit
 
 ## F1 Header block
-Skill slug: skill-prose-ablation-and-determinism-audit | Skill: Skill Prose Ablation and Determinism Audit | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: auditing the text of any skill, procedure, playbook, checklist, or instruction document, in any domain, to decide which rules belong in deterministic checks, which prose earns its place by measured lift, and which prose can be pruned.
+Skill slug: skill-prose-ablation-and-determinism-audit | Skill: Skill Prose Ablation and Determinism Audit | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: auditing the text of any skill, procedure, playbook, checklist, or instruction document, in any domain, to decide which rules belong in deterministic checks, which prose earns its place by measured lift, and which prose can be pruned.
 Scope statement: this skill produces only the Skill Prose Ablation and Determinism Audit Report at F3. It solves one problem: instruction text tends to grow with every fix, and rules that could be enforced mechanically stay written as requests. It inventories rules, tags them on the determinism ladder, moves checkable rules toward checks, and measures whether each prose section changes outcomes on real briefs. It does not publish a new skill version, does not approve changes, and does not mine past defects itself (that is `regression-guardrail-mining`). Every project, brand, or domain specific enters only through explicit generic input slots: Target Skill, Existing Check Inventory, Real Briefs, Scoring Rubric, Keep Threshold, Replicate Count, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Required Evidence Inputs
@@ -107,7 +107,7 @@ Pre-registered keep rule: <text> | Pre-registered on: <date> | Runs per variant:
 - To owner approval: <human-gate decisions>
 ```
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -144,7 +144,7 @@ Only the Skill Prose Ablation and Determinism Audit Report at F3, in its section
 - D6: Embedding a brand name, tagline, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
 
 ## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Skill Prose Ablation and Determinism Audit Report with its six sections and handoff block, ending with `Credit: AID`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the skill maintainer. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain summary (at most 2 numbers), (2) the Skill Prose Ablation and Determinism Audit Report with its six sections and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the skill maintainer. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
@@ -160,7 +160,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the report field names, the determinism tags, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills` at `skills/skill-prose-ablation-and-determinism-audit/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/skill-prose-ablation-and-determinism-audit/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On any missing required input, especially Real Briefs or the Scoring Rubric and Keep Threshold, return `HOLD: Research Required` and stop.

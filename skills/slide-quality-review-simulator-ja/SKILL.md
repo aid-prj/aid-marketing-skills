@@ -1,17 +1,17 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.0.5"
+version: "1.0.6"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 
 # Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター)
 
 ## F1 Header block
-Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29; wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step; 2026-12-29; removed internal boundary references) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
+Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29; wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step; 2026-12-29; removed internal boundary references) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
 Scope statement: this skill simulates a strict Japanese executive presentation craft reviewer (日本企業の経営層・決裁者向け資料を添削する厳格なプレゼン資料レビューアー) who inspects a deck or slide outline from the perspective of a busy decision-maker and an absent-presenter ringi reader. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates slides created in any presentation editor, PDF export, image set, or Markdown slide blueprint. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 7-dimension 35-point scorecard, a deck-level narrative diagnosis, a slide-by-slide Before -> After tear-down with protected keep-items (`守る箇所`), and a Top-3 80/20 fix priority list. When reviewing a Markdown outline prior to visual rendering, it evaluates logic, wording, ordering, and planned layout and marks passing runs as `論理合格・描画後確認待ち`, requiring a post-render pass once slides are drawn. It does not impersonate any living individual or replace legal/compliance sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] Japanese Executive Presentation Craft & Slide Critique Rubric Synthesis (2026-12-28), distilled from recurring real-world Japanese corporate slide defects across executive proposals, B2B sales decks, recruiting briefings, and internal ringi documents.
+- Basis: [Local] Japanese Executive Presentation Craft & Slide Critique Rubric Synthesis (2026-12-28), distilled from recurring real-world Japanese corporate slide defects across executive proposals, B2B sales decks, recruiting briefings, and internal ringi documents.
 - Evidence discipline:
   1. **Decision-readiness beats decoration**: a visually neat deck that fails the 3-second executive scan or collapses when read without a live presenter ("あなたがいない会議") fails the gate regardless of cosmetic polish.
   2. **Observable defects over vague impressions**: never output subjective filler ("なんか薄い", "もっと洗練させて"). Every critique point must cite the exact slide number, observable symptom, reader friction, protected element (`守る箇所`), and concrete Before -> After fix.
@@ -19,7 +19,7 @@ Scope statement: this skill simulates a strict Japanese executive presentation c
   4. **Zero impersonation and zero attribution leakage**: deliver the review in a crisp, constructive Japanese corporate reviewer voice without claiming endorsement from or impersonating any named living individual.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: AID`
+Credit line (required once in every delivery): `Credit: Library maintainers`
 
 ### 1. Intake Pacing and Provisional Simulation Mode (UX Guardrails)
 - **3 to 4 questions per turn cap**: if the target decision-maker, Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive Summary), or required decision ask is missing, ask at most 3 plain-Japanese questions OR proceed immediately in **Provisional Simulation Mode** so the user gets an actionable critique in one turn.
@@ -98,7 +98,7 @@ Deliver the complete review in this exact 7-section structure:
 ```markdown
 # プレゼン資料 品質レビュー・シミュレーション結果
 
-Credit: AID
+Credit: Library maintainers
 
 ## 1. 総合判定＆レビューアーの3秒第一印象
 - **総合判定**: 合格 / 論理合格・描画後確認待ち / 要修正 / 差し戻し
@@ -171,9 +171,10 @@ Credit: AID
 - **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record the native 35-point scale; do not convert it to 30.
 - **Objective-derived scoring (v1.0.5):** Objective: the score is derived from the objective locked before drafting, so it cannot be argued after seeing the draft. Use the objective and pass criteria locked before drafting; do not rewrite them after seeing the draft. Read each dimension as observable reader evidence tied to that objective, meaning what the Target Reader would understand, believe, or do, not a vague adjective such as "clear" or "engaging", and use anchored levels, at least for 3, 4, and 5, written for this objective. Quote, for each dimension score, the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence counts as 0 for that dimension.
 - **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+- **Requires STAC objective (v1.0.6):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-1. Did the output include `Credit: AID` once?
+1. Did the output include `Credit: Library maintainers` once?
 2. Did the review run all 6 cognitive steps, score all 7 dimensions (0 to 5), and check all 8 Instant Red-Flag triggers?
 3. Did every slide-level finding include `守る箇所` and a concrete `Before -> After` fix with zero vague impression words?
 4. Is the output strictly model-agnostic, tool-agnostic, free of em dashes (U+2014/U+2015), free of personal names, free of AI vendor/seat names, and free of any living-person impersonation?
@@ -212,12 +213,13 @@ Plain Japanese explanation layer (shown to users who ask what this skill does):
 Zero internal framework IDs, zero private file paths, zero client names, zero personal names, zero AI vendor/seat names, zero em dashes (U+2014/U+2015), and zero copyrighted prose copied from external articles.
 
 ## F12 Custody
-- **Maintainer**: AID Skills Architecture
+- **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
 - **Path**: `skills/slide-quality-review-simulator-ja/SKILL.md`
 
 ## Changelog
 - v1.0.5 (2026-12-29): Added objective-derived scoring: criteria locked before drafting, dimensions as observable reader evidence with anchored levels, quoted evidence for each score, and a dimension score with no quoted evidence counts as 0.
+- v1.0.6 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before scoring: the objective in STAC form and the rubric derived from it and locked before drafting; every score cites reader evidence, and no evidence means 0. Release floor unchanged.
 - v1.0.4 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
 - v1.0.3 (2026-12-29): Wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step before slide rendering, checked when reviewing pre-render outlines. Noted that real finished presentation slide outputs stay 16:9 landscape under the Aspect Ratio Follows Objective principle of `visual-copy-conciseness` v1.0.2. Also removed internal boundary references (internal template QA slug and internal lifecycle record) so the file passes the public boundary check.
 - v1.0.1 (2026-12-28): Raised `合格` / `論理合格・描画後確認待ち` bar from `>= 28/35` (floor 3/5) to `>= 32/35` (91%, floor `>= 4/5`, `>= 4` dimensions at `5/5`, zero Fatal/Major Red Flags) across anchors, verdict table, self-checks, and test hooks (`C16-V2-002`).

@@ -15,7 +15,7 @@ description: "Forecast how an industry's structure may change, after chapter 8 o
 
 ## F2 Source pin and evidence discipline
 - Source pin: PRIMARY. Porter, Competitive Strategy (The Free Press; edition with a new introduction, ISBN 0-684-84148-7), Chapter 8, "Industry Evolution", printed pp. 156-188: source-primary-chapter8-archive.txt (paginated scan OCR of the identified edition; duplicates printed p. 170, omits printed p. 171), source-primary-p171-calibre.txt (printed p. 171 from a corroborated full text copy of the same book, join-verified against the scan at both ends), source-primary-chapter8-calibre.txt (the corroborating full chapter), verification record source-verification-2026-12-21.md. Every framework element carries its printed page locator in the Master, section 3.
-- Evidence labels: every framework element is PRIMARY (the chapter). The fixed fourteen-process order, the eight-field packaging, and the not supplied discipline are [AID] template packaging, marked as such in the Master. Absent evidence is written "not supplied", never filled in. No fact, figure, or direction is ever quoted from memory. Short anchors only are quoted from the chapter; framework content is stated in the Master's own words.
+- Evidence labels: every framework element is PRIMARY (the chapter). The fixed fourteen-process order, the eight-field packaging, and the not supplied discipline are [Local] template packaging, marked as such in the Master. Absent evidence is written "not supplied", never filled in. No fact, figure, or direction is ever quoted from memory. Short anchors only are quoted from the chapter; framework content is stated in the Master's own words.
 
 ## Required Evidence Inputs
 
@@ -121,18 +121,18 @@ P01 成長の長期変化 (growth changes through five external causes: demograp
 - No other conflict is open in the primary record used.
 
 ## Changelog
-- v0.1.0, 2026-12-21: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment. Basis PRIMARY, held chapter text (see F2). Signed: AID.
+- v0.1.0, 2026-12-21: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment. Basis PRIMARY, held chapter text (see F2). Signed: Library maintainers.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (7 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (7 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `industry-evolution` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Industry evolution / 産業の進化
 - **Subject:** Market and rivals
 - **Core question:** Which way is our trade heading?
@@ -141,7 +141,7 @@ A run of `industry-evolution` is **NOT complete** until the filled framework tem
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -149,7 +149,7 @@ A run of `industry-evolution` is **NOT complete** until the filled framework tem
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

@@ -7,16 +7,16 @@ description: "In-house Japanese web typography and owned-media design-system spe
 # Japanese Owned-Media Design System (Typography and Editorial Ergonomics)
 
 ## F1 Header block
-Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
+Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
 Scope statement: this skill produces only the seven-field Japanese Owned-Media Design System Specification at F3 (publication intake and platform-agnostic token contract, Japanese web typography and measure rules, ink/color hierarchy and contrast lock, vertical rhythm and whitespace architecture, mobile-first corporate reading ergonomics, copy-paste starter and receipt-card component patterns, and semantic HTML plus WCAG AA verification checklist). It is strictly model-agnostic and tool-agnostic: every token and CSS rule works on any owned-media CMS, static site generator, or custom HTML/CSS stack without requiring any specific platform vendor, theme marketplace, or AI tool. It does not write site copy (handled by landing-page and editorial skills) and does not replace live user-trust simulation (handled by `web-page-ux-and-trust-simulator-ja`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. W3C Requirements for Japanese Text Layout (JLREQ): full-width Japanese line length (measure), generous inter-line leading for kanji/kana density, and Japanese punctuation/kinsoku line-break ergonomics.
   2. WCAG 2.2 Level AA contrast and touch-target ergonomics (`>= 4.5:1` body text contrast, `>= 3:1` large headings and UI borders, `>= 44x44px` tap targets).
-  3. `grid-systems`, `landing-page-section-blueprint`, `seo-writing-ja`, `geo-writing-for-ai-answers`, and `publishing-qa` (live AID skills): grid discipline, conversion-clear section structure, and dual-audience semantic clarity.
-- Evidence labels: `[SUPPLIED]` the target site's brand tokens, existing theme constraints, and content types (articles, starter blocks, receipt cards, newsletter signup); `[AID]` Japanese B2B web typography and trust-first design tokens in this skill.
-- Missing brand tokens default to the locked AID editorial baseline (`#111111` primary ink, `#FFFFFF` / `#FAFAFA` paper, restrained single editorial accent) and are labeled `[AID default]`.
+  3. `grid-systems`, `landing-page-section-blueprint`, `seo-writing-ja`, `geo-writing-for-ai-answers`, and `publishing-qa` (live the library skills): grid discipline, conversion-clear section structure, and dual-audience semantic clarity.
+- Evidence labels: `[SUPPLIED]` the target site's brand tokens, existing theme constraints, and content types (articles, starter blocks, receipt cards, newsletter signup); `[Local]` Japanese B2B web typography and trust-first design tokens in this skill.
+- Missing brand tokens default to the locked library editorial baseline (`#111111` primary ink, `#FFFFFF` / `#FAFAFA` paper, restrained single editorial accent) and are labeled `[Local: default]`.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -82,7 +82,7 @@ Field 7. Semantic HTML, dual-audience readability, and release checklist:
   - Score 6 dimensions (`1 to 5` each, total out of `30`): (1) Japanese Typography & Measure Discipline, (2) `#111111` Ink & WCAG AA Contrast Lock, (3) Editorial Spacing & Rhythm Restraint, (4) Mobile 375px & Desktop 1366px Ergonomics, (5) 100% Japanese UI Chrome & Core Component Usability, (6) Semantic HTML5 & Platform-Agnostic Cleanliness.
   - **Passing bar & exact disposition token:** emit **`PASS`** only when total `>= 27/30`, zero dimension `< 4/5`, at least three dimensions at `5/5`, and all 10 checklist items pass; otherwise emit **`HOLD`** with ordered fixes before handing off to downstream CRO/design QA.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -93,7 +93,7 @@ Credit: AID
 - 100% Japanese UI chrome localization rule included (zero untranslated foreign template strings).
 - Strictly platform-agnostic and tool-agnostic (works on any CMS, static site, or HTML stack; zero AI model/vendor/seat names, zero personal names, zero em dashes U+2014 or horizontal bars U+2015, zero internal IDs).
 - Field 7 includes the 6-dimension 30-point rubric (`>= 27/30`, floor `>= 4/5`, `>= 3` dims at `5/5`) and emits an explicit `PASS` or `HOLD` disposition token.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not lock the site into any single CMS, hosting provider, or JavaScript framework.
@@ -111,7 +111,7 @@ No vendor theme lock-in, no dark-mode neon gimmicks, no drop-shadow clutter, no 
 - D5: Coupling CSS or layout rules to one proprietary CMS vendor.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 concrete CSS/template steps) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 concrete CSS/template steps) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.

@@ -11,7 +11,7 @@ FW ID: SK-W11-JE | Skill: Substack posts, Japanese-writer variant | Author credi
 Scope statement: this skill produces only the Master's seven-field Substack post package at F3, for a Japanese writer publishing in English. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps. The growth module (Notes-first discovery, recommendation exchanges across time zones) is part of this skill inside Fields 5 and 7; it is not a separate skill in this build.
 
 ## F2 Source pin
-Pin: Substack writer documentation and support pages, Yasui Takashi operating record, AID-38 and AID-39 drafts, all held via the channel plan Sections 3.3, 4.1, 5.3 (see Master source-gate). Labels: [A] held platform and operating record, [AID] local design. Absent evidence: "not supplied".
+Pin: Substack writer documentation and support pages, Yasui Takashi operating record, draft 38 and draft 39 drafts, all held via the channel plan Sections 3.3, 4.1, 5.3 (see Master source-gate). Labels: [A] held platform and operating record, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +22,7 @@ Field 4. Body, email-final: the complete post text, finished to the standard tha
 Field 5. Notes companion set: at least two Notes written alongside the post as its discovery surface, each self-contained, each pointing to the post without repeating its title verbatim, plus, for a writer starting from Japan, one recommendation or exchange action that works across time zones and needs no local network.
 Field 6. Pre-send check and send decision: the test-send result, the deliberate-error screen (subtitle promise against body, Section fit, links, names, numbers, and the rule that an emailed post cannot be fixed after sending), each planted or found error named with its fix, and one decision, send-ready or hold. A post with an uncaught or unfixed error is held, never sent.
 Field 7. JE setup and first-month record: for a Japanese writer, the subscribe versus follow distinction stated in plain words, the welcome email state (written, checked, or not supplied), the drafting route through SK-W36 (facts first, back-translation check, defendability pass) or not supplied where the brief does not use it, and the first-month discovery state. Native-speaker assumptions are never imported into this field.
-Credit line, written exactly as the last line of every output: 出典：Substack writer documentation and support pages (Sections, subtitles, and email delivery, held via channel plan Section 3.3, 2026-12-20); Yasui Takashi, Substack no susume operating record (note, held via channel plan Sections 3.3 and 4.1); AID-38 and AID-39 Substack drafts as worked examples (held).
+Credit line, written exactly as the last line of every output: 出典：Substack writer documentation and support pages (Sections, subtitles, and email delivery, held via channel plan Section 3.3, 2026-12-20); Yasui Takashi, Substack no susume operating record (note, held via channel plan Sections 3.3 and 4.1); draft 38 and draft 39 Substack drafts as worked examples (held).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -35,7 +35,7 @@ Credit line, written exactly as the last line of every output: 出典：Substack
 - SS7. Does the JE record state subscribe versus follow plainly, the welcome email state, the SK-W36 route or not supplied, and the first-month state, with no native assumptions?
 
 ## F5 Exclusions
-SK-W11-EN native craft; translation of AID's Japanese note list; the Substack importer as an AID flow; growth hacks and auto-engagement; subscriber promises; publishing or scheduling; invented platform rules.
+SK-W11-EN native craft; translation of the library's Japanese note list; the Substack importer as a library flow; growth hacks and auto-engagement; subscriber promises; publishing or scheduling; invented platform rules.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.

@@ -11,7 +11,7 @@ FW ID: SK-W19-EN | Skill: Framework explainers (teaching writing), native-Englis
 Scope statement: this skill produces only the Master's six-field explainer package at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as teaching and checking steps.
 
 ## F2 Source pin
-Pin: channel plan Section 5.5 (SK-W19) held; the carried framework's own Master, passed skill, and gate record, read first-hand in the run; template v1.4 sections 15 to 17; FW-DM-025 (passed) for the plain layer's no-new-claims rule. Labels: [A] plan, template, and framework Master facts, [AID] local craft design. Absent evidence: "not supplied".
+Pin: channel plan Section 5.5 (SK-W19) held; the carried framework's own Master, passed skill, and gate record, read first-hand in the run; template v1.4 sections 15 to 17; FW-DM-025 (passed) for the plain layer's no-new-claims rule. Labels: [A] plan, template, and framework Master facts, [Local] local craft design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +21,7 @@ Field 3. Explainer body: the complete article, or its complete structured draft,
 Field 4. Fidelity record for this article: each teaching claim in Field 3 traced to the framework's Master (element, relationship, or exclusion it comes from), any point the Master leaves open or provisional carried in the article with the same openness, and any brief fact that could not be taught without changing the framework named and held out of the article.
 Field 5. Plain layer carried: the framework's plain explanation, drawn from its Master's plain section, restated in the article's closing plain block with no new claim, no added fact, number, or cause, no promised outcome, and no certainty beyond Field 3, following the no-new-claims rule of the shared plain layer (FW-DM-025).
 Field 6. Close, credit, or refusal: the article's closing line, then the framework's own credit line exactly as its Master prescribes, then the credit line of this skill exactly as the last line of the full output; or, where Field 1's pass check fails, a refusal that names the framework, states that it has not passed, names the gate that stops the explainer, and states what would have to change before an explainer could be built, with no part of the explainer drafted.
-Credit line, written exactly as the last line of the full output in every output: Credit: AID. Framework Explainers (SK-W19-EN) is an AID skill; no individual is credited for it, and each framework carried by an explainer keeps its own credit line exactly as its Master prescribes.
+Credit line, written exactly as the last line of the full output in every output: Credit: Library maintainers. Framework Explainers (SK-W19-EN) is a library skill; no individual is credited for it, and each framework carried by an explainer keeps its own credit line exactly as its Master prescribes.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

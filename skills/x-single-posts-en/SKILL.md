@@ -7,11 +7,11 @@ description: "Cut a finished piece into single X posts for native English reader
 # X Single Posts (Native English)
 
 ## F1 Header block
-FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and AID-39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field post set at F3, for a native English reader, from a supplied source piece. It contains no Japanese source handling, no back-translation check, and no cross-language material; that is SK-W08-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin
-Pin: Channel Drafting Plan 2026-12-20, Sections 3.1 and 5.2 (counting rules and SK-W08 job), held locally and read first-hand. AID-39 paired draft sets: worked examples held in Drive, custody check owed, wording not relied on. Labels: [A] plan-held, [AID] local design. Absent evidence: "not supplied".
+Pin: Channel Drafting Plan 2026-12-20, Sections 3.1 and 5.2 (counting rules and SK-W08 job), held locally and read first-hand. draft 39 paired draft sets: worked examples held in Drive, custody check owed, wording not relied on. Labels: [A] plan-held, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +21,7 @@ Field 3. Misunderstanding cut post: one post naming the one misunderstanding the
 Field 4. One thing to do this week post: one post naming one action the reader can do this week, with who does it where the source piece names an actor, in one idea, inside the weighted budget in Field 6.
 Field 5. Red flag post: one post naming one warning sign the source piece supports, and what it means, in one idea, inside the weighted budget in Field 6.
 Field 6. Weighted count record and decision: for each post in Fields 2 to 5, its weighted count (280 maximum; each link counts as 23 characters, each emoji as 2, every other character as 1 unless X weighting gives it 2), pass or over stated per post, then one decision: ready, ready with named posts held, or held in full, with the reason.
-Credit line, written exactly as the last line of every output: Source: X platform counting rules (weighted 280 characters per post; each link counts as 23 characters, each emoji as 2), Channel Drafting Plan Section 3.1, 2026-12-20; and AID-39 paired draft sets (B2 cutting forms), worked examples held in Drive, custody check owed.
+Credit line, written exactly as the last line of every output: Source: X platform counting rules (weighted 280 characters per post; each link counts as 23 characters, each emoji as 2), Channel Drafting Plan Section 3.1, 2026-12-20; and draft 39 paired draft sets (B2 cutting forms), worked examples held in Drive, custody check owed.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

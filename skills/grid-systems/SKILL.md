@@ -16,12 +16,12 @@ description: "Set up a layout grid for one printed or screen piece with Müller-
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only. The author's book (Grid Systems in Graphic Design, Niggli, 1981) is not held. Pins: S1 WE AND THE COLOR book review and worked constructions; S2 iamarchie.com method essay; S3 Stanford SearchWorks and City of Melbourne Libraries catalogue records. All retrieved 2026-12-20.
-- Evidence labels: [A] is not used in this skill, because no primary text is held. Rules carried from S1 to S3 are secondary. Reviewer coinages in S1 are [P] and are never used as framework terms. Local design choices are [AID].
+- Evidence labels: [A] is not used in this skill, because no primary text is held. Rules carried from S1 to S3 are secondary. Reviewer coinages in S1 are [P] and are never used as framework terms. Local design choices are [Local].
 - Absent evidence is written "not supplied", never filled in. Book-level wording and page locators are HOLD and never reconstructed.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 MANDATORY OUTPUT RULES, FW-AD-002 Grid Systems. Every run produces exactly these fields, in this order, for one surface:
-1. 対象物と判型: the piece being designed, its finished size (in millimetres for a print surface; for a screen surface, the one fixed viewport it is built for, stated as width and height in CSS pixels, with the surface and viewport named), and whether it is one surface or one page of a series. A screen specification covers that one viewport only; any other viewport is a new run. Viewport selection rule, in order: (1) a viewport named in the brief governs; (2) otherwise the run names the narrowest width the surface is actually read at, as an AID application extension and never as the author's guidance, defaulting to a phone width of 360 CSS pixels where the surface's record names no width; (3) the chosen viewport and the rule step that chose it are recorded in this field, the fields are computed for that one viewport, and responsive behaviour and enlarged type stay HOLD.
+1. 対象物と判型: the piece being designed, its finished size (in millimetres for a print surface; for a screen surface, the one fixed viewport it is built for, stated as width and height in CSS pixels, with the surface and viewport named), and whether it is one surface or one page of a series. A screen specification covers that one viewport only; any other viewport is a new run. Viewport selection rule, in order: (1) a viewport named in the brief governs; (2) otherwise the run names the narrowest width the surface is actually read at, as a library application extension and never as the author's guidance, defaulting to a phone width of 360 CSS pixels where the surface's record names no width; (3) the chosen viewport and the rule step that chose it are recorded in this field, the fields are computed for that one viewport, and responsive behaviour and enlarged type stay HOLD.
 2. 載せる中身の一覧: every content item that must appear (headline, body text blocks, images, tables, captions, prices, page number), each with its count and, for text, its approximate length. An item not in this list is not placed.
 3. 本文の設定: the body typeface or typeface class, the body type size in points, and the line spacing (leading) in points. The leading is the line unit for everything that follows. This field is decided before fields 4 to 6.
 4. 版面と余白: the type area's depth stated as a whole number of lines of the line unit, and the four margins (in millimetres for print; in CSS pixels for a screen surface).
@@ -49,7 +49,7 @@ Credit line, printed exactly, as the last line of every framework output: 出典
 - Placing or cropping an image by eye so its edges end between baselines.
 - Any claim that a grid improves sales, inquiries or reading results.
 - Responsive breakpoint systems and CSS grid frameworks (HOLD, not imported).
-- Presenting the fixed viewport screen mode as the author's own guidance. The book gives no screen guidance; the mode is an AID application extension and is named as one in the output.
+- Presenting the fixed viewport screen mode as the author's own guidance. The book gives no screen guidance; the mode is a library application extension and is named as one in the output.
 
 ## F6 No additions rule
 The skill produces only the output in F3, wrapped in the reader layers of F8. No extra sections, no hand-off briefs, no copy or content advice, no production instructions beyond the specification itself. The plain explanation block is a chartered layer: it sits in its own bounded container after the framework output's reader order (see F8), the skill states here on its face that the block is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the framework's scope (checking the inventory, measuring the real text, confirming sizes), never selections or implementation plans outside that scope.
@@ -97,7 +97,7 @@ Every change is a new version saved as a new Doc beside the old. A new version i
 1. For a screen surface, choose the one viewport by the viewport selection rule in F3 field 1 and record the chosen viewport and the rule step that chose it in field 1. Take the surface size and write the complete content inventory: every item that must appear, with counts and approximate text lengths. An item not in the inventory is not placed. If the inventory is not supplied, stop and record it.
 2. Settle the body typeface, type size and line spacing from the real body text. The line spacing is the line unit for the whole run.
 3. Construct the type area: choose a whole number of lines and the four margins.
-4. Divide the type area into columns and a column gap. Check the reading column: about 7 to 10 words per line for English body text. For Japanese body text, the character count equivalent is an [AID] adaptation, flagged as such wherever it is used, never presented as the author's rule.
+4. Divide the type area into columns and a column gap. Check the reading column: about 7 to 10 words per line for English body text. For Japanese body text, the character count equivalent is an [Local] adaptation, flagged as such wherever it is used, never presented as the author's rule.
 5. Divide into rows with exactly one empty line between rows. Check: line count plus one divides exactly by the row count. If it does not, change the line count or the row count; never stretch a field. Choose the smallest field count the inventory needs.
 6. Place every inventory item in whole fields. State spans. Name deliberate empty fields. An item that fits no field goes to the misfits field, not onto the page by eye.
 7. State the exclusions applied to this piece as guidance, then the misfits and not supplied inputs.
@@ -109,7 +109,7 @@ Format and inventory; body text setting; line unit; type area and margins; colum
 
 ## Conflicts register
 - The book is not held, so no rule in this skill rests on a page locator. Any conflict between the secondary pins would be recorded here; S1 and S2 agree on the construction order and the empty line rule, and no conflict is open.
-- Japanese line length: handled as an [AID] adaptation at procedure step 4, flagged in outputs that use it.
+- Japanese line length: handled as an [Local] adaptation at procedure step 4, flagged in outputs that use it.
 
 ## Changelog
 - v0.1.0, 2026-12-20: built from Master v1.0 under the prevention pack, including section F plain layer rules, section G shape gate, and the F4 amendment.
@@ -119,14 +119,14 @@ Format and inventory; body text setting; line unit; type area and margins; colum
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-AD-002` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Grid systems / グリッドシステム
 - **Subject:** Making it
 - **Core question:** How do we line up the words and pictures on a page?
@@ -135,7 +135,7 @@ A run of `FW-AD-002` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -143,7 +143,7 @@ A run of `FW-AD-002` is **NOT complete** until the filled framework template bel
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

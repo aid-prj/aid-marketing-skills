@@ -1,7 +1,7 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.0.8"
+version: "1.0.9"
 description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer reader simulation gate for Note articles, framework explainers, X posts/threads, and rendered visual/business manga explainers (combined visual + text mode). Simulates 4 realistic Japanese in-house corporate marketer personas reading on mobile, scores a 6-dimension 30-point Reader Rubric (hard passing bar >= 27/30, floor >= 4/5, and >= 3/4 personas verdict 試す (Yes) with zero 試さない (No)), and outputs surgical Before -> After fixes with 守る箇所 protection until PASS before publish."
 ---
 
@@ -178,6 +178,7 @@ Credit: output-quality-reader-simulator-ja
 - **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record R1 to R6 and the total out of 30.
 - **Objective-derived scoring (v1.0.8):** Objective: the score is derived from the objective locked before drafting, so it cannot be argued after seeing the draft. Use the objective and pass criteria locked before drafting; do not rewrite them after seeing the draft. Read each dimension as observable reader evidence tied to that objective, meaning what the Target Reader would understand, believe, or do, not a vague adjective such as "clear" or "engaging", and use anchored levels, at least for 3, 4, and 5, written for this objective. Quote, for each dimension score, the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence counts as 0 for that dimension.
 - **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+- **Requires STAC objective (v1.0.9):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did the output include `Credit: output-quality-reader-simulator-ja` once?
@@ -223,6 +224,7 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 
 ## Changelog
 - v1.0.8 (2026-12-29): Added objective-derived scoring: criteria locked before drafting, dimensions as observable reader evidence with anchored levels, quoted evidence for each score, and a dimension score with no quoted evidence counts as 0.
+- v1.0.9 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before scoring: the objective in STAC form and the rubric derived from it and locked before drafting; every score cites reader evidence, and no evidence means 0. Release floor unchanged.
 - v1.0.7 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
 - v1.0.6 (2026-12-29): Cross-referenced the paired `deliverable-objective-and-cta-definition` pre-draft gate and `cta-achievement-reader-test` dedicated 10-persona binary CTA conversion gate (at least 9 of 10 `ACHIEVED`, 90% or more).
 - v1.0.5 (2026-12-29): Merged current main and replaced remaining brand-specific credits and wording with generic wording; synced the F1 header version.

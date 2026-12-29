@@ -36,39 +36,39 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 
 ## Job
 
-* [AID] The line above is the job. The answer is the strategy itself: a purpose and four filled quadrants, each link argued, audited against E1–E7, V1–V5, a per-field source-and-claims audit, a required verdict block, and a final summary table, with explicit unknowns preserved. It is not a diagnosis, an audit of someone's statements alone, or a list of open questions.
-* [AID] Job type: strategy-building (decision). Use this skill when the user asks to set, build, choose, revise or decide a brand's strategy.
-* [AID] Outside the job: budgets, media plans, creative, organisation design, implementation schedules, and quantified causal revenue lift forecasts. Do not write them unless the user asks. Everything inside the loop (the purpose and the four choices) is asked for by definition, so make those choices.
-* [AID] If the user asks only to check whether an existing stated strategy hangs together, that is the audit job of the earlier builds; its text is in "Reference: carried from v0.2". This runtime does not do it.
+* [Local] The line above is the job. The answer is the strategy itself: a purpose and four filled quadrants, each link argued, audited against E1–E7, V1–V5, a per-field source-and-claims audit, a required verdict block, and a final summary table, with explicit unknowns preserved. It is not a diagnosis, an audit of someone's statements alone, or a list of open questions.
+* [Local] Job type: strategy-building (decision). Use this skill when the user asks to set, build, choose, revise or decide a brand's strategy.
+* [Local] Outside the job: budgets, media plans, creative, organisation design, implementation schedules, and quantified causal revenue lift forecasts. Do not write them unless the user asks. Everything inside the loop (the purpose and the four choices) is asked for by definition, so make those choices.
+* [Local] If the user asks only to check whether an existing stated strategy hangs together, that is the audit job of the earlier builds; its text is in "Reference: carried from v0.2". This runtime does not do it.
 * [I] Routing boundary: do not use this skill when organizational scope is unidentified, when there is no legitimate decision owner, for a request for ad copy alone, or when selecting purely on cost between already coherent costed options (route to simpler financial evaluation).
 
 ## Neighbour routing
 
-* [AID] Pre-entry routing (Pre-Stage 0, Stage 0, and Stage 0-to-1 Market Reality Bridge): before entering the Strategy Quadrant, clear Pre-Stage 0 (cynefin-problem-routing, front-door-triage, problem-framing, and primary evidence intake), complete Stage 0 (current-reality-tree, then double-loop-learning, then meadows-leverage-points; or safe-to-fail probes first if Complex) for any Clear or Complicated unverified problem, and run the Stage 0-to-1 Market Reality Bridge (jobs-based-competition, substitution-in-use, constraint-closest-to-sales, strategy-canvas, marketing-reality-check, porters-five-forces). Enter Step 0 only after the root problem and market reality diagnosis are established.
-* [AID] Do not substitute the unrelated internal/external × limited/reusable resource matrix for this quadrant. The quadrant's four boxes are joined by four directed arrows around a purpose; a two-by-two of internal and external factors is a different tool.
-* [AID] If the user needs the root-problem or market diagnosis itself (industry structure, jobs-based competition, substitution-in-use, constraint closest to sales), route upstream to Pre-Stage 0, Stage 0, and the Stage 0-to-1 Market Reality Bridge first rather than inventing a provisional diagnosis inside Step 0.
-* [AID] If the user needs the brand definition or the customer's perception journey, those are the next skills (see Hand-off), not this one.
+* [Local] Pre-entry routing (Pre-Stage 0, Stage 0, and Stage 0-to-1 Market Reality Bridge): before entering the Strategy Quadrant, clear Pre-Stage 0 (cynefin-problem-routing, front-door-triage, problem-framing, and primary evidence intake), complete Stage 0 (current-reality-tree, then double-loop-learning, then meadows-leverage-points; or safe-to-fail probes first if Complex) for any Clear or Complicated unverified problem, and run the Stage 0-to-1 Market Reality Bridge (jobs-based-competition, substitution-in-use, constraint-closest-to-sales, strategy-canvas, marketing-reality-check, porters-five-forces). Enter Step 0 only after the root problem and market reality diagnosis are established.
+* [Local] Do not substitute the unrelated internal/external × limited/reusable resource matrix for this quadrant. The quadrant's four boxes are joined by four directed arrows around a purpose; a two-by-two of internal and external factors is a different tool.
+* [Local] If the user needs the root-problem or market diagnosis itself (industry structure, jobs-based competition, substitution-in-use, constraint closest to sales), route upstream to Pre-Stage 0, Stage 0, and the Stage 0-to-1 Market Reality Bridge first rather than inventing a provisional diagnosis inside Step 0.
+* [Local] If the user needs the brand definition or the customer's perception journey, those are the next skills (see Hand-off), not this one.
 
 ## Source boundary
 
 ### Credit
 
-* [AID] Credit: FICC (戦略クアドラント® is FICC's registered trademark and framework; 森 啓子 / Keiko Mori, 2025-06-23 article).
-* [AID] Brand Holotype Model and the Perception Flow Model, named in Hand-off, are by 音部大輔. He is credited for those two only.
+* [Local] Credit: FICC (戦略クアドラント® is FICC's registered trademark and framework; 森 啓子 / Keiko Mori, 2025-06-23 article).
+* [Local] Brand Holotype Model and the Perception Flow Model, named in Hand-off, are by 音部大輔. He is credited for those two only.
 
 ### Sources and locators (used in the tags below)
 
-* [AID] Q = FICC blog, 「戦略クアドラント®」とは？ 組織の戦略への協働を可能にし、持続的な成長につなげるフレームワーク, 2025.6.23, https://www.ficc.jp/blog/strategy-quadrant/ . Locators: Q-intro (text before the first heading); Q-s1 (first headed section, what the quadrant is); Q-s2 (second headed section, the knowledge the quadrant values); Q-s3 (third headed section, solving companies' problems); Q-s4 (fourth headed section, why companies adopt it); Q-s5 (closing section).
-* [AID] P6 = FICC blog, ブランドの大義を強化する上で目指すべき「6つの成立要件」, 2025.10.23, https://www.ficc.jp/blog/brand-purpose-six-principles/ . Locators: P6-intro, P6-r1 to P6-r6 (the six numbered requirements).
-* [AID] VL = FICC blog, ビジョンラダー article, 2023.10.4, https://www.ficc.jp/blog/vision-ladder/ . It does not describe the quadrant; it is not used for any rule here.
-* [AID] E/SB-n = the nth bullet of "What the FICC article itself says" in "Reference: carried from v0.2", where v0.2 carries fuller quotes from Q.
-* [AID] Source pins Q1–Q5 (from Master v0.3):
+* [Local] Q = FICC blog, 「戦略クアドラント®」とは？ 組織の戦略への協働を可能にし、持続的な成長につなげるフレームワーク, 2025.6.23, https://www.ficc.jp/blog/strategy-quadrant/ . Locators: Q-intro (text before the first heading); Q-s1 (first headed section, what the quadrant is); Q-s2 (second headed section, the knowledge the quadrant values); Q-s3 (third headed section, solving companies' problems); Q-s4 (fourth headed section, why companies adopt it); Q-s5 (closing section).
+* [Local] P6 = FICC blog, ブランドの大義を強化する上で目指すべき「6つの成立要件」, 2025.10.23, https://www.ficc.jp/blog/brand-purpose-six-principles/ . Locators: P6-intro, P6-r1 to P6-r6 (the six numbered requirements).
+* [Local] VL = FICC blog, ビジョンラダー article, 2023.10.4, https://www.ficc.jp/blog/vision-ladder/ . It does not describe the quadrant; it is not used for any rule here.
+* [Local] E/SB-n = the nth bullet of "What the FICC article itself says" in "Reference: carried from v0.2", where v0.2 carries fuller quotes from Q.
+* [Local] Source pins Q1–Q5 (from Master v0.3):
    * [A] Q1: 「模倣できない」 (FICC2025, four-arrow list, line 84)：competitive relation is expressed as a non-imitation test on distinctive resources/functions.
    * [A] Q2: 「提供可能にする」 (FICC2025, four-arrow list, line 85)：resource-to-benefit relation concerns ability to provide the benefit.
    * [A] Q3: 「欲求を刺激する」 (FICC2025, four-arrow list, line 86)：benefit-to-target relation concerns eliciting desire.
    * [A] Q4: 「購入・検討する」 (FICC2025, four-arrow list, line 87)：target-to-alternatives/revenue relation concerns what is bought or considered.
    * [A] Q5: 「大義・ビジネス目的」 (FICC2025, central-purpose paragraph, line 88)：purpose/business intent sits at the center and changes interpretation of the surrounding choices.
-* [AID] Quote handling in this build: FICC's own labels are given in 「」 exactly as FICC writes them. Beyond labels, this build carries one sentence-level quote per FICC article. Where a line rests on FICC's text and its fuller quote is already in v0.2, the line is tagged [A] with the label, the locator and an E/SB pointer. Where a line rests on FICC's text but no quote is carried, it is tagged [I] with the locator and is not presented as FICC's wording.
+* [Local] Quote handling in this build: FICC's own labels are given in 「」 exactly as FICC writes them. Beyond labels, this build carries one sentence-level quote per FICC article. Where a line rests on FICC's text and its fuller quote is already in v0.2, the line is tagged [A] with the label, the locator and an E/SB pointer. Where a line rests on FICC's text but no quote is carried, it is tagged [I] with the locator and is not presented as FICC's wording.
 
 ### What FICC states
 
@@ -89,9 +89,9 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 
 ### What FICC does not state (so nothing below on these points is FICC's)
 
-* [I] Q gives the label on each arrow and no further sentence explaining any single arrow. The four link questions and E1–E7 edge audits in this skill are AID's wording and operational reconstruction of FICC's labels.
+* [I] Q gives the label on each arrow and no further sentence explaining any single arrow. The four link questions and E1–E7 edge audits in this skill are the library's wording and operational reconstruction of FICC's labels.
 * [I] Q gives no numbered build steps.
-* [I] Q gives no quantitative step: the words 数値, 重要指標 and 売上 do not appear in it. The numbers rule in this skill is AID's.
+* [I] Q gives no quantitative step: the words 数値, 重要指標 and 売上 do not appear in it. The numbers rule in this skill is the library's.
 * [I] Q does not use the word ニーズ. FICC ties the target to the benefit through 「欲求を刺激する」. This skill defines the target by 欲求 (desire), the word in 「欲求を刺激する」.
 * [I] Q does not state a contrast between function and benefit; it joins them with 「提供可能にする」. Keeping them apart is common practice.
 * [I] Q names no company as a case. FICC's downloadable case material was not read: HOLD.
@@ -100,45 +100,45 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 ### Where FICC and working order stand
 
 * [A] FICC: no fixed starting box; the start depends on the 「事業ポートフォリオ」. The arrows run 競合・収益源 → 独自機能・資源 → ベネフィット → ターゲット → 競合・収益源. (Q-s2, Q-s3; E/SB-4, E/SB-5)
-* [AID] Build order: follow FICC's arrows from 競合・収益源: 競合・収益源 → 独自機能・資源 → ベネフィット → ターゲット. Each step closes the arrow into the box it chooses; the last arrow, ターゲット → 「購入・検討する」 → 競合・収益源, closes the loop. Then check the whole loop forwards with FICC's four labels. When the portfolio context gives a stated reason to start from another box (E7), start there and say so in one line.
-* [AID] The job line says "where its sales growth will come from". FICC's term is 「競合・収益源」; reading it as the source of sales growth is AID's operational reading.
+* [Local] Build order: follow FICC's arrows from 競合・収益源: 競合・収益源 → 独自機能・資源 → ベネフィット → ターゲット. Each step closes the arrow into the box it chooses; the last arrow, ターゲット → 「購入・検討する」 → 競合・収益源, closes the loop. Then check the whole loop forwards with FICC's four labels. When the portfolio context gives a stated reason to start from another box (E7), start there and say so in one line.
+* [Local] The job line says "where its sales growth will come from". FICC's term is 「競合・収益源」; reading it as the source of sales growth is the library's operational reading.
 
 ## Forbidden / Excluded Language & Illegal Moves
 
 The following are strictly FORBIDDEN in every output of this skill:
 
-* [AID] Generic strategy narratives that skip the Master's output specification: Any output omitting the E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, required verdict block, or final summary table is an automatic fail.
-* [AID] Bare unresolved labels without usable answers: Writing "unresolved", "needs research", "cannot determine", or "pending" by itself without the best-supported conditional choice, its exact condition, and the smallest settling observation (except where the Master explicitly permits a hold on an owner-purpose conflict or absent evidence).
-* [AID] Hedging instead of deciding: Using "the brand could", "might consider", or listing options without committing to the strategy supported by the evidence (unless there is zero basis to prefer one option, in which case branch explicitly as "if A then loop 1, if B then loop 2").
-* [AID] Unexplained jargon in the AID plain-explanation block: Leaving パーパス／大義, 競合・収益源, 独自機能・資源, ベネフィット, ターゲット, 欲求, 模倣できない, リンク監査, or ポートフォリオ untranslated or unexplained in the closing plain-explanation block.
-* [AID] Process-code leaks in the strategic narrative: Placing internal builder IDs, raw database/native revision strings, or status codes (such as DRAFT_UNRESOLVED, BLOCKED_CONTRADICTION, READY_FOR_SOURCE_REVIEW) inside the strategic narrative choices themselves. Put evidence in plain words next to each choice (fact, date, figure), and keep the required Master audit labels (E1–E7, V1–V5, A/C/I/AID) strictly inside their designated audit tables/sections.
-* [AID] Demographic-only targets: Defining ターゲット purely by age, gender, job title, or income without 欲求 (desire) and a use situation (NM-T).
-* [AID] Function written as benefit: Restating what the product has/does inside ベネフィット instead of what the customer gets (NM-B, BR-E2).
-* [AID] Difference taken for non-imitation: Treating "we are different", "careful roasting", "a lease", or visually distinctive advertising as proven non-imitation without naming what stops the named competitors from copying it (BR-E1).
-* [AID] Collapsing payer, user, and beneficiary: Assuming the user is the payer without evidence (BR-E4).
-* [AID] Same-category-only blinders: Assuming competitors are only same-category suppliers without checking substitutes, alternatives, or non-consumption (NM-C).
-* [AID] Invented figures or guarantees: Inventing numbers, segment sizes, conversion rates, or claiming guaranteed outcomes / quantified causal sales lift.
-* [AID] Silently choosing or merging conflicting purposes: Silently inventing an authorized purpose, merging incompatible owner purposes, or treating a slogan / awareness target as a purpose (NM-P, BR-E5).
-* [AID] Fixed-box-order dogma: Claiming FICC mandates one universal starting box regardless of portfolio context (BR-E7).
-* [AID] Claiming unverified PFM integration: Presenting the proposed PFM intake adapter as an official or verified PFM specification.
+* [Local] Generic strategy narratives that skip the Master's output specification: Any output omitting the E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, required verdict block, or final summary table is an automatic fail.
+* [Local] Bare unresolved labels without usable answers: Writing "unresolved", "needs research", "cannot determine", or "pending" by itself without the best-supported conditional choice, its exact condition, and the smallest settling observation (except where the Master explicitly permits a hold on an owner-purpose conflict or absent evidence).
+* [Local] Hedging instead of deciding: Using "the brand could", "might consider", or listing options without committing to the strategy supported by the evidence (unless there is zero basis to prefer one option, in which case branch explicitly as "if A then loop 1, if B then loop 2").
+* [Local] Unexplained jargon in the library plain-explanation block: Leaving パーパス／大義, 競合・収益源, 独自機能・資源, ベネフィット, ターゲット, 欲求, 模倣できない, リンク監査, or ポートフォリオ untranslated or unexplained in the closing plain-explanation block.
+* [Local] Process-code leaks in the strategic narrative: Placing internal builder IDs, raw database/native revision strings, or status codes (such as DRAFT_UNRESOLVED, BLOCKED_CONTRADICTION, READY_FOR_SOURCE_REVIEW) inside the strategic narrative choices themselves. Put evidence in plain words next to each choice (fact, date, figure), and keep the required Master audit labels (E1–E7, V1–V5, A/C/I/the library) strictly inside their designated audit tables/sections.
+* [Local] Demographic-only targets: Defining ターゲット purely by age, gender, job title, or income without 欲求 (desire) and a use situation (NM-T).
+* [Local] Function written as benefit: Restating what the product has/does inside ベネフィット instead of what the customer gets (NM-B, BR-E2).
+* [Local] Difference taken for non-imitation: Treating "we are different", "careful roasting", "a lease", or visually distinctive advertising as proven non-imitation without naming what stops the named competitors from copying it (BR-E1).
+* [Local] Collapsing payer, user, and beneficiary: Assuming the user is the payer without evidence (BR-E4).
+* [Local] Same-category-only blinders: Assuming competitors are only same-category suppliers without checking substitutes, alternatives, or non-consumption (NM-C).
+* [Local] Invented figures or guarantees: Inventing numbers, segment sizes, conversion rates, or claiming guaranteed outcomes / quantified causal sales lift.
+* [Local] Silently choosing or merging conflicting purposes: Silently inventing an authorized purpose, merging incompatible owner purposes, or treating a slogan / awareness target as a purpose (NM-P, BR-E5).
+* [Local] Fixed-box-order dogma: Claiming FICC mandates one universal starting box regardless of portfolio context (BR-E7).
+* [Local] Claiming unverified PFM integration: Presenting the proposed PFM intake adapter as an official or verified PFM specification.
 
 ## Inputs
 
-* [AID] The diagnosis that comes before this skill, when it exists: industry structure (Five Forces), 3C, the constraint closest to sales, the objective. Say which finding each choice uses.
-* [AID] Do not invent a provisional diagnosis to bypass Pre-Stage 0, Stage 0, or the Stage 0-to-1 Market Reality Bridge. If no verified root-problem diagnosis and market diagnosis are supplied, hold and route upstream to Pre-Stage 0 (cynefin-problem-routing, front-door-triage, problem-framing, evidence intake), Stage 0 (current-reality-tree, double-loop-learning, meadows-leverage-points), and the Market Reality Bridge first. Only if the decision owner explicitly authorizes a time-boxed exploratory sketch on an already-framed problem may Step 0 carry a clearly bounded working diagnosis, and such a sketch cannot clear Stage 2 (strategic-decision-check) for commitment until the upstream diagnosis is completed.
-* [AID] The case facts, with their dates. Reason as of the date the case gives. Use only what the case supplies; do not add outside facts about the brand.
-* [AID] The brand's authorised purpose, if supplied. If none is supplied, this skill proposes one (Step 1) and labels it "proposed".
-* [AID] The layer the decision sits at (management, business, product or service), the parent/portfolio context, and horizons (short and medium/long declared separately), if supplied.
-* [AID] Decision owner, horizon and as-of date: print them only when supplied. Do not ask for them and do not print empty fields.
+* [Local] The diagnosis that comes before this skill, when it exists: industry structure (Five Forces), 3C, the constraint closest to sales, the objective. Say which finding each choice uses.
+* [Local] Do not invent a provisional diagnosis to bypass Pre-Stage 0, Stage 0, or the Stage 0-to-1 Market Reality Bridge. If no verified root-problem diagnosis and market diagnosis are supplied, hold and route upstream to Pre-Stage 0 (cynefin-problem-routing, front-door-triage, problem-framing, evidence intake), Stage 0 (current-reality-tree, double-loop-learning, meadows-leverage-points), and the Market Reality Bridge first. Only if the decision owner explicitly authorizes a time-boxed exploratory sketch on an already-framed problem may Step 0 carry a clearly bounded working diagnosis, and such a sketch cannot clear Stage 2 (strategic-decision-check) for commitment until the upstream diagnosis is completed.
+* [Local] The case facts, with their dates. Reason as of the date the case gives. Use only what the case supplies; do not add outside facts about the brand.
+* [Local] The brand's authorised purpose, if supplied. If none is supplied, this skill proposes one (Step 1) and labels it "proposed".
+* [Local] The layer the decision sits at (management, business, product or service), the parent/portfolio context, and horizons (short and medium/long declared separately), if supplied.
+* [Local] Decision owner, horizon and as-of date: print them only when supplied. Do not ask for them and do not print empty fields.
 
 ## Numbers rule
 
-* [AID] Use every figure the case gives. A figure that is not used in a choice or an arrow is named, with the reason it does not bear on the loop.
-* [AID] Show the arithmetic: the inputs, the operation and the result, so a reader can redo it.
-* [AID] Never invent a figure. An estimate is labelled as an estimate, with the figures it is built from.
-* [AID] Retain original monetary/physical units and source dates; do not convert silently.
-* [AID] When a link has no figures, name the numbers that link needs (list below) and give the conditional answer anyway.
-* [AID] Numbers each link needs:
+* [Local] Use every figure the case gives. A figure that is not used in a choice or an arrow is named, with the reason it does not bear on the loop.
+* [Local] Show the arithmetic: the inputs, the operation and the result, so a reader can redo it.
+* [Local] Never invent a figure. An estimate is labelled as an estimate, with the figures it is built from.
+* [Local] Retain original monetary/physical units and source dates; do not convert silently.
+* [Local] When a link has no figures, name the numbers that link needs (list below) and give the conditional answer anyway.
+* [Local] Numbers each link needs:
    * Purpose and growth: the sales objective, current sales and their trend. Gap = objective minus where the current trend lands.
    * 競合・収益源: the size of each candidate source of spend, who holds it now, how it is moving. Share needed = gap divided by the source's size.
    * 競合・収益源 → 「模倣できない」 → 独自機能・資源 (E1): the time and cost for the named competitors to copy, and the length of any exclusivity, patent or contract.
@@ -148,7 +148,7 @@ The following are strictly FORBIDDEN in every output of this skill:
 
 ## Build procedure (Steps 0–9)
 
-* [AID] The steps are AID's, in FICC's arrow order (or portfolio-led starting point per E7). Each step makes one choice and closes one arrow against the choice before it.
+* [Local] The steps are the library's, in FICC's arrow order (or portfolio-led starting point per E7). Each step makes one choice and closes one arrow against the choice before it.
 
 ### Step 0. Diagnosis in & Scope record
 
@@ -211,7 +211,7 @@ The following are strictly FORBIDDEN in every output of this skill:
    * V3: Do the delivery, relevance and competitive explanations form one evidence-consistent configuration?
    * V4: Does the map distinguish an observed fact, an interpretation and an unresolved assumption throughout?
    * V5: Can a reviewer identify a reversible next step and the observation that would reopen the decision?
-* Complete the Per-Field Source-and-Claims Audit covering every field (Scope/Layer/Horizon, P, C, R, B, T): exact claim, origin/tag ([A]/[C]/[I]/[AID]), source/date/scope, fact vs. interpretation vs. assumption, and uncertainty/contradiction note.
+* Complete the Per-Field Source-and-Claims Audit covering every field (Scope/Layer/Horizon, P, C, R, B, T): exact claim, origin/tag ([A]/[C]/[I]/[Local]), source/date/scope, fact vs. interpretation vs. assumption, and uncertainty/contradiction note.
 * If an arrow breaks, change the weakest choice and walk the loop again. Stop when a full pass changes nothing.
 * Selective reopening rule: a cosmetic label change with unchanged facts does not rebuild the map; changed capability reopens delivery support (E2/E3) while retaining valid demand/choice facts unless affected.
 
@@ -300,9 +300,9 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
 
 12. **Hand-off (with provenance, dates, and unverified adapter notice):**
    * To Brand Holotype Model (by 音部大輔): P, T (by 欲求 & situation), B, R (+ non-imitation reason), C, each with status and conditions.
-   * To Perception Flow Model (by 音部大輔：note explicitly that any PFM intake mapping is an unverified AID proposal): T & situation, starting state (what they buy/consider now), B & 欲求 to stimulate, desire evidence in hand, arrow most likely to break, sales objective & gap arithmetic.
+   * To Perception Flow Model (by 音部大輔：note explicitly that any PFM intake mapping is an unverified the library proposal): T & situation, starting state (what they buy/consider now), B & 欲求 to stimulate, desire evidence in hand, arrow most likely to break, sales objective & gap arithmetic.
    * To Objective Setting: the implied objective in the case's own units with arithmetic.
-13. **Plain-Explanation Block (AID) - ALWAYS LAST, NEVER INSTEAD OF SECTIONS 1–12:**
+13. **Plain-Explanation Block (the library) - ALWAYS LAST, NEVER INSTEAD OF SECTIONS 1–12:**
 Must have exactly these four parts, with zero unexplained jargon:
    * 結論 (1 sentence): what to do.
    * なぜ (2 to 3 sentences): the real cause, in everyday words.
@@ -327,7 +327,7 @@ Before returning any output, run this gate internally on your draft:
       * [ ] Final Summary Table covering P, C, R, B, T (Section 11)
    * SC-5 (Numbers & provenance - SC001-OUT-04): Every case figure used or accounted for; arithmetic shown step-by-step; zero invented figures; needed numbers named for figureless links; plain-word provenance attached; no banned process codes in the strategic narrative.
    * SC-6 (Gaps, option not chosen & hand-off - SC001-OUT-05): No bare "unresolved" / "needs research"; every gap has conditional choice + condition + smallest settling observation; weakest arrow named; option not chosen given; hand-off complete with PFM adapter labelled unverified.
-   * SC-7 (Plain-explanation check - AID): Read Section 13 alone as a small shop owner with zero marketing background: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match Sections 1–12 with zero new claims or softened unknowns? (4) Are all 4 parts present and jargon-free?
+   * SC-7 (Plain-explanation check - the library): Read Section 13 alone as a small shop owner with zero marketing background: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match Sections 1–12 with zero new claims or softened unknowns? (4) Are all 4 parts present and jargon-free?
 3. Rewrite any failing or missing part immediately.
 4. Re-check all items until every single item passes (Yes). Only then present the final output.
 
@@ -342,17 +342,17 @@ Before returning any output, run this gate internally on your draft:
 * [I] F5. Competitor is read only inside the category. (Q-s2; E/SB-3)
 * [I] F6. Purpose stays as words, apart from management and brand activity, or reads as an outward slogan. (P6-intro, P6-r3)
 
-### AID's (seen in earlier builds and tests)
+### The library's (seen in earlier builds and tests)
 
-* [AID] F7. Unlinked boxes.
-* [AID] F8. Everything unresolved.
-* [AID] F9. Diagnosis instead of decision.
-* [AID] F10. Demographic target (NM-T).
-* [AID] F11. Function written as benefit (NM-B, BR-E2).
-* [AID] F12. Difference taken for non-imitation (BR-E1).
-* [AID] F13. Numbers left on the table.
-* [AID] F14. Process labels in the strategic narrative.
-* [AID] F15. Generic strategy narrative skipping E1–E7, V1–V5, Per-Field Source-and-Claims Audit, Verdict Block, or Final Summary Table.
+* [Local] F7. Unlinked boxes.
+* [Local] F8. Everything unresolved.
+* [Local] F9. Diagnosis instead of decision.
+* [Local] F10. Demographic target (NM-T).
+* [Local] F11. Function written as benefit (NM-B, BR-E2).
+* [Local] F12. Difference taken for non-imitation (BR-E1).
+* [Local] F13. Numbers left on the table.
+* [Local] F14. Process labels in the strategic narrative.
+* [Local] F15. Generic strategy narrative skipping E1–E7, V1–V5, Per-Field Source-and-Claims Audit, Verdict Block, or Final Summary Table.
 
 ## Worked example (架空の例：teaching only, never a test case)
 
@@ -369,7 +369,7 @@ Corrected loop (abbreviated model showing all required blocks):
 * V1–V5: V1 Yes; V2 Yes; V3 Yes; V4 Yes; V5 Yes.
 * Verdict: PROVISIONALLY COHERENT - COMMIT WITH CONDITIONS. Strongest: E2 (62% blind test). Weakest: E1 (5-year exclusivity expiry). Confidence: Medium. Reopening trigger: contract renewal terms or evening-tea cohort month-3 retention.
 * Final Summary Table: Summarizes P (proposed), C (evening hot drinks, 0.30% of ¥60.0bn), R (5-year water-process contract), B (real coffee taste at night, sleep intact), T (stopped drinking coffee after 8 pm due to sleep).
-* Plain-explanation block (AID):
+* Plain-explanation block (the library):
    * 結論： 夜のコーヒーを我慢している人に向けて、「睡眠を邪魔しない本物のコーヒー」を、夜のお茶の市場から取りにいく。
    * なぜ： カフェインレス市場の中で戦うより、夜の温かい飲み物全体（600億円）の方が大きく、0.3%取るだけで目標に届くため。また、妊娠中の顧客は1年以内に7割が辞めるのに対し、夜に飲む顧客は65%が続けているため。
    * 次にやること： ①国内唯一の抽出工場との5年独占契約の更新条件を確認する。②夜にお茶を買っている人向けに初回募集を行い、3か月後の継続率を測る。③夜に飲む顧客の12か月以降の継続率データを出す。
@@ -377,26 +377,26 @@ Corrected loop (abbreviated model showing all required blocks):
 
 ## Hand-off Contract
 
-* [AID] This skill hands the chosen loop to Brand Holotype Model (音部大輔), Perception Flow Model (音部大輔：proposed intake adapter is an unverified AID design, not an official PFM specification), and Objective Setting.
-* [AID] What travels with every handed field: exact statement, source, date, scope, uncertainty/condition, and original units. Downstream edits to any field reopen the touching edges (E1–E6) here.
-* [AID] Provisional slide skeleton beside the provisional text preview (same-day slide request): when the requester asks for a slide draft today, or the strategy is still provisional or awaiting review, emit in the same response, directly beside the provisional text preview (the 13-section text output, or the bannered `【仮ドラフト・要裏付け】` 1-page preview carried from `one-page-memo`), a clearly tagged provisional slide skeleton `【仮スライド骨子・要裏付け】` as a copy-pasteable plain-Japanese Markdown packet. The skeleton lists one page per block: 結論（戦略を一文で）, 大義, 競合・収益源, 独自機能・資源, ベネフィット, ターゲット, 選ばなかった案, 次の一手. Each page carries one assertive headline taken from the text output and its supporting points, and every missing or unverified figure is marked `【要確認: ...】` and never invented. The skeleton is for same-day discussion only: it is a working packet, not a delivered sheet, and it does not replace the terminal output. Formal slide production stays gated until the text output is reviewed and validated. Once validated, hand the locked text output to `corporate-slide-deck-architecture-and-design` for slide-deck architecture and design, and run `readable-slide-design-check` on the Markdown packet.
+* [Local] This skill hands the chosen loop to Brand Holotype Model (音部大輔), Perception Flow Model (音部大輔：proposed intake adapter is an unverified the library design, not an official PFM specification), and Objective Setting.
+* [Local] What travels with every handed field: exact statement, source, date, scope, uncertainty/condition, and original units. Downstream edits to any field reopen the touching edges (E1–E6) here.
+* [Local] Provisional slide skeleton beside the provisional text preview (same-day slide request): when the requester asks for a slide draft today, or the strategy is still provisional or awaiting review, emit in the same response, directly beside the provisional text preview (the 13-section text output, or the bannered `【仮ドラフト・要裏付け】` 1-page preview carried from `one-page-memo`), a clearly tagged provisional slide skeleton `【仮スライド骨子・要裏付け】` as a copy-pasteable plain-Japanese Markdown packet. The skeleton lists one page per block: 結論（戦略を一文で）, 大義, 競合・収益源, 独自機能・資源, ベネフィット, ターゲット, 選ばなかった案, 次の一手. Each page carries one assertive headline taken from the text output and its supporting points, and every missing or unverified figure is marked `【要確認: ...】` and never invented. The skeleton is for same-day discussion only: it is a working packet, not a delivered sheet, and it does not replace the terminal output. Formal slide production stays gated until the text output is reviewed and validated. Once validated, hand the locked text output to `corporate-slide-deck-architecture-and-design` for slide-deck architecture and design, and run `readable-slide-design-check` on the Markdown packet.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 小規模事業者が「うちの戦略を1枚にまとめたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+[Local] 小規模事業者が「うちの戦略を1枚にまとめたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
 1. お店・ブランドの名前と、何を売っているか。
 2. 今どこから売上が来ているか（誰が、何と比べて買っているか）。分かる範囲でよい。
 3. 他のお店にはまねしにくいと思う強み（作り方、立地、人、品ぞろえなど）と、その根拠。
 4. これから決めたいこと（例：新しいお客さんをどこから増やすか）と、判断する日。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 前の診断やお客さんの声がない場合、売上の出どころや欲求を事実のように書いてはならない。その場合は「暫定」または「未確認」と書き、確かめ方を添える。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+[Local] 前の診断やお客さんの声がない場合、売上の出どころや欲求を事実のように書いてはならない。その場合は「暫定」または「未確認」と書き、確かめ方を添える。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v1.3.3)
 Bumped from v1.3.2 to v1.3.3. Replaced 17 em dashes on lines containing Japanese text with a colon (：). Glossed the bare acronym K.P.I. on the one Japanese-containing line as 重要指標. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. The frontmatter version 1.3.2 and the final amendment note v1.3.2 agreed; older versions named in the changelog are history, not a mismatch. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
 ---
 
 ## Version note (2026-12-27)
-- v1.3.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v1.3.4 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Optional metadata footer (not user-facing)
 
@@ -423,7 +423,7 @@ Code and English-label map for the Dual-Layer Display Rule (internal record only
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `ficc-strategy-quadrant` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** FICC Strategy Quadrant® / FICC戦略クアドラント®
 - **Subject:** Strategy
 - **Core question:** Whose wish do we answer, and why us?
@@ -432,18 +432,18 @@ A run of `ficc-strategy-quadrant` is **NOT complete** until the filled framework
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

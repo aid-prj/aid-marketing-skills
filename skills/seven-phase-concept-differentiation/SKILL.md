@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, decid
 
 - FW ID: this skill
 - Framework name: 7-Phase Who/What Concept & Differentiation Playbook with AI-vs-Human Boundaries. Japanese working name: Who/Whatコンセプト決定7フェーズ（AIと人の分担つき）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -86,7 +86,7 @@ Field 9. Phase 7 record (verification). The multiple Who/What combinations teste
 Field 10. Hold and open line. Every phase not performed or scaled, named with its reason, and the run's state. No sales, customer, or concept success result is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill Who/Whatコンセプト決定7フェーズ」v0.1、2026-12-21。土台はXの実務記事1件（田部正樹 @tabemasaki1、2026-08-10、保存117件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill Who/Whatコンセプト決定7フェーズ」v0.1、2026-12-21。土台はXの実務記事1件（田部正樹 @tabemasaki1、2026-08-10、保存117件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -104,7 +104,7 @@ Promising that the concept will sell, win customers, or beat a competitor; letti
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no merged step from any other entry. The caution's scale-down is the discovery record's own form, carried labelled at Fields 3 and 9, not an addition. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field and no merged step from any other entry. The caution's scale-down is the discovery record's own form, carried labelled at Fields 3 and 9, not an addition. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

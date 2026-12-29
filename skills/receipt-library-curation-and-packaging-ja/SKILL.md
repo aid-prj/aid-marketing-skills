@@ -7,11 +7,11 @@ description: "Curate, structure, and package a public Japanese B2B Proof / Recei
 # Public Proof and Receipt Library Curation and Packaging (JA)
 
 ## F1 Header block
-Skill: Public Proof and Receipt Library Curation and Packaging (JA) | Canonical slug: receipt-library-curation-and-packaging-ja | Author credit: AID | Skill version: v1.0.3 (2026-12-29) | Scope: structuring, verifying, tagging, and packaging dual-track before/after proof cards (Track A: workflow run receipts; Track B: Customer Case Study Proof Mode) and downloadable worksheets for a Japanese B2B owned hub.
+Skill: Public Proof and Receipt Library Curation and Packaging (JA) | Canonical slug: receipt-library-curation-and-packaging-ja | Author credit: Library maintainers | Skill version: v1.0.3 (2026-12-29) | Scope: structuring, verifying, tagging, and packaging dual-track before/after proof cards (Track A: workflow run receipts; Track B: Customer Case Study Proof Mode) and downloadable worksheets for a Japanese B2B owned hub.
 Scope statement: this skill produces only the seven-field Receipt Library Card and Packaging Specification defined at F3. It operates in two explicit proof tracks: (Track A) Workflow Run Receipt Mode, turning raw verified runs into trustworthy side-by-side plain-baseline vs. structured-skill receipt cards with exact run conditions, verbatim excerpts, and observable diff markers; and (Track B) Customer Case Study Proof Mode, turning verified before/after customer case records (with explicit permission, anonymization clearance, and a reproducible method checklist) into non-boastful, try-worthy proof cards without requiring AI run logs, NDA-safe downloadable templates, a reusable blank next-time template beside the side-by-side proof, and problem-spectrum tags so a skeptical corporate marketer can judge real utility in under 30 seconds. Strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names specific AI models or vendor tools in public receipt cards (referring only to "generic single-prompt baseline" vs. "structured skill workflow") and never fabricates, edits, or cherry-picks synthetic proof.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID verifiable proof-library and anti-fabrication standard (2026-12-28).
+- Basis: [Local] the library verifiable proof-library and anti-fabrication standard (2026-12-28).
 - Evidence labels (Track A: Workflow Run Receipt Mode): [RUN-BASE] verbatim unedited plain-prompt baseline output log; [RUN-SKILL] verbatim unedited structured-skill output log.
 - Evidence labels (Track B: Customer Case Study Proof Mode): [CASE-BEFORE] verified customer baseline state/record before intervention; [CASE-AFTER] verified customer post-change outcome record; [CASE-PERM] explicit customer publication permission and anonymization clearance; [CASE-METHOD] reproducible step-by-step method checklist a reader can apply.
 - Shared evidence labels: [META] verified date, input scenario, and constraints; [TEMPLATE] NDA-safe downloadable sheet or starter text; [MISSING] required evidence absent for the selected track (automatic HOLD).
@@ -100,7 +100,7 @@ Gate rule:
 - **HOLD** if required evidence for the selected track is `[MISSING]` (Track A missing `[RUN-BASE]`/`[RUN-SKILL]`; Track B missing verified `[CASE-BEFORE]`/`[CASE-AFTER]`, `[CASE-PERM]`, or `[CASE-METHOD]`), if quotes or case numbers were fabricated or silently edited, if the baseline was unfairly handicapped, if the reusable blank next-time template is missing from the packaged card, or if AI vendor/model names leaked into the public card.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: Library maintainers
 - Handoff targets: `owned-hub-architecture-and-ja-localization` (library index placement), `b2b-landing-page-wireframe-and-copy-ja` (featured proof card on Start Here), `note-to-owned-hub-repurposing-ja` (newsletter digest link).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -144,7 +144,7 @@ Never issue PASS when required evidence for the active track is `[MISSING]` (Tra
 Never print internal build notes, personal names, AI vendor/model names, or unverified metrics.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/receipt-library-curation-and-packaging-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.3 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/receipt-library-curation-and-packaging-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.3 standard.
 
 ## Changelog
 - v1.0.3 (2026-12-29): Added `## Required Evidence Inputs` (track evidence for Track A or Track B, Track B permission and anonymization clearance, reproducible method, proof metadata, next-time template source) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X4 for the C20 Stage 1 proof track decision. Track B Customer Case Study Proof Mode is never held for missing Track A logs.

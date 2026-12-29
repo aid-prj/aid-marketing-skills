@@ -8,14 +8,14 @@ description: "Strictly model-agnostic, tool-agnostic corporate AI output quality
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)
 
 ## F1 Header block
-Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field AI Output Quality Standard and Review Protocol specified at F3 (Voice Reference Pack, Pre-Draft Brief Template, paste-ready Drafting Instruction Block, Negative-Constraint List, Structural Skeleton and Surface Format Contract, separated Downstream Review Points and Pass Order, Acceptance Thresholds by Content Type, and Sample Set with Drift Logging and Boss-Ready Line). It is strictly model-agnostic and tool-agnostic: every upstream brief, voice anchor, and downstream check works by what the writer supplies, asks, and verifies inside whatever AI chat or editor the marketer already uses. It never names, ranks, compares, or recommends specific AI models or vendors, and never uses AI-detector tools as a quality gate. It keeps `stop-ai-slop-jp` (v0.1.8) fixed output contracts untouched, placing upstream prevention, fabricated-experience inventory, translationese checks, and measurable rhythm checks inside this skill while wiring canonical native Japanese downstream checks (`fact-checking-ja`, `stop-ai-slop-jp`, `line-editing-ja`, `publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original corporate quality-control standard built for Chain C12 Stage 4 in Marketer Problem-Spectrum Chain Router v4 (2026-12-28) and the 2026-12-28 Japanese AI Text Humanization Research and Skill-Upgrade Brief.
+- Basis: [Local] library original corporate quality-control standard built for Chain C12 Stage 4 in Marketer Problem-Spectrum Chain Router v4 (2026-12-28) and the 2026-12-28 Japanese AI Text Humanization Research and Skill-Upgrade Brief.
 - Core editorial principle (structure -> content -> expression): surface tells are symptoms; the root cause of AI-sounding Japanese corporate prose is missing writer stance, missing primary facts (一次情報), flat sentence-length variation, and unanchored style instructions. Upstream prevention outranks downstream patching.
 - Shared canonical native Japanese downstream skills wired cleanly: `fact-checking-ja` (v1.0.1), `stop-ai-slop-jp` (v0.1.8, untouched fixed contract), `line-editing-ja` (v1.0.1), `publishing-qa` (v0.1.2), and `voice-system-builder` (v1.0.0, when a brand voice system is in use).
-- Evidence labels: [SUPPLIED] company-published voice reference texts, brand definitions, primary facts, and Stage 3 Locked AI Governance Mandate; [AID] upstream brief structure, pass order, acceptance thresholds, and drift-logging protocol.
+- Evidence labels: [SUPPLIED] company-published voice reference texts, brand definitions, primary facts, and Stage 3 Locked AI Governance Mandate; [Local] upstream brief structure, pass order, acceptance thresholds, and drift-logging protocol.
 - Absent evidence is never invented: missing primary facts are marked `【要確認】` or "not supplied" (材料なし); missing voice reference samples are marked `[GAP: NEEDS CLEAN GOLDEN EXAMPLE]`.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -81,7 +81,7 @@ Field 8. Sample Set, Drift Logging, and Continuous Refresh Loop (`sample_set`, D
 - **Boss-ready line and next action**: one concise sentence for leadership stating how AI-assisted drafts are anchored to real company prose and verified before publication, plus one concrete action for this week naming who runs the first sample-set check.
 
 Credit line, written exactly as the last line of the framework output:
-出典：ai-output-quality-and-voice-control「AI出力品質・ブランドボイス統制システム（社内テキスト品質基準と推敲プロトコル）」はAIDの独自メソッドです。
+出典：ai-output-quality-and-voice-control「AI出力品質・ブランドボイス統制システム（社内テキスト品質基準と推敲プロトコル）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -160,7 +160,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 **Template status:** Render a structured 1-page visual-summary card (`PNG`) showing the upstream brief requirements, 5-pass downstream QC order, per-surface acceptance thresholds, and concrete next actions (resolved facts and explicit next actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core quality gate or headline standard.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core quality gate or headline standard.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
 3. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
@@ -168,7 +168,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

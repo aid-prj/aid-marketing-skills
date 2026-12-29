@@ -12,7 +12,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 - FW ID: four-email-win-back-sequence
 - Framework name: 4-Email Win-Back Re-Engagement Sequence and Lapsed-Customer Angles (Day 0 / Day 3 / Day 8 / Day 13). Japanese working name: 眠ったお客様を戻す4通のメール.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -79,7 +79,7 @@ Field 4. Result and list record. Responses, replies, and purchases from the sequ
 Field 5. Hold and open line. Every email not sent, every element not performed, and the run's furthest completed email (for example: run stands at Email 2, Day 3 sent, Email 3 not yet due). No result is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「Four-Email Win-Back Sequence（眠ったお客様を戻す4通のメール）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[AID]による。配信機能と休眠配信規約は使用前に自社配信基盤の最新案内で確認する。
+出典：ライブラリ管理者「Four-Email Win-Back Sequence（眠ったお客様を戻す4通のメール）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[Local]による。配信機能と休眠配信規約は使用前に自社配信基盤の最新案内で確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -97,7 +97,7 @@ Inventing a segment size, an open or reply count, a purchase, a removal count, t
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, B2C, and SaaS lapsed-customer runs inside Chain 7. That layer adds no email, day, or angle to the source's four emails and no [AID] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the statutory compliance, opt-out, and CRM suppression gate, and the `decision-journal-and-kill-criteria` metrics and kill criteria. Outside that layer, no addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no invented tenth angle. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, B2C, and SaaS lapsed-customer runs inside Chain 7. That layer adds no email, day, or angle to the source's four emails and no [Local] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the statutory compliance, opt-out, and CRM suppression gate, and the `decision-journal-and-kill-criteria` metrics and kill criteria. Outside that layer, no addition is admitted in this skill: no [Local] field, no merged step from any other Row 11 entry, and no invented tenth angle. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 
