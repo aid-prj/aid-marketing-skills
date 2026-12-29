@@ -8,7 +8,7 @@ description: "Find the one or two root causes behind many symptoms with Eliyahu 
 # Current Reality Tree (Theory of Constraints Thinking Processes)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Current Reality Tree (Eliyahu M. Goldratt, Theory of Constraints Thinking Processes) | Author credit: Eliyahu M. Goldratt, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-cause diagnosis for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Current Reality Tree (Eliyahu M. Goldratt, Theory of Constraints Thinking Processes) | Author credit: Eliyahu M. Goldratt, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable root-cause diagnosis for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the Current Reality Tree diagnosis specified at F3. It is the first step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It hands the isolated root causes to double-loop-learning (to test and rewrite the governing rule behind them) and, where the root cause is a capacity or flow bottleneck, to theory-of-constraints. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

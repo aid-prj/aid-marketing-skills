@@ -7,7 +7,7 @@ description: "Make an A/B test more precise with data from before it began, by t
 # CUPED
 
 ## F1 Header block
-Canonical slug: cuped | Framework: CUPED (Controlled-experiment Using Pre-Experiment Data) | Author credit: Deng, Xu, Kohavi and Walker, in the exact credit line at F3 | Skill version: v0.1.3 | Master: cuped Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: cuped | Framework: CUPED (Controlled-experiment Using Pre-Experiment Data) | Author credit: Deng, Xu, Kohavi and Walker, in the exact credit line at F3 | Skill version: v0.1.5 | Master: cuped Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field CUPED adjustment, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and computing steps.
 
 ## F2 Source pin
