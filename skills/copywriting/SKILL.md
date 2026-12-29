@@ -2,7 +2,7 @@
 name: copywriting
 legacy_id: FW-CN-009
 version: "0.1.7"
-description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use FW-CN-018."
+description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use copy-editing."
 ---
 
 # Copywriting, skill

@@ -1,7 +1,7 @@
 ---
 name: resource-based-view-vrin
 version: "0.1.5"
-description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use resource-based-view-vrin."
+description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use vrio."
 ---
 
 # Resource-Based View (RBV / VRIN)

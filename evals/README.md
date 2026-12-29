@@ -26,16 +26,3 @@ Rules:
 - Cases are judged by a person or a reviewing agent. A pass means every `pass` item is true and no `fail` item is true.
 
 Run the check: `python3 scripts/validate_skills.py . --evals`.
-
-## Running the cases
-
-`python3 scripts/run_evals.py .` writes a reviewable transcript to `eval-runs/<time>/`. For every case it writes two prompts: one with the skill loaded (SKILL.md plus every file in its references/ folder) and one without it. The transcript lists each case's pass and fail items with checkboxes for the reviewer.
-
-To have a model answer the prompts, add one of:
-
-- `--model-cmd "CMD"`: CMD is run once per prompt, receives the prompt on standard input, and its output is recorded as the answer.
-- `--api openai` or `--api anthropic`: calls that service. Set `EVAL_API_KEY` and `EVAL_MODEL`, and optionally `EVAL_API_BASE`.
-
-Use `--skill NAME` to run one skill and `--out DIR` to choose the output folder. A reviewer marks each case pass only when every pass item is true and no fail item is true, and compares the answer with the skill against the answer without it.
-
-`eval-runs/` is generated output and is not committed.

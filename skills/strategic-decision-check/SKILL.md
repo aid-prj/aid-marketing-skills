@@ -1,7 +1,7 @@
 ---
 name: strategic-decision-check
 version: "0.1.5"
-description: "Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from the start, use strategic-decision-check."
+description: "Check one decision on six elements just before committing, after Spetzler, Winter and Meyer, and name the weakest. Use when a decision is almost made. To build a decision from the start, use decision-quality."
 ---
 
 # Strategic Decision Check (Decision Quality)

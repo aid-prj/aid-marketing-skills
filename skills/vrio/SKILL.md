@@ -1,7 +1,7 @@
 ---
 name: vrio
 version: "0.1.7"
-description: "Test whether a strength gives a lasting advantage with Jay B. Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths of the business really matter. For the test without the organisation question, use vrio."
+description: "Test whether a strength gives a lasting advantage with Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths really matter. For the test without the organisation question, use resource-based-view-vrin."
 ---
 
 # VRIO (Barney 1995)

@@ -1,7 +1,7 @@
 ---
 name: structural-move-appraisal
 version: "0.7.2"
-description: "Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or a standard. To diagnose the industry first, use structural-move-appraisal."
+description: "Judge whether one planned move would change an industry's five forces in the company's favour, after Michael E. Porter. Use for a specific move such as a merger, a contract or a standard. To diagnose the industry first, use porters-five-forces."
 ---
 
 # Five Forces as Strategy (Porter): Structural move appraisal - skill

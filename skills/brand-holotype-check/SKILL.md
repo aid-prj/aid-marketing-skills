@@ -2,7 +2,7 @@
 name: brand-holotype-check
 legacy_id: MT-012
 version: "0.1.7"
-description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype-check."
+description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype."
 ---
 
 # Brand Holotype Model 8-element check
