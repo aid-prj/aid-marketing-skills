@@ -22,9 +22,8 @@ Checks (ERROR fails the run, WARN is reported only):
   E-LINK         relative Markdown links resolve to existing files
   E-XREF         paths skills/<name>/SKILL.md and skills/<name>.md name an existing skill
   E-SECRET       no secret-like tokens (keys, tokens, private key blocks)
-  E-EVAL         (only with --evals) evals/<skill>/cases.yaml is missing, does not parse,
-                 names a skill that does not exist, or a case lacks prompt, pass, fail,
-                 or with_vs_without_skill (see evals/README.md)
+  E-BRAND        (only with --brand-boundary) a file contains the bare project name;
+                 the copyright line of the root LICENSE is allowed
   W-DESC-WHEN    description says when to use the skill (heuristic)
   W-DESC-LONG    description over 500 characters
   W-SIZE-LINES   SKILL.md over 500 lines
@@ -58,7 +57,7 @@ import re
 import sys
 from urllib.parse import unquote
 
-VERSION = "1.2.0"
+VERSION = "1.1.0"
 BT = chr(96)
 FENCE = BT * 3
 
@@ -78,6 +77,10 @@ WHEN_RE = re.compile(r"\b(use[sd]?|using|when|whenever|before|after|if)\b|使う
 BODY_VERSION_RE = re.compile(r"(?:Skill version|^\s*Version)\s*[:：]\s*\**v?(\d+\.\d+\.\d+)", re.M)
 TEXT_EXT = (".md", ".txt", ".json", ".yml", ".yaml", ".py", ".sh", ".html", ".csv")
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv"}
+# Brand boundary (public library): a whole-word, case-sensitive project name that must not
+# appear in a brand-agnostic library. Lowercase repository names (aid-prj/...) do not match.
+BRAND_RE = re.compile(r"\b" + "A" + "ID" + r"\b")  # built in parts so this file does not match itself
+BRAND_NAMES = {"LICENSE", "NOTICE"}
 # Files whose purpose is to record former paths; their old paths are history, not references.
 XREF_EXEMPT_FILES = {"LEGACY_ID_MAP.csv", "scripts/validate_skills_baseline.json"}
 
@@ -331,13 +334,14 @@ def check_skill(root, skill_dir, findings, opts):
             findings.append(Finding("WARN", "W-VERSION-BODY", rp, f"frontmatter version {version} but body states {m.group(1)}"))
 
 
-def check_repo_files(root, skills, findings, legacy_ids):
+def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
+    brand_seen = set()
     for p in iter_files(root):
         rp = rel(root, p)
         if os.path.islink(p):
             findings.append(Finding("WARN", "W-HIDDEN", rp, "symbolic link"))
             continue
-        if not p.endswith(TEXT_EXT):
+        if not p.endswith(TEXT_EXT) and not (brand_boundary and os.path.basename(p) in BRAND_NAMES):
             continue
         if rp in XREF_EXEMPT_FILES:
             continue
@@ -380,58 +384,19 @@ def check_repo_files(root, skills, findings, legacy_ids):
             probe = line.replace("\ufeff", "") if n == 1 else line
             if INVISIBLE_RE.search(probe):
                 findings.append(Finding("WARN", "W-INVISIBLE", rp, "invisible Unicode character", n))
+            # The copyright holder named in the root LICENSE stays as written; a copyright
+            # holder name is normal in an open-source license.
+            license_copyright = rp == "LICENSE" and line.startswith("Copyright ")
+            if brand_boundary and not license_copyright and BRAND_RE.search(line):
+                # One finding per file (detail has no count), so cleaning some but not
+                # all mentions in a known file does not create a new finding, while a
+                # file that had none and gains one does.
+                if rp not in brand_seen:
+                    brand_seen.add(rp)
+                    findings.append(Finding("ERROR", "E-BRAND", rp, "bare project name in a brand-agnostic library", n))
             if legacy_ids and rp.startswith("skills/"):
                 for m in LEGACY_RE.finditer(line):
                     findings.append(Finding("WARN", "W-LEGACY-ID", rp, f"legacy id {m.group(1)}", n))
-
-
-EVAL_CASE_FIELDS = ("prompt", "pass", "fail", "with_vs_without_skill")
-
-
-def check_evals(root, skills, findings):
-    """Check every evals/<skill>/cases.yaml (format in evals/README.md)."""
-    eroot = os.path.join(root, "evals")
-    if not os.path.isdir(eroot):
-        return
-    for d in sorted(os.listdir(eroot)):
-        sd = os.path.join(eroot, d)
-        if not os.path.isdir(sd):
-            continue
-        rp = f"evals/{d}/cases.yaml"
-        p = os.path.join(sd, "cases.yaml")
-        if d not in skills:
-            findings.append(Finding("ERROR", "E-EVAL", f"evals/{d}", "eval folder does not name an existing skill"))
-        if not os.path.isfile(p):
-            findings.append(Finding("ERROR", "E-EVAL", rp, "eval folder has no cases.yaml"))
-            continue
-        try:
-            text = read_text(p)
-        except UnicodeDecodeError:
-            findings.append(Finding("ERROR", "E-EVAL", rp, "file is not valid UTF-8"))
-            continue
-        try:
-            data, _ = parse_frontmatter("---\n" + text.replace("\r\n", "\n").rstrip("\n") + "\n---\n")
-        except FrontmatterError as e:
-            findings.append(Finding("ERROR", "E-EVAL", rp, f"does not parse: {e}"))
-            continue
-        if data.get("skill") != d:
-            findings.append(Finding("ERROR", "E-EVAL", rp, f"'skill' is {data.get('skill')!r}, expected {d!r}", 1))
-        cases = data.get("cases")
-        if not isinstance(cases, dict) or not cases:
-            findings.append(Finding("ERROR", "E-EVAL", rp, "'cases' must be a non-empty mapping of case id to case"))
-            continue
-        for cid, case in cases.items():
-            if not isinstance(case, dict):
-                findings.append(Finding("ERROR", "E-EVAL", rp, f"case {cid!r} is not a mapping"))
-                continue
-            for field in EVAL_CASE_FIELDS:
-                v = case.get(field)
-                if field in ("pass", "fail"):
-                    ok = isinstance(v, list) and len(v) > 0 and all(isinstance(x, str) and x.strip() for x in v)
-                else:
-                    ok = isinstance(v, str) and bool(v.strip())
-                if not ok:
-                    findings.append(Finding("ERROR", "E-EVAL", rp, f"case {cid!r} is missing or has an empty {field!r}"))
 
 
 def run(root, opts):
@@ -449,9 +414,7 @@ def run(root, opts):
         check_skill(os.path.dirname(os.path.abspath(root)), os.path.abspath(root), findings, opts)
     else:
         raise LookupError(root)
-    check_repo_files(root, skills, findings, opts.legacy_ids)
-    if getattr(opts, "evals", False):
-        check_evals(root, skills, findings)
+    check_repo_files(root, skills, findings, opts.legacy_ids, getattr(opts, "brand_boundary", False))
     findings.sort(key=lambda f: (f.level != "ERROR", f.code, f.path, f.line))
     return skills, findings
 
@@ -476,7 +439,7 @@ def main(argv=None):
     ap.add_argument("--write-baseline")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--warnings-as-errors", action="store_true")
-    ap.add_argument("--evals", action="store_true", help="check evals/<skill>/cases.yaml files")
+    ap.add_argument("--brand-boundary", action="store_true", help="error on a bare project name (whole word, the project initials) anywhere in the library")
     ap.add_argument("--legacy-ids", action="store_true", help="warn on legacy code IDs used inside skills")
     ap.add_argument("--max-lines", type=int, default=500)
     ap.add_argument("--max-bytes", type=int, default=20000)

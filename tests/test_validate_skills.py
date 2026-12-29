@@ -176,51 +176,51 @@ class Validator(unittest.TestCase):
         self.assertEqual(p.returncode, 2)
 
 
-GOOD_EVAL = """skill: good-skill
-cases:
-  c1:
-    prompt: "Please do the thing for our shop."
-    pass:
-      - "Does the thing."
-    fail:
-      - "Invents facts."
-    with_vs_without_skill: "With the skill the output follows the steps."
-"""
-
-
-class Evals(unittest.TestCase):
+class BrandBoundary(unittest.TestCase):
     def setUp(self):
         self.r = Repo()
         self.r.add("good-skill", skill("good-skill"))
 
-    def test_good_eval_passes(self):
-        self.r.file("evals/good-skill/cases.yaml", GOOD_EVAL)
-        code, out = self.r.run("--evals")
-        self.assertEqual(code, 0, out)
-
     def test_off_by_default(self):
-        self.r.file("evals/good-skill/cases.yaml", "skill: [unclosed\n")
+        self.r.file("skills/good-skill/notes.md", "Made by " + "A" + "ID" + ".\n")
         code, out = self.r.run()
-        self.assertNotIn("E-EVAL", out)
+        self.assertNotIn("E-BRAND", out)
 
-    def test_unparsable_eval_fails(self):
-        self.r.file("evals/good-skill/cases.yaml", "skill: good-skill\ncases:\n  c1:\n    prompt: unquoted: colon\n")
-        code, out = self.r.run("--evals")
+    def test_bare_name_is_an_error_once_per_file(self):
+        b = "A" + "ID"
+        self.r.file("skills/good-skill/notes.md", f"[{b}] choice\nCredit: {b}\n")
+        self.r.file("NOTICE", "Notice for " + b + "\n")
+        code, out = self.r.run("--brand-boundary")
         self.assertEqual(code, 1, out)
-        self.assertIn("does not parse", out)
+        self.assertEqual(out.count("E-BRAND"), 2, out)
 
-    def test_missing_fields_fail(self):
-        self.r.file("evals/good-skill/cases.yaml", "skill: good-skill\ncases:\n  c1:\n    prompt: x\n")
-        code, out = self.r.run("--evals")
+    def test_license_copyright_holder_is_allowed(self):
+        b = "A" + "ID"
+        self.r.file("LICENSE", "MIT License\n\nCopyright (c) 2026 " + b + " Project\n")
+        code, out = self.r.run("--brand-boundary")
+        self.assertEqual(code, 0, out)
+        self.r.file("LICENSE", "Copyright (c) 2026 " + b + " Project\nUse only for " + b + "\n")
+        code, out = self.r.run("--brand-boundary")
         self.assertEqual(code, 1, out)
-        self.assertEqual(out.count("E-EVAL"), 3, out)
 
-    def test_unknown_skill_and_missing_file_fail(self):
-        self.r.file("evals/ghost/notes.txt", "x\n")
-        code, out = self.r.run("--evals")
+    def test_lowercase_repository_name_is_not_flagged(self):
+        self.r.file("skills/good-skill/notes.md", "See aid-prj/aid-marketing-skills and MAID and AIDs.\n")
+        code, out = self.r.run("--brand-boundary")
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("E-BRAND", out)
+
+    def test_known_file_stays_known_after_partial_cleanup(self):
+        b = "A" + "ID"
+        p = "skills/good-skill/notes.md"
+        self.r.file(p, f"{b}\n{b}\n")
+        base = os.path.join(self.r.root, "baseline.json")
+        self.r.run("--brand-boundary", "--write-baseline", base)
+        self.r.file(p, f"{b}\n")
+        code, out = self.r.run("--brand-boundary", "--baseline", base)
+        self.assertEqual(code, 0, out)
+        self.r.file("README.md", b + "\n")
+        code, out = self.r.run("--brand-boundary", "--baseline", base)
         self.assertEqual(code, 1, out)
-        self.assertIn("does not name an existing skill", out)
-        self.assertIn("no cases.yaml", out)
 
 
 if __name__ == "__main__":

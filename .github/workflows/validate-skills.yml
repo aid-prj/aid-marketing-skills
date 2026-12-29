@@ -31,8 +31,8 @@ jobs:
         run: python3 -m unittest discover -s tests -v
 
       - name: Validate skills against the known-findings baseline
-        run: python3 scripts/validate_skills.py . --legacy-ids --evals --baseline scripts/validate_skills_baseline.json
+        run: python3 scripts/validate_skills.py . --legacy-ids --brand-boundary --baseline scripts/validate_skills_baseline.json
 
       - name: Report the full findings list (does not fail the run)
         if: always()
-        run: python3 scripts/validate_skills.py . --legacy-ids --evals || true
+        run: python3 scripts/validate_skills.py . --legacy-ids --brand-boundary || true
