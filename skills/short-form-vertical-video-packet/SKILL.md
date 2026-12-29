@@ -7,17 +7,17 @@ description: "Strictly model-agnostic, tool-agnostic 6 to 30 second 9:16 short-f
 # Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity)
 
 ## F1 Header block
-Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
+Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a generation-ready, vendor-neutral Execution Packet for 6 to 30 second `9:16` vertical videos (Reels, TikTok, YouTube Shorts, and short corporate/PR clips). It is strictly model-agnostic and tool-agnostic: it writes the script, first-2-second hook, narrative arc, timed beat sheet, continuity lock list, Japanese text safe zones, sound-off subtitle pacing, voice/sound direction, and concrete retake criteria in plain structured fields that any video engine or shooting/editing team can execute via an optional external adapter note. It never names AI video models, voice vendors, or editing apps, and never outputs engine-specific reference-tag syntax. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
+- Basis: [Local] the library Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
 - Practitioner evidence addressed:
   1. Viewers decide whether to keep watching in the first 1 to 2 seconds based on the script and opening hook, not raw picture quality ("再生を分けているのは台本、とくに最初の2秒").
   2. Generated clips frequently fail because they are pretty footage with no narrative structure ("画質ではなく「番組になっていない」").
   3. Product shape, logo, colour, or character identity drifts between cuts; uncanny motion (water, hands, faces) breaks trust; uniform cut and subtitle rhythm feels mechanical.
   4. Vague retake notes ("もっと高級感を") trap teams in endless regeneration loops instead of fixing the single weakest timestamp.
-- Evidence labels (working record only): [SUPPLIED] Brand Holotype Model guardrails, approved source brief/article, verified product facts, real product/logo/spokesperson reference assets; [AID] 6-30s story-arc structure, beat timing, continuity lock, safe zones, and retake protocol.
+- Evidence labels (working record only): [SUPPLIED] Brand Holotype Model guardrails, approved source brief/article, verified product facts, real product/logo/spokesperson reference assets; [Local] 6-30s story-arc structure, beat timing, continuity lock, safe zones, and retake protocol.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -79,7 +79,7 @@ Field 9. Acceptance & Chain Handoff (`acceptance_and_handoff`):
 - Downstream QA: `generated-asset-acceptance-check` -> `google-abcd` / `rule-of-six-editing` (when ad/edit audit applies) -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
+`Source: the library Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -120,10 +120,10 @@ Credit line (verbatim at bottom of working record):
 - T3 (Engine neutrality): verify zero video/voice vendor names or proprietary tag syntax appear anywhere in the packet.
 
 ## F11 No leakage
-- Strip all internal working tags (`[SUPPLIED]`, `[AID]`, `材料なし`, `【要確認】`) from delivered production packets.
+- Strip all internal working tags (`[SUPPLIED]`, `[Local]`, `材料なし`, `【要確認】`) from delivered production packets.
 
 ## F12 Custody
-- Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`.
+- Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`.
 
 ## Procedure
 1. **Lock Duration & Hybrid Capture Mode:** Confirm 6-30s 9:16 spec and decide which elements require real capture (product, logo, lead human) vs. generation.
