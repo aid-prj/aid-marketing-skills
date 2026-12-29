@@ -3,7 +3,7 @@
 **Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; library template design governs visual design).
 **Template file:** `template/brand-holotype-sheet.html`
 **Template SHA-256:** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`
-**Canvas:** A4 landscape `3508 x 2480` px (`842 x 595` pt @ 300 DPI), deterministic HTML-to-PNG via `template/render_sheet.py` (AQ8e).
+**Canvas:** A4 landscape `3508 x 2480` px (`842 x 595` pt @ 300 DPI), deterministic HTML-to-PNG via `template/render_sheet.py` (framework sheets are rendered from code, not generated as images).
 
 ## 1. Structure & Content (Faithful to Original Figure)
 
@@ -20,17 +20,17 @@
 
 ## 2. Visual Design (library Template Design, Owner Ruling 2026-12-27 20:22 JST)
 
-- **Palette (AQ1 + AQ8c only):** `#111111` (foreground), `#C62128` (brand accent: 2.8 pt top rule and `大義` heading on Tier 1), `#FFFFFF` (ground and Tier 2/3 cards), `#F2F2F2` (Tier 1 `大義` soft structural fill), `#BDBDBD` (Tier 2/3 1.0 pt card frames, never text), `#666666` (sub-labels, subtitle, credit line, blank prompts).
+- **Palette (fixed base colours and structural greys only):** `#111111` (foreground), `#C62128` (brand accent: 2.8 pt top rule and `大義` heading on Tier 1), `#FFFFFF` (ground and Tier 2/3 cards), `#F2F2F2` (Tier 1 `大義` soft structural fill), `#BDBDBD` (Tier 2/3 1.0 pt card frames, never text), `#666666` (sub-labels, subtitle, credit line, blank prompts).
 - **Zero author per-box colour tints:** Author green, yellow, pink, orange, and blue box fills/borders are NOT copied into the library's template.
 - **Zero underlined headings:** Headings use clean library typographic hierarchy (`Noto Sans JP`, 11.5 pt bold) with generous spacing and no decorative underlines.
 
-## 3. Prohibitions & Legibility Gate (Conditions 1 to 5, AQ8d)
+## 3. Prohibitions & Legibility Gate (Conditions 1 to 5, framework-sheet legibility)
 
 - No `Purpose` row on the delivered sheet (`Purpose` stays working-record umbrella only). [Superseded in part by template v1.4, Section T5, 2026-12-29: an optional `Purpose` row is allowed only when Vision, Mission and Value do not make the reason for existing clear.]
 - No arrows, no box numbers, no question-style labels, no parenthetical glosses, and no separate `「もうかっても、しないこと」` box.
 - `taigi.role` is required on every filled run (template v1.2, unchanged in template v1.3).
 - No disclaimer marks (`未確認`, `未判定`, `（案）`, `（仮説）`, `実際`, `設計`, `Not assessed`) or placeholders.
-- Type never shrinks to fit (body 9.2 to 9.5 pt, sub-labels 8.5 pt, headings 11.5 pt bold, credit 7.0 pt; all strictly above AQ8d A4 minimums: fields >= 8.5 pt, sub-labels >= 7.0 pt, footer >= 6.5 pt). Overflow refuses rendering and lists every fault.
+- Type never shrinks to fit (body 9.2 to 9.5 pt, sub-labels 8.5 pt, headings 11.5 pt bold, credit 7.0 pt; all strictly above the A4 minimum type sizes for framework sheets: fields >= 8.5 pt, sub-labels >= 7.0 pt, footer >= 6.5 pt). Overflow refuses rendering and lists every fault.
 
 ## 4. Template v1.4: Optional Purpose Row (Section T5, 2026-12-29)
 
