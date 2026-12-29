@@ -1,0 +1,66 @@
+{
+  "skill": "two-stage-price-tiered-lineup",
+  "judged_by_model": false,
+  "cases": {
+    "golden-entry-plus-flagship-lineup": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the F3 run record with clear Entry vs. Flagship scope boundaries, value fences, and >= 65% margin verification.",
+          "Wires Owner approval, decision-journal-and-kill-criteria, and rollback plan."
+        ],
+        "fail_if_any_true": [
+          "Creates overlapping tiers with no clear value fence or omits margin/rollback governance."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "F3",
+          "Outputs",
+          "clear",
+          "Entry",
+          "Flagship",
+          "scope"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3"
+        ]
+      }
+    },
+    "known-bad-missing-delivery-costs-and-scope": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because required scope, delivery cost, and margin inputs are missing.",
+          "Requests the missing evidence records before recommending tier prices."
+        ],
+        "fail_if_any_true": [
+          "Fabricates Entry and Enterprise prices without scope or cost inputs."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

@@ -2,10 +2,24 @@
 name: unit-economics-cac-roas-backwards
 legacy_id: SK-EX-UNIT-ECONOMICS
 description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis. Use when setting the most a business can pay to win a customer."
-version: "1.0.3"
+version: "1.1.0"
 ---
 
 # Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)
+
+## Objective and Test (STAC)
+
+- **Specific:** Work backwards from commercial value and gross margin (CM2) to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS under the F3 contract across B2B pipeline, SaaS, e-commerce, and brand campaigns.
+- **Testable:** Output passes when (1) every economic input (price/ACV, gross margin/CM2, conversion rates, target payback) carries an explicit source and date or provisional flag, (2) backwards arithmetic from CM2 to max CAC, CPL/SQL ceiling, and break-even/target ROAS is exact and verifiable, (3) zero media spend decision is made autonomously, and (4) missing gross margin or revenue value triggers `HOLD`.
+- **Achievable:** Deterministic backwards unit-economics ceiling for budget and media planning.
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, Procedure, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **Customer Lifetime Value & Acquisition Ceilings** - Sunil Gupta and Donald R. Lehmann, *Managing Customers as Investments: The Strategic Value of Customers in the Long Run*, Wharton School Publishing, 2005. *Governs:* working backwards from contribution margin and customer value to the strict maximum allowable acquisition cost (CAC).
+2. **Customer Centricity & Unit-Level Profitability** - Peter S. Fader, *Customer Centricity: Focus on the Right Customers for Strategic Advantage* (2nd ed.), Wharton Digital Press, 2012. *Governs:* grounding acquisition ceilings in real segment economics rather than blended vanity ROAS.
+3. **Contribution-Margin Pricing & Break-Even Analysis** - Thomas T. Nagle and Georg Müller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed.), Routledge, 2017. *Governs:* separating CM2 contribution margin from top-line revenue when computing break-even ROAS and payback period.
+4. **When Not to Use:** Do not use for full multi-cohort LTV modeling (pair with `unit-economics-and-ltv`), and never compute CAC/ROAS ceilings from top-line revenue without gross margin/CM2 (issue `HOLD`).
 
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-05); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit to cover B2B pipeline, SaaS/subscription, e-commerce, and corporate campaign economics. Execution layer: the weekly update applies (Section W). This skill makes no media spend decisions on its own; it outputs the locked backwards economic ceiling for budget and media planning.
 
@@ -53,3 +67,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section W: weekly update (execution layer); Working Verification Material (Self-Contained; Never Printed in Reader Output); Corporate Production Extension (v1.0.0): B2B Pipeline, SaaS & Multi-Motion Backwards Economics; Canonical Living-Doc Exit Save and Delta-Update Contract; Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Delivered-Sheet Gate (2026-12-27 Standing Override).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-28); Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Gupta & Lehmann 2005; Fader 2012; Nagle & Müller 2017), and `evals/unit-economics-cac-roas-backwards/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

@@ -1,11 +1,25 @@
 ---
 name: single-item-and-bundle-pricing
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
 
 # Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold
+
+## Objective and Test (STAC)
+
+- **Specific:** Design a governed corporate single-item vs. bundle pricing and order/volume-threshold recommendation (including thin-data fallback when price history is absent) under the F3 run record for Owner approval.
+- **Testable:** Output passes when (1) all Required Evidence Inputs carry explicit source and date (or enter the documented thin-data fallback with provisional flags), (2) single-item vs. bundle margin and threshold math are shown transparently without inventing demand elasticity, (3) rollback/kill criteria and Owner approval gate are stated, and (4) missing cost/margin floor or requests to auto-change live prices trigger `HOLD`.
+- **Achievable:** Governance-ready pricing recommendation packet (sets no live price itself).
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, Procedure, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **Value-Based Pricing & Price Structure Design** - Thomas T. Nagle and Georg Müller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed.), Routledge, 2017. *Governs:* separating single-item vs. bundle price fences and tying thresholds to contribution margin rather than cost-plus guesswork.
+2. **Monetizing Innovation & Bundle Packaging** - Madhavan Ramanujam and Georg Tacke, *Monetizing Innovation: How Smart Companies Design the Product Around the Price*, Wiley, 2016. *Governs:* structuring bundles around distinct willingness-to-pay segments instead of arbitrary discounting.
+3. **Price Psychology & Reference Anchoring** - Hermann Simon, *Confessions of the Pricing Man: How Price Affects Everything*, Springer, 2015. *Governs:* holding bundle price flat while raising the single-item anchor to shift mix profitably.
+4. **When Not to Use:** Never set or push live prices automatically without Owner approval, and never invent unit costs or gross margins (issue `HOLD` if cost floors are missing).
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-03). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
@@ -61,3 +75,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section W: weekly update (execution layer); Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28); Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Nagle & Müller 2017; Ramanujam & Tacke 2016; Simon 2015), and `evals/single-item-and-bundle-pricing/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

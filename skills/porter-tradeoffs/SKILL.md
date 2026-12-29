@@ -1,18 +1,32 @@
 ---
 name: porter-tradeoffs
+version: "0.7.0"
 description: "Diagnoses whether a company's stated strategy is a real strategy in Porter's sense, only operational effectiveness, or straddling, and says what to fix first. Use when someone asks whether a strategy is really a strategy, whether rivals could copy it, or what it trades off. It does not design a new strategy."
 metadata:
-  version: "0.6.9"
+  version: "0.7.0"
 ---
 
-Part 1 of 4 - porter-tradeoffs v0.6.5 (SKILL.md, Header through Procedure Step 4)
+Part 1 of 4 - porter-tradeoffs v0.7.0 (SKILL.md, Header through Procedure Step 4)
 
 ---
 name: fw-sc-005-porter-tradeoffs
 description: Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense ("What Is Strategy?", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is "really a strategy", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics.
-version: 0.6.8
+version: 0.7.0
 ---
-# Porter trade-offs / What Is Strategy? (v0.6.5)
+# Porter trade-offs / What Is Strategy? (v0.7.0)
+
+## Objective and Test (STAC)
+
+- **Specific:** Diagnose whether a company's or business unit's stated strategy (given its real activities as of a date) is a genuine strategy in Michael E. Porter's sense, only operational effectiveness (OE), or straddling, identifying which weakness to fix first and in which direction.
+- **Testable:** Output passes when (1) Procedure Steps 0 through 11 execute in order on the supplied dated activity record, (2) every activity is sorted strictly into OE vs. strategic positioning with explicit trade-offs and copier costs, (3) diagnosis never invents a new strategy or chooses between options on unbriefed economics, and (4) missing company activity records or dates trigger `HOLD` rather than generic commentary.
+- **Achievable:** Rigorous Porter activity-system diagnostic grounded exclusively in supplied dated activities.
+- **Consistent:** Preserves every existing Procedure step (Steps 0-11) and all `references/` rules verbatim.
+
+## Primary Frameworks
+
+1. **What Is Strategy? (Operational Effectiveness vs. Strategic Positioning, Trade-Offs, and Activity-System Fit)** - Michael E. Porter, "What Is Strategy?", *Harvard Business Review*, Vol. 74, No. 6, pp. 61-78, Nov-Dec 1996. *Governs:* Steps 1-11 verbatim: separating OE from positioning (pp. 61-64), identifying the source of position (pp. 65-68), testing trade-offs and straddling (pp. 65, 68-70), and evaluating activity-system fit (pp. 70-75).
+2. **Competitive Advantage & Activity Value Chain (Supporting Context)** - Michael E. Porter, *Competitive Advantage: Creating and Sustaining Superior Performance*, Free Press, 1985. *Governs:* decomposing the firm's concrete activities rather than abstract mission slogans.
+3. **When Not to Use:** Do not use to design a brand-new strategy from scratch or pick between options on financial modeling (this skill diagnoses an existing stated strategy and activity system only).
 
 ## Procedure
 Work through the steps in order. Steps 3 to 7 can loop: a fact found in one step often changes another.
@@ -55,7 +69,7 @@ Tests:
 
 ### Step 4. Unique activities (pp. 64–65, 68)
 List the activities that are different, or similar but done differently, and say for each what in the position it serves. This is the "tailored set" (A, p. 68). Name the rival practice it differs from where the case gives one (the library).
-Part 2 of 4 - porter-tradeoffs v0.6.5 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
+Part 2 of 4 - porter-tradeoffs v0.7.0 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
 
 ### Step 5. Trade-offs and what they cost a copier (pp. 65, 68–70, 74–75, 77)
 For each candidate trade-off, fill one row:
@@ -81,3 +95,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: Steps 6 to 11 (continued from SKILL.md); Header Block (F1); Job (read this first); Required Evidence Inputs; MANDATORY OUTPUT RULES (F3 - verbatim from Master references); Exclusions, Named (F5); No Additions Rule (F6); Deviation Classes (F7, D1–D21); Load before the first answer; Where it sits in the chain (internal; never name these in an answer); Inputs; Short forms and follow-ups (the library); Output format (the library - ordered per F8); Plain-explanation output rule (the library) (the library, updated in v0.6.0 per F8); Evidence and inference labels (the library); When the inputs are thin (the library); Failure modes to avoid; Self-checks (run internally before sending; never print them; any "no" = fix first); Package record & custody (F12); Reference Files Attached / Carried in Full (porter-tradeoffs v0.6.0); Gate 1 / F9 Custody Check Summary (v0.6.0); Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Unverified & Honesty Gate（未確認データの扱い）; Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: 0.6.5); Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: Source Pin and Tags on the Rules in This File (F2).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28).
+
+## Changelog
+
+### v0.7.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Porter 1996; Porter 1985), and `evals/porter-tradeoffs/cases.yaml` + `assertions.json`.
+- Preserved all existing Procedure steps (Steps 0-11) and `references/` files verbatim. Retired rules: none.
