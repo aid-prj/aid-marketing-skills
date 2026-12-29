@@ -5,7 +5,7 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.4 (2026-12-29: optional Purpose row inside 大義, shown only when taigi.purpose is given together with taigi.purpose_shown_because, the working-record reason why Vision, Mission and Value do not make the reason for existing clear; Role stays always rendered; book 音部大輔『ブランディングの文法』 pp. 99-101. Otherwise as v1.3.) LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; library template design governs visual design; skill v1.21.0).
+// LOCKED TEMPLATE v1.5 (skill v1.22.2, 2026-12-29, design only, design standards v1.2.2: thin rules replace boxes that only hold text; one heavy level (title), headings carried by size, labels by grey; red only on the 大義 rule and heading. Words, fields, rows, tiers and order are those of v1.4.) LOCKED TEMPLATE v1.4 (2026-12-29: optional Purpose row inside 大義, shown only when taigi.purpose is given together with taigi.purpose_shown_because, the working-record reason why Vision, Mission and Value do not make the reason for existing clear; Role stays always rendered; book 音部大輔『ブランディングの文法』 pp. 99-101. Otherwise as v1.3.) LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; library template design governs visual design; skill v1.21.0).
 // Palette: #111111, #C62128, #FFFFFF + structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, Purpose row only when declared, no arrows, no added glosses, no disclaimers.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
@@ -79,7 +79,7 @@ function check(d){
   for(const k of ["benefit","equity","personality","icon","function_performance"])chkStr(k,d[k],false);
 }
 let g,SG=null;
-const font=(z,b)=>{g.font=(b?"700 ":"400 ")+z+"px "+FF};
+const font=(z,b)=>{g.font=(b===true?"700 ":b?b+" ":"400 ")+z+"px "+FF};
 const wid=(t,z,b)=>{font(z,b);return g.measureText(t).width};
 function units(t){
   const raw=SG?[...SG.segment(t)].map(x=>x.segment):t.match(/[0-9A-Za-z.,%]+|[\s\S]/g)||[],o=[];
@@ -101,24 +101,16 @@ function wrap(t,w,z,b){
   }
   return out;
 }
-function drawCard(x,y,w,h,opts){
-  const fill=opts&&opts.fill?opts.fill:PAPER;
-  const stroke=opts&&opts.stroke?opts.stroke:LINE;
-  const lw=opts&&opts.lw?opts.lw:1.0;
-  g.fillStyle=fill;g.fillRect(x,y,w,h);
-  g.strokeStyle=stroke;g.lineWidth=lw;g.strokeRect(x+lw/2,y+lw/2,w-lw,h-lw);
-  if(opts&&opts.topAccent){
-    g.fillStyle=opts.topAccent;g.fillRect(x,y,w,2.8);
-  }
-}
+// One rule on the top edge of a tier or column; no box.
+function drawRule(x,y,w,color,weight){g.fillStyle=color;g.fillRect(x,y,w,weight)}
 function drawHeading(text,x,y,color){
-  font(11.5,true);g.fillStyle=color||INK;g.fillText(text,x,y);
+  font(13,500);g.fillStyle=color||INK;g.fillText(text,x,y);
 }
 function drawParas(path,blocks,x,y,w,maxY,z,ld,color){
-  let cy=y;
+  let cy=y;const labelColor=color===MUTE?INK:MUTE;
   for(const blk of blocks){
     if(blk.label){
-      font(8.5,true);g.fillStyle=MUTE;g.fillText(blk.label,x,cy);cy+=12.5;
+      font(8.5,false);g.fillStyle=labelColor;g.fillText(blk.label,x,cy);cy+=12.5;
     }
     const lines=wrap(blk.text,w,z,false);
     font(z,false);g.fillStyle=color;
@@ -134,17 +126,19 @@ function drawParas(path,blocks,x,y,w,maxY,z,ld,color){
 function draw(d){
   const E=!d;SG=typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter("ja",{granularity:"word"}):null;
   g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
-  const M=28,G=10;
+  const M=28,G=10,CG=18; // G: between tiers. CG: between columns (rules, not boxes)
   // Top header (library editorial typography)
-  font(15,true);g.fillStyle=INK;g.fillText("ブランド・ホロタイプ・モデル",M,28);
-  font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype Model",M+222,28);
+  const TITLE="ブランド・ホロタイプ・モデル";
+  font(18,true);g.fillStyle=INK;g.fillText(TITLE,M,29);
+  const titleW=wid(TITLE,18,true);
+  font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype Model",M+titleW+12,29);
   const metaRight=E?"ブランド名：＿＿＿＿＿＿＿＿　作成日：　　年　月　日":d.brand+"　｜　"+d.date;
-  font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),28);
+  font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),29);
   const col=E?MUTE:INK;
-  // Tier 1: 大義 (full width, library soft fill + #111111 border + #C62128 top accent rule)
+  // Tier 1: 大義 (full width, one #C62128 rule on top: the only red on the sheet, with the heading)
   const y1=38,h1=126,w1=W-2*M;
-  drawCard(M,y1,w1,h1,{fill:SOFT,stroke:INK,lw:1.2,topAccent:RED});
-  drawHeading("大義",M+14,y1+24,RED);
+  drawRule(M,y1,w1,RED,2.4);
+  drawHeading("大義",M,y1+24,RED);
   const showP=!E&&d.taigi.purpose!=null&&String(d.taigi.purpose).trim()!=="";
   const tRows=[];
   if(showP)tRows.push(["Purpose","taigi.purpose",d.taigi.purpose]);
@@ -156,9 +150,9 @@ function draw(d){
   );
   let ty=y1+(showP?40:44);
   const rowStep=showP?14:17;
-  const labelW=56,textX=M+14+labelW+10,textW=w1-28-labelW-10;
+  const labelW=56,textX=M+labelW+10,textW=w1-labelW-10;
   for(const [lbl,pth,val] of tRows){
-    font(9.5,true);g.fillStyle=INK;g.fillText(lbl,M+14,ty);
+    font(9.5,false);g.fillStyle=E?INK:MUTE;g.fillText(lbl,M,ty);
     const lines=wrap(val,textW,9.5,false);
     font(9.5,false);g.fillStyle=col;
     for(let i=0;i<lines.length;i++){
@@ -169,26 +163,26 @@ function draw(d){
     if(!E)drawn[pth]=val;
     ty+=rowStep;
   }
-  // Tier 2: 3 equal boxes (library white ground + #BDBDBD structural frame, no tints, no underlines)
-  const y2=y1+h1+G,h2=188,w2=(w1-2*G)/3;
+  // Tier 2: 3 equal columns, one thin ink rule on top of each
+  const y2=y1+h1+G,h2=188,w2=(w1-2*CG)/3;
   // 市場・競合
-  drawCard(M,y2,w2,h2);
-  drawHeading("市場・競合",M+14,y2+24);
-  const cyM=drawParas(E?null:"market.category_market",[{label:"製品カテゴリー市場",text:E?HINTS.category_market:d.market.category_market,gap:10}],M+14,y2+44,w2-28,y2+h2-10,9.5,13.5,col);
-  drawParas(E?null:"market.benefit_market",[{label:"ベネフィット市場",text:E?HINTS.benefit_market:d.market.benefit_market,gap:4}],M+14,cyM,w2-28,y2+h2-10,9.5,13.5,col);
+  drawRule(M,y2,w2,INK,.75);
+  drawHeading("市場・競合",M,y2+24);
+  const cyM=drawParas(E?null:"market.category_market",[{label:"製品カテゴリー市場",text:E?HINTS.category_market:d.market.category_market,gap:10}],M,y2+44,w2-2,y2+h2-10,9.5,13.5,col);
+  drawParas(E?null:"market.benefit_market",[{label:"ベネフィット市場",text:E?HINTS.benefit_market:d.market.benefit_market,gap:4}],M,cyM,w2-2,y2+h2-10,9.5,13.5,col);
   // ターゲット消費者
-  const x2b=M+w2+G;
-  drawCard(x2b,y2,w2,h2);
-  drawHeading("ターゲット消費者",x2b+14,y2+24);
-  const cyT=drawParas(E?null:"target.brand_target",[{label:"ブランド・ターゲット",text:E?HINTS.brand_target:d.target.brand_target,gap:10}],x2b+14,y2+44,w2-28,y2+h2-10,9.5,13.5,col);
-  drawParas(E?null:"target.promotion_target",[{label:"プロモーション・ターゲット",text:E?HINTS.promotion_target:d.target.promotion_target,gap:4}],x2b+14,cyT,w2-28,y2+h2-10,9.5,13.5,col);
+  const x2b=M+w2+CG;
+  drawRule(x2b,y2,w2,INK,.75);
+  drawHeading("ターゲット消費者",x2b,y2+24);
+  const cyT=drawParas(E?null:"target.brand_target",[{label:"ブランド・ターゲット",text:E?HINTS.brand_target:d.target.brand_target,gap:10}],x2b,y2+44,w2-2,y2+h2-10,9.5,13.5,col);
+  drawParas(E?null:"target.promotion_target",[{label:"プロモーション・ターゲット",text:E?HINTS.promotion_target:d.target.promotion_target,gap:4}],x2b,cyT,w2-2,y2+h2-10,9.5,13.5,col);
   // ベネフィット
-  const x2c=M+2*(w2+G);
-  drawCard(x2c,y2,w2,h2);
-  drawHeading("ベネフィット",x2c+14,y2+24);
-  drawParas(E?null:"benefit",[{text:E?HINTS.benefit:d.benefit,gap:4}],x2c+14,y2+44,w2-28,y2+h2-10,9.5,14,col);
-  // Tier 3: 4 equal boxes (エクイティ, パーソナリティ, アイコン, 機能・性能)
-  const y3=y2+h2+G,h3=188,w3=(w1-3*G)/4;
+  const x2c=M+2*(w2+CG);
+  drawRule(x2c,y2,w2,INK,.75);
+  drawHeading("ベネフィット",x2c,y2+24);
+  drawParas(E?null:"benefit",[{text:E?HINTS.benefit:d.benefit,gap:4}],x2c,y2+44,w2-2,y2+h2-10,9.5,14,col);
+  // Tier 3: 4 equal columns (エクイティ, パーソナリティ, アイコン, 機能・性能)
+  const y3=y2+h2+G,h3=188,w3=(w1-3*CG)/4;
   const botSpec=[
     ["エクイティ","equity",E?HINTS.equity:d.equity],
     ["パーソナリティ","personality",E?HINTS.personality:d.personality],
@@ -196,10 +190,10 @@ function draw(d){
     ["機能・性能","function_performance",E?HINTS.function_performance:d.function_performance]
   ];
   botSpec.forEach(([hd,pth,txt],idx)=>{
-    const bx=M+idx*(w3+G);
-    drawCard(bx,y3,w3,h3);
-    drawHeading(hd,bx+12,y3+24);
-    drawParas(E?null:pth,[{text:txt,gap:4}],bx+12,y3+44,w3-24,y3+h3-10,9.2,13.4,col);
+    const bx=M+idx*(w3+CG);
+    drawRule(bx,y3,w3,INK,.75);
+    drawHeading(hd,bx,y3+24);
+    drawParas(E?null:pth,[{text:txt,gap:4}],bx,y3+44,w3-2,y3+h3-10,9.2,13.4,col);
   });
   // Credit line
   font(7,false);g.fillStyle=MUTE;g.fillText(CREDIT,M,580);

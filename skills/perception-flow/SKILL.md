@@ -2,10 +2,10 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.3.4"
+version: "0.3.5"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.3
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
 
 ## Run from whatever you are given (overrides every stop below)
 
