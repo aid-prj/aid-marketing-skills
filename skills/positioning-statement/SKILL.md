@@ -91,10 +91,14 @@ Author rules, library additions, the review check, and later additions are in [r
 ## Mature category leader check (v1.7.0)
 **Objective:** a positioning statement against a mature category leader should not settle for becoming a well-made second place. Before locking a statement that moves the brand toward the leader's position, check whether the evaluation axes can be moved instead: place the brands first, discover the axes, and prefer raising the importance of an attribute the brand already stands on, unless the case is an existential turnaround. The full protocol and its record check are in `positioning-conflict-resolution`, [references/dynamic-positioning.md](../positioning-conflict-resolution/references/dynamic-positioning.md). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162. The Calder statement form itself is unchanged.
 
+## Failure and consumer benefit check (v1.7.0)
+Before locking the statement, run the mandatory Point of Failure check, map parity and failure points to product, price, place and promotion, and rewrite each Point of Difference as a consumer benefit, as set out in [references/failure-and-benefit-check.md](references/failure-and-benefit-check.md). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 93-95.
+
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
 
+- [references/failure-and-benefit-check.md](references/failure-and-benefit-check.md): read before locking the positioning statement.
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: Mandatory output rules (continued from SKILL.md); Deviation classes (continued from SKILL.md); Author rules and later additions (continued from SKILL.md); Required Evidence Inputs; Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Delivered-Sheet Gate (2026-12-27 Standing Override); Design Specification (Self-Contained; Certification Gate).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28); Version note (2026-12-28).
 - [references/background.md](references/background.md): read when you need the source rules. It holds: the Calder (2010) author rules that were embedded in SKILL.md.
@@ -103,6 +107,8 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v1.7.0 (2026-12-29)
 - Objective: avoid settling for a well-made second place against a mature category leader. Added the mature category leader check, pointing to the dynamic positioning protocol. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162.
+
+- Objective: prevent release of an offer customers would reject, and keep only differences customers value. Added the mandatory Point of Failure check, the product, price, place and promotion checks for parity and failure points, and the conversion of each Point of Difference into a consumer benefit. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 93-95.
 
 ### v1.6.0 (2026-12-29)
 - Operationalized Calder Three-Part Internal Statement Gate (1 sentence, 3 parts, GATE 1-17 pass) with dedicated eval; removed decorative Ries & Trout / Dunford citation to align strictly with GATE 13.

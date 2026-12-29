@@ -5,9 +5,9 @@
 **When it applies:** a genuine collision between moving the brand and moving the axes, and a mature category leader holds the current frame. In every other case the existing tie-break stands unchanged.
 
 **Protocol:**
-1. **Treat the map as a resource-advantage map.** Use it to decide where and how to build resource advantage, not only to describe the current positions (pp. 147-148, 158-159). It is most useful when brands offer different benefits to the same target. If target and benefit are nearly the same, the problem is a missing distinctive benefit, not position (p. 148, p. 159).
+1. **Treat the map as a resource-advantage map.** Use it to decide where and how to build resource advantage, not only to describe the current positions (pp. 147-148, 158-159). It is most useful when brands offer different benefits to the same target. If target and benefit are nearly the same, the problem is a missing distinctive benefit, not position (pp. 147-148).
 2. **Place the brands first, then discover the axes.** Put the own brand in one quadrant, similar rivals in the adjacent quadrants, and the most different rival opposite, keeping major rivals out of the own quadrant where possible. Then find the four axis ends that explain that layout, checked against consumer perception (pp. 159-160).
-3. **Make all four quadrants attractive.** Each axis end names something some consumers want, so brands do not all crowd into one quadrant (p. 159).
+3. **Make all four quadrants attractive.** Each axis end names something some consumers want, so brands do not all crowd into one quadrant (pp. 158-159).
 4. **Prefer moving the axes to moving the brand.** Moving the brand across quadrants costs resources and can lose accumulated meaning and loyal users; moving toward the leader tends to produce at best a well-made second place. Moving the axes means raising the importance of an attribute the brand already stands on, or reinterpreting that attribute so it becomes more attractive, which is market creation (pp. 160-161).
 5. **Exception:** moving the brand is allowed only in an existential turnaround, and the record then states the risk to the DNA and loyal users.
 6. **Use competitor activity as a resource.** Record which rival's activity can raise an axis the brand shares, so the brand can concentrate its own resources on the other axis (p. 162).

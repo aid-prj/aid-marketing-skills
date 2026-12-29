@@ -1,5 +1,5 @@
 # Foundation modes
-**Objective:** keep the foundation order for the cases that need it, while an existing brand's annual plan does not have to rewrite brand DNA every year, and a real 4P breakthrough can send the work back up for review instead of changing the target or benefit afterwards to fit the 4P. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 141-143, 146, 154, where the strategy syntax is described as not a one-way process chart.
+**Objective:** keep the foundation order for the cases that need it, while an existing brand's annual plan does not have to rewrite brand DNA every year, and a real 4P breakthrough can send the work back up for review instead of changing the target or benefit afterwards to fit the 4P. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 141-143, 153, where the strategy syntax is described as not a one-way process chart.
 
 | Mode | Entry condition | Required record | What the gate does |
 |---|---|---|---|

@@ -6,7 +6,7 @@ Perception Flow Model, brief) stays the default for new brands and for strategy-
 cascades, while an existing brand's annual plan can reuse its locked Brand Holotype Model
 DNA, and a real 4P breakthrough can send the work back up to review Strategy and the
 Brand Holotype Model instead of rewriting the target or benefit to fit the 4P.
-Source: 音部大輔『ブランディングの文法 意味と市場の創造』(宣伝会議, 2026), pp. 141-143, 146, 154.
+Source: 音部大輔『ブランディングの文法 意味と市場の創造』(宣伝会議, 2026), pp. 141-143, 153.
 
 Usage:
   python3 check_foundation_mode.py mode-record.json

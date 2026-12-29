@@ -1,0 +1,10 @@
+## Failure and consumer benefit check (v1.7.0)
+**Objective:** customers consider an offer only when it meets their basic expectations, and they choose it for differences that benefit them. Run this check before locking any positioning statement. Keep the internal Calder statement form unchanged and put the results in the separate supporting notes.
+
+Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 93-95. Use the project's Brand Context Pack for the brand facts and customer evidence.
+
+1. **Point of Failure (mandatory):** list the reasons the customer would remove this offer from consideration, compared with what customers generally expect in the category or from a specific rival (pp. 93-94). Also check that the offer meets the Points of Parity, the expected conditions that keep it among the choices (pp. 93-94). For each Point of Failure, record the customer evidence, the corrective action and its status. Mark missing evidence as unknown. Hold release while any Point of Failure is unresolved or the check has not been done.
+2. **Parity and failure as marketing-mix checks:** check the offer's product, price, place and promotion (4P) to confirm that it meets every required Point of Parity and avoids every Point of Failure (pp. 94-95). Record each point against the marketing-mix element responsible for it. Points of Parity and Points of Failure are checks on how the offer is delivered (pp. 94-95).
+3. **Each Point of Difference becomes a consumer benefit:** rewrite every Point of Difference as a benefit a customer would value. A difference that customers do not connect to a benefit is unlikely to distinguish the offer for them (p. 94). If a candidate difference cannot be rewritten with supporting evidence, do not use it as the Point of Difference. Prefer a benefit backed by the brand's own resources, which competitors find harder to copy (p. 94).
+
+Record fields: Points of Failure with evidence and status; Point of Parity and Point of Failure checks for product, price, place and promotion; each Point of Difference and its consumer benefit.

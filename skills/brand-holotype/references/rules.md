@@ -466,7 +466,7 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 
 ### T5.2 Three benefit archetypes as an audit lens
 - **Objective:** the Benefit box names something the consumer gains, and teams often stop at product functions. The lens widens the search before the benefit is chosen.
-- **Rule:** before the Benefit box is locked, check the candidate benefits against three archetypes and record which ones were considered: personal pleasure (using, conserving or strengthening one's own abilities), social pleasure (building, keeping or improving relationships with other people and society), and vicarious pleasure (enjoying, through empathy or immersion, something one cannot do oneself). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 111-115, where the author presents the three as a hypothesis useful as a reference axis.
+- **Rule:** before the Benefit box is locked, check the candidate benefits against three archetypes and record which ones were considered: personal pleasure (using, conserving or strengthening one's own abilities), social pleasure (building, keeping or improving relationships with other people and society), and vicarious pleasure (enjoying, through empathy or immersion, something one cannot do oneself). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 110-114, where the author presents the three as a hypothesis useful as a reference axis.
 - **Limit:** the lens is an audit and ideation aid. It adds no box, label or row to the delivered sheet, and it never replaces the consumer-subject benefit rule.
 
 ### T5.3 Value-label language in the Benefit box
@@ -477,11 +477,11 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 ### T5.4 Meaning continuity and name-only renewal
 - **Objective:** brand meaning compounds in memory when it stays consistent, so spending works as investment.
 - **Rule:** when a renewal, relaunch or extension keeps the brand name but replaces its meaning (target or benefit), flag it as a name-only renewal in the working record and route it to review. Removing an old meaning and building a new one under the same name can cost more than a new name, because the meanings conflict. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 80-85.
-- **Dynamic equilibrium:** keep target and benefit stable over years while the 4P is renewed. Watch three causes of early decline: 4P that becomes outdated, careless widening of target or benefit, and ideas that start from 4P and flow back to change the meaning. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 118-124. The Brand Holotype Model is not rewritten at every personnel change (p. 107).
+- **Dynamic equilibrium:** keep target and benefit stable over years while the 4P is renewed. Watch three causes of early decline: 4P that becomes outdated, careless widening of target or benefit, and ideas that start from 4P and flow back to change the meaning. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 118-124. The Brand Holotype Model is not rewritten at every personnel change (p. 106).
 
 ### T5.5 Target checks
 - **Objective:** a target concentrates limited resources on people likely to use and stay with the brand.
-- **Rule:** the brand target passes two checks: enough scale to reach the business or brand objective, and homogeneity. A target written only as age and gender is flagged in the working record, and the run asks why that group was chosen and writes the traits behind it. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 117-118.
+- **Rule:** the brand target passes two checks: enough scale to reach the business or brand objective, and homogeneity. A target written only as age and gender is flagged in the working record, and the run asks why that group was chosen and writes the traits behind it. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 116-117.
 - **First entry:** when the category has a first-entry moment (a consumer's first use in the category, or a memorable life event), record whether the brand target or promotion target includes it. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, p. 74.
 
 ### T5.6 Confirmed by the 2026 edition
