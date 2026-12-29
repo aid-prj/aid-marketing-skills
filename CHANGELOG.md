@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- [perception-flow](./skills/perception-flow/SKILL.md) v0.2.22 says not to use a fix count as the main proof of a stimulus, and to show the discovery the reader made because of the order of asking.
 - Added an Inputs / Outputs / Failure behaviour section to the 20 public chain skills named most often by the chain router. Three of those skills were split with progressive disclosure so they stay within the size budget, and headers-thumbnails-social-cards was removed from the size baseline.
 - Added tests for the three shared visual helper scripts (token_lint.py, visual_gate.py, template_render.py), including failure and usage-error cases and a real render. CI installs Pillow so the render tests run there.
 - Added a top-level version field (1.3.12) to ficc-strategy-quadrant, which kept its version only under metadata.

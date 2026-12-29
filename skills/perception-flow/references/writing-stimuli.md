@@ -155,3 +155,24 @@ Use the skeptic types named in the locked panel. Write the box so that type can 
 ## Fitting the sheet
 
 The sheet and the working record use the same words. If the box does not fit, shorten the wording and keep the sentence endings. Do not drop a final 。 or other punctuation to make the text fit. A box that lost its punctuation is not the finished stimulus.
+
+## Show the discovery, not a revision count
+
+A revision count, such as how many places were fixed before and after, is a before-and-after number. Skeptical readers can read that number as luck, as one case, or as a record of a procedure. Research on skeptical business readers favours a shown mechanism and the intermediate steps over a before-and-after result, and a precise number does not by itself make an illustrative scene more credible.
+
+Do not use a fix count as the main proof of a stimulus.
+
+Show instead the specific thing the reader discovered because of the order of asking:
+
+- what the question made the reader write down, and
+- what the real issue turned out to be, compared with what the reader had assumed, in concrete business terms.
+
+Example of the pattern, generic to this flow: the reader is asked 「何を解決したいですか」 and, in answering, realizes the drop was in repeat customers rather than new ones.
+
+Why this pattern answers the recurring skeptic types:
+
+- A reader who blames the AI tool can see that the reader found the issue while answering. The finding is the reader's own, not a lucky output.
+- A reader who says one run proves nothing can see the mechanism: the order of asking produced a discovery. The box does not ask them to accept a statistic.
+- A reader who reads a scene as a procedure can see a realization, not a set of instructions or a count.
+
+Keep the discovery inside the one transition. Do not add the writer's conclusion. Keep sentence endings if the box must be shortened to fit the sheet.
