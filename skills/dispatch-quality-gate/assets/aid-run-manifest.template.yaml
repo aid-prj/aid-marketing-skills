@@ -1,0 +1,66 @@
+# aid-run-manifest.yaml (template, dispatch-quality-gate v1.0.0)
+# Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
+# A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
+
+manifest_version: "1.0"
+run_id: <output-id>
+
+deliverable:
+  id: <output-id>
+  type: <profile_visual | visual | profile_text | social_post | article | brief | internal_research | skill_change>
+  public_facing: <true | false>
+  shown_to_owner: <true | false>
+  maker: <role or seat that makes the output>
+
+foundation:
+  result: <GO | GO_INFERRED | HOLD>
+  checked_at: <YYYY-MM-DD HH:MM TZ>
+  layers:
+    strategy: {path: <strategy lock file>, lock_status: <locked | partial | unlocked>}
+    canonical_quadrant: {path: <canonical quadrant lock file>, lock_status: <...>}
+    brand_holotype: {path: <brand holotype model lock file>, lock_status: <...>}
+    perception_flow: {path: <perception flow model lock file>, lock_status: <...>}
+
+stac_objective:
+  path: <STAC objective record>
+  locked_at: <YYYY-MM-DD HH:MM TZ>
+
+scoring_criteria:
+  path: <scoring criteria file, or the STAC record if it holds the criteria>
+  locked_at: <YYYY-MM-DD HH:MM TZ>
+
+research:
+  status: <planned | done>
+  date: <YYYY-MM-DD HH:MM TZ>
+  sources:
+    - <source consulted, or planned at dispatch>
+
+skills_loaded:
+  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "<x.y.z>"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "<x.y.z>"}
+  - {name: <other skill>, repository: <aid-marketing-skills | project-overlay-skills>, version: "<x.y.z>"}
+
+reuse_freshness:
+  result: <Fresh | Stale | Possibly Stale | Hold>
+  checked_at: <YYYY-MM-DD HH:MM TZ>
+
+drafts:
+  - {path: <draft or output file>, created_at: <YYYY-MM-DD HH:MM TZ>}
+
+reviewer:
+  name: <reviewer, not the maker>
+  verdict: <PASS | FAIL>
+  reviewed_at: <YYYY-MM-DD HH:MM TZ>
+
+live_surface:
+  items:
+    - platform: <platform>
+      evidence_source: live_platform_page
+      desktop_screenshot: <screenshot of the real page, desktop width>
+      mobile_screenshot: <screenshot of the real page, mobile width>
+      measured_visible_area: {desktop: "<width>x<height> px", mobile: "<width>x<height> px"}
+      content_inside_visible_area: <true | false>
+
+score_ledger:
+  path: <project score ledger>
+  row_ref: <text that identifies this output's row in the ledger>

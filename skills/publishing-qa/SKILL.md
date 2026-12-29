@@ -1,14 +1,14 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-version: "0.1.14"
+version: "0.1.15"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
 # Publishing QA and Operations
 
 ## F1 Header block
-FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.14 (2026-12-29; made the CTA objective and achievement gates required; v0.1.13, 2026-12-29; added the 7-Point Asset Check, Note editor constraints, Editorial Checks, Optional Book Recommendation Card checks, explicit agentic checks, and the 24h and 72h post-publish check plan; 2026-12-29;2026-12-29; added the Strategy- and Framework-Driven Visual Architecture check for long-form Note articles and the 3-Part Dual-Audience Quality Bar, with no numeric media quota; 2026-12-29; added Note prompt-article pre-publish checks for verbatim cold-run proof, starter integrity, single preview, starter-linked closing CTA, Japanese punctuation spacing, and the CTA-achievement reader test record; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: publishing-qa | Framework: Publishing QA and operations | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.15 (2026-12-29; made the CTA objective and achievement gates required; v0.1.13, 2026-12-29; added the 7-Point Asset Check, Note editor constraints, Editorial Checks, Optional Book Recommendation Card checks, explicit agentic checks, and the 24h and 72h post-publish check plan; 2026-12-29;2026-12-29; added the Strategy- and Framework-Driven Visual Architecture check for long-form Note articles and the 3-Part Dual-Audience Quality Bar, with no numeric media quota; 2026-12-29; added Note prompt-article pre-publish checks for verbatim cold-run proof, starter integrity, single preview, starter-linked closing CTA, Japanese punctuation spacing, and the CTA-achievement reader test record; 2026-12-28; wired mandatory pre-publish check for passed output-quality-reader-simulator-ja v1.0.0 record on Japanese Note/X/explainer pieces; wired mandatory social-feed-skepticism-simulator-ja v1.0.0 pre-publish gate for Japanese X and Threads posts) | Master: publishing-qa Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field QA record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill checks and decides; it does not write, edit, design, check credits or numbers itself, schedule, or publish.
 
 ## F2 Source pin
@@ -175,7 +175,12 @@ Every candidate piece MUST pass all five deterministic checks below before `READ
 4. **Fact vs. Reconstruction Disclosure and Epistemic Tagging:** Confirm every case study or research piece explicitly separates primary facts from framework reconstruction, carries dated primary-source citations, and strictly separates `確認済み` (verified), `仮説` (hypothesis), and `未確認` (unverified, never printed as settled fact); zero unverified duration or lift claims.
 5. **Corporate-Marketer Audience and AID Hygiene Lock:** Confirm examples target Japanese corporate marketers exclusively (zero cake, bakery, local-shop, or SMB drift), `Brand Holotype Model` is written in full, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
 
-## Changelog (v0.1.14)
+## Dispatch Quality Gate Before Release (v0.1.15, 2026-12-29)
+
+Before a deliverable is shown to its owner or published, its `aid-run-manifest.yaml` must pass `aid_dispatch_gate.py --stage show` from `dispatch-quality-gate` v1.0.0. A missing manifest, or a non-zero exit, is a STOP. The gate output lists the missing steps in plain language.
+
+## Changelog (v0.1.15)
+- v0.1.15 (2026-12-29): Added the dispatch quality gate as a STOP before a deliverable is shown or published.
 - v0.1.14 (2026-12-29): Made the paired CTA objective and achievement gates required for every reader-facing deliverable meant to make the reader do something, matching Router v6.0.3 Section 2.7. A missing or stale objective record, or a missing, stale, or failed CTA Achievement record, is a mandatory STOP.
 - v0.1.13 (2026-12-29): Merged current main; kept the recommended CTA objective and achievement gates alongside the v0.1.11 and v0.1.12 visual checks.
 - v0.1.12 (2026-12-29): Added release checks for the Rich-Media 7-Point Asset Check and the Note editor constraints; made the agentic part of the 3-Part Dual-Audience Quality Bar explicit (PNG plus SHA-256-bound Markdown twin, fresh-AI image-alone readability check, executable starter prompt); mapped release checks to the six Objective-Based Principle pillars; added the Editorial Checks and Optional Book Recommendation Card Gate (lead with the problem, headings-alone outline, big-idea 3-sentence gate, primary live links plus framework author credit, 24h and 72h post-publish check plan, and card placement, order, full URL, hard bans, post-save href, 375px, and desktop checks). No numeric media quota.
