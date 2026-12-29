@@ -73,7 +73,7 @@ frozen_main_sha:
 
 Get each ID with `git -C <library copy> rev-parse origin/main`. Do not write a snapshot label or a file name. `aid-prj/aid-skills`, `aid-skills`, and `project-overlay-skills` name the same private library.
 
-Before showing or publishing, the gate fails if it cannot verify a private skill. Keep the private copy up to date with its main branch. An exported copy without Git history can save earlier commits as `frozen-snapshots/<full commit SHA>/skills/<skill>/SKILL.md`. Its current files verify a frozen commit only when its `.aid_main_sha` file names that commit. If `--versions-file` includes a private-library table, that table supplies the current private versions, so it must be taken from current main.
+Before showing or publishing, the gate fails if it cannot verify a private skill. Keep the private copy up to date with its main branch. An exported copy without Git history can save earlier commits as `frozen-snapshots/<full commit SHA>/skills/<skill>/SKILL.md`. Its current files verify a frozen commit only when its `.aid_main_sha` file names that commit. If a private library is found, the gate reads current private skills from that library even when `--versions-file` is supplied. A private-library table in `--versions-file` is used only when no private library is found, so it must be taken from current main.
 
 ## Refresh the session summary
 

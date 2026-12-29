@@ -912,6 +912,11 @@ class Gate:
 
     def _main_skill_info(self, repo, skill):
         vf = self.o.versions_file
+        if vf and repo == self.o.private_repo:
+            # An existing private library is the current source; an old versions file must not hide it.
+            clone = self.private_clone_path()
+            if clone:
+                return self._private_clone_skill(clone, repo, skill)
         if vf:
             with open(vf, encoding="utf-8") as f:
                 data = json.load(f)

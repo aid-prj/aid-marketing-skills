@@ -354,5 +354,15 @@ class FirstPieceAndPrivatePinsTests(unittest.TestCase):
         self.assert_fail("not in project-overlay-skills at frozen commit")
 
 
+    def test_private_library_overrides_stale_versions_file(self):
+        self.use_private()
+        self.env["DISPATCH_GATE_PRIVATE_CLONE"] = str(self.private)
+        self.versions["aid-skills"] = {"private-voice": {"version": "0.9.0", "sha256": "0" * 64}}
+        self.assert_pass()
+        self.versions["aid-skills"] = {"private-voice": {"version": "1.0.0", "sha256": self.digest}}
+        self.skill.write_bytes(self.private_raw.replace(b'1.0.0', b'1.1.0'))
+        self.assert_fail("skill upgraded since freeze")
+
+
 if __name__ == "__main__":
     unittest.main()
