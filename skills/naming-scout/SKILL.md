@@ -7,7 +7,7 @@ description: "Find a usable name after the Naming Scout workflow: short intervie
 # Naming Scout
 
 Header: FW ID naming-scout. Framework name: Naming Scout. Author credit: Naming Scout v1.0.1, by me-shaon (Ahmed Shamim). Skill version v0.1.2. Master: naming-scout Master v1.0 (settled 2026-12-20, local master.md in this lane; Drive Doc ID recorded in the lane state record after upload).
-Source pin: me-shaon, Naming Scout v1.0.0, GitHub commit 1d733e58b253f39d229bcb007d2482f166bc4f14, MIT License. Held basis: Drive zip E2E7E9_me-shaon-naming-scout.zip, fetched 2026-12-18, copied unchanged. Evidence labels: [P] pinned primary. [AID] prior AID identification record for this exact ID. No secondary sources.
+Source pin: me-shaon, Naming Scout v1.0.0, GitHub commit 1d733e58b253f39d229bcb007d2482f166bc4f14, MIT License. Held basis: Drive zip E2E7E9_me-shaon-naming-scout.zip, fetched 2026-12-18, copied unchanged. Evidence labels: [P] pinned primary. [Local] prior the library identification record for this exact ID. No secondary sources.
 
 ## Purpose
 
@@ -29,14 +29,14 @@ Before producing any final recommendation, diagnosis, or commitment with **Namin
 
 The output specification below is reproduced from the Master §2S, character for character. Produce exactly these fields, in the reader order of §16 of the Master (① まず3行 first, then ② this framework output), and end with the exact credit line, then ③ the plain block.
 
-[AID] Table=Output specification | Field=持ち込み名の判定 | Type=only when the user brought their own name: the brand filter verdict on that name first, naming the specific weakness the user had not noticed, then its check states, then the get-, try- and the- routes when the exact domain is gone | Allowed unknowns=any check not run is stated as unchecked; the name is never called unusable before those routes are considered | Dependencies=the fourteen tests in §3 element Q | Next decision=the user learns the concrete flaw before any price or availability news
-[AID] Table=Output specification | Field=推奨名 | Type=one name, its one sentence reason in the form "this works because [what the name means] connects to [what the thing does] and lands as [the tone asked for]", the domain to register with its state, and one sentence stating what would change the decision | Allowed unknowns=the domain state may be unchecked, and then the recommendation is stated as conditional on that check | Dependencies=elements B, T, G, Q, V all complete for this name | Next decision=the name the reader would use
-[AID] Table=Output specification | Field=代替案 | Type=two alternate names, one line each, with the best domain route for each and its state | Allowed unknowns=states may be unchecked, stated as such | Dependencies=same filter and check scope as the pick | Next decision=the fallback if the pick fails a later check
-[AID] Table=Output specification | Field=最も大胆な案と最も無難な案 | Type=the boldest name and the safest name, one line each with the reason | Allowed unknowns=none beyond check states, stated as unchecked when unrun | Dependencies=drawn from the filtered candidate set, never invented at report time | Next decision=shows the reader the range the recommendation sits inside
-[AID] Table=Output specification | Field=候補リスト | Type=8 to 15 names; every name carries a why (one to three short sentences), a weakness (one or two sentences, specific and named, never a hedge), a verdict in one line, its searchability grade (ownable, contested, or crowded), and its domain and namespace states exactly as returned or as unchecked | Allowed unknowns=unrun checks are listed as unchecked per name, never implied clean | Dependencies=elements Q and V | Next decision=the reader can re-rank the list without redoing the work
-[AID] Table=Output specification | Field=領域とラウンド | Type=the 4 to 8 territories with a one or two line fit note each, the rounds run, and the availability rate per territory where checks were run; where no checks were run, the rate is stated as not measured, never estimated | Allowed unknowns=rates are absent, not guessed, in an unchecked run | Dependencies=elements T and G | Next decision=shows where the space is mined out and where it is unexplored
-[AID] Table=Output specification | Field=切り捨てた名前 | Type=6 to 12 cut names, each with the territory it came from and the specific defect that killed it; "a bit generic" is not a reason | Allowed unknowns=none | Dependencies=element Q and its automatic cuts | Next decision=the only evidence the shortlist was chosen rather than generated
-[AID] Table=Output specification | Field=未確認 | Type=everything that was not verified: each unrun check axis named, each unknown state counted separately, and what the user should check themselves; unknown is never written as available, parked is never written as available, and no trademark clearance is ever stated | Allowed unknowns=this field is where unknowns live; it is never empty in a run where tools did not run | Dependencies=element V | Next decision=the user knows exactly what remains unproven before spending anything
+[Local] Table=Output specification | Field=持ち込み名の判定 | Type=only when the user brought their own name: the brand filter verdict on that name first, naming the specific weakness the user had not noticed, then its check states, then the get-, try- and the- routes when the exact domain is gone | Allowed unknowns=any check not run is stated as unchecked; the name is never called unusable before those routes are considered | Dependencies=the fourteen tests in §3 element Q | Next decision=the user learns the concrete flaw before any price or availability news
+[Local] Table=Output specification | Field=推奨名 | Type=one name, its one sentence reason in the form "this works because [what the name means] connects to [what the thing does] and lands as [the tone asked for]", the domain to register with its state, and one sentence stating what would change the decision | Allowed unknowns=the domain state may be unchecked, and then the recommendation is stated as conditional on that check | Dependencies=elements B, T, G, Q, V all complete for this name | Next decision=the name the reader would use
+[Local] Table=Output specification | Field=代替案 | Type=two alternate names, one line each, with the best domain route for each and its state | Allowed unknowns=states may be unchecked, stated as such | Dependencies=same filter and check scope as the pick | Next decision=the fallback if the pick fails a later check
+[Local] Table=Output specification | Field=最も大胆な案と最も無難な案 | Type=the boldest name and the safest name, one line each with the reason | Allowed unknowns=none beyond check states, stated as unchecked when unrun | Dependencies=drawn from the filtered candidate set, never invented at report time | Next decision=shows the reader the range the recommendation sits inside
+[Local] Table=Output specification | Field=候補リスト | Type=8 to 15 names; every name carries a why (one to three short sentences), a weakness (one or two sentences, specific and named, never a hedge), a verdict in one line, its searchability grade (ownable, contested, or crowded), and its domain and namespace states exactly as returned or as unchecked | Allowed unknowns=unrun checks are listed as unchecked per name, never implied clean | Dependencies=elements Q and V | Next decision=the reader can re-rank the list without redoing the work
+[Local] Table=Output specification | Field=領域とラウンド | Type=the 4 to 8 territories with a one or two line fit note each, the rounds run, and the availability rate per territory where checks were run; where no checks were run, the rate is stated as not measured, never estimated | Allowed unknowns=rates are absent, not guessed, in an unchecked run | Dependencies=elements T and G | Next decision=shows where the space is mined out and where it is unexplored
+[Local] Table=Output specification | Field=切り捨てた名前 | Type=6 to 12 cut names, each with the territory it came from and the specific defect that killed it; "a bit generic" is not a reason | Allowed unknowns=none | Dependencies=element Q and its automatic cuts | Next decision=the only evidence the shortlist was chosen rather than generated
+[Local] Table=Output specification | Field=未確認 | Type=everything that was not verified: each unrun check axis named, each unknown state counted separately, and what the user should check themselves; unknown is never written as available, parked is never written as available, and no trademark clearance is ever stated | Allowed unknowns=this field is where unknowns live; it is never empty in a run where tools did not run | Dependencies=element V | Next decision=the user knows exactly what remains unproven before spending anything
 出典行：最後に次の1行をそのまま書く。
 出典：Naming Scout v1.0.0（me-shaon／Ahmed Shamim、GitHub、コミット 1d733e58b253f39d229bcb007d2482f166bc4f14、MITライセンス、2026年12月18日にDrive保管コピーで取得）。
 
@@ -69,7 +69,7 @@ The output specification below is reproduced from the Master §2S, character for
 - Descriptive keyword naming justified by search ranking: excluded; a user choosing that route must be told keyword domains stopped being a ranking signal in 2012 (the primary's dated claim, reported as the primary's).
 - Fixed imported territory taxonomies: excluded; territories are derived per brief.
 - Composite averaged quality scores in the report: excluded.
-- Any framework, taxonomy, or naming theory not in the pinned primary: excluded, including the AID v0.2 study's analytical reconstruction labels.
+- Any framework, taxonomy, or naming theory not in the pinned primary: excluded, including the library v0.2 study's analytical reconstruction labels.
 
 ## Plain layer (chartered, bounded)
 
@@ -83,14 +83,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `naming-scout` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Naming Scout / ネーミングスカウト
 - **Subject:** What to say
 - **Core question:** Where do we look for a name, and what stays?
@@ -99,18 +99,18 @@ A run of `naming-scout` is **NOT complete** until the filled framework template 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

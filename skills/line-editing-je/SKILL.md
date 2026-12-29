@@ -8,11 +8,11 @@ version: "0.2.0"
 # Line Editing and AI-Tell Removal (Japanese-writer variant)
 
 ## F1 Header block
-Skill slug: line-editing-je | Framework: Line editing and AI-tell removal | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: line-editing-je Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Skill slug: line-editing-je | Framework: Line editing and AI-tell removal | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: line-editing-je Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field editing output at F3 (claims record, tell and drift inventory, edited text, claim preservation check, defendability pass and flags, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as editing and checking steps. JE variant only: the translationese classes and the defendability pass live in this file; the EN variant is a separate line and file with none of that material. The drift classes and the defendability pass are referenced from english-from-japanese-thinking and ja-to-en-localization, both passed lines, and are not rebuilt here.
 
 ## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Section 5.5, line-editing entry; Natural Japanese Gate, a working file; english-from-japanese-thinking lane files (passed); ja-to-en-localization master.md (passed); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+Pin: channel drafting plan 2026-12-20, Section 5.5, line-editing entry; Natural Japanese Gate, a working file; english-from-japanese-thinking lane files (passed); ja-to-en-localization master.md (passed); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +22,7 @@ Field 3. The edited text: AI tells removed or rewritten in plain words, translat
 Field 4. Claim preservation check: the edited text compared with Field 1 claim by claim. For each claim: strength equal, numbers and dates equal, commitments equal, subject equal. Any difference found is classified by the Field 2 classes, restored to the source, or, where restoration is not possible without the writer, flagged in Field 5. The check result is stated per claim, never as a general pass.
 Field 5. Defendability pass and flags: each remaining sentence is one the writer can defend, meaning the writer can say in Japanese where it came from (their own experience or a checked source) and what it does and does not claim (the pass referenced from english-from-japanese-thinking, not rebuilt here). A sentence the writer cannot defend, and every sentence carried from Field 3 or Field 4 whose clean edit would change its claim, is flagged here for the writer with the reason and the exact wording at stake. A flagged sentence is never edited silently, sharpened, softened, or cut by this skill; the writer decides.
 Field 6. Result and decision: one decision (release, release with flags for the writer to settle, or return to the writer), the tells removed and the drift restored stated in one line, the flags from Field 5 listed or stated as none, and one sentence on what this edit did not change.
-Credit line, written exactly as the last line of every output: 出典：AID
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

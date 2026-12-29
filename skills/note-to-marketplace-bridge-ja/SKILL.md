@@ -1,24 +1,24 @@
 ---
 name: note-to-marketplace-bridge-ja
 version: "1.0.0"
-description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating AID's calm tone, standalone completion rule, dropped closing line, 9-13 X link ban, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic."
+description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the library's calm tone, standalone completion rule, dropped closing line, 9-13 X link ban, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Note to Marketplace Bridge (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: note-to-marketplace-bridge-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
+Skill slug: note-to-marketplace-bridge-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note-to-Marketplace Bridge specification at F3. It is strictly model-agnostic and tool-agnostic: it ensures every Note article finishes with complete standalone value (zero off-platform funnel gating), keeps marketplace mentions strictly inside Note or the owned hub (NEVER as bare links in X posts), enforces upfront AI-assisted delivery disclosure, and marks all unapproved marketplace offers `DRAFT ONLY` until Owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M6 & Section 2.3, 2026-12-28), AID Must-Follow 100 Implementation Spec (2026-12-28), `content-type-optimizer`, `japanese-note-channel`, `note-long-form-article-ja`, `platform-disclosure-rules`, `honesty-and-ai-disclosure`, and `publishing-qa`.
-- Evidence labels (working record only): `[SUPPLIED]` dated marketplace portfolio eligibility record (Tier-A eligible chains vs. Tier-C HOLD chains), approved fixed-scope offer sheet (deliverables, exclusions, turnaround, price band), active brand voice contract (including CTA permission/ban and closing-line rules), and platform AI-disclosure rules; `[AID]` calm two-tier activation bridge (free public skill first, optional fixed-scope marketplace execution second).
+- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M6 & Section 2.3, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `content-type-optimizer`, `japanese-note-channel`, `note-long-form-article-ja`, `platform-disclosure-rules`, `honesty-and-ai-disclosure`, and `publishing-qa`.
+- Evidence labels (working record only): `[SUPPLIED]` dated marketplace portfolio eligibility record (Tier-A eligible chains vs. Tier-C HOLD chains), approved fixed-scope offer sheet (deliverables, exclusions, turnaround, price band), active brand voice contract (including CTA permission/ban and closing-line rules), and platform AI-disclosure rules; `[Local]` calm two-tier activation bridge (free public skill first, optional fixed-scope marketplace execution second).
 - **Hard Eligibility and Disclosure Rule:** Never bridge to a Tier-C HOLD offer, never fabricate prices or delivery guarantees, never omit upfront AI-assistance disclosure, and never place marketplace links inside X posts.
 
 ## Required Evidence Inputs
 Before drafting a Note-to-Marketplace conversion bridge, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Verified marketplace offer eligibility and scope record (dated within 30 days):** confirmed Tier-A eligibility (e.g., approved chains only; Tier-C HOLD chains strictly excluded), exact fixed-scope deliverables, explicit exclusions, current status (`DRAFT ONLY` vs. `OWNER-APPROVED LIVE`), and verified storefront URL (or explicit placeholder when `DRAFT ONLY`).
-2. **Matching free public skill reference:** exact canonical kebab-case slug and public repository pointer for the free self-serve AID skill paired with the Note article.
+2. **Matching free public skill reference:** exact canonical kebab-case slug and public repository pointer for the free self-serve the library skill paired with the Note article.
 3. **Active brand voice contract and closing-line policy:** explicit confirmation of whether CTAs are permitted in the Note article's ending, locked register, dropped-closing-line rule (never force hype sign-offs or pushy sales endings), and corporate-marketer audience lock.
 4. **Platform and AI-disclosure compliance record:** current rules from `platform-disclosure-rules` and `honesty-and-ai-disclosure` confirming exact upfront Japanese disclosure phrasing for AI-assisted fixed-scope deliverables (dated within 90 days).
 
@@ -38,7 +38,7 @@ Field 2. Standalone Completion Verification (Zero Funnel-Gating Audit):
 
 Field 3. Two-Tier Calm Activation Bridge (Note Ending Copy):
 Draft the exact Note-only bridge block (placed cleanly after the article's standalone conclusion and before or integrated with the calm footer, respecting the dropped-closing-line rule):
-- **Step 1 (Self-Serve Free Path First):** name the exact free AID skill on the public repository so corporate marketers who want to run it themselves can do so immediately at zero cost.
+- **Step 1 (Self-Serve Free Path First):** name the exact free the library skill on the public repository so corporate marketers who want to run it themselves can do so immediately at zero cost.
 - **Step 2 (Optional Fixed-Scope Execution Path):** in 2 to 3 calm, factual Japanese sentences, state who the fixed-scope marketplace offer fits (e.g., teams wanting a structured first-pass sheet reviewed under fixed scope without building the workflow internally), naming exact deliverable boundaries and exclusions.
 - **Status Tag:** if the offer is not yet Owner-approved live, lock `[DRAFT ONLY: 公開前にOwner承認・確定URL差替]` in the working record and never print unapproved live links.
 
@@ -60,7 +60,7 @@ Check every item (`PASS` / `BLOCK`):
 Field 7. QA Handoff and Owner Approval Gate:
 - Route the finished bridge block alongside the Note draft to `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `output-quality-reader-simulator-ja` (`>= 27/30`, verifying simulated corporate marketers do NOT flag pushy selling) -> `publishing-qa` -> Owner manual approval.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -70,7 +70,7 @@ Credit: AID
 4. Free public skill path presented first, followed by calm, factual fixed-scope marketplace option?
 5. Upfront AI-assisted delivery disclosure included and aligned with `platform-disclosure-rules` and `honesty-and-ai-disclosure`?
 6. Channel boundary enforced (marketplace mentions strictly inside Note/hub; zero marketplace or bare Note links in X main post or first self-reply)?
-7. Zero sales hype, zero Markdown pipe tables, zero unverified stats, full `Brand Holotype Model`, zero em dashes/horizontal bars, strictly model-agnostic and tool-agnostic, and `Credit: AID` last?
+7. Zero sales hype, zero Markdown pipe tables, zero unverified stats, full `Brand Holotype Model`, zero em dashes/horizontal bars, strictly model-agnostic and tool-agnostic, and `Credit: Library maintainers` last?
 
 ## F5 Exclusions
 - Does not write marketplace storefront listings (handled by dedicated marketplace listing skills).
@@ -90,7 +90,7 @@ Only the F3 seven-field output in F8 reader layers. No urgency banners, no disco
 - D5: Using pushy sales hype, Markdown pipe tables, unverified stats, SMB/bakery examples, em dashes, or AI vendor/model names.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: AID`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner checks) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain-Japanese summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner checks) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
@@ -102,7 +102,7 @@ Verify (a) a Tier-C HOLD offer or missing disclosure record returns `HOLD: Resea
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
 
 ## Procedure
 1. Check Required Evidence Inputs and Tier-A eligibility; issue `HOLD: Research Required` if any input is missing, stale, or ineligible.

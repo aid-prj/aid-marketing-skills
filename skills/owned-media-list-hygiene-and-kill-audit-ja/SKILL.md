@@ -7,11 +7,11 @@ description: "Run a monthly operational health, list hygiene, and rollback/kill 
 # Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)
 
 ## F1 Header block
-Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: AID | Skill version: v1.0.2 (2026-12-29) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
+Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-29) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
 Scope statement: this skill produces only the seven-field Monthly Owned-Media Health and Kill Audit Report defined at F3. It prevents sunk-cost drift by measuring real reader behavior (verified clicks, replies, and starter-kit trials rather than vanity subscriber counts or inflated proxy opens), pruning dead addresses to protect Japanese corporate deliverability, enforcing a strict `<= 90 min/week` operational upkeep ceiling, and executing an automatic `CONTINUE / SIMPLIFY / PAUSE / ROLLBACK` verdict when quantitative triggers fail. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never invents analytics or smooths over failing metrics.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID lean owned-media governance and anti-sunk-cost standard (2026-12-28); pairs with launch/kill triggers locked in `owned-media-platform-selection-ja`.
+- Basis: [Local] the library lean owned-media governance and anti-sunk-cost standard (2026-12-28); pairs with launch/kill triggers locked in `owned-media-platform-selection-ja`.
 - Evidence labels: [METRICS] exported monthly email/hub logs with date range; [TIME] logged weekly operator minutes across the audit month; [COST] actual monthly hosting/email spend; [TRIGGERS] pre-committed quantitative thresholds from `owned-media-platform-selection-ja`; [MISSING] unrecorded metric (flagged explicitly; never guessed).
 - Absent evidence is written "not supplied" (材料なし). Never fabricate open rates, click rates, trial counts, or time logs.
 
@@ -114,7 +114,7 @@ Gate rule:
 - **HOLD** if metrics are guessed, if vanity open rate is used as sole health proof, or if weekly upkeep time was not audited.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: Library maintainers
 - Handoff targets: `owned-media-platform-selection-ja` (if `ROLLBACK` triggered), `b2b-newsletter-deliverability-and-compliance-ja` (if `PAUSE` triggered), `b2b-newsletter-writing-and-subject-line-ja` (if click-to-trial needs copy tightening).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -159,7 +159,7 @@ Output is valid only when Field 5 issues one unambiguous verdict and Field 6 pas
 Never print internal build notes, personal names, vendor/model names, or unverified metrics.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/owned-media-list-hygiene-and-kill-audit-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-media-list-hygiene-and-kill-audit-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
 
 ## Procedure
 1. Read `[METRICS]`, `[TIME]`, `[COST]`, and `[TRIGGERS]`; label any missing data `[MISSING]`.
