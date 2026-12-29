@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.38 (previous version: 6.0.37)
+**Version:** 6.0.41 (previous version: 6.0.40)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -51,6 +51,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.41 (2026-12-29): Objective: failure-handling routes send work to the current failure-handling skill. Pinned delete-and-rebuild-rule v1.0.1, which adds Step 0b to name the cause before fixing. Router v6.0.39 and v6.0.40 are reserved by other changes, so this change uses v6.0.41. Historical changelog entries and records of earlier checks keep their original versions.
 - v6.0.38 (2026-12-29): Objective: every strategy, brand-architecture, and Perception Flow Model stage reasons from the latest canonical branding grammar without duplicating existing skills, and current routing names the current workflow-iteration rules. Fix record: this wiring landed on top of router v6.0.37, whose current pins for perception-flow v0.3.0, marketing-brief v1.2.0, and dispatch-quality-gate v2.5.5 stay in place. Wired seven new Layer 1 skills into Chain 1 and Chain 2: `strategic-syntax-model` v1.0.0 (C1 Stage 1), `market-creation-attribute-rank-shift` v1.0.0 (C1 Stage 0-to-1, conditional), `brand-dynamic-equilibrium-audit` v1.0.0 (C2 Stage 2, conditional for existing brands), `brand-syntax-model` v1.0.0 (C2 Stage 5), `satisfaction-and-expectation-design` v1.0.0 (C2 Stage 9 States 5-7 companion), `competitive-perception-flow-wargame` v1.0.0 (C2 Stage 9 pre-launch stress test), and `perception-flow-three-stage-verification` v1.0.0 (C1 Stage 7 and C2 Stage 9 verification loop). Routed Customer Journey Map versus Perception Flow Model selection through perception-flow-three-stage-verification v1.0.0 at C2 Stage 9. Updated current workflow-iteration pins to v0.4.5. Historical changelog entries keep their original versions. No chain, stage number, or routing row is renumbered.
 - v6.0.37 (2026-12-29): Objective: the router's brief and objective sections name the current brief and objective skill versions, so every reader-facing piece uses the Perception Flow Model transition brief and the matching gate, and business objectives stay distinct from pre-release creative objectives. Fix record: current pins still named marketing-brief v1.1.2 and dispatch-quality-gate v2.5.4 after those skills moved to v1.2.0 and v2.5.5. Pinned `marketing-brief` v1.2.0, which adds the Perception Flow Model transition fields, and `dispatch-quality-gate` v2.5.5, which bundles the matching brief checker. Briefs written under marketing-brief 1.1.x still pass when they meet every 1.1 requirement. `stac-objective-setting` v1.1.0 routes business and post-launch KPI objectives to SMAC and pre-release creative objectives to STAC. Historical changelog entries keep their original versions.
 - v6.0.36 (2026-12-29): Objective: the router and its current wiring notes route to the current perception-flow rules, so downstream work starts from a Perception Flow Model v5.0 lock. Fix record: eleven current pins still named perception-flow v0.2.32 (nine router pins and two research gate wiring pins) while skills/perception-flow already served v0.3.0. Updated all eleven to perception-flow v0.3.0. Historical changelog entries keep their original versions.
@@ -1247,7 +1248,7 @@ Same columns as Sections 7.4 and 7.5. Every adjacent stage pair has one row. Con
 
 ### 7.7 Stage-level contracts for Chain 6 visual architecture (v6.0.4)
 
-Router v6 Section 7 had no C6 stage-level contract table. These rows cover only the visual architecture handoffs in C6. They follow the Section 7.1 schema and the column format of Sections 7.4 to 7.6. Contract IDs use the prefix C6-VA- so they do not collide with C6-NV3-01 to C6-NV3-13 in docs/Chain_Router_v6_C6_Note_V3_Handoff_Sync_Addendum.md or with the C6-01 to C6-17 IDs proposed in open PR #35. Every fail route follows delete-and-rebuild-rule v1.0.0: fix the upstream cause first, discard the failed output, and regenerate it from scratch. Never patch a failed asset or draft in place.
+Router v6 Section 7 had no C6 stage-level contract table. These rows cover only the visual architecture handoffs in C6. They follow the Section 7.1 schema and the column format of Sections 7.4 to 7.6. Contract IDs use the prefix C6-VA- so they do not collide with C6-NV3-01 to C6-NV3-13 in docs/Chain_Router_v6_C6_Note_V3_Handoff_Sync_Addendum.md or with the C6-01 to C6-17 IDs proposed in open PR #35. Every fail route follows delete-and-rebuild-rule v1.0.1: fix the upstream cause first, discard the failed output, and regenerate it from scratch. Never patch a failed asset or draft in place.
 
 | # | From | To | Output artifact and fields | Acceptance check | Reject route |
 |---|---|---|---|---|---|
@@ -1323,7 +1324,7 @@ python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.j
 
 If the existing revision limit of the chain is reached, the work stays on hold under that chain's existing hold rule. Other owner gates for publication or approval are unchanged.
 
-### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.38)
+### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.41)
 
 **Objective:** Every reader-facing piece starts from one agreed, objective-linked brief, so its maker aims at the intended change in the reader and its reviewer judges the work against that agreement rather than personal taste.
 **Test:** Before the first outline or draft, `python3 skills/marketing-brief/scripts/check_marketing_brief.py <brief.md>` exits 0 on the accepted brief, the dispatch gate passes, and the brief's parent objective traces back to Strategy.

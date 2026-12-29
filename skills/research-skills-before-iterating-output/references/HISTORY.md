@@ -1,4 +1,5 @@
 ## Changelog
+- v1.2.1 (2026-12-29): Objective: the failure pattern and the next skill change come from actual outputs. Added step 2a to Step 3: during a refresh that is already due, read up to 10 recent real outputs, count the failures in plain words, and label the main failure as comprehension, specification, or generalization. Fix record: at the refresh stage, the failure pattern was named before any required reading of recent real outputs.
 - v1.2.0 (2026-12-29): A missing research record holds the deliverable before it is shown, matching `dispatch-quality-gate`. Queue-only behavior remains for stale existing receipts.
 - v1.1.0 (2026-12-29): Extended scope to one-off deliverable routes and added the first-of-type pre-design research rule: a deliverable type with no prior research receipt requires dated best-practice research with cited sources before the first design iteration, while T5 queue-only behavior stays for repeat runs of types that already have a receipt.
 - v1.0.1 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before a refreshed output is regenerated; a refresh never loosens a locked rubric.

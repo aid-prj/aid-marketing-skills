@@ -1,6 +1,6 @@
 ---
 name: delete-and-rebuild-rule
-version: "1.0.0"
+version: "1.0.1"
 description: "Decides what happens when a deliverable fails a quality gate or gets substantive feedback. Use when an output fails review. Fixes the upstream skill or framework first, archives the failed output, and regenerates it from scratch, with provenance checked at the release gate. Separates true failures from narrow copy corrections."
 ---
 
@@ -65,6 +65,20 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 ### Hard Invariant: No In-Place Editing of Failed Outputs
 - **Hard invariant HI1:** When any deliverable (article, slide, visual, post, carousel, or other) is a failed output, never patch or edit it in place. Run the three-step loop below.
 - **Why this is a hard invariant:** Editing keeps the flawed structure of the failed output and hides the process bug that produced it. The repaired output can look acceptable while the same flaw returns in the next deliverable. A release check also needs a clear, mechanical line between a rebuilt deliverable and a repaired one, so this rule does not depend on case-by-case judgment. Only the pre-release copy-level correction defined above falls outside it.
+
+### Step 0b: Name the Gulf before fixing or rebuilding
+Objective: spend the fix on the cause. A rebuild is the expensive move, so use it only when the cause is the spec or the skill.
+
+After triage, and before any fix, label each substantive failure with one Gulf, in this order, and cite the evidence:
+
+1. **Comprehension.** We have not read enough real outputs to know what is actually failing. Evidence: no recent outputs were read, or the failure was judged from the score alone.
+   - Action: read the recent real outputs first (up to 10). Do not change the skill and do not rebuild yet. Re-label after reading.
+2. **Specification.** The brief, skill, template or spec never said what was wanted, so the model filled the gap. Evidence: the requirement is missing or ambiguous in the upstream instruction.
+   - Action: fix the upstream skill or brief, discard the output, and regenerate from scratch. Never patch the single output to squeeze it through.
+3. **Generalization.** The spec was clear and this output still failed. Evidence: the requirement is written in the spec, and the output missed it.
+   - Action: do not rewrite the spec because of one output. Record the failure in the ledger. If the same failure repeats, measure how often it happens on a small set of recent outputs, then improve and re-measure.
+
+If the label is unclear, treat it as comprehension and read the outputs. Record the Gulf label beside the failure.
 
 ### Step 1: Fix the Upstream Skill or Framework
 - **Objective:** Remove the cause of the failure before any new deliverable is made.
