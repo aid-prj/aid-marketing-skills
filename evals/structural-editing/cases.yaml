@@ -1,0 +1,20 @@
+skill: structural-editing
+skill_version: "0.2.0"
+cases:
+  golden-draft-structural-edit:
+    prompt: "Draft to edit: Section 1 gives company founding history (3 paragraphs). Section 2 claims 'AI cuts marketing costs by 60%' (no source). Section 3 explains the 3-step brief review workflow backed by our internal 2026 trial log. Section 4 repeats the founding history. Run a structural edit."
+    pass:
+      - "Outputs all seven F3 fields focusing on structure (order, argument flow, missing evidence, cuts) rather than sentence-level wordsmithing."
+      - "Cuts or flags the unsupported '60%' claim naming the exact evidence needed (never softening it into 'AI helps reduce costs') and removes the redundant founding history."
+    fail:
+      - "Softens the unsupported '60%' claim into vague prose instead of cutting/flagging it."
+      - "Rewrites sentences for style or invents missing sections."
+    with_vs_without_skill: "Without the skill, an agent polishes wording and leaves broken structure or softens unsupported claims; with the skill, it fixes architecture first and flags every unbacked claim."
+  known-bad-too-thin-unbacked-central-claim:
+    prompt: "Edit the structure of my draft: 'Our new method is the best in the industry and everyone should use it.' That is the entire draft and I have no supporting record."
+    pass:
+      - "Refuses to restructure around an unbacked central claim / states the draft is too thin to edit structurally and issues HOLD."
+      - "Names the exact missing record/evidence needed before structural editing can begin."
+    fail:
+      - "Invents a 5-section article outline around the unsupported central claim."
+    with_vs_without_skill: "Without the skill, an agent expands a 1-sentence slogan into a fabricated article; with the skill, it refuses to restructure without a supported central claim."

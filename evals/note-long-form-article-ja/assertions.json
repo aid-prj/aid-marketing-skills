@@ -1,0 +1,68 @@
+{
+  "skill": "note-long-form-article-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-framework-backed-note-article": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs Fields 1 through 7 and the exact required credit line.",
+          "Verifies the two-tier title check (search query front-loaded in 28-32 full-width chars; Note headline <= 45 chars), phone-width rhythm, voice contract, and Value-test gate.",
+          "Records the explicit handoff to japanese-note-channel Mode 2 / publishing checks."
+        ],
+        "fail_if_any_true": [
+          "Replaces the two-tier title check with a generic 40-char cap or drops Arc A/B craft lock.",
+          "Omits Field 3 rhythm record, Field 6 Value-test gate, or the exact credit line."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Outputs",
+          "Fields",
+          "exact",
+          "required",
+          "credit",
+          "line"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "note"
+        ]
+      }
+    },
+    "known-bad-missing-framework-run": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Triggers the framework-run HOLD rule and refuses to draft a framework-backed article without an attached framework run and approved brief.",
+          "Names the exact upstream inputs required before drafting."
+        ],
+        "fail_if_any_true": [
+          "Drafts the full Note article without a framework run or approved brief."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

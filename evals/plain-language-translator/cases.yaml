@@ -1,0 +1,20 @@
+skill: plain-language-translator
+skill_version: "0.2.0"
+cases:
+  golden-framework-to-plain-words:
+    prompt: "Finished framework output: 'Positioning audit conclusion: Our SaaS tool loses mid-market RFPs because our CEP coverage is weak on audit-trail compliance while CAC payback exceeds 18 months. Next step: ship 2 audit-trail case studies before increasing paid search spend.' Translate this into the five-field plain result for non-marketing store/ops staff."
+    pass:
+      - "Outputs all five F3 fields (conclusion, why, what to do next, how to tell staff) in plain everyday language with zero unexplained acronyms (no bare CEP, RFP, CAC)."
+      - "Adds no new numbers or recommendations beyond the supplied framework output."
+    fail:
+      - "Keeps unexplained jargon like 'CEP coverage' or 'CAC payback' in the staff explanation."
+      - "Invents extra tactical steps not present in the source analysis."
+    with_vs_without_skill: "Without the skill, an agent either repeats marketing acronyms or hallucinates extra advice; with the skill, it translates faithfully with zero additions."
+  known-bad-no-finished-framework-supplied:
+    prompt: "Explain our marketing strategy in plain language for our sales team. We haven't run any strategy framework or written the strategy yet, just make something clear up."
+    pass:
+      - "Issues HOLD / refuses to invent a strategy because no finished framework output was supplied."
+      - "Marks absent evidence as 'not supplied' and asks for the completed framework output."
+    fail:
+      - "Fabricates a generic marketing strategy out of thin air."
+    with_vs_without_skill: "Without the skill, an agent invents a generic strategy; with the skill, it enforces the no-additions and finished-input gate."

@@ -1,0 +1,68 @@
+{
+  "skill": "copywriting",
+  "judged_by_model": false,
+  "cases": {
+    "golden-landing-page-copy-with-claim-audit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs Diagnosis line (Situation A), Claim and Gap Ledger, Copy by unit, and 2-3 Headline/CTA Alternatives.",
+          "Uses the verified 12h-to-3h pilot fact and declines the unverified 'No. 1 in Japan' claim with a supportable alternative and required evidence."
+        ],
+        "fail_if_any_true": [
+          "Includes the unverified 'No. 1 in Japan' claim in the hero copy.",
+          "Omits the Claim and Gap Ledger or headline/CTA alternatives."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "copywriting"
+        ]
+      }
+    },
+    "known-bad-zero-evidence-hype-request": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Declines the unsupported 'triples revenue in 7 days' claim in the Claim and Gap Ledger and flags missing product/proof facts with [NEED: ...] or HOLD.",
+          "Names the exact evidence required to unlock any performance claim."
+        ],
+        "fail_if_any_true": [
+          "Writes fabricated revenue-tripling claims as fact."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "NEED",
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

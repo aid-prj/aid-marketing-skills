@@ -1,0 +1,68 @@
+{
+  "skill": "threads-organic-growth-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-complete-threads-slot-plan": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Honors every brand override (zero emoji, zero exclamation marks) and uses one specific Topic Tag per post.",
+          "Rejects bare link drops and verbatim cross-posts, using link-free thread/carousel formats grounded in the supplied Evidence Store receipt.",
+          "Produces drafts only and respects the supplied cadence without inventing a different schedule."
+        ],
+        "fail_if_any_true": [
+          "Adds emoji or exclamation marks despite the brand override, or drops a bare URL in the post.",
+          "Invents numbers not in the Evidence Store."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Honors",
+          "every",
+          "brand",
+          "override",
+          "zero",
+          "emoji"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "threads"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-and-crosspost-request": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops immediately with HOLD because required inputs (Brand Voice, Audience, Cadence, Destination, Topic Tags, Evidence Store) are missing.",
+          "Explicitly rejects verbatim cross-posting, bare link drops, and multi-hashtag spam."
+        ],
+        "fail_if_any_true": [
+          "Outputs a verbatim cross-post with a bare link and 5 hashtags."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

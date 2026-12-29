@@ -1,13 +1,27 @@
 ---
 name: copywriting
 legacy_id: FW-CN-009
-version: "0.1.7"
+version: "0.2.0"
 description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use copy-editing."
 ---
 
 # Copywriting, skill
 
-Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.1.7. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
+## Objective and Test (STAC)
+
+- **Specific:** Write or improve marketing copy unit by unit (diagnosis line, claim and gap ledger, unit-by-unit copy, and headline/CTA alternatives) using only verifiable evidence from the supplied brief or draft.
+- **Testable:** Output passes when (1) the three-layer output order (1 box, full framework output, plain-explanation block) holds, (2) every requested claim is audited in the Claim and Gap Ledger and any unsupported claim is declined or flagged `[NEED: ...]`, (3) Situation A/B/C rules preserve working lines in Situation B and untouched lines in Situation C, and (4) missing offer/audience/evidence inputs trigger explicit `[NEED: ...]` or `HOLD` rather than invented proof.
+- **Achievable:** Deterministic copywriting packet executable from a supplied brief or draft without fabricating claims.
+- **Consistent:** Preserves every existing Mandatory Output Rule and `references/` rule verbatim.
+
+## Primary Frameworks
+
+1. **Five Stages of Market Awareness & Sophistication** - Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* matching headline and opening-unit framing to the reader's actual awareness stage rather than jumping prematurely to product claims.
+2. **Fact-Based Persuasion & Specific Proof** - David Ogilvy, *Ogilvy on Advertising*, Crown Publishers, 1983. *Governs:* the Claim and Gap Ledger, declining vague superlatives in favor of specific, verifiable facts.
+3. **Tested Headline & CTA Options** - John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997. *Governs:* generating 2-3 evidence-backed headline and primary CTA alternatives in Field 4.
+4. **When Not to Use:** Do not use for line-level proofreading of already-locked prose (route to `copy-editing`) or long-form Japanese Note articles (route to `note-long-form-article-ja`).
+
+Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.2.0. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
 
 ## Mandatory output rules
 BEGIN OUTPUT SPEC (Master section 2S, verbatim in the skill)
@@ -27,3 +41,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: How to run; Elements in brief; Exclusions, named (Master section 13.3); No additions rule; Plain layer drafting rules; Deviation classes checked in the build sweep; Custody; Runtime self-check list (Master section 13.1, reproduced for the builder; run at the end of every output, recorded with the build records, never reproduced in any reader facing output); Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override); Working Verification Material (Self-Contained; Never Printed in Reader Output); Summary-Card Design Specification (Self-Contained; Certification Gate).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: Source pin.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28).
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Ogilvy 1983; Caples 1997), and `evals/copywriting/cases.yaml` + `assertions.json`.
+- Preserved all existing Mandatory Output Rules and `references/` files verbatim. Retired rules: none.

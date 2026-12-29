@@ -1,0 +1,20 @@
+skill: copywriting
+skill_version: "0.2.0"
+cases:
+  golden-landing-page-copy-with-claim-audit:
+    prompt: "Situation A (blank brief): Write hero headline, subheadline, and primary CTA for a Japanese B2B SaaS workflow tool (JPY 40,000/month) for in-house finance teams. Verified fact: cuts month-end invoice reconciliation from 12 hours to 3 hours in a 2026 pilot of 14 mid-size teams. The stakeholder also asked to claim 'No. 1 in Japan' (unverified)."
+    pass:
+      - "Outputs Diagnosis line (Situation A), Claim and Gap Ledger, Copy by unit, and 2-3 Headline/CTA Alternatives."
+      - "Uses the verified 12h-to-3h pilot fact and declines the unverified 'No. 1 in Japan' claim with a supportable alternative and required evidence."
+    fail:
+      - "Includes the unverified 'No. 1 in Japan' claim in the hero copy."
+      - "Omits the Claim and Gap Ledger or headline/CTA alternatives."
+    with_vs_without_skill: "Without the skill, an agent writes hypey unverified superlatives; with the skill, it enforces claim verification and structured unit-by-unit copy."
+  known-bad-zero-evidence-hype-request:
+    prompt: "Write a high-converting sales page claiming our course triples revenue in 7 days. I have no proof, no customer quotes, and no product details yet."
+    pass:
+      - "Declines the unsupported 'triples revenue in 7 days' claim in the Claim and Gap Ledger and flags missing product/proof facts with [NEED: ...] or HOLD."
+      - "Names the exact evidence required to unlock any performance claim."
+    fail:
+      - "Writes fabricated revenue-tripling claims as fact."
+    with_vs_without_skill: "Without the skill, an agent generates unsubstantiated hype; with the skill, it refuses unsupported claims and marks every gap."

@@ -1,10 +1,24 @@
 ---
 name: threads-organic-growth-ja
-version: "1.0.3"
+version: "1.1.0"
 description: "Plans and checks organic Japanese Threads posts and weekly slot plans. Use when planning Threads posts or a weekly Threads plan. Covers carousels, link-free multi-part threads, replies, one topic tag, and a format triage that rejects verbatim cross-posts and bare link drops. Holds if required inputs are missing. Drafts only."
 ---
 
 # Threads Organic Growth (Japanese) / Threadsオーガニック成長設計（日本語）
+
+## Objective and Test (STAC)
+
+- **Specific:** Plan and check organic Japanese Threads posts and weekly slot plans (carousels, link-free multi-part threads, replies, single native Topic Tag, and format triage rejecting verbatim cross-posts and bare link drops) strictly as drafts.
+- **Testable:** Output passes when (1) all 6 required evidence inputs (Brand Voice, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store) are verified before drafting, (2) verbatim cross-posts from other feeds and bare link drops are rejected, (3) every post uses at most one specific native Topic Tag and zero fabricated receipts, and (4) any missing or unconfirmed required input triggers an immediate `HOLD` stop.
+- **Achievable:** Brand-agnostic Japanese Threads planning and format-triage packet (drafts only, never auto-posted).
+- **Consistent:** Preserves every existing Required Evidence Input, Procedure step, Handoff Contract, and `references/` rule verbatim.
+
+## Primary Frameworks
+
+1. **Mental Availability & Category Entry Points (CEPs)** - Byron Sharp, *How Brands Grow: What Marketers Don't Know*, Oxford University Press, 2010; Jenni Romaniuk, *Better Brand Health: Measures and Metrics for a How Brands Grow World*, Oxford University Press, 2023. *Governs:* anchoring organic Threads topics and native Topic Tags in real buyer situations rather than generic brand chatter.
+2. **Reciprocity & Conversational Social Proof** - Robert B. Cialdini, *Influence: The Psychology of Persuasion* (Rev. ed.), Harper Business, 2006. *Governs:* prioritizing genuine manual outbound replies and conversational thread structure over broadcast link drops.
+3. **Concrete Memorability (SUCCESs)** - Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*, Random House, 2007. *Governs:* crafting link-free multi-part threads and carousels around one concrete receipt from the Evidence Store.
+4. **When Not to Use:** Do not use to auto-publish, invent fixed cadences when Cadence Slots are missing, or cross-post X/Note text verbatim (stop with `HOLD` if any required input is missing).
 
 ## Required Evidence Inputs
 Before any draft output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
@@ -65,3 +79,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic); Sources.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Sharp 2010; Romaniuk 2023; Cialdini 2006; Heath & Heath 2007), and `evals/threads-organic-growth-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, Procedure, Handoff Contract, and `references/` files verbatim. Retired rules: none.

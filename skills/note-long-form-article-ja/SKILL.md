@@ -1,11 +1,25 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.7.7"
+version: "0.8.0"
 description: "Writes the full text of a long Japanese article for note, using the editorial story arc and the note channel specification, checking the title length, and handing off to the note editing and publishing checks. Use when writing a long Japanese article for note."
 ---
 
 # note Long-Form Articles (JA)
+
+## Objective and Test (STAC)
+
+- **Specific:** Write the complete, publish-ready Japanese long-form Note article body under the seven-field F3 contract (Craft lock, Full article body, Rhythm and re-entry record, Two-tier title check, Ending and CTA record, Value-test gate, Craft handoff) using the supplied brief, `editorial-narrative-arc-ja` story arc (Arc A/B), and `japanese-note-channel` spec.
+- **Testable:** Output passes when (1) Field 1-7 and exact credit line hold verbatim, (2) two-tier title check passes (search query front-loaded in 28-32 full-width chars; Note headline <= 45 chars), (3) phone-width rhythm, voice contract, and value-test gate pass, (4) downstream handoff to `japanese-note-channel` Mode 1/Mode 2 is explicit, and (5) missing framework run or approved brief triggers the mandatory framework-run `HOLD` gate.
+- **Achievable:** Complete Japanese Note craft packet ready for downstream Note packaging and publishing QA.
+- **Consistent:** Preserves every existing F3 rule, two-tier title check, Arc A/B lock, voice contract, hold rule, and `references/` files verbatim.
+
+## Primary Frameworks
+
+1. **Awareness-Matched Long-Form Narrative** - Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* opening pain-door and framework-hub Note articles inside the target corporate marketer's current awareness before introducing the framework.
+2. **Pyramid Principle & Logical Progression** - Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* Arc A (Framework 4-beat) and Arc B (Case Study 5-beat) structural clarity and value-test substance.
+3. **Scannable Phone-Width Prose** - Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997; William Zinsser, *On Writing Well* (30th Anniversary ed.), HarperCollins, 2006. *Governs:* Field 3 phone-width paragraph rhythm, re-entry cues, and removing filler prose.
+4. **When Not to Use:** Never draft a framework-backed Note article without an attached framework run and approved brief (issue `HOLD`), and do not use for short X/Threads posts.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -64,3 +78,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Must-Follow Task-First Structure, Verifiability, Zero-Pipe-Table, and Book Commentary Rules (v0.3.2, 2026-12-28); Brand Voice & House Style Input (v0.4.0, 2026-12-29); Universal Note Editorial Standards, Sections A to J (v0.4.0, 2026-12-29); Mandatory Content Entry Pair Before Outlining (v0.7.3, 2026-12-29); Objective-Based Principles: Six Pillars (v0.7.0, restructured 2026-12-29).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog (v0.4.0).
+
+## Changelog
+
+### v0.8.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Minto 2009; Nielsen 1997; Zinsser 2006), and `evals/note-long-form-article-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing F3 rules (Fields 1-7, two-tier 28-32 / <=45 title check, Arc A/B lock, voice contract, framework-run hold rule, `japanese-note-channel` handoff) and `references/` files verbatim. Retired rules: none.

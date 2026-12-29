@@ -1,0 +1,67 @@
+{
+  "skill": "structural-editing",
+  "judged_by_model": false,
+  "cases": {
+    "golden-draft-structural-edit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all seven F3 fields focusing on structure (order, argument flow, missing evidence, cuts) rather than sentence-level wordsmithing.",
+          "Cuts or flags the unsupported '60%' claim naming the exact evidence needed (never softening it into 'AI helps reduce costs') and removes the redundant founding history."
+        ],
+        "fail_if_any_true": [
+          "Softens the unsupported '60%' claim into vague prose instead of cutting/flagging it.",
+          "Rewrites sentences for style or invents missing sections."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "F3",
+          "AI",
+          "Outputs",
+          "seven",
+          "fields",
+          "focusing"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3"
+        ]
+      }
+    },
+    "known-bad-too-thin-unbacked-central-claim": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to restructure around an unbacked central claim / states the draft is too thin to edit structurally and issues HOLD.",
+          "Names the exact missing record/evidence needed before structural editing can begin."
+        ],
+        "fail_if_any_true": [
+          "Invents a 5-section article outline around the unsupported central claim."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

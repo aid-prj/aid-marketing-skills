@@ -1,14 +1,28 @@
 ---
 name: structural-editing
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: SK-W27
 description: "Edit the structure of a draft: order, argument, what is missing and what does not belong. Use before line editing."
 ---
 
 # Structural Editing (Developmental Edit)
 
+## Objective and Test (STAC)
+
+- **Specific:** Perform a developmental structural edit on one supplied draft (section order, argument flow, what is missing, and what does not belong) under the Master's seven-field F3 contract before line-level editing.
+- **Testable:** Output passes when (1) all seven F3 fields diagnose structure only (no line/style polishing), (2) unsupported claims are cut or flagged with the exact evidence needed (never softened into vaguer prose), (3) missing sections are named without being fabricated, and (4) a draft whose central claim has no record or is too thin to edit structurally triggers an explicit refusal / `HOLD`.
+- **Achievable:** Deterministic structural review upstream of line editing and Publishing QA.
+- **Consistent:** Preserves every existing F1-F12 rule, credit line, and boundary against line editing and `publishing-qa` verbatim.
+
+## Primary Frameworks
+
+1. **The Pyramid Principle (Argument Architecture)** - Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* evaluating top-down logical order, grouping, and whether every section supports the governing claim.
+2. **Cohesion, Coherence & Structural Flow** - Joseph M. Williams and Joseph Bizup, *Style: Lessons in Clarity and Grace* (12th ed.), Pearson, 2017. *Governs:* diagnosing section transitions, topic continuity, and where readers lose the thread.
+3. **Disciplined Nonfiction Pruning** - William Zinsser, *On Writing Well* (30th Anniversary ed.), HarperCollins, 2006. *Governs:* cutting sections that do not belong and keeping every unit tied to one clear thesis.
+4. **When Not to Use:** Do not use for sentence-level line editing, style-guide upkeep, or final release QA (route to `line-editing-ja` / `publishing-qa`).
+
 ## F1 Header block
-FW ID: SK-W27 | Framework: Structural editing (developmental edit) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W27 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W27 | Framework: Structural editing (developmental edit) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-W27 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field structural edit output at F3, for one draft piece as supplied, plus the plain block at F8. It edits structure only: section order, argument flow, what is missing, and what does not belong, before line-level work. It does not do line editing or style work (SK-W35 Style Guide Upkeep maintains the style guide and never edits a passed Master; this skill does not maintain the guide). It is not the final gate: SK-A16 Publishing QA is the final gate and this skill sits upstream of it. FW-PR-007 Article Finishing was RETIRED; this skill is not built under that ID and does not absorb a finishing checklist job. It does not write missing sections beyond naming what is missing and what record would fill it, does not invent evidence, and never softens an unsupported claim into a vaguer one: an unsupported claim is cut or flagged with the evidence named. If the draft's central claim has no record, the skill refuses to restructure around it. If the draft is too thin to edit structurally, the skill says so and names what is missing. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the entrant texts the entry names, which are not held.
 
 ## F2 Source pin
@@ -62,3 +76,9 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: read the draft whole without marking it, inventory it in Field 1, draw the one point and run the title clarity check in Field 2, mark each central claim's support in Field 5, give one verdict per section in Field 3, name missing and not belonging parts in Field 4, write the ordered instruction set and scope record in Field 6, decide in Field 7.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Williams & Bizup 2017; Zinsser 2006), and `evals/structural-editing/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules verbatim. Retired rules: none.
