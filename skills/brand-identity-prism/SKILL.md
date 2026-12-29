@@ -10,7 +10,7 @@ description: "Describe one brand on the six sides of Jean-Noël Kapferer's ident
 - Framework ID: brand-identity-prism
 - Framework name: Brand Identity Prism
 - Author credit: ブランド・アイデンティティ・プリズム（ジャン＝ノエル・カプフェラー、『Strategic Brand Management』）の枠組みに基づく。本書の本文は未所持であり、この内容は二次資料による。
-- Skill version: v0.1.4
+- Skill version: v0.1.6
 - Master: brand-identity-prism Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline

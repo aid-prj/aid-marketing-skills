@@ -11,7 +11,7 @@ description: "Check an existing brand definition on the eight elements of 音部
 
 - Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to brand-holotype-check Brand Holotype Model.
 - Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled brand-holotype-check Master.
-- Skill version: v0.1.4 (2026-12-20).
+- Skill version: v0.1.7 (2026-12-20).
 Master version: v1.0.
 - Job: given a drafted set of eight Brand Holotype Model elements for one brand, check each element against its definition, check the causal fit and contradictions between elements, and return a verdict per element plus a fix list. This skill checks a draft. It does not author one.
 
