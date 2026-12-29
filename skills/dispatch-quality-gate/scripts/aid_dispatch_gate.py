@@ -782,7 +782,7 @@ def format_text(path, stage, rep):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Check an AID run manifest before dispatch or before showing.")
+    ap = argparse.ArgumentParser(description="Check a run manifest before dispatch or before showing.")
     ap.add_argument("manifests", nargs="+")
     ap.add_argument("--stage", choices=["dispatch", "show"], required=True)
     ap.add_argument("--root")
