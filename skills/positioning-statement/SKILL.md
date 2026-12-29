@@ -1,7 +1,7 @@
 ---
 name: positioning-statement
 legacy_id: positioning-statement
-description: "Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, \"what are we, in one sentence\", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged)."
+description: "Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, \"what are we, in one sentence\", 店のコンセプトを1文で, or to check or rewrite one. Output follows the library: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged)."
 metadata:
   version: "1.5.9"
 version: "1.5.4"
@@ -10,10 +10,10 @@ version: "1.5.4"
 # Positioning Statement (Calder 2010)
 
 name: fw-pos-003-positioning-statement
-description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows AID: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
+description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows the library: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
 version: "1.5.8"
 master_doc: positioning-statement | Positioning Statement (Calder 2010) | Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
-positioning-statement Positioning Statement (AID)
+positioning-statement Positioning Statement (the library)
 
 Header Block (F1/F2)
 * FW ID: positioning-statement
@@ -21,7 +21,7 @@ Header Block (F1/F2)
 * Author credit (exact): Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," chapter 5 in Alice M. Tybout and Bobby J. Calder (eds.), Kellogg on Marketing, 2nd ed., Hoboken, NJ: John Wiley & Sons, 2010, pp.92–111. DOI 10.1002/9781119199892.ch5.
 * Skill version: 1.5.4 (2026-12-19)
 * Master version: Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
-* Evidence labels: [A] the pinned source says it (page given) · [C] the author's own worked case · [I] my interpretation · [AID] our own design choice, not Calder's. Absent evidence is written "not supplied", never filled in.
+* Evidence labels: [A] the pinned source says it (page given) · [C] the author's own worked case · [I] my interpretation · [Local] our own design choice, not Calder's. Absent evidence is written "not supplied", never filled in.
 
 Job (rule 27, read first)
 Articulate, in one sentence written for (not to) the target customer, the meaning the brand is meant to have: who it is for, what familiar category it belongs to, and how it differs in a way that matters to that person, so the whole team works from one concept before any marketing or design starts. This is an articulation and alignment job.
@@ -31,9 +31,9 @@ Articulate, in one sentence written for (not to) the target customer, the meanin
 * Brand design translation (Calder pp.102-110) is not in this version; hand off in one line if asked.
 
 MASTER OUTPUT SPECIFICATION - VERBATIM (Master v1.0 §2 Finished output; copied word for word, never paraphrased, summarized, or shortened)
-[AID] Minimum fields: (1) the statement, one sentence; (2) target with its psychological insight; (3) category and why customers would use it as the comparison frame; (4) point of difference and the real experience it points to; (5) alternatives considered and why the chosen one won; (6) optional support statement, labelled optional; (7) 要確認 list. Allowed unknowns: market size, media, price, support statement. Field dependencies: target ⇄ point of difference ⇄ category are set together (p.98).
+[Local] Minimum fields: (1) the statement, one sentence; (2) target with its psychological insight; (3) category and why customers would use it as the comparison frame; (4) point of difference and the real experience it points to; (5) alternatives considered and why the chosen one won; (6) optional support statement, labelled optional; (7) 要確認 list. Allowed unknowns: market size, media, price, support statement. Field dependencies: target ⇄ point of difference ⇄ category are set together (p.98).
 [C] Compact filled excerpt from the author's documented application (p.96): "To wealthy individuals and business leaders who can afford an expensive automobile but have a sense of responsibility to others, this brand is a luxury automobile that shows you care about society in a way that others will respect." Target = wealthy people who have prospered and want to show they care for others (p.96); category = "luxury cars", further "things that show a person cares about society" (p.97); point of difference = shows you care about society "in a way that others will respect" (p.97).
-[AID] Outcome metrics: Calder reports none for this example. Predicted metric, observed metric, comparator and window: not supplied. No outcome is claimed.
+[Local] Outcome metrics: Calder reports none for this example. Predicted metric, observed metric, comparator and window: not supplied. No outcome is claimed.
 
 MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sweep D1–D21)
 - MANDATORY STRUCTURE & ORDER RULE (D5): The Master's output specification is a STRICT, MANDATORY STRUCTURE. Every output MUST appear in this exact order: ① まず3行 → ③ やさしい説明 → ② 詳しい分析. No technical, analytical, or jargon-heavy body may precede ① and ③. Every required section, exact field name, audit, and evidence state specified below must be present.
@@ -113,7 +113,7 @@ You MUST execute this exact sequence silently before producing the final visible
 6. [Rewrite & Re-verify] If ANY gate item fails, explicitly identify the failure internally, rewrite the failing part of the draft, and repeat Step 5 from the start until all 17 gates pass cleanly.
 7. [Final Output] Only after all 17 gates pass, output the final validated response strictly in the Output Form below. Ask at most one question, at the end, only if the answer would change the chosen statement.
 
-OUTPUT FORM - STRICT MANDATORY STRUCTURE (AID; comprehension-rules-text v1.1 + v1.2 rules 39-43)
+OUTPUT FORM - STRICT MANDATORY STRUCTURE (the library; comprehension-rules-text v1.1 + v1.2 rules 39-43)
 For a non-marketer reader (default), output in this exact order: ① → ③ → ②. For an expert who explicitly asks for it, ① and ③ may be shorter; ② never changes.
 
 ① まず3行 (box)
@@ -145,7 +145,7 @@ For a non-marketer reader (default), output in this exact order: ① → ③ →
   考え方：Bobby J. Calder（Kellogg on Marketing 第2版, 2010, 第5章）. このスキルはCalder氏の公認ではありません。
 * 次に進める選択肢（2-3個、1つに「おすすめ」を付け、最後に「ほかのこと」を置く）
 
-Credit: method by Bobby J. Calder (Kellogg School of Management), "Writing a Brand Positioning Statement and Translating It into Brand Design". This skill is an AID working build, not the author's tool. Load references/calder-2010-rules.md before the first answer; it holds every author rule with its page.
+Credit: method by Bobby J. Calder (Kellogg School of Management), "Writing a Brand Positioning Statement and Translating It into Brand Design". This skill is a library working build, not the author's tool. Load references/calder-2010-rules.md before the first answer; it holds every author rule with its page.
 
 Author rules (each with page; details in the reference)
 1. One sentence, three parts: "To 〈target consumer〉 our brand is the 〈category〉 that 〈point-of-difference〉." (p.93). Wording may vary, as in the author's examples; all three parts must be identifiable. (In Japanese: one clean, natural sentence starting explicitly with 「[Target] にとって、」 - never a hybrid English template.)
@@ -157,14 +157,14 @@ Author rules (each with page; details in the reference)
 7. Stronger statements engage: the product becomes relevant to a larger experience in the person's life (p.98). A weak but clear concept is still usable (p.98).
 8. A support statement (reason to believe) may accompany it but is not logically necessary (p.101). Personality can add, never replace, category and difference (p.101).
 
-AID additions (label them as AID, never as Calder)
+the library additions (label them as the library, never as Calder)
 * A1. Every factual claim in the point of difference (and whole sentence per R7) rests on a fact in the brief. With no fact, write it as a hypothesis (見立て) and put it on the 要確認 list with the check that would settle it.
 * A2. The reader layers (① and ③) never say more, or more surely, than the analysis (②).
-* A3. Execution layer (AID's own rules 0f): every action names who, when, what, effort and money; anything not in the brief is 【要確認】 or 目安.
+* A3. Execution layer (the library's own rules 0f): every action names who, when, what, effort and money; anything not in the brief is 【要確認】 or 目安.
 
 Review check (run before returning; never print it)
 * Fidelity: one clean single-language sentence (statement AND diagnosis free of English-template hybrids); all three parts identifiable; target says to whom as the first element (「[Target] にとって、」); category is a familiar frame; difference is a real, meaningful experience within that category (never temporary seasonal capacity or scheduling convenience); no vague words; written for the team, not as copy; support/personality never replace the difference; alternatives shown; zero internal tags leaked. Any fatal miss: fix before output.
-* Plain-explanation check (AID): a reviewer who has not seen ② reads only ① and ③ as a small shop owner with no marketing background and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output (②)? All three must pass.
+* Plain-explanation check (the library): a reviewer who has not seen ② reads only ① and ③ as a small shop owner with no marketing background and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output (②)? All three must pass.
 * Comprehension: ① ≤2 numbers; ③ ≤3 per item; terms explained; same action in ① and ③; nothing in ① ③ that is not in ②.
 
 Added after the first reader test (2026-12-19, nothing above changed)
@@ -185,7 +185,7 @@ Added after the source-fidelity review (2026-12-19, nothing above changed)
 
 =================== references/calder-2010-rules.md ===================
 Calder (2010) - author rules for positioning-statement, with pages
-Source: Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," ch.5 in A. M. Tybout & B. J. Calder (eds.), Kellogg on Marketing, 2nd ed., Wiley, 2010, pp.92-111. Read by AID team on 2026-12-19 in the Wiley-permitted Google Books preview (pp.92-101, 108-110). Pages 102-107 and 111 were not reread; nothing here comes from them. Quotes are short and exact. Paraphrases are not in quote marks.
+Source: Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," ch.5 in A. M. Tybout & B. J. Calder (eds.), Kellogg on Marketing, 2nd ed., Wiley, 2010, pp.92-111. Read by the library team on 2026-12-19 in the Wiley-permitted Google Books preview (pp.92-101, 108-110). Pages 102-107 and 111 were not reread; nothing here comes from them. Quotes are short and exact. Paraphrases are not in quote marks.
 
 Why it exists
 * "Meaning is the stuff of brands." (p.92)
@@ -226,7 +226,7 @@ Inside the organisation
 * The final brand design "must be consumer-focused, but it should be acceptable to internal constituencies"; it needs "dialogue among members of different internal groups" (p.108).
 * Best approached "as part of a consumer-focused, design-based process negotiated through internal dialogue." (p.109)
 
-Constructed teaching pair (AID; not the author's; never a test item)
+Constructed teaching pair (the library; not the author's; never a test item)
 Brief: a used bookstore near a university; students sell textbooks back at term end; the owner keeps a shelf of staff notes on which books helped in which course; the chain store online is cheaper for new books.
 * Good: "To students who feel lost choosing books for a new course, this shop is the used bookstore where seniors' notes tell you which books actually helped." (target + insight, category, a real experience tied to the notes shelf)
 * Weak: "To students, this shop is the bookstore with great prices and friendly service." (vague words, no fact, p.95)
@@ -264,12 +264,12 @@ Changelog - fw-pos-003-positioning-statement
 1.1.0 - 2026-12-19
 * First build, from positioning-statement Framework Study Master v1.0 (template v1.3 named by the owner, plus v1.4 sections 16-17).
 * Source: Calder 2010 ch.5, read directly in the Wiley-permitted preview (pp.92-101, 108-110). Clears the 2026-12-15 source hold.
-* AID output: ① まず3行, ③ やさしい説明 (結論 / なぜ / よくある心配と答え / 次にやること / スタッフへの伝え方), ② 詳しい分析. Plain-explanation review check included.
+* the library output: ① まず3行, ③ やさしい説明 (結論 / なぜ / よくある心配と答え / 次にやること / スタッフへの伝え方), ② 詳しい分析. Plain-explanation review check included.
 * Not in this version: Calder's brand-design translation (pp.102-110).
 ---
 
 ## Version note (2026-12-27)
-- v1.5.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v1.5.4 (2026-12-27): wired to the 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Required Evidence Inputs
 
@@ -288,18 +288,18 @@ Before producing any final recommendation, diagnosis, or commitment with **Posit
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `positioning-statement` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -316,8 +316,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v1.5.6 (2026-12-28): Batch 1 class fix applied: Item 4 (AID design tokens + Sheet Legibility Gate + aid_design_standards v1.2).
-- v1.5.7 (2026-12-28): structural-grey one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 structural-grey values, with their roles. No other change.
+- v1.5.6 (2026-12-28): Batch 1 class fix applied: Item 4 (design tokens + Sheet Legibility Gate + aid_design_standards v1.2).
+- v1.5.7 (2026-12-28): structural-grey one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 structural-grey values, with their roles. No other change.
 
 ## Version note (2026-12-28)
 - v1.5.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
