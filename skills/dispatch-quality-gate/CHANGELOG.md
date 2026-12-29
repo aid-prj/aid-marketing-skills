@@ -1,5 +1,12 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.0 (2026-12-29)
+- Objective: every reader-facing brief starts from current upstream foundation locks, real dated audience evidence, and an explicit objective cascade before drafting begins.
+- Fix record (missed objective and stage): at the dispatch stage, `check_marketing_brief()` left `--require-cascade` opt-in, did not compare the brief's section 2 against the manifest's locked strategy and Perception Flow Model files, did not distinguish `HOLD: Research Required` (exit 3) from generic brief failure, and `assets/aid-run-manifest.template.yaml` omitted the `marketing_brief:` block.
+- Synced bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.1.0 (`STATUS_MISSING`, `HOLD_RESEARCH_REQUIRED` exit 3, `--strategy-lock`, `--pfm-lock`).
+- Updated `scripts/aid_dispatch_gate.py` `check_marketing_brief()` to enforce `--require-cascade` by default for reader-facing deliverables and `brief`, pass `--strategy-lock` and `--pfm-lock` from `foundation.layers` when present, and emit `MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED` on exit 3.
+- Added `marketing_brief:` (`path`, `require_cascade: true`) to `assets/aid-run-manifest.template.yaml` and updated `references/manifest-format.md`.
+
 ## v2.4.0 (2026-12-29)
 - Objective: no Perception Flow Model lock reaches the owner (show stage) without a recorded real-reader reaction read by a non-maker.
 - Fix record (missed objective and stage): at the show stage, the dispatch gate did not call the real-reader requirement added in perception-flow v0.2.28, so a lock could reach the owner without a real reader's reaction.

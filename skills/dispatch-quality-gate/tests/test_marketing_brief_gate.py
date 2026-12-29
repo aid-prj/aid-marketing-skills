@@ -31,8 +31,11 @@ class MarketingBriefGateTests(unittest.TestCase):
         mp.write_text(mp.read_text(encoding="utf-8").replace('manifest_version: "2.0"', 'manifest_version: "%s"' % version), encoding="utf-8")
         return dst, mp
 
-    def add_brief(self, dst, mp, brief_name, extra_lines=""):
-        shutil.copy(BRIEFS / brief_name, dst / "marketing_brief.md")
+    def add_brief(self, dst, mp, brief_name, extra_lines="", include_cascade=True):
+        btxt = (BRIEFS / brief_name).read_text(encoding="utf-8")
+        if include_cascade and brief_name == "good_brief.md" and "## Objective cascade" not in btxt:
+            btxt = btxt.rstrip() + "\n\n## Objective cascade\nStrategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output\n"
+        (dst / "marketing_brief.md").write_text(btxt, encoding="utf-8")
         text = mp.read_text(encoding="utf-8")
         if "marketing_brief:" not in text:
             text += "\nmarketing_brief:\n  path: marketing_brief.md\n"
@@ -109,11 +112,55 @@ class MarketingBriefGateTests(unittest.TestCase):
 
     def test_require_cascade_flag_in_manifest(self):
         dst, mp = self.copy("pass_show_article")
-        self.add_brief(dst, mp, "good_brief.md", "  require_cascade: true\n")
+        self.add_brief(dst, mp, "good_brief.md", "  require_cascade: true\n", include_cascade=False)
         r = run_gate(mp, "show")
         self.assertEqual(r.returncode, 1)
         self.assertIn("CASCADE_MISSING", r.stdout)
 
+
+    def test_v25_cascade_enforced_by_default_for_reader_facing(self):
+        # P1-003: omitting require_cascade on a reader-facing deliverable still requires Objective cascade
+        dst, mp = self.copy("pass_show_article")
+        self.add_brief(dst, mp, "good_brief.md", include_cascade=False)
+        r = run_gate(mp, "show")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("CASCADE_MISSING", r.stdout)
+
+    def test_v25_stale_upstream_locks_fail(self):
+        # P1-003: manifest strategy and Perception Flow Model lock versions/dates must match section 2
+        dst, mp = self.copy("pass_dispatch_brief")
+        self.add_brief(dst, mp, "good_brief.md")
+        (dst / "locks/strategy-lock.md").write_text("# Strategy Lock v4\nLocked: 2026-12-29\n", encoding="utf-8")
+        (dst / "locks/perception-flow-lock.md").write_text("# Perception Flow Model Lock v2\nLocked: 2026-12-29\n", encoding="utf-8")
+        r = run_gate(mp, "dispatch")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("UPSTREAM_LOCK_MISMATCH", r.stdout)
+
+    def test_v25_missing_audience_evidence_emits_hold_refusal_code(self):
+        # P1-005: missing audience evidence triggers MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED
+        dst, mp = self.copy("pass_dispatch_brief")
+        self.add_brief(dst, mp, "good_brief.md")
+        bp = dst / "marketing_brief.md"
+        bp.write_text("\n".join(ln for ln in bp.read_text(encoding="utf-8").splitlines() if not ln.startswith("Audience evidence:")), encoding="utf-8")
+        r = run_gate(mp, "dispatch")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED", r.stdout)
+
+    def test_v25_missing_status_line_emits_status_missing(self):
+        # P2-008: missing Status: header fails with STATUS_MISSING
+        dst, mp = self.copy("pass_dispatch_brief")
+        self.add_brief(dst, mp, "good_brief.md")
+        bp = dst / "marketing_brief.md"
+        bp.write_text(bp.read_text(encoding="utf-8").replace("Status: accepted\n", ""), encoding="utf-8")
+        r = run_gate(mp, "dispatch")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("STATUS_MISSING", r.stdout)
+
+    def test_v25_manifest_template_declares_marketing_brief(self):
+        # P2-009: manifest template includes marketing_brief.path and require_cascade
+        tpl = (SKILL_DIR / "assets/aid-run-manifest.template.yaml").read_text(encoding="utf-8")
+        self.assertIn("marketing_brief:", tpl)
+        self.assertIn("require_cascade:", tpl)
 
 if __name__ == "__main__":
     unittest.main()

@@ -10,7 +10,9 @@ Many readers who manage marketing inside a company ask an AI tool for a plan bef
 
 ## 2. Upstream strategy this brief serves
 Objective of this section: the brief inherits direction instead of inventing it.
-Strategy record: Strategy v3, locked 2026-12-28. Serves: help in-house marketers design how they use AI, instead of collecting tips.
+Strategy record: Strategy v3, locked 2026-12-28.
+Perception Flow Model lock: Perception Flow Model v1.10, locked 2026-12-29.
+Serves: help in-house marketers design how they use AI, instead of collecting tips.
 
 ## 3. Objectives, linked
 Objective of this section: success is defined at each level, and the levels agree.
@@ -24,6 +26,7 @@ To: the plan missed because my request had no design behind it
 Objective of this section: the work speaks to someone specific.
 Who: in-house marketers at companies who brief outside partners and manage budgets, and who have tried AI for planning and been disappointed.
 Not for: solo shop owners writing their own shop introduction.
+Audience evidence: 2026-12-20 reader interview notes (12 in-house marketers reported discarding first-draft AI plans).
 
 ## 5. Audience problem or insight
 Objective of this section: the message has a reason to work.

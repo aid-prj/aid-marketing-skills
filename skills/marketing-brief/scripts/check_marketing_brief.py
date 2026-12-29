@@ -12,7 +12,7 @@ Usage:
   python3 check_marketing_brief.py BRIEF.md [--first-draft-at "YYYY-MM-DD HH:MM"]
                                   [--require-cascade] [--json]
 
-Exit codes: 0 PASS, 1 FAIL (each problem named), 2 the file could not be read.
+Exit codes: 0 PASS, 1 FAIL (each problem named), 2 the file could not be read, 3 HOLD: Research Required (missing or undated audience evidence).
 
 The brief is Markdown with one heading per section. Headings may be numbered
 ("## 3. Objectives, linked") and may be written in English or Japanese; the
@@ -25,9 +25,10 @@ import argparse
 import datetime as dt
 import json
 import re
+from pathlib import Path
 import sys
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 # key, English heading, accepted heading patterns, objective the section serves
 SECTIONS = [
@@ -104,7 +105,34 @@ FIELD_LABELS = {
     "accepted_by": [r"accepted by", r"receiver accepted", r"受領者", r"受け手の合意"],
     "accepted_at": [r"accepted at", r"acceptance time", r"合意日時"],
     "serves": [r"serves", r"strategy record", r"upstream", r"上位", r"参照"],
+    "pfm_lock": [r"perception flow model lock", r"perception flow lock", r"パーセプションフロー(?:・モデル)?(?:の)?ロック"],
+    "audience_evidence": [r"audience evidence", r"starting[- ]point evidence", r"evidence", r"読者根拠", r"顧客根拠", r"ターゲット根拠", r"根拠データ"],
 }
+
+STALE_LOCK_RE = re.compile(r"(?:\bsuperseded\b|\bstale\b|\bretired\b|\boutdated\b|旧版|失効)", re.I)
+ASSUMPTION_ONLY_RE = re.compile(r"^(?:assumed|assumption|guess|guessed|unknown|none|unverified|no evidence|未確認|推測|仮説のみ|なし)\b", re.I)
+DATE_RE = re.compile(r"(?:\d{4}[-/]\d{2}[-/]\d{2}|\d{4}年\d{1,2}月)")
+VER_RE = re.compile(r"\bv\d+(?:\.\d+)*\b", re.I)
+
+
+def extract_lock_refs(text):
+    """Extract declared version tokens and dates from a lock file's header/preamble."""
+    head = []
+    for ln in text.splitlines()[:30]:
+        if re.match(r"^\s*##\s+", ln):
+            break
+        head.append(ln)
+    block = "\n".join(head)
+    vers = []
+    for m in re.finditer(r"(?:version|版|バージョン)\s*[:：]?\s*(v?\d+(?:\.\d+)*)", block, re.I):
+        v = m.group(1).lower()
+        vers.append(v if v.startswith("v") else "v" + v)
+    for m in VER_RE.finditer(block):
+        v = m.group(0).lower()
+        if v not in vers:
+            vers.append(v)
+    dates = list(dict.fromkeys(re.findall(r"\d{4}-\d{2}-\d{2}", block)))
+    return vers, dates
 
 
 def norm(s):
@@ -195,7 +223,7 @@ def parse_ts(s):
         return None
 
 
-def check(text, first_draft_at=None, require_cascade=False):
+def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, pfm_lock=None):
     problems, warnings = [], []
     preamble, secs = split_sections(text)
     found = {}
@@ -211,11 +239,35 @@ def check(text, first_draft_at=None, require_cascade=False):
         elif not meaningful_lines(found[key]):
             problems.append("EMPTY_SECTION: section '%s' has no decision written in it." % en)
 
-    # 2. upstream strategy named
+    # 2. upstream strategy and Perception Flow Model lock named and current
     if "strategy" in found and meaningful_lines(found["strategy"]):
         body = found["strategy"]
         if not re.search(r"\d{4}-\d{2}-\d{2}|v\d+(?:\.\d+)*|version|版|バージョン", body, re.I):
             problems.append("STRATEGY_UNDATED: the upstream strategy is named without a version or date, so nobody can tell whether it is current.")
+        if STALE_LOCK_RE.search(body):
+            problems.append("UPSTREAM_LOCK_STALE: section 2 cites a superseded or stale upstream lock. Reconcile from the current lock before drafting.")
+        if require_cascade:
+            pfm_val = get_field(body, "pfm_lock")
+            has_pfm_ref = filled(pfm_val) and bool(re.search(r"\d{4}-\d{2}-\d{2}|v\d+(?:\.\d+)*|version|版|バージョン", pfm_val, re.I))
+            if not has_pfm_ref:
+                problems.append("PFM_LOCK_MISSING: section 2 must name the Perception Flow Model lock with its version or date.")
+        for label, lock_text, field_key in (
+            ("Strategy", strategy_lock, "serves"),
+            ("Perception Flow Model", pfm_lock, "pfm_lock"),
+        ):
+            if not lock_text:
+                continue
+            lock_vers, lock_dates = extract_lock_refs(lock_text)
+            target = get_field(body, field_key) if field_key == "pfm_lock" else body
+            target = target or body
+            if lock_vers:
+                cited_vers = [v.lower() for v in VER_RE.findall(target)]
+                if not any(v in cited_vers for v in lock_vers):
+                    problems.append("UPSTREAM_LOCK_MISMATCH: the brief does not match the current %s lock version (%s)." % (label, ", ".join(lock_vers)))
+            elif lock_dates:
+                cited_dates = re.findall(r"\d{4}-\d{2}-\d{2}", target)
+                if not any(d in cited_dates for d in lock_dates):
+                    problems.append("UPSTREAM_LOCK_MISMATCH: the brief does not match the current %s lock date (%s)." % (label, ", ".join(lock_dates)))
 
     # 3. linked objectives
     if "objectives" in found and meaningful_lines(found["objectives"]):
@@ -243,6 +295,23 @@ def check(text, first_draft_at=None, require_cascade=False):
             problems.append("AUDIENCE_EVERYONE: the audience is '%s'. Name who it is for specifically enough to tell who it is not for." % cand.strip())
         elif DEMOGRAPHIC_ONLY.match(cand or ""):
             problems.append("AUDIENCE_DEMOGRAPHIC_ONLY: the audience '%s' is only a demographic. Add the attitude, need or behaviour that matters for this objective." % cand.strip())
+
+    # 4b. audience evidence with source and date (HOLD: Research Required if missing)
+    if "audience" in found:
+        ev = None
+        for sec_key in ("audience", "objectives"):
+            if sec_key in found:
+                v = get_field(found[sec_key], "audience_evidence")
+                if v is not None:
+                    ev = v
+                    break
+        if not filled(ev) or ASSUMPTION_ONLY_RE.match(ev.strip()):
+            problems.append("HOLD_RESEARCH_REQUIRED: audience evidence with source and date is missing (HOLD: Research Required). Do not substitute an assumption for what the audience currently thinks, feels and does.")
+        else:
+            has_date = bool(DATE_RE.search(ev))
+            non_date = DATE_RE.sub("", ev).strip(" ,;:-()[]（）「」.")
+            if not has_date or len(non_date) < 4:
+                problems.append("HOLD_RESEARCH_REQUIRED: audience evidence must name both a source and a date (YYYY-MM-DD) (HOLD: Research Required).")
 
     # 6. one message with proof
     if "message" in found and meaningful_lines(found["message"]):
@@ -297,12 +366,14 @@ def check(text, first_draft_at=None, require_cascade=False):
         elif fd and not accepted_at < fd:
             problems.append("ACCEPTED_AFTER_DRAFT: the receiver accepted the brief at %s, not before the first draft at %s." % (accepted_at.strftime("%Y-%m-%d %H:%M"), fd.strftime("%Y-%m-%d %H:%M")))
 
-    # status
+    # status (must be explicitly accepted)
     status = None
     for label, value in fields(preamble):
         if label in ("status", "状態", "ステータス"):
             status = norm(value)
-    if status in ("draft", "issued", "下書き", "発行済み"):
+    if not status:
+        problems.append("STATUS_MISSING: the brief has no 'Status: accepted' line in the header. Work starts only after the receiver accepts the brief.")
+    elif status not in ("accepted", "合意済み", "受領済み"):
         problems.append("NOT_ACCEPTED: the brief status is '%s'. Work starts only after the receiver accepts the brief." % status)
 
     # cascade (project overlays set --require-cascade)
@@ -314,6 +385,8 @@ def check(text, first_draft_at=None, require_cascade=False):
         if casc is None:
             problems.append("CASCADE_MISSING: the objective cascade section is missing.")
         else:
+            if STALE_LOCK_RE.search(casc):
+                problems.append("UPSTREAM_LOCK_STALE: the objective cascade cites a superseded or stale lock.")
             pos = -1
             low = casc.lower()
             for stage, pats in CASCADE_STAGES:
@@ -346,7 +419,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Check a marketing brief for its required decisions.")
     ap.add_argument("brief")
     ap.add_argument("--first-draft-at", help="Time of the first draft, to check criteria and acceptance came first")
-    ap.add_argument("--require-cascade", action="store_true", help="Require the objective cascade section (used by project overlays)")
+    ap.add_argument("--require-cascade", action="store_true", help="Require the objective cascade section and Perception Flow Model lock")
+    ap.add_argument("--strategy-lock", help="Path to current strategy lock file to verify version/date match")
+    ap.add_argument("--pfm-lock", help="Path to current Perception Flow Model lock file to verify version/date match")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)
@@ -356,17 +431,33 @@ def main(argv=None):
     except OSError as e:
         print("ERROR: cannot read %s: %s" % (a.brief, e), file=sys.stderr)
         return 2
-    problems, warnings = check(text, a.first_draft_at, a.require_cascade)
+    strat_text, pfm_text = None, None
+    try:
+        if a.strategy_lock:
+            strat_text = Path(a.strategy_lock).read_text(encoding="utf-8")
+        if a.pfm_lock:
+            pfm_text = Path(a.pfm_lock).read_text(encoding="utf-8")
+    except OSError as e:
+        print("ERROR: cannot read lock file: %s" % e, file=sys.stderr)
+        return 2
+    problems, warnings = check(text, a.first_draft_at, a.require_cascade, strategy_lock=strat_text, pfm_lock=pfm_text)
     ok = not problems
+    is_hold = any(pr.startswith("HOLD_RESEARCH_REQUIRED:") for pr in problems)
+    result = "PASS" if ok else ("HOLD: Research Required" if is_hold else "FAIL")
     if a.json:
-        print(json.dumps({"result": "PASS" if ok else "FAIL", "brief": a.brief, "problems": problems, "warnings": warnings, "checker_version": VERSION}, ensure_ascii=False, indent=2))
+        payload = {"result": result, "brief": a.brief, "problems": problems, "warnings": warnings, "checker_version": VERSION}
+        if is_hold:
+            payload["hold_code"] = "HOLD_RESEARCH_REQUIRED"
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
     else:
-        print("%s: %s" % ("PASS" if ok else "FAIL", a.brief))
+        print("%s: %s" % (result, a.brief))
         for i, p in enumerate(problems, 1):
             print("  %d. %s" % (i, p))
         for w in warnings:
             print("  warning: " + w)
-    return 0 if ok else 1
+    if ok:
+        return 0
+    return 3 if is_hold else 1
 
 
 if __name__ == "__main__":

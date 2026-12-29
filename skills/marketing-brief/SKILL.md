@@ -1,7 +1,7 @@
 ---
 name: marketing-brief
-version: "1.0.0"
-description: "Writes and checks an objective-first marketing brief for one piece of creative work: why the work is needed, the strategy it serves, linked business, behaviour and communication objectives, audience and insight, one message with proof, desired response, success criteria locked before drafting, boundaries, brand and previous learning, and sign-off. Use before delegating or drafting an article, post, page, email, slide or visual. Returns a brief that passes scripts/check_marketing_brief.py, or a HOLD naming what is missing."
+version: "1.1.0"
+description: "Write and check a single-minded, objective-first marketing brief for one reader-facing piece before drafting. Links business, behaviour, and communication objectives to locked upstream strategy and Perception Flow Model records, requires dated audience evidence (HOLD: Research Required if missing), locks success criteria before drafting, and requires receiver acceptance."
 ---
 
 # Marketing Brief
@@ -9,18 +9,21 @@ description: "Writes and checks an objective-first marketing brief for one piece
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
-- The request for one piece of work, and the locked upstream strategy record with its version or date.
-- Evidence about the audience: what they currently think, feel and do, with source and date.
+- The request for one piece of work.
+- The locked foundation records: strategy record, Canonical Quadrant, Brand Holotype Model, and Perception Flow Model lock, each with its version or date.
+- The Perception Flow Model stage served, its current and intended reader perceptions, and its passing read-aloud record.
+- The upstream objective cascade and `parent_objective_ref` linking Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output.
+- Evidence about the audience: what they currently think, feel and do, with source and date (recorded in `Audience evidence:` in section 4 or section 3).
 - The business result the work serves, and any later measure or benchmark.
 - The roles that issue, approve and receive the brief.
 
 **Outputs**
 - One written brief in the section order of [assets/brief-template.md](assets/brief-template.md).
-- A checker result from \`scripts/check_marketing_brief.py\`: PASS, or FAIL with each missing decision named.
+- A checker result from `scripts/check_marketing_brief.py`: PASS (exit 0), FAIL with each missing decision named (exit 1), unreadable/usage error (exit 2), or `HOLD: Research Required` with `HOLD_RESEARCH_REQUIRED` (exit 3) when audience evidence with source and date is missing.
 
 **Failure behaviour**
 - If the upstream strategy is missing or undated, return \`HOLD: Research Required\` and name the strategy record needed. Do not invent a strategy inside the brief.
-- If the audience's current state is unknown, return \`HOLD: Research Required\`. The communication objective needs a from-state.
+- If the audience's current state is unknown or `Audience evidence:` lacks a source and date, `scripts/check_marketing_brief.py` returns `HOLD: Research Required` (exit 3, `HOLD_RESEARCH_REQUIRED`). Do not substitute an assumption for evidence.
 - If the receiver has not accepted the brief, the brief stays at status issued, and drafting does not start.
 
 ## Objective of this skill
@@ -38,9 +41,9 @@ Write the brief in this reading order. You may think in any order, but the finis
 | # | Section | Objective this section serves | What a passing section contains |
 |---|---|---|---|
 | 1 | Why this brief exists | The maker solves the real problem, not a guessed one. | The background, the problem or opportunity, and why now. |
-| 2 | Upstream strategy this brief serves | The brief inherits direction instead of inventing it. | The strategy record name, its version or date, and the line it serves. |
+| 2 | Upstream strategy this brief serves | The brief inherits direction instead of inventing it. | The strategy record name and the Perception Flow Model lock, each with its version or date, and the line it serves. |
 | 3 | Objectives, linked | Success is defined at each level, and the levels agree. | Business objective; behaviour objective; communication objective written as a shift from the audience's current state to the intended state. Few, linked, consistent. |
-| 4 | Audience | The work speaks to someone specific. | Who, beyond demographics, with the attitude or behaviour that matters; who it is not for. |
+| 4 | Audience | The work speaks to someone specific. | Who, beyond demographics, with the attitude or behaviour that matters; who it is not for; and `Audience evidence:` with source and date. |
 | 5 | Audience problem or insight | The message has a reason to work for this audience. | The tension or truth that links the audience to the objective. |
 | 6 | Single-minded message and proof | The work has one job. | One message, not a tagline and not an execution; the proof points behind it. |
 | 7 | Desired response | The maker knows what the audience should think, feel and do. | Think, feel, and the one target action. |
