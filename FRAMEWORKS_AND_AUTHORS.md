@@ -1,9 +1,9 @@
-# AID Frameworks and Authors List (v1.0)
+# Frameworks and Authors List (v1.0)
 
 - **Date:** 2026-12-27
-- **Base list:** Full framework census (`AID framework census, full: EN and JP names with skill IDs, 2026-12-27`, 256 distinct frameworks across 258 listed entries, folding the two paired framework families: Five Forces / Five Forces as Strategy, and Working Backwards / PR/FAQ).
+- **Base list:** Full framework census (`Framework census, full: EN and JP names with skill IDs, 2026-12-27`, 256 distinct frameworks across 258 listed entries, folding the two paired framework families: Five Forces / Five Forces as Strategy, and Working Backwards / PR/FAQ).
 - **Repo snapshot:** `aid-prj/aid-marketing-skills` `main` (`75a5983`), mapped via `LEGACY_ID_MAP.csv` (both legacy ID and current repo slug shown).
-- **Extraction rule:** Strictly recorded authors only, verified against each skill file in `aid-prj/aid-marketing-skills` or its named Drive skill/Master file. Zero authors guessed from general knowledge. AID owns no frameworks; any skill file that credits only AID is recorded as `not recorded` and flagged below.
+- **Extraction rule:** Strictly recorded authors only, verified against each skill file in `aid-prj/aid-marketing-skills` or its named Drive skill/Master file. Zero authors guessed from general knowledge. The library owns no frameworks; any skill file that credits only the library is recorded as `not recorded` and flagged below.
 
 ## Compiled Frameworks and Authors Table
 
@@ -187,7 +187,7 @@
 | Duplication of Purchase Law | 購買重複の法則 | FW-MB-011 (`duplication-of-purchase`) | Byron Sharp, How Brands Grow (2010), mainly Chapter 6 | skills/duplication-of-purchase/SKILL.md:L8 |
 | Industry Evolution | 業界ライフサイクル | FW-DIA-012 (`industry-evolution`) | Michael E. Porter | skills/industry-evolution/SKILL.md:L12 |
 | Jobs-Based Competition | ジョブ型競争 | FW-MB-006 (`jobs-based-competition`) | Clayton M. Christensen and co-authors | skills/jobs-based-competition/SKILL.md:L10 |
-| Search Need Mapping | 検索ニーズ対応付け | none (AID editorial concept) | not recorded | not recorded |
+| Search Need Mapping | 検索ニーズ対応付け | none (library editorial concept) | not recorded | not recorded |
 | Substitution in Use | 使用場面の代替 | FW-MB-009 (`substitution-in-use`) | George S. Day, Allan D. Shocker, and Rajendra K. Srivastava (with Leone, Alpert) | skills/substitution-in-use/SKILL.md:L8 |
 | Value Net / Co-opetition | バリューネット | FW-SC-025 (`value-net-co-opetition`) | Adam M. Brandenburger and Barry J. Nalebuff | skills/value-net-co-opetition/SKILL.md:L10 |
 | Behaviour-First KPI Rules | 行動指標KPI | MT-019 (`behaviour-first-kpi-rules`) | not recorded | not recorded |
@@ -204,8 +204,8 @@
 | Simulated Panel | 模擬パネル | FW-CPT-011 (`simulated-panel`) | Argyle, Busby, Fulda, Gubler, Rytting and Wingate | skills/simulated-panel/SKILL.md:L11 |
 | Synthetic Respondents | 合成回答者 | FW-CPT-007 (`synthetic-respondents-audit`) | Brand, Israeli, Ngwe | skills/synthetic-respondents-audit/SKILL.md:L10 |
 | fMRI Ad Test Check | fMRI広告テスト | FW-CPT-009 (`fmri-creative-pre-test`) | Emily B. Falk, Elliot T. Berkman, and Matthew D. Lieberman (2012); Gore (2003); Poldrack (2006) | skills/fmri-creative-pre-test/SKILL.md:L30 |
-| A Pair of Articles | 2本で1組の記事 | none (AID editorial concept) | not recorded | not recorded |
-| Article Plan for note | noteの記事設計 | none (AID editorial concept) | not recorded | not recorded |
+| A Pair of Articles | 2本で1組の記事 | none (library editorial concept) | not recorded | not recorded |
+| Article Plan for note | noteの記事設計 | none (library editorial concept) | not recorded | not recorded |
 | Marginal ROAS | 限界ROAS | FW-MED-009 (`marginal-roas`) | no originating author; the | skills/marginal-roas/SKILL.md:L10 |
 | Media Choice (Reach, Efficiency, Effectiveness) | メディアプランニング | MT-018 (`media-choice-reach-efficiency-effectiveness`) | not recorded | not recorded |
 | Reach and Recency (Ephron) | リーセンシー | FW-MED-003 (`reach-and-recency`) | Erwin Ephron | skills/reach-and-recency/SKILL.md:L10 |
@@ -275,41 +275,41 @@
 
 ## Not-Recorded List
 
-The following 36 frameworks have `not recorded` in the table above (no author recorded in the repo skill file or named Drive Master, no dedicated skill carrying an author credit, explicitly stated as having no single author, or miscredited only to AID):
+The following 36 frameworks have `not recorded` in the table above (no author recorded in the repo skill file or named Drive Master, no dedicated skill carrying an author credit, explicitly stated as having no single author, or miscredited only to the library):
 
-1. **Marketing Reality Check** (マーケティング・リアリティチェック) | FW-DIA-010 (`marketing-reality-check`) | Reason: Skill file credits AID internal skill (AID owns no frameworks; flagged)
+1. **Marketing Reality Check** (マーケティング・リアリティチェック) | FW-DIA-010 (`marketing-reality-check`) | Reason: Skill file credits the library internal skill (The library owns no frameworks; flagged)
 2. **Issue Tree** (ロジックツリー) | FW-DM-024 (`issue-tree-hypotheses`) | Reason: Skill file states no single inventor (standard consulting practice; cites Rasiel / McKinsey as secondary codifications)
-3. **Diagnose from the Constraint Closest to Sales** (売上に最も近い制約からの診断) | MT-005 (`constraint-closest-to-sales`) | Reason: Skill file credits AID original method (AID owns no frameworks; flagged)
+3. **Diagnose from the Constraint Closest to Sales** (売上に最も近い制約からの診断) | MT-005 (`constraint-closest-to-sales`) | Reason: Skill file credits the library original method (The library owns no frameworks; flagged)
 4. **Distinctive Brand Assets** (ディスティンクティブブランドアセット) | FW-CPT-003 (`branded-attribution`) (measured inside) | Reason: Measured inside FW-CPT-003 (branded-attribution), which credits Cathal Gillen for Distinctive BAT only and explicitly excludes Romaniuk
 5. **Moments of Truth** (モーメントオブトゥルース) | FW-JO-001 (`perception-flow`) (FW-JO-001 orbit) | Reason: No dedicated skill (FW-JO-001 orbit); host skill credits Otobe only for Perception Flow
 6. **OGSM** (OGSM) | FW-SC-011 (Drive only; not in repo) | Reason: Drive skill FW-SC-011 explicitly states origin and inventor of OGSM are not established
 7. **RFM Analysis** (RFM分析) | FW-TI-018 (`rfm-segmentation`) | Reason: Skill file states no single author (direct marketing practice)
-8. **Small-N Before-and-After Test** (小さな数の前後比較) | FW-MEA-023 (`small-n-measurement`) | Reason: Skill file credits AID (AID owns no frameworks; flagged)
+8. **Small-N Before-and-After Test** (小さな数の前後比較) | FW-MEA-023 (`small-n-measurement`) | Reason: Skill file credits the library (The library owns no frameworks; flagged)
 9. **Objective-and-Task Budgeting** (目標課題法) | FW-MED-005 (`objective-and-task-budgeting`) | Reason: Skill file states no single author (standard textbook budgeting method)
 10. **Objective Discovery (SMART / SMAC)** (SMART目標設定) | MT-004 (`objective-discovery`) | Reason: Skill file cites only internal native file (Brand Holotype & Perception Flow Operating Framework §6) with no named author
 11. **A/B Testing** (A/Bテスト) | FW-EXP-001 (`ab-testing`) | Reason: Skill file states no single author (standard experimental method)
 12. **Tone and Manner Lock** (トーン＆マナー) | FW-BR-028 | Reason: Staged outside repo (FW-BR-028); no author recorded
 13. **A Fair No Changes the Plan** (正当なNO) | MT-010 (`legitimate-no-changes-the-plan`) | Reason: Skill file states no individual author named in the source
-14. **Causal Chain** (因果チェーン) | MT-007 (`causal-chain`) | Reason: Skill file credits AID original method (AID owns no frameworks; flagged)
+14. **Causal Chain** (因果チェーン) | MT-007 (`causal-chain`) | Reason: Skill file credits the library original method (The library owns no frameworks; flagged)
 15. **3C Analysis (Strategic Triangle)** (3C分析) | FW-DIA-014 (`5c-analysis`) (taught inside the 5C run) | Reason: Taught inside FW-DIA-014 (5c-analysis), which credits Robert J. Dolan for 5C Analysis only
 16. **Consideration-Set Competition** (検討セット競争) | FW-POS-010 (`strategy-canvas`) (FW-POS-010 orbit) | Reason: No dedicated skill (FW-POS-010 orbit); host skill does not credit an author for this concept
 17. **Project Proposal (Kikakusho)** (企画書) | FW-DM-005 (`pyramid-principle`) (FW-DM-005 orbit) | Reason: No dedicated skill (FW-DM-005 orbit); host skill credits Barbara Minto for Pyramid Principle only
 18. **Targeting by Need** (ニーズによるターゲティング) | FW-SC-001 (`ficc-strategy-quadrant`) (inside) | Reason: Inside FW-SC-001 (ficc-strategy-quadrant), which does not separately credit an author for Targeting by Need
-19. **Little-Data Intake** (少ない情報からの調査) | FW-DIA-024 (`little-data-intake`) | Reason: Skill file credits AID (AID owns no frameworks; flagged)
+19. **Little-Data Intake** (少ない情報からの調査) | FW-DIA-024 (`little-data-intake`) | Reason: Skill file credits the library (The library owns no frameworks; flagged)
 20. **Five Parts of Customer Value** (顧客価値の5分類) | MT-009 (`customer-value-five-way-split`) | Reason: Skill file cites only internal Methods Index TT-09 / foundation doc with no named author
 21. **Insight Definition** (インサイト) | MT-008 (`insight-definition`) | Reason: Skill file cites only internal Methods Index TT-08 / foundation doc with no named author
-22. **Communication Design for Video** (映像のコミュニケーションデザイン) | FW-PR-002 (`communication-design-for-video`) | Reason: Skill file credits AID (AID owns no frameworks; flagged)
+22. **Communication Design for Video** (映像のコミュニケーションデザイン) | FW-PR-002 (`communication-design-for-video`) | Reason: Skill file credits the library (The library owns no frameworks; flagged)
 23. **Idea-Led Craft** (アイデア主導のクラフト) | FW-AD-009 (`idea-led-craft`) | Reason: Skill file states no single author (standard art direction method)
-24. **Product Video Plan** (商品動画) | FW-PR-004 (`product-video-plan`) | Reason: Skill file states no single author / AID only (AID owns no frameworks; flagged)
-25. **Search Need Mapping** (検索ニーズ対応付け) | none (AID editorial concept) | Reason: No repo skill (AID editorial concept; AID owns no frameworks)
+24. **Product Video Plan** (商品動画) | FW-PR-004 (`product-video-plan`) | Reason: Skill file states no single author / the library only (The library owns no frameworks; flagged)
+25. **Search Need Mapping** (検索ニーズ対応付け) | none (library editorial concept) | Reason: No repo skill (library editorial concept; The library owns no frameworks)
 26. **Behaviour-First KPI Rules** (行動指標KPI) | MT-019 (`behaviour-first-kpi-rules`) | Reason: Skill file states no individual author named in the source
-27. **A Pair of Articles** (2本で1組の記事) | none (AID editorial concept) | Reason: No repo skill (AID editorial concept; AID owns no frameworks)
-28. **Article Plan for note** (noteの記事設計) | none (AID editorial concept) | Reason: No repo skill (AID editorial concept; AID owns no frameworks)
+27. **A Pair of Articles** (2本で1組の記事) | none (library editorial concept) | Reason: No repo skill (library editorial concept; The library owns no frameworks)
+28. **Article Plan for note** (noteの記事設計) | none (library editorial concept) | Reason: No repo skill (library editorial concept; The library owns no frameworks)
 29. **Media Choice (Reach, Efficiency, Effectiveness)** (メディアプランニング) | MT-018 (`media-choice-reach-efficiency-effectiveness`) | Reason: Skill file states no individual author named in the source
 30. **Billing Accuracy** (請求の正確さ) | FW-OQA-011 (`billing-accuracy`) | Reason: Skill file states no single author (secondary basis)
-31. **Quote and Proposal Check (Kenshu)** (検収) | FW-OQA-027 (`quote-and-proposal-audit`), SK-B51 | Reason: Skill file credits AID (AID owns no frameworks; flagged)
+31. **Quote and Proposal Check (Kenshu)** (検収) | FW-OQA-027 (`quote-and-proposal-audit`), SK-B51 | Reason: Skill file credits the library (The library owns no frameworks; flagged)
 32. **Rollback Plan** (ロールバック) | FW-OQA-015 (`rollback`) | Reason: Skill file states no single author (secondary sources)
-33. **Ad-Lift Precision and Power Gate** (ブランドリフト) | FW-EXP-017 (`ad-lift-precision-gate`) | Reason: Skill file credits AID synthesis (AID owns no frameworks; flagged)
+33. **Ad-Lift Precision and Power Gate** (ブランドリフト) | FW-EXP-017 (`ad-lift-precision-gate`) | Reason: Skill file credits the library synthesis (The library owns no frameworks; flagged)
 34. **Semiotics in Advertising** (記号論) | FW-AD-016 (`semiotics-in-advertising`) | Reason: Skill file states no single author (standard method family)
-35. **Plain-Language Translator Layer** (平易な言葉への変換層) | FW-DM-025 (`plain-language-translator`) | Reason: Skill file credits AID only (AID owns no frameworks; flagged)
-36. **Front Door (Triage Orchestration)** (フロントドア) | FW-JO-027 (`front-door-triage`) | Reason: Skill file credits AID (AID owns no frameworks; flagged)
+35. **Plain-Language Translator Layer** (平易な言葉への変換層) | FW-DM-025 (`plain-language-translator`) | Reason: Skill file credits the library only (The library owns no frameworks; flagged)
+36. **Front Door (Triage Orchestration)** (フロントドア) | FW-JO-027 (`front-door-triage`) | Reason: Skill file credits the library (The library owns no frameworks; flagged)

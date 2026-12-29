@@ -8,16 +8,16 @@ description: "Synthesize the-mom-test and discovery-interview transcripts plus w
 # Discovery Synthesis and Validation Threshold Gate
 
 ## F1 Header block
-Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
+Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
 Scope statement: this skill takes raw discovery records from `the-mom-test`, `discovery-interview`, sales call logs, and `monetizing-innovation` willingness-to-pay conversations, filters out compliments and hypothetical future promises, quantifies recurring past-behaviour pain and commercial commitment signals against explicit minimum evidence thresholds, and pre-registers numeric PASS and KILL thresholds for the next validation experiment (`validate-before-building` or `pretotyping`). It does NOT conduct interviews, write product specifications, or execute launch campaigns. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original synthesis and gating protocol built from the 2026-12-28 Chain C4 meta-audit findings, which established that `the-mom-test` prepares and records single conversations while `monetizing-innovation` designs pricing talks, but no skill synthesized multi-interview transcripts into a threshold-governed demand verdict or fixed validation pass/fail criteria before building.
+- Basis: [Local] library original synthesis and gating protocol built from the 2026-12-28 Chain C4 meta-audit findings, which established that `the-mom-test` prepares and records single conversations while `monetizing-innovation` designs pricing talks, but no skill synthesized multi-interview transcripts into a threshold-governed demand verdict or fixed validation pass/fail criteria before building.
 - Upstream methodological principles preserved faithfully:
   1. `the-mom-test` (Rob Fitzpatrick): only past behaviour, current workarounds, and concrete commitments (time, reputation, budget) count as demand evidence; compliments, generic opinions, and "I would definitely buy that" are discarded as non-evidence.
   2. `monetizing-innovation` (Madhavan Ramanujam and Georg Tacke): willingness-to-pay must be tested before development, never deferred until after the product is built.
   3. `working-backwards` (Colin Bryar and Bill Carr): customer-problem clarity from the PR/FAQ anchors what discovery must prove or disconfirm.
-- Evidence labels: [SUPPLIED] verbatim interview transcripts, call recordings/notes, CRM opportunity notes, LOIs, pilot contracts, or pricing-talk records with participant role and date; [PUBLIC] verified market-spend or incumbent-pricing benchmarks checked with date; [AID] synthesis thresholds and gate structure.
+- Evidence labels: [SUPPLIED] verbatim interview transcripts, call recordings/notes, CRM opportunity notes, LOIs, pilot contracts, or pricing-talk records with participant role and date; [PUBLIC] verified market-spend or incumbent-pricing benchmarks checked with date; [Local] synthesis thresholds and gate structure.
 - Evidence discipline: every recurring pattern must carry an exact count (`k / N` distinct qualified accounts or buyers) and at least one verbatim behavioural anchor. Zero uncounted generalizations ("many customers said...").
 
 ## Required Evidence Inputs
@@ -72,7 +72,7 @@ Field 6. Demand Verdict and Routing Handoff: issue exactly one verdict:
 - `DISCONFIRMED - STOP OR REFRAME IN C1`: sufficient qualified sample was collected, but recurring pain, active workaround, or willingness-to-pay failed thresholds; stop build spend and escalate to Owner / Chain C1 (`workflow-strategy`).
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: AID - Discovery Synthesis and Validation Threshold Gate` (for Japanese delivered sheets: `提供：AID`).
+`Author credit: Library maintainers - Discovery Synthesis and Validation Threshold Gate` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Plain-Japanese Executive Lead, Turn Pacing & Collapsible Audit Footer (UX-C4-03)
 - **3-to-4 Plain-Japanese Questions/Turn Cap:** Gather interview records and WTP evidence in at most 3 to 4 plain-Japanese questions per turn, with an explicit `未収集（仮置きで進む）` skip cue.
@@ -116,7 +116,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to 
 - Test 3 (Strong demand): 14 qualified B2B mid-market accounts, 10/14 with acute recurring pain and costly manual workaround, 7/14 willingness-to-pay talks completed, 3 Level 2/3 pilot commitments. Verify Field 6 returns `VALIDATED DEMAND - PROCEED TO VALIDATION TEST` with locked Field 5 numeric PASS/KILL thresholds.
 
 ## F11 No leakage
-Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
+Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[Local]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -145,13 +145,13 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `discovery-synthesis-and-validation` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

@@ -7,13 +7,13 @@ description: "Line-edit native Japanese drafts for Japanese corporate readers wi
 # Line Editing (Native Japanese Prose Quality Pack)
 
 ## F1 Header block
-Skill: Line Editing (Native Japanese Prose Quality Pack) | Canonical slug: line-editing-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.3.0 (2026-12-29; added the Japanese punctuation spacing rule to the Note cleanup pass) | Scope: sentence-level and paragraph-level line editing of native Japanese drafts written for Japanese readers across long-form articles, business proposals, executive memos, and social posts.
+Skill: Line Editing (Native Japanese Prose Quality Pack) | Canonical slug: line-editing-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.3.0 (2026-12-29; added the Japanese punctuation spacing rule to the Note cleanup pass) | Scope: sentence-level and paragraph-level line editing of native Japanese drafts written for Japanese readers across long-form articles, business proposals, executive memos, and social posts.
 Scope statement: this skill produces only the seven-field Japanese line-editing output at F3. It edits native Japanese prose for Japanese readers and is explicitly distinct from `line-editing-je` (which edits English drafts written by Japanese writers) and `line-editing-en` (which edits native English drafts). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor tools, and works inside whatever tool or workflow the marketer already uses. This skill never changes factual meaning, never invents evidence or writer stance, never alters certainty calibration, and never replaces fact-checking (use `fact-checking-ja`) or whole-document structural rewriting (use `structural-editing`). It pairs directly with `stop-ai-slop-jp` (run `stop-ai-slop-jp` first to strip obvious AI writing tells, then run `line-editing-ja` to lock paragraph logic, cognitive rhythm, natural Japanese clarity, register, and brand voice contract compliance).
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese editorial craft standard (2026-12-28), paired with `stop-ai-slop-jp` (`skills/stop-ai-slop-jp/SKILL.md`) and `voice-system-builder` (`skills/voice-system-builder/SKILL.md`).
+- Basis: [Local] the library Japanese editorial craft standard (2026-12-28), paired with `stop-ai-slop-jp` (`skills/stop-ai-slop-jp/SKILL.md`) and `voice-system-builder` (`skills/voice-system-builder/SKILL.md`).
 - External craft principles adapted (strictly text-level rules; see References and Adaptation Notes below): paragraph-level argument progression and strictness (`japanese-tech-writing`), cognitive-mode rhythm design (`cognitive-rhythm-writing`), meaning-preserving Japanese line editing (`yomiyasu`, text rules only), and business Japanese naturalness diagnostics (`natural-japanese`).
-- Evidence labels: [AID] editorial craft rules; [CONTRACT] active brand voice contract rules supplied by the user; [DRAFT] verbatim lines from the supplied Japanese draft.
+- Evidence labels: [Local] editorial craft rules; [CONTRACT] active brand voice contract rules supplied by the user; [DRAFT] verbatim lines from the supplied Japanese draft.
 - Absent evidence is written "not supplied" (材料なし). When a brand voice contract is not supplied, this skill edits against clear Japanese business/editorial prose standards and explicitly flags "no brand voice contract supplied" in Field 1 rather than guessing surface rules.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -61,7 +61,7 @@ Field 4. Before-and-After Change Log: a numbered table of every substantive edit
 
 Field 5. Diagnostic Naturalness Score and 30-Point Quality Check:
 - Auxiliary Naturalness Diagnostic (0 to 100, from `natural-japanese`, before -> after): report sub-scores for (a) sentence naturalness & certainty fidelity, (b) paragraph logic & connector clarity, (c) rhythm & density wave variety, and (d) zero-slop / zero-jargon cleanliness. Explicitly note that this diagnostic score is an auxiliary check only and never substitutes for human reader verification.
-- AID 30-Point Prose Bar (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
+- The library 30-Point Prose Bar (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
   1. Paragraph Logic & Argument Tightness (1-5)
   2. Cognitive Rhythm & Mobile Readability (1-5)
   3. Natural Japanese & Certainty Fidelity (1-5)
@@ -73,7 +73,7 @@ Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) reg
 
 Field 7. Handoff and Release Readiness: one readiness verdict (`READY FOR FACT-CHECK` / `READY FOR RELEASE GATE` / `RETURN TO WRITER`), the exact remaining `【要確認：書き手の判断】` markers if any, and one sentence stating what this pass did not do (it did not verify factual accuracy, did not rewrite the overall document strategy, and did not publish or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.3.0、2026-12-29。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.3.0、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -102,7 +102,7 @@ Check F3, F4, F5, F6, F8, and the D sweep before handoff; record with build; a f
 
 ## F10 Test hooks
 - T1: Verify against a worked Japanese business draft containing mixed `です・ます` / `だ・である` drift, vague `AではなくB` negations, monotonous `〜ます` endings, redundant textbook filler, certainty inflation risk, and em dashes, confirming zero meaning drift, >= 27/30 score, and 100% guardrail compliance.
-- T2: Verify A/B lift against a plain baseline draft on real AID copy, confirming the edited copy beats baseline on the 30-point rubric without adding unverified claims.
+- T2: Verify A/B lift against a plain baseline draft on real the library copy, confirming the edited copy beats baseline on the 30-point rubric without adding unverified claims.
 
 ## F11 No leakage
 No internal queue IDs, gate chatter, or builder commentary in reader output.
@@ -115,7 +115,7 @@ New version beside old, never shorter. Supersedes v1.0.1 with the modular Japane
 2. Run the eight-point Japanese Prose Quality Diagnosis against the draft and `stop-ai-slop-jp` output (Field 2).
 3. Produce the clean line-edited Japanese text without changing factual meaning or certainty strength (Field 3).
 4. Compile the before-and-after change log and separate meaning-changing suggestions (Field 4).
-5. Score the auxiliary naturalness diagnostic and the AID 30-point prose bar (Field 5).
+5. Score the auxiliary naturalness diagnostic and the library 30-point prose bar (Field 5).
 6. Verify all compliance checks including zero banned punctuation and formatting rules (Field 6).
 7. Issue the handoff verdict to `fact-checking-ja` or the release gate (Field 7) and run the F4 self-check.
 
@@ -123,7 +123,7 @@ New version beside old, never shorter. Supersedes v1.0.1 with the modular Japane
 - `japanese-tech-writing` (k16shikano, Unlicense): adapted paragraph-level argument structure, counterfactual negation rules, concession attribution, and bans on LLM empty phrases and translation-style personification.
 - `cognitive-rhythm-writing` (k16shikano, Unlicense): adapted cognitive-mode switching (`観察 -> 逡巡 -> 断定 -> 再観察`), sentence beat variation, and paragraph density wave checks.
 - `yomiyasu` (nanaism, MIT): adapted text-level line-editing principles only (strict meaning preservation, subject-object clarity, cutting self-labeling and negative contrasts, concretizing metaphor verbs, use-case modes). Zero bundled Unicode License V3 data files were copied or referenced.
-- `natural-japanese` (coji, MIT): adapted certainty-calibration preservation rules and the auxiliary naturalness diagnostic framework, paired with AID's human-style 30-point reader bar.
+- `natural-japanese` (coji, MIT): adapted certainty-calibration preservation rules and the auxiliary naturalness diagnostic framework, paired with the library's human-style 30-point reader bar.
 
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

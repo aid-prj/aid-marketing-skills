@@ -1,7 +1,7 @@
 ---
 name: workflow-launch
 legacy_id: WF-06
-description: "Step 6 of the AID campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
+description: "Step 6 of the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
 version: "0.2.4"
 ---
 
@@ -9,14 +9,14 @@ version: "0.2.4"
 
 ## F1 Header block
 
-FW ID: WF-06 | Framework: 06 Launch (AID workflow, execution step) | Author credit: AID only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.3 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
+FW ID: WF-06 | Framework: 06 Launch (the library workflow, execution step) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.3 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one launch pack specified at F3. The Master limits this step to preparing, checking, putting live or stopping, and recording a launch. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the approved row: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill. Nothing in this skill publishes anything in its own case runs: the cases are fictional preparation and recording exercises.
 
 ## F2 Source pin and evidence discipline
 
 Pin: the approved WF-06 row (workflow map rows file, WF-06 section), approved with amendments under the approved workflow specification on 2026-12-20 (approval reply 2026-12-20 11:05). The row states the receives, the observables stop, the who does what requirement, video as the main execution format, the launch record hand, the human approval point, and time and cost per job with no saving claimed. No book, no external author, and no published launch framework is a source.
-Evidence labels: [A] the pinned row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [AID] AID design choice. Every sourced rule carries its locator (approved WF-06 row; approval amendments).
+Evidence labels: [A] the pinned row's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [Local] the library design choice. Every sourced rule carries its locator (approved WF-06 row; approval amendments).
 Absent evidence is written "not supplied" (in Japanese reader text: まだ決まっていない, or 材料なし), never filled in, never inferred. Absent observables are never written as not supplied and then passed over: they stop the launch, per F3.
 
 
@@ -25,7 +25,7 @@ Absent evidence is written "not supplied" (in Japanese reader text: まだ決ま
 - Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Workflow: Launch** (`workflow-launch`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 6 of the AID campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided):
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Launch** (`workflow-launch`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 6 of the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided):
 
 1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
 2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
@@ -38,33 +38,33 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Table=Output specification | Field=Launch decision | Type=one of GO, HOLD, or STOP, with the one reason that decides it | Allowed unknowns=none: a decision is always stated | Dependencies=observables check, owner approval, and approved production check below | Next decision=the launch goes live, waits, or is sent back
-[AID] Table=Output specification | Field=What goes live | Type=each item that goes live, its form, and its version as approved; video is the main execution format, following the agreed brief to video chain | Allowed unknowns=form may be provisional only before approval, never after | Dependencies=approved production output received | Next decision=what the public sees is the approved form, or the launch does not proceed
-[AID] Table=Output specification | Field=Where and when | Type=the channels named at strategy, and the launch date and time as planned | Allowed unknowns=not supplied, channel by channel | Dependencies=channels named at strategy and the launch date received | Next decision=any channel or timing change is a deviation and is named as one
-[AID] Table=Output specification | Field=Who does what | Type=each task named with who does it, by when, and with what budget or effort, in terms a non-marketer can run and take to the boss for agreement | Allowed unknowns=a task with no named owner reads owner not supplied and the launch is HOLD until it is named | Dependencies=what goes live, where and when | Next decision=every task has an owner, a time, and a stated effort or budget before launch
-[AID] Table=Output specification | Field=Owner approval of the final form | Type=the named owner, the moment of approval, and what was approved; image items are recorded as seen in finished form and passed by the owner, or as not yet seen | Allowed unknowns=none allowed to pass silently: no approval, or an image item not yet seen and passed, means HOLD and nothing goes public | Dependencies=whole launch pack | Next decision=the launch proceeds only after this approval
-[AID] Table=Output specification | Field=Pre-launch observables check | Type=the observables from strategy and the plan, listed exactly as written down before launch, or the plain statement that they were never written down | Allowed unknowns=none: either they are listed as written, or their absence is stated | Dependencies=strategy and plan records received | Next decision=if they were never written down, the decision is STOP and the launch is sent back to strategy and the plan, because reporting can only report against observables set before launch
-[AID] Table=Output specification | Field=Approved production check | Type=what was received from creative, production, and the media plan, checked item by item against the approved form | Allowed unknowns=not supplied, item by item | Dependencies=approved production output received | Next decision=a mismatch with the approved form is HOLD until it is fixed or the owner approves the changed form
-[AID] Table=Output specification | Field=Launch record and deviations | Type=what went live, where, and when, as it actually happened; and every deviation from the plan, named one by one, or the plain statement that there were none | Allowed unknowns=none after launch: an unrecorded deviation is a failed record | Dependencies=the launch itself | Next decision=reporting receives the record as it happened, deviations included, never smoothed over
-[AID] Table=Output specification | Field=Hand to reporting | Type=what reporting receives, the agreed reporting date, and the observables it must report against, which are the pre-launch observables in this pack and no others | Allowed unknowns=reporting date may be not supplied only on a STOP, where no hand is made | Dependencies=launch record | Next decision=reporting starts from this record, at that date, against those observables
-[AID] Item=Decision trail | Value=Every fact in the launch pack traces to the received production output, the strategy and plan records, the owner's approval, or what actually happened at launch, or is marked not supplied. A change to the item, the channel, the date, the observables, or the approval reopens the affected fields; a wording change alone does not.
+[Local] Table=Output specification | Field=Launch decision | Type=one of GO, HOLD, or STOP, with the one reason that decides it | Allowed unknowns=none: a decision is always stated | Dependencies=observables check, owner approval, and approved production check below | Next decision=the launch goes live, waits, or is sent back
+[Local] Table=Output specification | Field=What goes live | Type=each item that goes live, its form, and its version as approved; video is the main execution format, following the agreed brief to video chain | Allowed unknowns=form may be provisional only before approval, never after | Dependencies=approved production output received | Next decision=what the public sees is the approved form, or the launch does not proceed
+[Local] Table=Output specification | Field=Where and when | Type=the channels named at strategy, and the launch date and time as planned | Allowed unknowns=not supplied, channel by channel | Dependencies=channels named at strategy and the launch date received | Next decision=any channel or timing change is a deviation and is named as one
+[Local] Table=Output specification | Field=Who does what | Type=each task named with who does it, by when, and with what budget or effort, in terms a non-marketer can run and take to the boss for agreement | Allowed unknowns=a task with no named owner reads owner not supplied and the launch is HOLD until it is named | Dependencies=what goes live, where and when | Next decision=every task has an owner, a time, and a stated effort or budget before launch
+[Local] Table=Output specification | Field=Owner approval of the final form | Type=the named owner, the moment of approval, and what was approved; image items are recorded as seen in finished form and passed by the owner, or as not yet seen | Allowed unknowns=none allowed to pass silently: no approval, or an image item not yet seen and passed, means HOLD and nothing goes public | Dependencies=whole launch pack | Next decision=the launch proceeds only after this approval
+[Local] Table=Output specification | Field=Pre-launch observables check | Type=the observables from strategy and the plan, listed exactly as written down before launch, or the plain statement that they were never written down | Allowed unknowns=none: either they are listed as written, or their absence is stated | Dependencies=strategy and plan records received | Next decision=if they were never written down, the decision is STOP and the launch is sent back to strategy and the plan, because reporting can only report against observables set before launch
+[Local] Table=Output specification | Field=Approved production check | Type=what was received from creative, production, and the media plan, checked item by item against the approved form | Allowed unknowns=not supplied, item by item | Dependencies=approved production output received | Next decision=a mismatch with the approved form is HOLD until it is fixed or the owner approves the changed form
+[Local] Table=Output specification | Field=Launch record and deviations | Type=what went live, where, and when, as it actually happened; and every deviation from the plan, named one by one, or the plain statement that there were none | Allowed unknowns=none after launch: an unrecorded deviation is a failed record | Dependencies=the launch itself | Next decision=reporting receives the record as it happened, deviations included, never smoothed over
+[Local] Table=Output specification | Field=Hand to reporting | Type=what reporting receives, the agreed reporting date, and the observables it must report against, which are the pre-launch observables in this pack and no others | Allowed unknowns=reporting date may be not supplied only on a STOP, where no hand is made | Dependencies=launch record | Next decision=reporting starts from this record, at that date, against those observables
+[Local] Item=Decision trail | Value=Every fact in the launch pack traces to the received production output, the strategy and plan records, the owner's approval, or what actually happened at launch, or is marked not supplied. A change to the item, the channel, the date, the observables, or the approval reopens the affected fields; a wording change alone does not.
 出典行：最後に次の1行をそのまま書く。
-出典：AID「06 Launch」（AID、2026年12月20日）。本スキルはAIDの内製手順であり、外部の著者の理論ではない。
+出典：ライブラリ管理者「06 Launch」（ライブラリ、2026年12月20日）。本スキルはライブラリの内製手順であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 The nine fields are produced in the block's order: Launch decision; What goes live; Where and when; Who does what; Owner approval of the final form; Pre-launch observables check; Approved production check; Launch record and deviations; Hand to reporting; then the plain block, then the multiple-choice next steps, and the credit line as the output's last element, character exact.
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
 
-[AID] ID=L1C | Yes/no question=Are the pre-launch observables listed exactly as written down before launch, or is their absence stated plainly with a STOP decision? | Failure behavior=stop the launch, state the absence, and send the pack back to strategy and the plan
-[AID] ID=L2C | Yes/no question=Does every item that goes live match the approved production output, video first, item by item? | Failure behavior=mark the launch HOLD until the item is fixed or the changed form is newly approved
-[AID] ID=L3C | Yes/no question=Is the owner approval of the final form recorded, with image items seen in finished form and passed, before anything goes public? | Failure behavior=mark the launch HOLD and let nothing go public
-[AID] ID=L4C | Yes/no question=Does the who does what list name an owner, a time, and a budget or effort for every task, in plain terms? | Failure behavior=name the task owner not supplied and hold the launch until it is named
-[AID] ID=L5C | Yes/no question=Are the channels the channels named at strategy and the date the received launch date, with any change treated as a deviation needing approval? | Failure behavior=restore the named channels and date, or record the change as a deviation with its approval
-[AID] ID=L6C | Yes/no question=Does the launch record state what actually went live, where, and when, and name every deviation, or state plainly that there were none? | Failure behavior=rewrite the record from what actually happened and name the missing deviation
-[AID] ID=L7C | Yes/no question=Does the hand to reporting name what reporting receives, its date, and the pre-launch observables as the only basis for the report? | Failure behavior=complete the hand from the launch record before the pack is released
-[AID] ID=L8C | Yes/no question=Are time and cost stated per job as facts, with no saving claimed for any route, and no result judged anywhere in the pack? | Failure behavior=remove any saving claim or result judgment and state the facts or not supplied
-[AID] ID=L9C | Yes/no question=Do the plain layers claim no more than the framework output, with every hard term explained in its sentence, no placeholder left, and the multiple-choice next steps tied to the chain at the end? | Failure behavior=rewrite the plain layer to match the framework output before the output is released
+[Local] ID=L1C | Yes/no question=Are the pre-launch observables listed exactly as written down before launch, or is their absence stated plainly with a STOP decision? | Failure behavior=stop the launch, state the absence, and send the pack back to strategy and the plan
+[Local] ID=L2C | Yes/no question=Does every item that goes live match the approved production output, video first, item by item? | Failure behavior=mark the launch HOLD until the item is fixed or the changed form is newly approved
+[Local] ID=L3C | Yes/no question=Is the owner approval of the final form recorded, with image items seen in finished form and passed, before anything goes public? | Failure behavior=mark the launch HOLD and let nothing go public
+[Local] ID=L4C | Yes/no question=Does the who does what list name an owner, a time, and a budget or effort for every task, in plain terms? | Failure behavior=name the task owner not supplied and hold the launch until it is named
+[Local] ID=L5C | Yes/no question=Are the channels the channels named at strategy and the date the received launch date, with any change treated as a deviation needing approval? | Failure behavior=restore the named channels and date, or record the change as a deviation with its approval
+[Local] ID=L6C | Yes/no question=Does the launch record state what actually went live, where, and when, and name every deviation, or state plainly that there were none? | Failure behavior=rewrite the record from what actually happened and name the missing deviation
+[Local] ID=L7C | Yes/no question=Does the hand to reporting name what reporting receives, its date, and the pre-launch observables as the only basis for the report? | Failure behavior=complete the hand from the launch record before the pack is released
+[Local] ID=L8C | Yes/no question=Are time and cost stated per job as facts, with no saving claimed for any route, and no result judged anywhere in the pack? | Failure behavior=remove any saving claim or result judgment and state the facts or not supplied
+[Local] ID=L9C | Yes/no question=Do the plain layers claim no more than the framework output, with every hard term explained in its sentence, no placeholder left, and the multiple-choice next steps tied to the chain at the end? | Failure behavior=rewrite the plain layer to match the framework output before the output is released
 
 Each item is answered yes or no against the finished output. Any no triggers that item's failure behaviour before the output is released. The run is recorded through the F9 gate, never printed inside an output.
 
@@ -129,7 +129,7 @@ The Master's section 14 fidelity test pack runs against this skill unchanged. Th
 
 ## F11 No leakage
 
-Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, self-check IDs, test IDs, other steps' framework IDs beyond the named hand to reporting, and builder commentary never appear in reader facing output.
+Internal tags ([A]/[C]/[I]/[P]/[Local]), element IDs, edge IDs, self-check IDs, test IDs, other steps' framework IDs beyond the named hand to reporting, and builder commentary never appear in reader facing output.
 
 ## F12 Custody
 
@@ -163,12 +163,12 @@ EL7 Video chain: video is the main format, following the agreed brief to video c
 
 ## Conflicts register
 
-- C-1: the authoring record is an approved row with no filled launch record. This skill's filling rules are AID design, labelled as such in the Master, and are never presented as an external author's doctrine.
+- C-1: the authoring record is an approved row with no filled launch record. This skill's filling rules are the library design, labelled as such in the Master, and are never presented as an external author's doctrine.
 - C-2: no documented source case exists. Constructed fictional material in the Master and the lane's cases is labelled fictional and is never presented as a real launch, and nothing in it is published.
 
-## Solo mode (AID extension, chartered by Master v1.1 amendment 2026-12-21)
+## Solo mode (the library extension, chartered by Master v1.1 amendment 2026-12-21)
 
-This section is the runtime form of the Master amendment named in its heading. It is AID's extension, not an external author's doctrine, and it does not add to, remove from, or reorder F3, F4, or F5, which stand exactly as issued in this version.
+This section is the runtime form of the Master amendment named in its heading. It is the library's extension, not an external author's doctrine, and it does not add to, remove from, or reorder F3, F4, or F5, which stand exactly as issued in this version.
 
 Run solo mode when the reader is the owner and the worker in one person: a small shop owner, a person about to open a business, or a staffer running marketing alone, putting their own work live. In solo mode:
 1. List every item that will go live, item by item, with its form and its approved version, before anything goes live. Anything not on the list does not launch.
@@ -182,4 +182,4 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 
 v0.1.0 (2026-12-20): first compiled skill for WF-06, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
 
-v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.

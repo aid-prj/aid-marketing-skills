@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Google Ads Campaign Consolidation and Two-Phase ROAS-Before-Scale Method. Japanese working name: Google広告 キャンペーン集約と2段階の拡大.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -42,7 +42,7 @@ Tool the source names: Google Ads.
 
 Caution carried from the queue, on the face of the skill: the source is framed around e-commerce DTC accounts ($500 to $2,000 or more a day in its examples) and cites an extreme single-day case (ROAS from 1.9x to 10.4x). That case is the author's claim, is never restated as an expected result, and appears in no reader-facing output. Small local businesses still adopt the 1 to 2 campaign cap and the 14-day stability rule before raising spend; that transfer is the queue's reading and is labelled as such where the plan relies on it.
 
-Evidence discipline: a figure the reader does not supply (a campaign's spend, its conversions, the break-even ROAS) is recorded as not supplied and never filled, and no step that depends on it is marked as decided. The break-even ROAS is the reader's own figure, from their margins; the source assumes it and never computes it, and neither does this skill. No step, threshold, or percentage enters this skill from anywhere but the pinned source, except items labelled [AID]; the only [AID] item is the small-account transfer reading named in the caution, which changes no step and no figure.
+Evidence discipline: a figure the reader does not supply (a campaign's spend, its conversions, the break-even ROAS) is recorded as not supplied and never filled, and no step that depends on it is marked as decided. The break-even ROAS is the reader's own figure, from their margins; the source assumes it and never computes it, and neither does this skill. No step, threshold, or percentage enters this skill from anywhere but the pinned source, except items labelled [Local]; the only [Local] item is the small-account transfer reading named in the caution, which changes no step and no figure.
 
 Tool dependency judgment (the wide-acceptance rule): Google Ads only, the platform itself. No other tool is named or needed.
 
@@ -80,7 +80,7 @@ Field 7. Phase 2 record (scaling phase 2). Each budget increase: the date, the i
 Field 8. Review trigger record. The next structure review date on the source's 90-day cycle, and the standing triggers watched: budget doubling or halving, ROAS dropping 30 percent or more for 14 or more days. A trigger that fires is recorded here with its date and what review followed.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill Google広告 キャンペーン集約と2段階の拡大」v0.1、2026-12-21。土台はXの実務投稿1件（Shri Kanase @EcomShri、2026-11-27、保存110件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、小さなアカウントへの読み替えは[AID]の読みとして明記した。著者の極端な事例は成果の約束ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill Google広告 キャンペーン集約と2段階の拡大」v0.1、2026-12-21。土台はXの実務投稿1件（Shri Kanase @EcomShri、2026-11-27、保存110件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、小さなアカウントへの読み替えは[Local]の読みとして明記した。著者の極端な事例は成果の約束ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -101,7 +101,7 @@ Raising total spend inside the consolidation step; scaling before the 14-day bre
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. The one [AID] item admitted is the small-account transfer reading (the campaign cap and the 14-day stability rule applied at the reader's figures), labelled at F1, F2, and wherever a field relies on it; it adds no step and changes no figure.
+Only the F3 output, in the F8 layers. The one [Local] item admitted is the small-account transfer reading (the campaign cap and the 14-day stability rule applied at the reader's figures), labelled at F1, F2, and wherever a field relies on it; it adds no step and changes no figure.
 
 ## F7 Deviation classes
 

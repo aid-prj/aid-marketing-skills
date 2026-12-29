@@ -7,11 +7,11 @@ description: "Customize any owned-media web theme with a minimal, upgrade-safe C
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
 
 ## F1 Header block
-Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
+Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
 Scope statement: this skill produces only the seven-field Theme Customization and Accessibility Specification defined at F3. It translates design-system tokens (from `jp-owned-media-design-system`) into a small, upgrade-safe CSS override layer without fragile theme forks, verifies mobile ergonomics on `360px` to `430px` viewports, enforces WCAG 2.1 AA contrast and keyboard navigation, and locks Core Web Vitals budgets for Japanese web fonts and images. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never claims a Lighthouse or accessibility score passed without observed test output.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese owned-media maintainability, accessibility, and performance standard (2026-12-28); WCAG 2.1 Level AA; Core Web Vitals thresholds (`LCP <= 2.5s`, `CLS <= 0.1`, `INP <= 200ms`).
+- Basis: [Local] the library Japanese owned-media maintainability, accessibility, and performance standard (2026-12-28); WCAG 2.1 Level AA; Core Web Vitals thresholds (`LCP <= 2.5s`, `CLS <= 0.1`, `INP <= 200ms`).
 - Evidence labels: [THEME] inspected base theme CSS/HTML structure; [TOKENS] supplied typography/color tokens from `jp-owned-media-design-system`; [TEST] observed viewport, contrast, keyboard, or performance measurement; [MISSING] unverified measurement (triggers HOLD).
 - Absent evidence is written "not supplied" (材料なし). Never fabricate Lighthouse scores or contrast ratios.
 
@@ -84,7 +84,7 @@ Gate rule:
 - **HOLD** if any WCAG AA check fails, if mobile horizontal scroll occurs, if `<html lang="ja">` is missing, or if required `[TEST]` checks are unverified.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: Library maintainers
 - Handoff targets: `landing-page-cro-and-design-qa-ja` (CRO and design-taste sweep), `web-page-ux-and-trust-simulator-ja` (desktop + mobile 4-persona trust simulation).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -125,7 +125,7 @@ Never issue PASS when `[TEST]` evidence for contrast, mobile overflow, or `<html
 Never print internal build notes, personal names, vendor/model names, or unverified performance claims.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/responsive-theme-customization-and-a11y-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/responsive-theme-customization-and-a11y-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read `[THEME]`, `[TOKENS]`, and `[TEST]` inputs; mark unverified measurements `[MISSING]`.

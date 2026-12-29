@@ -12,15 +12,15 @@ Version note (2026-12-20): v0.10 to v0.11. First fidelity-pass rebuild under the
 
 - Canonical slug: marketing-reality-check
 - Framework name: Marketing Reality Check
-- Author credit: AID internal skill (the owner's internal skill; canonical source is the pinned internal AID source snapshot, not an external author). External grounding only, not authorship: Rumelt 2011, "The Perils of Bad Strategy" (bad strategy and the strategy kernel); Dunford 2020, "Positioning and Competition" (actual competitive alternatives). No blended attribution.
+- Author credit: the library internal skill (the owner's internal skill; canonical source is the pinned internal the library source snapshot, not an external author). External grounding only, not authorship: Rumelt 2011, "The Perils of Bad Strategy" (bad strategy and the strategy kernel); Dunford 2020, "Positioning and Competition" (actual competitive alternatives). No blended attribution.
 - Skill version: v0.13.3 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
 - Master: Diagnosis – Marketing Reality Check – Framework Master v0.6 (with v0.5 claim contract, v0.6 dependency contract, v0.7 continuation, v0.8 operative corrections and v0.8.1 clarity amendment as additive tabs), Doc 1xDwG4UV4cyfRAiskPcgNd-FyaCL_uAfiXvQEgr2XPLA.
 
 ## F2. Source pin
 
-- Canonical source: complete 55-line AID internal Marketing Reality Check source snapshot. English; no translation. SHA-256 ab3e48f9b66463427cd5d05fb0a5a026e132d48cc2c3e6d30866083d964ea9f1. Snapshot date 2026-12-15 (modified 2026-12-15T00:38:30.391Z); original publication date not asserted. Drive: [internal archive reference]
+- Canonical source: complete 55-line the library internal Marketing Reality Check source snapshot. English; no translation. SHA-256 ab3e48f9b66463427cd5d05fb0a5a026e132d48cc2c3e6d30866083d964ea9f1. Snapshot date 2026-12-15 (modified 2026-12-15T00:38:30.391Z); original publication date not asserted. Drive: [internal archive reference]
 - Locators: S1 = L12–14 (scoped bet); S2 = L18–27 (roles, alternatives, value, switch); S3 = L31–35 (observations and their scope); S4 = L39–41 (access and economics); S5 = L45–49 (decision and test); recipient/authority = L53–55.
-- Evidence labels: [A] external author (this framework has zero canonical [A] lines); [AID] AID-tagged rule or record; [I] inference or constructed material; [P] practitioner/external grounding reference. Absent evidence is written "not supplied" or "unknown", never filled in.
+- Evidence labels: [A] external author (this framework has zero canonical [A] lines); [Local] library-tagged rule or record; [I] inference or constructed material; [P] practitioner/external grounding reference. Absent evidence is written "not supplied" or "unknown", never filled in.
 - Evidence status: internal practitioner heuristic; no independent superiority or validated causal effect demonstrated. Structural QA is not a mastery score.
 
 ## When to use, and routing
@@ -96,48 +96,48 @@ Field / type
         Decision / enum
         Proceed, bounded test, reframe, do not proceed as proposed; depends on G.
         Commit, test, change bet, or stop.
-        AID
+        The library
         Bet / scoped record
         Missing original means provisional, not reconstructed fact; B.
         Know exactly which transaction is assessed.
-        AID
+        The library
         Role grid / records
         Each role has authority, alternatives, value and switch evidence; unknown preserved; R,A,V,S.
         Identify necessary unresolved consent.
-        AID
+        The library
         Access / two paths
         Discovery and purchase separated; controller and commitment status; D.
         Determine whether a route can operate repeatedly.
-        AID
+        The library
         Economics / dated comparable units
         Unknown costs or waste block a scale claim; E.
         Set viable pilot limits or collect missing cost.
-        AID
+        The library
         Counterevidence and reversal / statements
         Specific observation, no invented threshold; G.
         Know when to reopen.
-        AID
+        The library
         Test and stop / design
         Frozen before results; no execution authority implied; G/E7.
         Authorize separately or hold.
-        AID
+        The library
         Evidence trail / references
         Provenance, uncertainty, unit and date travel with each field.
         Permit checking and downstream reuse within scope.
-        AID
-        [AID] Blank template: Decision=unknown; Bet=unknown; necessary-role grid=unknown; discovery path=unknown; buying path=unknown; net-contribution basis=unknown; decisive gap=unknown; contrary evidence=unknown; reversal observation=unknown; next bounded test/stop=unknown; source/uncertainty/date=unknown. Unknown is a permitted value, not permission to fill guesses.
-[AID] Canonical author full worked example: author does not say; the pinned source supplies illustrations but no complete outcome-verified case grid. Minimal valid output: C2’s scale decision is held for the necessary payer veto, with the veto evidence and a request to resolve it. Full constructed output: C1 grid in Part5 plus the test fields here; remains a bounded-test proposal. Polished invalid output: C3 called ready to scale from one media mention while partner fee and ordinary ordering are unknown; violates E5/E6.
-[AID] Reasoning notes remain separate from the compact recipient verdict. Field evidence locators identify exactly what supports the field, not merely a bibliography.
+        The library
+        [Local] Blank template: Decision=unknown; Bet=unknown; necessary-role grid=unknown; discovery path=unknown; buying path=unknown; net-contribution basis=unknown; decisive gap=unknown; contrary evidence=unknown; reversal observation=unknown; next bounded test/stop=unknown; source/uncertainty/date=unknown. Unknown is a permitted value, not permission to fill guesses.
+[Local] Canonical author full worked example: author does not say; the pinned source supplies illustrations but no complete outcome-verified case grid. Minimal valid output: C2’s scale decision is held for the necessary payer veto, with the veto evidence and a request to resolve it. Full constructed output: C1 grid in Part5 plus the test fields here; remains a bounded-test proposal. Polished invalid output: C3 called ready to scale from one media mention while partner fee and ordinary ordering are unknown; violates E5/E6.
+[Local] Reasoning notes remain separate from the compact recipient verdict. Field evidence locators identify exactly what supports the field, not merely a bibliography.
 
-[AID] Before drafting the compact verdict, assign a stable claim ID to each factual assertion that can change the decision. The fact sheet travels with the evidence packet; the recipient verdict cites the relevant IDs. Required row:
+[Local] Before drafting the compact verdict, assign a stable claim ID to each factual assertion that can change the decision. The fact sheet travels with the evidence packet; the recipient verdict cites the relevant IDs. Required row:
 | Claim ID | Exact proposed factual claim | Tag / status | Supporting source or case record | Exact locator | Measured event / comparator / units / denominator | Date / period / geography / offer / occasion | Last checked / recheck trigger | Bound fields and edges | Permitted conclusion / unresolved gap |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-[AID] For every decision-changing statement in the verdict, create one trace record linking to the v0.5 fact sheet. A bare citation or an E-ID alone is insufficient. Preserve both the observed fact and the conditional rule so the next worker can distinguish a missing input from a constraint that actually fired.
+[Local] For every decision-changing statement in the verdict, create one trace record linking to the v0.5 fact sheet. A bare citation or an E-ID alone is insufficient. Preserve both the observed fact and the conditional rule so the next worker can distinguish a missing input from a constraint that actually fired.
 | Trace ID | Claim ID(s) and exact evidence locator | Evidence state / valid scope | Constraint ID and normative locator | Firing condition / exception | Constraint status and effect on allowed decision | Contrary evidence / reversal observation | On change: reopen / preserve / stopping point |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-[AID] Keep an explicitly separate “What would have to be true” field for each unsupported but useful idea: proposed idea; required observable condition; record or measurement that could establish it; implicated edge; present decision while it remains unknown. Do not phrase that condition as an observed fact or award it a favorable rating.
+[Local] Keep an explicitly separate “What would have to be true” field for each unsupported but useful idea: proposed idea; required observable condition; record or measurement that could establish it; implicated edge; present decision while it remains unknown. Do not phrase that condition as an observed fact or award it a favorable rating.
 
 ----- END VERBATIM MASTER OUTPUT SPECIFICATION -----
 
@@ -159,11 +159,11 @@ Run Q1–Q5 before the recipient answer on every output. Their satisfaction is a
 
 | Check | Inspect and what earns Yes | If No or Unknown | Trace |
 | --- | --- | --- | --- |
-| [AID] Q1: same bet | Offer/occasion and confirmed constraints are preserved, original versus reconstructed inputs explicit, product-change option separate | Re-scope the affected bet or label provisional; never silently change the product | INV1; E1; S1 |
-| [AID] Q2: simultaneous necessary roles | Actual authority/availability and role-specific feature-benefit-switch evidence support all required links; no unrelated enthusiasm offsets a veto | Withhold scale as proposed; state the precise role/consent/value gap, or route to an explicitly new bet | INV2; E2–E4; S2/L47 |
-| [AID] Q3: access and economics | Discovery, buying availability and relevant economics are separate, scoped and supported or honestly unknown; verdict respects missing necessities | Remove unsupported scale readiness; request decisive access/cost evidence and adapt to actual business horizon | INV3/INV4; E5; S4/L47 |
-| [AID] Q4: evidence matches claim | Each decisive fact has a valid claim/trace record; measured event/date/units preserved, no proxy-to-outcome leap, unsupported ideas separate | Narrow or withhold the claim. Use Not assessed only where assessment was not performed; otherwise record the assessed gap, conflict or unsupported claim with its actual evidence state. Attach no numerical score or inferred favorable result, and retain conflicting records. | INV4/INV5; E6/E8; S3; v0.5/v0.6 |
-| [AID] Q5: consistent reversible next step | Decision, strongest contrary evidence, reversal and bounded pre-result next observation agree; draft is not operational authority | Repair the inconsistency, preserve raw evidence and withhold confirmatory/operational claims | INV5/INV6; E7/E8; S5/L55 |
+| [Local] Q1: same bet | Offer/occasion and confirmed constraints are preserved, original versus reconstructed inputs explicit, product-change option separate | Re-scope the affected bet or label provisional; never silently change the product | INV1; E1; S1 |
+| [Local] Q2: simultaneous necessary roles | Actual authority/availability and role-specific feature-benefit-switch evidence support all required links; no unrelated enthusiasm offsets a veto | Withhold scale as proposed; state the precise role/consent/value gap, or route to an explicitly new bet | INV2; E2–E4; S2/L47 |
+| [Local] Q3: access and economics | Discovery, buying availability and relevant economics are separate, scoped and supported or honestly unknown; verdict respects missing necessities | Remove unsupported scale readiness; request decisive access/cost evidence and adapt to actual business horizon | INV3/INV4; E5; S4/L47 |
+| [Local] Q4: evidence matches claim | Each decisive fact has a valid claim/trace record; measured event/date/units preserved, no proxy-to-outcome leap, unsupported ideas separate | Narrow or withhold the claim. Use Not assessed only where assessment was not performed; otherwise record the assessed gap, conflict or unsupported claim with its actual evidence state. Attach no numerical score or inferred favorable result, and retain conflicting records. | INV4/INV5; E6/E8; S3; v0.5/v0.6 |
+| [Local] Q5: consistent reversible next step | Decision, strongest contrary evidence, reversal and bounded pre-result next observation agree; draft is not operational authority | Repair the inconsistency, preserve raw evidence and withhold confirmatory/operational claims | INV5/INV6; E7/E8; S5/L55 |
 
 Invariants (Master Part 6.3, word for word):
 - INV1: Is the decision tied to one specific offer and occasion, with confirmed constraints preserved?
@@ -225,18 +225,18 @@ This skill produces only the output specified in F3, in the F3 form, followed by
 
 Per this line's brief: the full framework output comes first, complete and unchanged in substance; the plain-explanation block （結論 / なぜ / 次にやること / スタッフへの伝え方） comes after the full framework output, never instead of it. The plain block says the same thing as the framework output: no new claims, no softening of the result. Plain-layer limits: at most 3 jargon terms, each explained at first use; no evidence tags or rule numbers inside the plain block; the plain block never claims more than the framework output.
 
-## Plain-explanation output rule (AID) (retained from v0.10)
+## Plain-explanation output rule (the library) (retained from v0.10)
 
-Every output of this skill ends with a plain-explanation block (AID), placed after the full framework output, never instead of it:
+Every output of this skill ends with a plain-explanation block (the library), placed after the full framework output, never instead of it:
 - 結論 (one sentence): what to do.
 - なぜ (2 to 3 sentences): the real cause, in everyday words.
 - 次にやること (up to 3 concrete actions, this week).
 - スタッフへの伝え方 (2 to 3 sentences the reader can say as is).
 No unexplained jargon. If a term is needed, explain it once in plain words. The block must say the same thing as the framework output: no new claims, no softening of the result.
 
-## Plain-explanation check (AID) (retained from v0.10)
+## Plain-explanation check (the library) (retained from v0.10)
 
-Plain-explanation check (AID): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
+Plain-explanation check (the library): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
 
 ## F9. Internal self-check gate
 
@@ -249,7 +249,7 @@ The Master's test material (Part 12 candidate stems; Part 12.1 smoke specificati
 
 ## F11. No leakage
 
-Internal tags ([AID], [I], [P]), rule and edge numbers (E1–E8, D01–D08, R01–R08, Q1–Q5, INV1–INV6), other skills' framework IDs and builder commentary never appear in reader-facing output. Claim IDs and trace IDs are part of the F3 output contract itself and appear only inside the evidence packet and the verdict's claim citations, as F3 prescribes.
+Internal tags ([Local], [I], [P]), rule and edge numbers (E1–E8, D01–D08, R01–R08, Q1–Q5, INV1–INV6), other skills' framework IDs and builder commentary never appear in reader-facing output. Claim IDs and trace IDs are part of the F3 output contract itself and appear only inside the evidence packet and the verdict's claim citations, as F3 prescribes.
 
 ## F12. Custody, and the Conflicts register (Part 13 compiled against Parts 0–12)
 
@@ -267,41 +267,31 @@ The brief requires the Master's Part 13 runtime specification to be compiled aga
 ## Changelog
 
 - v0.11 (2026-12-20): first fidelity-pass rebuild. Paraphrase replaced by the Master's own output specification verbatim (F3), claim fact-sheet and trace contracts, conditional-idea lane, no-score/Not-assessed discipline as amended by v0.8 F1 and v0.8.1 A1–A3, Part 13 runtime rules compiled against Parts 0–12 with six conflicts flagged (C-1 to C-6), exclusions named, deviation classes D1–D21 carried, internal self-check gate added. Plain-explanation rule and check retained from v0.10 unchanged.
-- v0.10 (2026-12-19): AID plain-explanation output rule and plain-explanation check added at the end of the file; nothing removed, condensed or rewritten; version token updated from v0.9.
+- v0.10 (2026-12-19): the library plain-explanation output rule and plain-explanation check added at the end of the file; nothing removed, condensed or rewritten; version token updated from v0.9.
 
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 個人事業主から「この新商品・値上げ・販路開拓は本当にいけるか」とざっくり相談された場合、厳密な検証表に入る前に次の4点だけを短い1往復で集める。欠損は「未確認（not supplied）」として止めずに進める：
+[Local] 個人事業主から「この新商品・値上げ・販路開拓は本当にいけるか」とざっくり相談された場合、厳密な検証表に入る前に次の4点だけを短い1往復で集める。欠損は「未確認（not supplied）」として止めずに進める：
 1. 検討中の賭け（何を、誰に、いくらで、どの場面で売るか）。
 2. お客さんや取引先がいま代わりに選んでいるもの（他店、買わない、既存のやり方）。
 3. 買う・導入するのを止められる人（家族、店長、バイヤー等）。
 4. すでに確かめた事実（予約・試売・断られた理由など。なければ「未確認」）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 切替の根拠（Switch evidence）や反復経路（Repeatable access）の裏づけがまだない場合、希望的観測を根拠扱いしない。未確認の項目は「未確認（not supplied）」と明記し、大きな投資の前に1週間以内で試せる最小の現実テスト（例：実際の価格で5人に提案して反応を記録する）で締める。
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v0.12) differs from the settled version it amends (v0.11, file skill_v011_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 30 (AID 25, of which 13 are [AID] labels; Japanese name 5). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/marketing-reality-check-amendment-verdict.md.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v0.13) differs from the version it reverts (v0.12, file skill_v012_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 30 (MRKTR 30, of which 13 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
+[Local] 切替の根拠（Switch evidence）や反復経路（Repeatable access）の裏づけがまだない場合、希望的観測を根拠扱いしない。未確認の項目は「未確認（not supplied）」と明記し、大きな投資の前に1週間以内で試せる最小の現実テスト（例：実際の価格で5人に提案して反応を記録する）で締める。
 ## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.13.1)
 Aligned title and F1 header monotonically to semver v0.13.1 (following settled v0.13 from the 2026-12-21 credit revert, correcting the earlier v0.11.1 title mismatch), replaced all em dashes (U+2014) across both Japanese and English lines with clean punctuation, and added a 4-question Solo-Owner Minimum Intake plus an Unverified & Honesty Gate. All Master rules, exclusions, and earlier amendment notes are preserved untouched.
 ---
 
 ## Version note (2026-12-27)
-- v0.13.2 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.13.2 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `marketing-reality-check` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Marketing Reality Check / 本当に売れるかの点検
 - **Subject:** Deciding
 - **Core question:** Who pays, and why would they switch to us?
@@ -310,7 +300,7 @@ A run of `marketing-reality-check` is **NOT complete** until the filled framewor
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -318,7 +308,7 @@ A run of `marketing-reality-check` is **NOT complete** until the filled framewor
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

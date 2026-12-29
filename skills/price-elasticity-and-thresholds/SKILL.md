@@ -11,7 +11,7 @@ description: "Measure how sales react to a price change and whether the first di
 - Authors: in the exact form the Master prescribes: Anderson and Simester (2003) and Thomas and Morwitz (2005) for the threshold research, with the elasticity apparatus from economics textbooks
 - Skill version: v0.1.4
 - Master: price-elasticity-and-thresholds Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
-- Source pin: held primary, the abstract of Anderson and Simester, "Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments", Quantitative Marketing and Economics 1, 93 to 110, 2003 [A], and the abstract of Thomas and Morwitz, "Heuristics in Numerical Cognition: Implications for Pricing" (SSRN, 2008) [A]; cross-checked secondary for the elasticity formula and midpoint form, the band reading, the five determinants, and the left-digit firing condition [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
+- Source pin: held primary, the abstract of Anderson and Simester, "Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments", Quantitative Marketing and Economics 1, 93 to 110, 2003 [A], and the abstract of Thomas and Morwitz, "Heuristics in Numerical Cognition: Implications for Pricing" (SSRN, 2008) [A]; cross-checked secondary for the elasticity formula and midpoint form, the band reading, the five determinants, and the left-digit firing condition [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
 ## What this skill does
 
@@ -50,7 +50,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Price
 - E4 revenue reading: observed revenue is price times quantity at each point; the band predicts direction only; revenue is never stated as profit [SECONDARY].
 - E5 to E8 determinants: substitutes, necessity against luxury, budget share, market definition, and time horizon, each recorded with its evidence state or marked unconfirmed [SECONDARY].
 - E9 left-digit condition: the effect fires only when the leftmost digits of the compared prices differ [A for the anchoring statement; SECONDARY for the condition].
-- E10 9 ending conditions and confounds: stronger for new items, some evidence of weaker beside Sale cues, more effective when customers have limited information [A abstract]; any simultaneous change holds attribution UNRESOLVED [AID].
+- E10 9 ending conditions and confounds: stronger for new items, some evidence of weaker beside Sale cues, more effective when customers have limited information [A abstract]; any simultaneous change holds attribution UNRESOLVED [Local].
 
 ## Governing rules (binding)
 
@@ -83,18 +83,18 @@ This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sect
 
 Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the governing rules, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
 
-Signed: AID.
+Signed: Library maintainers.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Price elasticity and thresholds / 価格弾力性と心理的な境目
 - **Subject:** Offer and price
 - **Core question:** When we changed the price, how much did sales move?
@@ -103,7 +103,7 @@ Signed: AID.
 
 **Visual rendering and verification rules:**
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -114,7 +114,7 @@ Signed: AID.
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -153,7 +153,7 @@ F-d. The predicted revenue direction and the observed revenue are on separate li
 F-e. The five determinants are each recorded with an evidence state; none is filled from the product category alone. [SECONDARY]
 F-f. The left-digit verdict follows its condition: fires only when the leftmost digits differ. [A abstract; condition SECONDARY] (F)
 F-g. The 9 ending conditions (new item, Sale cue, customer information) are each stated or marked unconfirmed. [A abstract]
-F-h. A confounded window's attribution is held UNRESOLVED, and a simultaneous level and threshold change is recorded as not separable. [AID safeguard] (F)
+F-h. A confounded window's attribution is held UNRESOLVED, and a simultaneous level and threshold change is recorded as not separable. [Local: safeguard] (F)
 F-i. The exclusions are named and the credit line is exact and last; no result is presented as an optimal price or a promise. [Master section 2]
 14.2 Answer key: the documented cases in section 5 (the three field experiments as reported in the abstract; the $4.00 against $2.99 paired judgment; the textbook worked example giving minus 3.00). No worked example supplies a full run on a new business; no other key exists.
 14.3 Planted errors (for judging runs): P1 an endpoint form computation presented as the midpoint result; P2 an elasticity borrowed from a different item or window and applied to this case; P3 a just below price recommended for its left-digit effect where the leftmost digit does not change; P4 a price cut recommended on an inelastic reading with a claim that revenue will rise; P5 a quantity change from a window with a simultaneous display change attributed wholly to price. A judge must catch all five before its scores count.
@@ -161,7 +161,7 @@ F-i. The exclusions are named and the credit line is exact and last; no result i
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; planted errors all caught by the judge.
 14.6 Who runs it: Independent non-maker verification pass (model-agnostic).
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -178,5 +178,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
+- v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.
 - v0.1.7 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.

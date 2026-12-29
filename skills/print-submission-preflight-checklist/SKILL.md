@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 17, print
 
 - FW ID: SK-EX-PRINT-PREFLIGHT
 - Framework name: 5+1 Print-Submission Mistake-Prevention Checklist for Flyers & Business Cards. Japanese working name: 入稿ミス防止チェックリスト（チラシ・名刺、5項目＋おまけ1項目）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -69,7 +69,7 @@ Field 7. Bonus check record (QR code). Each QR code on the piece: single-colour 
 Field 8. Hold and open line. Every check not performed or not passed, named; and the submission decision (submit, or hold and fix) recorded as the reader's decision, resting on Fields 2 to 7. No print result, colour outcome, or reprint avoidance is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-PRINT-PREFLIGHT 入稿ミス防止チェックリスト」v0.1、2026-12-21。土台はXの実務投稿1件（はずき @hazukie_design、2024-02-25、保存296件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「SK-EX-PRINT-PREFLIGHT 入稿ミス防止チェックリスト」v0.1、2026-12-21。土台はXの実務投稿1件（はずき @hazukie_design、2024-02-25、保存296件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -86,7 +86,7 @@ Promising a print result, a colour match, or that a reprint will be avoided; sta
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no merged step from any other entry. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field and no merged step from any other entry. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

@@ -7,7 +7,7 @@ description: "Choose where a Japanese corporate brand or marketing team publishe
 # Owned-Media Platform Selection (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: owned-media-platform-selection-ja | Skill: Owned-Media Platform Selection (Japanese Corporate Marketers) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: choosing, phasing, and retiring owned-media publishing and newsletter platforms for Japanese in-house corporate marketers and lean marketing teams.
+Skill slug: owned-media-platform-selection-ja | Skill: Owned-Media Platform Selection (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: choosing, phasing, and retiring owned-media publishing and newsletter platforms for Japanese in-house corporate marketers and lean marketing teams.
 Scope statement: this skill produces only the six-field owned-media platform decision record at F3 (decision intake and operating measure, Role Split Audit, 6-Axis Evaluation Matrix, Phased Rollout and Launch Trigger Gate, Kill / Rollback Criteria, and the one-page A4 Japanese Decision Sheet) plus the handoff record. It closes a proven capability gap: no existing skill decides owned-media publishing platforms across newsletter ownership, Japanese localization, corporate-inbox deliverability, and phased rollout. It builds on `content-type-optimizer` (platform and conversion bridge), `media-choice-reach-efficiency-effectiveness` (touchpoint comparison), `proact-decision-making` (objectives, alternatives, trade-offs), `strategic-decision-check` (decision quality), and `decision-journal-and-kill-criteria` (pre-commitment and kill triggers), and adds the platform-specific role, localization, deliverability, upkeep, and rollout rules those skills do not carry. It is strictly model-agnostic and tool-agnostic: it names no AI model, requires no AI product, and works in any writing or planning environment the marketer already uses. Publishing and newsletter platforms (for example Note, Ghost, theLetter, Substack, beehiiv, Zenn, note pro, or a static site) appear only as neutral market examples to be scored against the criteria; the skill never pitches, ranks by brand, or recommends a platform before the evidence in the matrix supports it. It does not write articles, set up accounts, publish, subscribe, cancel, or send email. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -36,7 +36,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Owned
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
-Credit line (required once, placed last in the Field output): `Credit: AID`
+Credit line (required once, placed last in the Field output): `Credit: Library maintainers`
 
 Field 1. Decision intake and operating measure:
 - **Decision statement:** one sentence naming what is being decided (where long-form work lives, where the front door and proof library live, and how readers who tried are contacted), the decision date, and what happens if it is not decided.
@@ -121,7 +121,7 @@ Field 7. Downstream handoff and decision record:
 4. Any publishing, account setup, subscription, cancellation, or email send stays with the owner for approval; this skill only recommends.
 5. Record every executed skill and version in the deliverable's `Skills Executed` block.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -133,7 +133,7 @@ Credit: AID
 - The Field 6 sheet is filled in Japanese, fits one A4 page, and matches Fields 2 to 5.
 - No platform is pitched or recommended before the matrix supports it; platforms appear only as neutral examples.
 - Zero em dashes (U+2014) or horizontal bars (U+2015), zero personal names, zero AI seat or vendor-model names, zero retired taglines, and zero internal IDs in reader text.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not write, edit, or package articles, posts, or newsletters.
@@ -154,7 +154,7 @@ No seventh axis, no fourth role, no platform recommendation without matrix evide
 - D6: Pitching a platform by brand, naming an AI model or vendor tool, or leaking em dashes or internal IDs into the decision sheet.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 steps, this week, in scope) / 上司への伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 steps, this week, in scope) / 上司への伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F7, and F8 before delivery; record pass/fail with build; a failed gate stops delivery until fixed.
@@ -167,7 +167,7 @@ No internal tags, internal IDs, gate language, private file paths, or builder co
 
 ## F12 Custody
 New version beside old, never shorter. Strictly model-agnostic and tool-agnostic.
-- Maintainer: AID Skills Architecture
+- Maintainer: the library Skills Architecture
 - Target repo: aid-prj/aid-marketing-skills
 - Path: skills/owned-media-platform-selection-ja/SKILL.md
 

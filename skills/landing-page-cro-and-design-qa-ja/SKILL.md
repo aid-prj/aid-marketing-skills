@@ -7,11 +7,11 @@ description: "Conversion rate optimization (CRO) and design-taste QA for Japanes
 # Landing Page CRO and Design QA (Japanese B2B Owned Hubs)
 
 ## F1 Header block
-Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
+Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
 Scope statement: this skill produces only the seven-field Landing Page CRO and Design QA Record specified at F3. It audits conversion clarity, Japanese B2B trust signals, UX/accessibility heuristics, and anti-slop visual craft, and issues a recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS platforms, or vendor CLI tools, and works inside whatever design, coding, or publishing workflow the marketer already uses. It never fabricates testimonials, customer logos, conversion benchmarks, or metrics, and never deploys live code or edits production pages directly.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese B2B owned-hub and conversion quality standard (2026-12-28).
+- Basis: [Local] the library Japanese B2B owned-hub and conversion quality standard (2026-12-28).
 - External craft principles adapted (strictly methodology and review structure, zero vendor tooling; see References and Adaptation Notes below): 7-layer CRO analysis order and output structure (`coreyhaines31/marketingskills` `cro`, MIT), Persuade vs. Read mode split and `critique` / `audit` / `polish` / `typeset` / `layout` review separation (`pbakaus/impeccable`, Apache-2.0), and job-first anatomy, hero-first cold review, multi-width check, and fresh-context Sweep verdict (`Nutlope/hallmark`, MIT).
 - Evidence labels: [PAGE] observed copy, layout, or screenshot from the target page; [BRIEF] supplied page goal, audience, and traffic source; [MISSING] required proof or asset not yet supplied.
 - Absent evidence is written "not supplied" (材料なし). Never invent social proof, client logos, case numbers, or performance metrics.
@@ -59,7 +59,7 @@ Field 4. Prioritized Action Plan and Japanese Copy Alternatives (adapted from `c
 - **Japanese Copy Alternatives:** concrete Before -> After copy rewrites for headline, subhead, and primary CTA using ONLY verified facts from the brief (mark missing proof slots `【要確認：実データ】`).
 
 Field 5. Fresh-Context Sweep and 30-Point Quality Rubric (adapted from `hallmark`):
-Step back and review the page with fresh eyes against AID's 30-point bar (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
+Step back and review the page with fresh eyes against the library's 30-point bar (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
 1. 5-Second Value & Message Match (1-5)
 2. CTA Hierarchy & Friction Reduction (1-5)
 3. Japanese B2B Trust & Proof Honesty (1-5)
@@ -78,7 +78,7 @@ Field 7. Handoff and Scope Boundary:
 - Next skill handoff: route copy polish to `line-editing-ja`, factual proof checks to `fact-checking-ja`, or visual asset fixes to the design owner.
 - One sentence stating what this pass did not do (it did not deploy code, did not run live traffic A/B tests, and did not fabricate testimonials or analytics).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.1、2026-12-29。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.1、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

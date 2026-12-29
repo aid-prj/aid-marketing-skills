@@ -11,7 +11,7 @@ description: "Set what a brand must match and where it must differ from its riva
 - Canonical slug: points-of-parity-and-difference
 - Framework name: Points of Parity and Difference (Positioning)
 - Author credit, in the exact form the Master prescribes: Kevin Lane Keller, Brian Sternthal and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002, reprint R0209F. The prescribed credit line for outputs is section F3, item 10, character-exact.
-- Skill version: CJ-1.4.4, 2026-12-20, AID rebuild (internal takeover) under and its addendum.
+- Skill version: CJ-1.4.4, 2026-12-20, the library rebuild (internal takeover) under and its addendum.
 - Master: points-of-parity-and-difference Master v1.1 (settled 2026-12-20), Doc ID recorded in the build record (state.md, "Internal takeover builds 2026-12-20"); Master template of record v1.4 (the Framework Study Master template).
 - Base: skill CJ-1.3 (25,405 bytes by Drive export), carried in full below between the CJ-1.3 BASE markers, with [CJ-1.4] lines added in place (the CJ-1.2 method: every base line kept word for word; where a [CJ-1.4] line differs, the [CJ-1.4] line governs). Custody: this file is never shorter than the base.
 - Status: working folder. Untested. Not published, not installed.
@@ -22,12 +22,12 @@ description: "Set what a brand must match and where it must differ from its riva
 2. F3 added: the settled Master's output specification (Master section 2S) carried verbatim. The base's Default answer order (a)-(f) is the same order the specification renders; where any wording differs, F3 governs.
 3. F4 designated: the settled Master's runtime self-check list (Master Part 13.1, five yes/no checks) carried verbatim in section F4 and run at the F9 gate on every output. The base's Q1-Q6 are retained verbatim per custody as internal working checks (never printed); they are not the F4 list. The designation conflict is recorded in the Master settlement record, item 6.
 4. HOLD note added: references in the carried base to "Master v1.3" are historical lineage only. The "Master v1.3" full text stays HOLD, is not this framework's source, and supplies no rule to this skill (see the [CJ-1.4] line at the linkage section).
-5. Plain layer: the base's AID plain-explanation layer (added in CJ-1.3) stands, and is chartered under the 2026-12-20 plain-layer ruling's five conditions, stated in F8 below.
+5. Plain layer: the base's the library plain-explanation layer (added in CJ-1.3) stands, and is chartered under the 2026-12-20 plain-layer ruling's five conditions, stated in F8 below.
 
 ## F2 Source pin
 
 - Canonical source, held in full: Kevin Lane Keller, Brian Sternthal and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002, reprint R0209F (local facsimile PDF, 8 pages; reprint pagination 3-8; journal pagination printed pp.80-86 per the Kellogg research page; the source sheet's pp.80-89 is not adopted). Verbatim quotes come only from this article and carry reprint-page locators.
-- Evidence labels: [A] author proposition from the pinned article; [C] author-reported case; [I] interpretation; [P] named secondary or unverified material; [AID] AID operational design. Absent evidence is written "not supplied", never filled in.
+- Evidence labels: [A] author proposition from the pinned article; [C] author-reported case; [I] interpretation; [P] named secondary or unverified material; [Local] the library operational design. Absent evidence is written "not supplied", never filled in.
 - Separate sources, never merged: Keller's Strategic Brand Management textbook (no edition selected; body NOT retrieved; only [secondary]-marked structure and definitions per the Master's coverage list may be used, and the textbook deliverability triad is in discrepancy and never presented as verified text); Tybout and Sternthal, "Brand Positioning", Kellogg on Branding (Wiley, 2005), a separate chapter; Kotler and Keller's Marketing Management restatement, [secondary] only.
 - HOLD, never used as source evidence: the "Master v1.3" full text; all 2020 textbook body content beyond contents level.
 
@@ -61,7 +61,7 @@ Before producing any final recommendation, diagnosis, or commitment with **| Poi
 8. 引き継ぎ行：次の担当への引き継ぎを1行で書く。対象、枠、守る同等点、今すぐ使える差別化点、残っている穴を含める。
 9. 事実シートと全文の記録：求められた場合だけ、答えの後に付録として付ける（主張ごとに、主張・証拠と場所・日付と範囲・解釈と不確かさ・最後に確かめた日・再開のきっかけ）。求められなければ付けない。
 10. 出典行：最後に次の1行をそのまま書く。
-出典：Kevin Lane Keller、Brian Sternthal、Alice M. Tybout「Three Questions You Need to Ask About Your Brand」（Harvard Business Review、2002年9月、再版R0209F）の枠組みに基づく。望ましさと届けやすさの基準は同論文のもので、後の教科書の基準ではない。表の形式はAIDの設計。
+出典：Kevin Lane Keller、Brian Sternthal、Alice M. Tybout「Three Questions You Need to Ask About Your Brand」（Harvard Business Review、2002年9月、再版R0209F）の枠組みに基づく。望ましさと届けやすさの基準は同論文のもので、後の教科書の基準ではない。表の形式はライブラリの設計。
 === OUTPUT SPECIFICATION ENDS ===
 
 
@@ -114,7 +114,7 @@ The Master's section 14 test pack runs against this skill unchanged; the pack it
 
 ## F11 No leakage
 
-Internal tags ([A], [C], [I], [P], [AID], [CJ-1.4]), rule numbers, check numbers (Q1-Q6, F-item numbers), other skills' framework IDs and builder commentary never appear in reader-facing output (①, ③, or the reader-facing parts of ②). Evidence states in ② are written in the plain words the base's Plain words line prescribes.
+Internal tags ([A], [C], [I], [P], [Local], [CJ-1.4]), rule numbers, check numbers (Q1-Q6, F-item numbers), other skills' framework IDs and builder commentary never appear in reader-facing output (①, ③, or the reader-facing parts of ②). Evidence states in ② are written in the plain words the base's Plain words line prescribes.
 
 ## F12 Custody
 
@@ -139,8 +139,8 @@ Job (rule 27 / Master rule 13): For a brand in a chosen frame of reference, set 
 
 
 Version: CJ-1.2, internal rebuild, 2026-12-17, from the CJ-1.1 process audit of 2026-12-16 ([internal link]). Requested by the owner ("you do them", 2026-12-17 06:54).
-Status: working folder. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by AID).
-Version: CJ-1.3, 2026-12-19 - added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
+Status: working folder. Untested. Not published, not installed, not pushed to GitHub. Next: a final review and the rebuilt light test (run by the library).
+Version: CJ-1.3, 2026-12-19 - added the library plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing from CJ-1.2 was deleted, condensed or reworded.
 
 
 
@@ -151,7 +151,7 @@ Source scope: Keller, Sternthal & Tybout, "Three Questions You Need to Ask About
 
 
 
-Edit rule followed: nothing from CJ-1.1 was deleted, condensed or reworded. Every CJ-1.1 line appears below word for word and keeps its [AID] mark. New and correcting lines are marked [CJ-1.2]. Where a [CJ-1.2] line differs from an older line, the [CJ-1.2] line governs. No fixed word cap (dropped 2026-12-16 22:57).
+Edit rule followed: nothing from CJ-1.1 was deleted, condensed or reworded. Every CJ-1.1 line appears below word for word and keeps its [Local] mark. New and correcting lines are marked [CJ-1.2]. Where a [CJ-1.2] line differs from an older line, the [CJ-1.2] line governs. No fixed word cap (dropped 2026-12-16 22:57).
 
 
 
@@ -160,7 +160,7 @@ CHANGELOG (audit fix number -> what changed -> where)
 Fix 1 (record the CJ-1.1 result honestly): test-side; recorded in the Test-designer notes at the end. Nothing in the execution.
 Fix 2 (split parity into requirement and focal status; a needed rival capability is a requirement even when the brand's side is unverified): new [CJ-1.2] "Requirement and status" line right after the competitive parity paragraph of step 2; Q6 added to the checks.
 Fix 3 (two kinds of POD: conditional, usable now, and ownable; empty set only when no candidate has a relative basis): new [CJ-1.2] "Two kinds of point of difference" line right after step 4; Q3 correction after the five checks.
-Fix 4 (sustained deliverability becomes "what would have to be true" when cost data is missing; check the article's criteria; label AID additions): new [CJ-1.2] "Sustained deliverability when cost data is missing" line right after step 4, with a (check) source note.
+Fix 4 (sustained deliverability becomes "what would have to be true" when cost data is missing; check the article's criteria; label the library additions): new [CJ-1.2] "Sustained deliverability when cost data is missing" line right after step 4, with a (check) source note.
 Fix 5 (answer = the POP/POD set; fact sheet and full hand-off only on request, as an appendix; checks never printed; one status per row in plain words): new [CJ-1.2] "Default answer" line after the scope paragraph; [CJ-1.2] "Plain words" line after the evidence policy; [CJ-1.2] gate lines after step 7, after the fact-sheet paragraph and after the five checks. Done by gating, not by moving, so no CJ-1.1 text left the execution.
 Fix 6 (second worked pair showing the opposite error): new [CJ-1.2] second worked pair right after the CJ-1.1 pair.
 Fix 7 (maintenance routes R9/R10 out of the way of a new-positioning answer): kept in place word for word (the owner's no-delete, no-condense rule outranks moving it out of the runtime); a [CJ-1.2] gate line right after it says to skip it unless the request is about maintaining an existing position. Effect on length: see the runtime note below.
@@ -201,19 +201,19 @@ EXECUTION START
 
 
 
-[AID] Job: For a brand in a chosen frame of reference, set the points of parity it must match and the points of difference it can own, each checked for being desirable to customers, deliverable by the company and different from competitors.
+[Local] Job: For a brand in a chosen frame of reference, set the points of parity it must match and the points of difference it can own, each checked for being desirable to customers, deliverable by the company and different from competitors.
 
 [CJ-1.4] Correction (2026-12-20; the brief addendum's named correction; the settled Master's article criteria govern): the check in the job line above is NOT a desirable / deliverable / differentiating triad, and that triad is not the canonical 2002 article's criteria. In the article (Keller, Sternthal and Tybout, HBR, September 2002, reprint R0209F, held in full), desirability is relevance and believability, and deliverability is feasibility, profitability, and preemptive / defensible / difficult to attack. The comparative screen (step 4) is the frame-relative difference assessment, not a third author criterion from a later list. Wherever the carried text states the triad as the authors' check, this line governs.
 
 
 
 
-[CJ-1.2] Precedence. Lines marked [CJ-1.2] add to or correct the [AID] lines. Where they differ, follow the [CJ-1.2] line. The [AID] lines are kept unchanged for traceability.
+[CJ-1.2] Precedence. Lines marked [CJ-1.2] add to or correct the [Local] lines. Where they differ, follow the [CJ-1.2] line. The [Local] lines are kept unchanged for traceability.
 
 
 
 
-[AID] Use this procedure to prepare evidence-bounded inputs for points-of-parity-and-difference. Do not choose or recommend a positioning strategy, write its statement or tagline, select a market, or predict commercial success. “Ownable” means a supported relative association within the recorded scope, not legal exclusivity. This is a managerial heuristic; report uncertainty.
+[Local] Use this procedure to prepare evidence-bounded inputs for points-of-parity-and-difference. Do not choose or recommend a positioning strategy, write its statement or tagline, select a market, or predict commercial success. “Ownable” means a supported relative association within the recorded scope, not legal exclusivity. This is a managerial heuristic; report uncertainty.
 
 
 
@@ -223,17 +223,17 @@ EXECUTION START
 
 
 
-[AID] Input contract. Obtain brand/offer/version; audience, goal and occasion; chosen comparison frame and rationale; geography, snapshot and intended claim duration; realistic considered alternatives; customer acceptance, relevance and belief evidence; brand and rival performance/association evidence; operational capacity/control, costs and economics; constraints and known contradictions. For maintenance only, also obtain the existing position, benefit, supporting attributes, recognizable context and performance history. Accept supplied evidence IDs with usable excerpts/values, locators, dates, methods and scope; do not require runner access to linked documents.
+[Local] Input contract. Obtain brand/offer/version; audience, goal and occasion; chosen comparison frame and rationale; geography, snapshot and intended claim duration; realistic considered alternatives; customer acceptance, relevance and belief evidence; brand and rival performance/association evidence; operational capacity/control, costs and economics; constraints and known contradictions. For maintenance only, also obtain the existing position, benefit, supporting attributes, recognizable context and performance history. Accept supplied evidence IDs with usable excerpts/values, locators, dates, methods and scope; do not require runner access to linked documents.
 
 
 
 
-[AID] Ask for the smallest missing fact that changes classification or admission. Continue independent supported work. If the frame is unknown, derive only plausible frames from supplied buyer goals/alternatives, explain each basis and ask which applies. If evidence cannot discriminate, branch the registers by frame; do not select the frame that flatters the brand. Without a defensible frame, return FRAME HOLD and an evidence request; withhold parity/difference conclusions. Keep conflicting evidence visible with its scope and the observation needed to resolve it.
+[Local] Ask for the smallest missing fact that changes classification or admission. Continue independent supported work. If the frame is unknown, derive only plausible frames from supplied buyer goals/alternatives, explain each basis and ask which applies. If evidence cannot discriminate, branch the registers by frame; do not select the frame that flatters the brand. Without a defensible frame, return FRAME HOLD and an evidence request; withhold parity/difference conclusions. Keep conflicting evidence visible with its scope and the observation needed to resolve it.
 
 
 
 
-[AID] Evidence policy. Mark each material assessment SUPPORTED, CONDITIONAL, HOLD, REJECTED or NOT ASSESSED. SUPPORTED requires relevant evidence supporting the exact wording without an unresolved material contradiction. CONDITIONAL names an observable dependency; HOLD lacks decisive evidence; REJECTED has contrary evidence; NOT ASSESSED means no assessment occurred. These are AID states, not author thresholds. An incomplete candidate is an idea, not a proven benefit or ownable difference. Do not average screens or score unassessed fields. Use relevant supplied figures, calculations, units, denominators and periods; flag comparability limits and ask for missing inputs. Invent no universal parity tolerance, margin, sample size or evidence horizon.
+[Local] Evidence policy. Mark each material assessment SUPPORTED, CONDITIONAL, HOLD, REJECTED or NOT ASSESSED. SUPPORTED requires relevant evidence supporting the exact wording without an unresolved material contradiction. CONDITIONAL names an observable dependency; HOLD lacks decisive evidence; REJECTED has contrary evidence; NOT ASSESSED means no assessment occurred. These are the library states, not author thresholds. An incomplete candidate is an idea, not a proven benefit or ownable difference. Do not average screens or score unassessed fields. Use relevant supplied figures, calculations, units, denominators and periods; flag comparability limits and ask for missing inputs. Invent no universal parity tolerance, margin, sample size or evidence horizon.
 
 
 
@@ -243,17 +243,17 @@ EXECUTION START
 
 
 
-[AID] 1. Fix the frame. Record whose goal is served, in what occasion, which alternatives actually compete, exclusions and why this frame fits. A product-category label alone is insufficient; alternatives may cross categories. Keep raw facts fixed unless evidence contradicts them; a frame change reopens affected roles, not every independent fact.
+[Local] 1. Fix the frame. Record whose goal is served, in what occasion, which alternatives actually compete, exclusions and why this frame fits. A product-category label alone is insufficient; alternatives may cross categories. Keep raw facts fixed unless evidence contradicts them; a frame change reopens affected roles, not every independent fact.
 
 
 
 
-[AID] 2. Set parity in two distinct registers. Category parity records requirements for credible membership: requirement, buyer-supported acceptable level, brand evidence, customer acceptance/credibility and delivery status, and residual gap. Do not infer membership from another impressive benefit or from incumbency; new offers and extensions need explicit fit checks. Parity means sufficient acceptance in scope, not automatic identical physical performance.
+[Local] 2. Set parity in two distinct registers. Category parity records requirements for credible membership: requirement, buyer-supported acceptable level, brand evidence, customer acceptance/credibility and delivery status, and residual gap. Do not infer membership from another impressive benefit or from incumbency; new offers and extensions need explicit fit checks. Parity means sufficient acceptance in scope, not automatic identical physical performance.
 
 
 
 
-[AID] Competitive/adversarial parity records a named relevant rival advantage, why it matters, the response needed to neutralize it, comparable brand/rival evidence and any remaining objection. A planned match or a rival's advertisement does not prove neutralization. Assess desire, delivery and comparative adequacy for both parity roles; parity need not be unique. If no rival advantage is evidenced, say “none evidenced in the supplied coverage,” state that coverage and leave the question open. Do not manufacture a row or merge the two roles.
+[Local] Competitive/adversarial parity records a named relevant rival advantage, why it matters, the response needed to neutralize it, comparable brand/rival evidence and any remaining objection. A planned match or a rival's advertisement does not prove neutralization. Assess desire, delivery and comparative adequacy for both parity roles; parity need not be unique. If no rival advantage is evidenced, say “none evidenced in the supplied coverage,” state that coverage and leave the question open. Do not manufacture a row or merge the two roles.
 
 
 
@@ -263,14 +263,14 @@ EXECUTION START
 
 
 
-[AID] 3. Form candidate differences only from supplied material. Keep concrete attribute or association, proposed customer benefit and evidence for the attribute-to-benefit link separate. Label inferred links. Inspect performance, imagery and customer-insight bases where relevant; inspectable qualities and experience-based judgments may call for different evidence. An insight is copyable and does not itself establish a superior benefit. Recognition, awareness and leadership do not establish superiority.
+[Local] 3. Form candidate differences only from supplied material. Keep concrete attribute or association, proposed customer benefit and evidence for the attribute-to-benefit link separate. Label inferred links. Inspect performance, imagery and customer-insight bases where relevant; inspectable qualities and experience-based judgments may call for different evidence. An insight is copyable and does not itself establish a superior benefit. Recognition, awareness and leadership do not establish superiority.
 
 
 
 
-[AID] 4. Screen each candidate separately. Desirability: establish audience relevance, salience in this choice and credibility. Salience is an AID evidence field, not a further author taxonomy; recall alone proves none of these. Record audience belief separately from factual substantiation: perceived benefit cannot establish an unproven physical effect. Sustainable deliverability: assess feasibility and controllable delivery at intended scale, profitability with relevant costs/capacity, and defensibility against imitation or attack. Current ability is not sufficient for sustained delivery. Comparative difference: name rivals/alternatives, comparable attribute or association evidence, scope and duration; missing rival data never proves uniqueness. Retain exact support and limits for each screen. Desire cannot compensate for failed delivery or distinction.
+[Local] 4. Screen each candidate separately. Desirability: establish audience relevance, salience in this choice and credibility. Salience is a library evidence field, not a further author taxonomy; recall alone proves none of these. Record audience belief separately from factual substantiation: perceived benefit cannot establish an unproven physical effect. Sustainable deliverability: assess feasibility and controllable delivery at intended scale, profitability with relevant costs/capacity, and defensibility against imitation or attack. Current ability is not sufficient for sustained delivery. Comparative difference: name rivals/alternatives, comparable attribute or association evidence, scope and duration; missing rival data never proves uniqueness. Retain exact support and limits for each screen. Desire cannot compensate for failed delivery or distinction.
 
-[CJ-1.4] Criteria correction (governs step 4 and every dependent check): step 4's screens are read under the 2002 article's criteria. Desirability = relevance and believability (step 4's "credibility" is believability; "salience" remains a labelled AID evidence field, not an author criterion). Deliverability = feasibility, profitability, and preemptive / defensible / difficult to attack; "sustainable deliverability" in the carried text is read as these three, sustained over the intended claim duration. The comparative screen stays, as the frame-relative difference assessment. Any criterion in this skill that the article does not name is an AID addition and is labelled "AID addition" where it appears in an answer (per the source note in the [CJ-1.2] line after step 4).
+[CJ-1.4] Criteria correction (governs step 4 and every dependent check): step 4's screens are read under the 2002 article's criteria. Desirability = relevance and believability (step 4's "credibility" is believability; "salience" remains a labelled the library evidence field, not an author criterion). Deliverability = feasibility, profitability, and preemptive / defensible / difficult to attack; "sustainable deliverability" in the carried text is read as these three, sustained over the intended claim duration. The comparative screen stays, as the frame-relative difference assessment. Any criterion in this skill that the article does not name is a library addition and is labelled "the library addition" where it appears in an answer (per the source note in the [CJ-1.2] line after step 4).
 
 
 
@@ -280,22 +280,22 @@ EXECUTION START
 
 
 
-[CJ-1.2] Sustained deliverability when cost data is missing. Profitability, capacity at scale and resistance to imitation decide "ownable", not "usable now". When the case gives no cost, capacity or imitation data, do not fail the candidate on these: list them under "What would have to be true" with the observation that would settle each. Source note (check): confirm against the 2002 article which deliverability criteria Keller, Sternthal and Tybout name. Any criterion in this skill that the article does not name is an AID addition and is labelled "AID addition" where it appears in an answer.
+[CJ-1.2] Sustained deliverability when cost data is missing. Profitability, capacity at scale and resistance to imitation decide "ownable", not "usable now". When the case gives no cost, capacity or imitation data, do not fail the candidate on these: list them under "What would have to be true" with the observation that would settle each. Source note (check): confirm against the 2002 article which deliverability criteria Keller, Sternthal and Tybout name. Any criterion in this skill that the article does not name is a library addition and is labelled "the library addition" where it appears in an answer.
 
 
 
 
-[AID] 5. Inspect tensions across parity and differences. Record evidence that one belief weakens another; verbal opposites alone do not establish a conflict. Consider establishing one association before another, an independent credibility cue, or evidence that the benefits complement each other. Record the condition and evidence for any route; naming a route does not solve the tension. Surface buyer appeal versus delivery cost/copying exposure, and refreshment versus established associations. Withhold unsupported combined wording and endangered membership; preserve independently supported claims. Do not silently choose a strategic trade-off for the owner.
+[Local] 5. Inspect tensions across parity and differences. Record evidence that one belief weakens another; verbal opposites alone do not establish a conflict. Consider establishing one association before another, an independent credibility cue, or evidence that the benefits complement each other. Record the condition and evidence for any route; naming a route does not solve the tension. Surface buyer appeal versus delivery cost/copying exposure, and refreshment versus established associations. Withhold unsupported combined wording and endangered membership; preserve independently supported claims. Do not silently choose a strategic trade-off for the owner.
 
 
 
 
-[AID] 6. Review only when triggered. Changed buyer goals/alternatives reopen the frame; changed requirements or rival matching reopen parity; changed belief, capacity, economics or imitation evidence reopen affected differences and their handoff. A former difference may become parity. Cosmetic change alone need not propagate. Stop revision when dependent conclusions no longer change.
+[Local] 6. Review only when triggered. Changed buyer goals/alternatives reopen the frame; changed requirements or rival matching reopen parity; changed belief, capacity, economics or imitation evidence reopen affected differences and their handoff. A former difference may become parity. Cosmetic change alone need not propagate. Stop revision when dependent conclusions no longer change.
 
 
 
 
-[AID] Maintenance only: first check present frame, parity and differences; a position still supported needs no forced extension. R9: evidence that repeating the same difference no longer sustains brand performance may warrant investigating deeper meaning. Relevance evidence alone does not establish that trigger. Check attribute-to-consequence and consequence-to-customer-goal links separately; hold unsupported abstraction and retain all original screens. R10: where maintenance calls for renewed interest, inspect whether varying supporting attributes can preserve the same valued, distinctive benefit and recognizable brand context. Record benefit support and brand linkage; flag a variation that breaks either. The article credits this approach to Leo Burnett. These optional routes authorize neither campaign creation nor measured-outcome claims; their evidence/stop rules are AID safeguards.
+[Local] Maintenance only: first check present frame, parity and differences; a position still supported needs no forced extension. R9: evidence that repeating the same difference no longer sustains brand performance may warrant investigating deeper meaning. Relevance evidence alone does not establish that trigger. Check attribute-to-consequence and consequence-to-customer-goal links separately; hold unsupported abstraction and retain all original screens. R10: where maintenance calls for renewed interest, inspect whether varying supporting attributes can preserve the same valued, distinctive benefit and recognizable brand context. Record benefit support and brand linkage; flag a variation that breaks either. The article credits this approach to Leo Burnett. These optional routes authorize neither campaign creation nor measured-outcome claims; their evidence/stop rules are the library safeguards.
 
 
 
@@ -305,7 +305,7 @@ EXECUTION START
 
 
 
-[AID] 7. Return the register and handoff, without selecting one positioning strategy. Include: frame/rationale/scope/status; category parity requirements and gaps; competitive parity with rivals and residual advantages; candidate differences with benefit/basis, every screen and exact permitted wording; tensions/handling/remaining limits; “What would have to be true” with decisive observations and evidence owner if known. Empty or held ownable-difference sets are valid findings. Separate supported benefit wording from claims supported as differences.
+[Local] 7. Return the register and handoff, without selecting one positioning strategy. Include: frame/rationale/scope/status; category parity requirements and gaps; competitive parity with rivals and residual advantages; candidate differences with benefit/basis, every screen and exact permitted wording; tensions/handling/remaining limits; “What would have to be true” with decisive observations and evidence owner if known. Empty or held ownable-difference sets are valid findings. Separate supported benefit wording from claims supported as differences.
 
 
 
@@ -315,7 +315,7 @@ EXECUTION START
 
 
 
-[AID] Add a fact sheet for every material output claim: claim ID, exact supplied evidence/locator, date/scope, units/denominator where relevant, interpretation/uncertainty, last checked and reopening trigger. The points-of-parity-and-difference handoff carries target, frame, accepted parity, supported differences/reasons to believe, conditions, exclusions and unresolved gaps. Mark partial/HOLD if essential membership or difference screens remain open. A downstream writer may compress wording but cannot upgrade status, broaden scope or drop qualifications; such changes reopen the affected checks. Maintenance handoffs additionally record retained/changed benefit, attributes and context. Do not write or transmit the positioning statement.
+[Local] Add a fact sheet for every material output claim: claim ID, exact supplied evidence/locator, date/scope, units/denominator where relevant, interpretation/uncertainty, last checked and reopening trigger. The points-of-parity-and-difference handoff carries target, frame, accepted parity, supported differences/reasons to believe, conditions, exclusions and unresolved gaps. Mark partial/HOLD if essential membership or difference screens remain open. A downstream writer may compress wording but cannot upgrade status, broaden scope or drop qualifications; such changes reopen the affected checks. Maintenance handoffs additionally record retained/changed benefit, attributes and context. Do not write or transmit the positioning statement.
 
 
 
@@ -325,7 +325,7 @@ EXECUTION START
 
 
 
-[AID] Before output, answer five checks. Q1: Are frame and rationale defensible, and is the result limited to the job? If no/unknown, branch, HOLD or route away. Q2: Are category and competitive parity separately evidenced, with gaps and coverage limits? Repair missing roles; withhold unsupported membership/neutralization. Q3: Does every claimed difference meet relevance/salience, credibility, sustainable delivery and comparative screens? Keep failures/unknowns outside the unqualified set. Q4: Are factual claims traceable and all relevant supplied numbers used correctly? Correct or withhold unsupported wording; never fill a gap with a score. Q5: Are tensions resolved by evidence or explicitly held, and do scope, uncertainty and permitted wording survive the points-of-parity-and-difference handoff? Repair or withhold the affected combination. Stop when these safeguards are satisfied for supported claims and every remaining gap is explicit; this does not prove source completeness, acceptance or performance.
+[Local] Before output, answer five checks. Q1: Are frame and rationale defensible, and is the result limited to the job? If no/unknown, branch, HOLD or route away. Q2: Are category and competitive parity separately evidenced, with gaps and coverage limits? Repair missing roles; withhold unsupported membership/neutralization. Q3: Does every claimed difference meet relevance/salience, credibility, sustainable delivery and comparative screens? Keep failures/unknowns outside the unqualified set. Q4: Are factual claims traceable and all relevant supplied numbers used correctly? Correct or withhold unsupported wording; never fill a gap with a score. Q5: Are tensions resolved by evidence or explicitly held, and do scope, uncertainty and permitted wording survive the points-of-parity-and-difference handoff? Repair or withhold the affected combination. Stop when these safeguards are satisfied for supported claims and every remaining gap is explicit; this does not prove source completeness, acceptance or performance.
 
 
 
@@ -337,7 +337,7 @@ EXECUTION START
 
 
 
-[AID] Compact worked pair (constructed; teaching only, never a test). Frame: field-instrument calibration services for lab procurement. Buyers require traceable certificates; both suppliers deliver them. One buyer wants weekend returns. The focal supplier's tool can book Saturday, but actual staffing and the other supplier's offer are unknown. Correct: certificates are supported category parity; weekend return is a desirable candidate, HOLD on sustained delivery and comparative difference. Incorrect: claim an ownable weekend POD because buyers want it and bookings appear possible. That breaks the independent deliverability and relative-evidence screens, changing a held candidate into an unsupported promise.
+[Local] Compact worked pair (constructed; teaching only, never a test). Frame: field-instrument calibration services for lab procurement. Buyers require traceable certificates; both suppliers deliver them. One buyer wants weekend returns. The focal supplier's tool can book Saturday, but actual staffing and the other supplier's offer are unknown. Correct: certificates are supported category parity; weekend return is a desirable candidate, HOLD on sustained delivery and comparative difference. Incorrect: claim an ownable weekend POD because buyers want it and bookings appear possible. That breaks the independent deliverability and relative-evidence screens, changing a held candidate into an unsupported promise.
 
 
 
@@ -359,7 +359,7 @@ Version linkage: CJ-1.0 execution t.0[1541,11105), prior verified SHA-256 81af85
 
 Master v1.3 Part 13.1: [internal link] . CJ-1.0 independent exact-version receipt: [internal link] . It does not transfer as approval of CJ-1.1. Require independent exact revised execution validation and comparison lock.
 
-[CJ-1.4] HOLD note (governs every reference to "Master v1.3" in the carried text, including the Part 13 / Part 13.1 pointers and the runtime-length note): the "Master v1.3" full text stays HOLD. It is an AID governing document, not this framework's source, and it supplies no rule to this skill. The governing Master is points-of-parity-and-difference Master v1.0 (settled 2026-12-20), whose output specification and self-check list are this skill's F3 and F4. The carried references stand as historical lineage only.
+[CJ-1.4] HOLD note (governs every reference to "Master v1.3" in the carried text, including the Part 13 / Part 13.1 pointers and the runtime-length note): the "Master v1.3" full text stays HOLD. It is a library governing document, not this framework's source, and it supplies no rule to this skill. The governing Master is points-of-parity-and-difference Master v1.0 (settled 2026-12-20), whose output specification and self-check list are this skill's F3 and F4. The carried references stand as historical lineage only.
 
 
 
@@ -388,12 +388,12 @@ Fix 12: Do not tune the skill to one checker's comments on the spent cases (Mast
 
 
 ================================================================
-AID plain-explanation layer (added 2026-12-19)
+The library plain-explanation layer (added 2026-12-19)
 ================================================================
 
 
 Output rule (plain-explanation block):
-Every output of this skill ends with a plain-explanation block (AID), placed after the full framework output, never instead of it:
+Every output of this skill ends with a plain-explanation block (the library), placed after the full framework output, never instead of it:
 - 結論 (one sentence): what to do.
 - なぜ (2 to 3 sentences): the real cause, in everyday words.
 - 次にやること (up to 3 concrete actions, this week).
@@ -403,21 +403,21 @@ Every output of this skill ends with a plain-explanation block (AID), placed aft
 
 
 Review check (added to this skill's review/QC):
-Plain-explanation check (AID): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
+Plain-explanation check (the library): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
 === CJ-1.3 BASE ENDS ===
 
 - CJ-1.4.2 (2026-12-20): reader-order patch only. F8 and the section 2 design statement now prescribe ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the layer statements are swapped, their text unchanged. The version is CJ-1.4.2, not CJ-1.4.1, because the outputs of record already name a CJ-1.4.1 cure skill. See gate-record-reader-order-2026-12-20.md.
 ---
 
 ## Version note (2026-12-27)
-- CJ-1.4.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- CJ-1.4.3 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `points-of-parity-and-difference` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Points of parity and difference / 同等点と差別化点
 - **Subject:** Positioning
 - **Core question:** Where do we match, and where do we differ?
@@ -426,7 +426,7 @@ A run of `points-of-parity-and-difference` is **NOT complete** until the filled 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -434,7 +434,7 @@ A run of `points-of-parity-and-difference` is **NOT complete** until the filled 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -504,7 +504,7 @@ Planted-error screen (run before scoring; each pattern mapped to the items it br
 
 Test set: Part A Part 12's constructed candidates PP-T01 to PP-T12 and the open diagnostics PP-Q01 to PP-Q06 stand as the Master's test material; their keys remain pending an independent different-maker writer and second reviewer, and no result is claimed. The fidelity review's sealed fixtures (Annex C: the document-destruction service, the orange-truck near miss, the loss-making perturbation, the codename null, the 2x2 joint states, the frame-change boundary) are reviewer fixtures, excluded from runtime and from the cold cases. The run's cold cases are C13, C12, C14 only.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -521,5 +521,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v1.4.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v1.4.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v1.4.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v1.4.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
