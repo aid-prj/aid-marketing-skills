@@ -1,13 +1,26 @@
 ---
 name: consent-first-lead-capture-and-onboarding-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Design non-spammy, consent-first lead capture forms and a Day 0 / Day 3 / Day 7 onboarding flow for Japanese B2B corporate marketers. Enforces APPI purpose-of-use clarity, zero dark patterns, immediate starter-kit delivery, verifiable proof follow-up, a 30-second feedback ask, and explicit NDA/confidentiality anonymization reminders before readers paste work data into AI workflows. Includes a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
 # Consent-First Lead Capture and Onboarding (Japanese B2B)
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Skill: Consent-First Lead Capture and Onboarding (Japanese B2B) | Canonical slug: consent-first-lead-capture-and-onboarding-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: opt-in form design, consent microcopy, APPI/Specified Electronic Mail Act transparency, NDA/confidentiality anonymization guardrails, and Day 0 / Day 3 / Day 7 new-subscriber onboarding for Japanese corporate marketers.
+Skill: Consent-First Lead Capture and Onboarding (Japanese B2B) | Canonical slug: consent-first-lead-capture-and-onboarding-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: opt-in form design, consent microcopy, APPI/Specified Electronic Mail Act transparency, NDA/confidentiality anonymization guardrails, and Day 0 / Day 3 / Day 7 new-subscriber onboarding for Japanese corporate marketers.
 Scope statement: this skill produces only the seven-field Consent-First Lead Capture and Onboarding Blueprint defined at F3. It governs how a skeptical corporate marketer chooses to opt in (zero pop-up spam, zero gated-PDF bait-and-switch, explicit frequency and unsubscribe promise) and what happens in their first 7 days (Day 0 starter kit -> Day 3 verified receipt -> Day 7 30-second feedback ask), always carrying an explicit NDA/anonymization reminder before any reader applies a template to company data. It complements `b2b-newsletter-sequence-ja` (which governs broader multi-stage lifecycle sequence architecture) by locking the opt-in boundary, legal consent UX, and Day 0-7 first-trial onboarding experience. Strictly model-agnostic, platform-agnostic, and tool-agnostic.
 
 ## F2 Source pin and evidence discipline

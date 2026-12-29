@@ -1,3 +1,6 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
 - FW ID: perception-flow

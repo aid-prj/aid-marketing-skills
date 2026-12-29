@@ -1,4 +1,4 @@
-"""Tests for check_marketing_brief.py (marketing-brief v1.2.0)."""
+"""Tests for check_marketing_brief.py (marketing-brief v1.2.1)."""
 import json
 import re
 import subprocess

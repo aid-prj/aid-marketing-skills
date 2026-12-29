@@ -1,5 +1,7 @@
 # Chain Router v6.1 Layer 0 Meta-Process Gate Wiring (Additive Addendum to Router v6)
 
+> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+
 **Document:** Chain_Router_v6_1_Layer0_Meta_Process_Gate_Wiring
 **Date:** 2026-12-29 (JST)
 **Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace
@@ -45,10 +47,10 @@ Every chain in Router v6 (C1 through C21) inherits four cross-chain Layer 0 stag
 
 | Gate ID | Skill Slug and Version | Exact Trigger Point Across C1 to C21 | Core Output Record | Blocking Rule |
 |---|---|---|---|---|
-| **L0-G1** | `pre-flight-skill-discovery` v1.0.0 | **Chain entry** (immediately after `R8 RouteRecord` locks the chain, before Stage 1 builds or delegates) AND **before any stage** starts a non-trivial deliverable, revision, re-render, delegation, or new skill/rule proposal | `Pre-Flight Skill Discovery Record` (with locked `Execution Manifest`) | No stage builds, delegates, or proposes a new rule/skill until `Execution Manifest` is locked from a literal inventory scan. |
+| **L0-G1** | `pre-flight-skill-discovery` v1.0.1 | **Chain entry** (immediately after `R8 RouteRecord` locks the chain, before Stage 1 builds or delegates) AND **before any stage** starts a non-trivial deliverable, revision, re-render, delegation, or new skill/rule proposal | `Pre-Flight Skill Discovery Record` (with locked `Execution Manifest`) | No stage builds, delegates, or proposes a new rule/skill until `Execution Manifest` is locked from a literal inventory scan. |
 | **L0-G2a** | `delegation-contract-enforcer` v1.0.0 (Dispatch) | **Before dispatching** any stage-to-stage handoff or within-stage task delegated to a worker, subagent, teammate, contractor, agency, or external agent | `Delegation Contract Record` (Sections 1 and 2: Five-Part Handoff Contract + Dispatch Check) | No brief is sent unless `Dispatch decision = DISPATCH` (all 5 parts present, exact `SKILL.md` and template paths verified, zero paraphrased summaries). |
 | **L0-G2b** | `delegation-contract-enforcer` v1.0.0 (Return) | **On return** of any delegated work, before passing the returned artifact to domain gates, `L0-G3`, or `Owner for confirmation` | `Delegation Contract Record` (Sections 3 and 4: Return Check + Return Decision) | If `Proof-of-Execution Provenance Manifest` is missing, incomplete, or shows any `skipped`, `failed`, or `unknown` item, return is `REJECTED AND REDIRECTED` before the owner sees it. |
-| **L0-G3** | `first-glance-taste-and-craft-critique` v1.0.0 | **Before presenting** any rendered visual, slide, diagram, chart, carousel, graphic, landing-page mockup, or long-form document to its owner, reviewer, or audience (and after every rebuild), immediately prior to Owner sign-off / `publishing-qa` | `First-Glance Critique Record` (Cold Inspection, Three First-Glance Questions, Verdict, Rounds) | Artifact is presented as ready only when all three questions receive a clear `yes` (a hesitant `maybe` counts as `no`) and required `Domain Taste and Design Gates` pass. `FAIL` triggers template-based rebuild, never cosmetic patching. |
+| **L0-G3** | `first-glance-taste-and-craft-critique` v1.0.1 | **Before presenting** any rendered visual, slide, diagram, chart, carousel, graphic, landing-page mockup, or long-form document to its owner, reviewer, or audience (and after every rebuild), immediately prior to Owner sign-off / `publishing-qa` | `First-Glance Critique Record` (Cold Inspection, Three First-Glance Questions, Verdict, Rounds) | Artifact is presented as ready only when all three questions receive a clear `yes` (a hesitant `maybe` counts as `no`) and required `Domain Taste and Design Gates` pass. `FAIL` triggers template-based rebuild, never cosmetic patching. |
 | **L0-G4** | `root-cause-before-action` v1.0.0 | **On any flagged flaw**, rejected output, failed stage gate (including `L0-G1`, `L0-G2b`, `L0-G3`, `publishing-qa`, or domain gates), or impulse to add a new rule or skill | `Root Cause Triage Record` (Diagnostic Pause, File Inspection, Classification, Routing, Verification) | Mandatory pause before any edit or new rule. Classify into exactly one primary bucket (`Wrong Objective`, `Missing Skill`, `Unwired Skill`, `Skipped Skill`) and apply strictly the matching remedy. |
 
 ### 1.1 Chain-by-Chain Application Matrix (C1 to C21)
@@ -85,7 +87,7 @@ Every chain runs `L0-G1` at entry and `L0-G4` on any failure. `L0-G2` fires when
 
 Each contract below follows the Router v6 Section 7.1 `HandoffContract` schema and uses the exact input, output, status, and handoff field names defined in the four `SKILL.md` files on `main`.
 
-### 2.1 Gate L0-G1: `pre-flight-skill-discovery` v1.0.0
+### 2.1 Gate L0-G1: `pre-flight-skill-discovery` v1.0.1
 
 ~~~
 HandoffContract
@@ -213,7 +215,7 @@ HandoffContract
   owner_gate: Owner for confirmation receives exceptions and final delivery decisions only after Return Decision = ACCEPTED FOR REVIEW
 ~~~
 
-### 2.4 Gate L0-G3: `first-glance-taste-and-craft-critique` v1.0.0
+### 2.4 Gate L0-G3: `first-glance-taste-and-craft-critique` v1.0.1
 
 ~~~
 HandoffContract
@@ -340,10 +342,10 @@ The five contracts below extend Router v6 Section 7.4 (`C12-01` through `C12-12`
 
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|
-| **C12-L0-01** | Stage 0 / Stage 4 entry | Stage 4 `ai-output-quality-and-voice-control` (or any new guideline/rule proposal in Stage 2) | **L0-G1** (`pre-flight-skill-discovery` v1.0.0) | `Pre-Flight Skill Discovery Record` + locked `Execution Manifest` (`skills_to_execute`, `templates_to_use`, `qa_gates_required`, `Excluded matches`, plus `Duplicate Check` if proposing a new rule) | Literal inventory scan completed; manifest locked; no duplicate rule proposed when `Coverage = full` | Halt build or rule addition; re-scan inventory or route duplicate rule impulse to `C12-L0-05` |
+| **C12-L0-01** | Stage 0 / Stage 4 entry | Stage 4 `ai-output-quality-and-voice-control` (or any new guideline/rule proposal in Stage 2) | **L0-G1** (`pre-flight-skill-discovery` v1.0.1) | `Pre-Flight Skill Discovery Record` + locked `Execution Manifest` (`skills_to_execute`, `templates_to_use`, `qa_gates_required`, `Excluded matches`, plus `Duplicate Check` if proposing a new rule) | Literal inventory scan completed; manifest locked; no duplicate rule proposed when `Coverage = full` | Halt build or rule addition; re-scan inventory or route duplicate rule impulse to `C12-L0-05` |
 | **C12-L0-02** | Stage 4 `AI Output Quality Standard` | Any delegated internal teammate, agency, contractor, or AI worker producing Stage 5 samples (or ongoing C6 production) | **L0-G2a** (`delegation-contract-enforcer` v1.0.0 Dispatch) | `Delegation Contract Record` Sections 1-2 (Five-Part Handoff Contract + Dispatch Check) | All 5 parts present; exact governing file and template paths verified; zero paraphrased summaries; `Dispatch decision = DISPATCH` | `FIX BEFORE DISPATCH`: complete missing paths/gates or return to `C12-L0-01` |
 | **C12-L0-03** | Delegated worker returning sample + manifest | Stage 5 `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` | **L0-G2b** (`delegation-contract-enforcer` v1.0.0 Return) | `Delegation Contract Record` Sections 3-4 (`Proof-of-Execution Provenance Manifest` + Return Check + Return Decision) | Manifest complete; every contracted skill, template, and gate status = `conforms`; `Return Decision = ACCEPTED FOR REVIEW` | `REJECTED AND REDIRECTED` back to worker with missing/skipped items named; never shown to Owner as ready |
-| **C12-L0-04** | Stage 5 `fact-checking-ja` (and rendered sample export) | Stage 5 `publishing-qa` and Owner sample approval | **L0-G3** (`first-glance-taste-and-craft-critique` v1.0.0) | `First-Glance Critique Record` (Cold Inspection, Q1-Q3 answers + evidence, Verdict, Rounds) | Actual rendered sample inspected cold across target viewing conditions; Q1, Q2, and Q3 all clear `yes`; `Verdict = PASS` | `Verdict = FAIL`: rebuild sample from real templates and governing skills (no cosmetic patching), then re-inspect cold; if systemic, route to `C12-L0-05` |
+| **C12-L0-04** | Stage 5 `fact-checking-ja` (and rendered sample export) | Stage 5 `publishing-qa` and Owner sample approval | **L0-G3** (`first-glance-taste-and-craft-critique` v1.0.1) | `First-Glance Critique Record` (Cold Inspection, Q1-Q3 answers + evidence, Verdict, Rounds) | Actual rendered sample inspected cold across target viewing conditions; Q1, Q2, and Q3 all clear `yes`; `Verdict = PASS` | `Verdict = FAIL`: rebuild sample from real templates and governing skills (no cosmetic patching), then re-inspect cold; if systemic, route to `C12-L0-05` |
 | **C12-L0-05** | Any Stage 5 failure, rejected sample, or Stage 6/C11 quality complaint | Matching Stage 0 / Stage 2 / Stage 4 / Stage 5 remedy | **L0-G4** (`root-cause-before-action` v1.0.0) | `Root Cause Triage Record` (Diagnostic Pause, File Inspection, Primary Bucket, Routing, Verification) | Pause observed; actual run files inspected; exactly one primary bucket selected; strictly matching remedy routed | `Wrong Objective` -> Stage 0 / C1; `Missing Skill` -> Stage 2/4 standard update (objective-first); `Unwired Skill` -> add stage trigger/cross-ref; `Skipped Skill` -> enforce `C12-L0-01` and `C12-L0-02/03` without adding new rules |
 
 ---

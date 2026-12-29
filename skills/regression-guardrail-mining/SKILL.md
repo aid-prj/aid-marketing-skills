@@ -1,10 +1,23 @@
 ---
 name: regression-guardrail-mining
-version: "1.0.0"
+version: "1.0.1"
 description: "Turns past rejected drafts, failed quality runs, and review findings into checks that catch the same defect again. Use when past failures should become guardrails. Clusters repeat defects by cause, and accepts a check only after it fails on the defect and passes on a corrected example. Holds if past defect records are missing."
 ---
 
 # Regression Guardrail Mining
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -18,7 +31,7 @@ description: "Turns past rejected drafts, failed quality runs, and review findin
 - If past defect records are missing, hold.
 
 ## F1 Header block
-Skill slug: regression-guardrail-mining | Skill: Regression Guardrail Mining | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic), with an optional Layer 1 brand-agnostic marketing defect catalog in the appendix | Scope: converting an archive of past rejected drafts, failed quality runs, reader or reviewer findings, and incident notes, in any domain, into verified deterministic guardrails and a tracked coverage ledger.
+Skill slug: regression-guardrail-mining | Skill: Regression Guardrail Mining | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic), with an optional Layer 1 brand-agnostic marketing defect catalog in the appendix | Scope: converting an archive of past rejected drafts, failed quality runs, reader or reviewer findings, and incident notes, in any domain, into verified deterministic guardrails and a tracked coverage ledger.
 Scope statement: this skill produces only the Regression Guardrail Mining Report and Defect-to-Guardrail Ledger at F3. It solves one problem: the same defects return across deliverables because each fix stays on the one draft that was rejected. It clusters repeat defects by root cause, proposes the simplest check for each unguarded cluster, and counts a check as a guardrail only after it has been observed failing on the real defect. It does not fix individual drafts, does not publish checks, and does not decide skill prose pruning (that is `skill-prose-ablation-and-determinism-audit`). Every project, brand, or domain specific enters only through explicit generic input slots: Defect Ledger / Review Archive, Current Guardrail Inventory, Coverage Target Bar, Workflow Stage Map, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Required Evidence Inputs

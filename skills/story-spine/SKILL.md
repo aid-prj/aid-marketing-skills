@@ -1,14 +1,27 @@
 ---
 name: story-spine
 legacy_id: story-spine
-version: "0.1.5"
+version: "0.1.6"
 description: "Build a short story from true facts in Kenn Adams's eight lines, each caused by the one before. Use for founder stories, customer stories and short videos."
 ---
 
 # Story Spine
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Skill slug: story-spine | Framework: Story Spine, the eight-sentence story exercise invented by Kenn Adams | Author credit: Kenn Adams, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: story-spine Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Skill slug: story-spine | Framework: Story Spine, the eight-sentence story exercise invented by Kenn Adams | Author credit: Kenn Adams, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: story-spine Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The basis is four published sources read first hand on 2026-12-20: the Houghton Mifflin Harcourt lesson "Create a Story Spine"; a WCMU Public Media interview in which Kenn Adams himself states the eight starters and the exercise's purpose; The Improv Archive's Story Spine record; and Improwiki's Story Spine record. Adams' book, How to Improvise a Full-Length Play: The Art of Spontaneous Theater (Allworth Press), is held only for its Preface and Introduction; its Story Spine chapter is a HOLD and no element of this skill rests on it. No element is presented as Adams' verbatim book words. Variant starters in circulation (Until one day for line 3, And ever since that day for line 8, and a Pixar course moral line) are recorded in the Master and are not substituted for Adams' own form.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a checked eight-line spine for one named story, specified at F3. It sorts the supplied facts, writes the eight lines, checks each middle line for causation, checks the resolution against the disruption and the closing state against the opening routine, and checks every line against the supplied facts. It does not write the finished article, post, or page built from the spine; it does not promise the story any effect; it never uses a customer's story without the agreement recorded in the case facts; it never imports another narrative framework. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as fact recording, owner choices named as the owner's, and re-checks of the lines. There is no other addition layer in this skill.
 
@@ -83,6 +96,8 @@ Sort the supplied facts into the six slots (character and setting; ordinary stat
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `story-spine` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Story Spine / ストーリー・スパイン

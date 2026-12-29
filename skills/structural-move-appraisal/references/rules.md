@@ -1,3 +1,6 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## Header block (F1)
 - **FW ID**: structural-move-appraisal
 - **Framework name**: Five Forces as Strategy (Strategy Core). Runtime name: five-forces-as-strategy (Structural move appraisal).
@@ -131,6 +134,8 @@ The Master's Part 12 test pack (P00–P11, R01–R16) runs against this skill un
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `structural-move-appraisal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Five Forces as Strategy / 戦略としてのファイブフォース

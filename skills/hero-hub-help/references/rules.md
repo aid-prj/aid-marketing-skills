@@ -1,8 +1,11 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 - Canonical slug: hero-hub-help
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3.6 (2026-12-28 specialist reviewer batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
+- Skill version: v0.3.7 (2026-12-28 specialist reviewer batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
 - Master: hero-hub-help Master v1.1 (settled 2026-12-20)
 
 ## 出力仕様（hero-hub-help Hero-Hub-Help コンテンツ計画の型）
@@ -103,6 +106,8 @@ Bumped from v0.3 to v0.3.1. Aligned the title version (it read v0.1.1) with the 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `hero-hub-help` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Hero, hub, help / ヒーロー・ハブ・ヘルプ

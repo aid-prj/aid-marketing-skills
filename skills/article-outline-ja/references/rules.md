@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `japanese-note-channel`, and outline readiness verdict). It replaces the wrong-language `article-outline-je` (which orders claims for English readers and drafts through `english-from-japanese-thinking`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `japanese-note-channel` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -65,6 +68,8 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `article-outline-ja` is **NOT complete** until a clean filled visual-summary card of the skill output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Template status:** No pre-built slide template exists for `article-outline-ja` (native Japanese article outline and title-first handoff summary card). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
 

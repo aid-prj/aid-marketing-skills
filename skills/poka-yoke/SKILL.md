@@ -1,14 +1,27 @@
 ---
 name: poka-yoke
 legacy_id: FW-OQA-025
-version: "0.1.4"
+version: "0.1.5"
 description: "Design simple devices that prevent or catch a mistake at the step where it happens, after Shigeo Shingo. Use for wrong orders, missed bookings or packing errors that keep coming back."
 ---
 
 # Poka-Yoke (Mistake-Proofing)
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-FW ID: FW-OQA-025 | Framework: Poka-Yoke (mistake-proofing), the device layer of Shigeo Shingo's Zero Quality Control | Author credit: Shigeo Shingo, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-OQA-025 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-025 | Framework: Poka-Yoke (mistake-proofing), the device layer of Shigeo Shingo's Zero Quality Control | Author credit: Shigeo Shingo, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: FW-OQA-025 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. This skill does NOT rest on a first-hand reading of Shigeo Shingo, Zero Quality Control: Source Inspection and the Poka-Yoke System (Productivity Press, English edition 1986), which is verified bibliographically only. Its basis is the ASEE paper by Ratan Kumar and Bill Watt, "Teaching Zero Quality Control Concepts in Mechanical Engineering Technology" (Session 1547, University of North Texas), read first hand in full on 2026-12-20, cross-checked against practitioner and reference summaries of Shingo's classification (SYMESTIC, Fabrico, HEFLO, Kaizumi, The Fabricator) and a review summary of the book (The Lean Suite), all agreeing on every point used. Nothing in this skill is presented as Shingo's verbatim words, no page number from the book is claimed, and no rule rests on a source read by only one of the basis documents.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a mistake-proofing device design for one named process, specified at F3. It lists the errors at each step, matches a detection method to each error, sets each device to stop the work or to warn with a named responder, places each device at the error's own step on every item, sets each device's verification, and carries the errors without devices openly as 未対応. It does not design the wider stop system (jidoka), does not offer training or reminders as countermeasures, does not add final inspection as a quality mechanism, and does not choose machines or vendors. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the error listing, device fitting, verification, and check steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -84,6 +97,8 @@ Name the process and its steps. For each step list the errors that actually occu
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-OQA-025` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Poka-yoke (mistake-proofing) / ポカヨケ（ミスを防ぐ仕掛け）

@@ -1,10 +1,23 @@
 ---
 name: skill-prose-ablation-and-determinism-audit
-version: "1.0.0"
+version: "1.0.1"
 description: "Audits a skill document for prose bloat and rules that are not enforced. Use when a skill is long or its rules are only prose. Tags each rule as checkable, judgment, or human gate, proposes checks, and keeps a prose section only if a blinded comparison shows it improves the result. Holds if real briefs or a rubric are missing."
 ---
 
 # Skill Prose Ablation and Determinism Audit
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -18,7 +31,7 @@ description: "Audits a skill document for prose bloat and rules that are not enf
 - If real briefs or a rubric are missing, hold.
 
 ## F1 Header block
-Skill slug: skill-prose-ablation-and-determinism-audit | Skill: Skill Prose Ablation and Determinism Audit | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: auditing the text of any skill, procedure, playbook, checklist, or instruction document, in any domain, to decide which rules belong in deterministic checks, which prose earns its place by measured lift, and which prose can be pruned.
+Skill slug: skill-prose-ablation-and-determinism-audit | Skill: Skill Prose Ablation and Determinism Audit | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: auditing the text of any skill, procedure, playbook, checklist, or instruction document, in any domain, to decide which rules belong in deterministic checks, which prose earns its place by measured lift, and which prose can be pruned.
 Scope statement: this skill produces only the Skill Prose Ablation and Determinism Audit Report at F3. It solves one problem: instruction text tends to grow with every fix, and rules that could be enforced mechanically stay written as requests. It inventories rules, tags them on the determinism ladder, moves checkable rules toward checks, and measures whether each prose section changes outcomes on real briefs. It does not publish a new skill version, does not approve changes, and does not mine past defects itself (that is `regression-guardrail-mining`). Every project, brand, or domain specific enters only through explicit generic input slots: Target Skill, Existing Check Inventory, Real Briefs, Scoring Rubric, Keep Threshold, Replicate Count, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Required Evidence Inputs

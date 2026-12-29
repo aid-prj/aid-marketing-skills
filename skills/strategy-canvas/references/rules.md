@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-Canonical slug: strategy-canvas | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: strategy-canvas Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategy-canvas | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: strategy-canvas Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, the authors' own published material read first hand on 2026-12-20: Blue Ocean Toolkit 2025 (Strategy Canvas pages 8 to 9, Four Actions Framework page 10) and the authors' official site excerpts from Blue Ocean Strategy (2015) and Blue Ocean Shift (2017), including the [yellow tail] ERRC grid and canvas reading. The full book text is not held, and no book page number is claimed. SECONDARY cross-checks (Umbrex, CaseAtlas) agree with the held primary and are never a locator in a run.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a strategy canvas for one named market: the competing factors with their evidence states, the as-is value curves on a stated relative scale, the convergence reading, the four actions dispositions in an ERRC grid, the to-be value curve judged on focus, divergence, and a compelling tagline, and the cost and value check. It does not run the Six Paths Framework, the Buyer Utility Map, or the strategic sequence; it sets no price, budget, product specification, or launch plan; it never promises demand, growth, or profit. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence checks and the owner's own choice between judged curves. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `strategy-canvas` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Strategy canvas / 戦略キャンバス

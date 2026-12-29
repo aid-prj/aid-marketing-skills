@@ -1,11 +1,24 @@
 ---
 name: social-hook-test
-version: "0.2.0"
+version: "0.2.1"
 legacy_id: SK-S07
 description: "Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better."
 ---
 
 # Hook Testing on Social
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -26,7 +39,7 @@ description: "Test two openings of the same post on one platform, with the measu
 2. **Caples Split-Run Single-Variable Gate**: Diff Variant A and Variant B before declaring any provisional winner. PASS: exactly 1 element changed (the opening hook) while body, CTA, visual, and platform are 100% identical; FAIL: >= 2 elements changed -> verdict MUST be `invalid and refused`. Library operating threshold (not from Caples): the exactly-1-element and 100% identical rules are library test-control rules, not figures stated by Caples.
 
 ## F1 Header block
-FW ID: this skill | Framework: Hook testing on social (experiments) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Hook testing on social (experiments) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.1 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field hook test output at F3, for one test, plus the plain block at F8. It is the small, honest social hook test: same piece, same platform, one changed element, a measure written down before the run, counts reported at their own size with window and source, and a verdict that never exceeds what the counts support. It is not formal experiment design: the FW-EXP family owns powered designs, allocation rules, and statistical stopping rules, and this skill imports none of them. The measure is written before the run under the WF-07 pre-launch observables rule; a measure chosen afterwards is not a measure and the test does not run. Any lesson drawn from a verdict passes through the this skill comparability gate; this skill hands verdicts to that loop and records no lessons itself. Completion and comprehension, where both exist, are separate counts and are never merged. No winner is declared from a difference inside the counting step, and a single run supports at most a provisional winner. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the entrant texts the entry names, which are not held.
 
 ## F2 Source pin
@@ -43,6 +56,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Hook 
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC

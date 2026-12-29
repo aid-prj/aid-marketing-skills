@@ -1,11 +1,24 @@
 ---
 name: plain-language-translator
 legacy_id: FW-DM-025
-version: "0.2.0"
+version: "0.2.1"
 description: "Turn one finished framework result into plain words: conclusion, why, what to do next and how to tell staff. Use when an analysis is right but the reader does not know marketing terms. It adds nothing to the result."
 ---
 
 # Plain-Language Translator Layer
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -28,7 +41,7 @@ description: "Turn one finished framework result into plain words: conclusion, w
 3. **Nielsen Scannable Comprehension Gate**: Check whether non-specialist staff can read the conclusion and first action in <= 10 seconds. PASS: Conclusion stated in line 1 (<= 2 sentences) and next actions numbered with who + what; FAIL: conclusion buried below background prose. Library operating threshold (not from Nielsen): the <= 10 seconds and <= 2 sentences limits are library scan limits, not figures stated by Nielsen.
 
 ## F1 Header block
-FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.1 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
 
 ## F2 Source pin
@@ -91,6 +104,8 @@ Master section 7 order: list the source conclusion, certainty, reasons, numbers,
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-DM-025` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Template status:** No pre-built slide template exists for `FW-DM-025` in the 249-framework slide index (Rewrites one finished result in plain words. It works on the text of another slide). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 

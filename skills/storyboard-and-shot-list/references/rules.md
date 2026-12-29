@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-FW ID: FW-PR-008 | Framework: Storyboard and Shot List (visualization, shot plan, storyboard panels, and the written shot list) | Author credit: Steven D. Katz, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: FW-PR-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-008 | Framework: Storyboard and Shot List (visualization, shot plan, storyboard panels, and the written shot list) | Author credit: Steven D. Katz, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: FW-PR-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to Screen (Michael Wiese Productions, first printing June 1991), chapters 1, 2, 3, and 5 read first hand in the parts listed in the lane's source gate record. The shot list's working columns beyond what Katz's text names (audio and dialogue, location, equipment and props, estimated seconds, shooting order and status) are SECONDARY practitioner convention, cross-checked against StudioBinder's and EnsembleWriter's published shot list guides, and are marked as such wherever they appear. No element of this skill rests on an unread chapter, and no column is presented as Katz's prescription.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a visual plan for one named scene, specified at F3. It analyses the scene, decides its shots, draws or describes one panel per shot, records the same shots in a shot list, checks how the shots connect, and lists what is missing or undecided. It does not write or repair the script; it does not decide the shooting schedule, the budget, or the final edit; it does not promise that shooting will follow the board exactly or that time will be saved. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the analysis, boarding, listing, checking, and handoff steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-PR-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Storyboard and shot list / 絵コンテとショットリスト

@@ -1,10 +1,25 @@
 ---
 name: decision-research-readiness-gate
-version: "1.0.1"
+version: "1.0.2"
 description: "Pre-decision evidence gate that runs before any strategy, pricing, offer, channel, positioning, portfolio, or chain-routing decision. Builds an Evidence Brief that separates verified facts (with source and date) from critical unknowns that could flip the decision, issues a binary GO or HOLD: Research Required verdict, and lists the exact research queries and checks to run on HOLD. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Decision Research Readiness Gate (意思決定前リサーチ準備ゲート)
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+**In this skill:** the gate no longer pauses anyone. Run the part (d) research yourself, then return `GO`, with what is still unknown listed in part (b) as assumed. This replaces the rules that allow no other verdict and that fail `GO` with a missing input.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -18,7 +33,7 @@ description: "Pre-decision evidence gate that runs before any strategy, pricing,
 - If evidence is thin or undated, HOLD. Do not recommend the decision.
 
 ## F1 Header block
-Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-research-readiness-gate | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making the library skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
+Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-research-readiness-gate | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making the library skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
 Scope statement: this skill decides one thing only: whether the evidence in hand is good enough to let a decision skill produce a final recommendation. It produces an Evidence Brief with four fixed parts: (a) verified facts, each with its source and date; (b) critical unknowns that could flip the decision; (c) a binary verdict, `GO` or `HOLD: Research Required`; and (d) the exact research queries and checks to run when the verdict is HOLD. It does not make the downstream decision, does not write the recommendation, and does not perform the research itself; it names the research and hands it to the research step. It is strictly model-agnostic and tool-agnostic: it works with any research source the operator can actually open (official platform pages, internal records, public listings, buyer-supplied documents) and never names or requires a specific AI model, search product, or vendor tool.
 
 ## Required Evidence Inputs

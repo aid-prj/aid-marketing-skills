@@ -1,9 +1,12 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1. Header block
 
 - Canonical slug: marketing-reality-check
 - Framework name: Marketing Reality Check
 - Author credit: the library internal skill (the owner's internal skill; canonical source is the pinned internal the library source snapshot, not an external author). External grounding only, not authorship: Rumelt 2011, "The Perils of Bad Strategy" (bad strategy and the strategy kernel); Dunford 2020, "Positioning and Competition" (actual competitive alternatives). No blended attribution.
-- Skill version: v0.13.4 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
+- Skill version: v0.13.5 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
 - Master: Diagnosis – Marketing Reality Check – Framework Master v0.6 (with v0.5 claim contract, v0.6 dependency contract, v0.7 continuation, v0.8 operative corrections and v0.8.1 clarity amendment as additive tabs), Doc 1xDwG4UV4cyfRAiskPcgNd-FyaCL_uAfiXvQEgr2XPLA.
 
 ## Elements (Master Part 3 and Part 11 skill contract)
@@ -221,6 +224,8 @@ Aligned title and F1 header monotonically to semver v0.13.1 (following settled v
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `marketing-reality-check` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Marketing Reality Check / 本当に売れるかの点検

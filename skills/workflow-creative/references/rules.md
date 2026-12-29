@@ -1,6 +1,9 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
-FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: workflow-creative only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.8 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-03 | Framework: 03 Creative (Agency Workflow, step 3 of 8) | Author credit: workflow-creative only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.9 | Master: WF-03 Master v1.3 (settled 2026-12-20; v1.1 and v1.2 cures 2026-12-20), basis the WF-03 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one creative hand specified at F3. The Master limits this step to turning the approved strategy hand into a creative product in draft form and handing it to the production step; it re-decides no strategy and produces nothing itself. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 

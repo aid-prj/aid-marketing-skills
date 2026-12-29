@@ -1,11 +1,24 @@
 ---
 name: substitution-in-use
-version: "1.0.4"
+version: "1.0.5"
 description: "Define a market by which products customers would swap in a given situation, after Day, Shocker and Srivastava. Use to draw the boundary of a market from use situations and customer judgment."
 ---
 
 # Substitution in Use
-Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.4. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.5. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: held primary basis. Srivastava, Leone and Shocker (1981), Journal of Marketing 45 (Summer), 38-48, and Srivastava, Alpert and Shocker (1984), Journal of Marketing 48 (Spring), 32-45, read in full on 2026-12-20 (verification method and routes in source-gate-record.md). Day, Shocker and Srivastava (1979), Journal of Marketing 43 (Fall), 8-19, is not held in full and enters only as quoted inside the two held papers, marked "cited in P2" or "cited in P3" wherever used. Evidence labels: [A] the held papers; [I] inference; [Local] local design choice. Absent evidence is written "not supplied", never filled in. No wording is ever presented as the 1979 paper's own beyond what the held papers quote from it, and no number from the authors' financial services application is presented as a general constant.
 
 ## Required Evidence Inputs
@@ -19,6 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Subst
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## MANDATORY OUTPUT RULES
 Reader order in every output: first the 3-line box, second the full framework output below ending with the credit line, third the plain block. The full framework output contains, in this order:
@@ -61,6 +75,8 @@ Chain layer: strategy. Basis in the built text: the skill's decision output is a
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `substitution-in-use` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Substitution in use / 使う場面で見る代わりの品

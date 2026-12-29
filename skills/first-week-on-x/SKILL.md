@@ -1,11 +1,24 @@
 ---
 name: first-week-on-x
 legacy_id: SK-GROWTH-X
-version: "0.6.0"
+version: "0.6.1"
 description: "Finish the first week on X for any account: an honest word on whether it fits, the profile, one pinned post, three posts, whom to answer and how, and an amount one person can keep. Starts from the account's own strategy and voice. Use for 'should we be on X?', 'start our X' or 'what do I post on X?'. Xの最初の1週間を、そのアカウント自身の言葉で仕上げる。"
 ---
 
 # The first week on X, finished / Xの最初の1週間を仕上げる
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -25,7 +38,7 @@ description: "Finish the first week on X for any account: an honest word on whet
 1. **Sharp & Romaniuk Category Entry Point (CEP) Gate**: Map the pinned post, all 3 launch posts, and all 5 reply-search phrases to named buyer buying situations / CEPs supplied by the owner. PASS: >= 4 of 4 posts (pinned + 3 launch) and >= 5 reply-search phrases cite a concrete buyer CEP; FAIL: any post opens with internal company news or generic advice without a buyer CEP. Library operating threshold (not from Sharp & Romaniuk): the 4-of-4 post and 5-phrase coverage counts come from this skill's Week 1 deliverables, not from Sharp or Romaniuk.
 2. **Schwartz Five Stages of Awareness Gate**: Tag each launch post with its target Schwartz Awareness Stage (Stage 1 Unaware, Stage 2 Problem-Aware, Stage 3 Solution-Aware, Stage 4 Product-Aware, Stage 5 Most Aware). PASS: 100% of Week 1 cold-reader launch posts open in Stages 1-3 before mentioning the brand; FAIL: any Week 1 launch post opens at Stage 5 product-only pitch without establishing buyer friction. Library operating threshold (not from Schwartz): the 100% Stage 1-3 coverage rule is a library launch rule; Schwartz defines the stages but no coverage percentage.
 
-v0.6.0, 29 December 2026. Skill version: v0.6.0. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up accounts. No smaller AI, no live account and no real owner has used it yet.
+v0.6.0, 29 December 2026. Skill version: v0.6.1. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up accounts. No smaller AI, no live account and no real owner has used it yet.
 
 **What the owner gives:** one line (name, location if relevant, what they offer). Prices and the questions customers ask help. **What they get:** one honest sentence on whether X fits, the profile ready to paste, a pinned post, three finished posts, five phrases that find people to answer, ready answers, an amount that fits their hours, and what to look at afterwards.
 

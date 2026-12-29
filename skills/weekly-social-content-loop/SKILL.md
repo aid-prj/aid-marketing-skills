@@ -1,11 +1,24 @@
 ---
 name: weekly-social-content-loop
 legacy_id: SK-SOCIAL-WEEKLY-LOOP
-version: "0.2.2"
+version: "0.2.3"
 description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs. Use when running a weekly social and long-form content cycle."
 ---
 
 # 4-Step Weekly Social Content Loop
+
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize beyond small-business-only and TikTok/Instagram-only framing to support in-house corporate marketing teams running weekly social + long-form conversion loops across X, LinkedIn, TikTok, Instagram, and long-form hubs (such as note or company blogs), align voice capture with voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing itself; it produces the run record of F3, and the team publishes through its own approved release workflow.
 
@@ -14,7 +27,7 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 - Skill ID: this skill
 - Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v0.2.2 (2026-12-29).
+- Skill version: v0.2.3 (2026-12-29).
 - Master equivalent: the held practitioner source pinned at F2, extended with [Local] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given an in-house corporate marketing team (managing internal channels and/or external agency partners) or a small business that publishes on social platforms (X, LinkedIn, TikTok, Instagram, Threads) to drive awareness and long-form conversion (note, blog, hub page, or offer asset), run the four steps as a weekly closed loop and produce the run record of F3: the locked brand voice carried forward, this week's niche outliers, 5 hooks with the one picked and its long-form bridge, and the comparison of published pieces against both the account's own social baseline and downstream long-form conversion signals.
@@ -53,6 +66,7 @@ Before producing any final recommendation, diagnosis, or commitment with **4-Ste
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES
 

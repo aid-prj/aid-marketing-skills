@@ -1,9 +1,12 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
 - FW ID: FW-DM-005
 - Framework name: The Pyramid Principle
 - Author credit: Barbara Minto, The Pyramid Principle: Logic in Writing and Thinking (1987 text)
-- Skill version: 0.1.5 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.1.6 (first compiled skill for this line, 2026-12-20)
 - Master: FW-DM-005 Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one document a reader must decide on (a plan, a proposal, a report) and produce its pyramid plan: the answer first, then the Key Line, then grouped support, in the output specification of F3, followed by the reader layers of F8.
 
@@ -115,6 +118,8 @@ Governing thought (Answer) at the top; grouping; the summarizing idea above each
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-DM-005` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** The Pyramid Principle / ピラミッド原則

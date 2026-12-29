@@ -12,7 +12,7 @@ Scope statement: this skill produces only the seven-field Japanese editorial nar
 
 ## F2 Source pin and evidence discipline
 - Upstream framework and channel anchors executed:
-  1. `story-spine` v0.1.5 (Kenn Adams): causal beat progression (each beat caused by the prior beat, no coincidences, opening-to-ending state contrast, fact-only spine discipline).
+  1. `story-spine` v0.1.6 (Kenn Adams): causal beat progression (each beat caused by the prior beat, no coincidences, opening-to-ending state contrast, fact-only spine discipline).
   2. `storybrand-sb7` v0.1.5 (Donald Miller): reader as hero, four-layer problem framing (villain, external, internal, philosophical), brand or narrator as peer guide with empathy and verifiable proof, simple plan, direct next step.
   3. `strategy-as-a-story` v0.1.6 (Ken Kusunoki): irreversible causal sequence (order cannot be swapped without breaking meaning), critical core (turning a framework into a repeatable skill is the non-obvious consistency core), and explicit refusals.
   4. `strategic-narrative-and-pr-story` v1.0.1: World Shift (Old Game of ad-hoc manual fixes vs. New Game of framework-backed reusable skills) and Structural Enemy (broken workflow premise, never a personal attack).

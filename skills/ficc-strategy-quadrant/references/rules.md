@@ -1,3 +1,6 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## Job
 
 * [Local] The line above is the job. The answer is the strategy itself: a purpose and four filled quadrants, each link argued, audited against E1–E7, V1–V5, a per-field source-and-claims audit, a required verdict block, and a final summary table, with explicit unknowns preserved. It is not a diagnosis, an audit of someone's statements alone, or a list of open questions.
@@ -245,6 +248,8 @@ Code and English-label map for the Dual-Layer Display Rule (internal record only
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `ficc-strategy-quadrant` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** FICC Strategy Quadrant® / FICC戦略クアドラント®

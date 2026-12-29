@@ -1,13 +1,26 @@
 ---
 name: differentiate-or-die
-version: "0.1.5"
+version: "0.1.6"
 description: "Choose one differentiating idea and its proof, after Jack Trout with Steve Rivkin, and screen out claims such as quality and service that do not differentiate. Use when a business says only that it is good."
 ---
 
 # Differentiate or Die
 
+## Run from whatever you are given (overrides every stop below)
+
+This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+
+1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
+2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
+3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
+4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
+5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
+6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+
+Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
 ## F1 Header block
-Canonical slug: differentiate-or-die | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: differentiate-or-die Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: differentiate-or-die | Framework: Differentiate or Die, the differentiation process of Trout with Rivkin | Author credit: Jack Trout with Steve Rivkin, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: differentiate-or-die Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: partial primary plus secondary. Held primary: Trout with Rivkin, Differentiate or Die: Survival in Our Era of Killer Competition, Second Edition, John Wiley & Sons, 2008; the front matter, the complete Preface, the full Contents with printed page numbers, and the opening of Chapter 1 were read first hand. The four steps' standard wording and the three kinds of sacrifice rest on cross-checked published summaries of the book and are marked SECONDARY wherever this skill uses them; nothing secondary is presented as the author's verbatim words, and no direct quote in a run comes from a secondary source.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a differentiation decision for one named offering, specified at F3. It states the category context, chooses ONE differentiating idea on a named route from the book's chapter map, screens out the claims the book refuses as differentiating ideas, assembles the credentials, aligns every communication on the one idea, names the sacrifice as the owner's decision, and sets the maintenance check. It does not design products, prices, advertisements, names, or logos; it does not run market research; it never promises a sales, price, or survival effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the context gathering, credential gathering, and alignment and maintenance checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -25,6 +38,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffe
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 BEGIN OUTPUT SPEC
@@ -96,6 +110,8 @@ State the category and the competing set from the case facts; write what buyers 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `differentiate-or-die` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Differentiate or Die / Differentiate or Die

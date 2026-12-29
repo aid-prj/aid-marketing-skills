@@ -1,5 +1,7 @@
 # Chain Router v6.1 L0 Reuse Freshness Gate Wiring (Additive Addendum to Router v6)
 
+> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+
 **Document:** Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring
 **Date:** 2026-12-29 (JST)
 **Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace
@@ -8,7 +10,7 @@
 
 ## 0. Purpose and Trigger Context
 
-Router v6 (`docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`) routes an incoming marketing problem to one pre-built chain across C1 to C21 and runs that chain stage by stage. PR #66 merged `reuse-freshness-gate` v1.0.0 onto main as a Layer 0 universal meta-process: before anything made or decided in the past is applied, reused, handed on, or acted on, it is checked against the current upstream inputs and returns `Fresh`, `Possibly Stale`, or `HOLD: Research Required`. Only `Fresh` items may proceed.
+Router v6 (`docs/Marketer_Problem_Spectrum_Chain_Router_v6.md`) routes an incoming marketing problem to one pre-built chain across C1 to C21 and runs that chain stage by stage. PR #66 merged `reuse-freshness-gate` v1.0.1 onto main as a Layer 0 universal meta-process: before anything made or decided in the past is applied, reused, handed on, or acted on, it is checked against the current upstream inputs and returns `Fresh`, `Possibly Stale`, or `HOLD: Research Required`. Only `Fresh` items may proceed.
 
 The existing Layer 0 wiring addendum wires four other Layer 0 skills as cross-chain gates `L0-G1` through `L0-G4` across C1 to C21. It does not wire a reuse-freshness gate. Without that gate, chains that reuse prior outputs can carry stale decisions into live surfaces. Typical reuse already written into Router v6 and its addenda includes:
 
@@ -50,7 +52,7 @@ Open pull requests inspected on 2026-12-29 for gate-ID collision: #34 (`G0` rese
 | `L0-G3` | Taken: `first-glance-taste-and-craft-critique` | Do not reuse |
 | `L0-G4` | Taken: `root-cause-before-action` | Do not reuse |
 | `G0` | Used by open PR #34 for research readiness, not an `L0-G` identifier | Distinct; no collision |
-| **`L0-G5`** | Unused on main and in open PR docs | **Assigned to `reuse-freshness-gate` v1.0.0** |
+| **`L0-G5`** | Unused on main and in open PR docs | **Assigned to `reuse-freshness-gate` v1.0.1** |
 
 ### 0.3 Composition with existing gates
 
@@ -71,7 +73,7 @@ Every chain in Router v6 (C1 through C21) inherits `L0-G5`. No chain needs to co
 
 | Gate ID | Skill Slug and Version | Exact Trigger Point Across C1 to C21 | Core Output Record | Blocking Rule |
 |---|---|---|---|---|
-| **L0-G5** | `reuse-freshness-gate` v1.0.0 | **Any stage that consumes an artifact not produced in the current run.** This includes an approved packet, locked tagline, slogan, or bio, template, prior draft, rule, memory note, earlier instruction, living-doc record, prior chain-stage output reused in a new run, shared Stage 1 record, or approved packet re-sent to publishing. The gate fires immediately before that item is applied, reused, copied, handed on, placed on a live surface, or acted on as a remembered rule. | `Reuse Freshness Record` | Only items with verdict `Fresh` may proceed. A locked or previously approved label does not skip the check. |
+| **L0-G5** | `reuse-freshness-gate` v1.0.1 | **Any stage that consumes an artifact not produced in the current run.** This includes an approved packet, locked tagline, slogan, or bio, template, prior draft, rule, memory note, earlier instruction, living-doc record, prior chain-stage output reused in a new run, shared Stage 1 record, or approved packet re-sent to publishing. The gate fires immediately before that item is applied, reused, copied, handed on, placed on a live surface, or acted on as a remembered rule. | `Reuse Freshness Record` | Only items with verdict `Fresh` may proceed. A locked or previously approved label does not skip the check. |
 
 ### 1.1 What counts as a past artifact
 
@@ -96,7 +98,7 @@ The table maps the primary reuse points already written into Router v6 and its m
 | Chain | Chain Name (Router v6) | Past artifacts typically reused | Where L0-G5 fires | Possibly Stale return | HOLD: Research Required |
 |---|---|---|---|---|---|
 | **C1** | Root-Problem to Strategy and Decision (Default) | Prior StrategyDecisionRecord, journal entry, locked memo, earlier diagnosis, remembered strategy instruction | Before Stage 1 strategy construction consumes a prior decision; before the optional post-approval deck reuses a locked memo or quadrant text; before a later cycle reuses a journal prediction | Originating C1 stage that produced the record (Stage 0, Stage 1, or the journal stage), or C1 Stage 0 if the governing assumption itself is in doubt | Stop the consuming C1 stage; name the missing Reuse Item fields, Current Upstream Inputs, Originating Process, or Owner |
-| **C2** | Brand Positioning, Architecture and Differentiation Rebuild | Locked Brand Holotype Model, positioning statement, brand mantra, tagline, slogan, prior brand-definition pack | Before Stage 5 brand definition reuses a locked holotype or mantra; before a locked tagline or slogan is reused; before BrandDefinitionPack is handed to C5 or C6 | Brand definition, positioning, or internal brand mantra: C2 Stage 5 (brand-holotype, positioning-statement, brand-mantra) or C2 Stage 4 if the positioning choice changed. Locked taglines and customer-facing slogans: Originating Process is `tagline` v0.1.4 in **Revalidation Mode** (C2 Stage 9, Router v6.0.9 Section 7.8); the owner chooses among the revalidated options, and the skill never declares a winner | Stop Stage 5 or the C5/C6 handoff; do not ship a locked line whose upstream inputs are unconfirmed |
+| **C2** | Brand Positioning, Architecture and Differentiation Rebuild | Locked Brand Holotype Model, positioning statement, brand mantra, tagline, slogan, prior brand-definition pack | Before Stage 5 brand definition reuses a locked holotype or mantra; before a locked tagline or slogan is reused; before BrandDefinitionPack is handed to C5 or C6 | Brand definition, positioning, or internal brand mantra: C2 Stage 5 (brand-holotype, positioning-statement, brand-mantra) or C2 Stage 4 if the positioning choice changed. Locked taglines and customer-facing slogans: Originating Process is `tagline` v0.1.5 in **Revalidation Mode** (C2 Stage 9, Router v6.0.9 Section 7.8); the owner chooses among the revalidated options, and the skill never declares a winner | Stop Stage 5 or the C5/C6 handoff; do not ship a locked line whose upstream inputs are unconfirmed |
 | **C3** | Funnel, Growth and Conversion Bottleneck Fix | Prior bottleneck report, earlier fix specification, reused page-copy template, logged C1 clearance | Before Stage 7 fix design reuses a prior fix spec or template; before a returned C1-to-C3 case reuses the logged clearance as current | C3 Stage 7, or C3 Stage 1 if the repeat-fix guard or clearance is the reused item | Stop Stage 7 or the return-rule check; do not treat an undated clearance as current |
 | **C4** | New Product, Category and Market Entry Launch | Prior discovery synthesis, willingness-to-pay record, earlier launch memo, reused offer template | Before Stage 4 offer design reuses prior discovery; before LaunchDecisionMemo is handed to C5 or C6 | C4 Stage 3 (discovery) or Stage 4 (offer), matching the originating process | Stop the consuming stage; missing interview or offer records stay missing |
 | **C5** | Campaign, Creative and Media Execution | Approved strategy hand, locked Brand Holotype Model, prior campaign brief, reused creative template, approved packet re-sent to production or publishing | Before Stage 2 brief reconciliation consumes the strategy hand and holotype; before Stage 6 production reuses an approved packet; before Stage 9 launch reuses a prior launch record | C2 Stage 5 for brand lines; C5 Stage 2 for the brief; C5 Stage 4 or Stage 6 for creative or production packets | Stop the consuming C5 stage; an approved packet with missing origin or upstream versions stays held |
@@ -122,21 +124,21 @@ Cross-cutting suites inherit the same trigger:
 - **Section 4A.1 social execution output suite:** before packet assembly reuses a prior packet, hook, bio, or Brand Holotype Model, run `L0-G5`. `Possibly Stale` returns to the owning chain stage that produced the packet or brand line.
 - **Section 4A.2 universal executive slide deck pair:** before corporate-slide-deck-architecture-and-design consumes a locked memo, quadrant text, or `boss-agreement-kit` memo from an earlier run, run `L0-G5`. `Possibly Stale` returns to the owning chain's lock stage.
 
-**Locked taglines and slogans in any chain (Router v6.0.9):** Every customer-facing surface should carry a promise that matches the current strategy. Any chain whose L0-G5 check returns `Possibly Stale` for a locked tagline or customer-facing slogan sends it to its Originating Process, `tagline` v0.1.4 in **Revalidation Mode**. Keep the line out of new deliverables until the owner chooses. Save the owner-approved line to `brand-voice-lock.md` and run L0-G5 again.
+**Locked taglines and slogans in any chain (Router v6.0.9):** Every customer-facing surface should carry a promise that matches the current strategy. Any chain whose L0-G5 check returns `Possibly Stale` for a locked tagline or customer-facing slogan sends it to its Originating Process, `tagline` v0.1.5 in **Revalidation Mode**. Keep the line out of new deliverables until the owner chooses. Save the owner-approved line to `brand-voice-lock.md` and run L0-G5 again.
 
 ---
 
 ## 2. Boundaries with neighboring skills on main
 
-Only skills that exist as `SKILL.md` files on main are referenced by slug below. The upstream change cascade is named because `reuse-freshness-gate` v1.0.0 names it as a neighboring process. No skill folder for that cascade exists on main at inspection, so this addendum does not cite a cascade slug or version.
+Only skills that exist as `SKILL.md` files on main are referenced by slug below. The upstream change cascade is named because `reuse-freshness-gate` v1.0.1 names it as a neighboring process. No skill folder for that cascade exists on main at inspection, so this addendum does not cite a cascade slug or version.
 
 | Neighbor | Slug and version on main | Trigger | What it decides or does | Boundary with L0-G5 |
 |---|---|---|---|---|
-| Reuse Freshness Gate (this gate) | `reuse-freshness-gate` v1.0.0 | A past item is about to be applied or reused | Checks that one item against the current upstream inputs and returns `Fresh`, `Possibly Stale`, or `HOLD: Research Required` | Point-of-use check. Does not map every downstream dependency, rebuild deliverables, or change the production system. |
-| Upstream change cascade | Not present as a skill folder on main. Named by `reuse-freshness-gate` v1.0.0 as the upstream change dependency cascade process | An upstream input changes | Maps all downstream dependencies and updates them from the top down | Whole-impact map when upstream changes. `L0-G5` works backward from one item at the moment of reuse and catches items the cascade has not yet reached. If reuse reveals that several items depend on the same changed input, hand that change to the cascade. |
-| Delete and Rebuild Rule | `delete-and-rebuild-rule` v1.0.1 | A deliverable fails a quality gate or receives substantive feedback | Fixes the upstream process, archives the failed output, and regenerates the deliverable from scratch. Failed outputs are regenerated, never patched. | `L0-G5` only decides whether a past item may still be used. If a `Possibly Stale` item cannot be revalidated and the deliverable containing it fails review, hand it to `delete-and-rebuild-rule`. |
+| Reuse Freshness Gate (this gate) | `reuse-freshness-gate` v1.0.1 | A past item is about to be applied or reused | Checks that one item against the current upstream inputs and returns `Fresh`, `Possibly Stale`, or `HOLD: Research Required` | Point-of-use check. Does not map every downstream dependency, rebuild deliverables, or change the production system. |
+| Upstream change cascade | Not present as a skill folder on main. Named by `reuse-freshness-gate` v1.0.1 as the upstream change dependency cascade process | An upstream input changes | Maps all downstream dependencies and updates them from the top down | Whole-impact map when upstream changes. `L0-G5` works backward from one item at the moment of reuse and catches items the cascade has not yet reached. If reuse reveals that several items depend on the same changed input, hand that change to the cascade. |
+| Delete and Rebuild Rule | `delete-and-rebuild-rule` v1.0.2 | A deliverable fails a quality gate or receives substantive feedback | Fixes the upstream process, archives the failed output, and regenerates the deliverable from scratch. Failed outputs are regenerated, never patched. | `L0-G5` only decides whether a past item may still be used. If a `Possibly Stale` item cannot be revalidated and the deliverable containing it fails review, hand it to `delete-and-rebuild-rule`. |
 | Feedback-to-System Loop | `feedback-to-system-loop` v1.0.1 | A person gives feedback or a check finds a flaw | Turns the feedback into a lasting improvement to the production system | `L0-G5` handles the immediate reuse decision. If stale items keep reaching reuse, send that pattern to `feedback-to-system-loop`. |
-| Decision Research Readiness Gate | `decision-research-readiness-gate` v1.0.1 | A decision stage is about to commit a direction, price, or public statement | Separates verified facts from critical unknowns and returns `GO` or `HOLD: Research Required` | Evidence readiness governs whether a decision can run. `L0-G5` governs whether a past item may be applied. Either `HOLD: Research Required` stops the consuming stage. `reuse-freshness-gate` itself returns HOLD from its own Required Evidence Inputs; it does not replace the decision-research gate. |
+| Decision Research Readiness Gate | `decision-research-readiness-gate` v1.0.2 | A decision stage is about to commit a direction, price, or public statement | Separates verified facts from critical unknowns and returns `GO` or `HOLD: Research Required` | Evidence readiness governs whether a decision can run. `L0-G5` governs whether a past item may be applied. Either `HOLD: Research Required` stops the consuming stage. `reuse-freshness-gate` itself returns HOLD from its own Required Evidence Inputs; it does not replace the decision-research gate. |
 
 `L0-G5` does not replace domain-specific rules that restrict reuse, such as limits on repeating quoted evidence. It does not publish, approve release, or choose among revalidated creative options.
 
@@ -146,7 +148,7 @@ Only skills that exist as `SKILL.md` files on main are referenced by slug below.
 
 The contract follows the Router v6 Section 7.1 `HandoffContract` schema and uses the exact input, output, and handoff field names defined in `skills/reuse-freshness-gate/SKILL.md` v1.0.0, including the skill's Handoff Contract section.
 
-### 3.1 Gate L0-G5: `reuse-freshness-gate` v1.0.0
+### 3.1 Gate L0-G5: `reuse-freshness-gate` v1.0.1
 
 ~~~
 HandoffContract
@@ -184,7 +186,7 @@ HandoffContract
     - Propagate the existing HOLD rule: the holding stage does not run onward, downstream stages wait, the owner is told, and the chain does not invent the missing record to continue
   reject_route:
     - On Possibly Stale: do not apply the item; pause any action already in motion that carries it; mark the gap with a visible placeholder; return the item to its Originating Process for revalidation against current upstream inputs; re-run L0-G5 on the returned item
-    - If a Possibly Stale item cannot be revalidated and the deliverable containing it fails review: hand the failed deliverable to delete-and-rebuild-rule v1.0.1 (archive and regenerate from scratch; do not patch)
+    - If a Possibly Stale item cannot be revalidated and the deliverable containing it fails review: hand the failed deliverable to delete-and-rebuild-rule v1.0.2 (archive and regenerate from scratch; do not patch)
     - If several reused items depend on the same changed upstream input: hand that change to the upstream change cascade process for the whole-impact map, while L0-G5 continues to check each item at the point of use
     - If stale items keep reaching reuse: send that pattern to feedback-to-system-loop v1.0.1
   owner_gate: Owner for confirmation receives the notice when a stale item was stopped before a live surface, and decides among revalidated options. Creative choice stays with the owner.
@@ -229,9 +231,9 @@ The contracts below extend Router v6 Section 7.4 (`C12-01` through `C12-14` and 
 
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|
-| **C12-L0-06** | Stage 0 case facts, or a prior approved guideline / mandate / quality standard / Stage 4L record | Stage 2, Stage 4L, or Stage 4, whichever is about to reuse that item | **L0-G5** (`reuse-freshness-gate` v1.0.0) | `Reuse Freshness Record` (Item, Origin date, Upstream inputs, Latest upstream change, Verdict, Action, Revalidation Handoff, Owner Notice) | Every reused locked or approved item has a record; verdict `Fresh` with a one-line reason; locked label did not skip the check | `Possibly Stale`: return to C12 Stage 2, Stage 3, Stage 4L, or Stage 4, matching the Originating Process. `HOLD: Research Required`: stop the consuming stage and name the missing inputs |
-| **C12-L0-07** | Stage 4 AI Output Quality Standard and any reused sample, template, or voice reference | Stage 5 sample checks, and later C6 production under the approved rules | **L0-G5** (`reuse-freshness-gate` v1.0.0) | `Reuse Freshness Record` for each reused sample, template, or voice reference | Only `Fresh` items enter Stage 5 or the C6 handoff | `Possibly Stale`: return to C12 Stage 4, or to C6 Stage 3 if the reused item is a voice system produced there. Failed deliverable after failed revalidation: `delete-and-rebuild-rule` v1.0.1 |
-| **C12-L0-08** | Weekly Living-Chain Refresh, or Stage 6 exit pack | C12-R compare step, Stage 6 handoff to C6 or C11 | **L0-G5** (`reuse-freshness-gate` v1.0.0) | `Reuse Freshness Record` for each prior skill finding, rule, sample, or mandate about to be applied again | Refresh does not treat last week's approved pack as current without a `Fresh` record | `Possibly Stale`: hold the affected C12 stage until the Originating Process revalidates. Repeated stale reuse: `feedback-to-system-loop` v1.0.1 |
+| **C12-L0-06** | Stage 0 case facts, or a prior approved guideline / mandate / quality standard / Stage 4L record | Stage 2, Stage 4L, or Stage 4, whichever is about to reuse that item | **L0-G5** (`reuse-freshness-gate` v1.0.1) | `Reuse Freshness Record` (Item, Origin date, Upstream inputs, Latest upstream change, Verdict, Action, Revalidation Handoff, Owner Notice) | Every reused locked or approved item has a record; verdict `Fresh` with a one-line reason; locked label did not skip the check | `Possibly Stale`: return to C12 Stage 2, Stage 3, Stage 4L, or Stage 4, matching the Originating Process. `HOLD: Research Required`: stop the consuming stage and name the missing inputs |
+| **C12-L0-07** | Stage 4 AI Output Quality Standard and any reused sample, template, or voice reference | Stage 5 sample checks, and later C6 production under the approved rules | **L0-G5** (`reuse-freshness-gate` v1.0.1) | `Reuse Freshness Record` for each reused sample, template, or voice reference | Only `Fresh` items enter Stage 5 or the C6 handoff | `Possibly Stale`: return to C12 Stage 4, or to C6 Stage 3 if the reused item is a voice system produced there. Failed deliverable after failed revalidation: `delete-and-rebuild-rule` v1.0.2 |
+| **C12-L0-08** | Weekly Living-Chain Refresh, or Stage 6 exit pack | C12-R compare step, Stage 6 handoff to C6 or C11 | **L0-G5** (`reuse-freshness-gate` v1.0.1) | `Reuse Freshness Record` for each prior skill finding, rule, sample, or mandate about to be applied again | Refresh does not treat last week's approved pack as current without a `Fresh` record | `Possibly Stale`: hold the affected C12 stage until the Originating Process revalidates. Repeated stale reuse: `feedback-to-system-loop` v1.0.1 |
 
 ---
 

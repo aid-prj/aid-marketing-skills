@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-Canonical slug: strategic-decision-check | Framework: Strategic Decision Check, built on Decision Quality (DQ), the six-requirement check of a decision before commitment | Author credit: Carl Spetzler, Hannah Winter and Jennifer Meyer, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: strategic-decision-check Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategic-decision-check | Framework: Strategic Decision Check, built on Decision Quality (DQ), the six-requirement check of a decision before commitment | Author credit: Carl Spetzler, Hannah Winter and Jennifer Meyer, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: strategic-decision-check Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary in part, Carl Spetzler, Hannah Winter and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions (Wiley, 2016), the openings of Chapters 1 and 2 read first hand on the publisher platform; cross-checks labelled [P] from the Society of Decision Professionals Europe page, the Umbrex DQ Chain summary, and the Breakout Growth DQ practice paper. No element of this skill rests on an unread chapter, and no page number is claimed. The mapping of the catalogue name Strategic Decision Check to Decision Quality is recorded in the lane's source-gate-v2.md.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a pre-commitment quality check of one named decision, specified at F3. It checks the decision's frame, alternatives, information, values and trade-offs, reasoning, and commitment to action, names the weakest element, and sets the overall verdict by it. It does not make the decision, does not choose among the alternatives, does not judge the decision by its outcome, and does not promise any result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the checks, material gathering, and decider statements the framework itself calls for. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `strategic-decision-check` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Strategic decision check / 決める直前の6つの点検

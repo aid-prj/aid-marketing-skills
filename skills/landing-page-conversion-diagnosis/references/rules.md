@@ -1,9 +1,12 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
 - FW ID: this skill
 - Framework name: "Traffic Is Up, LP Is Read, Still Not Selling" Diagnosis & 3-Step Competitor Comparison Table Fix. Japanese working name: アクセスはあるのに売れないLP診断と比較表の直し方.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.3 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
+- Skill version: v1.0.4 (2026-12-28); supersedes v0.1 DRAFT and v0.1.1.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one landing page that search-ad traffic arrives at and reads without converting, run the source's branch diagnosis and its 3-step competitor comparison table fix in the source's order (list the competitors with their size; list the deciding-factor offers across their pages; mark the distribution and name the gaps), and produce the diagnosis record of F3, so the page is fixed at the gap the table shows instead of being redesigned blind.

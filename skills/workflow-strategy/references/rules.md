@@ -1,3 +1,6 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
 
 FW ID: WF-02 | Framework: 02 Strategy (Agency Workflow, step 2 of 8) | Author credit: workflow-strategy only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.4.2 (closed-loop Chain 1 routing, 2026-12-28) | Master: WF-02 Master v1.1 (settled 2026-12-20), basis the approved WF-02 row (recorded approval with amendments, 2026-12-20) | Master template of record: Framework Study Master v1.4.

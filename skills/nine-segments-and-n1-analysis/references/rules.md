@@ -1,5 +1,8 @@
+
+> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+
 ## F1 Header block
-Canonical slug: nine-segments-and-n1-analysis | Framework: 9segs (9 segment map) and N1 analysis, the customer-origin methods of M-Force株式会社, devised by 西口一希 | Author credit: 西口一希, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: nine-segments-and-n1-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: nine-segments-and-n1-analysis | Framework: 9segs (9 segment map) and N1 analysis, the customer-origin methods of M-Force株式会社, devised by 西口一希 | Author credit: 西口一希, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: nine-segments-and-n1-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text of the author's books is held. The framework owner M-Force's own published 9segs page and the publisher's published descriptions of the N1 book were read first hand, cross-checked against Nikkei XTrend reporting and two published summaries of the 2019 book (full record in source-gate-v2.md). Every rule in this skill is a cross-checked secondary summary; nothing is presented as the author's verbatim words, and no quotation from either book is used. Printed page numbers are a HOLD and none is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a customer strategy for one brand: an honestly built 9 segment distribution, a focus segment and movement goal read from it, a segment level WHO, N1 records of real named individuals, a WHAT stated as benefit and uniqueness with product and communication idea hypotheses traced to those records, a quantitative check, and a movement measure. It does not design media, copy, price, or product specifications; it never concludes anything about a whole market from one person; it never fills a segment or a person in by imagination. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the measurements, interviews, and checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -48,6 +51,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `nine-segments-and-n1-analysis` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+
+- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Nine segments and N1 analysis / 9セグマップとN1分析
