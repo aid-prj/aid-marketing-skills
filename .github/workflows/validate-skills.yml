@@ -1,0 +1,38 @@
+name: Validate skills
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-skills-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run validator tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Validate skills against the known-findings baseline
+        run: python3 scripts/validate_skills.py . --legacy-ids --baseline scripts/validate_skills_baseline.json
+
+      - name: Report the full findings list (does not fail the run)
+        if: always()
+        run: python3 scripts/validate_skills.py . --legacy-ids || true
