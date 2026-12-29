@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Row 6, writin
 
 - FW ID: SK-EX-COLD-EMAIL
 - Framework name: Cold Email Scripts: Five Questions, Eight Steps, Ten-Point Check, Offer-First Testing. Japanese working name: コールドメール脚本の書き方.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery sources pinned at F2. There is no book or Master document for this line; the sources are two practitioners' X publications, held as candidate blocks in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
