@@ -117,11 +117,11 @@ def invented_packet():
     statements = [
         "Hard braking on a slope makes the wheel squeak.",
         "A wet rim needs a longer distance to stop.",
-        "Worn pads leave a thin groove near the metal.",
-        "Loose cable tension delays the lever response.",
-        "A monthly inspection finds uneven wear early.",
-        "Two riders can use the same inspection card.",
-        "Sharing that card helps colleagues notice faults.",
+        "Worn pads were checked, and a thin groove showed.",
+        "Cable tension was fixed, and the lever response returned.",
+        "A monthly inspection was done, and uneven wear showed early.",
+        "Same request and check were reused, and the card worked.",
+        "The card was passed onward, and the next check found it.",
     ]
     checkers = [
         "Whether hard downhill braking makes your wheel squeak.",
@@ -195,6 +195,48 @@ def invented_packet():
             for x in items
         ],
     })
+    events = {
+        3: "a thin groove showed",
+        4: "the lever response returned",
+        5: "uneven wear showed early",
+        6: "the card worked",
+        7: "the next check found it",
+    }
+    evidence = {1: "wheel squeak", 2: "longer distance", **events}
+    for item in items:
+        n = item["id"]
+        if n >= 3:
+            item["statement_form"] = "witnessed_event"
+            item["observed_event"] = events[n]
+        if n == 7:
+            item["solo_viable"] = True
+            item["solo_rationale"] = "One rider can pass the card onward without a team or reviewer."
+    for entry, item in zip(sheet["stimuli"], items):
+        for key in ("statement_form", "observed_event", "solo_viable", "solo_rationale", "reader_check"):
+            if key in item:
+                entry[key] = item[key]
+    record["voc"] = [
+        {"id": f"V{i:02d}", "url": f"https://example.org/voc/{i}", "date": "2026-12-28",
+         "quote": statements[(i - 1) % 7], "closeness": "target", "pfm_state": "current"}
+        for i in range(1, 31)
+    ]
+    record["blind_reaction_pretest"]["transitions"] = [
+        dict({"id": n, "from": "The brake noise is normal.", "to": "The brakes need checking.", "required_evidence": evidence[n]},
+             **({"evidence_parts": ["request", "verify"]} if n in (6, 7) else {}))
+        for n in range(1, 8)
+    ]
+
+    def mark(rows):
+        for row in rows or []:
+            readers = row.get("readers") if isinstance(row, dict) else None
+            for reader in readers or []:
+                if isinstance(reader, dict) and "reaction_type" not in reader:
+                    reader["reaction_type"] = "intended_shift" if reader.get("reacted") is True else "none"
+
+    mark(record.get("busy_one_read"))
+    mark(record["blind_reaction_pretest"].get("busy_one_read"))
+    mark(record["blind_reaction_pretest"].get("standalone_read"))
+    mark(record.get("standalone_read"))
     return record, sheet, panel
 
 

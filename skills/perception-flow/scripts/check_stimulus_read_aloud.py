@@ -430,8 +430,8 @@ def _legacy_declarations(obj, label):
     for key in LEGACY_FORM_FIELDS:
         if key in obj:
             val = obj.get(key)
-            if val != CHECKABLE_STATEMENT:
-                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: legacy field {key} declares {val!r}; only checkable_statement is accepted; the retired lived-moment and past-anecdote forms are refused")
+            if val not in KNOWN_FORMS:
+                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: legacy field {key} declares {val!r}; only checkable_statement or witnessed_event is accepted; the retired lived-moment and past-anecdote forms are refused")
     return errors
 
 
@@ -444,8 +444,8 @@ def check_statement_declarations(record, sheet, candidates=None):
         if not isinstance(top, dict):
             continue
         for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
-            if key in top and top.get(key) != CHECKABLE_STATEMENT:
-                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: {key} declares {top.get(key)!r}; only checkable_statement is accepted")
+            if key in top and top.get(key) not in KNOWN_FORMS:
+                errors.append(f"{label}: STIMULUS_NARRATION [backstop]: {key} declares {top.get(key)!r}; only checkable_statement or witnessed_event is accepted")
         if label == "record" and filled(top.get("method")):
             m = top["method"].strip().lower().replace("-", "_").replace(" ", "_")
             if m in ("lived_moment", "lived_or_witnessed_moment", "present_tense_lived_moment", "past_anecdote", "anecdote", "narration"):
@@ -467,7 +467,7 @@ def check_statement_declarations(record, sheet, candidates=None):
                         continue
                     label = f"stimulus {box.get('id', idx)} candidate {ci}"
                     errors.extend(_legacy_declarations(c, label))
-                    if "statement_form" in c and c.get("statement_form") != CHECKABLE_STATEMENT:
+                    if "statement_form" in c and c.get("statement_form") not in KNOWN_FORMS:
                         errors.append(f"{label}: STIMULUS_NARRATION [backstop]: statement_form declares {c.get('statement_form')!r}; only checkable_statement is accepted")
                     mech = c.get("mechanism")
                     if filled(mech) and re.search(r"(?i)lived[ _-]*moment|witnessed[ _-]*moment|anecdote|past[ _-]*tense", mech):
@@ -487,18 +487,488 @@ def declaration_errors(n, sources):
             declarations.append(("statement_form", src.get("statement_form")))
         else:
             for key in LEGACY_FORM_FIELDS:
-                if src.get(key) == CHECKABLE_STATEMENT:
+                if src.get(key) in KNOWN_FORMS:
                     declarations.append((key, src.get(key)))
         if "reader_check" in src:
             reads.append(src.get("reader_check"))
     if not declarations:
         errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: statement_form is missing; declare checkable_statement")
     for key, val in declarations:
-        if val != CHECKABLE_STATEMENT:
-            errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: {key} declares {val!r}; only checkable_statement is accepted; the retired lived-moment and past-anecdote forms are refused")
-    if not reads or not all(_documented(x) for x in reads):
+        if val not in KNOWN_FORMS:
+            errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: {key} declares {val!r}; only checkable_statement or witnessed_event is accepted; the retired lived-moment and past-anecdote forms are refused")
+    if any(val == CHECKABLE_STATEMENT for _, val in declarations) and (not reads or not all(_documented(x) for x in reads)):
         errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: reader_check must state what the reader can verify as true or false about their own work")
     return errors
+
+
+# ---------------------------------------------------------------------------
+# v0.2.31 witnessed-event form, intended-shift scoring, upstream terms, evidence
+# ---------------------------------------------------------------------------
+WITNESSED_EVENT = "witnessed_event"
+DEFAULT_FORM_POLICY = {
+    "1": ["checkable_statement", "witnessed_event"],
+    "2": ["checkable_statement", "witnessed_event"],
+    "3": ["witnessed_event"],
+    "4": ["witnessed_event"],
+    "5": ["witnessed_event"],
+    "6": ["witnessed_event"],
+    "7": ["witnessed_event"],
+}
+KNOWN_FORMS = ("checkable_statement", "witnessed_event")
+# Backstop patterns. Objective: a later box shows an event or result the reader can
+# watch; a general claim, capability statement or comparison gives nothing to watch.
+DEFAULT_CLAIM_PATTERNS = [
+    ("comparison", r"より[、,]?.{0,40}(?:ほうが|方が)|(?:ほうが|方が)[、,]"),
+    ("comparison_cases", r"場合と.{0,40}場合では"),
+    ("capability", r"(?:使える|頼める|できる|できます|出せる)(?:形|仕事|よう)?(?:で|に)?(?:残る|なる|近づく)?[。．]?$"),
+    ("general_change", r"(?:量が変わる|が変わる|ことになる)[。．]?$"),
+    ("conditional_claim", r"(?:なら|れば|すれば)[、,].{0,40}(?:なる|減る|進む|近づく|使える)[。．]?$"),
+    ("en_comparison", r"(?i)\b(?:more|less|better|worse)\b.{0,40}\bthan\b|\bthan\b"),
+    ("en_capability", r"(?i)\b(?:can|could|is able to)\b.{0,40}[.!]?$"),
+]
+# Backstop patterns. Objective: the event must stand on what is shown, not on hiding
+# who the company is.
+DEFAULT_COMPANY_HIDING_PATTERNS = [
+    ("company_name_hidden", r"社名を伏せ|社名を隠|社名なし|匿名の会社"),
+    ("placeholder_company", r"某社|[A-ZＡ-Ｚ]社(?![員会])|X社"),
+    ("en_anonymised_company", r"(?i)\b(?:company|client)\s+(?:name\s+)?(?:hidden|anonymi[sz]ed|withheld)\b|\bcompany\s+[A-Z]\b"),
+]
+EVENT_RELAXED_NARRATION = ("past_tense_ending", "past_tense_anecdote_tara_ta")
+DEFAULT_PAIR_BOXES = (6, 7)
+DEFAULT_PAIR_PARTS = {
+    "request": ["頼む", "頼み", "依頼", "指示", "request", "ask"],
+    "verify": ["確かめ", "確認", "検証", "照合", "verify", "check"],
+}
+DEFAULT_SOLO_ACTOR_PATTERNS = [
+    r"上司", r"チーム", r"レビュー担当", r"レビュアー", r"同じ部署",
+    r"(?i)\b(?:boss|manager|team|reviewer|supervisor)\b",
+]
+REACTION_TYPES = ("intended_shift", "recognition_only", "none")
+RECOGNITION_WORDS = ("まさにうち", "自分のこと", "心当たり", "うちも同じ", "自分のやり方", "that's me", "that is me", "rings a bell")
+UPSTREAM_KINDS = ("strategy", "brand holotype model", "approved bio", "banner", "sheet purpose", "locked state")
+
+
+def _norm(t):
+    return re.sub(r"\s+", "", str(t)).strip("。．.、,")
+
+
+def load_form_policy(raw):
+    policy = {k: list(v) for k, v in DEFAULT_FORM_POLICY.items()}
+    errors = []
+    if raw is None:
+        return policy, errors
+    if isinstance(raw, dict) and isinstance(raw.get("form_policy"), dict):
+        raw = raw["form_policy"]
+    if not isinstance(raw, dict):
+        return policy, ["FORM_POLICY_INVALID: form policy must be an object mapping box 1 to 7 to allowed statement forms"]
+    for k, v in raw.items():
+        key = str(k).strip()
+        if key not in policy:
+            errors.append(f"FORM_POLICY_INVALID: unknown box {k!r}")
+            continue
+        if isinstance(v, str):
+            v = [v]
+        if not isinstance(v, list) or not v or not all(x in KNOWN_FORMS for x in v):
+            errors.append(f"FORM_POLICY_INVALID: box {key} must list one or more of {', '.join(KNOWN_FORMS)}")
+            continue
+        policy[key] = list(v)
+    return policy, errors
+
+
+def _pattern_list(raw, default, key):
+    if raw is None:
+        return list(default)
+    if isinstance(raw, dict):
+        raw = raw.get(key, raw)
+    if isinstance(raw, dict):
+        return list(raw.items())
+    if isinstance(raw, list):
+        out = []
+        for i, x in enumerate(raw, 1):
+            if isinstance(x, dict) and filled(x.get("pattern")):
+                out.append((str(x.get("label") or f"custom_{i}"), x["pattern"]))
+            elif filled(x):
+                out.append((f"custom_{i}", x))
+        return out
+    return list(default)
+
+
+def _items_by_box(container):
+    out = {}
+    items = container.get("stimuli") if isinstance(container, dict) and isinstance(container.get("stimuli"), list) else []
+    for i, x in enumerate(items, 1):
+        if isinstance(x, dict):
+            n = x.get("id") if isinstance(x.get("id"), int) and not isinstance(x.get("id"), bool) else i
+            if n in range(1, 8) and n not in out:
+                out[n] = x
+    return out
+
+
+def _field(n, key, *sources):
+    for src in sources:
+        if isinstance(src, dict) and src.get(key) is not None:
+            return src.get(key)
+    return None
+
+
+def box_forms(record, sheet, policy):
+    rec, sh = _items_by_box(record), _items_by_box(sheet)
+    forms = {}
+    for n in range(1, 8):
+        f = _field(n, "statement_form", rec.get(n), sh.get(n))
+        forms[n] = f if isinstance(f, str) else None
+    return forms
+
+
+def _claim_hits(text, claim_patterns):
+    hits = []
+    for label, rx in claim_patterns:
+        m = re.search(rx, text.strip())
+        if m:
+            hits.append((label, m.group(0)))
+    return hits
+
+
+def check_event_forms(record, sheet, lines, policy=None, claim_patterns=None, company_patterns=None, candidates=None):
+    """v0.2.31 form policy. Objective: later shifts happen when the reader watches an event or result."""
+    errors = []
+    policy = policy or {k: list(v) for k, v in DEFAULT_FORM_POLICY.items()}
+    claims = claim_patterns if claim_patterns is not None else DEFAULT_CLAIM_PATTERNS
+    hides = company_patterns if company_patterns is not None else DEFAULT_COMPANY_HIDING_PATTERNS
+    rec, sh = _items_by_box(record), _items_by_box(sheet)
+    forms = box_forms(record, sheet, policy)
+    for n in range(1, 8):
+        allowed = policy.get(str(n), [])
+        form = forms[n]
+        text = _field(n, "stimulus", rec.get(n), sh.get(n))
+        text = text if isinstance(text, str) else ""
+        if form is not None and form not in allowed:
+            if form == CHECKABLE_STATEMENT:
+                errors.append(f"stimulus {n}: GENERAL_CLAIM_IN_EVENT_BOX [backstop]: statement_form checkable_statement is not allowed for this box; allowed: {', '.join(allowed)}")
+            else:
+                errors.append(f"stimulus {n}: STIMULUS_NARRATION [backstop]: statement_form {form!r} is not allowed for this box; allowed: {', '.join(allowed)}")
+        if form == WITNESSED_EVENT:
+            ev = _field(n, "observed_event", rec.get(n), sh.get(n))
+            if not _documented(ev):
+                errors.append(f"stimulus {n}: OBSERVED_EVENT_MISSING: witnessed_event box must declare observed_event, the event or result the reader observes")
+            elif text and _norm(ev) not in _norm(text):
+                errors.append(f"stimulus {n}: OBSERVED_EVENT_MISSING: observed_event {ev!r} is not part of the box text")
+        event_box = form == WITNESSED_EVENT or allowed == [WITNESSED_EVENT]
+        if event_box and text:
+            for label, hit in _claim_hits(text, claims):
+                errors.append(f"stimulus {n}: GENERAL_CLAIM_IN_EVENT_BOX [backstop]: box reads as a general claim, capability statement or comparison ({label}: {hit!r}); show an observable event or result")
+            flag = capability_ending(text)
+            if flag and not any(label == "capability" for label, _ in _claim_hits(text, claims)):
+                errors.append(f"stimulus {n}: GENERAL_CLAIM_IN_EVENT_BOX [backstop]: box ends on a capability statement ({flag})")
+        if text:
+            for label, rx in hides:
+                m = re.search(rx, text)
+                if m:
+                    errors.append(f"stimulus {n}: COMPANY_NAME_HIDDEN [backstop]: box relies on an anonymised or hidden company name ({label}: {m.group(0)!r})")
+    # Candidates that declare a form must follow the same policy.
+    pool = candidates
+    if pool is None and isinstance(record, dict):
+        pool = record.get("candidates") or record.get("candidate_pool")
+    if isinstance(pool, dict):
+        pool = pool.get("boxes") or pool.get("stimuli") or pool.get("candidates")
+    if isinstance(pool, list):
+        for idx, box in enumerate(pool, 1):
+            if not isinstance(box, dict) or not isinstance(box.get("candidates"), list):
+                continue
+            bid = box.get("id") if isinstance(box.get("id"), int) else box.get("box", idx)
+            if bid not in range(1, 8):
+                continue
+            for ci, c in enumerate(box["candidates"], 1):
+                if isinstance(c, dict) and "statement_form" in c and c.get("statement_form") not in policy.get(str(bid), []):
+                    code = "GENERAL_CLAIM_IN_EVENT_BOX" if c.get("statement_form") == CHECKABLE_STATEMENT else "STIMULUS_NARRATION"
+                    errors.append(f"stimulus {bid} candidate {ci}: {code} [backstop]: statement_form {c.get('statement_form')!r} is not allowed for this box")
+    return errors
+
+
+def narration_for_forms(texts, forms, narration_patterns=None):
+    """Run the narration backstops; event boxes skip only the past-tense and tara-ta patterns."""
+    errors = []
+    for n, text in enumerate(texts, 1):
+        pats = narration_patterns
+        base = DEFAULT_NARRATION_PATTERNS
+        if pats is not None:
+            if isinstance(pats, dict):
+                base = list(pats.items())
+            elif isinstance(pats, list):
+                base = [(f"custom_{i+1}", pat) for i, pat in enumerate(pats)]
+        if forms.get(n) == WITNESSED_EVENT:
+            base = [(l, r) for l, r in base if l not in EVENT_RELAXED_NARRATION]
+        errors.extend(check_statement_form_narration([text], narration_patterns=dict(base) if base else {"none": r"(?!x)x"}))
+    # renumber: check_statement_form_narration numbers from 1 for each single text
+    fixed = []
+    idx = 0
+    for e in errors:
+        fixed.append(e)
+    out = []
+    # Re-run per box to attach the right box number.
+    out = []
+    for n, text in enumerate(texts, 1):
+        pats = narration_patterns
+        base = DEFAULT_NARRATION_PATTERNS
+        if pats is not None:
+            if isinstance(pats, dict):
+                base = list(pats.items())
+            elif isinstance(pats, list):
+                base = [(f"custom_{i+1}", pat) for i, pat in enumerate(pats)]
+        if forms.get(n) == WITNESSED_EVENT:
+            base = [(l, r) for l, r in base if l not in EVENT_RELAXED_NARRATION]
+        for e in check_statement_form_narration([text], narration_patterns=dict(base) if base else {"none": r"(?!x)x"}):
+            out.append(e.replace("stimulus 1:", f"stimulus {n}:", 1))
+    return out
+
+
+def _transitions_list(record, sheet, transitions):
+    tr = transitions
+    if tr is None and isinstance(record, dict):
+        blind = record.get("blind_reaction_pretest")
+        if isinstance(blind, dict) and blind.get("transitions") is not None:
+            tr = blind.get("transitions")
+        elif record.get("transitions") is not None:
+            tr = record.get("transitions")
+    if isinstance(tr, dict):
+        tr = tr.get("transitions")
+    return tr
+
+
+def check_required_evidence(record, sheet, transitions, lines, pair_boxes=None, pair_parts=None, solo_patterns=None):
+    """v0.2.31. Objective: each box shows the observable evidence its transition promises."""
+    errors = []
+    tr = _transitions_list(record, sheet, transitions)
+    if not isinstance(tr, list):
+        return errors  # BLIND_TRANSITIONS_MISSING already reports a missing transition record
+    rec, sh = _items_by_box(record), _items_by_box(sheet)
+    by_box = {}
+    for item in tr:
+        if isinstance(item, dict):
+            bid = next((item.get(k) for k in ("id", "box", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+            if bid in range(1, 8):
+                by_box[bid] = item
+    forms = box_forms(record, sheet, DEFAULT_FORM_POLICY)
+    for n in range(1, 8):
+        item = by_box.get(n)
+        if item is None:
+            continue
+        req = item.get("required_evidence")
+        if not _documented(req):
+            errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISSING: transition must name the observable evidence the box must show (required_evidence)")
+            continue
+        if forms.get(n) == WITNESSED_EVENT:
+            ev = _field(n, "observed_event", rec.get(n), sh.get(n))
+            if _documented(ev) and _norm(req) not in _norm(ev) and _norm(ev) not in _norm(req):
+                errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISMATCH: observed_event {ev!r} does not match required_evidence {req!r}")
+        elif _documented(req):
+            text = _field(n, "stimulus", rec.get(n), sh.get(n)) or ""
+            ev = _field(n, "observed_event", rec.get(n), sh.get(n))
+            if not str(text).strip() and not _documented(ev):
+                continue  # a blind file without box texts cannot show evidence; the full check covers it
+            if _documented(ev):
+                if _norm(req) not in _norm(ev) and _norm(ev) not in _norm(req):
+                    errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISMATCH: observed_event {ev!r} does not match required_evidence {req!r}")
+            elif _norm(req) not in _norm(text):
+                errors.append(f"stimulus {n}: REQUIRED_EVIDENCE_MISMATCH: box text does not show required_evidence {req!r}")
+    # Request-and-verify pair
+    boxes = tuple(pair_boxes or DEFAULT_PAIR_BOXES)
+    parts = pair_parts or DEFAULT_PAIR_PARTS
+    covered = set()
+    texts = []
+    for n in boxes:
+        item = by_box.get(n, {})
+        declared = item.get("evidence_parts") if isinstance(item, dict) else None
+        if declared is None:
+            declared = _field(n, "evidence_parts", rec.get(n), sh.get(n))
+        if isinstance(declared, str):
+            declared = [declared]
+        if isinstance(declared, list):
+            covered.update(str(x).strip().lower() for x in declared)
+        texts.append(str(_field(n, "stimulus", rec.get(n), sh.get(n)) or "") + " " + str(_field(n, "observed_event", rec.get(n), sh.get(n)) or ""))
+    joined = " ".join(texts).lower()
+    missing = []
+    for part, words in parts.items():
+        if part.lower() in covered or any(str(w).lower() in joined for w in words):
+            continue
+        missing.append(part)
+    if missing:
+        errors.append(f"REQUEST_VERIFY_PAIR_MISSING: boxes {' and '.join(str(b) for b in boxes)} together must cover the request-and-verify pair; missing: {', '.join(missing)}")
+    # Solo viability of the final box
+    n = 7
+    solo = _field(n, "solo_viable", rec.get(n), sh.get(n), by_box.get(n))
+    why = _field(n, "solo_rationale", rec.get(n), sh.get(n), by_box.get(n))
+    text7_present = bool(str(_field(n, "stimulus", rec.get(n), sh.get(n)) or "").strip())
+    if text7_present and (solo is not True or not _documented(why)):
+        errors.append("stimulus 7: SOLO_NOT_VIABLE: final box must declare solo_viable true and a solo_rationale showing it works for a solo practitioner")
+    text7 = str(_field(n, "stimulus", rec.get(n), sh.get(n)) or "")
+    for rx in (solo_patterns or DEFAULT_SOLO_ACTOR_PATTERNS):
+        m = re.search(rx, text7)
+        if m:
+            errors.append(f"stimulus 7: SOLO_NOT_VIABLE [backstop]: final box names {m.group(0)!r} as an actor; it must work for a solo practitioner")
+            break
+    return errors
+
+
+def _reader_list(item):
+    if not isinstance(item, dict):
+        return []
+    r = item.get("readers")
+    if not isinstance(r, list):
+        r = item.get("responses")
+    return r if isinstance(r, list) else []
+
+
+def classify_reaction(reader):
+    """Return intended_shift, recognition_only, none, or None when undeclared and not inferable."""
+    t = reader.get("reaction_type")
+    if isinstance(t, str) and t.strip() in REACTION_TYPES:
+        return t.strip()
+    if t is not None:
+        return "invalid"
+    words = str(reader.get("reaction_words") or reader.get("quote") or "")
+    low = words.lower()
+    if reader.get("reacted") is True and any(w.lower() in low for w in RECOGNITION_WORDS):
+        return "recognition_only"
+    if reader.get("reacted") is False:
+        return "none"
+    return None
+
+
+def intended_shift_counts(items, label, errors, lines):
+    """Count intended_shift per box. Returns ({(box, reader_id): is_shift}, ok) or (None, False)."""
+    out = {}
+    if not isinstance(items, list) or len(items) != 7:
+        return None
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        n = next((item.get(k) for k in ("id", "box", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
+        if n not in range(1, 8):
+            continue
+        counts = {"intended_shift": 0, "recognition_only": 0, "none": 0}
+        missing, invalid = [], []
+        for reader in _reader_list(item):
+            if not isinstance(reader, dict):
+                continue
+            rid = reader_id_of(reader)
+            kind = classify_reaction(reader)
+            who = rid or "?"
+            if kind is None:
+                missing.append(who)
+                kind = "none"
+            elif kind == "invalid":
+                invalid.append(f"{who}={reader.get('reaction_type')!r}")
+                kind = "none"
+            counts[kind] += 1
+            if rid:
+                out[(n, rid)] = kind == "intended_shift"
+            if kind == "recognition_only" and reader.get("counted_as_shift") is True:
+                errors.append(f"stimulus {n}: RECOGNITION_ONLY_NOT_SHIFT: {label} reader {who} is recognition_only but marked as a shift")
+        if missing:
+            errors.append(f"stimulus {n}: REACTION_TYPE_MISSING: {label} reader(s) {', '.join(missing)} lack reaction_type (intended_shift, recognition_only or none)")
+        if invalid:
+            errors.append(f"stimulus {n}: {label} invalid reaction_type: {', '.join(invalid)}")
+        lines.append(f"stimulus {n}: {label} intended_shift {counts['intended_shift']}/10, recognition_only {counts['recognition_only']}/10 (logged separately)")
+        item["_shift_count"] = counts["intended_shift"]
+        item["_recognition_count"] = counts["recognition_only"]
+    return out
+
+
+def _box_counts(items, n):
+    for item in items or []:
+        if isinstance(item, dict) and item.get("id", item.get("box")) == n:
+            return item.get("_shift_count", 0), item.get("_recognition_count", 0)
+    return 0, 0
+
+
+def check_intended_shift(record, lines, floor, blind_override=None):
+    """v0.2.31. Objective: the score counts readers moved to the box's next state, not recognition."""
+    errors = []
+    blind = record.get("blind_reaction_pretest") if isinstance(record, dict) else None
+    if blind_override is not None:
+        blind = blind_override
+    if not isinstance(blind, dict):
+        return errors
+    bitems = blind.get("busy_one_read")
+    bmap = intended_shift_counts(bitems, "blind reaction pretest", errors, lines)
+    if bmap is not None:
+        for n in range(1, 8):
+            got, rec_only = _box_counts(bitems, n)
+            if got < floor:
+                errors.append(f"stimulus {n}: intended_shift {got}/10, needs at least {floor}/10 (locked floor, counted on intended_shift only)")
+                if n >= 2 and rec_only and got + rec_only >= floor:
+                    errors.append(f"stimulus {n}: RECOGNITION_ONLY_NOT_SHIFT: {rec_only} reader(s) only recognised the box; recognition_only never counts toward the floor for boxes 2 to 7")
+    if blind_override is None and isinstance(record, dict):
+        mitems = record.get("busy_one_read")
+        mmap = intended_shift_counts(mitems, "record", errors, lines)
+        if bmap is not None and mmap is not None:
+            keys = sorted(set(bmap) & set(mmap))
+            if keys:
+                same = sum(1 for k in keys if bmap[k] == mmap[k])
+                pct = same / len(keys)
+                lines.append(f"maker vs blind intended_shift agreement {same}/{len(keys)} ({pct:.0%}) {'PASS' if pct >= AGREEMENT_MIN else 'FAIL'}")
+                if pct < AGREEMENT_MIN:
+                    errors.append(f"maker vs blind intended_shift agreement {same}/{len(keys)} ({pct:.0%}), needs at least 80%")
+    sa = blind.get("standalone_read")
+    if sa is None and isinstance(record, dict):
+        sa = record.get("standalone_read")
+    if isinstance(sa, list):
+        for item in sa:
+            if not isinstance(item, dict):
+                continue
+            n = item.get("id")
+            shifted = rec_only = 0
+            missing = []
+            for reader in _reader_list(item):
+                if not isinstance(reader, dict):
+                    continue
+                kind = classify_reaction(reader)
+                if kind is None or kind == "invalid":
+                    missing.append(reader_id_of(reader) or "?")
+                elif kind == "intended_shift":
+                    shifted += 1
+                elif kind == "recognition_only":
+                    rec_only += 1
+            if missing:
+                errors.append(f"stimulus {n}: REACTION_TYPE_MISSING: standalone read reader(s) {', '.join(missing)} lack a valid reaction_type")
+            if isinstance(n, int):
+                lines.append(f"stimulus {n}: standalone intended_shift {shifted}/10, recognition_only {rec_only}/10")
+                if shifted < floor:
+                    errors.append(f"stimulus {n}: STANDALONE_READ_FAILED: standalone intended_shift {shifted}/10, needs at least {floor}/10")
+                    if n >= 2 and rec_only and shifted + rec_only >= floor:
+                        errors.append(f"stimulus {n}: RECOGNITION_ONLY_NOT_SHIFT: standalone recognition_only never counts toward the floor for boxes 2 to 7")
+    return errors
+
+
+def documented_paraphrases(n, sources, errors):
+    """v0.2.31: a deliberate paraphrase is accepted only with its upstream source recorded."""
+    ok = set()
+    for src in sources:
+        if not isinstance(src, dict) or not isinstance(src.get("deliberate_paraphrase"), list):
+            continue
+        for i, entry in enumerate(src["deliberate_paraphrase"], 1):
+            if not isinstance(entry, dict):
+                errors.append(f"stimulus {n}: DELIBERATE_PARAPHRASE_UNDOCUMENTED [backstop]: deliberate_paraphrase entry {i} ({entry!r}) must record term, source_record, lock_version or lock_date, and source_text")
+                continue
+            term = entry.get("term")
+            missing = []
+            if not _documented(term):
+                missing.append("term")
+            if not (_documented(entry.get("source_record")) or _documented(entry.get("source_file")) or _documented(entry.get("source_id"))):
+                missing.append("source_record")
+            if not (_documented(entry.get("lock_version")) or _documented(entry.get("lock_date")) or _documented(entry.get("version")) or _documented(entry.get("date"))):
+                missing.append("lock_version or lock_date")
+            st = entry.get("source_text")
+            if not _documented(st):
+                missing.append("source_text")
+            elif _documented(term) and not _contains_term(st, term.strip()) and term.strip() not in st:
+                missing.append("source_text citing the term")
+            if missing:
+                errors.append(f"stimulus {n}: DELIBERATE_PARAPHRASE_UNDOCUMENTED [backstop]: deliberate_paraphrase entry {i} is missing: {', '.join(missing)}")
+            else:
+                ok.add(term.strip())
+    return ok
 
 
 def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None, brand_terms=None):
@@ -580,10 +1050,7 @@ def check_voc_and_lexicon(record, sheet, voc, lines, key_terms=None, brand_terms
 
         # Lexicon backstop (Rule 2)
         text = (ritem.get("stimulus") if ritem else None) or (sitem.get("stimulus") if sitem else None)
-        paraphrases = set()
-        for src in (ritem, sitem):
-            if isinstance(src, dict) and isinstance(src.get("deliberate_paraphrase"), list):
-                paraphrases.update(str(x).strip() for x in src["deliberate_paraphrase"] if filled(x))
+        paraphrases = documented_paraphrases(n, (ritem, sitem), errors)
         if isinstance(text, str) and text.strip() and all_quotes:
             lex_text = text
             if n == FINAL_CTA_BOX:
@@ -1109,7 +1576,7 @@ def check_adjacent_phrase_reuse(texts, jp_min=JP_PHRASE_MIN_CHARS, en_min=EN_PHR
     return errors
 
 
-def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=None, transitions=None, candidates=None):
+def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=None, transitions=None, candidates=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None):
     """Rule 5 (v0.2.30): validate a standalone blind pretest JSON file without requiring the full maker record."""
     errors, lines = [], []
     if not isinstance(data, dict):
@@ -1171,13 +1638,34 @@ def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=
     # Optional Rule 1 check when --candidates is supplied
     if candidates is not None:
         errors.extend(check_candidate_tournament({"blind_reaction_pretest": blind}, None, candidates, None, lines))
+    # v0.2.31: intended-shift scoring, event form of the blind boxes, required evidence
+    errors.extend(check_intended_shift({"blind_reaction_pretest": blind, "standalone_read": data.get("standalone_read")}, lines, floor, blind_override=blind))
+    policy, policy_errors = load_form_policy(form_policy if form_policy is not None else data.get("form_policy"))
+    errors.extend(policy_errors)
+    blind_sheet = {"stimuli": []}
+    src_items = blind.get("busy_one_read") if isinstance(blind.get("busy_one_read"), list) else []
+    for item in src_items:
+        if isinstance(item, dict):
+            blind_sheet["stimuli"].append(item)
+    synth_record = {"stimuli": blind_sheet["stimuli"], "blind_reaction_pretest": blind}
+    if any(isinstance(x, dict) and x.get("stimulus") for x in blind_sheet["stimuli"]):
+        texts = []
+        for n in range(1, 8):
+            it = next((x for x in blind_sheet["stimuli"] if isinstance(x, dict) and x.get("id") == n), {})
+            texts.append(it.get("stimulus") or "")
+        forms = box_forms(synth_record, None, policy)
+        errors.extend(narration_for_forms(texts, forms))
+        errors.extend(check_event_forms(synth_record, None, lines, policy=policy, claim_patterns=claim_patterns, company_patterns=company_patterns))
+    errors.extend(check_required_evidence(synth_record, None, transitions, lines, solo_patterns=solo_patterns))
     return errors, lines
 
 
-def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None):
+def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reaction_panel_bytes=None, lock=None, prior_record=None, key_terms=None, candidates=None, selection=None, transitions=None, narration_patterns=None, jp_phrase_min=JP_PHRASE_MIN_CHARS, en_phrase_min=EN_PHRASE_MIN_WORDS, brand_terms=None, form_policy=None, claim_patterns=None, company_patterns=None, solo_patterns=None):
     errors, lines = [], []
     if not isinstance(record, dict):
         return ["record must be a JSON object"], lines
+    policy, policy_errors = load_form_policy(form_policy if form_policy is not None else (record.get("form_policy") if isinstance(record, dict) else None))
+    errors.extend(policy_errors)
     # Rules 1 & 2 (v0.2.29): VOC file >= 30 rows, per-box voc_refs, and customer-language lexicon backstop BEFORE scoring
     errors.extend(check_voc_and_lexicon(record, sheet, voc, lines, key_terms=key_terms, brand_terms=brand_terms))
     # Rules 3 & 5 lock checks: locked 10-reader screened reaction panel + SHA-256 + locked reaction floor
@@ -1411,8 +1899,12 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
         ri = next((x for x in rec_items_for_lint if isinstance(x, dict) and x.get("id") == n), None)
         si = sheet_items_for_lint[n - 1] if len(sheet_items_for_lint) >= n and isinstance(sheet_items_for_lint[n - 1], dict) else None
         stim_texts.append((ri.get("stimulus") if ri else None) or (si.get("stimulus") if si else None) or "")
-    errors.extend(check_statement_form_narration(stim_texts, narration_patterns=narration_patterns))
+    forms = box_forms(record, sheet, policy)
+    errors.extend(narration_for_forms(stim_texts, forms, narration_patterns=narration_patterns))
     errors.extend(check_statement_declarations(record, sheet, candidates=candidates))
+    errors.extend(check_event_forms(record, sheet, lines, policy=policy, claim_patterns=claim_patterns, company_patterns=company_patterns, candidates=candidates))
+    errors.extend(check_required_evidence(record, sheet, transitions, lines, solo_patterns=solo_patterns))
+    errors.extend(check_intended_shift(record, lines, locked_floor))
     errors.extend(check_adjacent_phrase_reuse(stim_texts, jp_min=jp_phrase_min, en_min=en_phrase_min))
     errors.extend(check_blind_reaction(record, lines, reaction_floor=locked_floor, transitions=transitions))
     errors.extend(check_standalone_read(record, rp_info, locked_floor, lines))
@@ -1680,19 +2172,37 @@ def main(argv):
         bad = 0
         if isinstance(data, dict):
             for key in ("statement_form", "stimulus_form", "writing_form", "writing_method"):
-                if key in data and data.get(key) != CHECKABLE_STATEMENT:
-                    print(f"STIMULUS_NARRATION [backstop]: {key} declares {data.get(key)!r}; only checkable_statement is accepted")
+                if key in data and data.get(key) not in KNOWN_FORMS:
+                    print(f"STIMULUS_NARRATION [backstop]: {key} declares {data.get(key)!r}; only checkable_statement or witnessed_event is accepted")
                     bad += 1
+        policy, policy_errors = load_form_policy(data.get("form_policy") if isinstance(data, dict) else None)
+        for e in policy_errors:
+            print(e)
+            bad += 1
+        norm_items = []
         for i, item in enumerate(items, 1):
-            text = item.get("stimulus") if isinstance(item, dict) else item
+            if isinstance(item, dict):
+                d = dict(item)
+                if not isinstance(d.get("id"), int):
+                    d["id"] = i
+                norm_items.append(d)
+            else:
+                norm_items.append({"id": i, "stimulus": item})
+        synth = {"stimuli": norm_items}
+        forms = box_forms(synth, None, policy)
+        extra = check_event_forms(synth, None, [], policy=policy)
+        for i, item in enumerate(norm_items, 1):
+            n = item.get("id") if item.get("id") in range(1, 8) else i
+            text = item.get("stimulus")
             problems = stimulus_form_errors(text)
             if isinstance(text, str) and text.strip():
-                problems = problems + [x.split(": ", 1)[1] for x in check_statement_form_narration([text])]
-            problems = problems + [x.split(": ", 1)[1] for x in declaration_errors(i, [item])]
+                problems = problems + [x.split(": ", 1)[1] for x in narration_for_forms([""] * (n - 1) + [text], {n: forms.get(n)})]
+            problems = problems + [x.split(": ", 1)[1] for x in declaration_errors(n, [item])]
+            problems = problems + [x.split(": ", 1)[1] for x in extra if x.startswith(f"stimulus {n}:")]
             flag = capability_ending(text, patterns) if isinstance(text, str) else None
-            if flag:
+            if flag and forms.get(n) != WITNESSED_EVENT:
                 problems = problems + [f"capability-ending backstop: final clause ends with {flag}"]
-            print(f"stimulus {i}: form " + ("PASS" if not problems else "FAIL"))
+            print(f"stimulus {n}: form " + ("PASS" if not problems else "FAIL"))
             for problem in problems:
                 print(f"  {problem}")
             bad += bool(problems)
@@ -1731,6 +2241,10 @@ def main(argv):
         jp_min_str = pop_opt("--phrase-min-jp")
         en_min_str = pop_opt("--phrase-min-en")
         brand_terms_path = pop_opt("--brand-terms")
+        form_policy_path = pop_opt("--form-policy")
+        claim_patterns_path = pop_opt("--claim-patterns")
+        company_patterns_path = pop_opt("--company-hiding-patterns")
+        solo_patterns_path = pop_opt("--solo-actor-patterns")
     except ValueError as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
@@ -1751,10 +2265,18 @@ def main(argv):
         jp_phrase_min = int(jp_min_str) if jp_min_str else JP_PHRASE_MIN_CHARS
         en_phrase_min = int(en_min_str) if en_min_str else EN_PHRASE_MIN_WORDS
         brand_terms = read_json(brand_terms_path) if brand_terms_path else None
+        form_policy = read_json(form_policy_path) if form_policy_path else None
+        claim_patterns = _pattern_list(read_json(claim_patterns_path), DEFAULT_CLAIM_PATTERNS, "claim_patterns") if claim_patterns_path else None
+        company_patterns = _pattern_list(read_json(company_patterns_path), DEFAULT_COMPANY_HIDING_PATTERNS, "company_hiding_patterns") if company_patterns_path else None
+        solo_patterns = read_json(solo_patterns_path) if solo_patterns_path else None
+        if solo_patterns is not None and isinstance(solo_patterns, dict):
+            solo_patterns = solo_patterns.get("solo_actor_patterns")
         if brand_terms_path and not isinstance(brand_terms, (list, dict)):
             raise ValueError(f"{brand_terms_path}: BRAND_TERM_EXEMPTION_INVALID: brand terms must be a JSON list")
         kw = dict(
             brand_terms=brand_terms,
+            form_policy=form_policy, claim_patterns=claim_patterns,
+            company_patterns=company_patterns, solo_patterns=solo_patterns,
             voc=voc, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes, lock=lock,
             prior_record=prior, key_terms=key_terms, candidates=candidates, selection=selection,
             transitions=transitions, narration_patterns=narration_patterns,
@@ -1768,6 +2290,8 @@ def main(argv):
             errors, lines = check_blind_only(
                 blind_data, reaction_panel=rpanel, reaction_panel_bytes=rpanel_bytes,
                 lock=lock, transitions=transitions, candidates=candidates,
+                form_policy=form_policy, claim_patterns=claim_patterns,
+                company_patterns=company_patterns, solo_patterns=solo_patterns,
             )
         elif args and args[0] == "--pair":
             if len(args) not in (3, 4):
