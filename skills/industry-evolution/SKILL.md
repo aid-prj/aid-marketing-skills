@@ -10,7 +10,7 @@ description: "Forecast how an industry's structure may change, after chapter 8 o
 - Framework ID: industry-evolution
 - Framework name: Industry Evolution (Porter)
 - Author credit: 出典：産業の進化の分析（Porter『Competitive Strategy』第8章）の方法に基づく。原典（Free Press版）を所持し、内容は原典による。
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: industry-evolution Master v1.0, settled 2026-12-21; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
