@@ -7,7 +7,7 @@ description: "Periodically (daily scan, pull-request merge trigger, or weekly de
 # Skill-to-Chain Expansion Audit (スキル追加に伴うチェーン拡張監査)
 
 ## F1 Header block
-Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded AID skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
+Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded AID skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
 Scope statement: this skill replaces judgment calls about chain expansion with a repeatable procedure. It inventories skill changes since the last audit, maps them to Japanese corporate marketer jobs-to-be-done, tests each candidate chain against strict inclusion criteria, assigns chain IDs without colliding with existing IDs, drafts router changes on a feature branch, and reports the result. It never merges to main and never edits the router on main directly. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
