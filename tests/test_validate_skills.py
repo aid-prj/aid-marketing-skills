@@ -176,5 +176,43 @@ class Validator(unittest.TestCase):
         self.assertEqual(p.returncode, 2)
 
 
+class BrandBoundary(unittest.TestCase):
+    def setUp(self):
+        self.r = Repo()
+        self.r.add("good-skill", skill("good-skill"))
+
+    def test_off_by_default(self):
+        self.r.file("skills/good-skill/notes.md", "Made by " + "A" + "ID" + ".\n")
+        code, out = self.r.run()
+        self.assertNotIn("E-BRAND", out)
+
+    def test_bare_name_is_an_error_once_per_file(self):
+        b = "A" + "ID"
+        self.r.file("skills/good-skill/notes.md", f"[{b}] choice\nCredit: {b}\n")
+        self.r.file("LICENSE", "Copyright (c) 2026 " + b + " Project\n")
+        code, out = self.r.run("--brand-boundary")
+        self.assertEqual(code, 1, out)
+        self.assertEqual(out.count("E-BRAND"), 2, out)
+
+    def test_lowercase_repository_name_is_not_flagged(self):
+        self.r.file("skills/good-skill/notes.md", "See aid-prj/aid-marketing-skills and MAID and AIDs.\n")
+        code, out = self.r.run("--brand-boundary")
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("E-BRAND", out)
+
+    def test_known_file_stays_known_after_partial_cleanup(self):
+        b = "A" + "ID"
+        p = "skills/good-skill/notes.md"
+        self.r.file(p, f"{b}\n{b}\n")
+        base = os.path.join(self.r.root, "baseline.json")
+        self.r.run("--brand-boundary", "--write-baseline", base)
+        self.r.file(p, f"{b}\n")
+        code, out = self.r.run("--brand-boundary", "--baseline", base)
+        self.assertEqual(code, 0, out)
+        self.r.file("README.md", b + "\n")
+        code, out = self.r.run("--brand-boundary", "--baseline", base)
+        self.assertEqual(code, 1, out)
+
+
 if __name__ == "__main__":
     unittest.main()
