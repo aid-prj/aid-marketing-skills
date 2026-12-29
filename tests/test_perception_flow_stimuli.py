@@ -47,6 +47,8 @@ def record(role="maker", judgments=None):
                 "judgment": judgment,
                 "pass": judgment == "reached",
                 "evidence": "the longer stopping distance",
+                "understood": True,
+                "restatement": "The rider braked hard and the bike took longer to stop.",
             })
         items.append({
             "id": n,
@@ -224,3 +226,64 @@ class StimulusReadAloudTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+V17_REJECTED = [
+    "会議前に企画案だけを頼んだあと、返ってきた案が課題とずれていたので、頼み始めの順番ではなかったかと疑っている。",
+    "同じ担当者と相談で、先に答えを求めた案は的がずれ、先に課題を確かめた案は会議で使えた。",
+    "社名も業界名も外した相談でも、返ってきたのは案ではなく、何を解決したいのかを確かめる問いである。",
+    "売上の相談で、案より先に何を解決したいかと聞かれ、答える中で問題は新規ではなく既存客の離れだと分かった。",
+    "返ってきたメモは根拠と不明点に分かれており、いつもなら何度も直す所を、ほとんど直さずに会議へ出せている。",
+    "翌月の売上報告でも、その次の販促計画でも、同じ依頼文のまま使えたので、毎回作り直さなくてよい。",
+    "同僚がまた案を直しているのを見て、自分が使った依頼文を渡すと、同僚も課題を先に確かめてから案を受け取っている。",
+]
+
+MESSAGE_FORM = [
+    "企画案だけを頼むと、課題とずれた案が返りませんか。",
+    "同じ相談でも、先に課題を確かめると、会議で使える案になります。",
+]
+
+
+class StimulusFormTest(unittest.TestCase):
+    def test_rejected_v17_boxes_fail_form(self):
+        for i, text in enumerate(V17_REJECTED, 1):
+            with self.subTest(box=i):
+                self.assertTrue(mod.stimulus_form_errors(text), text)
+
+    def test_message_form_passes(self):
+        for text in MESSAGE_FORM:
+            with self.subTest(text=text):
+                self.assertEqual(mod.stimulus_form_errors(text), [])
+
+    def test_first_person_fails(self):
+        self.assertTrue(any("first-person" in e for e in mod.stimulus_form_errors("私は企画案を頼みましたか。")))
+
+    def test_inner_state_fails(self):
+        self.assertTrue(any("inner-state" in e for e in mod.stimulus_form_errors("課題のずれに気づいたはずです。")))
+
+    def test_long_sentence_fails(self):
+        text = "あ" * 41 + "。"
+        self.assertTrue(any("over 40" in e for e in mod.stimulus_form_errors(text)))
+
+    def test_record_fails_when_stimulus_is_narration(self):
+        r, s = record()
+        r["stimuli"][0]["stimulus"] = V17_REJECTED[0]
+        s["stimuli"][0]["stimulus"] = V17_REJECTED[0]
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("form:" in e for e in errors))
+
+    def test_missing_first_read_fails(self):
+        r, s = record()
+        for item in r["stimuli"]:
+            for resp in item["responses"]:
+                resp.pop("understood", None)
+                resp.pop("restatement", None)
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("first-read comprehension" in e for e in errors))
+
+    def test_low_first_read_fails(self):
+        r, s = record()
+        for resp in r["stimuli"][2]["responses"][:3]:
+            resp["understood"] = False
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 3: first-read comprehension 7/10" in e for e in errors))

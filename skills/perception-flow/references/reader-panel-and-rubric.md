@@ -111,6 +111,22 @@ Every box must meet all three floors:
 2. Whole panel: at least 6 of 10 reached, and at least 7 of 10 reached or softened.
 3. Named skeptics: at least 2 of 5 reached or softened.
 
+
+## Primary test: the shift, and first-read comprehension
+
+The stimulus objective is a statement that creates the desired perception shift in the reader's mind. The primary test is therefore outcome-based.
+
+After one read of the box, ask two things of each simulated reader:
+
+1. Does the reader's perception move from this box's before state to its after state? Judge this with the 4-state rubric and the calibrated floors.
+2. Can the reader restate the statement? Record the restatement and understood true or false. understood is true only when the restatement matches what the statement says.
+
+Every box needs at least 8 of 10 readers with understood true, in addition to the calibrated floors. A box that is not understood on first read does not pass, because a shift that needs re-reading does not happen.
+
+Secondary mechanical backstop: the form check refuses first-person markers, inner-state markers, a sentence-final narration ending, a sentence over 40 characters, or three or more commas in one sentence. It is a screen for narration and for wording that is hard to take in on one read. It is not the primary test. A form pass does not prove the shift, and the outcome test decides.
+
+    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --form SHEET-DATA.json
+
 ## Sequence coverage
 
 Across the seven boxes, every named skeptic must meet at least one of two alternatives, and the designed-stage requirement applies to both: (1) reach at least 1 box, where at least one of the reached boxes is a stage designed to answer that objection, or (2) reach or soften at least 3 boxes, where at least one of those reached or softened boxes is a stage designed to answer that objection.
