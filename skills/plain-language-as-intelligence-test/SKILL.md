@@ -6,17 +6,6 @@ description: "Tests whether a claim, strategy, plan, or explanation can be said 
 
 # Plain Language as Intelligence Test
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The claim, strategy, plan, or explanation to test, and the language.
-
-**Outputs**
-- A plain-language rewrite, or a return upstream if the thinking is unfinished.
-
-**Failure behaviour**
-- If required inputs are missing, hold. Do not simplify away the insight.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Text Under Review (required):** the full text, with its source, version or date, and the deliverable it belongs to. If missing, stop.

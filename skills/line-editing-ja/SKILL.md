@@ -6,17 +6,6 @@ description: "Line-edit native Japanese drafts for Japanese corporate readers wi
 
 # Line Editing (Native Japanese Prose Quality Pack)
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The Japanese draft, the reader, and the prose quality rules of this skill.
-
-**Outputs**
-- An edited draft that keeps the meaning, with what changed.
-
-**Failure behaviour**
-- If the draft or reader is missing, stop and say so. Do not change the meaning or add claims.
-
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Field 1. Edit Lock, Use-Case Mode, and Surface Contract:

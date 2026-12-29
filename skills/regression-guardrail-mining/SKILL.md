@@ -6,17 +6,6 @@ description: "Turns past rejected drafts, failed quality runs, and review findin
 
 # Regression Guardrail Mining
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- Past rejected drafts, failed quality runs, or review findings.
-
-**Outputs**
-- Proposed checks, each accepted only after it fails on the defect and passes on a corrected example, plus coverage against the target.
-
-**Failure behaviour**
-- If past defect records are missing, hold.
-
 ## F1 Header block
 Skill slug: regression-guardrail-mining | Skill: Regression Guardrail Mining | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic), with an optional Layer 1 brand-agnostic marketing defect catalog in the appendix | Scope: converting an archive of past rejected drafts, failed quality runs, reader or reviewer findings, and incident notes, in any domain, into verified deterministic guardrails and a tracked coverage ledger.
 Scope statement: this skill produces only the Regression Guardrail Mining Report and Defect-to-Guardrail Ledger at F3. It solves one problem: the same defects return across deliverables because each fix stays on the one draft that was rejected. It clusters repeat defects by root cause, proposes the simplest check for each unguarded cluster, and counts a check as a guardrail only after it has been observed failing on the real defect. It does not fix individual drafts, does not publish checks, and does not decide skill prose pruning (that is `skill-prose-ablation-and-determinism-audit`). Every project, brand, or domain specific enters only through explicit generic input slots: Defect Ledger / Review Archive, Current Guardrail Inventory, Coverage Target Bar, Workflow Stage Map, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.

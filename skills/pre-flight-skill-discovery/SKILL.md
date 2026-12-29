@@ -6,17 +6,6 @@ description: "Scans existing skills and templates before building, revising, or 
 
 # Pre-Flight Skill Discovery
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The deliverable objective, and the available skill and template libraries.
-
-**Outputs**
-- An execution manifest of skills, templates, and gates, with reasons for excluded matches.
-
-**Failure behaviour**
-- If required inputs are missing, hold. Do not propose a new skill before checking for duplicates.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Request (required):** the deliverable, revision, delegation, or new skill or rule proposal, quoted as supplied, with its requester and date. If missing, stop.

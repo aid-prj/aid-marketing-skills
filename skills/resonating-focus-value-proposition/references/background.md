@@ -1,0 +1,6 @@
+## F2 Source pin and evidence discipline
+
+- Pinned source: the Master above. Its source layer is Anderson, Narus and van Rossum (2006), the article body held as primary at printed pp. 91-99 in two copies (main copy and reprint R0603F copy); every locator names its pagination system. The printed p. 90 summary page is not held as primary: its verbatim wording is never quoted, and its substance, where used, is marked [secondary] (PubMed/HBR Store record). The Further Reading list is quoted only from the reprint copy and cited as the reprint copy's Further Reading page, never as journal p. 149.
+- Evidence labels: [A] the pinned article; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] a local design choice.
+- Every sourced rule carries its locator (printed page). Evidence absent from the case facts or the Master is written "未評価" (not assessed) or "未確認" (unconfirmed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
+- Status discipline: the article is management-practice research with selected best-practice cases, not a randomised general performance law (Master Part A, Part 0). Its 2006 case figures are historical attributed accounts, never current company claims, and never upgraded to verified realised savings.

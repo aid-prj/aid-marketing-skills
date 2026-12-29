@@ -1,0 +1,4 @@
+## F2 Source pin and evidence discipline
+- Pin: held primary, Coca-Cola Hellenic Bottling Company, 2011 Annual Report, quotes Q1 to Q3 only, locators in the lane source gate record. Secondary record S-A to S-G for the grid method and working rules, paraphrase level, every element marked SECONDARY.
+- Evidence labels: [A] verified author statement from the held primary, [C] source case, [P] named secondary material, [I] interpretation, [Local] constructed safeguard. Every sourced rule carries its locator in the Master.
+- Absent evidence is written "not supplied", never filled in. Variants V1 (Package and Price order) and V2 (one secondary expansion without Occasion) stay variants. No sales, share, or profit result for a case is ever promised. The RGM Academy simulator figures are never used. No wording from any secondary source is ever presented as a quote.

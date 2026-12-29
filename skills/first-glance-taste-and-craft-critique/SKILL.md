@@ -6,17 +6,6 @@ description: "Inspects a rendered visual, slide, diagram, chart, or long-form de
 
 # First-Glance Taste and Craft Critique
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The rendered artifact, and the reader it is for.
-
-**Outputs**
-- A pass, or a fail that sends the artifact back to be rebuilt.
-
-**Failure behaviour**
-- If the artifact was not rendered, do not pass it. Anything short of a clear yes fails.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Rendered Artifact (required):** the actual rendered output as its audience will see it, such as image exports of slides, diagrams, or charts, or the rendered page of a long-form document, with its version or date. Source files, markup, or check exit codes alone do not satisfy this input. If missing, stop.
