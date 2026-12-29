@@ -14,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - FW ID: this skill
 - Framework name: Weekly Creative Review & 8-Dimension Winner/Loser Teardown Loop. Japanese working name: 毎週の広告・投稿ふり返り（8つの物差し）.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT.
+- Skill version: v1.0.2 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given the ads and posts one shop ran in one week, hold the source's fixed weekly review over every piece, winners first and then losers, score each piece on the source's eight dimensions, extract the "why", and produce the review record of F3, ending in the brief for next week's iterations.

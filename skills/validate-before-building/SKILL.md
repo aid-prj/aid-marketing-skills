@@ -14,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - FW ID: this skill
 - Framework name: Validate Before Building (Sell via PDF, Test via Landing Page). Japanese working name: 作る前に売って確かめる（PDFで売り、LPで測る）.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.0 (2026-12-28); supersedes v0.1 DRAFT.
+- Skill version: v1.0.2 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer a reader is about to build a product, service system, or shop setup around, run the source's two validation moves in the source's order (sell the offer as a simple PDF proposal to real prospects; put up a simple landing page and measure genuine inquiry and sign-up demand), and produce the run record of F3, so the build decision rests on measured willingness to buy.
