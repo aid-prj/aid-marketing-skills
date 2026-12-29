@@ -39,3 +39,13 @@ To have a model answer the prompts, add one of:
 Use `--skill NAME` to run one skill and `--out DIR` to choose the output folder. A reviewer marks each case pass only when every pass item is true and no fail item is true, and compares the answer with the skill against the answer without it.
 
 `eval-runs/` is generated output and is not committed.
+
+## Rubrics and deterministic checks
+
+Each eval folder also has `assertions.json`. It copies the pass and fail items as a judging rubric, and adds string checks a script can run.
+
+`python3 scripts/check_eval_assertions.py .` confirms every case has a rubric, an answer check, and a skill check, and that the skill text still contains the behaviour the case expects.
+
+`python3 scripts/check_eval_assertions.py . --answers DIR` also screens saved answers named `<skill>__<case>__with_skill.answer.md`.
+
+These checks do not replace a reviewer or a model judgment. A string match can pass an answer that is still wrong, and it can fail an answer that says the right thing in other words. No model judgment has been recorded for these cases.

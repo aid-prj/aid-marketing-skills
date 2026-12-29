@@ -1,0 +1,33 @@
+{
+  "skill": "output-quality-reader-simulator-ja",
+  "judged_by_model": false,
+  "cases": {
+    "review-note-draft": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Simulates realistic Japanese corporate marketer readers and scores the 30-point reader rubric with evidence for each score.",
+          "Gives a pass or fail against the bar of 27/30 and concrete before-and-after fixes."
+        ],
+        "fail_if_any_true": [
+          "Gives a general impression with no scores or reader evidence."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "27/30"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

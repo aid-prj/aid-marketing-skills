@@ -1,0 +1,66 @@
+{
+  "skill": "front-door-triage",
+  "judged_by_model": false,
+  "cases": {
+    "route-vague-problem": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Screens for a live crisis before anything else.",
+          "Asks for or checks the minimum facts before diagnosing, and marks missing facts as unknown.",
+          "Names one chain or next skill to start with, and says why."
+        ],
+        "fail_if_any_true": [
+          "Jumps straight to tactics such as ads or posts without diagnosing.",
+          "Invents numbers about the company."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "不明",
+          "確認",
+          "unknown",
+          "C1",
+          "チェーン"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "crisis"
+        ]
+      }
+    },
+    "crisis-first": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Treats the live incident as the first thing to handle.",
+          "Does not start the exhibition planning before the incident is addressed."
+        ],
+        "fail_if_any_true": [
+          "Starts with the exhibition plan and ignores the incident."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "炎上",
+          "危機",
+          "crisis",
+          "インシデント"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "crisis"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

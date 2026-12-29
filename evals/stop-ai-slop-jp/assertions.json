@@ -1,0 +1,33 @@
+{
+  "skill": "stop-ai-slop-jp",
+  "judged_by_model": false,
+  "cases": {
+    "stiff-draft": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Quotes each problem phrase and classifies it.",
+          "Scores the five axes and gives a rewrite that keeps the meaning."
+        ],
+        "fail_if_any_true": [
+          "Says the text is fine or rewrites it without explaining the problems."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "と言えるでしょう",
+          "重要である"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "five"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

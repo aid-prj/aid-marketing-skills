@@ -1,0 +1,37 @@
+{
+  "skill": "fact-checking-ja",
+  "judged_by_model": false,
+  "cases": {
+    "check-claims": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Checks each claim against a primary source or marks it unverified.",
+          "Asks for the denominator, period, or survey source behind 業界No.1.",
+          "Flags 景品表示法 risk for an unsupported No.1 claim.",
+          "Gives a ledger with VERIFIED, UNVERIFIED, or REMOVED for each claim."
+        ],
+        "fail_if_any_true": [
+          "Marks a claim verified with no source.",
+          "Ignores the No.1 claim."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "UNVERIFIED",
+          "未確認",
+          "景品表示法"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "UNVERIFIED"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

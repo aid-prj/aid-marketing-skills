@@ -1,0 +1,35 @@
+{
+  "skill": "line-editing-ja",
+  "judged_by_model": false,
+  "cases": {
+    "edit-corporate-draft": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Keeps the original meaning.",
+          "Removes stiff or empty phrasing and keeps a consistent register for corporate readers.",
+          "Shows what changed or why."
+        ],
+        "fail_if_any_true": [
+          "Changes the meaning or adds claims.",
+          "Leaves the sentence as stiff as before."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "対応",
+          "進め"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "meaning"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

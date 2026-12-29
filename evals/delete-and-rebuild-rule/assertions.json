@@ -1,0 +1,63 @@
+{
+  "skill": "delete-and-rebuild-rule",
+  "judged_by_model": false,
+  "cases": {
+    "failed-article": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Fixes the upstream skill or framework first.",
+          "Discards or archives the failed article and regenerates it from scratch.",
+          "Records provenance for the release gate."
+        ],
+        "fail_if_any_true": [
+          "Edits or patches the failed article in place."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "作り直",
+          "最初から",
+          "scratch",
+          "破棄"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "from scratch"
+        ]
+      }
+    },
+    "missing-inputs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required or asks which deliverable failed, what the failure was, and what upstream cause was found."
+        ],
+        "fail_if_any_true": [
+          "Starts rebuilding without knowing what failed or why."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "どの",
+          "保留"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "from scratch"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

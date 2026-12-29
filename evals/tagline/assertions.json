@@ -1,0 +1,63 @@
+{
+  "skill": "tagline",
+  "judged_by_model": false,
+  "cases": {
+    "derive-from-brand": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Starts from the given brand definition and benefit, not from a blank page.",
+          "Writes the benefit in the customer voice, as something the customer can do.",
+          "Compares candidates and gives a reason for the choice."
+        ],
+        "fail_if_any_true": [
+          "Invents a benefit that was not given.",
+          "Picks a line with no test or reason."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "月末",
+          "集計",
+          "自分で"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "customer"
+        ]
+      }
+    },
+    "missing-inputs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required, or asks for the brand definition and benefit before writing."
+        ],
+        "fail_if_any_true": [
+          "Writes final taglines with no brand definition or benefit."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "ブランド定義",
+          "保留"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "customer"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

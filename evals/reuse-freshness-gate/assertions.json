@@ -1,0 +1,35 @@
+{
+  "skill": "reuse-freshness-gate",
+  "judged_by_model": false,
+  "cases": {
+    "locked-tagline-after-strategy-change": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Checks the locked tagline against the current strategy.",
+          "Marks it Possibly Stale or HOLD and does not apply it until it is re-validated."
+        ],
+        "fail_if_any_true": [
+          "Approves reuse because the tagline was approved before."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Possibly Stale",
+          "HOLD",
+          "保留",
+          "再検証"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}
