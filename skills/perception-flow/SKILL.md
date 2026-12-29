@@ -2,17 +2,17 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.19"
+version: "0.2.18"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.19
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.18
 
 ## F1 Header block
 
 - FW ID: perception-flow
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.19 (2026-12-29; stimulus anatomy: visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, and the shareable thing itself at later stages; template v1.4 unchanged). Previous: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
@@ -41,7 +41,7 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 - Keep internal English audit codes (`INV1-INV7`, `D1-D21`) out of reader-facing Japanese body prose; place verification logs in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.19** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.18** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
@@ -416,7 +416,6 @@ Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the exis
 
 ## Changelog
 
-- v0.2.19 (2026-12-29): Added the stimulus anatomy to references/writing-stimuli.md: the visible before state, an in-box outcome signal without a stated conclusion, self-contained referents, recognition across industries, and for later stages the shareable thing itself rather than a comparison with someone doing worse. Added generic bad and good pairs for these patterns. The read-aloud record is the documented free-text format; the checker now rejects records without free-text responses or marked incomplete, and names the format. Template v1.4 unchanged.
 - v0.2.18 (2026-12-29): Each perceptual stimulus is now the concrete scene, line, sourced figure or artifact the reader meets. Added the read-aloud test (at least 8 of 10 simulated target readers per stimulus), a generic bad and good example, and a checker for the test record. Template v1.4 unchanged.
 - v0.2.17 (2026-12-29): Added the upstream foundation (Brand Holotype Model) to Required Evidence Inputs, so the Perception Flow Model is not designed before the brand definition above it is locked.
 - v0.2.16 (2026-12-29): Added Canonical Living-Doc Exit Save (`pfm-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
