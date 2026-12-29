@@ -1,5 +1,6 @@
 ---
 name: discovery-interview
+version: "0.1.0"
 legacy_id: SK-B04
 description: "Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job."
 ---
@@ -7,7 +8,7 @@ description: "Prepare and record a first conversation with a client: opening, qu
 # Discovery Interviews (Asking the Right Questions)
 
 ## F1 Header block
-FW ID: this skill | Framework: Discovery interviews (asking the right questions) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Discovery interviews (asking the right questions) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field discovery interview output at F3 (opening contract, question set, record of what was said, coverage and gaps, follow-up and repair, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-gathering steps. Boundaries: discovery-interview Little-Data Intake owns the intake form and its ENOUGH / TOO THIN verdicts; this skill owns the live question craft that feeds it and never fills the form or gives its verdict. this skill Interview pieces turns an exchange into a publishable piece; this skill's records are working intake, not pieces, and are never written to be published. The flagship (P1) will call skills like this one; this skill is standalone and is not the flagship. This skill never plants an answer in a question, never fills an unanswered question, and does not publish anything.
 
 ## F2 Source pin

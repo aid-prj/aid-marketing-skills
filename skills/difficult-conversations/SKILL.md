@@ -1,5 +1,6 @@
 ---
 name: difficult-conversations
+version: "0.1.0"
 legacy_id: SK-B20
 description: "Give bad news early and plainly, with facts, effect and options. Use for delays, price rises, refusals or endings. If you made the mistake, use SK-B37; if the customer complains, use SK-B21."
 ---
@@ -7,7 +8,7 @@ description: "Give bad news early and plainly, with facts, effect and options. U
 # Difficult Conversations and Bad News
 
 ## F1 Header block
-FW ID: SK-B20 | Framework: Difficult conversations and bad news | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B20 Master v1.1 (2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B20 | Framework: Difficult conversations and bad news | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B20 Master v1.1 (2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field conversation record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking, recording, and evidence-gathering steps. Boundaries on the face of this skill: SK-B37 Error recovery and apology (passed) owns error recovery and apology after AID's own mistake; this skill structures only the conversation that carries facts that are not an apology matter. SK-B21 Complaint handling and de-escalation is a separate catalogue line (not yet built) and owns the complainant's complaint process. SK-B05 Respecting people's time (passed) binds in full: time stated honestly, never understated, no urgency manufactured. SK-B02 Safety, honesty and AI disclosure (passed) binds in full: no claim beyond its record.
 
 ## F2 Source pin
