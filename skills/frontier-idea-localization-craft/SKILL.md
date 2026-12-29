@@ -1,7 +1,7 @@
 ---
 name: frontier-idea-localization-craft
 version: "1.0.0"
-description: "Layer 1 brand-agnostic localization craft skill that turns a diagnosed understanding gap for a frontier idea into comprehensible, engaging local content. Called by frontier-idea-understanding-gap-bridge after that skill sources the idea and rates the local understanding gap. Builds a localization plan and per-platform drafts (short social post, long-form article, conversation post) from the reader's own weekly work scene, a tested local anchor with an explicit mapping, a real before and after output, one plain local name, honest source credit, and one starter prompt to try. Every culture, language, audience, platform, and voice specific enters through generic input slots, with a Japanese in-house corporate marketer profile as the first worked reference. Runs a cold local reader check: at least 9 of 10 simulated readers must explain the idea back in one sentence and want to try it. Returns HOLD: Research Required when required inputs are missing. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Turns a diagnosed understanding gap for a frontier idea into local content readers can follow. Use after frontier-idea-understanding-gap-bridge has rated the gap. Builds a plan and drafts from the reader's own work scene, a tested local anchor, a real before and after, and one starter prompt. A cold reader check needs at least 9 of 10 readers to explain the idea back."
 ---
 
 # Frontier Idea Localization Craft

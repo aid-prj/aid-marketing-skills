@@ -1,7 +1,7 @@
 ---
 name: insight-first-content-gate
 version: "1.0.0"
-description: "Layer 0 universal meta-process and Stage 1 of the two-step content entry pair. Runs after the Friction Seed Stage Zero skill and before any structure, outline, or visual work on long-form articles, slide decks, short social posts and threads, and carousels. Consumes the Friction Seed Record as a required input: the surviving thesis feeds the single non-obvious insight test, and the banned consensus take feeds the Opposite Test. Requires one non-obvious, evidence-backed insight in one plain sentence, a passed So What action test, and structure that only carries and proves the insight. Returns PASS or HOLD. Halts with HOLD: Research Required when the Friction Seed Record or required evidence is missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Checks that a piece has one non-obvious, evidence-backed insight before structure or outline work. Use after friction-seed-stage-zero and before outlining an article, slide deck, post, thread, or carousel. Requires a passed so-what test. Returns PASS or HOLD. Holds if the friction seed record is missing."
 ---
 
 # Insight-First Content Gate

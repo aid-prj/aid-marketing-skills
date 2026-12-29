@@ -2,7 +2,7 @@
 name: current-reality-tree
 legacy_id: SK-RP-001
 version: "1.0.1"
-description: "Find the one or two root causes behind many symptoms with Eliyahu M. Goldratt's Current Reality Tree from the Theory of Constraints Thinking Processes: list 5 to 10 concrete Undesirable Effects (UDEs), connect them with explicit If-Then sufficiency logic, find the converging branches, and isolate the root causes that drive most symptoms. Use at the start of root-problem diagnosis when several problems appear at once. First step of Stage 0 of the Root-Problem Strategy Skill Group, handing off to double-loop-learning and theory-of-constraints."
+description: "Finds the one or two root causes behind many symptoms with Goldratt's Current Reality Tree: list concrete undesirable effects, connect them with if-then logic, and isolate the causes that drive most symptoms. Use at the start of root-problem diagnosis when several problems appear at once. Hands off to double-loop-learning and theory-of-constraints."
 ---
 
 # Current Reality Tree (Theory of Constraints Thinking Processes)

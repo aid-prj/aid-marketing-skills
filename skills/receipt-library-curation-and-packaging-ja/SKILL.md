@@ -1,7 +1,7 @@
 ---
 name: receipt-library-curation-and-packaging-ja
 version: "1.0.3"
-description: "Curate, structure, and package a public Japanese B2B Proof / Receipt Library supporting dual-track proof packaging: (Track A) verifiable side-by-side plain-prompt vs. structured-skill workflow run receipts and (Track B) Customer Case Study Proof Mode using verified before/after customer evidence and reproducible method checklists, plus downloadable NDA-safe templates/sheets, a reusable blank next-time template shipped with every packaged receipt card alongside the side-by-side proof, and problem-spectrum taxonomy tags so corporate marketers find a usable receipt in under 30 seconds. Enforces verbatim evidence discipline (zero fabricated diffs or metrics) and a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+description: "Curates and packages a public Japanese B2B proof library. Use when preparing proof receipts or customer case studies. Covers side-by-side workflow receipts, verified before-and-after cases, NDA-safe templates, and tags so a marketer can find a usable receipt quickly. No fabricated differences or metrics."
 ---
 
 # Public Proof and Receipt Library Curation and Packaging (JA)

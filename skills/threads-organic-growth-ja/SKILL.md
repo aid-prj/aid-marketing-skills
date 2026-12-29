@@ -1,7 +1,7 @@
 ---
 name: threads-organic-growth-ja
 version: "1.0.3"
-description: "Layer 1 brand-agnostic domain capability for planning and gating organic Japanese Threads posts and weekly Threads slot plans. Applies Threads-native format mechanics (multi-image carousels, planned link-free multi-part threads, author replies to comments, exactly 1 native Topic Tag, and the native Text Attachment as a controlled test), a KEEP / RESHAPE / MERGE / CUT format triage that rejects verbatim cross-posts from other feeds and bare link drops, and a zero-emoji humor tie-breaker that defaults any uncertain emoji or symbol to zero. All brand specifics enter through generic slots: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, and Evidence Store. Halts with HOLD: Research Required when required inputs are missing. Produces DRAFT ONLY output. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Plans and checks organic Japanese Threads posts and weekly slot plans. Use when planning Threads posts or a weekly Threads plan. Covers carousels, link-free multi-part threads, replies, one topic tag, and a format triage that rejects verbatim cross-posts and bare link drops. Holds if required inputs are missing. Drafts only."
 ---
 
 # Threads Organic Growth (Japanese) / Threadsオーガニック成長設計（日本語）

@@ -1,7 +1,7 @@
 ---
 name: cta-achievement-reader-test
 version: "1.0.3"
-description: "Universal post-draft conversion gate. Runs 10 distinct, time-poor, skeptical variations of the Target Reader from the brand's Brand Holotype Model through a finished deliverable cold, and records a binary verdict per reader: ACHIEVED (would execute the locked Target CTA right now) or NOT_ACHIEVED (bounces, skims past, saves for later, or postpones). PASS requires at least 9 of 10 ACHIEVED (90% or more). On FAIL it outputs a Root-Cause Friction Map that traces each failure to the upstream process or skill gap and requires revision and a fresh cold re-test. Halts with HOLD: Research Required when the Target Reader or the locked Target CTA is missing. Layer 0 universal meta-process: strictly project-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Checks a finished deliverable with 10 skeptical target readers and records whether each would take the locked target action now. Use after a draft, before release. Pass needs at least 9 of 10. On failure it maps the friction to the upstream gap and requires a fresh re-test. Holds if the reader or the locked action is missing."
 ---
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)

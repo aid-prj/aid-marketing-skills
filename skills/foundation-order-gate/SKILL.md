@@ -1,7 +1,7 @@
 ---
 name: foundation-order-gate
 version: "1.1.0"
-description: "Layer 1 brand-agnostic gate that checks, before any brief, outline, or draft, that the upstream foundation exists in order: Strategy, then the Canonical Quadrant, then the Brand Holotype Model, then the Perception Flow Model, then the brief. Checks that the brief carries one objective in the STAC format defined by stac-objective-setting, tied to a Perception Flow Model stage and exactly one Target CTA, with pass criteria locked before drafting, and that scoring dimensions are written as observable reader evidence with anchored levels. Returns GO, GO with inferred objective, or HOLD: Foundation Missing, naming the missing layer and the stage that produces it. If the objective is not stated but is obvious, infers it and marks it inferred. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Checks, before any brief, outline, or draft, that the foundation exists in order: Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, then the brief. Use before starting a brief or draft. Also checks that the brief has one STAC objective tied to a Perception Flow stage and one target action. Returns GO, GO with an inferred objective, or HOLD."
 ---
 
 # Foundation Order Gate

@@ -1,7 +1,7 @@
 ---
 name: delegation-contract-enforcer
 version: "1.2.0"
-description: "Layer 0 universal meta-process that governs every handoff of work to a worker, subagent, teammate, or external agent. Requires every handoff brief to specify five parts: the objective and Target CTA, the exact SKILL.md paths to read and execute verbatim rather than hand-written summaries, the exact template paths, the mandatory quality and taste gates, and the Proof-of-Execution provenance manifest required on return. Checks the brief before dispatch, checks the returned manifest and artifact on return, and rejects and redirects any return that lacks its manifest or skipped a required skill, template, or gate. Eliminates execution drift in delegated work. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Checks every handoff to a worker, subagent, teammate, or external agent. Use before dispatch and when delegated work comes back. The brief must name the objective and target action, the exact skill and template paths, the quality gates, and the proof-of-execution record required on return. Rejects a return that lacks that record or skipped a required step."
 ---
 
 # Delegation Contract Enforcer

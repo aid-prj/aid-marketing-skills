@@ -1,7 +1,7 @@
 ---
 name: owned-media-list-hygiene-and-kill-audit-ja
 version: "1.0.2"
-description: "Run a monthly operational health, list hygiene, and rollback/kill audit for a Japanese B2B owned hub and newsletter. Reviews click-to-trial conversion (discounting false opens from privacy proxies and corporate security scanners), enforces inactive-subscriber re-engagement and pruning, audits the <= 90 min/week upkeep ceiling, tracks the 14-day second-task repeat-use rate as a first-class retention KPI, enforces the 1 writer + 1 editor + 1 reviewer per task anti-bloat chaining cap, and outputs an automatic CONTINUE / SIMPLIFY / PAUSE / ROLLBACK decision. Includes a >= 27/30 audit gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+description: "Runs a monthly health, list hygiene, and rollback audit for a Japanese B2B owned hub and newsletter. Use when reviewing owned-media performance each month. Checks conversion, inactive subscribers, upkeep time, repeat use, and review load, then returns CONTINUE, SIMPLIFY, PAUSE, or ROLLBACK."
 ---
 
 # Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)

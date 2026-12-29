@@ -1,7 +1,7 @@
 ---
 name: native-language-skill-authoring
 version: "1.0.0"
-description: "Layer 0 universal meta-process for choosing and validating the language in which a team authors, maintains, and executes reusable skill files. Runs an authoring language decision matrix (operator comprehension, domain terminology fidelity, written compactness, cross-region distribution, contributor pool, mixed-script conventions), sets native-language contract rules (ASCII keys, slugs, file names, and status tokens; rules, rubrics, and examples in the native language), requires a logged head-to-head native vs. English validation run before any language-performance advantage is claimed, and applies a quality and portability checklist with triggers for a bilingual index or translated twin. Halts with HOLD: Research Required when the target operator language or distribution scope is undefined, or when a language advantage is claimed without a head-to-head run. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Chooses and checks the language used to write and maintain reusable skill files. Use before deciding the authoring language, or when someone claims one language performs better. Sets rules for keys, slugs, and native-language rules, and requires a logged head-to-head run before a language advantage is claimed. Holds if the operator language is undefined."
 ---
 
 # Native-Language Skill Authoring

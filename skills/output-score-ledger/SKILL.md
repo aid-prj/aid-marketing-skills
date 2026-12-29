@@ -1,7 +1,7 @@
 ---
 name: output-score-ledger
 version: "1.0.2"
-description: "Layer 1 brand-agnostic living score ledger, one file per project, that records every scored creative or analytical output: date, output, chain, stage, skill versions, the objective anchor (Perception Flow Model stage, target perception change, Target CTA, declared or inferred), the score per dimension and total, the reader-test result, dimensions short of 5/5, release-floor result, and which research refresh, if any, was triggered. The release floor stays the minimum to ship; 30/30 is the target. Repeated shortfalls on the same dimension trigger research-skills-before-iterating-output for the skill behind them. A score whose objective anchor is genuinely ambiguous and cannot be reasonably inferred is marked invalid. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Keeps one score ledger per project for every scored creative or analytical output. Use when recording a score, or when checking repeated shortfalls. Records the objective anchor, dimension scores, reader-test result, release-floor result, and any research refresh. Repeated shortfalls trigger research-skills-before-iterating-output. The release floor stays the minimum to ship; 30/30 is the target."
 ---
 
 # Output Score Ledger

@@ -1,7 +1,7 @@
 ---
 name: deliverable-objective-and-cta-definition
 version: "1.0.1"
-description: "Universal pre-draft gate that runs before outlining or drafting any deliverable (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email). Locks one Deliverable Objective, exactly one Target CTA, the Value Exchange, the measurable success criterion (at least 9 of 10 ACHIEVED verdicts, 90% or more, in cta-achievement-reader-test), and the Anti-Goals, from the Target Reader in the brand's Brand Holotype Model. Halts with HOLD: Research Required when the Target Reader or business context is missing, generic, or unconfirmed. Layer 0 universal meta-process: strictly project-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Locks one objective, exactly one target action, the value exchange, the success criterion, and the anti-goals before outlining or drafting. Use before drafting an article, post, landing page, carousel, offer page, slide deck, or email. Holds if the target reader or business context is missing or unconfirmed."
 ---
 
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)

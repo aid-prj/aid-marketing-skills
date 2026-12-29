@@ -1,7 +1,7 @@
 ---
 name: root-cause-before-action
 version: "1.0.0"
-description: "Layer 0 universal meta-process triage entry step that runs whenever a flaw is flagged in a deliverable, a quality gate fails, or an agent feels the impulse to add a new rule or skill. Requires a brief, bounded, file-level diagnostic pause before any patch, then classifies the failure into exactly one primary bucket: Missing Skill, Unwired Skill, Skipped Skill, or Wrong Objective, and routes strictly to the matching remedy. Stops knee-jerk patching and duplicate rule or skill creation. Hands systemic upgrades to the feedback-to-system loop. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Pauses for a file-level diagnosis before any patch when a flaw is flagged, a quality gate fails, or someone wants to add a new rule or skill. Use when an output fails or a fix is proposed. Classifies the failure as Missing Skill, Unwired Skill, Skipped Skill, or Wrong Objective, and routes to the matching remedy."
 ---
 
 # Root Cause Before Action

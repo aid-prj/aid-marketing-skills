@@ -1,7 +1,7 @@
 ---
 name: feedback-to-system-loop
 version: "1.0.1"
-description: "Layer 0 universal meta-process that turns every piece of human feedback or output flaw into a permanent, compounding system upgrade instead of a one-off hand-patch. Captures the signal, traces root cause and underlying objective, refactors the lesson objective-first, classifies it by meta layer at the level of distribution, paves and wires it into the production chain through a feature-branch pull request, cascades the change top-down and rebuilds affected outputs, and closes only after independent verification and a ledger entry. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Turns feedback or an output flaw into a lasting system upgrade instead of a one-off patch. Use when a person reports a flaw or an output fails review. Traces the cause, rewrites the lesson around the objective, wires the fix into the chain through a pull request, rebuilds affected outputs, and closes only after independent verification."
 ---
 
 # Feedback-to-System Loop

@@ -1,7 +1,7 @@
 ---
 name: marketplace-order-intake-and-scope-guard-ja
 version: "1.0.1"
-description: "Govern pre-purchase and post-purchase buyer intake for fixed-package marketplace orders (Coconala, CrowdWorks fixed packages): build the intake questionnaires, state explicit out-of-scope guardrails (今回含まないこと), apply confidential-data and NDA handling rules that stop or escalate when a buyer submits restricted or confidential-only material, detect scope creep, and enforce revision caps. Outputs an intake questionnaire, a Go / Hold / Clarify triage verdict, and a scope-boundary notice. Drafts only; no buyer message is sent without owner approval. Strictly model-agnostic and tool-agnostic."
+description: "Handles buyer intake for fixed-package marketplace orders. Use before purchase and after an order arrives. Builds intake questions, states what is out of scope, stops or escalates confidential material, detects scope creep, and enforces revision caps. Returns Go, Hold, or Clarify. Drafts only; no buyer message is sent without owner approval."
 ---
 
 # Marketplace Order Intake and Scope Guard (JA) (マーケットプレイス受注ヒアリングとスコープ管理)

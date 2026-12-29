@@ -1,7 +1,7 @@
 ---
 name: regression-guardrail-mining
 version: "1.0.0"
-description: "Layer 0 universal meta-process that turns past rejected drafts, failed quality runs, and review findings into deterministic guardrails. Collects past defects, deduplicates symptoms, and clusters repeat defects by root cause; proposes the simplest deterministic check plus a real failing example for each unguarded cluster; accepts a check only after it is seen failing on the defect example (red) and passing on a corrected example (green), placed at the earliest stage that can catch it; and tracks past-defect guardrail coverage against a configurable Coverage Target Bar (default at least 90%). Includes an optional brand-agnostic Layer 1 marketing defect catalog. Halts with HOLD: Research Required when past defect or review records are missing. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Turns past rejected drafts, failed quality runs, and review findings into checks that catch the same defect again. Use when past failures should become guardrails. Clusters repeat defects by cause, and accepts a check only after it fails on the defect and passes on a corrected example. Holds if past defect records are missing."
 ---
 
 # Regression Guardrail Mining

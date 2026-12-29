@@ -1,7 +1,7 @@
 ---
 name: visual-copy-conciseness
 version: "1.0.2"
-description: "Layer 0 universal meta-process that maximizes comprehension-per-second inside any visual (slide, diagram, chart, carousel card, framework sheet) on desktop and at 390px phone width, by removing prose bloat from visual copy before rendering. Applies nine objective-derived principles: Load-Bearing Deletion Test, Zero Cross-Zone Repetition, Diagram Grammar Not Document Prose, Dual-Audience Split, 390px Phone Readability Proof, Aspect Ratio Follows Objective, Comprehension Floor, Heading-to-Body Contrast and Generous Whitespace, and Plain Words by Default. Authored with the objective-first method. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic."
+description: "Shortens visual copy so a slide, diagram, chart, carousel card, or framework sheet is easy to grasp on desktop and at phone width. Use before rendering a visual. Removes repeated and non-essential prose, keeps plain words, and checks phone readability. Holds if required inputs are missing."
 ---
 
 # Visual Copy Conciseness

@@ -1,7 +1,7 @@
 ---
 name: brand-safe-humor-and-meme-mechanics
 version: "1.0.0"
-description: "Layer 1 brand-agnostic domain capability for drafting short, brand-safe humor, dry-wit, meme, and 大喜利 posts for social feeds. Applies comedy craft mechanics (Benign Violation, Incongruity-Resolution, Punch-Up-Only, extreme Word Economy), a hard Never Explain the Joke gate that rejects any draft adding a moral, commentary, or explanation after the punchline, and an Evidence-Backed Emoji/Symbol Gate with a refute-on-uncertainty tie-breaker that defaults any emoji or symbol with an uncertain or unverified cohort reading to zero. All brand specifics enter through generic slots: Brand Voice & House Style, Target Audience Cohort, Platform, Punch Targets, Off-Limits List, Meme Format Library, Receipt Store, and Slot Cap. Halts with HOLD: Research Required when cohort evidence or brand voice is missing. Produces DRAFT ONLY output. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+description: "Drafts short, brand-safe humor, dry wit, meme, and 大喜利 posts for social feeds. Use when writing a joke post that must not explain itself after the punchline, and when an emoji's reading is uncertain. Holds if audience evidence or brand voice is missing. Drafts only."
 ---
 
 # Brand-Safe Humor and Meme Mechanics

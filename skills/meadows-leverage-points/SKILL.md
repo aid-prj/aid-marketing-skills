@@ -2,7 +2,7 @@
 name: meadows-leverage-points
 legacy_id: SK-RP-003
 version: "1.0.1"
-description: "Choose where to intervene in a system with Donella Meadows' Leverage Points, ranked from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information flows) to strongest (rules of the system, goals, paradigms). Use after a root cause is found, to check that the planned fix is not a weak parameter tweak when a rule, goal, or paradigm shift is needed. Third step of Stage 0 of the Root-Problem Strategy Skill Group, after current-reality-tree and double-loop-learning, and strictly before ficc-strategy-quadrant."
+description: "Chooses where to intervene in a system with Meadows' leverage points, from weak parameter tweaks to stronger changes in rules, goals, and paradigms. Use after a root cause is found, to check that the planned fix is not a weak tweak. Comes after current-reality-tree and double-loop-learning, and before ficc-strategy-quadrant."
 ---
 
 # Meadows' Leverage Points (Places to Intervene in a System)
