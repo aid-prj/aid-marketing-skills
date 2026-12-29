@@ -13,7 +13,7 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 
 - Skill ID: this skill
 - Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2.0 (2026-12-28).
 - Master equivalent: the held practitioner source pinned at F2, extended with [Local] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.

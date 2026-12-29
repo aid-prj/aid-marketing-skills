@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **P&G W
 8. 次に確かめること：Who、What、Howのうち、材料が足りない項目について、次に何を、誰が、いつまでに確かめるかを書く。
 9. 記録の項目：決めた日、決める人、Who、What、How、そろい方の確かめの結果、直した項目。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：P&Gのブランドづくりの考え方「Who, What, How」に基づく。Whoは対象となる消費者、Whatはブランドが表すものと提供する便益、Howはそれを届ける実行である。本資料はAIDが作成した。
+出典：P&Gのブランドづくりの考え方「Who, What, How」に基づく。Whoは対象となる消費者、Whatはブランドが表すものと提供する便益、Howはそれを届ける実行である。本資料はライブラリが作成した。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 

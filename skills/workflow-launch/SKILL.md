@@ -1,7 +1,7 @@
 ---
 name: workflow-launch
 legacy_id: WF-06
-description: "Step 6 of the the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
+description: "Step 6 of the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided."
 version: "0.2.4"
 ---
 
@@ -9,7 +9,7 @@ version: "0.2.4"
 
 ## F1 Header block
 
-FW ID: WF-06 | Framework: 06 Launch (the library workflow, execution step) | Author credit: the library only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.3 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
+FW ID: WF-06 | Framework: 06 Launch (the library workflow, execution step) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S, with no personal name and no internal IDs | Skill version: v0.2.3 (value fix reissue 2026-12-21) | Master: WF-06 Master v1.1 (settled 2026-12-20), basis the approved WF-06 row and its approval with amendments, both dated 2026-12-20 | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one launch pack specified at F3. The Master limits this step to preparing, checking, putting live or stopping, and recording a launch. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the approved row: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill. Nothing in this skill publishes anything in its own case runs: the cases are fictional preparation and recording exercises.
 
@@ -25,7 +25,7 @@ Absent evidence is written "not supplied" (in Japanese reader text: まだ決ま
 - Place internal English workflow verification codes in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Workflow: Launch** (`workflow-launch`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 6 of the the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided):
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Launch** (`workflow-launch`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 6 of the library campaign workflow: prepare, check, start or stop and record a launch. Use when placements are decided):
 
 1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
 2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
@@ -49,7 +49,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 [Local] Table=Output specification | Field=Hand to reporting | Type=what reporting receives, the agreed reporting date, and the observables it must report against, which are the pre-launch observables in this pack and no others | Allowed unknowns=reporting date may be not supplied only on a STOP, where no hand is made | Dependencies=launch record | Next decision=reporting starts from this record, at that date, against those observables
 [Local] Item=Decision trail | Value=Every fact in the launch pack traces to the received production output, the strategy and plan records, the owner's approval, or what actually happened at launch, or is marked not supplied. A change to the item, the channel, the date, the observables, or the approval reopens the affected fields; a wording change alone does not.
 出典行：最後に次の1行をそのまま書く。
-出典：ライブラリ管理者「06 Launch」（the library、2026年12月20日）。本スキルはAIDの内製手順であり、外部の著者の理論ではない。
+出典：ライブラリ管理者「06 Launch」（ライブラリ、2026年12月20日）。本スキルはライブラリの内製手順であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 The nine fields are produced in the block's order: Launch decision; What goes live; Where and when; Who does what; Owner approval of the final form; Pre-launch observables check; Approved production check; Launch record and deviations; Hand to reporting; then the plain block, then the multiple-choice next steps, and the credit line as the output's last element, character exact.
