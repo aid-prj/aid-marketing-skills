@@ -12,7 +12,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 - FW ID: this skill
 - Framework name: Competitor Review Mining to a Ranked Complaint-to-Differentiator Copy Table. Japanese working name: 競合レビュー採掘とコピー表.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
