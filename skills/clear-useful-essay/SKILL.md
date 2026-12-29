@@ -14,7 +14,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin G1: Paul Graham, "How to Write Usefully", paulgraham.com/useful.html, February 2020, read first-hand in the lane 2026-12-20. Pin G2: Paul Graham, "Write Like You Talk", paulgraham.com/talk.html, October 2015, read first-hand the same day. Pin G3: Paul Graham, "Write Simply", paulgraham.com/simply.html, March 2021, read first-hand the same day. No other Graham text, and no secondary source, carries any element of this skill.
-Evidence labels: [A] pinned primary statement, [C] author's case, [I] interpretation, [P] named secondary material, [AID] local completion. Absent evidence is written "not supplied", never filled in. Paraphrase level throughout; short quotations only, credited, from the three pinned essays.
+Evidence labels: [A] pinned primary statement, [C] author's case, [I] interpretation, [P] named secondary material, [Local] local completion. Absent evidence is written "not supplied", never filled in. Paraphrase level throughout; short quotations only, credited, from the three pinned essays.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -73,14 +73,14 @@ Every change is a new version saved as a new file beside the old; a new version 
 Record Field 1 (reader, topic, point, material supplied); if imitation of a named voice is requested, record the refusal there by name and continue on the advice based route, or stop if imitation alone is requested. Run the four factor audit at topic level first, marking verdicts not supplied where the reader or their prior knowledge is not supplied. Work the strongest claims one by one in Field 3, qualifying, weakening, or cutting as the evidence requires. Run the correctness filter in Field 4 (reread, cut what catches and cannot be fixed, answer the learning test). Run the spoken language pass in Field 5 (talk test per sentence, read aloud, friend explanation for passages beyond sentence repair). Run the simplicity pass in Field 6 (ordinary words, simple sentences, honesty check, deliberate exceptions named). Forestall honest misreadings in the body; intentional ones go to endnotes. Give the verdict in Field 7 from the weakest factor, with the next check, its owner, and its timing. No draft means no sentence level fields; a claim with no support the writer can point to is cut or held, never passed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] Before running Field 1 when a solo owner brings a rough voice memo or bullet list for a note/Substack essay, collect four short items (mark missing items 「未確認（not supplied）」):
+[Local] Before running Field 1 when a solo owner brings a rough voice memo or bullet list for a note/Substack essay, collect four short items (mark missing items 「未確認（not supplied）」):
 1. テーマと一番伝えたい1つの気づき。
 2. 想定する読者1人（例：値上げを迷っている個人サロンのオーナー）。
 3. 読んだあとに読者ができるようになってほしいこと（1つ）。
 4. 元ネタのメモ・箇条書き・下書き（短くても可）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] Editing for clarity must never polish an unverified claim into a confident-sounding fact. If the writer's rough notes contain unverified statistics, unnamed studies, or guesses, mark them 「未確認」 explicitly and ask the writer either to verify the source or rewrite the line as their own direct observation before publishing.
+[Local] Editing for clarity must never polish an unverified claim into a confident-sounding fact. If the writer's rough notes contain unverified statistics, unnamed studies, or guesses, mark them 「未確認」 explicitly and ask the writer either to verify the source or rewrite the line as their own direct observation before publishing.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.3)
 Bumped version to v0.1.3, added a 4-item Solo-Owner Minimum Intake for rough notes/voice-memo drafts, and added an explicit Unverified & Honesty Gate so unverified stats or claims in rough notes are flagged 未確認 instead of smoothed into authoritative prose. All Master F3 fields, refusal rules, and prior amendments are preserved untouched.
@@ -94,10 +94,10 @@ Bumped version to v0.1.3, added a 4-item Solo-Owner Minimum Intake for rough not
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-CN-029` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `FW-CN-029` in the AID 249-framework slide index (A text tool: the result is the revised article). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `FW-CN-029` in the 249-framework slide index (A text tool: the result is the revised article). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -105,7 +105,7 @@ A run of `FW-CN-029` is **NOT complete** until a clean filled visual-summary car
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

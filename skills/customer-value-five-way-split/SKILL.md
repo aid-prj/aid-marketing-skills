@@ -8,12 +8,12 @@ description: "Separate what customers want, what the business can do, the suppor
 # Customer value 5-way split
 
 ## F1 Header block
-FW ID: MT-009 (twin identifier TT-09) | Framework: Customer value 5-way split | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-09; rule text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：AID) | Skill version: v0.1.3 | Master: MT-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: MT-009 (twin identifier TT-09) | Framework: Customer value 5-way split | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-09; rule text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：ライブラリ管理者) | Skill version: v0.1.3 | Master: MT-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A] held primary. The method's name, group, question, and original file are held in Methods Index row TT-09; the full rule text is held in the named original, 08_Marketing_Foundation.md section 2 (the five categories, their definitions, and the barrier positioning rule), bounded by its section 1 and final check. The row's Notes field carries the section heading only; the body rests on the named original, recorded in the lane's source-gate.md and on the Master's face.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a five-way split of one product's or service's value account: desire and benefit from customer material only; capability and assets as they actually exist; grounds, each with its kind named or written 根拠がない; the purchase and use barrier, with no inference that removing it creates desire; company-side conditions stated as the company's; the barrier's position by grounds and purpose; and the next material to gather. It does not write "no dissatisfaction" as wanting, does not present a maker's claim as grounds or as the customers' motive, does not let an approver's convenience stand as the customer's desire, and does not decide an offer, a price, a positioning statement, or a message; those are later acts outside this skill. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and material gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Methods Index row TT-09, and 08_Marketing_Foundation.md sections 1, 2, and 7 and the final check in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [AID] AID design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 根拠がない, never filled in. A maker's own claim supports only what the maker presents. One person's words support that person only. No number, share, or effect is invented to complete a category.
+Pin: Methods Index row TT-09, and 08_Marketing_Foundation.md sections 1, 2, and 7 and the final check in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [Local] the library design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 根拠がない, never filled in. A maker's own claim supports only what the maker presents. One person's words support that person only. No number, share, or effect is invented to complete a category.
 
 ## Required Evidence Inputs
 
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Custo
 8. 位置づけと次に確かめること：障壁が、実証された重大なものとして主案になり得るか、それとも価値を得やすくする脇の話かを、根拠と目的で位置づける。空いている分類を埋めるために次に集める材料を書く。価格や商品の決定はここでは書かない。
 9. やらないこと：この方法で扱わないものを名前で挙げる（例：不満がないことを選びたいこととして書くこと、障壁の解消だけで企画にすること、事業者の主張を顧客の動機の事実にすること、価格や商品そのものの決定）。
 10. 出典行：最後に次の行をそのまま置く。
-出典：Methods Index TT-09「顧客価値の5分類」。本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節「欲求・便益、能力、根拠、障壁を分ける」による。作成：AID。
+出典：Methods Index TT-09「顧客価値の5分類」。本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節「欲求・便益、能力、根拠、障壁を分ける」による。作成：ライブラリ管理者。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -89,14 +89,14 @@ Name the target (product or service, customer group, situation, material with so
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `MT-009` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Five parts of customer value / 顧客価値の5分類
 - **Subject:** Know your customers
 - **Core question:** Are we mixing up what customers want with what we want?
@@ -105,7 +105,7 @@ A run of `MT-009` is **NOT complete** until the filled framework template below 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -113,7 +113,7 @@ A run of `MT-009` is **NOT complete** until the filled framework template below 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
