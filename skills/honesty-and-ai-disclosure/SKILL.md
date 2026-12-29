@@ -8,7 +8,7 @@ version: "0.1.1"
 # Safety, Honesty and AI Disclosure
 
 ## F1 Header block
-FW ID: SK-B02 | Framework: Safety, honesty and AI disclosure | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B02 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B02 | Framework: Safety, honesty and AI disclosure | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: SK-B02 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field honesty check at F3 (piece intake, honesty record, inherited rule record, verdict per item, finished wording, limits and next check). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. This skill states the catalogue-wide safety and honesty principles and the AI disclosure rule every other skill's outputs inherit, and checks a piece against them. It does not replace the platform-specific requirement records SK-S15 holds, does not handle persona identity pressure cases (SK-S16), keeps no moderation or crisis record (SK-S17), does not give legal advice, does not state that a piece complies with the law, does not write or schedule the piece, and never produces a softened version of a dishonest form.
 
 ## F2 Source pin

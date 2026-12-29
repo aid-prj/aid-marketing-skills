@@ -7,7 +7,7 @@ version: "0.1.7"
 # Hierarchy of Effects
 
 ## F1 Header block
-Canonical slug: hierarchy-of-effects | Framework: Hierarchy of Effects | Author credit: Lavidge and Steiner, in the exact credit line at F3 | Skill version: v0.1.5 | Master: hierarchy-of-effects Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: hierarchy-of-effects | Framework: Hierarchy of Effects | Author credit: Lavidge and Steiner, in the exact credit line at F3 | Skill version: v0.1.7 | Master: hierarchy-of-effects Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field stage placement, bottleneck, and stage-matched plan decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and checking steps.
 
 ## F2 Source pin
