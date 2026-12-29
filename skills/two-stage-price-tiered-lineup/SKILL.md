@@ -12,7 +12,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 - FW ID: two-stage-price-tiered-lineup
 - Framework name: Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items), a 6-Step Price Ladder. Japanese working name: 入口商品と高額アンカーの2段階価格帯ラインナップ.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -81,7 +81,7 @@ Field 4. Bestseller record. What has become known: per step, the items that sold
 Corporate-run mapping (corporate runs only): record, per tier, the contracts, subscriptions, or distributor orders that closed, as counted from the reader's own records over a named period, or as not yet known, and any contract, rebate, or allocation change the reader made toward the known sellers, as made or as not made.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「Two-Stage Price-Tiered Lineup（松竹梅・二段階価格ラインナップ設計）」v1.0.1、2026-12-28。法人B2B/FMCG/SaaS向けGood-Better-Best・チャネル配分設計および営業本部向け確認カード形式は[AID]による標準化設計である。
+出典：ライブラリ管理者「Two-Stage Price-Tiered Lineup（松竹梅・二段階価格ラインナップ設計）」v1.0.1、2026-12-28。法人B2B/FMCG/SaaS向けGood-Better-Best・チャネル配分設計および営業本部向け確認カード形式は[Local]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -98,7 +98,7 @@ Presenting the Design Festa items or yen bands as the prices any other shop shou
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and B2C tiered pricing runs inside Chain 8, together with the corporate-run mapping lines inside F3 Fields 1 to 4. Those lines map B2B contract and distributor equivalents onto the existing F3 fields for corporate runs; they add no step, no band, and no figure, and they do not change the retail record. Field 1's mapping record operationalizes the queue's caution; it adds no step and no band. Outside the chartered layer and its F3 mapping lines, no [AID] addition is admitted in this skill.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and B2C tiered pricing runs inside Chain 8, together with the corporate-run mapping lines inside F3 Fields 1 to 4. Those lines map B2B contract and distributor equivalents onto the existing F3 fields for corporate runs; they add no step, no band, and no figure, and they do not change the retail record. Field 1's mapping record operationalizes the queue's caution; it adds no step and no band. Outside the chartered layer and its F3 mapping lines, no [Local] addition is admitted in this skill.
 
 ## F7 Deviation classes
 
