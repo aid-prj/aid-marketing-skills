@@ -2,28 +2,28 @@
 name: business-manga-explainer-ja
 legacy_id: SK-BM-001
 version: "1.0.1"
-description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for AID Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the AIDの中の人 character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
+description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for the library Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the AIDの中の人 character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
 ---
 
 # Business Manga Explainer (JA)
 
 ## F1 Header block
-Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry an AID Note framework article or case study as a short story, for in-house corporate marketers and general readers.
-Scope statement: this skill turns one AID Note topic into a short Japanese manga story told by the recurring persona AIDの中の人. It is strictly model-agnostic and tool-agnostic: every rule is written as craft (story beats, character lock, panel order, bubble text budget, acceptance checks) and works in whatever writing tool, image tool, or layout tool the marketer already uses. It never recommends, requires, or names a specific AI model, image engine, or vendor tool. Manga rendering is optional: the Markdown name (ネーム) is always delivered and is readable on its own as the story version of the article, so a text-only runtime still gets a complete deliverable. The skill does not publish, does not invent case facts or results, and does not replace line-editing-ja, fact-checking-ja, or publishing-qa. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry a library Note framework article or case study as a short story, for in-house corporate marketers and general readers.
+Scope statement: this skill turns one the library Note topic into a short Japanese manga story told by the recurring persona AIDの中の人. It is strictly model-agnostic and tool-agnostic: every rule is written as craft (story beats, character lock, panel order, bubble text budget, acceptance checks) and works in whatever writing tool, image tool, or layout tool the marketer already uses. It never recommends, requires, or names a specific AI model, image engine, or vendor tool. Manga rendering is optional: the Markdown name (ネーム) is always delivered and is readable on its own as the story version of the article, so a text-only runtime still gets a complete deliverable. The skill does not publish, does not invent case facts or results, and does not replace line-editing-ja, fact-checking-ja, or publishing-qa. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] X Manga Skills Research (2026-12-28), which mined X posts and public manga skill repositories and guides for reusable craft; the owner's sales manga (297 pages) inspected for panel rhythm; the two AID Note story arcs locked by the owner on 2026-12-28.
+- Basis: [Local] X Manga Skills Research (2026-12-28), which mined X posts and public manga skill repositories and guides for reusable craft; the owner's sales manga (297 pages) inspected for panel rhythm; the two the library Note story arcs locked by the owner on 2026-12-28.
 - Craft evidence used:
   1. Generated manga turns monotonous when no name (ネーム) is cut first: repeated bust-up shots and equal panel sizes. Layout and shot instructions per panel fix this.
   2. Characters drift across panels and pages unless a character sheet and a short fixed appearance phrase are locked before drawing; two characters in one panel swap traits unless position and appearance are written together.
   3. Japanese text inside generated bubbles, screens, and signs garbles or changes; short lines and a separate lettering pass are the reliable controls.
   4. Reading order breaks when bubble order and speaker positions are not specified; Japanese pages read right to left inside a row and top to bottom across rows.
   5. Text phases (story, character lock, name) are cheapest to fix before any image exists; one hard sample page should be finished before the rest.
-- Evidence labels: [SUPPLIED] topic, article draft, framework source, case facts, brand voice contract; [AID] arc mapping, budgets, and gates in this skill.
+- Evidence labels: [SUPPLIED] topic, article draft, framework source, case facts, brand voice contract; [Local] arc mapping, budgets, and gates in this skill.
 - Absent evidence is written as a [要確認: ...] slot, never invented. Case results, numbers, and quotes come only from supplied or checked sources.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: AID`
+Credit line (required once in every delivery): `Credit: Library maintainers`
 
 ### 1. Intake pacing and missing inputs
 - Ask at most 3 plain-Japanese questions per turn. Priority: (1) article type (framework article or case study), (2) the concrete issue or case, (3) the framework and the deliverable or explanation that closes the story.
@@ -240,7 +240,7 @@ A Markdown-only delivery (name without rendered pages) is judged on the name che
 - Never expose internal self-check notes, chain codes, skill slugs, version numbers, or personal, client, or vendor names in user-facing output or inside panels.
 
 ## F12 Custody
-- Owned and maintained by AID as part of the Note content production skills. Paired with framework-explainer-ja and note-long-form-article-ja for article content, and with generated-asset-acceptance-check for rendered social assets.
+- Owned and maintained by the library as part of the Note content production skills. Paired with framework-explainer-ja and note-long-form-article-ja for article content, and with generated-asset-acceptance-check for rendered social assets.
 
 ## Procedure
 1. Intake (at most 3 plain-Japanese questions): article type, concrete issue or case, framework and closing deliverable or explanation.
@@ -261,7 +261,7 @@ A Markdown-only delivery (name without rendered pages) is judged on the name che
 - Vision and text-garble acceptance gate with 合格 / 要修正 / 保留
 
 ## Changelog
-- v1.0.0 (2026-12-28): Initial release. Encodes the two owner-locked AID Note story arcs, the sales-manga stacked-panel rhythm, character lock, Japanese reading-order and bubble-budget rules, two-stage name and prompt packet output, and the acceptance gate. Built from the X Manga Skills Research (2026-12-28).
+- v1.0.0 (2026-12-28): Initial release. Encodes the two owner-locked the library Note story arcs, the sales-manga stacked-panel rhythm, character lock, Japanese reading-order and bubble-budget rules, two-stage name and prompt packet output, and the acceptance gate. Built from the X Manga Skills Research (2026-12-28).
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Rendered Pages)
 - Default (always delivered): the complete Japanese Markdown name, character contracts, Stage 2 prompt packet, and lettering sheet.
