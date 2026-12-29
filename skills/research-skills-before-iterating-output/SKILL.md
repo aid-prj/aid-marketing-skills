@@ -1,6 +1,6 @@
 ---
 name: research-skills-before-iterating-output
-version: "1.2.0"
+version: "1.2.1"
 description: "Checks whether the skills behind a creative output need a research refresh before drafting, and again after QA and reader tests. Use in creative chains for articles, slides, posts, copy, taglines, visuals, and offers. Triggers include a result below the release bar, repeated rework, repeated score shortfalls, or new reader feedback. A missing research record holds the output."
 ---
 
@@ -56,6 +56,7 @@ If no trigger holds, record `No refresh due`, name the receipt date checked, and
 ### Step 3: Run the refresh
 1. **Stop iterating the output.** Do not trim, patch, or reword the current draft.
 2. **Name the failure pattern** in one sentence, tied to the objective anchor: which perception change or Target CTA the output failed to cause, and on which dimension.
+2a. **Read the real outputs before researching.** Only when this refresh is already due (weekly, or the same failure repeated). Read up to 10 recent real outputs from the skill that failed. Write what went wrong in plain words, then count how often each failure appears. Stop before 10 if the last few outputs show no new failure. Do not start from a category list written in advance. Use these counts to name the failure pattern, and label the main failure as comprehension, specification, or generalization before changing the skill.
 3. **Inventory the skills** that touch this output (`pre-flight-skill-discovery`). For each, note what it does and does not do, and trace the failure pattern to the missing stage.
 4. **Research the craft from three source families,** with real sources:
    - the best open-source AI skills and prompt libraries for this kind of output, and what makes them work;

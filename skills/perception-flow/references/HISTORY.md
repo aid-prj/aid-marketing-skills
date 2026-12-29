@@ -1,5 +1,9 @@
 ## Changelog
 
+- **v0.3.3 (2026-12-29):**
+  - **Objective:** A recorded panel override can refuse a reviewer who is the maker, because the checker can compare that reviewer with the named maker of the artifact.
+  - **Fix record:** Under v0.3.2, at the panel-override check, `record.maker` was optional, so the reviewer-is-maker check could not run when the record omitted the maker. The checker now requires `record.maker` and refuses the override with `PANEL_OVERRIDE_REFUSED` when that field is missing.
+
 - **v0.3.2 (2026-12-29):**
   - **Objective:** A one-point variation in a simulated panel does not by itself stop a lock, internal work can use a declared reader proxy, and foundation sheets are completed before the marketing brief. Added recorded overrides for main-panel misses of 1 point or less, supported by an independent judgement and a reader read; accepted `ai_proxy_fresh_context` for internal work while retaining human readers for Tier A public work; documented the foundation-sheet brief exemption. The locked template v1.5 is unchanged.
 

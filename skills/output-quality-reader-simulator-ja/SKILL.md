@@ -1,7 +1,7 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.1.0"
+version: "1.1.1"
 description: "Scores Note articles, explainers, X posts, and visual explainers with simulated Japanese corporate marketer readers on mobile. Use before publishing Japanese content. Uses a 30-point reader rubric, with a passing bar of 27/30, and gives before-and-after fixes until the draft passes."
 ---
 
@@ -40,6 +40,16 @@ description: "Scores Note articles, explainers, X posts, and visual explainers w
 - If a required reading file cannot be read, stop and say so.
 - Below the passing bar, the draft is not ready to publish.
 
+### Binary failure note (diagnosis only)
+Objective: choose the fix from a clear yes-or-no on a named failure, without changing the release score.
+
+- Keep the 0 to 5 scores, the >= 27/30 floor, the >= 4/5 dimension floor, and the ledger scale unchanged.
+- For each dimension scored below 5, add one line: the named failure, present or absent, and the quoted line from the draft or the reader response.
+- Use that line, plus the Gulf label from delete-and-rebuild-rule Step 0b, to decide the fix.
+- Do not replace the 30-point score with this note, and do not use it to pass a draft that missed the floor.
+
+Put these diagnostic lines under section 5 of the existing output contract, beside the fixes they explain, so the 7-section output stays as defined.
+
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
@@ -52,6 +62,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
 
 ## Changelog
+
+### v1.1.1 (2026-12-29)
+- Objective: the fix is chosen from a clear yes-or-no on a named failure, without changing the release score. Added Binary failure note (diagnosis only), which records for each dimension below 5 the named failure, present or absent, and a quoted line, and uses it with the Gulf label from delete-and-rebuild-rule Step 0b only to choose the fix; the 0 to 5 scores, floors and ledger are unchanged. Added an eval case that checks the note leaves scores unchanged. Fix record: at the scoring output stage, a dimension below 5 carried only its score and a short reason, with no separate statement of whether a named failure was present.
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Petty & Cacioppo ELM Central-Value (>= 4/5), Kahneman & Nielsen Mobile First-Screen (<= 150 JA chars relevance), and Fogg B=MAP Trial-Intent (<= 10 min action) gates with dedicated evals.

@@ -332,7 +332,8 @@ EXPLICIT_RULE_DISPOSITIONS = {
             "disposition": "waived",
             "new_file": "",
             "new_text": "",
-            "reason": "The restriction to the earlier Master source was superseded; current citations use verified 2026 book pages in references/sources.md, and missing evidence remains Not assessed in SKILL.md."
+            "date": "2026-12-29",
+            "reason": "The locator gap is covered by the missing-evidence hold and the no-invented-evidence rules."
         },
         {
             "old_file": "references/background.md",
@@ -341,6 +342,7 @@ EXPLICIT_RULE_DISPOSITIONS = {
             "disposition": "waived",
             "new_file": "",
             "new_text": "",
+            "date": "2026-12-29",
             "reason": "The archived-snapshot quotation rule and its pending quote audit were superseded by the 2026 book paraphrase and verified page-citation policy in references/sources.md."
         },
         {
@@ -399,6 +401,18 @@ EXPLICIT_RULE_DISPOSITIONS = {
         }
     ]
 }
+
+EXPLICIT_RULE_DISPOSITIONS["front-door-triage"] = [
+    {
+        "old_file": "references/rules.md",
+        "old_sha256": "66e97a3467c50ec4af5da797423cb6929daad0fc23a00086b9a388e55d858417",
+        "label": "references/rules.md:151",
+        "disposition": "mapped",
+        "new_file": "references/rules.md",
+        "new_text": "Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output. When the route produces or reviews a reader-facing piece, the next action names `marketing-brief` v1.2.0 and `dispatch-quality-gate` v2.5.6 before drafting starts (Router v6 Section 7.12).",
+        "reason": "Field 8 keeps the same next-action rule; only the current marketing-brief and dispatch-quality-gate version pins moved."
+    }
+]
 
 EXPLICIT_RULE_DISPOSITIONS["objective-discovery"] = [
     {

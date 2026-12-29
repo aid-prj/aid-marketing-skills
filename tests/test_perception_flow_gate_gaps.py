@@ -31,6 +31,7 @@ class PerceptionFlowGateGapsTest(unittest.TestCase):
         # Four skeptical readers and no other reader are moved by box 3 only in part:
         # six readers in total are reached or softened.
         self.record, self.sheet = pf.record(judgments={3: {j: "other" for j in (5, 7, 8, 9)}})
+        self.record["maker"] = "sheet-maker"
         self.record["risk_tier"] = "B"
         (self.dir / "judgement.md").write_text("Independent judgement: 8/10.\n", encoding="utf-8")
         (self.dir / "reader.md").write_text("I would check the brakes.\n", encoding="utf-8")
@@ -108,6 +109,11 @@ class PerceptionFlowGateGapsTest(unittest.TestCase):
         response.update(judgment="other", **{"pass": False})
         self.record["panel_overrides"][0]["original_score"] = 5
         self.assert_all(False, "only a miss of 1 point or less")
+
+    def test_override_refused_when_record_maker_is_missing(self):
+        del self.record["maker"]
+        self.assert_all(False, "PANEL_OVERRIDE_REFUSED")
+        self.assert_all(False, "record.maker is required")
 
     def set_proxy(self):
         self.record["real_reader_reaction"]["reader_kind"] = "ai_proxy_fresh_context"
