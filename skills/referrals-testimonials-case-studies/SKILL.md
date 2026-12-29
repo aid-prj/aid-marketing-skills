@@ -1,5 +1,6 @@
 ---
 name: referrals-testimonials-case-studies
+version: "0.1.0"
 legacy_id: SK-B31
 description: "Ask one client for a referral, testimonial or case study and record exactly what they allow. Use after a finished job. To write the case study, use this skill."
 ---
@@ -7,7 +8,7 @@ description: "Ask one client for a referral, testimonial or case study and recor
 # Referrals, Testimonials and Case Studies
 
 ## F1 Header block
-FW ID: this skill | Framework: Referrals, testimonials and case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Referrals, testimonials and case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field permission output at F3, for one client and one finished job, plus the plain block at F8. It asks a client for a referral, a testimonial, or case study use; records the permission state (what exactly was agreed, for what use, named or anonymised); and prepares material only within that state. Hard rules: no testimonial is ever drafted for a client to sign as if their own words (fabrication; this skill's honesty rules bind); a client's words are quoted only as recorded; a referral ask never carries an incentive that is not disclosed, and never pressures (this skill's time rules bind, at most one follow-up); an anonymised use still needs permission, anonymisation never cures a missing permission; results figures travel only with their records (this skill's rule). Boundaries: this skill (passed) owns reviews and ratings on platforms; this skill (passed) writes case studies from case records; this skill (in build) converts finished jobs into case records; this skill (passed) owns credibility building and its rule that a trust claim is a claim; this skill (in build) prepares private recognition. Nothing is sent by this skill; the ask and any prepared material go to the standing human gate. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry plus the lane charter, and no rule rests on an entrant text, which is not held.
 
 ## F2 Source pin

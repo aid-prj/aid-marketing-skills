@@ -1,5 +1,6 @@
 ---
 name: recognition
+version: "0.1.0"
 legacy_id: SK-B13
 description: "Thank or praise a person for one specific contribution, with a check on permission and channel. Use for staff, partners and customers who helped."
 ---
@@ -7,7 +8,7 @@ description: "Thank or praise a person for one specific contribution, with a che
 # Making People Feel Appreciated (Recognition)
 
 ## F1 Header block
-FW ID: this skill | Framework: Making people feel appreciated (recognition) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Making people feel appreciated (recognition) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field recognition record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking, recording, and evidence-gathering steps. Boundaries on the face of this skill: this skill Error recovery and apology (built) owns an owed apology for the library's own error; thanks never replace it. this skill Referrals, testimonials and case studies is a separate catalogue line (not yet built) and will own public testimonials and referrals; this skill records the permission state and hands any public use to the permission record, and never publishes. this skill and this skill (built) own the honesty rules that generic invented praise breaches.
 
 ## F2 Source pin
