@@ -8,7 +8,7 @@ description: "Diagnose a recurring problem one layer up with Chris Argyris and D
 # Double-Loop Learning (Single-Loop vs. Double-Loop Learning)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with a process-first workflow rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

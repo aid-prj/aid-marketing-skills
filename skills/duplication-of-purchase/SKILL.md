@@ -5,7 +5,7 @@ description: "Read which brands share customers from purchase data, after Byron 
 ---
 
 # Duplication of Purchase
-Header: FW ID duplication-of-purchase. Framework name: Duplication of Purchase. Author credit: Byron Sharp, How Brands Grow (2010), mainly Chapter 6. Skill version: v1.0.3. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
+Header: FW ID duplication-of-purchase. Framework name: Duplication of Purchase. Author credit: Byron Sharp, How Brands Grow (2010), mainly Chapter 6. Skill version: v1.0.5. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: SECONDARY basis. Governing record 257-secondary.md (Grade A). Held anchors: Romaniuk, "The Duplicate Purchase Law" in How B2B Brands Grow, and the Duplication chapter (pp. 27 to 32) of How B2B Tech Brands Grow, consistency checking only. The 2010 full text is not held. Evidence labels: [A] held Romaniuk chapters only; SECONDARY for every secondary-derived rule; [I] inference; [AID] local design choice. Absent evidence is written "not supplied", never filled in. No quotation of Sharp is ever produced.
 
 ## Required Evidence Inputs
