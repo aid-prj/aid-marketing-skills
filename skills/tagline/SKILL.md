@@ -7,6 +7,20 @@ version: "0.1.4"
 
 # SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.4
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- A completed Brand Holotype Model and the Perception Flow benefit proposal.
+- The customer's voice benefit, stated as "I can ___".
+
+**Outputs**
+- Five to eight tagline readings, then a lead challenger and two runners-up, with the craft screen result.
+
+**Failure behaviour**
+- If the Brand Holotype Model or the benefit proposal is missing, stop. Do not invent the benefit.
+- A line that fails the non-tagline filter is dropped before selection.
+- A previously locked tagline is not reused until it is re-checked against the current strategy.
+
 ## F5 Step-by-step derivation procedure
 
 Execute all six steps in order. Record working analysis in the **Working Record**; keep the **Delivered Sheet** completely clean (see F8).

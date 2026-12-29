@@ -6,6 +6,19 @@ description: "Layer 1 brand-agnostic living score ledger, one file per project, 
 
 # Output Score Ledger
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The scored output, its chain and stage, skill versions, the objective anchor, dimension scores, and the reader-test result.
+
+**Outputs**
+- One ledger row per scored output, including dimensions short of full marks and the release-floor result.
+
+**Failure behaviour**
+- If the objective anchor is missing, do not record a score as if it were anchored.
+- A score without evidence is not entered.
+- If the ledger cannot be read, stop and say so.
+
 ## F1 Header block
 Skill slug: output-score-ledger | Skill: Output Score Ledger | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain skill | Scope: every output that receives a quality score or reader test, in any project.
 Core objective: make quality visible over time and turn every shortfall into a signal for improving the skill behind it. A score that is seen once and forgotten cannot show whether quality is compounding. A ledger that records the objective of each output, each dimension, and each shortfall shows which skill keeps falling short, and where.

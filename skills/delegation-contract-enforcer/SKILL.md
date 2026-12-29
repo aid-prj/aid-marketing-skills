@@ -6,6 +6,17 @@ description: "Layer 0 universal meta-process that governs every handoff of work 
 
 # Delegation Contract Enforcer
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The handoff brief for a worker, subagent, teammate, or external agent.
+
+**Outputs**
+- A pass or fail on the five required parts: objective and Target CTA, exact skill paths, exact template paths, mandatory quality gates, and the proof-of-execution manifest.
+
+**Failure behaviour**
+- A brief missing any required part is refused. The receiver does not start from a summary in place of the skill files.
+
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Delegation Request (required):** the work to be delegated, quoted as supplied, with the delegator, the intended worker or worker type, and the date. If missing, stop.

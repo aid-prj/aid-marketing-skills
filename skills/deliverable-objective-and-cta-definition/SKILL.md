@@ -6,6 +6,18 @@ description: "Universal pre-draft gate that runs before outlining or drafting an
 
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The deliverable type, the Target Reader, and the upstream foundation.
+
+**Outputs**
+- One locked deliverable objective, exactly one Target CTA, the value exchange, the success criterion, and the anti-goals.
+
+**Failure behaviour**
+- If more than one Target CTA is proposed, lock one or hold.
+- If the reader is unknown, stop before outlining or drafting.
+
 ## F1 Header block
 Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
 Scope statement: this skill produces only the Locked Deliverable Objective and CTA Brief at F3. It runs before outlining and drafting. Its locked brief feeds the outlining and drafting skills, and it feeds `cta-achievement-reader-test` at the end of the chain, which tests the finished draft against the locked Target CTA with a hard bar of at least 9 of 10 `ACHIEVED` verdicts. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Strategy and Funnel Stage, Deliverable Type and Channel Slot, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.

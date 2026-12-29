@@ -6,6 +6,18 @@ description: "Layer 1 brand-agnostic gate that checks, before any brief, outline
 
 # Foundation Order Gate
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The current Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, and the brief, each with its version or date.
+
+**Outputs**
+- A pass or fail for the foundation order, and whether the brief carries one STAC objective tied to a Perception Flow stage and exactly one Target CTA.
+
+**Failure behaviour**
+- If an upstream layer is missing or out of order, stop before the brief, outline, or draft.
+- If the objective is missing or not testable, fail the gate and name the missing part.
+
 ## F1 Header block
 Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every brief, locked deliverable objective, outline, or first draft of a reader-facing deliverable, including one-off and visual deliverables outside any numbered chain, in any project.
 Core objective: every brief and draft rests on the decisions that come before it, and carries an objective that can be tested on every draft before it ships. A draft made without its foundation invents strategy, audience, or intended perception change on the spot, and a score made without a locked objective can be argued after the fact.

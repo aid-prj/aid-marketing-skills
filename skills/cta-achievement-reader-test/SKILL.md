@@ -6,6 +6,18 @@ description: "Universal post-draft conversion gate. Runs 10 distinct, time-poor,
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The finished deliverable, the locked Target CTA, and the Target Reader from the Brand Holotype Model.
+
+**Outputs**
+- Ten reader verdicts, ACHIEVED or NOT_ACHIEVED, and PASS only when at least 9 of 10 are ACHIEVED.
+
+**Failure behaviour**
+- If the Target CTA is not locked, do not run the test.
+- On FAIL, return the fixes. Do not mark the deliverable ready.
+
 ## Required Evidence Inputs
 Before running the test, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Target Reader Description (required):** pulled directly from the brand's Brand Holotype Model living doc (`brand-holotype-lock.md` or the equivalent Brand Holotype Model specification), including role, situation, pains, decision criteria, objections, and prior attempts. If it is missing, generic, stale, or unconfirmed, stop immediately. Never invent a persona from thin air.

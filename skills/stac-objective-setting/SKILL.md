@@ -6,6 +6,20 @@ description: "Write and lock a creative output's objective in STAC form (Specifi
 
 # STAC Objective Setting
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The deliverable, its reader, the Perception Flow stage, and the Target CTA.
+- The foundation layers used to check consistency.
+
+**Outputs**
+- A locked STAC objective and a locked scoring rubric, with observable reader evidence for each dimension, before drafting.
+
+**Failure behaviour**
+- If the objective cannot be tested against a draft, it is not locked.
+- If the Target CTA is missing but clear from context, infer it and mark it inferred. If it is genuinely unclear, hold.
+- Scoring criteria are not written after the draft.
+
 ## F1 Header block
 Skill slug: stac-objective-setting | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: defining the objective of one creative output in STAC form, and deriving and locking the scoring rubric from it before any drafting.
 

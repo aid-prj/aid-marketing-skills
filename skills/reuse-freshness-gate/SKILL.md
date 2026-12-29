@@ -6,6 +6,19 @@ description: "Layer 0 universal meta-process that checks anything decided or mad
 
 # Reuse Freshness Gate
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The past item about to be reused, and the current upstream strategy with its date.
+
+**Outputs**
+- Fresh, Possibly Stale, or HOLD: Research Required, for each item.
+
+**Failure behaviour**
+- If upstream strategy changed after the item was made, HOLD it.
+- A previously approved or locked item is not exempt.
+- If the upstream date cannot be checked, do not mark the item Fresh.
+
 ## F1 Header block
 Skill slug: reuse-freshness-gate | Skill: Reuse Freshness Gate | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: any past decision, rule, template, approved packet, draft, note, output, or instruction in any domain, before it is applied again.
 Core objective: nothing from the past enters current work unless it still agrees with the upstream decisions it depends on.
