@@ -7,11 +7,11 @@ description: "Write and pre-send test concise Japanese B2B newsletter issues and
 # B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox)
 
 ## F1 Header block
-Skill: B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-writing-and-subject-line-ja | Author credit: AID | Skill version: v1.0.0 (2026-12-28) | Scope: single-issue Japanese B2B newsletter writing, subject-line + preview-text craft, plain-text desk readability, and pre-send 4-persona open/click simulation.
+Skill: B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-writing-and-subject-line-ja | Author credit: the library | Skill version: v1.0.0 (2026-12-28) | Scope: single-issue Japanese B2B newsletter writing, subject-line + preview-text craft, plain-text desk readability, and pre-send 4-persona open/click simulation.
 Scope statement: this skill produces only the seven-field Newsletter Issue and Pre-Send Simulation Pack defined at F3. It complements `b2b-newsletter-sequence-ja` (multi-email lifecycle sequence architecture) by governing the exact Japanese prose, subject-line craft, plain-text parity, and pre-send corporate-reader simulation of every individual newsletter issue. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates open rates, click rates, or unverified claims.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Japanese B2B corporate-inbox writing and reader-simulation standard (2026-12-28).
+- Basis: [Local] the library Japanese B2B corporate-inbox writing and reader-simulation standard (2026-12-28).
 - Evidence labels: [BRIEF] supplied issue topic, single takeaway, and destination URL; [PROOF] verified receipt, excerpt, or factual basis; [SIM] structured 4-persona reader simulation run inside this skill; [MISSING] required link or proof not yet supplied.
 - Absent evidence is written "not supplied" (材料なし). Never invent open-rate benchmarks, reader testimonials, or unverified claims.
 
@@ -72,7 +72,7 @@ Gate rule:
 - **HOLD** if any condition fails; list exact edits needed and re-simulate before scheduling.
 
 ### Field 7. Handoff and Skills Executed
-- Author credit: AID
+- Author credit: the library
 - Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (if new domain/template needs 3-inbox check), `owned-media-list-hygiene-and-kill-audit-ja` (post-send click-to-trial tracking).
 - Exact skills executed in this run.
 <!-- END OUTPUT SPEC -->
@@ -112,7 +112,7 @@ Output is valid only when Field 5 runs all 4 personas honestly and Field 6 enfor
 Never print internal build notes, personal names, vendor/model names, or invented engagement numbers.
 
 ## F12 Custody
-Owned by AID in `aid-prj/aid-marketing-skills/skills/b2b-newsletter-writing-and-subject-line-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/b2b-newsletter-writing-and-subject-line-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read `[BRIEF]` and `[PROOF]`; flag missing URL or evidence as `[MISSING]`.
