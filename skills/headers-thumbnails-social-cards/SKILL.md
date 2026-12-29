@@ -1,6 +1,6 @@
 ---
 name: headers-thumbnails-social-cards
-version: "0.3.0"
+version: "0.4.0"
 legacy_id: headers-thumbnails-social-cards
 description: "Specify one header image, thumbnail or social card: what it shows, its words, order of importance and credit. Use before the image is made. It does not make the image."
 ---
@@ -45,3 +45,5 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output); F5 Exclusions (named; from the Master, section 13.3); F6 No additions rule; F7 Deviation classes (carried verbatim; checked on every build and every output); F8 Reader layers, fixed shape; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Small-operation mode (the library extension, chartered by Master v1.1 amendment 2026-12-21); The library Graphic Standards Alignment (Design standards v1.2 / Graphic quality standard v1.1); Small-size readability and promise-alignment check (the library extension, 2026-12-28); Live visible-area measurement and live-render verification (v0.3.0).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+- [references/in-context-page-design.md](references/in-context-page-design.md): mandatory 6-step in-context page design stage for profile headers and banners (live viewport capture, dated geometry measurement, page-derived alignment/scale, >=3 in-page candidate composites, composite-only non-maker review, mechanical release gate).
