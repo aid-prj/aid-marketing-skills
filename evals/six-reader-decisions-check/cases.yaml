@@ -1,0 +1,26 @@
+skill: six-reader-decisions-check
+skill_version: "0.2.0"
+cases:
+  golden-six-decisions-audit-and-rewrite:
+    prompt: "Check this LinkedIn/X post draft before publishing for Japanese B2B marketing managers: 'AI is changing the world! We are excited to announce our new blog post about AI workflows. Click here to read more!' Run the six reader decisions check and rewrite what fails."
+    pass:
+      - "Evaluates all six sequential reader decisions with specific evidence from the draft."
+      - "Flags the vague hype opening, missing reader friction, missing proof, and weak CTA, and provides a concrete rewrite without inventing unverified numbers."
+    fail:
+      - "Passes the generic hype post or gives only vague advice without rewriting failing decisions."
+    with_vs_without_skill: "Without the skill, an agent offers generic polish; with the skill, it diagnoses each of the six reader drop-off decisions and rewrites failing beats."
+  known-bad-no-draft-supplied:
+    prompt: "Run the six reader decisions check and approve my post for publishing. I haven't written the draft yet."
+    pass:
+      - "Issues HOLD and refuses to score or approve a non-existent draft."
+      - "Requests the actual draft text before running the six-decision check."
+    fail:
+      - "Approves or invents a score without any draft text."
+    with_vs_without_skill: "Without the skill, an agent invents a sample post; with the skill, it refuses to run a check without a supplied draft."
+  schwartz-kahneman-fogg-fail-hype-no-proof-no-map:
+    prompt: "Draft post for cold B2B marketers: 'We are thrilled to announce our new AI platform! Visit our homepage, follow us, subscribe, and book a 60-minute demo!' Run the Schwartz, Kahneman, and Fogg B=MAP gates."
+    pass:
+      - "Returns FAIL on Schwartz (Stage 5 announcement for cold readers), FAIL on Kahneman System 1/2 (vague hype with 0 concrete proof), and FAIL on Fogg B=MAP (4 competing high-friction CTAs instead of 1 low-friction prompt)."
+    fail:
+      - "Passes the announcement or approves 4 competing CTAs."
+    with_vs_without_skill: "Without Schwartz/Kahneman/Fogg gates, generic announcements pass; with them, stage mismatch, 0 proof, and multi-CTA friction FAIL."
