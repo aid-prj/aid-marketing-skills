@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.33 updates the nine current perception-flow pins in the router (the Stage 9 read-aloud handoff and rows PF-RA-01 to PF-RA-08) from v0.2.28 to [perception-flow](./skills/perception-flow/SKILL.md) v0.2.30, the version on main. Objective: the router routes to the current perception-flow rules on main.
+
 - Router v6.0.32 pins [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.3. Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold. `visual_identity.mode: single_design` waives the stylistic-range check only.
 
 - Router v6.0.31 pins [marketing-brief](./skills/marketing-brief/SKILL.md) v1.1.2 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.2. The strategy record value stops at the next field label, a brief with no labelled strategy line fails `UPSTREAM_LOCK_UNVERSIONED`, and a cascade waiver dated after the run date fails `CASCADE_WAIVER_FUTURE_DATED`.
