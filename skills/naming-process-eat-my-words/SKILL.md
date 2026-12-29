@@ -11,7 +11,7 @@ description: "Run a naming project through Alexandra Watkins's five stages: brie
 - Canonical slug: naming-process-eat-my-words
 - Framework name: Naming Process (Copy and Naming). The process is the five-stage naming process of the Eat My Words article; the Igor Naming Guide is a separate comparator framework, never part of this skill's process (see F2, F5).
 - Author credit: Alexandra Watkins (Eat My Words), "Coming Up with a Brand Name in Five Easy Steps" (2022). Attribution per the Master's settlement record item 2 (register R10; the article's retrieved metadata names a writer field "david" and displays no personal byline; the publisher identity page verifies Watkins as Eat My Words' founder and the book's author). Igor material, where the Master records it, carries Igor International's own credit, never Watkins's.
-- Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.3.2 (first compiled skill for this line, 2026-12-20)
 - Master: naming-process-eat-my-words Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one naming project (a brand, company, product or service) and its brief evidence, run the five stages in order and produce the output of F3: a brief, a creative territory, candidates with derivations, a twelve-criterion evaluation with honest unknowns, a scoped screening handoff (screening itself NOT RUN), and a status/fact sheet, followed by the reader layers of F8.
 
