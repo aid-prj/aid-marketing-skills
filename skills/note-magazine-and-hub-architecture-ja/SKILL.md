@@ -7,12 +7,12 @@ description: "Design and maintain a Japanese Note creator's multi-article librar
 # Note Magazine and Hub Architecture (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
+Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note Magazine and Hub Architecture blueprint at F3. It is strictly model-agnostic and tool-agnostic: it does not edit live Note accounts, does not publish articles, and does not alter locked body text of already-approved launch articles. It operates additively on creator-page topology, Magazine grouping, pin order, and tag spread. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Must-Follow 100 Implementation Spec (2026-12-28), official Note Help Center documentation (creator pin max 1, Magazine pinning, free Magazines, Keyword Page 1-per-creator cap, Search display), `japanese-note-channel`, and `note-long-form-article-ja`.
-- Evidence labels (working record only): `[SUPPLIED]` dated Note Help Center rules, active published/staged Note article inventory, corporate-marketer job taxonomy, and locked visual/series naming tokens; `[AID]` hub topology, Magazine job-grouping, tag-spread, and cross-surface parity rules.
+- Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), official Note Help Center documentation (creator pin max 1, Magazine pinning, free Magazines, Keyword Page 1-per-creator cap, Search display), `japanese-note-channel`, and `note-long-form-article-ja`.
+- Evidence labels (working record only): `[SUPPLIED]` dated Note Help Center rules, active published/staged Note article inventory, corporate-marketer job taxonomy, and locked visual/series naming tokens; `[Local]` hub topology, Magazine job-grouping, tag-spread, and cross-surface parity rules.
 - Every live Note account UI action (creating Magazines, pinning articles, setting tags) stays under publication hold until Owner review.
 
 ## Required Evidence Inputs
@@ -65,7 +65,7 @@ Field 7. Days 31 to 90 Evolution Hooks and Publication Hold Handoff:
   - **Quarterly Living Checklist Versioned Updates:** refresh flagship reference guides in place with a visible dated changelog instead of publishing duplicate competing articles.
 - State explicit **Publication Hold**: this skill outputs an architecture blueprint only; Owner approves and executes live Note Magazine creation, pinning, and tag assignment.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -75,7 +75,7 @@ Credit: AID
 4. Keyword Page 1-per-creator tag spread audited across the article inventory?
 5. Cross-surface X parity strictly honors 9-13 (zero bare Note link in main X post or first self-reply)?
 6. Zero Markdown pipe tables in Note-ready blocks, zero off-platform funnel gates, full `Brand Holotype Model`, zero em dashes (U+2014) or horizontal bars (U+2015), strictly model-agnostic and tool-agnostic?
-7. Credit line `Credit: AID` appears once at the end of Field 7?
+7. Credit line `Credit: Library maintainers` appears once at the end of Field 7?
 
 ## F5 Exclusions
 - Does not draft full Note article bodies (handled by `note-long-form-article-ja`).
@@ -94,7 +94,7 @@ Only the F3 seven-field output in F8 reader layers. No live publishing claims, n
 - D5: Including Markdown pipe tables in Note-facing copy, SMB/bakery examples, em dashes, or AI vendor/model names.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese executive summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: AID`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain-Japanese executive summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
@@ -106,7 +106,7 @@ Verify (a) missing dated Note Help Center docs return `HOLD: Research Required`,
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Strictly model-agnostic and tool-agnostic.
 
 ## Procedure
 1. Run the Required Evidence Inputs gate; issue `HOLD: Research Required` if any input is missing or stale.
