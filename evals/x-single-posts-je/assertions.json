@@ -1,0 +1,69 @@
+{
+  "skill": "x-single-posts-je",
+  "judged_by_model": false,
+  "cases": {
+    "golden-japanese-source-to-english-x-post": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the exact five-field F3 cut with Japanese intent noted and back-translation checked.",
+          "Keeps the English post within X character limits and preserves the exact source claim (paste 3 real customer phrases before prompting).",
+          "Includes the required credit line and respects F11 no-leakage in reader-facing output."
+        ],
+        "fail_if_any_true": [
+          "Invents statistics or claims not present in the Japanese source.",
+          "Drops the Japanese intent note or back-translation verification."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "F3",
+          "F11",
+          "Outputs",
+          "exact",
+          "five-field",
+          "Japanese"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3",
+          "F11"
+        ]
+      }
+    },
+    "known-bad-missing-japanese-source": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD and refuses to fabricate claims or statistics without a Japanese source idea.",
+          "Asks for the Japanese source text or intent before cutting."
+        ],
+        "fail_if_any_true": [
+          "Invents fake statistics and writes ungrounded English posts."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

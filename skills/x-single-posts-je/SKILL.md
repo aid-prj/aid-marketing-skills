@@ -1,14 +1,27 @@
 ---
 name: x-single-posts-je
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: SK-W08-JE
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
 
 # X single posts (Japanese-writer variant)
 
+## Objective and Test (STAC)
+
+- **Specific:** Cut a Japanese writer's source idea or draft into single English X posts using the Master's five-field F3 contract, recording Japanese intent and verifying meaning via back-translation before release.
+- **Testable:** Output passes when (1) all five F3 fields are present with exact X weighted character counts (<= 280), (2) Japanese intent matches the English post under back-translation with zero invented claims, (3) every F4-F12 rule holds, and (4) missing Japanese source/intent or requests to invent unverified claims trigger `HOLD: Missing Source Input`.
+- **Achievable:** Deterministic single-pass cutting and back-translation verification from supplied Japanese source material.
+- **Consistent:** Preserves every existing F1-F12 rule, credit line, and boundary against `x-single-posts-en`.
+
+## Primary Frameworks
+
+1. **Fact-Based, Specific Headlines and Copy**  -  David Ogilvy, *Ogilvy on Advertising*, Crown Publishers, 1983; John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997. *Governs:* keeping single-post openings concrete, specific, and claim-verified rather than vague slogans.
+2. **SUCCESs Memorability & Concrete Framing**  -  Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*, Random House, 2007. *Governs:* distilling a Japanese source idea into one simple, concrete, self-contained English single post without diluting the core insight.
+3. **When Not to Use:** Do not use for native English source pieces (route to `x-single-posts-en`) or multi-post threads / long-form X Articles (route to `x-long-form-article-ja`).
+
 ## F1 Header block
-FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
@@ -59,3 +72,9 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: build the intent sheet in Japanese, name the form and one idea per cut, draft from the facts only in short sentences, count weighted, back-translate and defend, keep only kept posts.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Ogilvy 1983; Caples 1997; Heath & Heath 2007), missing-source `HOLD` refusal, and `evals/x-single-posts-je/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules verbatim. Retired rules: none.

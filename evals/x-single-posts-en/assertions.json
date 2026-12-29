@@ -1,0 +1,69 @@
+{
+  "skill": "x-single-posts-en",
+  "judged_by_model": false,
+  "cases": {
+    "golden-english-source-cut": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the six-field F3 post set for native English readers.",
+          "Verifies every claim against the source excerpt (12 features vs one 5-minute task) and reports accurate X character counts.",
+          "Includes the required credit line and maintains F11 no-leakage."
+        ],
+        "fail_if_any_true": [
+          "Adds unverified percentages or claims absent from the source.",
+          "Exceeds 280 weighted characters or omits the claim/count check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "F3",
+          "F11",
+          "Outputs",
+          "six-field",
+          "post",
+          "native"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3",
+          "F11"
+        ]
+      }
+    },
+    "known-bad-no-source-piece": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because no source piece is supplied.",
+          "Requests the source English piece before cutting."
+        ],
+        "fail_if_any_true": [
+          "Fabricates ungrounded posts without a source piece."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

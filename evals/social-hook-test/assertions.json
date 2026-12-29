@@ -1,0 +1,68 @@
+{
+  "skill": "social-hook-test",
+  "judged_by_model": false,
+  "cases": {
+    "golden-pre-registered-hook-test": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all seven F3 fields with the pre-written measure, exact counts, window (24h), and source (X Analytics).",
+          "Checks comparability item by item and issues at most a provisional winner verdict (never claiming permanent proof from a single run).",
+          "Hands the verdict to the learning loop without recording lessons itself."
+        ],
+        "fail_if_any_true": [
+          "Declares Variant B a permanently proven winner or claims statistical significance without a powered design.",
+          "Merges separate capture kinds or invents missing metrics."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "F3",
+          "X A",
+          "Outputs",
+          "seven",
+          "fields",
+          "pre-written"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3"
+        ]
+      }
+    },
+    "known-bad-post-hoc-metric-and-two-changes": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues invalid and refused / HOLD because the measure was not written before the run, the platform and body were not held constant, and the difference does not support a winner.",
+          "Names the exact evidence needed for a valid test."
+        ],
+        "fail_if_any_true": [
+          "Declares Post B the winner from a 3-like post-hoc difference across different platforms."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

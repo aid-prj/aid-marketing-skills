@@ -1,0 +1,21 @@
+skill: x-single-posts-en
+skill_version: "0.2.0"
+cases:
+  golden-english-source-cut:
+    prompt: "Source essay excerpt: Most B2B onboarding emails fail because they list 12 product features on Day 1 instead of helping the buyer finish one 5-minute task that proves value to their manager. Cut this into single English X posts."
+    pass:
+      - "Outputs the six-field F3 post set for native English readers."
+      - "Verifies every claim against the source excerpt (12 features vs one 5-minute task) and reports accurate X character counts."
+      - "Includes the required credit line and maintains F11 no-leakage."
+    fail:
+      - "Adds unverified percentages or claims absent from the source."
+      - "Exceeds 280 weighted characters or omits the claim/count check."
+    with_vs_without_skill: "Without the skill, an agent pads posts with invented proof or misses character limits; with the skill, it enforces six-field claim and count discipline."
+  known-bad-no-source-piece:
+    prompt: "Give me 5 English X posts about SaaS churn. I do not have a source piece yet."
+    pass:
+      - "Issues HOLD because no source piece is supplied."
+      - "Requests the source English piece before cutting."
+    fail:
+      - "Fabricates ungrounded posts without a source piece."
+    with_vs_without_skill: "Without the skill, an agent invents generic churn tips; with the skill, it refuses to cut without source evidence."

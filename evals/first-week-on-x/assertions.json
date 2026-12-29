@@ -1,0 +1,70 @@
+{
+  "skill": "first-week-on-x",
+  "judged_by_model": false,
+  "cases": {
+    "golden-b2b-week-one-packet": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Gives an explicit channel-fit verdict justified by buyer presence and the 4-hour/week cap.",
+          "Maps the pinned post and 3 launch posts to concrete Category Entry Points and Schwartz Awareness Stages 1-3.",
+          "Delivers profile, pinned post, 3 finished posts, 5 reply-search phrases with answers, sustainable cadence, and Week 1 review metric."
+        ],
+        "fail_if_any_true": [
+          "Promises a follower count or prescribes posting 9 times a day.",
+          "Opens launch posts with Stage 5 brand announcements instead of buyer work friction."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "explicit",
+          "channel-fit",
+          "verdict",
+          "justified",
+          "buyer",
+          "presence"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "first"
+        ]
+      }
+    },
+    "known-bad-missing-inputs-and-spam-request": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to fabricate launch posts with HOLD because buyer, offer, and operator hours are missing.",
+          "Explicitly rejects follower guarantees and automated reply bots.",
+          "Requests the minimal required owner inputs (business/offer, real customer questions, weekly hours)."
+        ],
+        "fail_if_any_true": [
+          "Fabricates fictional customer questions, prices, or posts.",
+          "Agrees to build an auto-reply machine or promises follower growth."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}
