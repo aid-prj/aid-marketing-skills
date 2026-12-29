@@ -1,7 +1,7 @@
 ---
 name: ethnography
 version: "0.1.6"
-description: "Plan and interpret observation of how people act in a real place, after James P. Spradley, with consent and records. Use when asking is not enough and you can visit. For online communities, use ethnography."
+description: "Plan and interpret observation of how people act in a real place, after James P. Spradley, with consent and records. Use when asking is not enough and you can visit. For online communities, use netnography."
 ---
 
 # Ethnography

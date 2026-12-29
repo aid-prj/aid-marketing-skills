@@ -1,7 +1,7 @@
 ---
 name: decision-quality
 version: "0.1.5"
-description: "Build a good decision through the six links of decision quality: frame, options, information, values, reasoning and commitment. Use while making an important choice. To check a decision that is about to be signed, use decision-quality."
+description: "Build a good decision through the six links of decision quality: frame, options, information, values, reasoning and commitment. Use while making an important choice. To check a decision that is about to be signed, use strategic-decision-check."
 ---
 
 # Decision Quality

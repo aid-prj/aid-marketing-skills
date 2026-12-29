@@ -1,7 +1,7 @@
 ---
 name: design-thinking
 version: "0.1.4"
-description: "Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or experience for real users with a small, quick test. For a whole project from discovery to delivery, use design-thinking."
+description: "Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or experience for real users with a small, quick test. For a whole project from discovery to delivery, use double-diamond."
 ---
 
 # Design Thinking (d.school five-mode model)

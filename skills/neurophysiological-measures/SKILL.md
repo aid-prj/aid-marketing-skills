@@ -1,7 +1,7 @@
 ---
 name: neurophysiological-measures
 version: "0.1.5"
-description: "Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one person's feeling or of sales. For brain scans, use neurophysiological-measures."
+description: "Read what skin response, EEG or facial muscle measures can and cannot say about an ad. Use when a report cites biometric results. They are group signals, never evidence of one person's feeling or of sales. For brain scans, use fmri-creative-pre-test."
 ---
 
 # Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)
