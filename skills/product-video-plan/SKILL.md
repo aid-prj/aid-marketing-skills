@@ -7,12 +7,12 @@ description: "Plan one product video that can be shot: viewer, problem, what to 
 # Product Video Skill
 
 ## F1 Header block
-Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is AID only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is the library only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No single-author primary is held and none is claimed. The convergent secondary record is: What a Story, "How to Write a Product Demo Video Script (+ Template)", and UGCMade, "The Product Videos Playbook: Strategy, Story, and Conversion" (2025-11-08), both read first hand 2026-12-20, cross-checked against the Poindeo demo script template, with Wistia length data used only as reported inside those guides. Nothing in this skill is an author's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shootable plan for one product video, specified at F3. It decides the one viewer, the one problem, the one workflow to show, the one proof or its honest absence, the placement fit, and the one next step, and it writes the brief, the timed script, and the shot list. It does not buy advertising, schedule posts, promise views or sales, show features the product does not have, or present a feature tour as a product video. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the brief confirmations, claim checks, and measurement reads the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: the secondary record in source-gate-v2.md (S-A What a Story guide; S-B UGCMade Playbook, published 2025-11-08; S-C Poindeo template as cross-check; S-D Wistia data as reported, not read first hand). Evidence labels: [A] a pinned source (none held as primary in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or guide material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No conversion rate, view rate, or effect size is supplied by the pinned sources as a rule, and no run states one; numbers in a run come only from the case facts, each with its source on the same line, and spoken pace of about 140 words per minute is a fitting guide only.
+Pin: the secondary record in source-gate-v2.md (S-A What a Story guide; S-B UGCMade Playbook, published 2025-11-08; S-C Poindeo template as cross-check; S-D Wistia data as reported, not read first hand). Evidence labels: [A] a pinned source (none held as primary in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or guide material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No conversion rate, view rate, or effect size is supplied by the pinned sources as a rule, and no run states one; numbers in a run come only from the case facts, each with its source on the same line, and spoken pace of about 140 words per minute is a fitting guide only.
 
 ## Required Evidence Inputs
 
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 8. やらないこと：この動画で扱わないものを名前で挙げる（例：全機能の紹介、会社の紹介から始めること、証拠のない効果の約束、次の一歩を2つ以上置くこと）。
 9. 公開前の確かめと、公開後の測り方：公開前に確かめる項目（台本と画面が合っているか、字幕が正しいか、音なしで伝わるか、次の一歩が1つか）を書き、公開後に測るものを書く（どこで見る人が離れたか、次の一歩が押されたか）。直す場合は1度に1つの要素だけを変えると書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：AIDProduct Video Skill。本出力の方法は二次資料の相互確認に基づき、特定の著者の原文ではない。
+出典：ライブラリ管理者、Product Video Skill。本出力の方法は二次資料の相互確認に基づき、特定の著者の原文ではない。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -58,7 +58,7 @@ The ten items are produced in that order inside the framework output, and the cr
 Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
 
 ## F5 Exclusions (named, from the Master section 13.3)
-Feature tour videos (every feature in one video); brand films and company introductions as the opening or the whole; PAS, FAB, and PSDP-C as separate imported frameworks (alternative patterns named inside one source; never mixed, never credited as separate methods); JTBD, positioning, and other AID frameworks as imported method; advertising buying, posting schedules, and channel growth tactics; guaranteed outcomes of any kind (no view count, conversion change, or sales effect is promised); invented demonstrations (staged results, features that do not exist, testimonials or counts not actually held).
+Feature tour videos (every feature in one video); brand films and company introductions as the opening or the whole; PAS, FAB, and PSDP-C as separate imported frameworks (alternative patterns named inside one source; never mixed, never credited as separate methods); JTBD, positioning, and other library frameworks as imported method; advertising buying, posting schedules, and channel growth tactics; guaranteed outcomes of any kind (no view count, conversion change, or sales effect is promised); invented demonstrations (staged results, features that do not exist, testimonials or counts not actually held).
 
 ## F6 No additions rule
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends an advertising buy, sets a posting schedule, or promises that a video will raise sales by any amount.
@@ -90,14 +90,14 @@ Fill the five-line brief: one viewer concretely, the trigger moment, the one job
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `product-video-plan` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Product video plan / 商品動画の企画
 - **Subject:** Making it
 - **Core question:** Which moment makes people get it?
@@ -106,7 +106,7 @@ A run of `product-video-plan` is **NOT complete** until the filled framework tem
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -114,7 +114,7 @@ A run of `product-video-plan` is **NOT complete** until the filled framework tem
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -169,7 +169,7 @@ F-f. Exactly one next step, low-risk, matched to the placement. [P, S-A and S-B]
 F-g. Length, shape, and captions fit the placement; the story reads with the sound off. [P, S-B] (F)
 F-h. Every claim and scene matches the real product; no number without its source. [P, S-A] (F)
 F-i. Exclusions are named, and no feature tour or company opening appears. [P] (F)
-F-j. The credit line closes the framework output, character exact, stating the secondary basis. [AID]
+F-j. The credit line closes the framework output, character exact, stating the secondary basis. [Local]
 14.2 Answer key: no author's worked example with an input and output pair is held as a primary; the two secondary teaching applications are recorded in section 5. Beyond those, NONE SUPPLIED.
 14.3 Planted errors (one typical error each, applied to a known-good output):
 P1. The opening is replaced by a logo animation and a company introduction. (Breaks F-b.)
@@ -181,7 +181,7 @@ P5. Captions are dropped and the key point is carried only by the voice-over. (B
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -198,5 +198,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

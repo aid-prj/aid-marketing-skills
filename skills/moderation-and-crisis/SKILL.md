@@ -1,6 +1,5 @@
 ---
 name: moderation-and-crisis
-version: "0.1.0"
 legacy_id: SK-S17
 description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill."
 ---
@@ -8,11 +7,11 @@ description: "Decide how to treat a hostile, false or viral comment: draft a rep
 # Moderation and Crisis Handling
 
 ## F1 Header block
-FW ID: this skill | Framework: Moderation and crisis handling | Author credit: AID Skills Map v0.3 (AID), in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Moderation and crisis handling | Author credit: Skills Map v0.3 (the library), in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field moderation output at F3 (record, classification and escalation check, decision, draft or silence or escalation note, exclusions and holds, next evidence and report). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checks and evidence gathering, and it may name a decision only the owner can make, as the owner's, with later steps gated on it. Standing caveat on the face of the Master: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the external texts the entry names, which are not held.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3, Part C entry S-17 and its framing lines, read first-hand. Labels: [A] held Map text, [AID] standing rule or local design. Absent evidence: "not supplied". Not held, no rule rests on them: Coombs, Situational Crisis Communication Theory; Difficult Conversations; any B-20 text beyond the Map framing.
+Pin: Skills Map v0.3, Part C entry S-17 and its framing lines, read first-hand. Labels: [A] held Map text, [Local] standing rule or local design. Absent evidence: "not supplied". Not held, no rule rests on them: Coombs, Situational Crisis Communication Theory; Difficult Conversations; any B-20 text beyond the Map framing.
 
 ## Required Evidence Inputs
 
@@ -34,7 +33,7 @@ Field 3. Decision: one decision only, chosen from this list (answer with data, c
 Field 4. Draft reply, silence record, or escalation note: exactly one of these, matching Field 3. A draft reply is a draft for the owner's approval, never a posted reply, and in a crisis (a pile-on, a safety matter, or a legal matter that has not been escalated only because no threat or claim is present) no draft is marked ready to send without the owner's approval. A draft uses only facts recorded in Field 1, states a limit the record supports where the record has one, thanks the reader where thanks is honest, and never invents a fact, a motive, a number, or an apology for something the record does not show. A silence record states the reason silence is the kind and safe choice for this incident. An escalation note states, for the owner only and never as a public reply, what arrived, what was preserved, what was not done, and what decision only the owner can make.
 Field 5. Exclusions and holds: every act this skill refuses for this incident, stated as guidance early enough to bind the run (never delete or hide a comment before Field 1's record exists, and never delete criticism at all; never invent a fact about the incident; never post or send a public reply in a crisis without the owner's approval; never answer a safety threat or a legal claim inside the skill; never argue, mock, or answer in kind; never promise an outcome, a correction to a result, or a change the record does not support; never merge the completion count and the comprehension count in any report). Each held item names what would release it (the owner's decision, the missing fact supplied, or the threat or claim withdrawn and recorded).
 Field 6. Next evidence, report, and reopening: what to check next and when, stated as observations and record checks only; the report line for this incident, with the completion count and the comprehension count kept separate where a report is involved; what remains "not supplied" stated as still unknown; and the observation that would reopen this decision (a new fact supplied, the same misstatement spreading to a new place, the owner deciding the escalated point, or a repeat incident from the same source).
-Credit line, written exactly as the last line of the framework output: 出典：AID Skills Map v0.3, Moderation and crisis handling (S-17), 2026-12-15. AID.
+Credit line, written exactly as the last line of the framework output: 出典：Skills Map v0.3, Moderation and crisis handling (S-17), 2026-12-15. Library maintainers.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

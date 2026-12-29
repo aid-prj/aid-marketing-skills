@@ -8,11 +8,11 @@ description: "Turn one finished framework result into plain words: conclusion, w
 # Plain-Language Translator Layer
 
 ## F1 Header block
-FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
 
 ## F2 Source pin
-Pin: AID-original. Basis is the project's own plain-explanation layer standard (template v1.3 layer applied across the catalogue on 2026-12-19; settled rules in template v1.4 sections 15 to 17, prevention pack sections E and F, and the plain blocks of passed skills), plus content plan v9 section 4.3 for the staffer shape. Labels: [AID] local design throughout. Absent evidence: "not supplied". No external author is claimed.
+Pin: library original. Basis is the project's own plain-explanation layer standard (template v1.3 layer applied across the catalogue on 2026-12-19; settled rules in template v1.4 sections 15 to 17, prevention pack sections E and F, and the plain blocks of passed skills), plus content plan v9 section 4.3 for the staffer shape. Labels: [Local] local design throughout. Absent evidence: "not supplied". No external author is claimed.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +22,7 @@ Field 3. 次にやること: up to three actions for this week, each naming who,
 Field 4. スタッフへの伝え方: two to three sentences the reader can say as is. For an owner reader, the wording is for staff and family: what was found, what happens next, and what does not change yet. For a staffer reader, the wording takes the upward and internal-explanation shape: what the framework output says, what it means for the current plan, and the words for gaining the boss's agreement or for pushing back on an outside proposal, using only claims the framework output contains.
 Field 5. 足りない点の知らせ: every point the plain reader needs that the framework output leaves ambiguous, missing, or in unexplained jargon with no honest plain replacement, listed plainly as a gap to be settled in the framework output, each with what is missing and who must supply it. A gap is flagged here, never filled in Fields 1 to 4. If there is no such gap, this field states なし.
 Jargon rule for Fields 1 to 4: at most three framework terms, each replaced by a plain word or explained in everyday words in the same sentence at first use, and the same plain word used every time after. A term with no honest plain replacement is not used in Fields 1 to 4 and is flagged in Field 5. No evidence tags, rule numbers, framework IDs, version labels, or other frameworks or authors appear in Fields 1 to 4.
-Credit line, written exactly as the last line of every output: 出典：AID平易な説明レイヤー標準、2026年12月19日。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of every output: 出典：ライブラリの平易な説明レイヤー標準、2026年12月19日。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -72,10 +72,10 @@ Master section 7 order: list the source conclusion, certainty, reasons, numbers,
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-DM-025` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `FW-DM-025` in the AID 249-framework slide index (Rewrites one finished result in plain words. It works on the text of another slide). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `FW-DM-025` in the 249-framework slide index (Rewrites one finished result in plain words. It works on the text of another slide). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -83,7 +83,7 @@ A run of `FW-DM-025` is **NOT complete** until a clean filled visual-summary car
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
