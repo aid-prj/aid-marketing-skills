@@ -1,5 +1,6 @@
 ---
 name: scheduled-queue-qa
+version: "0.1.0"
 legacy_id: SK-S22
 description: "Check a batch of approved posts before they go out: images, links, language, credits and times. Use for a posting queue. For a single article, use SK-A16."
 ---
@@ -7,7 +8,7 @@ description: "Check a batch of approved posts before they go out: images, links,
 # Scheduling Operations and Queue QA
 
 ## F1 Header block
-FW ID: SK-S22 | Skill: Scheduling operations and queue QA | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-S22 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-S22 | Skill: Scheduling operations and queue QA | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-S22 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill checks approved posts before they go out (images, links, language versions, affiliate tag, credits, SEO fields, timing), lets only items that pass every check stand in the queue, and holds and routes back every item that fails. It publishes and posts nothing itself, and no live loading happens without the owner's go-ahead for that queue. The plain block at F8 is a chartered explanatory layer: separate container, stated here as explanatory and not the Master's framework content, nothing in it presented as the Master's content, no distortion of the framework output, and its next steps stay inside the Master's scope as checks, holds, and evidence gathering. A plain block may name a decision only the owner can make, as the owner's, with later steps gated on it; it never decides in the framework's place.
 
 ## F2 Source pin

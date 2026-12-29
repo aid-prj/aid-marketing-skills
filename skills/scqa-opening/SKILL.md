@@ -12,7 +12,7 @@ description: "Write only the opening of a document as situation, complication, q
 - FW ID: FW-DM-013
 - Framework name: SCQA (Situation, Complication, Question, Answer), the introduction structure
 - Author credit: Barbara Minto, The Pyramid Principle (1987 text, chapters 2 and 4 for the introduction)
-- Skill version: 0.1.3 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.1.5 (first compiled skill for this line, 2026-12-20)
 - Master: FW-DM-013 Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one document a reader must decide on (a one-page plan, a proposal, an explanation) and produce only its opening: the Situation the reader accepts, the Complication that changed it, the one Question that change raises, and the Answer proposed, in the output specification of F3, followed by the reader layers of F8. The document's body (the pyramid of support) is not this skill's work.
 
