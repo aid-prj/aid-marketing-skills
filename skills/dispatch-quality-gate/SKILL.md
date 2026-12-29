@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.1.0"
+version: "2.2.0"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,9 +8,9 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.1.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.2.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
-- Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
+- Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `visual-identity-option-generation`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
 ## Objective
 
@@ -31,7 +31,7 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 | All reader-facing / creative | `foundation-order-gate`, `stac-objective-setting` |
 | `brief` | `pre-flight-skill-discovery`, `delegation-contract-enforcer` |
 | Creative (`article`, `social_post`, `profile_text`, `visual`, `profile_visual`, `carousel`) | `research-skills-before-iterating-output` |
-| Visuals (`visual`, `profile_visual`, `carousel`) | `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency` |
+| Visuals (`visual`, `profile_visual`, `visual_identity`, `carousel`) | `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency` (plus `visual-identity-option-generation` for `visual_identity`) |
 | Carousels (`carousel`) | `carousel-and-diagram-sequence-brief` |
 
 ## Hard Checks (No Soft Warnings for Core Violations)
@@ -48,6 +48,8 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 
 9. **Owner-question filter**: every planned question to the owner in the manifest or an attached approval packet is classified as strategy, money, legal, irreversible, or creative. A creative question fails, even if it is labelled as another category. Decide it with a target-reader test against the locked STAC criteria and a non-maker check. Use `--owner-packet` to check a standalone approval packet.
 10. **Output-type library**: every creative deliverable names `output_type` with a project registry. No registered template or no approved exemplar is a hard **FAIL** until `output-type-onboarding` is complete. Dispatch may send the first piece only after research, live measurement, template registration, and the STAC lock are recorded. With `output_type.first_piece: true`, that first piece may be shown after a passing reader test and non-maker review, and is registered as the exemplar on approval. Refuse this exception once an approved exemplar exists.
+
+11. **Visual-identity option-generation show packet (v2.2.0)**: at `--stage show`, any `visual_identity` deliverable or manifest declaring `visual_identity` is refused if it lacks a dated reference research record (`VI_MISSING_RESEARCH`), a full-brief record with real assets and `fragment_only: false` (`VI_FRAGMENT_ONLY`), a pre-scoring stylistic-range check across distinct visual axes (`VI_MISSING_RANGE_CHECK`), complete-lockup evidence (`VI_INCOMPLETE_LOCKUP`), or routed-tool verification matching the project's image routing config (`VI_UNROUTED_TOOL`).
 
 ## Failure Handling
 

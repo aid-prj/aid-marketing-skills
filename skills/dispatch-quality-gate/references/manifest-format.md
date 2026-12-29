@@ -101,3 +101,14 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `objective_cascade.chain`: ordered stage blocks (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`, `brief`, `output`), each with `objective_id`, `stac_objective`, `observable_test`, `locked_at`, and (after `strategy`) `parent_objective_ref` (`objective_id` plus `version` or `sha256`) and `serves_parent`.
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
+
+
+## Visual-Identity Option-Generation Show Packet (v2.2.0)
+
+Deliverables of type `visual_identity` (or any visual manifest declaring a `visual_identity` section) are checked at `--stage show` for five mandatory records:
+
+- `visual_identity.research_record`: `path` (non-empty file on disk) and `sources_count >= 1` (refusal code `VI_MISSING_RESEARCH`).
+- `visual_identity.full_brief_record`: `path` (non-empty file on disk), `fragment_only: false`, `includes_full_wordmark: true`, `includes_logo_asset: true`, and `includes_tagline: true` (or `no_tagline_confirmed: true`) (refusal code `VI_FRAGMENT_ONLY`).
+- `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, `distinct_directions_count >= 3`, `distinct_axes` with at least 2 axes, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`).
+- `visual_identity.complete_lockup_evidence`: `path` (non-empty file on disk), `all_options_complete: true`, and empty `missing_assets` (refusal code `VI_INCOMPLETE_LOCKUP`).
+- `visual_identity.routing`: `image_class`, `routed_tool`, `tool_used` (must match `routed_tool`), and optional `routing_config_path` (existing non-empty file) (refusal code `VI_UNROUTED_TOOL`).

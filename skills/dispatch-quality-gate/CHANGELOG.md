@@ -1,5 +1,12 @@
 # Changelog: dispatch-quality-gate
 
+## v2.2.0 (2026-12-29)
+- Objective: ensure every visual-identity or logo-lockup option set reaching the owner looks professionally stylish, covers a genuinely different range of styles, and is complete with every asset in place, using the project's routed image tool.
+- Fix record (missed objective and stage): a prior banner and lockup run missed this objective at the brief and generation stages (no reference research, unrouted generic image tool producing one typeface hand at different weights, fragment-only prompt omitting real logo and tagline, and no pre-scoring stylistic-range check).
+- Added `visual_identity` deliverable type and `check_visual_identity()` at `--stage show` in `scripts/aid_dispatch_gate.py` with five distinct refusal codes: `VI_MISSING_RESEARCH`, `VI_FRAGMENT_ONLY`, `VI_MISSING_RANGE_CHECK`, `VI_INCOMPLETE_LOCKUP`, and `VI_UNROUTED_TOOL`.
+- Updated `references/manifest-format.md`, `assets/aid-run-manifest.template.yaml`, and `evals/evals.md`.
+- Added unit test suite `tests/test_visual_identity_gate.py`.
+
 ## v2.1.0 (2026-12-29)
 - Added canonical objective cascade schema ([references/objective-cascade.md](references/objective-cascade.md)) covering Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief, and output.
 - Enforced parent link integrity, upstream staleness detection (version, SHA-256, and lock timestamp), lead-with-objective checks for briefs and fix records, labelled backstop rules, and explicit refusal codes in `scripts/aid_dispatch_gate.py`.
