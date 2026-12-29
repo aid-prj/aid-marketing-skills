@@ -12,7 +12,7 @@ Basis, on the skill's face: SECONDARY. No primary text is held. This skill rests
 Scope statement, on the skill's face: this skill produces only the Master's own output, a mathematical marketing strategy for one named business in one named market, specified at F3. It reads the market structure, separates preference, awareness, and distribution or distance, names one gravity point, sets a wide strategic target with a core target as spending order only, builds in the order WHO, WHAT, HOW, and states a demand forecast with its verification cycle. It does not produce advertising executions, pricing decisions, or product plans as its output; it does not teach Katana's undisclosed formulas; it never promises a forecast accuracy or a sales result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the counts, observations, and forecast checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: SECONDARY basis as recorded in source-gate-v2.md. Primary identified, not held: Morioka Tsuyoshi and Imanishi Seiki, 『確率思考の戦略論 USJでも実証された数学マーケティングの力』, KADOKAWA, 2016, ISBN 9784041041420; title, authors, publisher, date, ISBN, publisher summary, and table of contents verified from the publisher and bookseller record on 2026-12-20; full text not read. Evidence labels: [A] a held primary (none in this line), [C] a documented case in a source, [I] interpretation, [P] named published secondary material, [AID] local design choice. Every framework element in this skill is [P]. Absent evidence is written "not supplied", in Japanese reader text as わからない, never filled in. No proprietary formula, accuracy figure, or sales result for the reader's business is stated by any run; figures in a run come only from the case facts.
+Pin: SECONDARY basis as recorded in source-gate-v2.md. Primary identified, not held: Morioka Tsuyoshi and Imanishi Seiki, 『確率思考の戦略論 USJでも実証された数学マーケティングの力』, KADOKAWA, 2016, ISBN 9784041041420; title, authors, publisher, date, ISBN, publisher summary, and table of contents verified from the publisher and bookseller record on 2026-12-20; full text not read. Evidence labels: [A] a held primary (none in this line), [C] a documented case in a source, [I] interpretation, [P] named published secondary material, [Local] local design choice. Every framework element in this skill is [P]. Absent evidence is written "not supplied", in Japanese reader text as わからない, never filled in. No proprietary formula, accuracy figure, or sales result for the reader's business is stated by any run; figures in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Katan
 8. 組み立ての順序：WHO（誰に）、WHAT（何の価値を）、HOW（どう届けるか）の順に書き、HOWから始まっている案があれば、その旨を書いてWHOに戻す。
 9. 需要予測と検証：次の期間の需要の予測値、その根拠にしたデータ、予測が外れた場合に翌週または次の周期でずれの要因を分析する手順を書く。予測は保守的に置くこと、都合のよいデータだけを選んでいないかを点検する行を置くこと。精度の約束は書かない。
 10. 出典行：最後に次の行をそのまま置く。
-出典：森岡毅・今西聖貴『確率思考の戦略論 USJでも実証された数学マーケティングの力』（KADOKAWA、2016年）に基づく数学マーケティング（株式会社刀）。本出力は二次資料に基づく要約であり、著者の原文そのものではない。AID
+出典：森岡毅・今西聖貴『確率思考の戦略論 USJでも実証された数学マーケティングの力』（KADOKAWA、2016年）に基づく数学マーケティング（株式会社刀）。本出力は二次資料に基づく要約であり、著者の原文そのものではない。the library
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -90,14 +90,14 @@ Define the market as consumers buy it, and state the evoked set and the business
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `mathematical-marketing` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Mathematical marketing / 数学マーケティング
 - **Subject:** Strategy
 - **Core question:** People don't choose us. Which of three things is missing?
@@ -106,7 +106,7 @@ A run of `mathematical-marketing` is **NOT complete** until the filled framework
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -114,7 +114,7 @@ A run of `mathematical-marketing` is **NOT complete** until the filled framework
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
