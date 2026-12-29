@@ -10,7 +10,7 @@ description: "Start a decision from what really matters: separate basic aims fro
 
 - Canonical slug: value-focused-thinking
 - Framework: Value-Focused Thinking, Ralph L. Keeney, Value-Focused Thinking: A Path to Creative Decisionmaking (Harvard University Press, 1992).
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: value-focused-thinking Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

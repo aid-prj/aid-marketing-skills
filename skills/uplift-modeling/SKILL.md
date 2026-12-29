@@ -7,7 +7,7 @@ description: "Find who buys because of a contact and who would buy anyway, with 
 # Uplift Modeling
 
 ## F1 Header block
-Canonical slug: uplift-modeling | Framework: Uplift Modeling | Author credit: Radcliffe; Kane, Lo and Zheng; Künzel, Sekhon, Bickel and Yu, in the exact credit line at F3 | Skill version: v0.1.3 | Master: uplift-modeling Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: uplift-modeling | Framework: Uplift Modeling | Author credit: Radcliffe; Kane, Lo and Zheng; Künzel, Sekhon, Bickel and Yu, in the exact credit line at F3 | Skill version: v0.1.5 | Master: uplift-modeling Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Uplift Modeling design, evaluation, and targeting decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design, evaluation, and checking steps.
 
 ## F2 Source pin
