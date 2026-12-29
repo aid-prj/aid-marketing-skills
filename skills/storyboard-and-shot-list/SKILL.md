@@ -155,9 +155,9 @@ F-c. Every panel conveys both the physical environment and the spatial quality (
 F-d. Every moving shot carries arrow or caption notation for movement and screen direction; static shots say so. [A, ch. 3] (F)
 F-e. Panel and list row match shot for shot on size, angle, lens, and movement. [A, ch. 5, p. 105; row form P] (F)
 F-f. The continuity check is run in story order and stated per scene, with failures named or carried as 未定. [A, ch. 3] (F)
-F-g. Script beats in no shot are listed as gaps; undecided points carry an owner and a deadline. [the library evidence discipline, on Katz's missing-input practice] (F)
+F-g. Script beats in no shot are listed as gaps; undecided points carry an owner and a deadline. [Local: evidence discipline, on Katz's missing-input practice] (F)
 F-h. No shot is invented from no script beat without the 台本外の提案 mark. [A, ch. 1 and ch. 5, in substance] (F)
-F-i. The SECONDARY columns are marked as practitioner convention and never presented as Katz's prescription. [the library provenance rule] (F)
+F-i. The SECONDARY columns are marked as practitioner convention and never presented as Katz's prescription. [Local: provenance rule] (F)
 F-j. The credit line closes the framework output, character exact. [Local]
 14.2 Answer key: the author's own worked example is the Appomattox shot plan in section 2 [C]: input, a script scene of Lee's surrender seen from the Northern soldiers' side; author's output, an image list first, then a shot plan whose first shot stays at full shot distance or wider because the point of view requires the audience to strain to read Lee's face, recorded in a written shot list entry (wide shot, long focal length, modest high angle, pan with the entering horseman). No other complete input and output pair is supplied in the held text; NONE SUPPLIED beyond this example.
 14.3 Planted errors (one typical error each, applied to a known-good output):

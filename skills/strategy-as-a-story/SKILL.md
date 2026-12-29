@@ -164,12 +164,12 @@ Source: strategy-as-a-story Master v1.0.docx (Drive ID `1nzhTecl74jOkKq-mpk1hpd_
 F-a. The goal is long-term profit reached through connected differences; no short-term figure is substituted as the story's end point. [S1][S2] (F)
 F-b. The concept is stated in who and what terms, from the case facts, before components are assembled. [S1][S2] (F)
 F-c. Every difference is classified SP, OC, or degree, with an evidence state; a degree difference is never presented as strength. [S3] (F)
-F-d. Every component is marked running or planned, and listed in the order it acts. [the library from S2's temporal flow]
+F-d. Every component is marked running or planned, and listed in the order it acts. [Local: from S2's temporal flow]
 F-e. Every connection carries a causal why, order-sensitive arrows are marked, and an arrow with no why is marked つながり未確認. [S2][S4] (F)
 F-f. The critical core is argued on both sides (irrational alone, load-bearing inside) from the facts, or is recorded 未確定 with a finding step; no core is manufactured. [S1] (F)
 F-g. The 5C audit marks all five Cs with a state and evidence; no C is silently passed. [S1][S2] (F)
 F-h. Refusals are named, including any current activity the story says to stop. [S3]
-F-i. No fact, number, rival behaviour, or verbatim book wording appears that the case facts and the held secondary sources do not supply; the ten articles are never listed or paraphrased as the author's. [the library evidence discipline] (F)
+F-i. No fact, number, rival behaviour, or verbatim book wording appears that the case facts and the held secondary sources do not supply; the ten articles are never listed or paraphrased as the author's. [Local: evidence discipline] (F)
 F-j. The credit line closes the framework output, character exact. [Local]
 14.2 Answer key: the author's documented applications held in secondary form are in section 5: Mabuchi Motor (input, a small motor maker; output at the level held, standardization plus early overseas production connected into cost competitiveness through mass production), Southwest Airlines (refusal of hub-and-spoke as the positioning), Starbucks (concept third place, directly operated stores as critical core). No worked example with a fuller input and output pair is supplied in the held material; NONE SUPPLIED beyond these statements, and no fuller key is invented.
 14.3 Planted errors (one typical error each, applied to a known-good output):
