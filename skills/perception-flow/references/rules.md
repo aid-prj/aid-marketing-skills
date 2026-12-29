@@ -6,7 +6,7 @@
 - Skill version: 0.2.24 (2026-12-29; both sequence coverage alternatives require a designed-stage hit; template v1.4 unchanged). Previous: 0.2.23 (2026-12-29; 4-state rubric, calibrated per-box floors, sequence coverage, panel schema v2 with moves_when; template v1.4 unchanged). Previous: 0.2.22 (2026-12-29; do not use a fix count as the main proof; show the discovery the reader made because of the order of asking; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.21 (2026-12-29; one box starts one transition and is not required to prove a result always happens; writing pattern for each skeptic type; shorten wording rather than drop a final 。; judging follows the locked next perception, including its hedges; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.20 (2026-12-29; fixed reader panel and judging rubric for the read-aloud test, shared by the maker pretest and the non-maker review; template v1.4 unchanged). Previous: 0.2.19 (2026-12-29; stimulus anatomy: visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, and the shareable thing itself at later stages; template v1.4 unchanged). Previous: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
-- Locked sheet: `template/perception-flow-sheet.html`, template v1.5 (Perception Flow Model v5.0 verified, book pp. 166-167, 174-175), specified in `template-spec.md`. Its use is fixed in Section T.
+- Locked sheet: `template/perception-flow-sheet.html`, template v1.5 (Perception Flow Model v5.0 verified, book pp. 166-167, 177-178), specified in `template-spec.md`. Its use is fixed in Section T.
 
 ## COMPLETION CONDITION (read this first)
 
@@ -260,7 +260,7 @@ The eight states, the seven stimuli between them, the frame-outside fields and t
 
 ### T8. Changing the template
 
-A run never changes it. A change is a new template version with a new skill version. Template v1.5 (skill v0.3.0, verified against Perception Flow Model v5.0, book pp. 166-167, 174-175) has the SHA-256 `a4bc06117a7bf1d9973362ccae06a2eb8543151cfbfa1e3b85e8fb44987fd786`. Template v1.4 (skill v0.2.10) had the SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`. Template v1.2 (skill v0.2.8) had the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e` and is kept unchanged in its own archive. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
+A run never changes it. A change is a new template version with a new skill version. Template v1.5 (skill v0.3.0, verified against Perception Flow Model v5.0, book pp. 166-167, 177-178) has the SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`. Template v1.4 (skill v0.2.10) had the SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`. Template v1.2 (skill v0.2.8) had the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e` and is kept unchanged in its own archive. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
 
 ### T9. The delivered sheet carries finished values only (added in v0.2.7, 27 December 2026)
 
@@ -290,7 +290,7 @@ These three patterns bind the prose records the Procedure produces. They state, 
 
 ## Elements (summary; the Master's section 3 is the record)
 
-EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 perception/recognition （認識／パーセプション）; EL4 perceptual stimulus （知覚刺激）; EL5 media/carrier （メディア／媒体）; EL6 KPI/checks (KPI). The book's standard-form display （図表2-6): the 枠外 frame (brand, campaign, strategy; purpose, area, target population, learning purpose) over eight states, 1 現状， 2 課題認知， 3 興味， 4 購入， 5 第一印象， 6 使用体験， 7 愛着， 8 発信 (terminal advocacy, with feedback loop h -> ①-⑦へ, book pp. 166-167, 174-175), with stimuli ① to ⑦ between adjacent states only.
+EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 perception/recognition （認識／パーセプション）; EL4 perceptual stimulus （知覚刺激）; EL5 media/carrier （メディア／媒体）; EL6 KPI/checks (KPI). The book's standard-form display （図表2-6): the 枠外 frame (brand, campaign, strategy; purpose, area, target population, learning purpose) over eight states, 1 現状， 2 課題認知， 3 興味， 4 購入， 5 第一印象， 6 使用体験， 7 愛着， 8 発信 (terminal advocacy, with feedback loop h -> ①-⑦へ, book pp. 166-167, 177-178), with stimuli ① to ⑦ between adjacent states only.
 
 ## Step 9. Reality check (named step, added in v0.2.12, 2026-12-28)
 
@@ -408,22 +408,22 @@ This self-contained design specification governs every visual deliverable (frame
 - **Typography and Design Standards:**
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 - **Terminal Image Gate:**
-  - Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.5, SHA-256 `a4bc06117a7bf1d9973362ccae06a2eb8543151cfbfa1e3b85e8fb44987fd786`).
+  - Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.5, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`).
 
 
 ## Perception Flow Model v5.0 Rules (v0.3.0; book pp. 166-298)
 
 Full bibliographic entry and page map live in [sources.md](sources.md).
 
-### 1. Canonical v5.0 eight-state split (book pp. 166-167, 174-175)
+### 1. Canonical v5.0 eight-state split (book pp. 166-167, 177-178)
 - **Objective:** Keep every stage name aligned to the exact consumer perception work that stage performs, especially post-purchase experience and habit formation.
 - The canonical v5.0 standard form has eight states: **1 現状 (Current state) -> 2 課題認知 (Problem recognition) -> 3 興味 (Interest) -> 4 購入 (Purchase) -> 5 第一印象 (First impression) -> 6 使用体験 (Usage experience) -> 7 愛着 (Attachment) -> 8 発信 (Advocacy)**, with seven stimuli (`①` to `⑦`) and the advocacy feedback loop (`h -> ①-⑦へ`).
 - Compared with the 2021 edition, `認知 -> 課題認知`, `試用 -> 第一印象`, `満足 -> 使用体験`, and `再購入 -> 愛着`. Do not use the superseded 2021 labels in a v5.0 record unless explicitly documented as a legacy variant.
 
-### 2. Elevator Model and target exclusion (book pp. 172-175)
+### 2. Elevator Model and target exclusion (book pp. 172-174)
 - **Objective:** Protect brand meaning and marketing return on investment by designing backward from Attachment (【愛着】) rather than maximizing raw upper-stage inflow.
 - Every v5.0 flow must record `target_exclusion`: an explicit statement of **who to avoid acquiring** at upper stages because they are likely to be dissatisfied after purchase and damage brand meaning through negative experience or word of mouth.
-- For detailed design of States 5 to 7 using the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (book pp. 235-241).
+- For detailed design of States 5 to 7 using the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (book pp. 235-240).
 
 ### 3. Two-pass build order: Step 2 anchors then Step 3 bridges (book pp. 251-269)
 - **Objective:** Anchor the flow in real consumer research before bridging intermediate states logically, preventing marketer-convenient fiction.
@@ -439,24 +439,24 @@ Full bibliographic entry and page map live in [sources.md](sources.md).
   4. `consumer_evidence_basis`: every stimulus-to-perception shift is justified with consumer evidence;
   5. `optimal_media_match`: optimal media is chosen to connect each stimulus and target.
 
-### 5. Read-aloud flow verification order (book p. 284)
+### 5. Read-aloud flow verification order (book pp. 283-284)
 - **Objective:** Confirm that perception, observable behavior, and stimulus connect seamlessly from start to advocacy before setting KPIs.
-- Read the completed flow aloud in the exact alternating order: `a -> 1 -> ① -> b -> 2 -> ② -> c -> 3 -> ③ -> d -> 4 -> ④ -> e -> 5 -> ⑤ -> f -> 6 -> ⑥ -> g -> 7 -> ⑦ -> h -> 8` (book p. 284). Any awkward jump or missing causal link returns to drafting.
+- Read the completed flow aloud in the exact alternating order: `a -> 1 -> ① -> b -> 2 -> ② -> c -> 3 -> ③ -> d -> 4 -> ④ -> e -> 5 -> ⑤ -> f -> 6 -> ⑥ -> g -> 7 -> ⑦ -> h -> 8` (book pp. 283-284). Any awkward jump or missing causal link returns to drafting.
 
-### 6. Three KPI types, objective roll-up, and "plane check" (book pp. 284-289)
+### 6. Three KPI types, objective roll-up, and "plane check" (book pp. 284-288)
 - **Objective:** Ensure KPIs can pinpoint *which* stage failed, detect competitor counter-moves early, and logically prove the project objective is met.
 - Tag every stage KPI (`(i)` to `(vii)`) with one of three canonical types (book p. 284):
   1. `perception_behavior_shift`: degree of consumer perception or behavior shift (most important; observable behavior may serve as a timely proxy when perception surveys lag);
   2. `stimulus_quality`: completion quality of the stimulus itself (creative or product performance);
   3. `stimulus_volume_reach`: delivery volume, frequency, or reach of the stimulus (media weight, distribution / 配荷率).
 - **Objective roll-up (book p. 284):** Confirm logically that meeting all seven stage KPIs implies meeting the top-right project objective.
-- **"Do not build a plane that does not fly" check (book pp. 288-289):** Review the completed sheet critically from the top of the frame assuming something is wrong. Confirm: (a) if the plan fails, the KPIs can diagnose *which* stage failed; (b) the KPIs can spot further upside opportunities; (c) the KPIs can detect competitor counter-moves early (see `competitive-perception-flow-wargame`, book pp. 223-229); and (d) third-party review and formal executive approval are recorded. For pre-launch, in-flight, and post-launch verification, see `perception-flow-three-stage-verification` (book pp. 307-321).
+- **"Do not build a plane that does not fly" check (book pp. 287-288):** Review the completed sheet critically from the top of the frame assuming something is wrong. Confirm: (a) if the plan fails, the KPIs can diagnose *which* stage failed; (b) the KPIs can spot further upside opportunities; (c) the KPIs can detect competitor counter-moves early (see `competitive-perception-flow-wargame`, book pp. 223-228); and (d) third-party review and formal executive approval are recorded. For pre-launch, in-flight, and post-launch verification, see `perception-flow-three-stage-verification` (book pp. 307-321).
 
-### 7. Media selection: 50-touchpoint catalog and "symphony, not unison" (book p. 298)
+### 7. Media selection: 50-touchpoint catalog and "symphony, not unison" (book pp. 297-298)
 - **Objective:** Select the best touchpoint for each stage's specific perception shift across the full `paid` / `owned` / `earned` / `その他` grid rather than defaulting to ad channels or repeating one uniform message everywhere.
 - Consider the full breadth of consumer touchpoints across four categories (book p. 298, chart 6-3, 50-touchpoint catalog):
   - **Paid:** broadcast, print, out-of-home, digital ads, search, retail media, sponsorships, sampling.
   - **Owned:** product sensory experience (sight, sound, smell, taste, touch), packaging, cap/lid inserts, usage instructions, store displays, retail receipts, owned websites, apps, email, customer service, brand communities.
   - **Earned:** press coverage, social posts, everyday word of mouth, peer reviews, **AI advice (`AIのアドバイス`)** and recommendation engines.
   - **Other:** third-party ecosystems, partner channels, events, everyday household routines.
-- **Symphony, not unison (book p. 298):** Treat marketing activities like an orchestra. Each touchpoint plays the distinct melody required for its own transition rather than repeating the exact same message across every channel.
+- **Symphony, not unison (book pp. 297-298):** Treat marketing activities like an orchestra. Each touchpoint plays the distinct melody required for its own transition rather than repeating the exact same message across every channel.

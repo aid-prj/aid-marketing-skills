@@ -3442,20 +3442,20 @@ def check_v5_structure(data, strict=True):
 
     Objective: verify that a Perception Flow Model v5.0 record uses the canonical
     eight-state split, Elevator Model target exclusion, two-pass build order,
-    Step 4 five-item checklist, p. 284 read-aloud flow order, three KPI types
+    Step 4 five-item checklist, pp. 283-284 read-aloud flow order, three KPI types
     with objective roll-up and plane check, and Transition 7 four advocacy criteria.
     """
     errors, lines = [], []
     if not isinstance(data, dict):
         return ["PFM_V5_INVALID: v5 check input must be a JSON object"], lines
 
-    # 1. Canonical v5.0 stage split (book pp. 166-167, 174-175)
+    # 1. Canonical v5.0 stage split (book pp. 166-167, 177-178)
     raw_states = data.get("v5_states") if data.get("v5_states") is not None else data.get("states")
     if strict or raw_states is not None:
         if data.get("variant_declared") is True and filled(data.get("variant_rationale")):
             lines.append("v5 states: declared project variant PASS")
         elif not isinstance(raw_states, list) or len(raw_states) != 8:
-            errors.append("PFM_V5_STAGE_INVALID: v5.0 requires 8 states in canonical order (book pp. 166-167, 174-175)")
+            errors.append("PFM_V5_STAGE_INVALID: v5.0 requires 8 states in canonical order (book pp. 166-167, 177-178)")
         else:
             norm_ja = tuple(_v5_norm_state(x) for x in raw_states)
             norm_en = tuple(s.lower() for s in norm_ja)
@@ -3464,10 +3464,10 @@ def check_v5_structure(data, strict=True):
             else:
                 errors.append(
                     f"PFM_V5_STAGE_INVALID: states {list(norm_ja)} do not match canonical v5.0 split "
-                    f"{list(V5_STATES_JA)} (book pp. 166-167, 174-175)"
+                    f"{list(V5_STATES_JA)} (book pp. 166-167, 177-178)"
                 )
 
-    # 2. Elevator Model target exclusion (book pp. 172-175)
+    # 2. Elevator Model target exclusion (book p. 174)
     tex = data.get("target_exclusion")
     if strict or "target_exclusion" in data:
         ok_tex = (isinstance(tex, str) and bool(tex.strip())) or (
@@ -3478,7 +3478,7 @@ def check_v5_structure(data, strict=True):
         else:
             errors.append(
                 "TARGET_EXCLUSION_MISSING: Elevator Model requires target_exclusion naming who to avoid acquiring "
-                "at upper stages (book pp. 172-175)"
+                "at upper stages (book p. 174)"
             )
 
     # 3. Two-pass build order (book pp. 251-269)
@@ -3515,13 +3515,13 @@ def check_v5_structure(data, strict=True):
             else:
                 lines.append("step4_checklist: 5/5 PASS")
 
-    # 5. Read-aloud flow order (book p. 284)
+    # 5. Read-aloud flow order (book pp. 283-284)
     order = data.get("read_aloud_order")
     if strict or order is not None:
         if not isinstance(order, list):
             errors.append(
                 "READ_ALOUD_ORDER_INVALID: read_aloud_order must list the 23-step alternating trace "
-                "a->1->①->...->h->8 (book p. 284)"
+                "a->1->①->...->h->8 (book pp. 283-284)"
             )
         else:
             got = tuple(_v5_norm_token(x) for x in order)
@@ -3530,10 +3530,10 @@ def check_v5_structure(data, strict=True):
             else:
                 errors.append(
                     f"READ_ALOUD_ORDER_INVALID: read_aloud_order has {len(got)} tokens and does not match "
-                    "exact p. 284 sequence a->1->①->b->2->②->...->h->8 (book p. 284)"
+                    "exact pp. 283-284 sequence a->1->①->b->2->②->...->h->8 (book pp. 283-284)"
                 )
 
-    # 6. Three KPI types, objective roll-up, and plane check (book pp. 284-289)
+    # 6. Three KPI types, objective roll-up, and plane check (book pp. 284-288)
     kpis_raw = data.get("kpis") if data.get("kpis") is not None else data.get("kpi_types")
     if strict or kpis_raw is not None:
         types_found = []
@@ -3571,13 +3571,13 @@ def check_v5_structure(data, strict=True):
         if not isinstance(pc, dict):
             errors.append(
                 "KPI_PLANE_CHECK_MISSING: plane_check must verify stage-failure diagnosis, competitor-move detection, "
-                "and third-party or executive review (book pp. 288-289)"
+                "and third-party or executive review (book pp. 287-288)"
             )
         else:
             missing = [k for k in V5_PLANE_CHECK_KEYS if not _v5_item_passed(pc.get(k))]
             if missing:
                 errors.append(
-                    f"KPI_PLANE_CHECK_MISSING: plane_check missing or false: {', '.join(missing)} (book pp. 288-289)"
+                    f"KPI_PLANE_CHECK_MISSING: plane_check missing or false: {', '.join(missing)} (book pp. 287-288)"
                 )
             else:
                 lines.append("plane_check: 3/3 PASS")

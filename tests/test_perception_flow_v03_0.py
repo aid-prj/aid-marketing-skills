@@ -94,7 +94,7 @@ class TestPerceptionFlowV030BookUpgrade(unittest.TestCase):
 
     def test_read_aloud_order_wrong_sequence_rejected(self):
         data = valid_v5_record()
-        # Swap a and 1 so the trace breaks the p. 284 alternating order
+        # Swap a and 1 so the trace breaks the pp. 283-284 alternating order
         data["read_aloud_order"][0], data["read_aloud_order"][1] = "1", "a"
         r = self.run_v5(data)
         self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
