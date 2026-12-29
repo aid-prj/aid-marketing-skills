@@ -2,14 +2,14 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.28"
+version: "0.2.29"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.28
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.29
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.28** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.29** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
@@ -39,3 +39,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; COMPLETION CONDITION (read this first); F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2); F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output); F5 Exclusions (named); F6 No additions rule; F7 Deviation classes (carried verbatim; checked on every build and every output); F8 Reader layers (fixed shape; Master template section 16); F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section T. The locked sheet (added in v0.2.6); Runtime record patterns (enforcement templates); Elements (summary; the Master's section 3 is the record); Step 9. Reality check (named step, added in v0.2.12, 2026-12-28); Canonical Living-Doc Exit Save and Delta-Update Contract; Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Unverified & Honesty Gate（未確認データの扱い）; Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.2.4); Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Design Specification (Self-Contained; Certification Gate).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog; Version note (2026-12-27); Version note (2026-12-28).
+
+## Voice-of-Customer Grounding and Screened Reaction Panel (v0.2.29)
+
+- If the sourced voice-of-customer file (< 30 rows) or any box's `voc_refs` is missing, or if the lexicon backstop flags terms absent from customer statements, stop before scoring and rebuild from real customer language.
+- If the locked 10-reader screened reaction panel (with file and SHA-256 in the lock) is missing, unscreened, or mismatched between maker and blind records, refuse the record.
+- If any reaction reader reacts to 0 boxes across two builds, return `PANEL_REVIEW_REQUIRED` (exit 4) and review the panel instead of rewriting again.
+- If the blind reaction pretest is missing, fails the locked 6/10 (60%) screened-panel floor, drifts from the locked floor, disagrees with the maker pretest below 80 percent on the same reader IDs, or fails the per-box standalone read check, return to drafting; do not treat maker reaction scores as a pass.

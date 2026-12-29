@@ -151,3 +151,23 @@ Designed stages, unless the panel names designed_stages for that persona:
 - doubts second-hand words: boxes 4, 5 and 7
 
 Per-box floors stay, so a weak box cannot hide behind the sequence. An objection that belongs to a later stage is judged across the sequence.
+
+## (d) Locked 10-reader screened reaction panel, non-reactor audit, and 6/10 floor (v0.2.29)
+
+**Objective:** Every Perception Flow Model box makes a real target reader think "that is me", because it is built from things real target readers actually said, and it is tested on readers who genuinely have the problem, against a pass mark grounded in real copy-testing norms.
+
+### Screened reaction panel (locked before drafting)
+- Define and lock 10 distinct reaction readers before drafting starts, separate from the shift panel.
+- Every reaction reader must be screened as a target reader who genuinely experiences the problem (for example, someone who redoes AI drafts at work): record `screened_has_problem: true` and `problem_evidence` (or `ai_stance`) on each reader.
+- Record `reaction_panel_file`, its 64-hex `reaction_panel_sha256`, and the locked `reaction_floor` in the lock before drafting.
+- Embed that exact `reaction_panel` in the blind packet (`blind_reaction_pretest.reaction_panel`). The checker refuses any reaction record scored on a different panel ID set, including maker and blind runs with mismatched reader IDs (`REACTION_PANEL_ID_MISMATCH`, `READER_ID_MISMATCH`).
+
+### Non-reactor audit across two builds
+- If any reaction reader reacts to 0 of 7 boxes across two builds (`--prior-record` or `prior_build_reaction`), the checker returns a distinct result: `PANEL_REVIEW_REQUIRED` (exit code 4). Route to a panel review instead of spending another round on wording.
+
+### Reaction floor: 6/10 (60% benchmark), locked before drafting
+- Replaces the v0.2.27/v0.2.28 8/10 floor with **6/10 reacted (level 2 or 3)** per box on the locked screened panel, grounded in verified copy-testing benchmarks:
+  - **CleverX**, *Concept Testing Benchmarks: What Good Scores Look Like* (https://cleverx.com/blog/concept-testing-benchmarks-what-good-scores-look-like/): top-2-box relevance of 60% to 69% is "Good. Sufficient to support strong purchase intent scores" (60% or above is Strong on purchase intent and credibility; 70%+ is "Exceptional. Rare for new-to-market concepts"), and B2B respondents are typically more skeptical.
+  - **mTab**, *Message Testing* (https://mtab.com/blog/message-testing): in its worked monadic test (200 category buyers per message), the leading messages scored 52% to 63% on motivation to buy and 60% to 68% on believability (six-message average motivation 51.8%), and small gaps on small samples are noise.
+- Lock `reaction_floor: 6` before drafting; any record whose floor differs from the lock fails (`REACTION_FLOOR_DRIFT`).
+- Keep maker vs blind reaction agreement at **80% or more**, now paired strictly by the **same reader IDs** across all 70 `(box, reader_id)` slots.

@@ -1,4 +1,6 @@
 import copy
+import hashlib
+import json
 import importlib.util
 import unittest
 from pathlib import Path
@@ -61,6 +63,7 @@ def record(role="maker", judgments=None):
             "from": "The brake noise is normal.",
             "to": "The brakes need checking.",
             "stimulus": f"Bicycle scene {n}",
+            "voc_refs": [f"V{n:02d}"],
             "responses": responses,
         })
         if n == 7:
@@ -91,15 +94,70 @@ def record(role="maker", judgments=None):
                 for k in range(1, 11)
             ],
         })
+    voc_rows = [
+        {
+            "id": f"V{i:02d}",
+            "url": f"https://example.org/voc/{i}",
+            "date": "2026-12-20",
+            "quote": f"Bicycle scene {i}: the brakes took longer to stop on my daily ride.",
+            "closeness": "target",
+            "pfm_state": "state_a",
+        }
+        for i in range(1, 31)
+    ]
+    rpanel = {
+        "panel_id": "reaction-panel-test-1",
+        "locked_at": "2026-12-29 09:00 JST",
+        "reaction_floor": 6,
+        "personas": [
+            {
+                "id": f"B{k:02d}",
+                "industry": f"commuter group {k}",
+                "role": "daily rider",
+                "screened_has_problem": True,
+                "problem_evidence": "redoes bike brake adjustments every week",
+            }
+            for k in range(1, 11)
+        ],
+    }
+    rpanel_sha = hashlib.sha256(json.dumps(rpanel, sort_keys=True).encode("utf-8")).hexdigest()
+    standalone = [
+        {
+            "id": n,
+            "shown_alone": True,
+            "readers": [
+                {
+                    "persona": f"B{k:02d} busy reader",
+                    "understood": True,
+                    "reacted": True,
+                    "reaction_level": 3,
+                    "quote": "That bicycle scene is my commute.",
+                }
+                for k in range(1, 11)
+            ],
+        }
+        for n in range(1, 8)
+    ]
     return {
         "method": "test fixture",
         "panel_id": "panel-test-1",
         "role": role,
+        "reaction_floor": 6,
+        "voc": voc_rows,
+        "reaction_panel": rpanel,
+        "reaction_panel_lock": {
+            "reaction_panel_file": "reaction_panel.json",
+            "reaction_panel_sha256": rpanel_sha,
+            "reaction_floor": 6,
+        },
         "stimuli": items,
         "busy_one_read": busy,
         "adjacent_distinctness": distinct,
+        "standalone_read": standalone,
         "blind_reaction_pretest": {
             "pretester_role": "blind non-maker reaction pretester",
+            "reaction_floor": 6,
+            "reaction_panel": copy.deepcopy(rpanel),
             "blindness_attestation": {
                 "inputs_given": "final boxes only",
                 "maker_intent_seen": False,
@@ -292,16 +350,16 @@ class ReactionGateTest(unittest.TestCase):
         # Point 1. Seven reactions is at or below the preregistered bar.
         r, s = record()
         # v0.2.28: the gating reaction is the blind pretest, not the record's own score.
-        for reader in r["blind_reaction_pretest"]["busy_one_read"][1]["readers"][:3]:
+        for reader in r["blind_reaction_pretest"]["busy_one_read"][1]["readers"][:5]:
             reader["reacted"] = False
             reader["reaction_level"] = 0
             reader["reaction_words"] = "Accurate, but I read it as a flat report."
-        for reader in r["busy_one_read"][1]["readers"][:3]:
+        for reader in r["busy_one_read"][1]["readers"][:5]:
             reader["reacted"] = False
             reader["reaction_level"] = 0
             reader["reaction_words"] = "Accurate, but I read it as a flat report."
         errors = mod.check(r, s, panel())[0]
-        self.assertTrue(any("stimulus 2: blind busy-reader reaction 7/10" in e for e in errors), errors)
+        self.assertTrue(any("stimulus 2: blind busy-reader reaction 5/10" in e for e in errors), errors)
 
     def test_reaction_without_quoted_words_fails(self):
         r, s = record()
