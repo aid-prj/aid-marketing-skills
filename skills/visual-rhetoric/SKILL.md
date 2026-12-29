@@ -9,7 +9,7 @@ description: "Judge one finished picture or ad for one named lay audience with S
 
 ## F1 Header block
 
-FW ID: FW-AD-006 | Framework: Visual Rhetoric | Author credit: Sonja K. Foss, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.5 | Master: FW-AD-006 Master v1.2 (settled 2026-12-20, amended 2026-12-21), uploaded to AID Working with this lane's records | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: FW-AD-006 | Framework: Visual Rhetoric | Author credit: Sonja K. Foss, in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.5 | Master: FW-AD-006 Master v1.2 (settled 2026-12-20, amended 2026-12-21), uploaded to the library Working with this lane's records | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the qualification, nature, function, and two-part evaluation of one visual artifact for one named lay audience, specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation and checking steps. There is no other addition layer in this skill.
 
@@ -18,19 +18,19 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 - Pin P1: Sonja K. Foss, "Theory of Visual Rhetoric", Chapter 9 in Handbook of Visual Communication: Theory and Methods (Lawrence Erlbaum, 2005), printed pp. 141-152, complete chapter retrieved and verified 2026-12-20.
 - Pin P2: Sonja K. Foss, "Framing the Study of Visual Rhetoric", Chapter 14 in Defining Visual Rhetorics (Lawrence Erlbaum, 2004), printed pp. 303-313, partial coverage as recorded in the Master; unretrieved pages are HOLD and no rule rests on them alone.
 - Secondary cross-checks (Wikipedia and peer-reviewed applications of the schema) are marked secondary in the Master and are never a source of rules for this skill.
-- Evidence labels: [A] verified author statement, [C] source's case, [P] named secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator in the Master. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in.
+- Evidence labels: [A] verified author statement, [C] source's case, [P] named secondary material, [I] interpretation, [Local] constructed safeguard or contract. Every sourced rule carries its locator in the Master. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Table=Output specification | Field=Artifact and audience | Type=the one artifact, where it is seen, the named lay audience | Allowed unknowns=audience or setting not supplied is written as such | Dependencies=the brief | Next decision=fixes the unit of analysis
-[AID] Table=Output specification | Field=Qualification | Type=three characteristics, symbolic action, human intervention, presence of an audience, each marked evidenced, not evidenced, or not supplied, with the feature that evidences it | Allowed unknowns=a characteristic may be not evidenced; the output then holds as description only | Dependencies=the artifact itself | Next decision=whether the framework applies
-[AID] Table=Output specification | Field=Nature, presented elements | Type=the major physical features: space and size, medium, shapes and forms, color, content shown | Allowed unknowns=a feature the artifact does not show is written as absent, not filled in | Dependencies=the artifact itself | Next decision=grounds every later field
-[AID] Table=Output specification | Field=Nature, suggested elements | Type=the concepts, ideas, themes, and allusions a lay viewer is likely to infer, each tied to the presented element or elements it is inferred from | Allowed unknowns=an inference with no presented basis is not listed | Dependencies=presented elements and the named audience | Next decision=supplies the meaning the function states
-[AID] Table=Output specification | Field=Function | Type=one statement of the action the image communicates for its audience, in the form: for this audience, this artifact does X | Allowed unknowns=function may be stated as unclear where suggested elements pull against each other, with the conflict named | Dependencies=suggested elements | Next decision=the claim both evaluations judge
-[AID] Table=Output specification | Field=Evaluation A, accomplishment | Type=verdict of accomplished, partly accomplished, or not accomplished, with the presented elements that carry or fail the function named | Allowed unknowns=verdict may be provisional where the audience reading is untested, marked provisional | Dependencies=function and presented elements | Next decision=keep, or fix on craft grounds
-[AID] Table=Output specification | Field=Evaluation B, legitimacy | Type=verdict of sound, questionable, or unsound, with the implication or consequence that decides it | Allowed unknowns=verdict may be provisional on the same marking | Dependencies=function | Next decision=an unsound verdict stops the artifact even if evaluation A passes
-[AID] Table=Output specification | Field=Fix list | Type=element changes only: each entry names the presented element, the change, and the suggested element and function it serves; or the single line that no change is ordered | Allowed unknowns=none; an entry without a presented element is not a fix | Dependencies=evaluation A and evaluation B | Next decision=the art direction instruction handed to whoever remakes the artifact
+[Local] Table=Output specification | Field=Artifact and audience | Type=the one artifact, where it is seen, the named lay audience | Allowed unknowns=audience or setting not supplied is written as such | Dependencies=the brief | Next decision=fixes the unit of analysis
+[Local] Table=Output specification | Field=Qualification | Type=three characteristics, symbolic action, human intervention, presence of an audience, each marked evidenced, not evidenced, or not supplied, with the feature that evidences it | Allowed unknowns=a characteristic may be not evidenced; the output then holds as description only | Dependencies=the artifact itself | Next decision=whether the framework applies
+[Local] Table=Output specification | Field=Nature, presented elements | Type=the major physical features: space and size, medium, shapes and forms, color, content shown | Allowed unknowns=a feature the artifact does not show is written as absent, not filled in | Dependencies=the artifact itself | Next decision=grounds every later field
+[Local] Table=Output specification | Field=Nature, suggested elements | Type=the concepts, ideas, themes, and allusions a lay viewer is likely to infer, each tied to the presented element or elements it is inferred from | Allowed unknowns=an inference with no presented basis is not listed | Dependencies=presented elements and the named audience | Next decision=supplies the meaning the function states
+[Local] Table=Output specification | Field=Function | Type=one statement of the action the image communicates for its audience, in the form: for this audience, this artifact does X | Allowed unknowns=function may be stated as unclear where suggested elements pull against each other, with the conflict named | Dependencies=suggested elements | Next decision=the claim both evaluations judge
+[Local] Table=Output specification | Field=Evaluation A, accomplishment | Type=verdict of accomplished, partly accomplished, or not accomplished, with the presented elements that carry or fail the function named | Allowed unknowns=verdict may be provisional where the audience reading is untested, marked provisional | Dependencies=function and presented elements | Next decision=keep, or fix on craft grounds
+[Local] Table=Output specification | Field=Evaluation B, legitimacy | Type=verdict of sound, questionable, or unsound, with the implication or consequence that decides it | Allowed unknowns=verdict may be provisional on the same marking | Dependencies=function | Next decision=an unsound verdict stops the artifact even if evaluation A passes
+[Local] Table=Output specification | Field=Fix list | Type=element changes only: each entry names the presented element, the change, and the suggested element and function it serves; or the single line that no change is ordered | Allowed unknowns=none; an entry without a presented element is not a fix | Dependencies=evaluation A and evaluation B | Next decision=the art direction instruction handed to whoever remakes the artifact
 出典行：最後に次の1行をそのまま書く。
 出典：Sonja K. Foss「Theory of Visual Rhetoric」（Handbook of Visual Communication 第9章、2005年）および「Framing the Study of Visual Rhetoric」（Defining Visual Rhetorics 第14章、2004年）に基づく。二次資料の扱いは Master に記録。
 <!-- END OUTPUT SPEC -->
@@ -55,7 +55,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 - Peirce's icon, index, symbol taxonomy: secondary summaries only, not in the pinned chapters.
 - Gestalt principle checklists, universal color-psychology claims ("red always means urgency"), and any numeric design score or ten-point grade.
 - AIDA and funnel models, trend and fashion advice, and platform format advice.
-- Any other AID framework's fields or terms, including Brand Holotype Model and Perception Flow: separate queue lines with their own Masters.
+- Any other the library framework's fields or terms, including Brand Holotype Model and Perception Flow: separate queue lines with their own Masters.
 - The maker's stated purpose used as the function, and aesthetic praise (beauty, professional finish) used as an evaluation verdict.
 
 ## F6 No additions rule
@@ -107,7 +107,7 @@ The Master's §14 fidelity test pack runs against this skill unchanged. The pack
 
 ## F11 No leakage
 
-Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, elements are named by their labels, not their IDs.
+Internal tags ([A]/[C]/[I]/[P]/[Local]), element IDs, edge IDs, invariant numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, elements are named by their labels, not their IDs.
 
 ## F12 Custody
 
@@ -158,14 +158,14 @@ Working rules that bind every run:
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-AD-006` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Visual rhetoric / ビジュアル・レトリック
 - **Subject:** Making it
 - **Core question:** What is this picture telling the people who see it?
@@ -174,7 +174,7 @@ A run of `FW-AD-006` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -182,7 +182,7 @@ A run of `FW-AD-006` is **NOT complete** until the filled framework template bel
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
