@@ -9,13 +9,13 @@ description: "Write a memo that recommends an investment or spending: what it so
 ## F1. Header block
 
 - Canonical slug: investment-memo
-- Framework: Investment Memo. A practitioner form with no single inventor. The structure is pinned to Bessemer Venture Partners' published investment memos (bvp.com/memos); the small business field completions are AID's and are labelled as such. No person or firm is credited as the form's inventor.
+- Framework: Investment Memo. A practitioner form with no single inventor. The structure is pinned to Bessemer Venture Partners' published investment memos (bvp.com/memos); the small business field completions are the library's and are labelled as such. No person or firm is credited as the form's inventor.
 - Skill version: v0.1.4 (2026-12-20)
 - Master: investment-memo Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
-- Exact source: Bessemer Venture Partners, "The Memos", bvp.com/memos; Shopify memo dated 2010-10-12 and Twitch memo dated 2012-07-07 read in full at the source gate (2026-12-20). Evidence labels: [A] a pinned supplied document; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
+- Exact source: Bessemer Venture Partners, "The Memos", bvp.com/memos; Shopify memo dated 2010-10-12 and Twitch memo dated 2012-07-07 read in full at the source gate (2026-12-20). Evidence labels: [A] a pinned supplied document; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] a local design choice of this skill line.
 - Locators: page section headings and dates on the firm's site. No printed page numbers exist for the pin and none are claimed.
 - Absent evidence is written "not supplied" in working notes and 「現状は未確認」 inside reader outputs, never filled in.
 
@@ -47,10 +47,10 @@ Before producing any final recommendation, diagnosis, or commitment with **Inves
 9. 決める前に確かめること：残っている確認を、担当と期限つきで書く。「決め手になる確認」が一つでも残っているとき、勧めることは「まだ決めない」にする。
 10. 決めたあとの記録：決めたあと、いつ、何の数字を、4のどの数字と比べて見るかを書く。見る日を日付か区切り（例：3か月後の月末）で書く。
 11. 出典行：最後に次の行をそのまま置く。
-出典：投資メモの進め方は、Bessemer Venture Partnersが公開した投資メモ（Shopify、2010年10月12日／Twitch、2012年7月7日。bvp.com/memos）で共通する形をもとに、AIDが小さな事業の支出の判断向けに組み立てたものです。特定の会社や人物が作った方法ではありません。
+出典：投資メモの進め方は、Bessemer Venture Partnersが公開した投資メモ（Shopify、2010年10月12日／Twitch、2012年7月7日。bvp.com/memos）で共通する形をもとに、ライブラリが小さな事業の支出の判断向けに組み立てたものです。特定の会社や人物が作った方法ではありません。
 <!-- END OUTPUT SPEC -->
 
-Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only the memo's own checks and scheduled review, or a decision named as the owner's own open decision with later steps gated on it.
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only the memo's own checks and scheduled review, or a decision named as the owner's own open decision with later steps gated on it.
 
 ## F4. Runtime self-check
 
@@ -112,7 +112,7 @@ The ask first, with amount and what it buys. The problem the spend answers, and 
 ## Conflicts register
 
 - C-1: no inventor exists for this form; the skill credits no one and presents no template as any firm's document. The Master section 0 identity finding governs.
-- C-2: the alternatives, open-checks, and post-decision record fields are [AID] completions for small business spending decisions, recorded in Master section 3; they are not Bessemer headings and are never presented as such.
+- C-2: the alternatives, open-checks, and post-decision record fields are [Local] completions for small business spending decisions, recorded in Master section 3; they are not Bessemer headings and are never presented as such.
 - C-3: independent extraction of the Master's relationships is NOT RUN; the Master is a single-extraction record.
 - C-4: memos in the pinned collection beyond Shopify and Twitch are indexed, not read in full (Master HOLD H1).
 
@@ -124,14 +124,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `investment-memo` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Investment memo / 投資メモ
 - **Subject:** Deciding
 - **Core question:** Should we spend the money on this?
@@ -140,7 +140,7 @@ A run of `investment-memo` is **NOT complete** until the filled framework templa
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -148,7 +148,7 @@ A run of `investment-memo` is **NOT complete** until the filled framework templa
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

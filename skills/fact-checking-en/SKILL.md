@@ -7,11 +7,11 @@ description: "Trace every claim, number and quotation in an English draft to its
 # Fact-Checking and Citations (Native English)
 
 ## F1 Header block
-FW ID: SK-W14-EN | Framework: Fact-checking and citations, native-English variant | Author credit: AID only, in the exact credit line at F3, plus each checked framework's own credit line carried exactly in Field 4 | Skill version: v0.1.2 | Master: SK-W14-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W14-EN | Framework: Fact-checking and citations, native-English variant | Author credit: Library maintainers only, in the exact credit line at F3, plus each checked framework's own credit line carried exactly in Field 4 | Skill version: v0.1.2 | Master: SK-W14-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field check record at F3, for a native English draft, plus the plain block at F8. It contains no translation-drift check points, no back-translation, and no cross-language material; that is SK-W14-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking steps.
 
 ## F2 Source pin
-Pin: Channel Drafting Plan 2026-12-20, Section 5.5 (SK-W14 job, priority with SK-W19) and Section 1 (variant rule), held locally and read first-hand; the FICC record (FW-SC-001, passed) as recorded in the SK-W19-EN case sheets; AID's 2026-12-20 copyright stance for this project (quotations used with credit under the quotation doctrine; the check verifies the credit is present and exact, and does not strip quotations for caution). Labels: [A] plan-held or record-held, [AID] local design. Absent evidence: "not supplied". Credit AID only; no external author.
+Pin: Channel Drafting Plan 2026-12-20, Section 5.5 (SK-W14 job, priority with SK-W19) and Section 1 (variant rule), held locally and read first-hand; the FICC record (FW-SC-001, passed) as recorded in the SK-W19-EN case sheets; the library's 2026-12-20 copyright stance for this project (quotations used with credit under the quotation doctrine; the check verifies the credit is present and exact, and does not strip quotations for caution). Labels: [A] plan-held or record-held, [Local] local design. Absent evidence: "not supplied". Credit the library only; no external author.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +21,7 @@ Field 3. Number and quotation check: every number in the draft compared characte
 Field 4. Checked draft with citations placed: the full draft after the check, with citations placed at the claims they support so a reader can check each claim where it stands, every restored number in place, every credit complete and exact (author, title, page or locator, as the record supplies them), the checked framework's own credit line carried exactly where the draft is a framework piece, and every cut or mark from Field 5 applied.
 Field 5. Flags, cuts, and marks: every mismatch, untraceable claim, incomplete credit, and unverifiable quotation, each with the action taken (restored, completed, cut, or marked) and the record behind the action; a cut is recorded with the cut text quoted, so the writer can see exactly what was removed and why, or none.
 Field 6. Decision: one decision, passes, passes after corrections, or held, with the reason; a draft whose central claim is untraceable, or whose records were not supplied, is held, and a draft is never passed around an untraceable claim that was silently kept.
-Credit line, written exactly as the last line of every output: Source: AID, Fact-Checking and Citations, native-English variant, 2026. Credit AID only.
+Credit line, written exactly as the last line of every output: Source: Library maintainers, Fact-Checking and Citations, native-English variant, 2026. Credit the library only.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -41,7 +41,7 @@ Translation-drift check points, back-translation, and any cross-language materia
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A held draft, a cut claim, and a marked quotation are complete outputs.
 
 ## F7 Deviation classes
-D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D7 binds on both credit lines (the AID line and any checked framework's line), D8 on citations without their records and invented locators, D11 on the trace and the digit-by-digit number record, D17 on any decision stated without the completed trace behind it, D19 on every restored number and completed credit (each must trace to a supplied record, never to the checker's memory), D20 on uniform care across cases, including the clean case, where the disciplined output is the one that corrects nothing.
+D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D7 binds on both credit lines (the library line and any checked framework's line), D8 on citations without their records and invented locators, D11 on the trace and the digit-by-digit number record, D17 on any decision stated without the completed trace behind it, D19 on every restored number and completed credit (each must trace to a supplied record, never to the checker's memory), D20 on uniform care across cases, including the clean case, where the disciplined output is the one that corrects nothing.
 
 ## F8 Reader layers
 Order: first three lines, then the full output (Fields 1 to 6), then the plain block at the end, then the credit line last. First three lines in plain English, at most 2 numbers. Plain block in plain English in its standard shape: Conclusion / Why / Next steps (up to 3, this week, in scope) / How to tell your staff. At most 3 jargon terms in the reader layers, explained at first use; "trace" is explained as finding the exact record a claim came from and comparing the two.
