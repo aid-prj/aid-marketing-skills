@@ -11,9 +11,9 @@ description: "Draft and govern company-wide corporate crisis communications: hol
 
 - Skill ID: this skill
 - Skill name: Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance). Japanese working name: 企業クライシス・コミュニケーション設計（声明・チャネル順序・承認統制）.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28).
-- Master equivalent: AID original corporate crisis-communication operating standard synthesising Situational Crisis Communication Theory (W. Timothy Coombs), Japanese corporate crisis PR sequencing (holding statement -> verified update -> closure), `rapid-daci-decision-roles`, and `difficult-conversations`.
+- Author credit: Library maintainers only, in the exact credit line at F3.
+- Skill version: v1.0.1 (2026-12-28).
+- Master equivalent: library original corporate crisis-communication operating standard synthesising Situational Crisis Communication Theory (W. Timothy Coombs), Japanese corporate crisis PR sequencing (holding statement -> verified update -> closure), `rapid-daci-decision-roles`, and `difficult-conversations`.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a completed `incident-fact-base` (`this skill`), produce a governed company-wide crisis communication pack: the permitted statement tier (Holding Statement vs. Full Statement), stakeholder-ordered channel sequence, single-spokesperson lock, FAQ / red-line Q&A guardrails, and Legal/PR/Executive sign-off checklist.
 - Scope statement: company-wide corporate incidents (Tier 1 and Tier 2) in Chain 10. Explicitly distinct from comment-level `moderation-and-crisis`, single-ticket `complaint-handling`, and sponsorship-level `platform-disclosure-rules`. Sends and publishes NOTHING itself; every draft requires named Owner + Legal/PR approval before release.
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero unverified claims. Credit line at the end of the sheet: `AID | Corporate Crisis Communication (this skill)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero unverified claims. Credit line at the end of the sheet: `Library maintainers | Corporate Crisis Communication (this skill)`.
 
 Field 1. Governance lock and statement tier:
 - Reference to `incident-fact-base` ID and JST verification timestamp.
@@ -134,7 +134,7 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `this skill` (`corporate-crisis-communication`), created 2026-12-28 to close the Chain 10 corporate crisis-communications gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
+Canonical the library standalone skill `this skill` (`corporate-crisis-communication`), created 2026-12-28 to close the Chain 10 corporate crisis-communications gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
 
 ## Procedure
 

@@ -1,6 +1,5 @@
 ---
 name: article-outline-je
-version: "0.1.0"
 legacy_id: SK-W05-JE
 description: "Outline an article for a Japanese writer: claims, places for evidence, outline, draft check. Use before writing from Japanese notes. For native English writers, use SK-W05-EN."
 ---
@@ -8,11 +7,11 @@ description: "Outline an article for a Japanese writer: claims, places for evide
 # Article Structure and Outlining (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W05-JE | Framework: Article structure and outlining, Japanese-writer variant | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W05-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W05-JE | Framework: Article structure and outlining, Japanese-writer variant | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W05-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field outlining output at F3 (intake, claim inventory with evidence slots, outline, draft, draft check with the framework fidelity check, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as outlining and checking steps. JE variant only: this file routes its drafting through SK-W36; the EN file is a separate line and carries none of this route.
 
 ## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Sections 5.5 (SK-W05 job), 5.1 and the built SK-W36 lane (the JE drafting route, passed), and 4.2 (the Erika workflow record); the outlining rules are AID design, marked [AID] in the Master. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+Pin: channel drafting plan 2026-12-20, Sections 5.5 (SK-W05 job), 5.1 and the built SK-W36 lane (the JE drafting route, passed), and 4.2 (the Erika workflow record); the outlining rules are the library design, marked [Local] in the Master. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +21,7 @@ Field 3. The outline: one section per kept claim, in Field 2 order. Each section
 Field 4. The draft: drafted through SK-W36 from Field 1 facts only, in Field 3 outline order, one section per outline section, no section added, dropped, or reordered. The plain close is drafted last and claims no more than the sections before it. No claim appears in the draft that is not a kept claim in Field 2.
 Field 5. The draft check, claim by claim: each draft section is matched to its outline section; each draft claim is matched to its Field 2 slot. The check records, per claim: match, or one of these deviations, each fixed before Field 6: claim in the draft with no outline slot (cut from the draft), kept claim missing from the draft (drafted in, or the outline is reopened and the claim's status changed on the record), order changed (restored to outline order, or the outline is reopened and the change recorded as a learning point), evidence placed away from its claim (moved back under the claim), framework claim bent to fit the form (restored to the framework output's wording, and the form changed instead). The framework fidelity check runs inside this field: every framework claim in the draft is compared with the framework output, and any difference in strength, scope, or meaning is a deviation.
 Field 6. Result and decision: one decision (outline ready and draft matches, hold and fix, or return for evidence), the claims cut and demoted in Field 2 listed in one line, the deviations found and fixed in Field 5 stated in one line, what remains unknown stated as still unknown, and one sentence on what this piece does not claim.
-Credit line, written exactly as the last line of every output: 出典：AID
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

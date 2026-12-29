@@ -8,12 +8,12 @@ description: "Build a native Japanese article outline with Japanese reader claim
 # Article Structure and Outlining (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
+Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
 Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `japanese-note-channel`, and outline readiness verdict). It replaces the wrong-language `article-outline-je` (which orders claims for English readers and drafts through `english-from-japanese-thinking`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `japanese-note-channel` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID native Japanese outlining method designed from the 2026-12-28 Chain 6 V1/V2 meta-audit findings, aligning upstream intake (`seo-writing-ja`, `monthly-marketing-calendar`, completed framework runs) with downstream title lock (`japanese-note-channel`) and body drafting (`note-long-form-article-ja`). No external author doctrine is claimed.
-- Evidence labels: [SUPPLIED] verified case facts, framework outputs, primary sources with dates, and search-intent records provided for the run; [AID] native Japanese structural and claim-ordering rules.
+- Basis: [Local] the library native Japanese outlining method designed from the 2026-12-28 Chain 6 V1/V2 meta-audit findings, aligning upstream intake (`seo-writing-ja`, `monthly-marketing-calendar`, completed framework runs) with downstream title lock (`japanese-note-channel`) and body drafting (`note-long-form-article-ja`). No external author doctrine is claimed.
+- Evidence labels: [SUPPLIED] verified case facts, framework outputs, primary sources with dates, and search-intent records provided for the run; [Local] native Japanese structural and claim-ordering rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. A claim with no verified evidence slot is never kept in the outline.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -61,7 +61,7 @@ Field 5. Outline Readiness Verdict:
 - Confirm zero body prose was prematurely drafted here and zero ungrounded claims remain in `keep`.
 
 Credit line, written exactly as the last line of the framework output:
-出典：article-outline-ja「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はAIDの独自メソッドです。
+出典：article-outline-ja「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -113,7 +113,7 @@ Verify F3, F4 (AO1 to AO7), F5, F6, F8, and D1 to D6 before release. Record gate
 - T2 (Missing facts): writer provides only a topic idea with zero verified facts -> Field 1 marks fact ledger "not supplied", Field 5 issues `HOLD`, zero outline invented.
 
 ## F11 No leakage
-Internal tags (`[SUPPLIED]`, `[AID]`), skill IDs (`SK-W11-JA`), and check codes (AO1 to AO7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
+Internal tags (`[SUPPLIED]`, `[Local]`), skill IDs (`SK-W11-JA`), and check codes (AO1 to AO7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
 
 ## F12 Custody
 Every change is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized.
@@ -144,7 +144,7 @@ A run of `article-outline-ja` is **NOT complete** until a clean filled visual-su
 **Template status:** No pre-built slide template exists for `article-outline-ja` (native Japanese article outline and title-first handoff summary card). Render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -152,7 +152,7 @@ A run of `article-outline-ja` is **NOT complete** until a clean filled visual-su
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

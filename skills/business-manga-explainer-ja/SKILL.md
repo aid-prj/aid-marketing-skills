@@ -2,28 +2,28 @@
 name: business-manga-explainer-ja
 legacy_id: SK-BM-001
 version: "1.0.1"
-description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for AID Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the AIDの中の人 character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
+description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for library Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the 社内マーケター character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
 ---
 
 # Business Manga Explainer (JA)
 
 ## F1 Header block
-Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry an AID Note framework article or case study as a short story, for in-house corporate marketers and general readers.
-Scope statement: this skill turns one AID Note topic into a short Japanese manga story told by the recurring persona AIDの中の人. It is strictly model-agnostic and tool-agnostic: every rule is written as craft (story beats, character lock, panel order, bubble text budget, acceptance checks) and works in whatever writing tool, image tool, or layout tool the marketer already uses. It never recommends, requires, or names a specific AI model, image engine, or vendor tool. Manga rendering is optional: the Markdown name (ネーム) is always delivered and is readable on its own as the story version of the article, so a text-only runtime still gets a complete deliverable. The skill does not publish, does not invent case facts or results, and does not replace line-editing-ja, fact-checking-ja, or publishing-qa. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry a library Note framework article or case study as a short story, for in-house corporate marketers and general readers.
+Scope statement: this skill turns one library Note topic into a short Japanese manga story told by the recurring persona 社内マーケター. It is strictly model-agnostic and tool-agnostic: every rule is written as craft (story beats, character lock, panel order, bubble text budget, acceptance checks) and works in whatever writing tool, image tool, or layout tool the marketer already uses. It never recommends, requires, or names a specific AI model, image engine, or vendor tool. Manga rendering is optional: the Markdown name (ネーム) is always delivered and is readable on its own as the story version of the article, so a text-only runtime still gets a complete deliverable. The skill does not publish, does not invent case facts or results, and does not replace line-editing-ja, fact-checking-ja, or publishing-qa. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] X Manga Skills Research (2026-12-28), which mined X posts and public manga skill repositories and guides for reusable craft; the owner's sales manga (297 pages) inspected for panel rhythm; the two AID Note story arcs locked by the owner on 2026-12-28.
+- Basis: [Local] X Manga Skills Research (2026-12-28), which mined X posts and public manga skill repositories and guides for reusable craft; the owner's sales manga (297 pages) inspected for panel rhythm; the two library Note story arcs locked by the owner on 2026-12-28.
 - Craft evidence used:
   1. Generated manga turns monotonous when no name (ネーム) is cut first: repeated bust-up shots and equal panel sizes. Layout and shot instructions per panel fix this.
   2. Characters drift across panels and pages unless a character sheet and a short fixed appearance phrase are locked before drawing; two characters in one panel swap traits unless position and appearance are written together.
   3. Japanese text inside generated bubbles, screens, and signs garbles or changes; short lines and a separate lettering pass are the reliable controls.
   4. Reading order breaks when bubble order and speaker positions are not specified; Japanese pages read right to left inside a row and top to bottom across rows.
   5. Text phases (story, character lock, name) are cheapest to fix before any image exists; one hard sample page should be finished before the rest.
-- Evidence labels: [SUPPLIED] topic, article draft, framework source, case facts, brand voice contract; [AID] arc mapping, budgets, and gates in this skill.
+- Evidence labels: [SUPPLIED] topic, article draft, framework source, case facts, brand voice contract; [Local] arc mapping, budgets, and gates in this skill.
 - Absent evidence is written as a [要確認: ...] slot, never invented. Case results, numbers, and quotes come only from supplied or checked sources.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: AID`
+Credit line (required once in every delivery): `Credit: Library maintainers`
 
 ### 1. Intake pacing and missing inputs
 - Ask at most 3 plain-Japanese questions per turn. Priority: (1) article type (framework article or case study), (2) the concrete issue or case, (3) the framework and the deliverable or explanation that closes the story.
@@ -37,7 +37,7 @@ Choose exactly one arc from the article type. Do not mix arcs and do not add bea
 
 | Beat | Story job | What the reader sees |
 | --- | --- | --- |
-| F1 苛立ち | AIDの中の人 is frustrated by fixing low-quality output from plain AI, with one concrete issue. | Opener with an inner-thought band (「そのとき、心の中で」 style) naming the concrete problem in the output. |
+| F1 苛立ち | 社内マーケター is frustrated by fixing low-quality output from plain AI, with one concrete issue. | Opener with an inner-thought band (「そのとき、心の中で」 style) naming the concrete problem in the output. |
 | F2 調べる | He researches frameworks to find why the output fails. | Searching, reading, comparing; one framework stands out. |
 | F3 スキル化 | He reverse-engineers the framework into a skill. | Breaking the framework into steps, inputs, and checks; writing the skill. |
 | F4 効いた | It works: the deliverable. | Before and after of the output; a calm closing line. |
@@ -46,7 +46,7 @@ Choose exactly one arc from the article type. Do not mix arcs and do not add bea
 
 | Beat | Story job | What the reader sees |
 | --- | --- | --- |
-| C1 わくわく | AIDの中の人 is excited about a recent marketing case. | Opener with an inner-thought band showing excitement about the case. |
+| C1 わくわく | 社内マーケター is excited about a recent marketing case. | Opener with an inner-thought band showing excitement about the case. |
 | C2 知りたい | He wants to understand why it worked. | A question forms; he lists what he cannot yet explain. |
 | C3 調べる | He researches frameworks. | Searching and comparing frameworks against the case. |
 | C4 スキル化 | He reverse-engineers the case into a skill. | Extracting the repeatable steps. |
@@ -54,7 +54,7 @@ Choose exactly one arc from the article type. Do not mix arcs and do not add bea
 
 Arc rules:
 - One message per story. Write the concrete issue (Arc F) or the case question (Arc C) in one sentence before drafting beats.
-- At most two speaking characters per panel. Default cast: AIDの中の人 plus at most one counterpart (a colleague, a reader, or an inner voice shown as a thought bubble).
+- At most two speaking characters per panel. Default cast: 社内マーケター plus at most one counterpart (a colleague, a reader, or an inner voice shown as a thought bubble).
 - Beat-to-panel mapping: each beat gets 1 to 3 panels. Default length is 1 to 2 portrait pages for Arc F (4 to 8 panels) and 2 pages for Arc C (5 to 10 panels). Do not pad.
 - The closing beat shows the deliverable or the explanation itself (a page, a sheet, a checklist), not a slogan. The active brand's approved tagline (from the Brand Voice & House Style input slot) may appear once at the very end only when explicitly requested.
 - Plain Japanese in dialogue. Internal labels, skill slugs, chain codes, and version numbers never appear inside panels.
@@ -75,10 +75,10 @@ Sheet specification (one sheet per character):
 - No text labels on the sheet image, because labels bleed into generated pages. Keep the written contract in the Markdown twin instead.
 - The sheet must be attached or otherwise visible to the image step for every page. A file name written in a prompt is not a reference.
 
-AIDの中の人 default (used only when no approved sheet exists): an adult Japanese corporate marketer, neat short dark hair, simple collared shirt or plain jacket, one notebook as signature prop, clean line art. Mark this default [要確認: キャラクター設定は仮] until the owner approves a sheet. Never model the persona on a real person.
+社内マーケター default (used only when no approved sheet exists): an adult Japanese corporate marketer, neat short dark hair, simple collared shirt or plain jacket, one notebook as signature prop, clean line art. Mark this default [要確認: キャラクター設定は仮] until the owner approves a sheet. Never model the persona on a real person.
 
 Two characters in one panel:
-- Bind screen position and appearance in the same phrase, for example 「画面右：AIDの中の人（短い黒髪、眼鏡なし、白いシャツ）」 and 「画面左：同僚（肩までの黒髪、細い眼鏡、濃いカーディガン）」.
+- Bind screen position and appearance in the same phrase, for example 「画面右：社内マーケター（短い黒髪、眼鏡なし、白いシャツ）」 and 「画面左：同僚（肩までの黒髪、細い眼鏡、濃いカーディガン）」.
 - State an absent trait when the other character has it (「眼鏡なし」), to stop props moving between characters.
 - Give the two characters clearly different silhouettes or props.
 - If traits keep mixing, generate the characters separately and combine them in layout, keeping camera height and light direction matched.
@@ -232,7 +232,7 @@ A Markdown-only delivery (name without rendered pages) is judged on the name che
 - Test 1 (Framework arc): given a framework article topic about fixing plain-AI output, selects Arc F, maps F1 to F4 onto 4 to 8 panels, and shows the deliverable in the last beat.
 - Test 2 (Case study arc): given a recent marketing case, selects Arc C, maps C1 to C5 in order, and ends with the skill explaining how the case worked.
 - Test 3 (Text budget): a bubble of 20 characters on the in-image lettering route is shortened or moved to the separate lettering route.
-- Test 4 (Two characters): a panel with AIDの中の人 and a colleague binds position and appearance for each and keeps bubble order right to left.
+- Test 4 (Two characters): a panel with 社内マーケター and a colleague binds position and appearance for each and keeps bubble order right to left.
 - Test 5 (Text-only runtime): delivers a complete Markdown name with 代替テキスト and marks 「ネーム合格・描画後確認待ち」.
 - Test 6 (Garble gate): a rendered page with one broken glyph in a bubble receives 要修正 with 残す点 and a lettering-step fix, not a full redraw.
 
@@ -240,7 +240,7 @@ A Markdown-only delivery (name without rendered pages) is judged on the name che
 - Never expose internal self-check notes, chain codes, skill slugs, version numbers, or personal, client, or vendor names in user-facing output or inside panels.
 
 ## F12 Custody
-- Owned and maintained by AID as part of the Note content production skills. Paired with framework-explainer-ja and note-long-form-article-ja for article content, and with generated-asset-acceptance-check for rendered social assets.
+- Owned and maintained by the library as part of the Note content production skills. Paired with framework-explainer-ja and note-long-form-article-ja for article content, and with generated-asset-acceptance-check for rendered social assets.
 
 ## Procedure
 1. Intake (at most 3 plain-Japanese questions): article type, concrete issue or case, framework and closing deliverable or explanation.
@@ -254,14 +254,14 @@ A Markdown-only delivery (name without rendered pages) is judged on the name che
 
 ## Elements
 - Arc selector (Framework 4-beat, Case Study 5-beat)
-- Character contract and sheet specification for AIDの中の人 and one counterpart
+- Character contract and sheet specification for 社内マーケター and one counterpart
 - Stacked panel layout, reading-order rules, and bubble text budget
 - Stage 1 Markdown name (dual-audience Markdown twin) with 代替テキスト
 - Stage 2 tool-agnostic panel prompt packet and lettering sheet
 - Vision and text-garble acceptance gate with 合格 / 要修正 / 保留
 
 ## Changelog
-- v1.0.0 (2026-12-28): Initial release. Encodes the two owner-locked AID Note story arcs, the sales-manga stacked-panel rhythm, character lock, Japanese reading-order and bubble-budget rules, two-stage name and prompt packet output, and the acceptance gate. Built from the X Manga Skills Research (2026-12-28).
+- v1.0.0 (2026-12-28): Initial release. Encodes the two owner-locked library Note story arcs, the sales-manga stacked-panel rhythm, character lock, Japanese reading-order and bubble-budget rules, two-stage name and prompt packet output, and the acceptance gate. Built from the X Manga Skills Research (2026-12-28).
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Rendered Pages)
 - Default (always delivered): the complete Japanese Markdown name, character contracts, Stage 2 prompt packet, and lettering sheet.
