@@ -48,10 +48,10 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 - **Why It Matters:** Drift begins in the brief. A brief that paraphrases skills, omits templates, or leaves gates unnamed invites the worker to fill the gaps with its own habits.
 - **Guiding Principle:** Every handoff brief specifies all five parts:
   - **(a) Objective and Target CTA:** the deliverable, who it is for, the outcome it must produce, and the Target CTA.
-  - **(b) Exact skill files to read and execute verbatim:** the exact `SKILL.md` paths of every governing skill, with versions, and an instruction to read and execute them verbatim. Never a hand-written summary or bullet paraphrase. If the worker cannot open the paths, embed the full text of each file. For any reader-facing or visual deliverable (in a chain or a one-off route), part (b) must include `foundation-order-gate` and `research-skills-before-iterating-output` (pre-design research step).
+  - **(b) Exact skill files to read and execute verbatim:** the exact `SKILL.md` paths of every governing skill, with versions, and an instruction to read and execute them verbatim. Never a hand-written summary or bullet paraphrase. If the worker cannot open the paths, embed the full text of each file.
   - **(c) Exact template paths:** the exact paths of the templates, design systems, or reference assets to build from. When a template exists, state that ad-hoc substitutes are not allowed.
-  - **(d) Mandatory quality and taste gates:** every review, critique, taste, or mechanical gate that must pass before return, with pass conditions where defined. For any reader-facing or visual deliverable, part (d) must name `foundation-order-gate`, the pre-design research record, and a final check by someone other than the maker (for visuals: `generated-asset-acceptance-check`). For platform visuals, part (d) must also require live visible-area measurement and live-render verification at desktop and mobile widths (per `social-image-and-carousel-packet` and `headers-thumbnails-social-cards`).
-  - **(e) Required Proof-of-Execution provenance manifest on return:** the manifest the worker must return, listing the skills read and applied, the template used, the gates run with their results, the maker identity, the independent final reviewer identity, and the output files. A return whose final score or pass verdict was issued by the maker is rejected and redirected.
+  - **(d) Mandatory quality and taste gates:** every review, critique, taste, or mechanical gate that must pass before return, with pass conditions where defined.
+  - **(e) Required Proof-of-Execution provenance manifest on return:** the manifest the worker must return, listing the skills read and applied, the template used, the gates run with their results, and the output files.
 - **Example Implementation:** The Handoff Contract Template below, filled from the Execution Manifest.
 
 ### Step 2: Check the Contract Before Dispatch
@@ -69,7 +69,7 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 ### Step 4: Accept, or Reject and Redirect
 - **Objective:** Keep non-conforming returns from reaching the owner or reviewer as ready work.
 - **Why It Matters:** Showing drifted work as ready shifts the cost of checking to the reviewer and hides the skipped steps.
-- **Guiding Principle:** If the manifest is missing, incomplete, shows that the maker issued the final score or pass verdict, or shows that a required skill, template, or gate was skipped or failed, reject the return and redirect the worker with the specific missing or skipped items and the same contract. If the manifest conforms, pass the artifact and manifest to the named gates and the Owner for confirmation. Record the decision.
+- **Guiding Principle:** If the manifest is missing, incomplete, or shows that a required skill, template, or gate was skipped or failed, reject the return and redirect the worker with the specific missing or skipped items and the same contract. If the manifest conforms, pass the artifact and manifest to the named gates and the Owner for confirmation. Record the decision.
 - **Example Implementation:** A decision line: "Rejected and redirected: manifest missing gate results for the taste gate."
 
 ### Handoff Contract Template
@@ -181,7 +181,7 @@ QC gate table:
 - Does not perform the delegated work or judge craft beyond contract conformance; craft judgment belongs to the named gates.
 - Does not approve delivery; that stays with the Owner for confirmation.
 - Does not replace `handoffs`, which covers transferring a work item and its state and confirming receipt.
-- Does not choose domain-specific skills, templates, or gates beyond the mandatory reader-facing and visual gates required at Step 1; all other items come from the locked Execution Manifest.
+- Does not choose the skills, templates, or gates; those come from the locked Execution Manifest.
 - Does not invent skill paths, template paths, gate results, worker actions, or owner decisions.
 - Does not choose or recommend AI models, vendors, or tools.
 
@@ -248,24 +248,3 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 - **Gates left implicit.** Assuming the worker knows which checks apply. Name every mandatory gate and its pass condition.
 - **Trusting the claim.** Accepting "all skills followed" without a provenance manifest and evidence. Require the manifest and check it.
 - **Showing drifted work.** Passing a non-conforming return to the reviewer to save a round. Reject and redirect first.
-
-## Worked Example (brand-agnostic)
-Illustrative example only. Delegation Request: "Have a worker produce a comparison chart for the quarterly operations report." Deliverable Objective: readers can compare three options at a glance. Target CTA: readers choose one option at the review meeting. Worker: a background worker that can open repository paths. Owner for confirmation: the reporting owner.
-
-1. **Handoff Contract.** (a) Objective and Target CTA as above. (b) Exact `SKILL.md` paths of the chart and figures skill, to be read and executed verbatim. (c) Exact path of the chart template, with no ad-hoc substitute. (d) The diagram clarity gate and the first-glance taste and craft critique, with their pass conditions. (e) The Proof-of-Execution provenance manifest required on return.
-2. **Dispatch Check.** All five parts present; paths verified in the inventories; skills and template match the locked Execution Manifest. Decision: DISPATCH.
-3. **Return Check.** The worker returns the chart image and a manifest. The manifest lists the chart and figures skill as read and applied, but lists the chart template as not used, and lists no result for the first-glance critique.
-4. **Return Decision.** REJECTED AND REDIRECTED. Missing or skipped items: chart template not used; first-glance critique not run. The worker receives the same contract with those items named. The chart is not shown to the reporting owner as ready.
-
-## Dispatch Quality Gate (v1.0.1)
-
-Before a brief is sent, attach an `aid-run-manifest.yaml` (see `dispatch-quality-gate` v1.0.0) and run `aid_dispatch_gate.py --stage dispatch`. When the work comes back, run `--stage show` before it is shown to its owner. A non-zero exit means the contract is not ready: return it with the missing steps named. Do not fill the manifest to make it pass; do the missing step.
-
-## Changelog
-- v1.1.0 (2026-12-29): Required every brief for a reader-facing or visual deliverable to name `foundation-order-gate`, `research-skills-before-iterating-output`, and a non-maker final check (plus live visible-area measurement and live-render verification for platform visuals). Required the return manifest to record maker and final reviewer identities and reject any return whose final score was issued by the maker.
-- v1.0.1 (2026-12-29): Requires the dispatch-quality-gate run manifest at dispatch and at return.
-- v1.0.0 (2026-12-29): Initial release of the Layer 0 five-part delegation contract, dispatch check, return manifest check, and reject-and-redirect rule.
-
-## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS

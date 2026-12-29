@@ -4,11 +4,21 @@ on:
   pull_request:
     paths:
       - "skills/dispatch-quality-gate/**"
+      - "skills/delegation-contract-enforcer/**"
+      - "skills/research-skills-before-iterating-output/**"
+      - "skills/front-door-triage/**"
+      - "skills/foundation-order-gate/**"
+      - "docs/Marketer_Problem_Spectrum_Chain_Router_v6.md"
       - ".github/workflows/dispatch-quality-gate.yml"
   push:
     branches: [main]
     paths:
       - "skills/dispatch-quality-gate/**"
+      - "skills/delegation-contract-enforcer/**"
+      - "skills/research-skills-before-iterating-output/**"
+      - "skills/front-door-triage/**"
+      - "skills/foundation-order-gate/**"
+      - "docs/Marketer_Problem_Spectrum_Chain_Router_v6.md"
       - ".github/workflows/dispatch-quality-gate.yml"
 
 permissions:
@@ -25,7 +35,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run gate tests
+      - name: Run unified gate and process regression suite
         working-directory: skills/dispatch-quality-gate
         run: python3 -m unittest discover -s tests -v
       - name: Passing fixtures pass
@@ -33,11 +43,14 @@ jobs:
         run: |
           python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_show_article/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json
           python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_show_profile_visual/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json
+          python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_show_carousel/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json
           python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_dispatch_brief/aid-run-manifest.yaml --stage dispatch --versions-file tests/fixtures/versions.json
-      - name: Banner reproduction fails
+      - name: Past slip regression fixtures fail closed
         working-directory: skills/dispatch-quality-gate
         run: |
-          if python3 scripts/aid_dispatch_gate.py tests/fixtures/fail_banner_reproduction/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json; then
-            echo "banner reproduction unexpectedly passed"
-            exit 1
-          fi
+          for fx in fail_banner_reproduction fail_missing_research fail_reviewer_is_maker fail_reviewer_missing_file fail_stale_skill_version fail_skill_sha256_mismatch fail_profile_visual_mock_only fail_stac_locked_after_draft fail_inferred_pfm_when_unlocked fail_carousel_missing_skill; do
+            if python3 scripts/aid_dispatch_gate.py "tests/fixtures/$fx/aid-run-manifest.yaml" --stage show --versions-file tests/fixtures/versions.json; then
+              echo "regression fixture $fx unexpectedly passed"
+              exit 1
+            fi
+          done

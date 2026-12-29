@@ -1,13 +1,13 @@
-# aid-run-manifest.yaml (template, dispatch-quality-gate v1.0.0)
+# aid-run-manifest.yaml (template, dispatch-quality-gate v2.0.0)
 # Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
 # A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
 
-manifest_version: "1.0"
+manifest_version: "2.0"
 run_id: <output-id>
 
 deliverable:
   id: <output-id>
-  type: <profile_visual | visual | profile_text | social_post | article | brief | internal_research | skill_change>
+  type: <profile_visual | visual | carousel | profile_text | social_post | article | brief | internal_research | skill_change>
   public_facing: <true | false>
   shown_to_owner: <true | false>
   maker: <role or seat that makes the output>
@@ -36,9 +36,9 @@ research:
     - <source consulted, or planned at dispatch>
 
 skills_loaded:
-  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "<x.y.z>"}
-  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "<x.y.z>"}
-  - {name: <other skill>, repository: <aid-marketing-skills | project-overlay-skills>, version: "<x.y.z>"}
+  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
+  - {name: <other required skill>, repository: <aid-marketing-skills | project-overlay-skills>, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
 
 reuse_freshness:
   result: <Fresh | Stale | Possibly Stale | Hold>
@@ -50,6 +50,7 @@ drafts:
 reviewer:
   name: <reviewer, not the maker>
   verdict: <PASS | FAIL>
+  review_file: <path to reviewer-written review file>
   reviewed_at: <YYYY-MM-DD HH:MM TZ>
 
 live_surface:
@@ -60,6 +61,15 @@ live_surface:
       mobile_screenshot: <screenshot of the real page, mobile width>
       measured_visible_area: {desktop: "<width>x<height> px", mobile: "<width>x<height> px"}
       content_inside_visible_area: <true | false>
+
+# Optional for non-visuals; required for brand visuals when visual design gate is active:
+visual_design:
+  template_id: <approved template id>
+  template_path: <path to approved template>
+  tokens_path: <path to design tokens file>
+  token_lint_result: <PASS | FAIL>
+  exemplar_comparison_path: <path to exemplar comparison record>
+  exemplar_verdict: <PASS | FAIL>
 
 score_ledger:
   path: <project score ledger>

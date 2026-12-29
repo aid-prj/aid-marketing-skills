@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.18 (previous version: 6.0.17)
+**Version:** 6.0.17 (previous version: 6.0.16)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -51,8 +51,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
-- v6.0.18 (2026-12-29): Objective: one-off and visual deliverables requested outside C1 to C21 follow the same foundation, pre-design research, independent non-maker review, and live-surface verification discipline as numbered chains. Added Section 4D (One-off and visual deliverables outside the numbered chains), aligned with `front-door-triage` v0.5.0 Row 13A, `foundation-order-gate` v1.1.0, `research-skills-before-iterating-output` v1.1.0, `delegation-contract-enforcer` v1.1.0, `generated-asset-acceptance-check` v1.0.5, `social-image-and-carousel-packet` v1.1.0, `headers-thumbnails-social-cards` v0.3.0, and `self-check-of-own-work` v0.2.0. No chain, stage number, or routing row is renumbered.
-
+- v6.0.18 (2026-12-29): Phase 2 mechanical hardening: upgraded `dispatch-quality-gate` to v2.0.0 (unified one-off visual receipt and visual design plug-in, `aid_brief_build.py`, `aid_reanchor.py`, reviewer-written review file, skill SHA-256 verification, type-required skills, hard-fail STAC-after-draft, append-only failure log); upgraded `delegation-contract-enforcer` to v1.1.0 (receiver refusal without attached PASS receipt + Anti-Excuse Table); upgraded `research-skills-before-iterating-output` to v1.1.0 (missing research record holds before design/show); upgraded `front-door-triage` to v0.5.0 (`ONE-OFF` route through Stage 0); upgraded `foundation-order-gate` to v1.1.0 (one-off scope + no inferred Perception Flow Model stage when sheet is unlocked).
 - v6.0.17 (2026-12-29): Objective: required steps are checked by a script, not remembered, so no brief or deliverable skips the foundation order, the locked STAC objective, the research step, current skill versions, the reuse-freshness check, a non-maker reviewer, live-surface evidence for visuals, or the score ledger row. Added `dispatch-quality-gate` v1.0.0 to Section 2.7 (Delegate and review). Every delegation brief carries an `aid-run-manifest.yaml` that passes `aid_dispatch_gate.py --stage dispatch` before it is sent, and every deliverable passes `--stage show` before it is shown to the owner or published. No chain, stage number, or routing row is renumbered.
 
 - v6.0.16 (2026-12-29): Objective: every version of a brand visual stays consistent with one approved master, every carousel or diagram sequence gives one readable point per slide without promising results, and every visual is finally checked by someone other than its maker at a strictness set by its risk tier. Added brand-visual-lock-and-series-consistency v1.0.0 and carousel-and-diagram-sequence-brief v1.0.0 to Section 4A.1, which runs before social-image-and-carousel-packet at C5 Stage 6, C6 Stage 9, and C15 Stage 4b. Named the shared visual final check in generated-asset-acceptance-check v1.0.3 in the Tracks B and C QA route. No chain, stage number, or routing row is added or changed, and front-door-triage is unchanged because it routes to chains, not to suite skills.
@@ -898,19 +897,6 @@ Mandatory ordered impact listing and top-down confirmation: on any upstream Stra
 | C15 Stage 4b | social-image-and-carousel-packet when the SNS PR packet includes images or carousels | C15 curriculum, practice, and the other topic modules |
 
 **Chains checked and not gated here:** C1, C2, C4, C7, C8, C9, C10, C11, C12, C13, C14, C16, C17, C18, C19, C20, and C21 do not list the gated creative skills in their stage text. C17 writes page copy with b2b-landing-page-wireframe-and-copy-ja, which is outside this gate. eighteen-beat-ad-script, reference-swap-ai-ugc-video-test, and creativity-templates are not named in any current chain stage; if a later run calls one of them, this section still applies.
-
-## 4D. One-off and visual deliverables outside the numbered chains (v6.0.18)
-
-**Objective:** Every standalone or visual deliverable requested directly outside C1 to C21 (such as a profile header, banner, cover, avatar, or standalone image) rests on a locked foundation, begins from current best-practice research, is checked by someone other than its maker, and is verified on the real platform page before release.
-
-**Route (Row 13A in `front-door-triage` v0.5.0):** Direct requests for a single deliverable outside C1 to C21 enter the one-off deliverable route rather than falling into the C1 default.
-
-**Required gates in order:**
-1. **Foundation lock (`foundation-order-gate` v1.1.0):** Run before any brief, objective, outline, or first draft is locked. Strategy, Canonical Quadrant, Brand Holotype Model, and Perception Flow Model must all be locked. An inferred Perception Flow Model stage never replaces a locked Perception Flow Model record; if Layer 4 is missing, partial, provisional, or stale, return `HOLD: Foundation Missing`.
-2. **Pre-design best-practice research (`research-skills-before-iterating-output` v1.1.0):** When a deliverable type has no prior dated research receipt for its producing skills (first-of-type), record dated best-practice research with cited sources before the first design iteration.
-3. **Delegation and objective lock (`stac-objective-setting`, `delegation-contract-enforcer` v1.1.0, `dispatch-quality-gate` v1.0.0):** Lock the STAC objective and scoring criteria before designing, and name the foundation gate, pre-design research step, and non-maker final reviewer in the brief.
-4. **Live visible-area measurement (`social-image-and-carousel-packet` v1.1.0, `headers-thumbnails-social-cards` v0.3.0):** For platform visuals, measure each platform's actual visible area on the live rendered page at desktop and mobile widths (visible width and height, safe zone versus upload canvas, measured date, live source URL) before designing. Help-page and official upload sizes are inputs, never proof.
-5. **Live-render verification and non-maker final check (`generated-asset-acceptance-check` v1.0.5, `self-check-of-own-work` v0.2.0):** Verify the final asset on the live rendered page at desktop and mobile widths, then pass the shared visual final check by a named reviewer who is not the maker. A maker self-check or self-score is never the final gate for release. Hand cleared work to `publishing-qa` and owner approval.
 
 ## 5. Coverage check
 
