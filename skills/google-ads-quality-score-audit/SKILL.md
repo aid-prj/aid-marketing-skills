@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 
 - FW ID: this skill
 - Framework name: Google Ads Quality Score 30-Point Audit Checklist (expected CTR, ad relevance, LP usability). Japanese working name: Google広告 品質スコア30項目点検.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post (with the same author's later repost merged), held in the discovery Doc export, and every check below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -42,7 +42,7 @@ Tools the source names: Google Ads, a landing page editor.
 
 Tool dependency judgment (the wide-acceptance rule): Google Ads is the platform itself. A landing page editor is named generically; a run records the editor the reader actually uses. No obscure or vendor-locked tool appears in the source.
 
-Evidence discipline: a check is marked only on what was actually seen (the ad text, the LP, the account view the reader supplies); a check that could not be examined is recorded as not examined, never as passed. No check, benchmark, or fix enters this skill from anywhere but the pinned source, except items labelled [AID]; there are none in the technique.
+Evidence discipline: a check is marked only on what was actually seen (the ad text, the LP, the account view the reader supplies); a check that could not be examined is recorded as not examined, never as passed. No check, benchmark, or fix enters this skill from anywhere but the pinned source, except items labelled [Local]; there are none in the technique.
 
 ## Required Evidence Inputs
 
@@ -74,7 +74,7 @@ Field 5. Benchmark record. The Quality Score values as seen in the account for t
 Field 6. Fix list. Every check marked does-not-hold, in the audit's order, each with the fix the source's check implies and who does it. Where the reader's search volume is low, the list carries the queue's priority first (negative keywords, real-text LP copy, mobile speed) and says that is the order to work in. Fixes actually made are dated here; a fix not yet made stays on the list as open.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill Google広告 品質スコア30項目点検」v0.2、2026-12-21。土台はXの実務投稿1件（大澤要輔 @osawa_FlyEdge、2024-08-26、保存404件、同著者の2024-11-27の再投稿と統合）であり、外部の著者の理論ではない。点検項目は投稿の順序のままに記し、保持テキストに列挙のない2枠は未保持と明記した。目安の数値は著者の実務上の目安であり、Googleの公式基準ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill Google広告 品質スコア30項目点検」v0.2、2026-12-21。土台はXの実務投稿1件（大澤要輔 @osawa_FlyEdge、2024-08-26、保存404件、同著者の2024-11-27の再投稿と統合）であり、外部の著者の理論ではない。点検項目は投稿の順序のままに記し、保持テキストに列挙のない2枠は未保持と明記した。目安の数値は著者の実務上の目安であり、Googleの公式基準ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -93,7 +93,7 @@ Inventing a tenth check for pillar 2 or pillar 3; marking a check as holding on 
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No [AID] technique addition is admitted in this skill.
+Only the F3 output, in the F8 layers. No [Local] technique addition is admitted in this skill.
 
 ## F7 Deviation classes
 
