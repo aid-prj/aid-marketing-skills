@@ -1,5 +1,11 @@
 # Changelog: dispatch-quality-gate
 
+## v2.4.0 (2026-12-29)
+- Objective: no Perception Flow Model lock reaches the owner (show stage) without a recorded real-reader reaction read by a non-maker.
+- Fix record (missed objective and stage): at the show stage, the dispatch gate did not call the real-reader requirement added in perception-flow v0.2.28, so a lock could reach the owner without a real reader's reaction.
+- Added `perception_flow_packet` to the manifest. At `--stage show`, the gate imports the perception-flow checker and reuses its show, blind reaction and full checks. New refusal codes: `PF_MISSING_REAL_READER_READ`, `PF_MISSING_BLIND_PRETEST`, `PF_FAILED_BLIND_PRETEST`, `PF_CHECK_FAILED`, and `PF_CHECKER_UNAVAILABLE`.
+- Updated `references/manifest-format.md` and `assets/aid-run-manifest.template.yaml`, and added `tests/test_perception_flow_show_gate.py`.
+
 ## v2.3.0 (2026-12-29)
 - Version: main already released v2.2.0 for the marketing brief check, so this change is v2.3.0.
 - Objective: ensure every visual-identity or logo-lockup option set reaching the owner looks professionally stylish, covers a genuinely different range of styles, and is complete with every asset in place, using the project's routed image tool.

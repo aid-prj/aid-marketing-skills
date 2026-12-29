@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.3.0"
+VERSION = "2.4.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -303,6 +303,7 @@ FIELD_LABEL = {
     "marketing_brief": "marketing brief with its required sections",
     "fix_record": "fix record objective and missed stage",
     "visual_identity": "visual-identity option-generation packet",
+    "perception_flow_packet": "Perception Flow Model show packet",
 }
 
 FIELD_TO_SKILL = {
@@ -321,6 +322,7 @@ FIELD_TO_SKILL = {
     "objective_cascade": "dispatch-quality-gate / stac-objective-setting",
     "fix_record": "root-cause-before-action / feedback-to-system-loop",
     "visual_identity": "visual-identity-option-generation",
+    "perception_flow_packet": "perception-flow",
     "owner_questions": "delegation-contract-enforcer",
     "output_type": "output-type-onboarding",
     "deliverable": "front-door-triage",
@@ -2218,6 +2220,7 @@ class Gate:
         if getattr(self.o, "require_visual_identity", False) and stage == "show" and m.get("visual_identity") is None:
             rep.fail("visual_identity", "[VI_MISSING_RESEARCH] --require-visual-identity is set, but manifest has no visual_identity block.")
         check_visual_identity(rep, m, dtype, root, stage, self.resolve)
+        check_perception_flow_show(rep, m, root, stage, self.resolve)
 
         log_path = getattr(self.o, "failure_log", None) or os.environ.get("DISPATCH_GATE_FAILURE_LOG")
         if log_path and rep.missing:
@@ -2314,6 +2317,177 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
         probs = [r.stdout.strip() or r.stderr.strip()]
     for pr in probs:
         rep.fail("marketing_brief", "[MARKETING_BRIEF_INCOMPLETE] " + re.sub(r"^\d+\.\s*", "", pr))
+
+
+# ---------------------------------------------------------------- perception-flow show (v2.4.0)
+
+PERCEPTION_FLOW_CHECKER_CANDIDATES = [
+    # In the repository layout, next to this skill.
+    Path(__file__).resolve().parent.parent.parent / "perception-flow" / "scripts" / "check_stimulus_read_aloud.py",
+    # Beside this script, for installed copies of the gate.
+    Path(__file__).resolve().parent / "check_stimulus_read_aloud.py",
+]
+
+
+def _perception_flow_output(path, lock_path):
+    """Return whether a shown file is itself a Perception Flow Model lock or stimulus record."""
+    if not path:
+        return None
+    p = Path(path)
+    if lock_path and os.path.realpath(str(p)) == os.path.realpath(str(lock_path)):
+        return "lock"
+    name = p.name.lower()
+    if name in ("pfm-lock.md", "perception-flow-lock.md"):
+        return "lock"
+    if name.startswith("stimulus_read_aloud") and name.endswith(".json"):
+        return "record"
+    if p.suffix.lower() == ".json" and p.is_file():
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return None
+        if isinstance(data, dict):
+            items = data.get("stimuli")
+            if any(k in data for k in ("busy_one_read", "blind_reaction_pretest", "real_reader_reaction")):
+                return "record"
+            if isinstance(items, list) and any(isinstance(x, dict) and "stimulus" in x for x in items):
+                return "sheet"
+    return None
+
+
+def check_perception_flow_show(rep, m, root, stage, resolve_fn):
+    """Enforce the perception-flow checker before a lock or stimulus record reaches the owner.
+
+    Objective: no Perception Flow Model lock reaches the owner without a recorded
+    real-reader reaction read by a non-maker. Reuses the perception-flow checker so
+    the gate cannot pass a record that the checker refuses.
+    """
+    if stage != "show":
+        return
+    field = "perception_flow_packet"
+    foundation = m.get("foundation")
+    lock_path = None
+    if isinstance(foundation, dict):
+        layers = foundation.get("layers") if isinstance(foundation.get("layers"), dict) else foundation
+        layer = layers.get("perception_flow") if isinstance(layers, dict) else None
+        if isinstance(layer, dict) and layer.get("path"):
+            lock_path = resolve_fn(layer.get("path"), root)
+
+    shown = []
+    drafts = m.get("drafts") or []
+    if isinstance(drafts, (dict, str)):
+        drafts = [drafts]
+    if isinstance(drafts, list):
+        for item in drafts:
+            path = item.get("path") if isinstance(item, dict) else item
+            if isinstance(path, str) and path.strip():
+                shown.append(resolve_fn(path, root))
+    approval = m.get("approval_packet")
+    if isinstance(approval, str) and approval.strip():
+        shown.append(resolve_fn(approval, root))
+    elif isinstance(approval, dict) and isinstance(approval.get("path"), str) and approval.get("path").strip():
+        shown.append(resolve_fn(approval.get("path"), root))
+
+    detected = []
+    for p in shown:
+        kind = _perception_flow_output(p, lock_path)
+        if kind:
+            detected.append((kind, p))
+    if field not in m and not detected:
+        return
+
+    def refuse(code, msg):
+        rep.fail(field, "[%s] %s" % (code, msg))
+
+    block = m.get(field)
+    if field not in m:
+        block = {}
+        records = [p for kind, p in detected if kind == "record"]
+        if len(records) == 1:
+            block = {"record_path": records[0]}
+    if not isinstance(block, dict):
+        refuse("PF_MISSING_REAL_READER_READ", "perception_flow_packet must be a mapping with record_path, sheet_path and panel_path.")
+        refuse("PF_MISSING_BLIND_PRETEST", "No blind reaction pretest can be read from perception_flow_packet.")
+        return
+
+    checker = next((c for c in PERCEPTION_FLOW_CHECKER_CANDIDATES if c.is_file()), None)
+    if checker is None:
+        refuse("PF_CHECKER_UNAVAILABLE", "The perception-flow checker check_stimulus_read_aloud.py is not installed.")
+        return
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("dispatch_perception_flow_checker", str(checker))
+        mod = importlib.util.module_from_spec(spec)
+        previous = sys.dont_write_bytecode
+        sys.dont_write_bytecode = True
+        try:
+            spec.loader.exec_module(mod)
+        finally:
+            sys.dont_write_bytecode = previous
+        if not all(hasattr(mod, n) for n in ("check", "check_show", "check_blind_reaction")):
+            raise AttributeError("the installed checker predates the blind reaction pretest and show check")
+    except Exception as exc:
+        refuse("PF_CHECKER_UNAVAILABLE", "The perception-flow checker could not be loaded: %s" % exc)
+        return
+
+    def load(key):
+        value = block.get(key)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("perception_flow_packet.%s is missing" % key)
+        p = resolve_fn(value, root)
+        try:
+            return mod.read_json(p), p
+        except (OSError, ValueError) as exc:
+            raise ValueError("perception_flow_packet.%s cannot be read: %s" % (key, exc))
+
+    try:
+        record, record_path = load("record_path")
+        if not isinstance(record, dict):
+            raise ValueError("perception_flow_packet.record_path must name a JSON object")
+    except ValueError as exc:
+        refuse("PF_MISSING_REAL_READER_READ", str(exc))
+        refuse("PF_MISSING_BLIND_PRETEST", str(exc))
+        return
+
+    try:
+        for e in mod.check_show(record):
+            refuse("PF_MISSING_REAL_READER_READ", e)
+        blind_errors = list(mod.check_blind_reaction(record, []))
+        for e in blind_errors:
+            code = "PF_MISSING_BLIND_PRETEST" if not isinstance(record.get("blind_reaction_pretest"), dict) else "PF_FAILED_BLIND_PRETEST"
+            refuse(code, e)
+
+        data = {}
+        for key in ("sheet_path", "panel_path"):
+            try:
+                data[key], _ = load(key)
+            except ValueError as exc:
+                refuse("PF_CHECK_FAILED", str(exc))
+        if len(data) < 2:
+            return
+        for kind, p in detected:
+            if kind == "record" and os.path.realpath(p) != os.path.realpath(record_path):
+                other = mod.read_json(p)
+                if not isinstance(other, dict):
+                    refuse("PF_CHECK_FAILED", "A shown stimulus record is not a JSON object: %s" % p)
+                    continue
+                for e in mod.check_show(other):
+                    refuse("PF_MISSING_REAL_READER_READ", e)
+                for e in mod.check(other, data["sheet_path"], data["panel_path"]):
+                    refuse("PF_CHECK_FAILED", e)
+            elif kind == "sheet":
+                other = mod.read_json(p)
+                if other != data["sheet_path"]:
+                    refuse("PF_CHECK_FAILED", "A shown sheet differs from perception_flow_packet.sheet_path: %s" % p)
+        errors, _ = mod.check(record, data["sheet_path"], data["panel_path"])
+        remaining = list(blind_errors)
+        for e in errors:
+            if e in remaining:
+                remaining.remove(e)
+                continue
+            refuse("PF_CHECK_FAILED", e)
+    except Exception as exc:
+        refuse("PF_CHECK_FAILED", "The perception-flow check could not complete: %s: %s" % (exc.__class__.__name__, exc))
 
 
 def format_text(path, stage, rep):

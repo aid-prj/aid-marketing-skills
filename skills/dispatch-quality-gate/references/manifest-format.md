@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.3.0)
+# Run manifest format (dispatch-quality-gate v2.4.0)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -147,3 +147,30 @@ Objective: tool choice comes from one project configuration, so a manifest canno
 ```
 
 The gate reads `routes[<visual_identity.routing.image_class>].tool` and compares it with `visual_identity.routing.tool_used`, ignoring surrounding whitespace and letter case. If the manifest also records `routed_tool`, it must match the config too. Other entry fields, such as `research_mode`, guide the maker. A missing config, invalid JSON, duplicate JSON keys, an unknown image class, or an empty tool is refused with `VI_UNROUTED_TOOL`.
+
+### Perception Flow Model show packet (v2.4.0)
+
+Objective: no Perception Flow Model lock reaches the owner without a recorded real-reader reaction read by a non-maker.
+
+Detection: add the top-level manifest field `perception_flow_packet` whenever the packet shows a Perception Flow Model lock, its sheet, or its stimulus record. Paths are absolute or relative to the run root.
+
+```yaml
+perception_flow_packet:
+  record_path: records/read-aloud.json   # read-aloud record, including blind_reaction_pretest and real_reader_reaction
+  sheet_path: records/sheet-data.json    # sheet data for the same seven boxes
+  panel_path: records/reader-panel.json  # locked schema v2 reader panel
+```
+
+All three paths are required at `--stage show`. The block cannot be N/A.
+
+Backstop detection: at `--stage show`, the gate also treats the packet as a Perception Flow Model packet when a file in `drafts` or `approval_packet` is the Perception Flow Model lock itself (`pfm-lock.md`, `perception-flow-lock.md`, or the file named by `foundation.layers.perception_flow.path`) or a stimulus record or sheet (a JSON file with the perception-flow record fields or `stimuli`). Without `perception_flow_packet`, such a packet is refused. Only citing `foundation.layers.perception_flow` as an upstream input, which every manifest does, does not make a downstream packet a Perception Flow Model packet.
+
+At `--stage dispatch`, this check does not run. At `--stage show`, the gate imports the sibling `perception-flow` checker (`scripts/check_stimulus_read_aloud.py`, or a copy beside the gate script for installed copies) and calls `check_show`, `check_blind_reaction` and the full `check`.
+
+| Refusal code | Meaning |
+|---|---|
+| `PF_MISSING_REAL_READER_READ` | The record is missing, or has no reaction from a real reader, read by a non-maker, with quotes. |
+| `PF_MISSING_BLIND_PRETEST` | The record or its blind reaction pretest is missing. |
+| `PF_FAILED_BLIND_PRETEST` | The blind reaction pretest fails the perception-flow checker. |
+| `PF_CHECK_FAILED` | The sheet or panel is missing, or the perception-flow checker reports another failure. |
+| `PF_CHECKER_UNAVAILABLE` | The current perception-flow checker is not installed. |
